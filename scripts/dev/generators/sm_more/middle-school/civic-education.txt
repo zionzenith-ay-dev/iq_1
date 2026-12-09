@@ -15,7 +15,7 @@ Q Obeying school rules even when they are hard shows… | discipline | contentme
 Q A citizen who defends Nigeria’s good name abroad shows… | patriotism | greed ~ dishonesty ~ laziness | Patriotism is love for country.
 Q Which is a national value? | integrity | bribery ~ cheating ~ laziness | Integrity is a core value.
 Q Wanting more and more, even by wrong means, is… | greed | contentment ~ honesty ~ patriotism | Greed is the opposite of contentment.
-Q National values help reduce… | corruption | unity ~ trust ~ peace | Good values fight corruption.
+Q Which behaviour goes against national values? | cheating in exams | helping a neighbour ~ obeying laws ~ telling the truth | Cheating is dishonest.
 Q Doing your fair share of class work shows… | cooperation | greed ~ pride ~ indiscipline | Cooperation shares tasks.
 # citizenship
 P A person born to Nigerian parents is a citizen by… | birth | naturalisation ~ registration ~ invitation | Descent. | Birth.
@@ -29,7 +29,7 @@ P A non-citizen living in Nigeria is an… | alien (foreigner) | indigene ~ sena
 P Good citizens report… | crimes to the police | their friends for jokes ~ nothing ~ only good news | Security. | Report crime.
 P The National Identification Number (NIN) is issued by… | NIMC | INEC ~ NAFDAC ~ CBN | Identity. | NIMC.
 Q A Nigerian living abroad who loves and defends Nigeria shows… | patriotism | greed ~ disloyalty ~ indifference | Patriotism goes everywhere with a citizen.
-Q Which is a right of a Nigerian citizen? | the right to vote at 18 | the right to break laws ~ the right not to pay taxes ~ the right to destroy property | Adults may vote at 18.
+Q Which right allows citizens to form or join clubs and parties? | freedom of association | right to life ~ freedom of movement ~ right to dignity | Association covers joining groups.
 Q Which is NOT a way of becoming a Nigerian citizen? | buying a Nigerian football jersey | birth ~ registration ~ naturalisation | Citizenship comes by birth, registration or naturalisation.
 Q Why should citizens pay taxes? | to fund public services such as roads and schools | to make officials rich ~ to punish people ~ for no reason | Taxes pay for public services.
 Q The Nigerian Constitution’s rules on citizenship are in Chapter… | III | I ~ IV ~ VII | Chapter III covers citizenship.
@@ -47,13 +47,13 @@ P The three tiers of government are federal, state and… | local | regional ~ v
 P Free and fair elections are a feature of… | democracy | dictatorship ~ monarchy only ~ military rule | Feature. | Democracy.
 P The head of the federal executive is the… | President | Chief Justice ~ Senate President ~ Governor | Executive. | President.
 P Majority rule with respect for minority rights is a principle of… | democracy | dictatorship ~ anarchy ~ military rule | Principle. | Democracy.
-Q Which arm of government interprets laws? | judiciary | legislature ~ executive ~ police | Courts interpret laws.
-Q Which arm of government carries out laws? | executive | judiciary ~ legislature ~ press | The executive implements laws.
-Q How many states does Nigeria have? | 36 | 19 ~ 12 ~ 774 | Nigeria has 36 states and the FCT.
-Q Nigeria’s capital city is… | Abuja | Lagos ~ Enugu ~ Kaduna | Abuja became capital in 1991.
+Q The opposite of democracy is… | dictatorship | election ~ parliament ~ federalism | Dictatorship concentrates power.
+Q Who heads a state government? | the governor | the president ~ the chief judge ~ the speaker | Governors lead states.
+Q Nigeria became a federation of 36 states in… | 1996 | 1960 ~ 1976 ~ 2003 | The last six states were created in 1996.
+Q In a democracy, citizens can criticise government through… | the press and peaceful protest | violence ~ cultism ~ bribery | Free press is a democratic feature.
 Q In a democracy, power belongs to… | the people | the army ~ one family ~ foreigners | Democracy is rule by the people.
 Q Which is a feature of democracy? | periodic elections | rule by force ~ no opposition ~ no courts | Elections are held regularly.
-Q The three tiers of government in Nigeria are federal, state and… | local | regional ~ ward ~ family | Federal, state and local.
+Q Which is NOT a feature of democracy? | one-man rule | elections ~ rule of law ~ free press | Democracy rejects one-man rule.
 Q Who heads the federal government of Nigeria? | the President | the Chief Justice ~ the Senate President ~ a Governor | The President heads the executive.
 # rule-of-law-and-human-rights
 P The rule of law means… | everyone, including leaders, must obey the law | leaders are above the law ~ only the poor obey laws ~ there are no laws | Supremacy. | No one is above the law.
@@ -69,10 +69,10 @@ P Equality before the law means… | the same law applies to all | the rich have
 Q Which is a principle of the rule of law? | supremacy of the law | rule by force ~ leaders above the law ~ secret trials | The law is supreme.
 Q Fundamental human rights are found in which document? | the Constitution | a newspaper ~ a school timetable ~ a market price list | The Constitution guarantees rights.
 Q Being free to move anywhere in Nigeria is the right to… | freedom of movement | freedom of worship ~ fair hearing ~ life | Freedom of movement.
-Q An accused person is presumed… | innocent until proven guilty | guilty until proven innocent ~ always guilty ~ never tried | Presumption of innocence.
+Q Which court is the highest in a state? | the State High Court | the Supreme Court ~ a customary court ~ a magistrate court | The State High Court leads state courts.
 Q The right to practise any religion is freedom of… | thought, conscience and religion | movement ~ association ~ assembly | Freedom of religion.
-Q Torturing a suspect violates the right to… | dignity of the human person | vote ~ own property ~ movement | Torture breaks human dignity.
-Q The body that gives free legal help to poor people in Nigeria is the… | Legal Aid Council | INEC ~ NDLEA ~ CBN | Legal Aid helps poor people.
+Q Which shows the rule of law in action? | a senator tried and punished for a crime | a governor ignoring a court order ~ police beating suspects ~ secret trials | No one is above the law.
+Q Being detained without trial for a long time violates… | the right to personal liberty | freedom of religion ~ the right to vote ~ freedom of movement only | Liberty requires fair process.
 Q Under the rule of law, a governor who breaks the law… | can be held responsible | is above the law ~ cannot be questioned ~ makes new laws to escape | No one is above the law.
 # drug-abuse-and-social-problems
 P Drug abuse can damage the… | brain, liver and lungs | hair only ~ shoes ~ books | Health. | Body organs.
@@ -86,12 +86,12 @@ P Sniffing glue or petrol is… | substance abuse | a hobby ~ healthy ~ a school
 P If a friend is abusing drugs, you should… | tell a trusted adult | join them ~ keep it secret ~ laugh | Help. | Seek help.
 P Alcohol sale to people under 18 in Nigeria is… | not allowed | encouraged ~ required ~ free | Law. | Not allowed.
 Q The NDLEA was established in… | 1989 | 1960 ~ 2003 ~ 2015 | The NDLEA began in 1989.
-Q Taking drugs without a doctor’s prescription to get high is… | drug abuse | medicine ~ exercise ~ good health | That is drug abuse.
+Q Which place helps people recover from addiction? | a rehabilitation centre | a nightclub ~ a beer parlour ~ a motor park | Rehab supports recovery.
 Q Which is an effect of drug abuse? | poor health and school failure | better memory ~ good grades ~ more energy forever | Drugs harm health and studies.
 Q Saying no firmly when offered drugs is resisting… | peer pressure | discipline ~ honesty ~ good advice | Refuse peer pressure.
 Q Which is a sign that someone may be abusing drugs? | sudden mood changes and red eyes | regular exercise ~ good grades ~ healthy eating | These are warning signs.
 Q Places that help addicts recover are… | rehabilitation centres | prisons only ~ markets ~ stadiums | Rehab helps recovery.
-Q Sniffing glue to feel high is… | substance abuse | a hobby ~ a sport ~ healthy | Inhalant use is abuse.
+Q Which is a healthy alternative to drug use when stressed? | exercise and talking to someone | taking codeine ~ smoking ~ drinking alcohol | Healthy coping avoids drugs.
 Q Which drug is illegal in Nigeria? | cannabis (Indian hemp) | paracetamol from a pharmacy ~ vitamin C ~ malaria drugs on prescription | Cannabis is illegal.
 # honesty-and-integrity
 P An honest person… | tells the truth | lies to escape punishment ~ steals quietly ~ cheats in exams | Truth. | Truthful.
@@ -128,7 +128,7 @@ Q Which shows self-reliance? | a student who learns a trade and earns a living |
 Q Learning a skill such as tailoring helps you to become… | self-reliant | lazy ~ dependent ~ idle | Skills build self-reliance.
 Q Respecting all honest work is called… | dignity of labour | laziness ~ greed ~ dependence | All honest work has dignity.
 Q Which hinders self-reliance? | laziness | hard work ~ saving ~ skill learning | Laziness keeps people dependent.
-Q A benefit of cooperation is that… | tasks are done faster | people fight more ~ work is wasted ~ nothing gets done | Cooperation saves time.
+Q A community that builds a bridge with its own efforts is practising… | self-help | dependence ~ corruption ~ indiscipline | Communal self-help.
 Q A country that produces most of its own food is… | self-reliant in food | dependent ~ lazy ~ poor | It meets its own needs.
 Q Which shows cooperation in a community? | sharing farm tools | stealing tools ~ refusing to help ~ fighting neighbours | Sharing is cooperating.
 # discipline-and-obedience
@@ -144,8 +144,8 @@ P Indiscipline in society can lead to… | crime and disorder | peace ~ developm
 P Following instructions carefully shows… | obedience | rebellion ~ pride ~ laziness | Following. | Obedience.
 Q Rewarding good behaviour helps to… | encourage discipline | encourage fighting ~ waste time ~ cause lateness | Rewards reinforce discipline.
 Q Which is an act of indiscipline? | writing on school walls | doing homework ~ greeting teachers ~ queuing patiently | Vandalism is indiscipline.
-Q Doing the right thing without being forced shows… | self-discipline | laziness ~ fear ~ indiscipline | Self-discipline comes from within.
-Q A result of indiscipline in school is… | poor results | good grades ~ peace ~ order | Indiscipline harms learning.
+Q Respecting the views of elders even when you disagree shows… | good manners | rudeness ~ rebellion ~ pride | Politeness with disagreement.
+Q Which body helps maintain discipline in schools? | prefects and teachers | cultists ~ hawkers ~ strangers | Prefects support school order.
 Q Who should set a good example of discipline for students? | teachers and parents | cultists ~ bullies ~ nobody | Role models teach discipline.
 Q Which is a reward of discipline? | success and respect | punishment ~ failure ~ disorder | Discipline brings success.
 Q Which helps to promote discipline? | good role models | bad company ~ no rules ~ laziness | Role models set examples.
@@ -165,9 +165,9 @@ Q Which shows a child’s duty at home? | helping with chores | breaking things 
 Q Who is a child’s first teacher? | the parents | the President ~ a stranger ~ the internet | Parents teach first.
 Q A family with one husband and one wife is… | monogamous | polygamous ~ extended ~ single-parent | Monogamy means one spouse.
 Q A duty of parents is to… | provide food, shelter and education | abandon children ~ ignore school fees ~ refuse care | Parents provide for children.
-Q The family is the… | basic unit of society | largest arm of government ~ only school ~ market | Society is built on families.
-Q Which is a duty of a child? | respecting parents and elders | disobeying parents ~ fighting siblings ~ wasting food | Children should show respect.
-Q A child without parents is an… | orphan | elder ~ in-law ~ ward chief | An orphan has lost both parents.
+Q Which type of family has one parent raising the children? | single-parent family | nuclear family ~ extended family ~ polygamous family | One parent heads it.
+Q Grandparents in a family often pass on… | culture and family history | exam answers ~ bad habits ~ debts only | Elders share culture.
+Q In an extended family, who might help raise a child? | grandparents | strangers ~ the police only ~ nobody | Extended families share care.
 Q Violence between family members should be… | reported to a trusted adult or the police | kept secret ~ encouraged ~ ignored | Domestic violence must be reported.
 # community-service-and-volunteering
 P Cleaning the village market together is… | community service | trading ~ cultism ~ hoarding | Service. | Community service.
@@ -181,10 +181,10 @@ P Teaching younger pupils to read for free is… | volunteering | trading ~ chea
 P Visiting an orphanage to help shows… | compassion | greed ~ pride ~ laziness | Kindness. | Compassion.
 P NYSC members serve for… | one year | five years ~ one month ~ ten years | Duration. | One year.
 Q Why do people volunteer? | to help others and the community | to get rich ~ to avoid school ~ to gain power | Volunteers serve others.
-Q Which is an example of community service? | clearing a blocked drain in your street | stealing from a market ~ fighting neighbours ~ dumping refuse | Cleaning helps the community.
+Q Which skill can volunteering help you develop? | teamwork and leadership | cheating ~ laziness ~ selfishness | Volunteers build skills.
 Q The NYSC scheme lasts for… | one year | six months ~ three years ~ one week | NYSC service is one year.
 Q Donating blood is a way of… | saving lives | making money ~ wasting time ~ spreading disease | Blood saves lives.
-Q A humanitarian organisation that helps in disasters is the… | Red Cross | EFCC ~ INEC ~ NDLEA | The Red Cross gives aid.
+Q Which agency coordinates disaster relief in Nigeria? | NEMA | NDLEA ~ INEC ~ CBN | NEMA manages emergencies.
 Q Community service helps young people to… | develop responsibility | become lazy ~ hate others ~ drop out of school | Service builds responsibility.
 Q Helping old people in your street with errands is… | volunteering | trading ~ cultism ~ bribery | Helping freely is volunteering.
 Q Environmental sanitation exercises help to… | keep communities clean | spread disease ~ block drains ~ litter streets | Sanitation keeps areas clean.
@@ -200,11 +200,11 @@ P The 1999 Constitution provides for a… | presidential system | parliamentary 
 P A constitution is made by a… | constituent assembly | market union ~ football club ~ school | Making. | Constituent assembly.
 P The Constitution of 1979 introduced the… | presidential system | colonial rule ~ military rule ~ parliamentary system | History. | Presidential.
 Q A constitution is… | the body of basic laws of a country | a list of school rules ~ a newspaper ~ a bank account | It sets out basic laws.
-Q Changing the constitution is called… | amendment | veto ~ impeachment ~ election | Amendments change it.
+Q A rigid constitution is… | difficult to amend | easy to amend ~ unwritten ~ temporary | Rigid constitutions need special procedures.
 Q A constitution that is easy to change is… | flexible | rigid ~ unwritten ~ federal | Flexible constitutions change easily.
 Q Which constitution introduced the presidential system in Nigeria? | 1979 | 1960 ~ 1963 ~ 1922 | The 1979 Constitution was presidential.
-Q Nigeria’s first constitution after independence was the… | 1960 Independence Constitution | 1999 Constitution ~ 1979 Constitution ~ 1914 Constitution | 1960 at independence.
-Q A law that conflicts with the constitution is… | void | superior ~ automatic ~ permanent | The constitution is supreme.
+Q Who signs a constitutional amendment into law? | the President | the Chief Justice ~ INEC ~ the Inspector-General of Police | Amendments need presidential assent.
+Q How many chapters does the 1999 Constitution have? | 8 | 4 ~ 12 ~ 20 | It has eight chapters.
 Q Nigeria became a republic in… | 1963 | 1960 ~ 1999 ~ 1914 | The Republican Constitution was 1963.
 Q Federalism shares power between… | the federal and state governments | the army and police ~ the courts and the press ~ parents and teachers | Power is divided between tiers.
 # arms-of-government
@@ -222,8 +222,8 @@ Q Which arm of government interprets the law? | judiciary | legislature ~ execut
 Q Nigeria’s National Assembly has two chambers: the Senate and the… | House of Representatives | Supreme Court ~ Federal Executive Council ~ INEC | It is bicameral.
 Q Each state elects how many senators? | 3 | 1 ~ 5 ~ 10 | Every state has three senators.
 Q The head of the Senate is the… | Senate President | Speaker ~ Chief Justice ~ Vice President | The Senate President leads the Senate.
-Q Removing a president by the legislature is called… | impeachment | veto ~ assent ~ amendment | Impeachment removes officials.
-Q The head of Nigeria’s judiciary is the… | Chief Justice of Nigeria | President ~ Attorney-General only ~ Speaker | The CJN heads the judiciary.
+Q The Attorney-General of the Federation is part of the… | executive | judiciary ~ legislature ~ press | The Attorney-General is a minister.
+Q The power of courts to declare laws unconstitutional is… | judicial review | veto ~ impeachment ~ assent | Courts can review laws.
 Q A proposed law before it is passed is a… | bill | act ~ decree ~ verdict | Bills become acts.
 Q Dividing power among the three arms is called… | separation of powers | concentration of power ~ military rule ~ federal character | Each arm has distinct powers.
 # levels-of-government
@@ -240,10 +240,10 @@ P Currency is on the… | exclusive list | residual list ~ concurrent list ~ loc
 Q How many tiers of government does Nigeria have? | three | two ~ four ~ five | Federal, state and local.
 Q Who heads a local government council? | the chairman | the governor ~ the president ~ the senator | Council chairmen head LGAs.
 Q The second-in-command of a state is the… | deputy governor | speaker ~ senator ~ chairman | The deputy governor assists the governor.
-Q Matters handled by both federal and state governments are on the… | concurrent list | exclusive list ~ residual list ~ final list | Shared matters are concurrent.
+Q Which item is on the exclusive legislative list? | currency | primary health care ~ markets ~ motor parks | Currency is federal only.
 Q The law-making body of a state is the… | House of Assembly | Senate ~ Supreme Court ~ Federal Executive Council | States have Houses of Assembly.
 Q Which tier of government is closest to the people? | local government | federal government ~ United Nations ~ Supreme Court | Local government is at the grassroots.
-Q Members of a local government council are… | councillors | senators ~ ministers ~ governors | Councillors make bye-laws.
+Q Which service is mainly provided by local governments? | primary health care | defence ~ currency ~ foreign affairs | Local governments run primary health care.
 Q Issuing currency is the duty of the… | federal government | local government ~ state government ~ ward council | Currency is on the exclusive list.
 # elections-and-voting
 P Voter registration allows a citizen to… | vote in elections | avoid tax ~ skip school ~ become a judge | Register. | Vote.
@@ -279,7 +279,7 @@ Q A party’s written programme of what it will do in power is its… | manifest
 Q The party that wins and forms the government is the… | ruling party | opposition ~ pressure group ~ civil service | The ruling party governs.
 Q Which group tries to influence government without seeking power? | pressure group | political party ~ judiciary ~ cabinet | Pressure groups influence policy.
 Q The NLC is a pressure group representing… | workers | doctors only ~ students only ~ traders only | NLC is the Nigeria Labour Congress.
-Q Political parties in Nigeria are registered by… | INEC | CBN ~ NDLEA ~ SON | INEC registers parties.
+Q A coalition is formed when… | parties join together | a party splits ~ an election ends ~ a court rules | Coalitions unite parties.
 Q A system with many political parties is… | multi-party | one-party ~ no-party ~ military | Many parties compete.
 Q Workers stopping work to press demands is a… | strike | campaign ~ election ~ census | Strikes are a pressure method.
 Q Parties choose their candidates through… | primaries | referendums ~ by-elections ~ court cases | Primaries pick candidates.
@@ -297,11 +297,11 @@ P Child domestic servants who are denied school suffer from… | child labour | 
 Q Trafficked people are often forced into… | forced labour | free education ~ holidays ~ scholarships | Traffickers exploit victims.
 Q NAPTIP was established in… | 2003 | 1960 ~ 1979 ~ 2019 | NAPTIP began in 2003.
 Q Which is NOT child labour? | helping wash plates after dinner | working in a quarry all day ~ hawking during school hours ~ working as a full-time house help | Light chores are not child labour.
-Q A major cause of child labour is… | poverty | wealth ~ education ~ good health | Poor families send children to work.
-Q A child hawking during school hours is a victim of… | child labour | education ~ play ~ volunteering | Children should be in school.
+Q Free and compulsory education helps to reduce… | child labour | literacy ~ school enrolment ~ development | Schooling keeps children from work.
+Q Children who work long hours often suffer… | poor health and missed schooling | better grades ~ more play ~ more rest | Child labour harms children.
 Q A promise of a well-paid job abroad with no papers may be a sign of… | trafficking | good luck ~ scholarship ~ government job | Fake offers lure victims.
 Q Poor families are at risk of trafficking because they… | may accept false offers of help | are always protected ~ have too much money ~ never travel | Poverty makes people vulnerable.
-Q A way to prevent human trafficking is… | educating people about it | ignoring it ~ keeping it secret ~ encouraging illegal travel | Awareness prevents trafficking.
+Q A girl promised a job abroad by a stranger should first… | tell her parents and check with the authorities | leave secretly ~ hand over her passport ~ pay the stranger | Checks prevent trafficking.
 # cultism-and-violence
 P Cult members often use… | secret oaths and violence | open meetings ~ peaceful debates ~ voting | Methods. | Secrecy and violence.
 P Joining a cult can lead to… | expulsion and imprisonment | scholarships ~ good grades ~ prizes | Consequences. | Expulsion and jail.
@@ -354,7 +354,7 @@ P Speed limits are set to… | reduce accidents | waste time ~ make driving fun 
 Q The FRSC was established in… | 1988 | 1960 ~ 1999 ~ 2010 | The Federal Road Safety Corps began in 1988.
 Q An amber (yellow) traffic light tells drivers to… | get ready to stop | speed up ~ reverse ~ park | Amber warns that red is coming.
 Q Drivers and front passengers should always wear… | seat belts | caps ~ headphones ~ slippers | Seat belts save lives.
-Q Pedestrians should cross busy roads at… | zebra crossings or footbridges | bends ~ anywhere ~ between parked cars | Use safe crossing points.
+Q Which helps pedestrians to be seen at night? | wearing bright or reflective clothing | wearing dark clothes ~ walking in the middle of the road ~ using a phone | Reflective clothing is visible.
 Q Why must children sit in the back seat of a car? | it is safer in a crash | it is more comfortable ~ the front is for adults’ bags ~ it is a tradition | The back seat is safer for children.
 Q Why should motorcyclists wear crash helmets? | to protect their heads in an accident | to look stylish ~ to keep warm only ~ to hide their faces | Helmets prevent head injuries.
 Q Carrying too many passengers in a vehicle is… | overloading | speeding ~ parking ~ signalling | Overloading is dangerous.
@@ -371,8 +371,8 @@ P Listening to both sides of a quarrel shows… | fairness | bias ~ hatred ~ ang
 P Sports competitions between communities can promote… | friendship | violence ~ hatred ~ division | Unity. | Friendship.
 P Apologising after hurting someone helps to… | restore relationships | start fights ~ spread hate ~ create enmity | Peace. | Restore.
 Q Settling a dispute by talking is… | dialogue | violence ~ revenge ~ cultism | Dialogue resolves conflict peacefully.
-Q Inter-tribal marriages can promote… | national unity | conflict ~ hatred ~ division | Marriages unite families across tribes.
-Q Treating people unfairly because of their ethnic group is… | discrimination | tolerance ~ cooperation ~ respect | Discrimination is unfair treatment.
+Q Which promotes unity among Nigerians of different tribes? | the NYSC scheme | hate speech ~ ethnic violence ~ discrimination | NYSC posts youths across Nigeria.
+Q Spreading false stories to make people hate a group is… | hate speech | tolerance ~ dialogue ~ mediation | Hate speech fuels conflict.
 Q Which can cause conflict between neighbours? | spreading rumours | greeting each other ~ sharing ~ helping | Rumours breed conflict.
 Q Land disputes between communities can lead to… | communal conflict | peace ~ friendship ~ cooperation | Land is a common cause.
 Q Living together peacefully with others is… | peaceful coexistence | conflict ~ isolation ~ revenge | Peaceful coexistence promotes unity.
@@ -392,7 +392,7 @@ P Accepting praise and criticism calmly shows… | emotional maturity | weakness
 Q Pausing before reacting when angry is an example of… | self-regulation | revenge ~ bullying ~ denial | Self-regulation manages emotions.
 Q Comforting a friend whose pet died shows… | empathy | jealousy ~ revenge ~ pride | Empathy responds to others’ feelings.
 Q Talking to a school counsellor is a sign of… | seeking healthy help | weakness ~ failure ~ wrongdoing | Seeking help is healthy.
-Q Setting small goals and reaching them helps to… | build confidence | lower self-esteem ~ cause fear ~ create jealousy | Achievements build confidence.
+Q Which statement shows low self-esteem? | “I am useless at everything.” | “I can learn this with practice.” ~ “I did well today.” ~ “I will try again.” | Negative self-talk shows low self-esteem.
 Q Telling yourself “I can do this” is… | positive self-talk | bullying ~ pride ~ laziness | Positive self-talk builds confidence.
 Q Which can lower self-esteem? | constant negative comparison with others | achieving goals ~ supportive friends ~ praise for effort | Comparison can hurt self-esteem.
 Q A good way to deal with stress is to… | talk to a trusted adult | bottle it up ~ take drugs ~ fight | Talking helps.
@@ -408,13 +408,13 @@ P The flower on the coat of arms is the… | Costus spectabilis | rose ~ sunflow
 P The red eagle on the coat of arms stands for… | strength | peace ~ water ~ soil | Symbol. | Strength.
 P The national flag is flown at half-mast to show… | mourning | celebration ~ independence ~ victory | Meaning. | Mourning.
 P Nigeria’s national motto is… | Unity and Faith, Peace and Progress | One Nation, One People ~ Strength and Glory ~ Freedom First | Motto. | Unity and Faith, Peace and Progress.
-Q The red eagle on Nigeria’s coat of arms stands for… | strength | peace ~ agriculture ~ water | The eagle represents strength.
-Q The white colour in Nigeria’s flag stands for… | peace and unity | agriculture ~ wealth ~ oil | White represents peace.
-Q The black shield on Nigeria’s coat of arms stands for… | fertile soil | night ~ oil ~ mourning | The black shield shows fertile soil.
+Q Nigeria’s first national anthem was… | “Nigeria, We Hail Thee” | “Arise, O Compatriots” ~ “One Nigeria” ~ “Land of Freedom” | Used from 1960 to 1978.
+Q The two horses on the coat of arms are coloured… | white | red ~ green ~ black | The supporters are white horses.
+Q The national anthem begins with the words… | “Arise, O compatriots” | “Nigeria, we hail thee” ~ “I pledge to Nigeria” ~ “God bless Nigeria” | The current anthem begins “Arise, O compatriots”.
 Q The national pledge is usually recited… | at school assemblies and national events | only at birthdays ~ never ~ only abroad | It is said at assemblies.
 Q Who wrote the Nigerian national pledge? | Felicia Adebola Adeyoyin | Taiwo Akinkunmi ~ Nnamdi Azikiwe ~ Wole Soyinka | Felicia Adeyoyin wrote the pledge.
-Q The white Y on the coat of arms represents… | the Rivers Niger and Benue | two roads ~ two mountains ~ two regions | The Y shows the two rivers.
-Q A flag flown at half-mast shows… | mourning | celebration ~ victory ~ independence | Half-mast shows respect for the dead.
+Q Burning or tearing the national flag shows… | disrespect for the nation | patriotism ~ loyalty ~ unity | Respect national symbols.
+Q Nigeria’s flag colours are green, white and… | green | red ~ blue ~ yellow | Green-white-green.
 Q How should you behave when the national anthem is played? | stand still and pay respect | keep talking ~ sit and laugh ~ walk away | Show respect.
 # rights-and-duties-of-children
 P Every child has a right to… | a name and nationality | work in mines ~ early marriage ~ be beaten without limit | Identity. | Name.
@@ -428,13 +428,13 @@ P The Child Rights Act says a child is a person under… | 18 | 12 ~ 16 ~ 21 | D
 P Children have a right to health care, which means… | medical treatment when sick | no treatment ~ only herbs ~ only prayer | Health. | Medical care.
 P Respecting elders is a… | duty of a child | right of a child ~ crime ~ privilege | Duty. | Duty.
 Q Under the Child Rights Act, a child is anyone under… | 18 years | 12 years ~ 15 years ~ 21 years | Under 18.
-Q Which is a right of every child? | education | full-time work ~ early marriage ~ punishment without limit | Children have a right to education.
-Q Which is a duty of a child? | respect parents and elders | refuse to go to school ~ steal ~ fight siblings | Children have duties too.
-Q The Child Rights Act became law in… | 2003 | 1960 ~ 1999 ~ 2015 | It was passed in 2003.
+Q Under the Child Rights Act, which is NOT allowed? | child marriage | education ~ health care ~ play | Child marriage is banned.
+Q Which is a duty of a child at school? | obeying school rules | bullying classmates ~ skipping lessons ~ damaging furniture | Children have school duties.
+Q Which body helps to protect abused children? | social welfare officers | cultists ~ traffickers ~ bullies | Social welfare protects children.
 Q Forcing a 13-year-old girl to marry violates her… | rights | duties ~ hobbies ~ chores | Child marriage is a rights abuse.
-Q If a child is being abused, they should… | tell a trusted adult | keep quiet ~ blame themselves ~ run away alone | Report abuse.
+Q Which is a duty of children to the community? | keeping the environment clean | littering ~ vandalising property ~ fighting | Children have civic duties too.
 Q Children need time for play because it… | helps their development | wastes time ~ is forbidden ~ causes failure | Play aids growth.
-Q Every child has a right to a… | name and nationality | job ~ car ~ vote | Identity is a right.
+Q Which right does a child have under the Child Rights Act? | protection from abuse | to marry at 12 ~ to work in mines ~ to drop out freely | Children must be protected.
 # environmental-responsibility
 P Burning refuse in the open causes… | air pollution | clean air ~ rain ~ more trees | Effect. | Air pollution.
 P Waste that rots naturally is… | biodegradable | non-biodegradable ~ plastic ~ metal | Waste. | Biodegradable.
@@ -449,7 +449,7 @@ P A healthy environment helps to prevent… | diseases | good health ~ clean air
 Q Who is responsible for keeping the environment clean? | every citizen | only the government ~ only street sweepers ~ nobody | Everyone shares responsibility.
 Q Which reduces soil erosion? | planting grass and trees | bush burning ~ removing all plants ~ digging sand | Roots hold soil.
 Q Planting trees in an area is… | afforestation | deforestation ~ erosion ~ pollution | Afforestation adds trees.
-Q Oil spills in the Niger Delta mainly pollute… | rivers and farmland | the Moon ~ deserts ~ the sky only | Spills damage water and land.
+Q Burning refuse in the open mainly pollutes the… | air | sea floor ~ Moon ~ underground rocks | Smoke pollutes the air.
 Q Waste that does not rot easily, such as plastic, is… | non-biodegradable | biodegradable ~ organic ~ edible | Plastics do not rot.
 Q Which is a good way to reduce waste? | reusing containers | burning plastics ~ dumping in drains ~ littering | Reuse cuts waste.
 Q Why are plastic bags harmful to the environment? | they do not rot and block drains | they rot quickly ~ they feed plants ~ they clean water | Plastics persist and cause flooding.

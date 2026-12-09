@@ -311,16 +311,16 @@
           "explain": "Greed is the opposite of contentment."
         },
         {
-          "q": "National values help reduce…",
+          "q": "Which behaviour goes against national values?",
           "options": [
-            "unity",
-            "trust",
-            "peace",
-            "corruption"
+            "helping a neighbour",
+            "obeying laws",
+            "telling the truth",
+            "cheating in exams"
           ],
           "answer": 3,
           "hint": "",
-          "explain": "Good values fight corruption."
+          "explain": "Cheating is dishonest."
         },
         {
           "q": "Doing your fair share of class work shows…",
@@ -569,16 +569,16 @@
           "explain": "Patriotism goes everywhere with a citizen."
         },
         {
-          "q": "Which is a right of a Nigerian citizen?",
+          "q": "Which right allows citizens to form or join clubs and parties?",
           "options": [
-            "the right to break laws",
-            "the right not to pay taxes",
-            "the right to destroy property",
-            "the right to vote at 18"
+            "right to life",
+            "freedom of movement",
+            "right to dignity",
+            "freedom of association"
           ],
           "answer": 3,
           "hint": "",
-          "explain": "Adults may vote at 18."
+          "explain": "Association covers joining groups."
         },
         {
           "q": "Which is NOT a way of becoming a Nigerian citizen?",
@@ -875,52 +875,52 @@
       ],
       "quiz": [
         {
-          "q": "Which arm of government interprets laws?",
+          "q": "The opposite of democracy is…",
           "options": [
-            "judiciary",
-            "legislature",
-            "executive",
-            "police"
+            "election",
+            "dictatorship",
+            "parliament",
+            "federalism"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Dictatorship concentrates power."
+        },
+        {
+          "q": "Who heads a state government?",
+          "options": [
+            "the president",
+            "the chief judge",
+            "the governor",
+            "the speaker"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Governors lead states."
+        },
+        {
+          "q": "Nigeria became a federation of 36 states in…",
+          "options": [
+            "1996",
+            "1960",
+            "1976",
+            "2003"
           ],
           "answer": 0,
           "hint": "",
-          "explain": "Courts interpret laws."
+          "explain": "The last six states were created in 1996."
         },
         {
-          "q": "Which arm of government carries out laws?",
+          "q": "In a democracy, citizens can criticise government through…",
           "options": [
-            "judiciary",
-            "legislature",
-            "executive",
-            "press"
+            "violence",
+            "the press and peaceful protest",
+            "cultism",
+            "bribery"
           ],
-          "answer": 2,
+          "answer": 1,
           "hint": "",
-          "explain": "The executive implements laws."
-        },
-        {
-          "q": "How many states does Nigeria have?",
-          "options": [
-            "19",
-            "12",
-            "36",
-            "774"
-          ],
-          "answer": 2,
-          "hint": "",
-          "explain": "Nigeria has 36 states and the FCT."
-        },
-        {
-          "q": "Nigeria’s capital city is…",
-          "options": [
-            "Lagos",
-            "Enugu",
-            "Kaduna",
-            "Abuja"
-          ],
-          "answer": 3,
-          "hint": "",
-          "explain": "Abuja became capital in 1991."
+          "explain": "Free press is a democratic feature."
         },
         {
           "q": "In a democracy, power belongs to…",
@@ -947,16 +947,16 @@
           "explain": "Elections are held regularly."
         },
         {
-          "q": "The three tiers of government in Nigeria are federal, state and…",
+          "q": "Which is NOT a feature of democracy?",
           "options": [
-            "regional",
-            "ward",
-            "family",
-            "local"
+            "elections",
+            "rule of law",
+            "free press",
+            "one-man rule"
           ],
           "answer": 3,
           "hint": "",
-          "explain": "Federal, state and local."
+          "explain": "Democracy rejects one-man rule."
         },
         {
           "q": "Who heads the federal government of Nigeria?",
@@ -1229,16 +1229,16 @@
           "explain": "Freedom of movement."
         },
         {
-          "q": "An accused person is presumed…",
+          "q": "Which court is the highest in a state?",
           "options": [
-            "guilty until proven innocent",
-            "always guilty",
-            "never tried",
-            "innocent until proven guilty"
+            "the Supreme Court",
+            "the State High Court",
+            "a customary court",
+            "a magistrate court"
           ],
-          "answer": 3,
+          "answer": 1,
           "hint": "",
-          "explain": "Presumption of innocence."
+          "explain": "The State High Court leads state courts."
         },
         {
           "q": "The right to practise any religion is freedom of…",
@@ -1253,28 +1253,28 @@
           "explain": "Freedom of religion."
         },
         {
-          "q": "Torturing a suspect violates the right to…",
+          "q": "Which shows the rule of law in action?",
           "options": [
-            "dignity of the human person",
-            "vote",
-            "own property",
-            "movement"
+            "a governor ignoring a court order",
+            "police beating suspects",
+            "a senator tried and punished for a crime",
+            "secret trials"
           ],
-          "answer": 0,
+          "answer": 2,
           "hint": "",
-          "explain": "Torture breaks human dignity."
+          "explain": "No one is above the law."
         },
         {
-          "q": "The body that gives free legal help to poor people in Nigeria is the…",
+          "q": "Being detained without trial for a long time violates…",
           "options": [
-            "INEC",
-            "Legal Aid Council",
-            "NDLEA",
-            "CBN"
+            "freedom of religion",
+            "the right to personal liberty",
+            "the right to vote",
+            "freedom of movement only"
           ],
           "answer": 1,
           "hint": "",
-          "explain": "Legal Aid helps poor people."
+          "explain": "Liberty requires fair process."
         },
         {
           "q": "Under the rule of law, a governor who breaks the law…",
@@ -1523,16 +1523,16 @@
           "explain": "The NDLEA began in 1989."
         },
         {
-          "q": "Taking drugs without a doctor’s prescription to get high is…",
+          "q": "Which place helps people recover from addiction?",
           "options": [
-            "medicine",
-            "exercise",
-            "drug abuse",
-            "good health"
+            "a nightclub",
+            "a beer parlour",
+            "a rehabilitation centre",
+            "a motor park"
           ],
           "answer": 2,
           "hint": "",
-          "explain": "That is drug abuse."
+          "explain": "Rehab supports recovery."
         },
         {
           "q": "Which is an effect of drug abuse?",
@@ -1583,16 +1583,16 @@
           "explain": "Rehab helps recovery."
         },
         {
-          "q": "Sniffing glue to feel high is…",
+          "q": "Which is a healthy alternative to drug use when stressed?",
           "options": [
-            "substance abuse",
-            "a hobby",
-            "a sport",
-            "healthy"
+            "taking codeine",
+            "exercise and talking to someone",
+            "smoking",
+            "drinking alcohol"
           ],
-          "answer": 0,
+          "answer": 1,
           "hint": "",
-          "explain": "Inhalant use is abuse."
+          "explain": "Healthy coping avoids drugs."
         },
         {
           "q": "Which drug is illegal in Nigeria?",
@@ -2203,16 +2203,16 @@
           "explain": "Laziness keeps people dependent."
         },
         {
-          "q": "A benefit of cooperation is that…",
+          "q": "A community that builds a bridge with its own efforts is practising…",
           "options": [
-            "tasks are done faster",
-            "people fight more",
-            "work is wasted",
-            "nothing gets done"
+            "dependence",
+            "corruption",
+            "self-help",
+            "indiscipline"
           ],
-          "answer": 0,
+          "answer": 2,
           "hint": "",
-          "explain": "Cooperation saves time."
+          "explain": "Communal self-help."
         },
         {
           "q": "A country that produces most of its own food is…",
@@ -2483,28 +2483,28 @@
           "explain": "Vandalism is indiscipline."
         },
         {
-          "q": "Doing the right thing without being forced shows…",
+          "q": "Respecting the views of elders even when you disagree shows…",
           "options": [
-            "laziness",
-            "fear",
-            "self-discipline",
-            "indiscipline"
+            "good manners",
+            "rudeness",
+            "rebellion",
+            "pride"
           ],
-          "answer": 2,
+          "answer": 0,
           "hint": "",
-          "explain": "Self-discipline comes from within."
+          "explain": "Politeness with disagreement."
         },
         {
-          "q": "A result of indiscipline in school is…",
+          "q": "Which body helps maintain discipline in schools?",
           "options": [
-            "good grades",
-            "peace",
-            "poor results",
-            "order"
+            "cultists",
+            "prefects and teachers",
+            "hawkers",
+            "strangers"
           ],
-          "answer": 2,
+          "answer": 1,
           "hint": "",
-          "explain": "Indiscipline harms learning."
+          "explain": "Prefects support school order."
         },
         {
           "q": "Who should set a good example of discipline for students?",
@@ -2823,40 +2823,40 @@
           "explain": "Parents provide for children."
         },
         {
-          "q": "The family is the…",
+          "q": "Which type of family has one parent raising the children?",
           "options": [
-            "largest arm of government",
-            "only school",
-            "basic unit of society",
-            "market"
+            "nuclear family",
+            "extended family",
+            "single-parent family",
+            "polygamous family"
           ],
           "answer": 2,
           "hint": "",
-          "explain": "Society is built on families."
+          "explain": "One parent heads it."
         },
         {
-          "q": "Which is a duty of a child?",
+          "q": "Grandparents in a family often pass on…",
           "options": [
-            "respecting parents and elders",
-            "disobeying parents",
-            "fighting siblings",
-            "wasting food"
+            "exam answers",
+            "bad habits",
+            "debts only",
+            "culture and family history"
           ],
-          "answer": 0,
+          "answer": 3,
           "hint": "",
-          "explain": "Children should show respect."
+          "explain": "Elders share culture."
         },
         {
-          "q": "A child without parents is an…",
+          "q": "In an extended family, who might help raise a child?",
           "options": [
-            "elder",
-            "in-law",
-            "orphan",
-            "ward chief"
+            "strangers",
+            "the police only",
+            "grandparents",
+            "nobody"
           ],
           "answer": 2,
           "hint": "",
-          "explain": "An orphan has lost both parents."
+          "explain": "Extended families share care."
         },
         {
           "q": "Violence between family members should be…",
@@ -3103,16 +3103,16 @@
           "explain": "Volunteers serve others."
         },
         {
-          "q": "Which is an example of community service?",
+          "q": "Which skill can volunteering help you develop?",
           "options": [
-            "clearing a blocked drain in your street",
-            "stealing from a market",
-            "fighting neighbours",
-            "dumping refuse"
+            "cheating",
+            "laziness",
+            "teamwork and leadership",
+            "selfishness"
           ],
-          "answer": 0,
+          "answer": 2,
           "hint": "",
-          "explain": "Cleaning helps the community."
+          "explain": "Volunteers build skills."
         },
         {
           "q": "The NYSC scheme lasts for…",
@@ -3139,16 +3139,16 @@
           "explain": "Blood saves lives."
         },
         {
-          "q": "A humanitarian organisation that helps in disasters is the…",
+          "q": "Which agency coordinates disaster relief in Nigeria?",
           "options": [
-            "EFCC",
+            "NDLEA",
+            "NEMA",
             "INEC",
-            "Red Cross",
-            "NDLEA"
+            "CBN"
           ],
-          "answer": 2,
+          "answer": 1,
           "hint": "",
-          "explain": "The Red Cross gives aid."
+          "explain": "NEMA manages emergencies."
         },
         {
           "q": "Community service helps young people to…",
@@ -3419,16 +3419,16 @@
           "explain": "It sets out basic laws."
         },
         {
-          "q": "Changing the constitution is called…",
+          "q": "A rigid constitution is…",
           "options": [
-            "veto",
-            "amendment",
-            "impeachment",
-            "election"
+            "difficult to amend",
+            "easy to amend",
+            "unwritten",
+            "temporary"
           ],
-          "answer": 1,
+          "answer": 0,
           "hint": "",
-          "explain": "Amendments change it."
+          "explain": "Rigid constitutions need special procedures."
         },
         {
           "q": "A constitution that is easy to change is…",
@@ -3455,28 +3455,28 @@
           "explain": "The 1979 Constitution was presidential."
         },
         {
-          "q": "Nigeria’s first constitution after independence was the…",
+          "q": "Who signs a constitutional amendment into law?",
           "options": [
-            "1999 Constitution",
-            "1979 Constitution",
-            "1960 Independence Constitution",
-            "1914 Constitution"
+            "the Chief Justice",
+            "the President",
+            "INEC",
+            "the Inspector-General of Police"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Amendments need presidential assent."
+        },
+        {
+          "q": "How many chapters does the 1999 Constitution have?",
+          "options": [
+            "4",
+            "12",
+            "8",
+            "20"
           ],
           "answer": 2,
           "hint": "",
-          "explain": "1960 at independence."
-        },
-        {
-          "q": "A law that conflicts with the constitution is…",
-          "options": [
-            "void",
-            "superior",
-            "automatic",
-            "permanent"
-          ],
-          "answer": 0,
-          "hint": "",
-          "explain": "The constitution is supreme."
+          "explain": "It has eight chapters."
         },
         {
           "q": "Nigeria became a republic in…",
@@ -3771,28 +3771,28 @@
           "explain": "The Senate President leads the Senate."
         },
         {
-          "q": "Removing a president by the legislature is called…",
+          "q": "The Attorney-General of the Federation is part of the…",
+          "options": [
+            "judiciary",
+            "executive",
+            "legislature",
+            "press"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The Attorney-General is a minister."
+        },
+        {
+          "q": "The power of courts to declare laws unconstitutional is…",
           "options": [
             "veto",
+            "impeachment",
             "assent",
-            "amendment",
-            "impeachment"
+            "judicial review"
           ],
           "answer": 3,
           "hint": "",
-          "explain": "Impeachment removes officials."
-        },
-        {
-          "q": "The head of Nigeria’s judiciary is the…",
-          "options": [
-            "Chief Justice of Nigeria",
-            "President",
-            "Attorney-General only",
-            "Speaker"
-          ],
-          "answer": 0,
-          "hint": "",
-          "explain": "The CJN heads the judiciary."
+          "explain": "Courts can review laws."
         },
         {
           "q": "A proposed law before it is passed is a…",
@@ -4075,16 +4075,16 @@
           "explain": "The deputy governor assists the governor."
         },
         {
-          "q": "Matters handled by both federal and state governments are on the…",
+          "q": "Which item is on the exclusive legislative list?",
           "options": [
-            "exclusive list",
-            "residual list",
-            "concurrent list",
-            "final list"
+            "primary health care",
+            "markets",
+            "motor parks",
+            "currency"
           ],
-          "answer": 2,
+          "answer": 3,
           "hint": "",
-          "explain": "Shared matters are concurrent."
+          "explain": "Currency is federal only."
         },
         {
           "q": "The law-making body of a state is the…",
@@ -4111,16 +4111,16 @@
           "explain": "Local government is at the grassroots."
         },
         {
-          "q": "Members of a local government council are…",
+          "q": "Which service is mainly provided by local governments?",
           "options": [
-            "senators",
-            "councillors",
-            "ministers",
-            "governors"
+            "primary health care",
+            "defence",
+            "currency",
+            "foreign affairs"
           ],
-          "answer": 1,
+          "answer": 0,
           "hint": "",
-          "explain": "Councillors make bye-laws."
+          "explain": "Local governments run primary health care."
         },
         {
           "q": "Issuing currency is the duty of the…",
@@ -4719,16 +4719,16 @@
           "explain": "NLC is the Nigeria Labour Congress."
         },
         {
-          "q": "Political parties in Nigeria are registered by…",
+          "q": "A coalition is formed when…",
           "options": [
-            "CBN",
-            "NDLEA",
-            "SON",
-            "INEC"
+            "parties join together",
+            "a party splits",
+            "an election ends",
+            "a court rules"
           ],
-          "answer": 3,
+          "answer": 0,
           "hint": "",
-          "explain": "INEC registers parties."
+          "explain": "Coalitions unite parties."
         },
         {
           "q": "A system with many political parties is…",
@@ -5023,28 +5023,28 @@
           "explain": "Light chores are not child labour."
         },
         {
-          "q": "A major cause of child labour is…",
+          "q": "Free and compulsory education helps to reduce…",
           "options": [
-            "wealth",
-            "poverty",
-            "education",
-            "good health"
+            "literacy",
+            "school enrolment",
+            "development",
+            "child labour"
           ],
-          "answer": 1,
+          "answer": 3,
           "hint": "",
-          "explain": "Poor families send children to work."
+          "explain": "Schooling keeps children from work."
         },
         {
-          "q": "A child hawking during school hours is a victim of…",
+          "q": "Children who work long hours often suffer…",
           "options": [
-            "child labour",
-            "education",
-            "play",
-            "volunteering"
+            "better grades",
+            "more play",
+            "poor health and missed schooling",
+            "more rest"
           ],
-          "answer": 0,
+          "answer": 2,
           "hint": "",
-          "explain": "Children should be in school."
+          "explain": "Child labour harms children."
         },
         {
           "q": "A promise of a well-paid job abroad with no papers may be a sign of…",
@@ -5071,16 +5071,16 @@
           "explain": "Poverty makes people vulnerable."
         },
         {
-          "q": "A way to prevent human trafficking is…",
+          "q": "A girl promised a job abroad by a stranger should first…",
           "options": [
-            "ignoring it",
-            "keeping it secret",
-            "educating people about it",
-            "encouraging illegal travel"
+            "tell her parents and check with the authorities",
+            "leave secretly",
+            "hand over her passport",
+            "pay the stranger"
           ],
-          "answer": 2,
+          "answer": 0,
           "hint": "",
-          "explain": "Awareness prevents trafficking."
+          "explain": "Checks prevent trafficking."
         }
       ]
     },
@@ -5971,16 +5971,16 @@
           "explain": "Seat belts save lives."
         },
         {
-          "q": "Pedestrians should cross busy roads at…",
+          "q": "Which helps pedestrians to be seen at night?",
           "options": [
-            "bends",
-            "anywhere",
-            "zebra crossings or footbridges",
-            "between parked cars"
+            "wearing bright or reflective clothing",
+            "wearing dark clothes",
+            "walking in the middle of the road",
+            "using a phone"
           ],
-          "answer": 2,
+          "answer": 0,
           "hint": "",
-          "explain": "Use safe crossing points."
+          "explain": "Reflective clothing is visible."
         },
         {
           "q": "Why must children sit in the back seat of a car?",
@@ -6263,28 +6263,28 @@
           "explain": "Dialogue resolves conflict peacefully."
         },
         {
-          "q": "Inter-tribal marriages can promote…",
+          "q": "Which promotes unity among Nigerians of different tribes?",
           "options": [
-            "conflict",
-            "hatred",
-            "division",
-            "national unity"
+            "hate speech",
+            "the NYSC scheme",
+            "ethnic violence",
+            "discrimination"
           ],
-          "answer": 3,
+          "answer": 1,
           "hint": "",
-          "explain": "Marriages unite families across tribes."
+          "explain": "NYSC posts youths across Nigeria."
         },
         {
-          "q": "Treating people unfairly because of their ethnic group is…",
+          "q": "Spreading false stories to make people hate a group is…",
           "options": [
-            "discrimination",
+            "hate speech",
             "tolerance",
-            "cooperation",
-            "respect"
+            "dialogue",
+            "mediation"
           ],
           "answer": 0,
           "hint": "",
-          "explain": "Discrimination is unfair treatment."
+          "explain": "Hate speech fuels conflict."
         },
         {
           "q": "Which can cause conflict between neighbours?",
@@ -6603,16 +6603,16 @@
           "explain": "Seeking help is healthy."
         },
         {
-          "q": "Setting small goals and reaching them helps to…",
+          "q": "Which statement shows low self-esteem?",
           "options": [
-            "lower self-esteem",
-            "cause fear",
-            "build confidence",
-            "create jealousy"
+            "“I can learn this with practice.”",
+            "“I did well today.”",
+            "“I am useless at everything.”",
+            "“I will try again.”"
           ],
           "answer": 2,
           "hint": "",
-          "explain": "Achievements build confidence."
+          "explain": "Negative self-talk shows low self-esteem."
         },
         {
           "q": "Telling yourself “I can do this” is…",
@@ -6883,40 +6883,40 @@
       ],
       "quiz": [
         {
-          "q": "The red eagle on Nigeria’s coat of arms stands for…",
+          "q": "Nigeria’s first national anthem was…",
           "options": [
-            "strength",
-            "peace",
-            "agriculture",
-            "water"
+            "“Nigeria, We Hail Thee”",
+            "“Arise, O Compatriots”",
+            "“One Nigeria”",
+            "“Land of Freedom”"
           ],
           "answer": 0,
           "hint": "",
-          "explain": "The eagle represents strength."
+          "explain": "Used from 1960 to 1978."
         },
         {
-          "q": "The white colour in Nigeria’s flag stands for…",
+          "q": "The two horses on the coat of arms are coloured…",
           "options": [
-            "peace and unity",
-            "agriculture",
-            "wealth",
-            "oil"
+            "white",
+            "red",
+            "green",
+            "black"
           ],
           "answer": 0,
           "hint": "",
-          "explain": "White represents peace."
+          "explain": "The supporters are white horses."
         },
         {
-          "q": "The black shield on Nigeria’s coat of arms stands for…",
+          "q": "The national anthem begins with the words…",
           "options": [
-            "night",
-            "oil",
-            "mourning",
-            "fertile soil"
+            "“Nigeria, we hail thee”",
+            "“I pledge to Nigeria”",
+            "“Arise, O compatriots”",
+            "“God bless Nigeria”"
           ],
-          "answer": 3,
+          "answer": 2,
           "hint": "",
-          "explain": "The black shield shows fertile soil."
+          "explain": "The current anthem begins “Arise, O compatriots”."
         },
         {
           "q": "The national pledge is usually recited…",
@@ -6943,28 +6943,28 @@
           "explain": "Felicia Adeyoyin wrote the pledge."
         },
         {
-          "q": "The white Y on the coat of arms represents…",
+          "q": "Burning or tearing the national flag shows…",
           "options": [
-            "two roads",
-            "two mountains",
-            "two regions",
-            "the Rivers Niger and Benue"
+            "disrespect for the nation",
+            "patriotism",
+            "loyalty",
+            "unity"
           ],
-          "answer": 3,
+          "answer": 0,
           "hint": "",
-          "explain": "The Y shows the two rivers."
+          "explain": "Respect national symbols."
         },
         {
-          "q": "A flag flown at half-mast shows…",
+          "q": "Nigeria’s flag colours are green, white and…",
           "options": [
-            "celebration",
-            "victory",
-            "independence",
-            "mourning"
+            "green",
+            "red",
+            "blue",
+            "yellow"
           ],
-          "answer": 3,
+          "answer": 0,
           "hint": "",
-          "explain": "Half-mast shows respect for the dead."
+          "explain": "Green-white-green."
         },
         {
           "q": "How should you behave when the national anthem is played?",
@@ -7211,40 +7211,40 @@
           "explain": "Under 18."
         },
         {
-          "q": "Which is a right of every child?",
+          "q": "Under the Child Rights Act, which is NOT allowed?",
           "options": [
-            "full-time work",
             "education",
-            "early marriage",
-            "punishment without limit"
+            "child marriage",
+            "health care",
+            "play"
           ],
           "answer": 1,
           "hint": "",
-          "explain": "Children have a right to education."
+          "explain": "Child marriage is banned."
         },
         {
-          "q": "Which is a duty of a child?",
+          "q": "Which is a duty of a child at school?",
           "options": [
-            "respect parents and elders",
-            "refuse to go to school",
-            "steal",
-            "fight siblings"
+            "obeying school rules",
+            "bullying classmates",
+            "skipping lessons",
+            "damaging furniture"
           ],
           "answer": 0,
           "hint": "",
-          "explain": "Children have duties too."
+          "explain": "Children have school duties."
         },
         {
-          "q": "The Child Rights Act became law in…",
+          "q": "Which body helps to protect abused children?",
           "options": [
-            "1960",
-            "2003",
-            "1999",
-            "2015"
+            "cultists",
+            "traffickers",
+            "bullies",
+            "social welfare officers"
           ],
-          "answer": 1,
+          "answer": 3,
           "hint": "",
-          "explain": "It was passed in 2003."
+          "explain": "Social welfare protects children."
         },
         {
           "q": "Forcing a 13-year-old girl to marry violates her…",
@@ -7259,16 +7259,16 @@
           "explain": "Child marriage is a rights abuse."
         },
         {
-          "q": "If a child is being abused, they should…",
+          "q": "Which is a duty of children to the community?",
           "options": [
-            "keep quiet",
-            "blame themselves",
-            "tell a trusted adult",
-            "run away alone"
+            "keeping the environment clean",
+            "littering",
+            "vandalising property",
+            "fighting"
           ],
-          "answer": 2,
+          "answer": 0,
           "hint": "",
-          "explain": "Report abuse."
+          "explain": "Children have civic duties too."
         },
         {
           "q": "Children need time for play because it…",
@@ -7283,16 +7283,16 @@
           "explain": "Play aids growth."
         },
         {
-          "q": "Every child has a right to a…",
+          "q": "Which right does a child have under the Child Rights Act?",
           "options": [
-            "job",
-            "car",
-            "name and nationality",
-            "vote"
+            "to marry at 12",
+            "to work in mines",
+            "to drop out freely",
+            "protection from abuse"
           ],
-          "answer": 2,
+          "answer": 3,
           "hint": "",
-          "explain": "Identity is a right."
+          "explain": "Children must be protected."
         }
       ]
     },
@@ -7551,16 +7551,16 @@
           "explain": "Afforestation adds trees."
         },
         {
-          "q": "Oil spills in the Niger Delta mainly pollute…",
+          "q": "Burning refuse in the open mainly pollutes the…",
           "options": [
-            "the Moon",
-            "rivers and farmland",
-            "deserts",
-            "the sky only"
+            "sea floor",
+            "Moon",
+            "air",
+            "underground rocks"
           ],
-          "answer": 1,
+          "answer": 2,
           "hint": "",
-          "explain": "Spills damage water and land."
+          "explain": "Smoke pollutes the air."
         },
         {
           "q": "Waste that does not rot easily, such as plastic, is…",
