@@ -26,7 +26,7 @@
 | **MindGames** (games) | 5 | 0 | 5 | 0 | 0 | 5 of 5 playable (steps 2.2 and 3.3) | `░░░░░░░░░░` |
 | **Olympiad, resources, skill graph** | 6 | 0 | 0 | 0 | 6 | see §6 | `░░░░░░░░░░` |
 
-Practice and quiz questions written: **11320** StudyMate practice · **5392** StudyMate end-of-topic quiz · **513** TechKids quiz · **246** EdNet quiz.
+Practice and quiz questions written: **11560** StudyMate practice · **5584** StudyMate end-of-topic quiz · **513** TechKids quiz · **246** EdNet quiz.
 
 ## 2. StudyMate
 
@@ -601,7 +601,7 @@ _Coming later:_ Labs and simulations where useful · More practice items (40+ pe
 | **Geography** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
 | **Government** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
 | **Literature in English** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
-| **Mathematics** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **Mathematics** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
 
 <details><summary><b>Physics</b> (High School) — ✅ Complete · 26 topics</summary>
 
@@ -1040,32 +1040,32 @@ _Coming later:_ Labs and simulations where useful · More practice items (40+ pe
 
 | # | Topic | Time | Lesson | Practice | Quiz | Status |
 |---|---|---|---|---|---|---|
-| 1 | Number and numeration | 30 min | ✅ | 5 | — | ✅ Complete |
-| 2 | Indices and logarithms | 30 min | ✅ | 5 | — | ✅ Complete |
-| 3 | Algebra: equations, quadratics, inequalities | 30 min | ✅ | 5 | — | ✅ Complete |
-| 4 | Sequences and series | 30 min | ✅ | 5 | — | ✅ Complete |
-| 5 | Coordinate geometry | 30 min | ✅ | 5 | — | ✅ Complete |
-| 6 | Trigonometry | 30 min | ✅ | 5 | — | ✅ Complete |
-| 7 | Mensuration | 30 min | ✅ | 5 | — | ✅ Complete |
-| 8 | Statistics and probability | 30 min | ✅ | 5 | — | ✅ Complete |
-| 9 | Vectors and matrices (intro) | 30 min | ✅ | 5 | — | ✅ Complete |
-| 10 | Calculus (intro) | 30 min | ✅ | 5 | — | ✅ Complete |
-| 11 | Number bases | 20 min | ✅ | 5 | — | ✅ Complete |
-| 12 | Modular arithmetic | 20 min | ✅ | 5 | — | ✅ Complete |
-| 13 | Surds | 20 min | ✅ | 5 | — | ✅ Complete |
-| 14 | Variation | 20 min | ✅ | 5 | — | ✅ Complete |
-| 15 | Logarithms in depth | 20 min | ✅ | 5 | — | ✅ Complete |
-| 16 | Quadratic equations and graphs | 20 min | ✅ | 5 | — | ✅ Complete |
-| 17 | Linear inequalities and linear programming | 20 min | ✅ | 5 | — | ✅ Complete |
-| 18 | Circle geometry | 20 min | ✅ | 5 | — | ✅ Complete |
-| 19 | Construction and loci | 20 min | ✅ | 5 | — | ✅ Complete |
-| 20 | Bearings and distances | 20 min | ✅ | 5 | — | ✅ Complete |
-| 21 | Longitude and latitude | 20 min | ✅ | 5 | — | ✅ Complete |
-| 22 | Statistics: grouped data | 20 min | ✅ | 5 | — | ✅ Complete |
-| 23 | Probability rules | 20 min | ✅ | 5 | — | ✅ Complete |
-| 24 | Permutations and combinations | 20 min | ✅ | 5 | — | ✅ Complete |
+| 1 | Number and numeration | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 2 | Indices and logarithms | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 3 | Algebra: equations, quadratics, inequalities | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 4 | Sequences and series | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 5 | Coordinate geometry | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 6 | Trigonometry | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 7 | Mensuration | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 8 | Statistics and probability | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 9 | Vectors and matrices (intro) | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 10 | Calculus (intro) | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 11 | Number bases | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 12 | Modular arithmetic | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 13 | Surds | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 14 | Variation | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 15 | Logarithms in depth | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 16 | Quadratic equations and graphs | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 17 | Linear inequalities and linear programming | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 18 | Circle geometry | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 19 | Construction and loci | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 20 | Bearings and distances | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 21 | Longitude and latitude | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 22 | Statistics: grouped data | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 23 | Probability rules | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 24 | Permutations and combinations | 20 min | ✅ | 15 | 8 | ✅ Complete |
 
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+_Coming later:_ Labs and simulations where useful · More practice items (40+ per topic) and spaced review
 
 </details>
 

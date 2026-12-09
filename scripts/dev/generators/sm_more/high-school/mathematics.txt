@@ -1,0 +1,456 @@
+# number-and-numeration
+P Convert 34₅ to base 10. | 19 | 17 ~ 34 ~ 23 | 3 × 5 + 4. | 19.
+P Write 45,000 in standard form. | 4.5 × 10⁴ | 45 × 10³ ~ 4.5 × 10³ ~ 0.45 × 10⁵ | Standard form. | One digit before the point.
+P Round 3.14159 to 3 decimal places. | 3.142 | 3.141 ~ 3.14 ~ 3.1416 | Rounding. | 5 rounds up.
+P Round 0.06258 to 2 significant figures. | 0.063 | 0.06 ~ 0.0626 ~ 0.062 | Sig figs. | First non-zero digits.
+P Express 0.75 as a fraction in lowest terms. | 3/4 | 75/10 ~ 7/5 ~ 1/4 | Fractions. | 75/100.
+P Find 17 (mod 5). | 2 | 3 ~ 5 ~ 12 | Remainder. | 17 = 3×5 + 2.
+P Convert 6 to base 2. | 110 | 101 ~ 111 ~ 011 | Repeated division. | 4 + 2.
+P 2/3 + 1/4 = | 11/12 | 3/7 ~ 3/12 ~ 2/12 | LCM 12. | 8/12 + 3/12.
+P 3.6 × 10³ ÷ (1.2 × 10²) = | 30 | 3 ~ 300 ~ 0.3 | Standard form. | 3 × 10.
+P Find the LCM of 6 and 8. | 24 | 48 ~ 2 ~ 14 | Multiples. | 24.
+Q Convert 102₃ to base 10. | 11 | 102 ~ 9 ~ 12 | 9 + 0 + 2.
+Q Write 0.0052 in standard form. | 5.2 × 10⁻³ | 5.2 × 10³ ~ 52 × 10⁻⁴ ~ 0.52 × 10⁻² | Move the point 3 places.
+Q Round 24.649 to 1 decimal place. | 24.6 | 24.7 ~ 24.65 ~ 25 | Look at the next digit (4).
+Q Find 40 (mod 7). | 5 | 6 ~ 4 ~ 3 | 40 = 5×7 + 5.
+Q Find the HCF of 18 and 24. | 6 | 3 ~ 72 ~ 12 | Highest common factor.
+Q 5/6 − 1/3 = | 1/2 | 4/3 ~ 4/6 ~ 2/9 | 5/6 − 2/6 = 3/6.
+Q Convert 9 to base 2. | 1001 | 1010 ~ 111 ~ 1100 | 8 + 1.
+Q Express 7/20 as a percentage. | 35% | 7% ~ 20% ~ 3.5% | 7/20 × 100.
+# indices-and-logarithms
+P Simplify 3⁵ ÷ 3². | 3³ | 3⁷ ~ 3¹⁰ ~ 1³ | Subtract indices. | 5 − 2.
+P Evaluate 16^(1/2). | 4 | 8 ~ 2 ~ 32 | Square root. | √16.
+P (x³)² = | x⁶ | x⁵ ~ x⁹ ~ 2x³ | Power of a power. | Multiply.
+P Evaluate 7⁰. | 1 | 0 ~ 7 ~ 70 | Zero index. | 1.
+P Evaluate log₁₀ 1000. | 3 | 100 ~ 10 ~ 4 | Powers of 10. | 10³.
+P Evaluate 2⁻³. | 1/8 | −8 ~ −6 ~ 8 | Negative index. | 1/2³.
+P log a − log b = | log (a/b) | log (a − b) ~ log a/log b ~ log ab | Laws. | Quotient.
+P Evaluate 8^(1/3). | 2 | 4 ~ 24 ~ 1/2 | Cube root. | ∛8.
+P Simplify √12. | 2√3 | 3√2 ~ 4√3 ~ 6√2 | Surds. | √4 × √3.
+P Evaluate log₂ 8. | 3 | 4 ~ 2 ~ 16 | Powers of 2. | 2³.
+Q Simplify 5⁴ × 5³. | 5⁷ | 5¹² ~ 25⁷ ~ 5¹ | Add indices.
+Q Evaluate 32^(1/5). | 2 | 5 ~ 6.4 ~ 16 | Fifth root.
+Q Evaluate 4^(3/2). | 8 | 6 ~ 16 ~ 2 | (√4)³.
+Q Evaluate log₄ 64. | 3 | 16 ~ 4 ~ 2 | 4³ = 64.
+Q Evaluate 10⁻². | 0.01 | −100 ~ −20 ~ 0.1 | 1/100.
+Q Simplify √48. | 4√3 | 3√4 ~ 2√12 ~ 6√2 | √16 × √3.
+Q log 4 + log 25 = | 2 | log 29 ~ 100 ~ 1 | log 100.
+Q Solve 3ˣ = 1/9. | −2 | 2 ~ −3 ~ 1/2 | 3⁻².
+# algebra-equations-quadratics-inequalities
+P Solve 2x + 7 = 15. | 4 | 11 ~ 3 ~ 8 | Linear. | 2x = 8.
+P Solve x² − 16 = 0. | x = ±4 | x = 4 only ~ x = 16 ~ x = ±8 | Difference of squares. | x² = 16.
+P Factorise x² + 5x + 6. | (x + 2)(x + 3) | (x + 1)(x + 6) ~ (x − 2)(x − 3) ~ (x + 5)(x + 1) | Factorising. | 2 × 3, 2 + 3.
+P Solve x + y = 8 and x − y = 2. y = | 3 | 5 ~ 6 ~ 2 | Simultaneous. | x = 5.
+P Solve 4x − 3 > 9. | x > 3 | x < 3 ~ x > 1.5 ~ x > 12 | Inequality. | 4x > 12.
+P Expand (x + 4)(x − 2). | x² + 2x − 8 | x² − 2x − 8 ~ x² + 6x − 8 ~ x² + 2x + 8 | Expansion. | FOIL.
+P Solve (x − 3)(x + 5) = 0. | x = 3 or −5 | x = −3 or 5 ~ x = 3 only ~ x = 15 | Null factor. | Each bracket = 0.
+P Solve x/3 = 6. | 18 | 2 ~ 9 ~ 3 | Linear. | Multiply by 3.
+P Make r the subject of A = πr². | r = √(A/π) | r = A/π ~ r = πA ~ r = A²/π | Change of subject. | Square root.
+P Solve −2x < 8. | x > −4 | x < −4 ~ x > 4 ~ x < 4 | Inequality. | Reverse the sign.
+Q Solve 5x + 2 = 3x + 10. | 4 | 6 ~ 2 ~ 8 | 2x = 8.
+Q Factorise x² − x − 6. | (x − 3)(x + 2) | (x + 3)(x − 2) ~ (x − 6)(x + 1) ~ (x − 1)(x + 6) | −3 × 2, −3 + 2.
+Q Solve x² = 5x. | x = 0 or 5 | x = 5 only ~ x = 0 only ~ x = ±5 | x(x − 5) = 0.
+Q Solve 3x + 2y = 12 and x = 2. y = | 3 | 6 ~ 2 ~ 4 | 6 + 2y = 12.
+Q Solve 7 − x ≥ 3. | x ≤ 4 | x ≥ 4 ~ x ≤ 10 ~ x ≥ −4 | −x ≥ −4.
+Q Expand (2x − 1)². | 4x² − 4x + 1 | 4x² + 1 ~ 4x² − 2x + 1 ~ 2x² − 4x + 1 | Square of a binomial.
+Q If 2(x − 3) = 10, x = | 8 | 2 ~ 6.5 ~ 13 | x − 3 = 5.
+Q The roots of x² − 5x + 6 = 0 are… | 2 and 3 | −2 and −3 ~ 1 and 6 ~ −1 and 6 | Factorise.
+# sequences-and-series
+P The 10th term of 3, 7, 11, … is… | 39 | 43 ~ 40 ~ 35 | a + 9d. | 3 + 36.
+P The common difference of 20, 17, 14, … is… | −3 | 3 ~ −2 ~ 17 | Subtract. | 17 − 20.
+P The 5th term of the GP 2, 6, 18, … is… | 162 | 54 ~ 486 ~ 30 | ar⁴. | 2 × 81.
+P The sum of the first 5 terms of 2, 4, 6, … is… | 30 | 20 ~ 10 ~ 32 | n/2(2a + (n − 1)d). | 5/2 × 12.
+P Sum to infinity of 6, 3, 1.5, … | 12 | 9 ~ 6 ~ 18 | a/(1 − r). | 6/0.5.
+P The nth term of 4, 8, 12, … is… | 4n | n + 4 ~ 4n + 4 ~ 2n | Pattern. | Multiples of 4.
+P Which term of 5, 8, 11, … is 50? | 16th | 15th ~ 17th ~ 10th | 5 + 3(n − 1) = 50. | n = 16.
+P The common ratio of 81, 27, 9, … is… | 1/3 | 3 ~ −3 ~ 1/9 | Divide. | 27/81.
+P An AP has a = 2, d = 5. The 6th term is… | 27 | 32 ~ 30 ~ 22 | a + 5d. | 2 + 25.
+P The arithmetic mean of 8 and 20 is… | 14 | 12 ~ 28 ~ 160 | Average. | 28/2.
+Q The 12th term of 1, 4, 7, … is… | 34 | 37 ~ 36 ~ 31 | 1 + 11 × 3.
+Q The common ratio of 2, −4, 8, … is… | −2 | 2 ~ −4 ~ 4 | −4/2.
+Q Sum of the first 6 terms of 1, 3, 9, … | 364 | 243 ~ 729 ~ 121 | (3⁶ − 1)/2.
+Q Sum to infinity of 12, 6, 3, … | 24 | 18 ~ 21 ~ 36 | 12/(1 − ½).
+Q The 3rd term of a GP is 12 and r = 2. The first term is… | 3 | 6 ~ 24 ~ 4 | 12 = a × 4.
+Q Sum of the first 20 terms of 2, 4, 6, … | 420 | 400 ~ 210 ~ 440 | 20/2 × (4 + 38).
+Q The geometric mean of 3 and 12 is… | 6 | 7.5 ~ 36 ~ 9 | √36.
+Q The nth term of 7, 12, 17, … is… | 5n + 2 | 5n + 7 ~ 7n + 5 ~ n + 5 | 7 + 5(n − 1).
+# coordinate-geometry
+P Gradient of the line through (1, 2) and (4, 8): | 2 | 3 ~ 6 ~ ½ | Rise/run. | 6/3.
+P Distance between (1, 1) and (4, 5): | 5 | 7 ~ 25 ~ 3 | Pythagoras. | √(9 + 16).
+P Midpoint of (−2, 6) and (4, 0): | (1, 3) | (2, 6) ~ (3, 1) ~ (−1, 3) | Average. | (2/2, 6/2).
+P The gradient of y = −3x + 5 is… | −3 | 5 ~ 3 ~ −5 | y = mx + c. | m.
+P Lines with gradients 2 and 2 are… | parallel | perpendicular ~ intersecting at 90° ~ identical always | Gradients. | Same m.
+P Equation of the line with gradient 3 through (0, 2): | y = 3x + 2 | y = 2x + 3 ~ y = 3x − 2 ~ y = x + 3 | Line. | c = 2.
+P The x-intercept of y = 2x − 6 is… | 3 | −6 ~ 6 ~ −3 | Set y = 0. | 2x = 6.
+P A line perpendicular to gradient ½ has gradient… | −2 | 2 ~ −½ ~ ½ | m₁m₂ = −1. | Negative reciprocal.
+P Gradient of a horizontal line is… | 0 | 1 ~ undefined ~ −1 | Special lines. | Flat.
+P Equation of the line through (1, 3) with gradient 2: | y = 2x + 1 | y = 2x + 3 ~ y = x + 2 ~ y = 2x − 1 | Point-slope. | y − 3 = 2(x − 1).
+Q Gradient of the line through (−1, 4) and (3, −4): | −2 | 2 ~ −½ ~ 0 | −8/4.
+Q Distance between (2, −1) and (8, 7): | 10 | 14 ~ 100 ~ 8 | √(36 + 64).
+Q Midpoint of (3, −5) and (7, 1): | (5, −2) | (10, −4) ~ (4, 6) ~ (5, 2) | Average.
+Q The y-intercept of 2y = 6x + 8 is… | 4 | 8 ~ 3 ~ 6 | y = 3x + 4.
+Q A line perpendicular to y = −3x + 1 has gradient… | ⅓ | −⅓ ~ 3 ~ −3 | Negative reciprocal.
+Q The gradient of a vertical line is… | undefined | 0 ~ 1 ~ −1 | Division by zero.
+Q Does (2, 7) lie on y = 3x + 1? | Yes | No ~ Only when x = 0 ~ Cannot tell | 3(2) + 1 = 7.
+Q The line x + y = 5 meets the y-axis at… | (0, 5) | (5, 0) ~ (0, −5) ~ (1, 1) | Set x = 0.
+# trigonometry
+P cos 60° = | ½ | √3/2 ~ 1 ~ 0 | Special angles. | ½.
+P tan 45° = | 1 | 0 ~ √3 ~ ½ | Special angles. | 1.
+P In a right triangle, adjacent = 4 and hypotenuse = 5. cos θ = | 4/5 | 3/5 ~ 5/4 ~ 4/3 | CAH. | adj/hyp.
+P In a right triangle, opposite = 5 and adjacent = 12. tan θ = | 5/12 | 12/5 ~ 5/13 ~ 12/13 | TOA. | opp/adj.
+P The sine rule is… | a/sin A = b/sin B = c/sin C | a² = b² + c² − 2bc cos A ~ sin² + cos² = 1 ~ tan = sin/cos | Rules. | Ratios.
+P The cosine rule is used when you know… | two sides and the included angle | only one side ~ only angles ~ nothing | Rules. | SAS.
+P The angle of elevation is measured… | upwards from the horizontal | downwards from the horizontal ~ from the vertical ~ from north | Angles. | Up.
+P sin 90° = | 1 | 0 ~ ½ ~ undefined | Special angles. | 1.
+P Area of a triangle with sides a, b and included angle C is… | ½ab sin C | ab sin C ~ ½ab cos C ~ ab | Area. | Formula.
+P A ladder 10 m long makes 60° with the ground. Its top reaches height… | 5√3 m | 5 m ~ 10 m ~ 10√3 m | sin 60°. | 10 × √3/2.
+Q sin 45° = | 1/√2 | ½ ~ √3/2 ~ 1 | √2/2.
+Q tan 60° = | √3 | 1/√3 ~ 1 ~ ½ | Special angle.
+Q A right triangle has sides 8, 15 and hypotenuse 17. sin of the angle opposite 8 is… | 8/17 | 15/17 ~ 8/15 ~ 17/8 | opp/hyp.
+Q cos 0° = | 1 | 0 ~ ½ ~ −1 | Special angle.
+Q The angle of depression is measured… | downwards from the horizontal | upwards from the horizontal ~ from the vertical ~ from the ground up | Looking down.
+Q Area of a triangle with a = 6, b = 8, C = 30°: | 12 | 24 ~ 48 ~ 6 | ½ × 6 × 8 × ½.
+Q a = 7, b = 8, C = 60°. c² = | 57 | 113 ~ 15 ~ 64 | 49 + 64 − 56.
+Q sin θ = 0.5 and θ is acute. θ = | 30° | 60° ~ 45° ~ 90° | Special angle.
+# mensuration
+P Area of a rectangle 8 cm by 5 cm: | 40 cm² | 26 cm² ~ 13 cm² ~ 80 cm² | l × b. | 40.
+P Circumference of a circle of radius 7 cm (π = 22/7): | 44 cm | 22 cm ~ 154 cm ~ 88 cm | 2πr. | 2 × 22/7 × 7.
+P Volume of a cuboid 3 × 4 × 5 cm: | 60 cm³ | 12 cm³ ~ 47 cm³ ~ 94 cm³ | l × b × h. | 60.
+P Volume of a cylinder with r = 7 and h = 10 (π = 22/7): | 1540 | 440 ~ 154 ~ 3080 | πr²h. | 154 × 10.
+P Area of a triangle with base 10 and height 6: | 30 | 60 ~ 16 ~ 15 | ½bh. | 30.
+P Area of a sector with θ = 60° and r = 6 (in terms of π): | 6π | 12π ~ 36π ~ 3π | θ/360 × πr². | 1/6 × 36π.
+P Volume of a sphere of radius r is… | (4/3)πr³ | 4πr² ~ πr²h ~ (1/3)πr²h | Formulae. | 4/3.
+P Total surface area of a cube of side 3 cm: | 54 cm² | 27 cm² ~ 9 cm² ~ 36 cm² | 6s². | 6 × 9.
+P Curved surface area of a cylinder is… | 2πrh | πr²h ~ 2πr² ~ πrl | Formulae. | Wrap.
+P Area of a parallelogram with base 9 and height 4: | 36 | 18 ~ 13 ~ 26 | b × h. | 36.
+Q Area of a circle of radius 14 cm (π = 22/7): | 616 cm² | 88 cm² ~ 308 cm² ~ 154 cm² | 22/7 × 196.
+Q Perimeter of a square of side 9 cm: | 36 cm | 81 cm ~ 18 cm ~ 27 cm | 4 × 9.
+Q Volume of a cone with r = 6, h = 7 (π = 22/7): | 264 | 792 ~ 132 ~ 88 | ⅓ × 22/7 × 36 × 7.
+Q Arc length for θ = 60°, r = 21 cm (π = 22/7): | 22 cm | 44 cm ~ 11 cm ~ 66 cm | 1/6 × 2 × 22/7 × 21.
+Q Volume of a cube of side 4 cm: | 64 cm³ | 16 cm³ ~ 48 cm³ ~ 96 cm³ | 4³.
+Q Area of a trapezium with parallel sides 5 and 9, height 6: | 42 | 84 ~ 70 ~ 21 | ½ × 14 × 6.
+Q Curved surface area of a cone is… | πrl | πr²h ~ 2πrh ~ 4πr² | l is the slant height.
+Q Volume of a hemisphere of radius 3 (in terms of π): | 18π | 36π ~ 9π ~ 27π | ⅔ × π × 27.
+# statistics-and-probability
+P Mean of 2, 5, 8, 9: | 6 | 5 ~ 8 ~ 24 | Sum/n. | 24/4.
+P Median of 2, 7, 3, 9, 4, 8: | 5.5 | 4 ~ 7 ~ 5 | Order then middle. | (4 + 7)/2.
+P Mode of 3, 4, 4, 5, 6, 4: | 4 | 3 ~ 5 ~ 6 | Most frequent. | 4.
+P Range of 12, 7, 20, 3: | 17 | 20 ~ 13 ~ 3 | Max − min. | 20 − 3.
+P A die is thrown. P(number > 4) = | 1/3 | 1/2 ~ 1/6 ~ 2/3 | Count outcomes. | 5 or 6.
+P A bag has 3 red and 5 green balls. P(green) = | 5/8 | 3/8 ~ 5/3 ~ 1/2 | Favourable/total. | 5/8.
+P A pie chart sector for 25% of data has angle… | 90° | 25° ~ 45° ~ 180° | 360 × 0.25. | 90.
+P Probability of an impossible event is… | 0 | 1 ~ ½ ~ −1 | Scale. | 0.
+P A coin and a die are thrown. P(head and 6) = | 1/12 | 1/6 ~ 1/2 ~ 1/8 | Multiply. | ½ × 1/6.
+P The mean of five numbers is 10. Their sum is… | 50 | 10 ~ 15 ~ 2 | Sum = mean × n. | 50.
+Q Mean of 3, 7, 11, 15: | 9 | 8 ~ 11 ~ 36 | 36/4.
+Q Median of 10, 2, 8, 6, 4: | 6 | 8 ~ 4 ~ 5 | Ordered: 2, 4, 6, 8, 10.
+Q Mode of 1, 2, 2, 3, 3, 3, 4: | 3 | 2 ~ 4 ~ 1 | Appears 3 times.
+Q A card is drawn from 52. P(a king) = | 1/13 | 1/52 ~ 4/13 ~ 1/4 | 4/52.
+Q P(A) = 0.45. P(not A) = | 0.55 | 0.45 ~ 1.45 ~ 0.65 | 1 − 0.45.
+Q Two dice are thrown. P(total = 7) = | 1/6 | 1/12 ~ 7/36 ~ 1/36 | 6 ways out of 36.
+Q A bag has 2 blue and 8 white. P(blue) = | 1/5 | 1/4 ~ 2/8 ~ 4/5 | 2/10.
+Q In a pie chart, 60 out of 240 people are shown by an angle of… | 90° | 60° ~ 45° ~ 120° | 60/240 × 360.
+# vectors-and-matrices-intro
+P (5, 1) − (2, 4) = | (3, −3) | (7, 5) ~ (3, 3) ~ (−3, 3) | Subtract components. | (3, −3).
+P 3 × (2, −1) = | (6, −3) | (5, 2) ~ (6, −1) ~ (2, −3) | Scalar. | Multiply each.
+P Magnitude of (5, 12): | 13 | 17 ~ 7 ~ 60 | Pythagoras. | √169.
+P Determinant of [[3, 1], [2, 4]]: | 10 | 14 ~ 12 ~ 2 | ad − bc. | 12 − 2.
+P [[1, 2], [3, 4]] + [[1, 0], [0, 1]] = | [[2, 2], [3, 5]] | [[1, 2], [3, 4]] ~ [[2, 0], [0, 5]] ~ [[1, 0], [0, 4]] | Add entries. | Element-wise.
+P The order of a matrix with 2 rows and 3 columns is… | 2 × 3 | 3 × 2 ~ 6 ~ 5 | Order. | Rows × columns.
+P A vector has… | magnitude and direction | only magnitude ~ only direction ~ neither | Definition. | Both.
+P The identity matrix of order 2 is… | [[1, 0], [0, 1]] | [[0, 1], [1, 0]] ~ [[1, 1], [1, 1]] ~ [[0, 0], [0, 0]] | Matrices. | Diagonal 1s.
+P Determinant of [[4, 6], [2, 3]]: | 0 | 24 ~ 12 ~ 6 | 12 − 12. | Singular.
+P The position vector of point (3, −2) is… | (3, −2) | (−2, 3) ~ (−3, 2) ~ (3, 2) | Vectors. | From origin.
+Q (1, 4) + (−3, 2) = | (−2, 6) | (4, 6) ~ (−2, 2) ~ (2, 6) | Add components.
+Q Magnitude of (8, 15): | 17 | 23 ~ 7 ~ 120 | √(64 + 225).
+Q Determinant of [[2, 5], [1, 3]]: | 1 | 11 ~ 6 ~ −1 | 6 − 5.
+Q 3 × [[2, 1], [0, 4]] = | [[6, 3], [0, 12]] | [[5, 4], [3, 7]] ~ [[6, 1], [0, 4]] ~ [[2, 3], [0, 12]] | Multiply each entry.
+Q [[1, 0], [0, 1]] × [[5, 2], [3, 7]] = | [[5, 2], [3, 7]] | [[1, 0], [0, 1]] ~ [[6, 2], [3, 8]] ~ [[5, 0], [0, 7]] | Identity leaves it unchanged.
+Q If AB = (4, 3), |AB| = | 5 | 7 ~ 12 ~ 1 | √(16 + 9).
+Q The transpose of [[1, 2], [3, 4]] is… | [[1, 3], [2, 4]] | [[4, 3], [2, 1]] ~ [[1, 2], [3, 4]] ~ [[2, 1], [4, 3]] | Swap rows and columns.
+Q −1 × (3, −5) = | (−3, 5) | (3, 5) ~ (−3, −5) ~ (5, −3) | Reverse direction.
+# calculus-intro
+P If y = x⁵, dy/dx = | 5x⁴ | x⁴ ~ 5x⁵ ~ 4x⁵ | Power rule. | n xⁿ⁻¹.
+P Differentiate y = 3x² + 2x. | 6x + 2 | 3x + 2 ~ 6x² + 2 ~ 6x | Term by term. | 6x + 2.
+P If y = 10, dy/dx = | 0 | 10 ~ 1 ~ 10x | Constant. | Zero.
+P Gradient of y = x³ at x = 2: | 12 | 8 ~ 6 ~ 4 | 3x². | 12.
+P y = x² + 6x has a turning point at x = | −3 | 3 ~ 6 ~ −6 | 2x + 6 = 0. | −3.
+P If d²y/dx² > 0 at a turning point, it is a… | minimum | maximum ~ point of inflexion ~ discontinuity | Second derivative. | Minimum.
+P dy/dx represents the… | gradient of the curve | area under the curve ~ y-intercept ~ mean | Meaning. | Rate.
+P Differentiate y = 7x. | 7 | 7x ~ x ~ 0 | Linear. | 7.
+P If s = 4t², velocity ds/dt at t = 3 is… | 24 | 36 ~ 12 ~ 8 | 8t. | 24.
+P The gradient of y = 5 − x² at x = 1: | −2 | 2 ~ 4 ~ −1 | −2x. | −2.
+Q If y = x⁴, dy/dx = | 4x³ | x³ ~ 4x⁴ ~ 3x⁴ | Power rule.
+Q Differentiate y = 2x³ − 5x. | 6x² − 5 | 6x² ~ 2x² − 5 ~ 6x − 5 | Term by term.
+Q Gradient of y = x² + 1 at x = 3: | 6 | 10 ~ 3 ~ 9 | 2x.
+Q y = 8x − x² has a turning point at x = | 4 | 8 ~ −4 ~ 2 | 8 − 2x = 0.
+Q y = 8x − x² has a… | maximum at x = 4 | minimum at x = 4 ~ maximum at x = 8 ~ minimum at x = 0 | d²y/dx² = −2.
+Q Differentiate y = 1/x. | −1/x² | 1/x² ~ ln x ~ −1/x | x⁻¹.
+Q If y = (x + 1)², dy/dx = | 2(x + 1) | x + 1 ~ 2x ~ (x + 1)³ | Chain rule or expand.
+Q At a turning point, dy/dx = | 0 | 1 ~ −1 ~ undefined always | Horizontal tangent.
+# number-bases
+P Convert 110₂ to base ten. | 6 | 3 ~ 110 ~ 5 | Place values 4, 2, 1. | 4 + 2.
+P Convert 25 to base 2. | 11001 | 10011 ~ 11010 ~ 10101 | Divide by 2. | 16 + 8 + 1.
+P Convert 43₈ to base ten. | 35 | 43 ~ 32 ~ 27 | 4 × 8 + 3. | 35.
+P 101₂ + 11₂ = | 1000₂ | 112₂ ~ 110₂ ~ 1001₂ | Binary addition. | 5 + 3 = 8.
+P Convert 14 to base 3. | 112₃ | 121₃ ~ 211₃ ~ 102₃ | 9 + 3 + 2. | 1, 1, 2.
+P The largest digit in base 6 is… | 5 | 6 ~ 9 ~ 4 | Digits. | Base − 1.
+P Convert 31₄ to base ten. | 13 | 31 ~ 7 ~ 12 | 3 × 4 + 1. | 13.
+P 23₅ × 2₅ = | 101₅ | 46₅ ~ 41₅ ~ 110₅ | 13 × 2 = 26. | 26 = 1×25 + 0 + 1.
+P If 13ₓ = 10, x = | 7 | 3 ~ 10 ~ 13 | x + 3 = 10. | x = 7.
+P Convert 1111₂ to base ten. | 15 | 4 ~ 16 ~ 1111 | 8 + 4 + 2 + 1. | 15.
+Q Convert 1101₂ to base ten. | 13 | 11 ~ 14 ~ 9 | 8 + 4 + 1.
+Q Convert 20 to base 2. | 10100 | 10010 ~ 11000 ~ 1010 | 16 + 4.
+Q Convert 65₇ to base ten. | 47 | 65 ~ 41 ~ 54 | 6 × 7 + 5.
+Q 43₅ − 14₅ = | 24₅ | 29₅ ~ 31₅ ~ 34₅ | 23 − 9 = 14 = 2×5 + 4.
+Q If 32ₓ = 17, x = | 5 | 4 ~ 6 ~ 7 | 3x + 2 = 17.
+Q Convert 100 to base 5. | 400₅ | 200₅ ~ 1000₅ ~ 410₅ | 4 × 25.
+Q 111₂ + 1₂ = | 1000₂ | 112₂ ~ 1110₂ ~ 1001₂ | 7 + 1 = 8.
+Q Which is not a valid base-4 number? | 214 | 123 ~ 302 ~ 1001 | Digit 4 isn't allowed.
+# modular-arithmetic
+P 23 mod 4 = | 3 | 5 ~ 2 ~ 1 | Remainder. | 23 = 5×4 + 3.
+P (5 + 9) mod 6 = | 2 | 14 ~ 3 ~ 0 | Add then reduce. | 14 mod 6.
+P (4 × 7) mod 5 = | 3 | 28 ~ 2 ~ 1 | Multiply then reduce. | 28 mod 5.
+P Solve x + 3 ≡ 2 (mod 5). | 4 | 1 ~ 5 ~ −1 | Subtract 3. | −1 ≡ 4.
+P Solve 3x ≡ 1 (mod 7). | 5 | 3 ~ 2 ~ 4 | Try values. | 15 = 2×7 + 1.
+P It is 10 a.m. now. What time will it be 15 hours later (12-hour clock)? | 1 a.m. | 1 p.m. ~ 3 a.m. ~ 5 p.m. | Clock arithmetic. | 25 mod 12 = 1, next day.
+P Today is Monday. What day is it after 10 days? | Thursday | Wednesday ~ Friday ~ Monday | Mod 7. | 10 mod 7 = 3.
+P In mod 5, the additive inverse of 2 is… | 3 | 2 ~ −2 ~ 5 | x + 2 ≡ 0. | 3.
+P 50 ≡ ? (mod 9) | 5 | 4 ~ 6 ~ 0 | Remainder. | 50 = 5×9 + 5.
+P (8 − 11) mod 5 = | 2 | −3 ~ 3 ~ 0 | Add 5. | −3 + 5.
+Q 45 mod 7 = | 3 | 6 ~ 4 ~ 2 | 45 = 6×7 + 3.
+Q (6 × 9) mod 7 = | 5 | 54 ~ 4 ~ 6 | 54 = 7×7 + 5.
+Q Solve x + 5 ≡ 3 (mod 8). | 6 | 2 ~ −2 ~ 8 | −2 ≡ 6.
+Q Solve 4x ≡ 3 (mod 5). | 2 | 3 ~ 4 ~ 1 | 8 ≡ 3.
+Q It is 8 o'clock. What time is it 30 hours later (12-hour clock)? | 2 o'clock | 6 o'clock ~ 10 o'clock ~ 8 o'clock | 38 mod 12 = 2.
+Q Today is Friday. What day is it after 16 days? | Sunday | Saturday ~ Monday ~ Friday | 16 mod 7 = 2.
+Q In mod 7, the multiplicative inverse of 3 is… | 5 | 4 ~ 3 ~ 2 | 3 × 5 = 15 ≡ 1.
+Q (3 + 4 + 5) mod 4 = | 0 | 12 ~ 1 ~ 3 | 12 is divisible by 4.
+# surds
+P Simplify √18. | 3√2 | 2√3 ~ 9√2 ~ 6√3 | Surds. | √9 × √2.
+P √2 × √8 = | 4 | 16 ~ √10 ~ 2√2 | Multiply. | √16.
+P 5√3 − 2√3 = | 3√3 | 7√3 ~ 3 ~ 10√3 | Like surds. | Subtract.
+P Rationalise 2/√3. | 2√3/3 | 3/2√3 ~ 2√3 ~ √3/2 | Multiply by √3. | 2√3/3.
+P (√5 + 2)(√5 − 2) = | 1 | 9 ~ 3 ~ −1 | Difference of squares. | 5 − 4.
+P √75 = | 5√3 | 3√5 ~ 25√3 ~ 15√5 | Surds. | √25 × √3.
+P √20 + √5 = | 3√5 | √25 ~ 5 ~ 2√5 | Simplify first. | 2√5 + √5.
+P (√3)² = | 3 | 9 ~ √9 ~ 6 | Square. | 3.
+P √6 × √3 = | 3√2 | √9 ~ 9 ~ 2√3 | Multiply then simplify. | √18.
+P Rationalise 1/(√2 + 1). | √2 − 1 | √2 + 1 ~ 1/√2 ~ √2 | Conjugate. | Denominator 1.
+Q Simplify √98. | 7√2 | 2√7 ~ 49√2 ~ 14√7 | √49 × √2.
+Q √5 × √20 = | 10 | 100 ~ √25 ~ 5√2 | √100.
+Q 4√2 + √8 = | 6√2 | 5√2 ~ √10 ~ 8√2 | 4√2 + 2√2.
+Q Rationalise 6/√2. | 3√2 | 6√2 ~ √2/6 ~ 2√3 | 6√2/2.
+Q (2 + √3)(2 − √3) = | 1 | 7 ~ 4 − √3 ~ −1 | 4 − 3.
+Q (√2 + 1)² = | 3 + 2√2 | 3 ~ 2 + √2 ~ 1 + 2√2 | 2 + 2√2 + 1.
+Q √27 − √12 = | √3 | √15 ~ 3√3 ~ 5√3 | 3√3 − 2√3.
+Q Rationalise 4/(√5 − 1). | √5 + 1 | √5 − 1 ~ 4(√5 + 1) ~ (√5 + 1)/4 | Denominator 4.
+# variation
+P y ∝ x; y = 12 when x = 3. Find y when x = 7. | 28 | 21 ~ 36 ~ 16 | Direct. | k = 4.
+P y ∝ 1/x; y = 6 when x = 2. Find y when x = 4. | 3 | 12 ~ 8 ~ 1.5 | Inverse. | k = 12.
+P y ∝ x²; y = 18 when x = 3. Find y when x = 2. | 8 | 12 ~ 6 ~ 4 | Square. | k = 2.
+P If y varies directly as x, the graph of y against x is… | a straight line through the origin | a curve ~ a horizontal line ~ a circle | Graphs. | Through O.
+P y ∝ √x; y = 10 when x = 25. Find k. | 2 | 10 ~ 5 ~ 250 | k = y/√x. | 10/5.
+P Joint variation means y varies as… | the product of two or more variables | one variable only ~ a constant ~ nothing | Types. | Product.
+P Partial variation has the form… | y = a + bx | y = kx ~ y = k/x ~ y = kx² | Types. | Constant part.
+P If y ∝ 1/x and x doubles, y… | halves | doubles ~ stays the same ~ quadruples | Inverse. | Halves.
+P If y ∝ x² and x doubles, y… | is multiplied by 4 | doubles ~ halves ~ stays the same | Square. | 2².
+P y = kxz; y = 30 when x = 2, z = 5. k = | 3 | 6 ~ 15 ~ 10 | Joint. | 30/10.
+Q y ∝ x; y = 15 when x = 5. Find y when x = 8. | 24 | 40 ~ 18 ~ 13 | k = 3.
+Q y ∝ 1/x; y = 10 when x = 3. Find y when x = 5. | 6 | 50/3 ~ 15 ~ 2 | k = 30.
+Q y ∝ x²; y = 50 when x = 5. Find y when x = 3. | 18 | 30 ~ 9 ~ 45 | k = 2.
+Q y ∝ 1/x²; y = 4 when x = 2. Find y when x = 4. | 1 | 2 ~ 8 ~ 16 | k = 16.
+Q If y ∝ x³ and x triples, y is multiplied by… | 27 | 3 ~ 9 ~ 6 | 3³.
+Q y = a + bx; y = 7 when x = 1 and y = 11 when x = 3. b = | 2 | 4 ~ 5 ~ 3 | 2b = 4.
+Q In the same partial variation, a = | 5 | 2 ~ 7 ~ 3 | 7 = a + 2.
+Q The time to do a job varies inversely as the number of workers. 4 workers take 6 days. 8 workers take… | 3 days | 12 days ~ 6 days ~ 2 days | k = 24.
+# logarithms-in-depth
+P log₃ 27 = | 3 | 9 ~ 2 ~ 81 | Powers. | 3³.
+P log 8 + log 125 = | 3 | log 133 ~ 1000 ~ 2 | Product law. | log 1000.
+P Solve log₂ x = 5. | 32 | 10 ~ 25 ~ 7 | Exponential form. | 2⁵.
+P 2 log 3 = | log 9 | log 6 ~ log 5 ~ 2 | Power law. | log 3².
+P Solve 5ˣ = 125. | 3 | 25 ~ 5 ~ 2 | Powers. | 5³.
+P log₇ 1 = | 0 | 1 ~ 7 ~ −1 | Log of 1. | 7⁰.
+P log₅ 5 = | 1 | 0 ~ 5 ~ 25 | Same base. | 1.
+P log 50 − log 5 = | 1 | log 45 ~ 10 ~ 0 | Quotient law. | log 10.
+P If log 2 = 0.3010, log 8 = | 0.9030 | 0.6020 ~ 2.408 ~ 0.3010 | 3 log 2. | 0.903.
+P Solve log x + log 4 = log 20. | 5 | 16 ~ 80 ~ 24 | Product. | 4x = 20.
+Q log₆ 36 = | 2 | 6 ~ 3 ~ 18 | 6².
+Q log 400 − log 4 = | 2 | log 396 ~ 100 ~ 1 | log 100.
+Q Solve log₃ x = 4. | 81 | 12 ~ 64 ~ 7 | 3⁴.
+Q 4 log 2 = | log 16 | log 8 ~ log 6 ~ 8 | log 2⁴.
+Q Solve 2ˣ = 32. | 5 | 16 ~ 4 ~ 6 | 2⁵.
+Q If log 3 = 0.4771, log 9 = | 0.9542 | 0.4771 ~ 1.4313 ~ 0.2385 | 2 log 3.
+Q Solve log x − log 3 = log 4. | 12 | 7 ~ 1 ~ 4/3 | x/3 = 4.
+Q log₂ (1/4) = | −2 | 2 ~ ¼ ~ −4 | 2⁻² = ¼.
+# quadratic-equations-and-graphs
+P Solve x² − 5x + 4 = 0. | 1 and 4 | −1 and −4 ~ 2 and 2 ~ 5 and 4 | Factorise. | (x − 1)(x − 4).
+P The discriminant of x² − 2x − 3 is… | 16 | 4 ~ −8 ~ 10 | b² − 4ac. | 4 + 12.
+P Line of symmetry of y = x² + 4x − 1 is… | x = −2 | x = 2 ~ x = 4 ~ x = −4 | x = −b/2a. | −4/2.
+P Sum of roots of 2x² − 6x + 1 = 0: | 3 | −3 ~ ½ ~ 6 | −b/a. | 6/2.
+P The quadratic formula is… | x = [−b ± √(b² − 4ac)]/2a | x = −b/2a ~ x = b² − 4ac ~ x = c/a | Formula. | Standard.
+P To complete the square for x² + 6x, add… | 9 | 6 ~ 3 ~ 36 | (b/2)². | 3².
+P The graph of y = x² opens… | upwards | downwards ~ sideways ~ not at all | Parabola. | a > 0.
+P The graph of y = −x² + 3 has a… | maximum point | minimum point ~ no turning point ~ vertical asymptote | Parabola. | a < 0.
+P The y-intercept of y = x² − 3x + 5 is… | 5 | −3 ~ 3 ~ 0 | x = 0. | c.
+P If b² − 4ac > 0, the graph cuts the x-axis… | twice | once ~ never ~ three times | Discriminant. | Two roots.
+Q Solve x² + 2x − 15 = 0. | 3 and −5 | −3 and 5 ~ 5 and 3 ~ −15 and 1 | (x − 3)(x + 5).
+Q The discriminant of 2x² + 3x + 5 is… | −31 | 49 ~ 31 ~ 9 | 9 − 40.
+Q Line of symmetry of y = 2x² − 8x + 3: | x = 2 | x = −2 ~ x = 4 ~ x = 8 | 8/4.
+Q The minimum value of y = (x − 3)² + 2 is… | 2 | 3 ~ −3 ~ 0 | Vertex (3, 2).
+Q Sum of roots of x² + 7x + 10 = 0: | −7 | 7 ~ 10 ~ −10 | −b/a.
+Q If b² − 4ac = 0, the graph… | touches the x-axis once | crosses twice ~ never meets it ~ is a straight line | Equal roots.
+Q Solve x² = 49. | ±7 | 7 only ~ 49 ~ ±49 | Square roots.
+Q The quadratic with roots 3 and −2 is… | x² − x − 6 = 0 | x² + x − 6 = 0 ~ x² − 5x + 6 = 0 ~ x² + 6 = 0 | Sum 1, product −6.
+# linear-inequalities-and-linear-programming
+P Solve 2x + 5 ≤ 13. | x ≤ 4 | x ≥ 4 ~ x ≤ 9 ~ x < 4 | Linear. | 2x ≤ 8.
+P Solve −4x > 8. | x < −2 | x > −2 ~ x < 2 ~ x > 2 | Negative coefficient. | Reverse the sign.
+P Solve 3 ≤ x + 1 < 7. | 2 ≤ x < 6 | 3 ≤ x < 7 ~ 2 < x ≤ 6 ~ 4 ≤ x < 8 | Double inequality. | Subtract 1.
+P On a number line, x > 2 uses… | an open circle at 2 | a closed circle at 2 ~ no circle ~ a square | Graphing. | Strict.
+P The region x ≥ 0 lies… | on and to the right of the y-axis | to the left of the y-axis ~ below the x-axis ~ above y = 0 only | Regions. | Right.
+P In linear programming, the feasible region satisfies… | all the constraints | none of the constraints ~ only one constraint ~ only the objective | Terms. | All constraints.
+P P = 3x + y at (2, 5) is… | 11 | 17 ~ 10 ~ 7 | Substitute. | 6 + 5.
+P Integer values satisfying 1 < x ≤ 4 are… | 2, 3, 4 | 1, 2, 3 ~ 1, 2, 3, 4 ~ 2, 3 | Integers. | Exclude 1.
+P The objective function is the expression to be… | maximised or minimised | graphed only ~ ignored ~ factorised | Terms. | Optimise.
+P The line y = 2 bounds the region y < 2 with a… | broken (dashed) line | solid line ~ curve ~ circle | Graphing. | Strict inequality.
+Q Solve 5x − 3 > 12. | x > 3 | x < 3 ~ x > 1.8 ~ x > 15 | 5x > 15.
+Q Solve −2x ≤ 10. | x ≥ −5 | x ≤ −5 ~ x ≥ 5 ~ x ≤ 5 | Divide by −2, reverse.
+Q Solve 1 < 3x − 2 ≤ 10. | 1 < x ≤ 4 | 3 < x ≤ 12 ~ 1 ≤ x < 4 ~ 0 < x ≤ 4 | Add 2, divide by 3.
+Q P = 4x + 2y at (3, 1) is… | 14 | 10 ~ 12 ~ 8 | 12 + 2.
+Q The corner points of the feasible region are called… | vertices | intercepts ~ gradients ~ constraints | Test them for the optimum.
+Q The largest integer satisfying 2x < 9 is… | 4 | 5 ~ 4.5 ~ 9 | x < 4.5.
+Q A solid boundary line means the inequality includes… | equality (≤ or ≥) | only < ~ only > ~ no points | Closed boundary.
+Q The region y ≥ x lies… | on and above the line y = x | below y = x ~ on the x-axis only ~ nowhere | Above the line.
+# circle-geometry
+P The angle at the centre is 120°. The angle at the circumference on the same arc is… | 60° | 120° ~ 240° ~ 30° | Theorem. | Half.
+P Angles in the same segment are… | equal | supplementary ~ complementary ~ always 90° | Theorem. | Same arc.
+P A cyclic quadrilateral has one angle of 70°. The opposite angle is… | 110° | 70° ~ 20° ~ 290° | Theorem. | 180 − 70.
+P The perpendicular from the centre to a chord… | bisects the chord | doubles it ~ is parallel to it ~ never meets it | Theorem. | Halves.
+P A tangent meets a radius at… | 90° | 45° ~ 180° ~ 60° | Theorem. | Right angle.
+P The exterior angle of a cyclic quadrilateral equals… | the interior opposite angle | 90° ~ 180° ~ the adjacent angle | Theorem. | Opposite interior.
+P The alternate segment theorem states the angle between a tangent and chord equals… | the angle in the alternate segment | 90° ~ the angle at the centre ~ 180° | Theorem. | Alternate segment.
+P A chord passing through the centre is a… | diameter | radius ~ tangent ~ secant only | Terms. | Diameter.
+P The angle subtended by a diameter at the circumference is… | 90° | 180° ~ 45° ~ 60° | Theorem. | Semicircle.
+P Two tangents from an external point make equal angles with… | the line joining the point to the centre | the diameter ~ the chord ~ the radius | Theorem. | Symmetry.
+Q The angle at the circumference is 35°. The angle at the centre on the same arc is… | 70° | 35° ~ 17.5° ~ 145° | Double.
+Q A cyclic quadrilateral has angles 85° and x opposite each other. x = | 95° | 85° ~ 105° ~ 5° | 180 − 85.
+Q A chord 8 cm long is 3 cm from the centre. The radius is… | 5 cm | 4 cm ~ 11 cm ~ 7 cm | √(4² + 3²).
+Q A tangent from a point 13 cm from the centre of a circle of radius 5 cm has length… | 12 cm | 8 cm ~ 18 cm ~ 13 cm | √(169 − 25).
+Q Angles in the same segment subtended by chord AB are 48° and y. y = | 48° | 96° ~ 132° ~ 24° | Equal angles.
+Q The line from the centre to the midpoint of a chord is… | perpendicular to the chord | parallel to it ~ a tangent ~ the diameter always | Right angle.
+Q A triangle inscribed in a semicircle has one angle 30° at the circumference besides the right angle. The third angle is… | 60° | 30° ~ 90° ~ 120° | 180 − 90 − 30.
+Q A secant is a line that… | cuts the circle at two points | touches at one point ~ passes through the centre only ~ never meets the circle | Two intersections.
+# construction-and-loci
+P To construct 60°, you draw… | an equilateral triangle arc construction | a square ~ a circle only ~ a parallel line | Construction. | Equal arcs.
+P To construct 90°, you… | construct a perpendicular | bisect 60° ~ draw an equilateral triangle ~ bisect 45° | Construction. | Perpendicular.
+P Bisecting 60° gives… | 30° | 15° ~ 45° ~ 120° | Construction. | Half.
+P The locus of a point a fixed distance from a fixed point is a… | circle | straight line ~ parabola ~ square | Loci. | Circle.
+P Constructing 120° can be done by… | two adjacent 60° angles | bisecting 90° ~ bisecting 60° ~ one 45° angle | Construction. | 60 + 60.
+P The perpendicular bisector of AB contains points… | equidistant from A and B | closest to A ~ on AB only ~ outside the plane | Loci. | Equal distance.
+P To construct 22½°, you… | bisect 45° | bisect 30° ~ bisect 60° ~ add 15° | Construction. | Half of 45.
+P Construction instruments include… | a pair of compasses and a ruler | a protractor only ~ a calculator ~ a set of scales | Tools. | Compasses.
+P The locus of the centre of a coin rolling along a straight edge is a… | line parallel to the edge | circle ~ parabola ~ zigzag | Loci. | Parallel.
+P An angle bisector divides an angle into… | two equal parts | three parts ~ a right angle ~ a straight line | Construction. | Halves.
+Q 30° is obtained by… | bisecting 60° | bisecting 90° ~ adding 15° to 15° only with a protractor ~ trisecting 180° | Half of 60.
+Q 135° can be constructed from… | 90° + 45° | 60° + 60° ~ 120° + 30° only with protractor ~ 45° + 45° | Right angle plus half.
+Q The locus of points equidistant from two parallel lines is… | a line midway between them | a circle ~ a perpendicular line ~ one of the lines | Middle line.
+Q 105° can be made from… | 90° + 15° | 60° + 30° ~ 45° + 45° ~ 120° − 30° only | 15 = half of 30.
+Q The locus of points inside a circle of radius 3 cm is… | the region within the circle | the circumference only ~ outside the circle ~ the centre only | Interior.
+Q To drop a perpendicular from a point to a line, you use… | compasses to mark equal arcs on the line | a protractor only ~ a calculator ~ a ruler only | Construction.
+Q The locus of points 4 cm from point P is… | a circle of radius 4 cm centred at P | a line 4 cm long ~ a square ~ a point | Fixed distance.
+Q Constructing a triangle given three sides uses… | arcs from each end of a base | a protractor only ~ angle bisectors only ~ parallel lines | SSS construction.
+# bearings-and-distances
+P The bearing of due south is… | 180° | 090° ~ 270° ~ 360° | Bearings. | South.
+P The bearing of north-west is… | 315° | 045° ~ 135° ~ 225° | Bearings. | NW.
+P The back bearing of 120° is… | 300° | 060° ~ 240° ~ 180° | Add 180°. | 120 + 180.
+P The back bearing of 250° is… | 070° | 430° ~ 110° ~ 160° | Subtract 180°. | 250 − 180.
+P Bearings are measured… | clockwise from north | anticlockwise from north ~ clockwise from east ~ from south | Bearings. | Clockwise.
+P A man walks 3 km north then 4 km east. His distance from the start is… | 5 km | 7 km ~ 1 km ~ 12 km | Pythagoras. | √25.
+P A tower 20 m high is seen at elevation 30° from P. The distance from P to the base is… | 20√3 m | 20 m ~ 10 m ~ 40 m | tan 30°. | 20/tan 30.
+P The bearing of A from B is 040°. The bearing of B from A is… | 220° | 040° ~ 140° ~ 320° | Back bearing. | +180.
+P From a cliff 50 m high, a boat is at depression 45°. Its distance from the cliff is… | 50 m | 25 m ~ 50√2 m ~ 100 m | tan 45° = 1. | Equal.
+P Bearings are written with… | three digits | two digits ~ one digit ~ letters only | Bearings. | e.g. 045°.
+Q The bearing of north-east is… | 045° | 135° ~ 315° ~ 225° | Halfway N–E.
+Q The back bearing of 315° is… | 135° | 045° ~ 495° ~ 225° | 315 − 180.
+Q A ship sails 6 km east then 8 km south. Its distance from the start is… | 10 km | 14 km ~ 2 km ~ 48 km | √(36 + 64).
+Q From the top of a 40 m building, a car is at depression 30°. Its distance from the base is… | 40√3 m | 40 m ~ 20 m ~ 80 m | 40/tan 30°.
+Q A kite string 60 m long makes 30° with the ground. The kite's height is… | 30 m | 60 m ~ 30√3 m ~ 20 m | 60 sin 30°.
+Q The bearing of due east is written as… | 090° | 90 ~ 009° ~ 270° | Three-figure bearing.
+Q A point is 5 km on a bearing of 090° then 5 km on 180°. Its bearing from the start is… | 135° | 045° ~ 225° ~ 180° | South-east.
+Q The angle of elevation of the top of a pole 10 m away is 45°. Its height is… | 10 m | 5 m ~ 10√2 m ~ 20 m | tan 45° = 1.
+# longitude-and-latitude
+P The equator has latitude… | 0° | 90° ~ 180° ~ 45° | Latitude. | 0.
+P Lines of latitude are also called… | parallels | meridians ~ great circles always ~ isobars | Terms. | Parallels.
+P Difference in latitude between 20°N and 50°N is… | 30° | 70° ~ 20° ~ 50° | Same hemisphere. | Subtract.
+P Difference in latitude between 15°N and 15°S is… | 30° | 0° ~ 15° ~ 45° | Opposite sides. | Add.
+P Difference in longitude between 40°E and 10°E is… | 30° | 50° ~ 40° ~ 10° | Same side. | Subtract.
+P The radius of the parallel of latitude θ is… | R cos θ | R sin θ ~ R tan θ ~ R | Formula. | Shrinks with θ.
+P Distance along a meridian for a 1° change of latitude is about… | 111 km | 60 km ~ 360 km ~ 1 km | Arc length. | 2πR/360.
+P A great circle has its centre at… | the centre of the Earth | the North Pole ~ the equator surface ~ a point on a parallel | Terms. | Earth's centre.
+P The North Pole has latitude… | 90°N | 0° ~ 180°N ~ 45°N | Latitude. | 90°N.
+P The Greenwich Meridian has longitude… | 0° | 90° ~ 180° ~ 360° | Longitude. | 0.
+Q The radius of the parallel of latitude 0° is… | R | 0 ~ R/2 ~ 2R | cos 0° = 1.
+Q Difference in longitude between 45°E and 15°W is… | 60° | 30° ~ 45° ~ 15° | Opposite sides; add.
+Q Difference in latitude between 30°S and 70°S is… | 40° | 100° ~ 30° ~ 70° | Same hemisphere.
+Q The radius of the parallel of latitude 90° is… | 0 | R ~ R/2 ~ undefined | A point at the pole.
+Q The circumference of the Earth along the equator, using R = 6400 km, is about… | 2π × 6400 km | π × 6400 km ~ 6400 km ~ 4π × 6400 km | 2πR.
+Q Meridians of longitude meet at… | the poles | the equator ~ the Tropic of Cancer ~ nowhere | Converge at the poles.
+Q The radius of the parallel of latitude 60° with R = 6400 km is… | 3200 km | 6400 km ~ 1600 km ~ 5543 km | R cos 60°.
+Q The distance between two places on the same meridian depends on… | their difference in latitude | their difference in longitude ~ time zones ~ altitude | Arc of a great circle.
+# statistics-grouped-data
+P The midpoint of the class 20–29 is… | 24.5 | 25 ~ 20 ~ 29 | Average of limits. | (20 + 29)/2.
+P The class width of 10–19 (with boundaries 9.5–19.5) is… | 10 | 9 ~ 19 ~ 20 | Boundaries. | 19.5 − 9.5.
+P The lower class boundary of 30–39 is… | 29.5 | 30 ~ 30.5 ~ 39.5 | Boundaries. | 30 − 0.5.
+P The median of grouped data is read from an ogive at… | n/2 | n/4 ~ 3n/4 ~ n | Ogive. | Halfway.
+P The lower quartile is at… | n/4 | n/2 ~ 3n/4 ~ n/10 | Quartiles. | Q1.
+P Variance is the average of… | squared deviations from the mean | deviations ~ frequencies ~ class widths | Spread. | Squared.
+P A histogram has bars whose areas represent… | frequencies | midpoints ~ class names ~ percentages only | Graphs. | Area.
+P Mean of grouped data is found using… | Σfx/Σf | Σx/n only ~ Σf/Σx ~ the mode | Formula. | Weighted.
+P The 90th percentile is the value below which… | 90% of data lie | 10% of data lie ~ all data lie ~ the median lies | Percentiles. | 90%.
+P A frequency polygon is drawn by joining… | midpoints of histogram bar tops | class boundaries ~ cumulative frequencies only ~ quartiles | Graphs. | Midpoints.
+Q The midpoint of the class 40–49 is… | 44.5 | 45 ~ 40 ~ 49 | (40 + 49)/2.
+Q The upper class boundary of 50–59 is… | 59.5 | 59 ~ 60 ~ 50.5 | Add 0.5.
+Q Q₁ = 12 and Q₃ = 30. The interquartile range is… | 18 | 42 ~ 21 ~ 9 | Q₃ − Q₁.
+Q The semi-interquartile range of Q₁ = 12, Q₃ = 30 is… | 9 | 18 ~ 21 ~ 6 | Half of IQR.
+Q Variance is 16. The standard deviation is… | 4 | 256 ~ 8 ~ 16 | √16.
+Q Σfx = 480 and Σf = 40. The mean is… | 12 | 520 ~ 440 ~ 19200 | 480/40.
+Q The upper quartile is at… | 3n/4 | n/2 ~ n/4 ~ n | Q3.
+Q An ogive is a graph of… | cumulative frequency | frequency only ~ midpoints only ~ probability | Running totals.
+# probability-rules
+P P(A or B) for mutually exclusive events is… | P(A) + P(B) | P(A) × P(B) ~ P(A) − P(B) ~ 1 | Addition rule. | Add.
+P P(A and B) for independent events is… | P(A) × P(B) | P(A) + P(B) ~ P(A) − P(B) ~ 0 | Multiplication rule. | Multiply.
+P A die is thrown. P(4 or 5) = | 1/3 | 1/6 ~ 1/36 ~ 2/3 | Add. | 2/6.
+P P(A) = 0.6, P(B) = 0.5 independent. P(A and B) = | 0.3 | 1.1 ~ 0.1 ~ 0.5 | Multiply. | 0.6 × 0.5.
+P From 3 red and 2 blue, two are drawn with replacement. P(both blue) = | 4/25 | 2/25 ~ 1/10 ~ 2/5 | With replacement. | (2/5)².
+P A tree diagram helps to… | show all outcomes of combined events | draw graphs of lines ~ find means ~ measure angles | Tools. | Branches.
+P Two events that cannot happen together are… | mutually exclusive | independent ~ certain ~ equally likely always | Terms. | Exclusive.
+P P(A) + P(not A) = | 1 | 0 ~ ½ ~ 2 | Complement. | 1.
+P Three coins are tossed. P(three heads) = | 1/8 | 1/6 ~ 3/8 ~ 1/2 | Multiply. | (½)³.
+P From 5 red and 3 white, two drawn without replacement. P(both white) = | 3/28 | 9/64 ~ 15/56 ~ 3/8 | Without replacement. | 3/8 × 2/7.
+Q A die is thrown. P(odd or 6) = | 2/3 | 1/2 ~ 1/3 ~ 1/6 | 3/6 + 1/6.
+Q P(A) = 0.7, P(B) = 0.2, independent. P(A and B) = | 0.14 | 0.9 ~ 0.5 ~ 0.72 | 0.7 × 0.2.
+Q A coin is tossed three times. P(at least one head) = | 7/8 | 1/8 ~ 1/2 ~ 3/8 | 1 − P(no heads).
+Q From 5 green and 3 yellow, two drawn without replacement. P(one of each colour) = | 15/28 | 15/64 ~ 15/56 ~ 1/2 | 2 × 5/8 × 3/7.
+Q Two dice are thrown. P(double six) = | 1/36 | 1/6 ~ 1/12 ~ 2/36 | 1/6 × 1/6.
+Q P(A) = 0.3, P(B) = 0.4, mutually exclusive. P(A or B) = | 0.7 | 0.12 ~ 0.1 ~ 0.58 | Add.
+Q Independent events are events where… | one does not affect the other | both cannot happen ~ one always follows the other ~ both are certain | Definition.
+Q A die is thrown twice. P(both even) = | 1/4 | 1/2 ~ 1/3 ~ 1/36 | ½ × ½.
+# permutations-and-combinations
+P 4! = | 24 | 16 ~ 12 ~ 10 | Factorial. | 4×3×2×1.
+P ⁶C₃ = | 20 | 120 ~ 18 ~ 36 | Combinations. | 6×5×4/6.
+P ⁵P₃ = | 60 | 10 ~ 125 ~ 20 | Permutations. | 5×4×3.
+P 0! = | 1 | 0 ~ undefined ~ infinity | Convention. | 1.
+P Arrangements of the letters of MATH: | 24 | 4 ~ 12 ~ 16 | All different. | 4!.
+P Arrangements of the letters of LEVEL: | 30 | 120 ~ 60 ~ 20 | Repeats. | 5!/(2!2!).
+P Ways to choose 3 students from 8: | 56 | 336 ~ 24 ~ 11 | ⁸C₃. | 56.
+P Ways to award gold, silver and bronze among 6 runners: | 120 | 20 ~ 216 ~ 18 | ⁶P₃. | 6×5×4.
+P ⁿC₁ = | n | 1 ~ n! ~ 0 | Choosing one. | n.
+P Order matters in… | permutations | combinations ~ neither ~ both always | Concepts. | Arrangements.
+Q 6! = | 720 | 36 ~ 120 ~ 21 | 6 × 5!.
+Q ⁷C₂ = | 21 | 42 ~ 14 ~ 49 | 7 × 6/2.
+Q ⁶P₂ = | 30 | 15 ~ 12 ~ 36 | 6 × 5.
+Q Arrangements of the letters of APPLE: | 60 | 120 ~ 24 ~ 30 | 5!/2!.
+Q A committee of 3 from 7 people can be chosen in… | 35 ways | 210 ways ~ 21 ways ~ 7 ways | ⁷C₃.
+Q 5 people sit in a row. The number of arrangements is… | 120 | 25 ~ 60 ~ 5 | 5!.
+Q ⁿCₙ = | 1 | n ~ 0 ~ n! | Choosing all.
+Q ⁸C₆ equals… | ⁸C₂ | ⁸C₃ ~ ⁶C₂ ~ ⁸P₂ | ⁿCᵣ = ⁿCₙ₋ᵣ.
