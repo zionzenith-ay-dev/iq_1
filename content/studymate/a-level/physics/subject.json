@@ -16,7 +16,6 @@
   ],
   "coming_later": [
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)",
     "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
@@ -117,6 +116,224 @@
           "answer": 1,
           "hint": "A pushes B, B pushes A.",
           "explain": "Different bodies."
+        },
+        {
+          "q": "A scalar quantity has…",
+          "options": [
+            "magnitude and direction",
+            "direction only",
+            "neither",
+            "magnitude only"
+          ],
+          "answer": 3,
+          "hint": "Quantities.",
+          "explain": "e.g. speed."
+        },
+        {
+          "q": "A vector quantity has…",
+          "options": [
+            "magnitude only",
+            "direction only",
+            "magnitude and direction",
+            "no units"
+          ],
+          "answer": 2,
+          "hint": "Quantities.",
+          "explain": "e.g. velocity."
+        },
+        {
+          "q": "The resultant of 6 N east and 8 N north has magnitude…",
+          "options": [
+            "10 N",
+            "14 N",
+            "2 N",
+            "48 N"
+          ],
+          "answer": 0,
+          "hint": "Vectors.",
+          "explain": "√(36 + 64)."
+        },
+        {
+          "q": "A 1,200 kg car accelerates at 2 m s⁻². The resultant force is…",
+          "options": [
+            "600 N",
+            "2,400 N",
+            "1,202 N",
+            "24,000 N"
+          ],
+          "answer": 1,
+          "hint": "Newton's second law.",
+          "explain": "F = ma."
+        },
+        {
+          "q": "Kinetic energy of a 4 kg mass at 5 m s⁻¹ is…",
+          "options": [
+            "20 J",
+            "100 J",
+            "10 J",
+            "50 J"
+          ],
+          "answer": 3,
+          "hint": "Energy.",
+          "explain": "½ × 4 × 25."
+        },
+        {
+          "q": "Efficiency =",
+          "options": [
+            "input ÷ output",
+            "output − input",
+            "input × output",
+            "useful output ÷ total input × 100%"
+          ],
+          "answer": 3,
+          "hint": "Energy.",
+          "explain": "Percentage."
+        },
+        {
+          "q": "The moment of a force is…",
+          "options": [
+            "force ÷ distance",
+            "mass × distance",
+            "force × perpendicular distance from the pivot",
+            "force × time"
+          ],
+          "answer": 2,
+          "hint": "Moments.",
+          "explain": "Turning effect."
+        },
+        {
+          "q": "In a closed system total momentum is…",
+          "options": [
+            "always zero",
+            "always increasing",
+            "conserved",
+            "lost as heat"
+          ],
+          "answer": 2,
+          "hint": "Momentum.",
+          "explain": "Conservation."
+        },
+        {
+          "q": "The centre of mass is the point where…",
+          "options": [
+            "the object is densest",
+            "the object is hottest",
+            "the weight appears to act",
+            "friction acts"
+          ],
+          "answer": 2,
+          "hint": "Forces.",
+          "explain": "Balance point."
+        },
+        {
+          "q": "Work done =",
+          "options": [
+            "force ÷ distance",
+            "mass × velocity",
+            "force × displacement in the direction of the force",
+            "power × force"
+          ],
+          "answer": 2,
+          "hint": "Energy.",
+          "explain": "Fd cos θ."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A 70 kg person standing on Earth (g = 9.81) has weight about…",
+          "options": [
+            "70 N",
+            "7.1 N",
+            "687 N",
+            "6,867 N"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "mg."
+        },
+        {
+          "q": "Gravitational potential energy gained lifting 3 kg by 10 m (g = 9.8) is…",
+          "options": [
+            "294 J",
+            "30 J",
+            "98 J",
+            "2,940 J"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "mgh."
+        },
+        {
+          "q": "A force of 50 N applied for 0.2 s gives an impulse of…",
+          "options": [
+            "250 N s",
+            "50.2 N s",
+            "10 N s",
+            "0.004 N s"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Ft."
+        },
+        {
+          "q": "Power =",
+          "options": [
+            "work × time",
+            "work done ÷ time",
+            "force × time",
+            "energy × distance"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Rate of energy transfer."
+        },
+        {
+          "q": "Newton's first law describes…",
+          "options": [
+            "action–reaction",
+            "F = ma",
+            "inertia",
+            "gravitation"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Constant velocity unless acted on."
+        },
+        {
+          "q": "For an object on a slope of angle θ, the normal reaction is…",
+          "options": [
+            "mg sin θ",
+            "mg",
+            "mg tan θ",
+            "mg cos θ"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Perpendicular component."
+        },
+        {
+          "q": "A couple consists of…",
+          "options": [
+            "two equal and opposite parallel forces",
+            "one large force",
+            "two forces in the same direction",
+            "a single moment arm"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Pure turning."
+        },
+        {
+          "q": "Displacement from a velocity–time graph is the…",
+          "options": [
+            "gradient",
+            "area under the graph",
+            "y-intercept",
+            "maximum value"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Area."
         }
       ]
     },
@@ -217,6 +434,224 @@
           "answer": 1,
           "hint": "m/V.",
           "explain": "3000."
+        },
+        {
+          "q": "Hooke's law states F =",
+          "options": [
+            "k/x",
+            "x/k",
+            "kx",
+            "½kx²"
+          ],
+          "answer": 2,
+          "hint": "Springs.",
+          "explain": "Proportional."
+        },
+        {
+          "q": "Stress =",
+          "options": [
+            "area ÷ force",
+            "extension ÷ length",
+            "force ÷ cross-sectional area",
+            "force × area"
+          ],
+          "answer": 2,
+          "hint": "Definitions.",
+          "explain": "Pa."
+        },
+        {
+          "q": "Strain =",
+          "options": [
+            "length ÷ extension",
+            "extension ÷ original length",
+            "force ÷ area",
+            "stress × strain"
+          ],
+          "answer": 1,
+          "hint": "Definitions.",
+          "explain": "Ratio."
+        },
+        {
+          "q": "The Young modulus =",
+          "options": [
+            "strain ÷ stress",
+            "stress ÷ strain",
+            "force × extension",
+            "stress × strain"
+          ],
+          "answer": 1,
+          "hint": "Definitions.",
+          "explain": "E."
+        },
+        {
+          "q": "The unit of stress is…",
+          "options": [
+            "N",
+            "Pa",
+            "J",
+            "m"
+          ],
+          "answer": 1,
+          "hint": "Units.",
+          "explain": "N m⁻²."
+        },
+        {
+          "q": "The elastic limit is the point beyond which…",
+          "options": [
+            "it breaks",
+            "the material will not return to its original shape",
+            "it obeys Hooke's law",
+            "it gets stiffer"
+          ],
+          "answer": 1,
+          "hint": "Behaviour.",
+          "explain": "Permanent deformation."
+        },
+        {
+          "q": "A ductile material…",
+          "options": [
+            "can be drawn into wires",
+            "shatters easily",
+            "cannot deform",
+            "is always brittle"
+          ],
+          "answer": 0,
+          "hint": "Properties.",
+          "explain": "e.g. copper."
+        },
+        {
+          "q": "Elastic strain energy =",
+          "options": [
+            "½Fx",
+            "Fx",
+            "kx",
+            "2Fx"
+          ],
+          "answer": 0,
+          "hint": "Energy.",
+          "explain": "Area under F–x graph."
+        },
+        {
+          "q": "Ultimate tensile strength is the…",
+          "options": [
+            "stress at the elastic limit",
+            "strain at breaking",
+            "Young modulus",
+            "maximum stress before breaking"
+          ],
+          "answer": 3,
+          "hint": "Properties.",
+          "explain": "UTS."
+        },
+        {
+          "q": "Two springs of stiffness k in series have combined stiffness…",
+          "options": [
+            "2k",
+            "k",
+            "k/2",
+            "k²"
+          ],
+          "answer": 2,
+          "hint": "Springs.",
+          "explain": "Softer."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Density =",
+          "options": [
+            "volume ÷ mass",
+            "mass × volume",
+            "weight ÷ area",
+            "mass ÷ volume"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "ρ."
+        },
+        {
+          "q": "A spring with k = 400 N m⁻¹ is stretched by 0.02 m. The force is…",
+          "options": [
+            "20,000 N",
+            "8 N",
+            "0.08 N",
+            "80 N"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "kx."
+        },
+        {
+          "q": "A wire under 100 N with cross-section 2 × 10⁻⁶ m² has stress…",
+          "options": [
+            "2 × 10⁻⁴ Pa",
+            "5 × 10⁵ Pa",
+            "200 Pa",
+            "5 × 10⁷ Pa"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "F ÷ A."
+        },
+        {
+          "q": "Plastic deformation is…",
+          "options": [
+            "permanent",
+            "temporary",
+            "elastic",
+            "reversible always"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Doesn't recover."
+        },
+        {
+          "q": "A stiff material has a…",
+          "options": [
+            "low Young modulus",
+            "zero strain energy",
+            "low density always",
+            "high Young modulus"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Resists stretching."
+        },
+        {
+          "q": "The gradient of a stress–strain graph in the elastic region is the…",
+          "options": [
+            "Young modulus",
+            "spring constant",
+            "strain",
+            "density"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "E."
+        },
+        {
+          "q": "Loading and unloading curves of rubber enclose an area representing…",
+          "options": [
+            "stored energy",
+            "energy dissipated as heat",
+            "work done by gravity",
+            "zero"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Hysteresis."
+        },
+        {
+          "q": "A wire 2 m long extends by 1 mm. The strain is…",
+          "options": [
+            "2 × 10⁻³",
+            "0.5",
+            "5 × 10⁻⁴",
+            "2,000"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "0.001 ÷ 2."
         }
       ]
     },
@@ -317,6 +752,224 @@
           "answer": 1,
           "hint": "w = λD/s.",
           "explain": "Smaller w."
+        },
+        {
+          "q": "Wave speed =",
+          "options": [
+            "frequency × wavelength",
+            "frequency ÷ wavelength",
+            "wavelength ÷ frequency",
+            "amplitude × frequency"
+          ],
+          "answer": 0,
+          "hint": "Equation.",
+          "explain": "v = fλ."
+        },
+        {
+          "q": "In a transverse wave, oscillations are…",
+          "options": [
+            "perpendicular to the direction of energy transfer",
+            "parallel to it",
+            "circular only",
+            "absent"
+          ],
+          "answer": 0,
+          "hint": "Types.",
+          "explain": "e.g. light."
+        },
+        {
+          "q": "In a longitudinal wave, oscillations are…",
+          "options": [
+            "perpendicular to it",
+            "random",
+            "parallel to the direction of energy transfer",
+            "absent"
+          ],
+          "answer": 2,
+          "hint": "Types.",
+          "explain": "e.g. sound."
+        },
+        {
+          "q": "Constructive interference occurs when waves meet…",
+          "options": [
+            "in antiphase",
+            "at right angles",
+            "in phase",
+            "at different frequencies always"
+          ],
+          "answer": 2,
+          "hint": "Interference.",
+          "explain": "Path difference nλ."
+        },
+        {
+          "q": "Coherent sources have…",
+          "options": [
+            "random phase",
+            "different frequencies",
+            "a constant phase difference and same frequency",
+            "no amplitude"
+          ],
+          "answer": 2,
+          "hint": "Interference.",
+          "explain": "Stable pattern."
+        },
+        {
+          "q": "Diffraction is most noticeable when the gap is…",
+          "options": [
+            "similar to the wavelength",
+            "much larger than the wavelength",
+            "zero",
+            "infinite"
+          ],
+          "answer": 0,
+          "hint": "Diffraction.",
+          "explain": "Spreading."
+        },
+        {
+          "q": "Refractive index n =",
+          "options": [
+            "v ÷ c",
+            "c × v",
+            "c ÷ v",
+            "sin r ÷ sin i always"
+          ],
+          "answer": 2,
+          "hint": "Refraction.",
+          "explain": "Speed ratio."
+        },
+        {
+          "q": "Total internal reflection requires the angle of incidence to exceed…",
+          "options": [
+            "90°",
+            "0°",
+            "the angle of refraction always",
+            "the critical angle"
+          ],
+          "answer": 3,
+          "hint": "TIR.",
+          "explain": "Denser to less dense."
+        },
+        {
+          "q": "The diffraction grating equation is…",
+          "options": [
+            "d sin θ = nλ",
+            "λ = ax/D",
+            "n = c/v",
+            "v = fλ"
+          ],
+          "answer": 0,
+          "hint": "Gratings.",
+          "explain": "Maxima."
+        },
+        {
+          "q": "Antinodes on a stationary wave are points of…",
+          "options": [
+            "maximum amplitude",
+            "zero amplitude",
+            "zero energy always",
+            "maximum wavelength"
+          ],
+          "answer": 0,
+          "hint": "Stationary waves.",
+          "explain": "Large oscillation."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Nodes on a stationary wave are points of…",
+          "options": [
+            "maximum amplitude",
+            "maximum speed",
+            "zero amplitude",
+            "highest frequency"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "No movement."
+        },
+        {
+          "q": "Young's fringe spacing is w =",
+          "options": [
+            "sD/λ",
+            "λs/D",
+            "D/(λs)",
+            "λD/s"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Double slit."
+        },
+        {
+          "q": "The period of a wave of frequency 25 Hz is…",
+          "options": [
+            "25 s",
+            "0.25 s",
+            "4 s",
+            "0.04 s"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "T = 1/f."
+        },
+        {
+          "q": "Snell's law is…",
+          "options": [
+            "n₁ sin θ₁ = n₂ sin θ₂",
+            "n₁ θ₁ = n₂ θ₂",
+            "n₁/n₂ = θ₁ θ₂",
+            "sin θ = n"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Refraction."
+        },
+        {
+          "q": "Two waves in antiphase have a phase difference of…",
+          "options": [
+            "2π radians",
+            "0",
+            "π radians",
+            "π/2 radians"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "180°."
+        },
+        {
+          "q": "The fundamental frequency of a string fixed at both ends has wavelength…",
+          "options": [
+            "2L",
+            "L",
+            "L/2",
+            "4L"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "One loop."
+        },
+        {
+          "q": "Optical fibres use…",
+          "options": [
+            "diffraction",
+            "total internal reflection",
+            "polarisation only",
+            "dispersion"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Light guiding."
+        },
+        {
+          "q": "Sound cannot travel through…",
+          "options": [
+            "water",
+            "steel",
+            "a vacuum",
+            "air"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Needs a medium."
         }
       ]
     },
@@ -417,6 +1070,224 @@
           "answer": 3,
           "hint": "R₂/(R₁ + R₂).",
           "explain": "10 × 3/5 = 6 V."
+        },
+        {
+          "q": "Current =",
+          "options": [
+            "time ÷ charge",
+            "charge × time",
+            "charge ÷ time",
+            "voltage × time"
+          ],
+          "answer": 2,
+          "hint": "Definitions.",
+          "explain": "I = Q/t."
+        },
+        {
+          "q": "Potential difference =",
+          "options": [
+            "charge ÷ energy",
+            "energy ÷ charge",
+            "current × time",
+            "power × charge"
+          ],
+          "answer": 1,
+          "hint": "Definitions.",
+          "explain": "V = W/Q."
+        },
+        {
+          "q": "Ohm's law states that, at constant temperature, V is proportional to…",
+          "options": [
+            "I",
+            "R",
+            "1/I",
+            "P"
+          ],
+          "answer": 0,
+          "hint": "Ohm's law.",
+          "explain": "Ohmic conductor."
+        },
+        {
+          "q": "Resistivity ρ =",
+          "options": [
+            "RA/L",
+            "RL/A",
+            "L/(RA)",
+            "A/(RL)"
+          ],
+          "answer": 0,
+          "hint": "Resistivity.",
+          "explain": "Material property."
+        },
+        {
+          "q": "Resistors in series combine as…",
+          "options": [
+            "1/R₁ + 1/R₂",
+            "R₁ + R₂ + …",
+            "R₁R₂",
+            "R₁ − R₂"
+          ],
+          "answer": 1,
+          "hint": "Combinations.",
+          "explain": "Add."
+        },
+        {
+          "q": "e.m.f. =",
+          "options": [
+            "IR only",
+            "I/R",
+            "I(R + r)",
+            "R + r"
+          ],
+          "answer": 2,
+          "hint": "Internal resistance.",
+          "explain": "Terminal p.d. plus lost volts."
+        },
+        {
+          "q": "Kirchhoff's first law is based on conservation of…",
+          "options": [
+            "energy",
+            "charge",
+            "momentum",
+            "mass"
+          ],
+          "answer": 1,
+          "hint": "Kirchhoff.",
+          "explain": "Junctions."
+        },
+        {
+          "q": "Kirchhoff's second law is based on conservation of…",
+          "options": [
+            "energy",
+            "charge",
+            "momentum",
+            "mass"
+          ],
+          "answer": 0,
+          "hint": "Kirchhoff.",
+          "explain": "Loops."
+        },
+        {
+          "q": "Power =",
+          "options": [
+            "V/I",
+            "VI",
+            "I/V",
+            "V + I"
+          ],
+          "answer": 1,
+          "hint": "Power.",
+          "explain": "Also I²R."
+        },
+        {
+          "q": "An LDR's resistance in bright light is…",
+          "options": [
+            "high",
+            "infinite",
+            "unchanged",
+            "low"
+          ],
+          "answer": 3,
+          "hint": "Sensors.",
+          "explain": "Light-dependent."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "4 Ω and 4 Ω in parallel give…",
+          "options": [
+            "2 Ω",
+            "8 Ω",
+            "4 Ω",
+            "16 Ω"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Equal resistors halve."
+        },
+        {
+          "q": "A 2 A current through 6 Ω has a p.d. of…",
+          "options": [
+            "3 V",
+            "8 V",
+            "0.33 V",
+            "12 V"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "V = IR."
+        },
+        {
+          "q": "A battery of e.m.f. 9 V and internal resistance 1 Ω drives 2 A. The terminal p.d. is…",
+          "options": [
+            "9 V",
+            "7 V",
+            "11 V",
+            "2 V"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "9 − 2 × 1."
+        },
+        {
+          "q": "A 60 W lamp on 240 V draws current…",
+          "options": [
+            "0.25 A",
+            "4 A",
+            "300 A",
+            "180 A"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "P ÷ V."
+        },
+        {
+          "q": "The unit of resistivity is…",
+          "options": [
+            "Ω m",
+            "Ω",
+            "Ω m⁻¹",
+            "S"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "RA/L."
+        },
+        {
+          "q": "Superconductors have resistance of…",
+          "options": [
+            "infinite",
+            "zero below the critical temperature",
+            "very high always",
+            "negative"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Critical temperature."
+        },
+        {
+          "q": "A diode allows current…",
+          "options": [
+            "in one direction only",
+            "in both directions equally",
+            "never",
+            "only in AC"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "One-way."
+        },
+        {
+          "q": "1 kWh equals…",
+          "options": [
+            "1,000 J",
+            "3,600 J",
+            "3.6 × 10⁶ J",
+            "6 × 10⁴ J"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "1,000 W × 3,600 s."
         }
       ]
     },
@@ -517,6 +1388,224 @@
           "answer": 2,
           "hint": "½CV².",
           "explain": "½ × 50 × 10⁻⁶ × 100 = 2.5 mJ."
+        },
+        {
+          "q": "Newton's law of gravitation is F =",
+          "options": [
+            "Gm₁m₂/r",
+            "Gm₁m₂r²",
+            "Gm₁m₂/r²",
+            "m₁m₂/G"
+          ],
+          "answer": 2,
+          "hint": "Gravitation.",
+          "explain": "Inverse square."
+        },
+        {
+          "q": "Gravitational field strength g =",
+          "options": [
+            "m ÷ F",
+            "F × m",
+            "Gm",
+            "F ÷ m"
+          ],
+          "answer": 3,
+          "hint": "Fields.",
+          "explain": "Force per kg."
+        },
+        {
+          "q": "Coulomb's law is F =",
+          "options": [
+            "kQ₁Q₂/r",
+            "Q₁Q₂r²",
+            "kQ₁Q₂/r²",
+            "kQ/r"
+          ],
+          "answer": 2,
+          "hint": "Electric.",
+          "explain": "Inverse square."
+        },
+        {
+          "q": "Electric field strength between parallel plates is…",
+          "options": [
+            "V/d",
+            "Vd",
+            "d/V",
+            "V²/d"
+          ],
+          "answer": 0,
+          "hint": "Uniform field.",
+          "explain": "Constant."
+        },
+        {
+          "q": "The force on a current-carrying wire is F =",
+          "options": [
+            "BI/L",
+            "B/IL",
+            "IL/B",
+            "BIL"
+          ],
+          "answer": 3,
+          "hint": "Magnetic.",
+          "explain": "Motor effect."
+        },
+        {
+          "q": "The force on a moving charge in a magnetic field is F =",
+          "options": [
+            "BQ/v",
+            "Qv/B",
+            "BQ",
+            "BQv"
+          ],
+          "answer": 3,
+          "hint": "Magnetic.",
+          "explain": "Perpendicular."
+        },
+        {
+          "q": "Faraday's law says induced e.m.f. equals…",
+          "options": [
+            "total flux",
+            "current × time",
+            "resistance × flux",
+            "rate of change of flux linkage"
+          ],
+          "answer": 3,
+          "hint": "Induction.",
+          "explain": "dΦ/dt."
+        },
+        {
+          "q": "Magnetic flux Φ =",
+          "options": [
+            "B/A",
+            "BA²",
+            "A/B",
+            "BA"
+          ],
+          "answer": 3,
+          "hint": "Flux.",
+          "explain": "Perpendicular area."
+        },
+        {
+          "q": "Field lines closer together show a…",
+          "options": [
+            "stronger field",
+            "weaker field",
+            "zero field",
+            "reversed field"
+          ],
+          "answer": 0,
+          "hint": "Diagrams.",
+          "explain": "Density."
+        },
+        {
+          "q": "Like charges…",
+          "options": [
+            "attract",
+            "repel",
+            "have no effect",
+            "cancel out"
+          ],
+          "answer": 1,
+          "hint": "Electric.",
+          "explain": "Same sign."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The transformer equation is Vₛ/Vₚ =",
+          "options": [
+            "Nₚ/Nₛ",
+            "Nₛ/Nₚ",
+            "Iₛ/Iₚ",
+            "Nₛ × Nₚ"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Turns ratio."
+        },
+        {
+          "q": "The unit of capacitance is the…",
+          "options": [
+            "farad",
+            "henry",
+            "tesla",
+            "weber"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "F."
+        },
+        {
+          "q": "Energy stored in a capacitor is…",
+          "options": [
+            "CV",
+            "C/V",
+            "½CV²",
+            "2CV²"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "½QV."
+        },
+        {
+          "q": "g at Earth's surface is about…",
+          "options": [
+            "1 N kg⁻¹",
+            "98 N kg⁻¹",
+            "0.98 N kg⁻¹",
+            "9.81 N kg⁻¹"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Standard value."
+        },
+        {
+          "q": "Fleming's right-hand rule is used for…",
+          "options": [
+            "motors",
+            "transformers",
+            "generators",
+            "capacitors"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Induced current direction."
+        },
+        {
+          "q": "Gravitational fields are always…",
+          "options": [
+            "repulsive",
+            "both",
+            "attractive",
+            "zero"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Masses attract."
+        },
+        {
+          "q": "The tesla is the unit of…",
+          "options": [
+            "flux",
+            "capacitance",
+            "inductance",
+            "magnetic flux density"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "B."
+        },
+        {
+          "q": "If two charges are doubled and their distance stays the same, the force becomes…",
+          "options": [
+            "twice as large",
+            "halved",
+            "four times larger",
+            "unchanged"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Q₁Q₂ both double."
         }
       ]
     },
@@ -617,6 +1706,224 @@
           "answer": 0,
           "hint": "Binding energy curve.",
           "explain": "Higher BE per nucleon."
+        },
+        {
+          "q": "A neutron's quark content is…",
+          "options": [
+            "uud",
+            "uuu",
+            "udd",
+            "ddd"
+          ],
+          "answer": 2,
+          "hint": "Quarks.",
+          "explain": "Charge 0."
+        },
+        {
+          "q": "Alpha particles are…",
+          "options": [
+            "helium nuclei",
+            "electrons",
+            "photons",
+            "neutrons"
+          ],
+          "answer": 0,
+          "hint": "Radiation.",
+          "explain": "⁴₂He."
+        },
+        {
+          "q": "Beta-minus particles are…",
+          "options": [
+            "helium nuclei",
+            "fast electrons",
+            "photons",
+            "protons"
+          ],
+          "answer": 1,
+          "hint": "Radiation.",
+          "explain": "e⁻."
+        },
+        {
+          "q": "Gamma rays are…",
+          "options": [
+            "particles with charge",
+            "helium nuclei",
+            "neutrons",
+            "high-energy electromagnetic waves"
+          ],
+          "answer": 3,
+          "hint": "Radiation.",
+          "explain": "Photons."
+        },
+        {
+          "q": "Half-life is the time for…",
+          "options": [
+            "all nuclei to decay",
+            "half the nuclei to decay",
+            "activity to double",
+            "one nucleus to decay"
+          ],
+          "answer": 1,
+          "hint": "Decay.",
+          "explain": "Halving."
+        },
+        {
+          "q": "Leptons include…",
+          "options": [
+            "protons and neutrons",
+            "electrons and neutrinos",
+            "pions",
+            "quarks"
+          ],
+          "answer": 1,
+          "hint": "Particles.",
+          "explain": "Fundamental."
+        },
+        {
+          "q": "Baryons are made of…",
+          "options": [
+            "two quarks",
+            "one quark",
+            "three quarks",
+            "no quarks"
+          ],
+          "answer": 2,
+          "hint": "Particles.",
+          "explain": "qqq."
+        },
+        {
+          "q": "Mesons are made of…",
+          "options": [
+            "three quarks",
+            "two antiquarks only",
+            "leptons",
+            "a quark and an antiquark"
+          ],
+          "answer": 3,
+          "hint": "Particles.",
+          "explain": "q q̄."
+        },
+        {
+          "q": "The strong nuclear force…",
+          "options": [
+            "repels protons only",
+            "holds nucleons together",
+            "acts at large distances",
+            "acts only on electrons"
+          ],
+          "answer": 1,
+          "hint": "Forces.",
+          "explain": "Short range."
+        },
+        {
+          "q": "Antiparticles have the same mass but…",
+          "options": [
+            "opposite charge",
+            "double mass",
+            "no mass",
+            "same charge"
+          ],
+          "answer": 0,
+          "hint": "Antimatter.",
+          "explain": "Opposite."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Baryon number is conserved in…",
+          "options": [
+            "all particle interactions",
+            "only strong interactions",
+            "no interactions",
+            "only decays"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Conservation."
+        },
+        {
+          "q": "The weak interaction is responsible for…",
+          "options": [
+            "holding nuclei together",
+            "gravity",
+            "beta decay",
+            "magnetism"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Weak force."
+        },
+        {
+          "q": "The exchange particle of the electromagnetic force is the…",
+          "options": [
+            "gluon",
+            "W boson",
+            "graviton",
+            "photon"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Virtual photon."
+        },
+        {
+          "q": "The W boson mediates the…",
+          "options": [
+            "strong interaction",
+            "weak interaction",
+            "electromagnetic interaction",
+            "gravity"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Weak force."
+        },
+        {
+          "q": "A positron is the antiparticle of the…",
+          "options": [
+            "proton",
+            "electron",
+            "neutron",
+            "neutrino"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "e⁺."
+        },
+        {
+          "q": "Strangeness is conserved in…",
+          "options": [
+            "weak interactions",
+            "all decays",
+            "no interactions",
+            "strong interactions"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Kaons."
+        },
+        {
+          "q": "Pair production converts…",
+          "options": [
+            "matter into nothing",
+            "a proton into a neutron",
+            "heat into mass",
+            "a photon into a particle and antiparticle"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "E = mc²."
+        },
+        {
+          "q": "The background radiation includes…",
+          "options": [
+            "only X-rays",
+            "only microwaves",
+            "nothing natural",
+            "radon gas and cosmic rays"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Natural sources."
         }
       ]
     },
@@ -717,6 +2024,224 @@
           "answer": 0,
           "hint": "Half the range.",
           "explain": "0.04/2 = 0.02 s."
+        },
+        {
+          "q": "A micrometer screw gauge measures to about…",
+          "options": [
+            "1 mm",
+            "0.01 mm",
+            "0.1 mm",
+            "1 cm"
+          ],
+          "answer": 1,
+          "hint": "Instruments.",
+          "explain": "High resolution."
+        },
+        {
+          "q": "Vernier calipers measure to about…",
+          "options": [
+            "0.001 mm",
+            "1 mm",
+            "1 cm",
+            "0.1 mm"
+          ],
+          "answer": 3,
+          "hint": "Instruments.",
+          "explain": "Resolution."
+        },
+        {
+          "q": "Random errors cause readings to…",
+          "options": [
+            "shift in one direction",
+            "be exactly right",
+            "always be zero",
+            "scatter around the true value"
+          ],
+          "answer": 3,
+          "hint": "Errors.",
+          "explain": "Spread."
+        },
+        {
+          "q": "Systematic errors cause readings to…",
+          "options": [
+            "shift consistently in one direction",
+            "scatter randomly",
+            "be precise always",
+            "disappear when repeated"
+          ],
+          "answer": 0,
+          "hint": "Errors.",
+          "explain": "Bias."
+        },
+        {
+          "q": "Percentage uncertainties are added when quantities are…",
+          "options": [
+            "added only",
+            "subtracted only",
+            "never",
+            "multiplied or divided"
+          ],
+          "answer": 3,
+          "hint": "Uncertainties.",
+          "explain": "Combine."
+        },
+        {
+          "q": "Absolute uncertainties are added when quantities are…",
+          "options": [
+            "multiplied",
+            "added or subtracted",
+            "divided",
+            "squared"
+          ],
+          "answer": 1,
+          "hint": "Uncertainties.",
+          "explain": "Combine."
+        },
+        {
+          "q": "A precise set of results…",
+          "options": [
+            "are close to the true value",
+            "have systematic error",
+            "are close to each other",
+            "are random"
+          ],
+          "answer": 2,
+          "hint": "Terms.",
+          "explain": "Low spread."
+        },
+        {
+          "q": "An accurate result is…",
+          "options": [
+            "close to other results",
+            "very precise only",
+            "repeated",
+            "close to the true value"
+          ],
+          "answer": 3,
+          "hint": "Terms.",
+          "explain": "Correct."
+        },
+        {
+          "q": "To reduce the uncertainty in a pendulum period, time…",
+          "options": [
+            "many oscillations and divide",
+            "one oscillation only",
+            "half an oscillation",
+            "with a ruler"
+          ],
+          "answer": 0,
+          "hint": "Methods.",
+          "explain": "Reduce percentage error."
+        },
+        {
+          "q": "A graph of ln y against x is straight if…",
+          "options": [
+            "y = axⁿ",
+            "y = Aeᵏˣ",
+            "y = mx + c only",
+            "y = 1/x"
+          ],
+          "answer": 1,
+          "hint": "Graphs.",
+          "explain": "Exponential."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The uncertainty in a ruler reading (±0.5 mm each end) for one length is…",
+          "options": [
+            "±0.5 mm",
+            "±0.25 mm",
+            "±1 mm",
+            "±2 mm"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Two readings."
+        },
+        {
+          "q": "The percentage uncertainty of 20.0 ± 0.5 cm is…",
+          "options": [
+            "5%",
+            "2.5%",
+            "0.5%",
+            "25%"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "0.5 ÷ 20 × 100."
+        },
+        {
+          "q": "Parallax error is avoided by…",
+          "options": [
+            "reading from above",
+            "using a longer ruler",
+            "guessing",
+            "reading scales at eye level"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Line of sight."
+        },
+        {
+          "q": "If x has 3% uncertainty, x² has…",
+          "options": [
+            "6%",
+            "3%",
+            "9%",
+            "1.5%"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Double."
+        },
+        {
+          "q": "The gradient of a straight line is found from…",
+          "options": [
+            "a large triangle on the line of best fit",
+            "two data points close together",
+            "the y-intercept",
+            "one point"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Accuracy."
+        },
+        {
+          "q": "A graph of log y against log x for y = axⁿ has gradient…",
+          "options": [
+            "a",
+            "n",
+            "log a",
+            "1/n"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Power law."
+        },
+        {
+          "q": "An anomalous result should be…",
+          "options": [
+            "always included",
+            "always deleted without thought",
+            "doubled",
+            "identified and, if justified, excluded"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Outliers."
+        },
+        {
+          "q": "A data logger is useful for…",
+          "options": [
+            "measuring mass only",
+            "taking frequent readings automatically",
+            "reducing safety",
+            "drawing graphs by hand"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Automation."
         }
       ]
     },
@@ -815,6 +2340,224 @@
           "answer": 1,
           "hint": "u sin θ.",
           "explain": "20 × 0.5 = 10 m s⁻¹."
+        },
+        {
+          "q": "The horizontal and vertical motions of a projectile are…",
+          "options": [
+            "linked by friction",
+            "independent",
+            "identical",
+            "always equal"
+          ],
+          "answer": 1,
+          "hint": "Principle.",
+          "explain": "Separate components."
+        },
+        {
+          "q": "The horizontal velocity of a projectile without air resistance is…",
+          "options": [
+            "increasing",
+            "decreasing",
+            "zero",
+            "constant"
+          ],
+          "answer": 3,
+          "hint": "Horizontal.",
+          "explain": "No horizontal force."
+        },
+        {
+          "q": "The time to reach maximum height for u_y = 19.6 m s⁻¹ (g = 9.8) is…",
+          "options": [
+            "19.6 s",
+            "1 s",
+            "4 s",
+            "2 s"
+          ],
+          "answer": 3,
+          "hint": "Vertical.",
+          "explain": "u_y ÷ g."
+        },
+        {
+          "q": "A projectile launched at u and angle θ has horizontal component…",
+          "options": [
+            "u cos θ",
+            "u sin θ",
+            "u tan θ",
+            "u"
+          ],
+          "answer": 0,
+          "hint": "Components.",
+          "explain": "Adjacent."
+        },
+        {
+          "q": "The path of a projectile without air resistance is a…",
+          "options": [
+            "parabola",
+            "circle",
+            "straight line",
+            "spiral"
+          ],
+          "answer": 0,
+          "hint": "Trajectory.",
+          "explain": "Parabolic."
+        },
+        {
+          "q": "Air resistance reduces a projectile's…",
+          "options": [
+            "mass",
+            "time of flight always to zero",
+            "initial speed",
+            "range and maximum height"
+          ],
+          "answer": 3,
+          "hint": "Real motion.",
+          "explain": "Drag."
+        },
+        {
+          "q": "The maximum height for vertical launch speed u_y is…",
+          "options": [
+            "u_y²/(2g)",
+            "u_y/g",
+            "2u_y²/g",
+            "u_y g"
+          ],
+          "answer": 0,
+          "hint": "Vertical.",
+          "explain": "v² = u² − 2gh."
+        },
+        {
+          "q": "A ball thrown horizontally at 10 m s⁻¹ from 20 m (g = 10) lands after…",
+          "options": [
+            "1 s",
+            "2 s",
+            "4 s",
+            "10 s"
+          ],
+          "answer": 1,
+          "hint": "Vertical drop.",
+          "explain": "h = ½gt²."
+        },
+        {
+          "q": "The range of a projectile on level ground is…",
+          "options": [
+            "vertical velocity × time",
+            "horizontal velocity × time of flight",
+            "height × time",
+            "speed ÷ time"
+          ],
+          "answer": 1,
+          "hint": "Range.",
+          "explain": "Horizontal distance."
+        },
+        {
+          "q": "Complementary launch angles (e.g. 30° and 60°) give…",
+          "options": [
+            "different ranges",
+            "zero range",
+            "maximum height equal",
+            "the same range"
+          ],
+          "answer": 3,
+          "hint": "Range.",
+          "explain": "Symmetric."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The vertical acceleration of a projectile is…",
+          "options": [
+            "zero",
+            "g upwards",
+            "g downwards",
+            "increasing"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Gravity only."
+        },
+        {
+          "q": "A ball thrown horizontally at 10 m s⁻¹ for 2 s travels horizontally…",
+          "options": [
+            "10 m",
+            "5 m",
+            "20 m",
+            "40 m"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "10 × 2."
+        },
+        {
+          "q": "The total time of flight on level ground is…",
+          "options": [
+            "equal to the time to maximum height",
+            "half that time",
+            "unrelated",
+            "twice the time to maximum height"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Symmetric path."
+        },
+        {
+          "q": "u = 20 m s⁻¹ at 60°. The horizontal component is…",
+          "options": [
+            "17.3 m s⁻¹",
+            "10 m s⁻¹",
+            "20 m s⁻¹",
+            "0"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "20 cos 60°."
+        },
+        {
+          "q": "At the top of a projectile's path, its speed equals…",
+          "options": [
+            "zero",
+            "its horizontal velocity",
+            "its initial speed",
+            "g"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Vertical part is zero."
+        },
+        {
+          "q": "The vertical velocity of a falling projectile after 3 s from rest vertically (g = 9.8) is…",
+          "options": [
+            "9.8 m s⁻¹",
+            "3 m s⁻¹",
+            "29.4 m s⁻¹",
+            "44.1 m s⁻¹"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "gt."
+        },
+        {
+          "q": "A heavier ball and a lighter ball fired horizontally at the same speed (no air resistance) land…",
+          "options": [
+            "the heavy one first",
+            "at the same time and distance",
+            "the light one first",
+            "in random order"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Mass doesn't matter."
+        },
+        {
+          "q": "The velocity of a projectile at any point is found by…",
+          "options": [
+            "combining horizontal and vertical components",
+            "using only the horizontal part",
+            "using only the vertical part",
+            "halving the speed"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Pythagoras."
         }
       ]
     },
@@ -913,6 +2656,224 @@
           "answer": 3,
           "hint": "Centre-seeking.",
           "explain": "Towards the centre."
+        },
+        {
+          "q": "Angular speed ω =",
+          "options": [
+            "T/2π",
+            "2π/T",
+            "2πT",
+            "π/T"
+          ],
+          "answer": 1,
+          "hint": "Definitions.",
+          "explain": "rad s⁻¹."
+        },
+        {
+          "q": "Linear speed in circular motion is v =",
+          "options": [
+            "ω/r",
+            "r/ω",
+            "ωr²",
+            "ωr"
+          ],
+          "answer": 3,
+          "hint": "Definitions.",
+          "explain": "Relation."
+        },
+        {
+          "q": "Centripetal acceleration a =",
+          "options": [
+            "vr",
+            "v²/r",
+            "v/r²",
+            "r/v²"
+          ],
+          "answer": 1,
+          "hint": "Acceleration.",
+          "explain": "Towards the centre."
+        },
+        {
+          "q": "Centripetal force F =",
+          "options": [
+            "mv/r",
+            "mr/v",
+            "mv²/r",
+            "m²v/r"
+          ],
+          "answer": 2,
+          "hint": "Force.",
+          "explain": "Resultant towards centre."
+        },
+        {
+          "q": "An object moving in a circle at constant speed is…",
+          "options": [
+            "in equilibrium",
+            "at constant velocity",
+            "accelerating",
+            "not moving"
+          ],
+          "answer": 2,
+          "hint": "Motion.",
+          "explain": "Direction changes."
+        },
+        {
+          "q": "If the string breaks, an object in circular motion moves…",
+          "options": [
+            "towards the centre",
+            "outwards along the radius",
+            "along a tangent",
+            "in a spiral"
+          ],
+          "answer": 2,
+          "hint": "Motion.",
+          "explain": "Inertia."
+        },
+        {
+          "q": "Centripetal acceleration can also be written as…",
+          "options": [
+            "ω/r",
+            "ωr²",
+            "ω²r",
+            "r/ω²"
+          ],
+          "answer": 2,
+          "hint": "Acceleration.",
+          "explain": "Angular form."
+        },
+        {
+          "q": "The frequency of rotation f =",
+          "options": [
+            "T",
+            "1/T",
+            "2πT",
+            "ω × T"
+          ],
+          "answer": 1,
+          "hint": "Definitions.",
+          "explain": "Revolutions per second."
+        },
+        {
+          "q": "On a banked track, the centripetal force is partly provided by…",
+          "options": [
+            "weight alone",
+            "air resistance",
+            "engine thrust",
+            "the horizontal component of the normal reaction"
+          ],
+          "answer": 3,
+          "hint": "Applications.",
+          "explain": "Banking."
+        },
+        {
+          "q": "At the top of a vertical loop, the minimum speed satisfies…",
+          "options": [
+            "mg = 0",
+            "v = 0",
+            "mv = r",
+            "mg = mv²/r"
+          ],
+          "answer": 3,
+          "hint": "Loops.",
+          "explain": "Tension zero."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A body completes 5 revolutions per second. Its angular speed is…",
+          "options": [
+            "5 rad s⁻¹",
+            "10π rad s⁻¹",
+            "2π rad s⁻¹",
+            "5π rad s⁻¹"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "2π × 5."
+        },
+        {
+          "q": "ω = 4 rad s⁻¹ at r = 0.5 m gives v =",
+          "options": [
+            "8 m s⁻¹",
+            "2 m s⁻¹",
+            "0.125 m s⁻¹",
+            "4.5 m s⁻¹"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "ωr."
+        },
+        {
+          "q": "A 2 kg mass at 3 m s⁻¹ in a circle of radius 1.5 m needs centripetal force…",
+          "options": [
+            "12 N",
+            "4 N",
+            "9 N",
+            "6 N"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "2 × 9 ÷ 1.5."
+        },
+        {
+          "q": "Doubling the radius at the same speed makes centripetal force…",
+          "options": [
+            "double",
+            "quadruple",
+            "halve",
+            "stay the same"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "F ∝ 1/r."
+        },
+        {
+          "q": "The work done by centripetal force is…",
+          "options": [
+            "zero",
+            "mv²",
+            "maximum",
+            "negative"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Perpendicular to motion."
+        },
+        {
+          "q": "For a car on a flat bend, centripetal force comes from…",
+          "options": [
+            "engine force",
+            "weight",
+            "air resistance",
+            "friction between tyres and road"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Grip."
+        },
+        {
+          "q": "Period of 2 s gives angular speed…",
+          "options": [
+            "2π rad s⁻¹",
+            "π rad s⁻¹",
+            "0.5 rad s⁻¹",
+            "4π rad s⁻¹"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "2π ÷ 2."
+        },
+        {
+          "q": "180° in radians is…",
+          "options": [
+            "2π",
+            "π",
+            "π/2",
+            "1"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Half-turn."
         }
       ]
     },
@@ -1011,6 +2972,224 @@
           "answer": 2,
           "hint": "Matched.",
           "explain": "Resonance."
+        },
+        {
+          "q": "SHM is defined by…",
+          "options": [
+            "a ∝ −x",
+            "a ∝ x",
+            "v ∝ x",
+            "a = constant"
+          ],
+          "answer": 0,
+          "hint": "Definition.",
+          "explain": "Restoring."
+        },
+        {
+          "q": "The period of a simple pendulum is T =",
+          "options": [
+            "2π√(g/l)",
+            "2π√(l/g)",
+            "2πlg",
+            "√(l/g)"
+          ],
+          "answer": 1,
+          "hint": "Pendulums.",
+          "explain": "Length."
+        },
+        {
+          "q": "The period of a mass–spring system is T =",
+          "options": [
+            "2π√(k/m)",
+            "2πmk",
+            "√(m/k)",
+            "2π√(m/k)"
+          ],
+          "answer": 3,
+          "hint": "Springs.",
+          "explain": "Mass."
+        },
+        {
+          "q": "In SHM, the maximum acceleration is…",
+          "options": [
+            "ωA",
+            "A/ω",
+            "ω/A",
+            "ω²A"
+          ],
+          "answer": 3,
+          "hint": "Equations.",
+          "explain": "At extremes."
+        },
+        {
+          "q": "In SHM, maximum speed is…",
+          "options": [
+            "ωA",
+            "ω²A",
+            "A/ω",
+            "2πA"
+          ],
+          "answer": 0,
+          "hint": "Equations.",
+          "explain": "At equilibrium."
+        },
+        {
+          "q": "Displacement from equilibrium in SHM starting at maximum is…",
+          "options": [
+            "x = A sin ωt",
+            "x = A cos ωt",
+            "x = Aωt",
+            "x = A"
+          ],
+          "answer": 1,
+          "hint": "Equations.",
+          "explain": "Cosine."
+        },
+        {
+          "q": "In SHM, total energy is…",
+          "options": [
+            "constant (without damping)",
+            "zero",
+            "increasing",
+            "only kinetic"
+          ],
+          "answer": 0,
+          "hint": "Energy.",
+          "explain": "Interchange."
+        },
+        {
+          "q": "At maximum displacement, kinetic energy is…",
+          "options": [
+            "maximum",
+            "zero",
+            "equal to PE always",
+            "negative"
+          ],
+          "answer": 1,
+          "hint": "Energy.",
+          "explain": "At rest."
+        },
+        {
+          "q": "Light damping…",
+          "options": [
+            "stops oscillation immediately",
+            "gradually reduces amplitude",
+            "increases amplitude",
+            "changes period greatly"
+          ],
+          "answer": 1,
+          "hint": "Damping.",
+          "explain": "Slow decay."
+        },
+        {
+          "q": "Free oscillations occur at the…",
+          "options": [
+            "natural frequency",
+            "driving frequency",
+            "zero frequency",
+            "maximum frequency"
+          ],
+          "answer": 0,
+          "hint": "Oscillations.",
+          "explain": "No driving force."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Doubling the mass on a spring makes the period…",
+          "options": [
+            "twice as long",
+            "half as long",
+            "unchanged",
+            "√2 times longer"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "T ∝ √m."
+        },
+        {
+          "q": "The period of a pendulum on the Moon (lower g) is…",
+          "options": [
+            "longer",
+            "shorter",
+            "the same",
+            "zero"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "T ∝ 1/√g."
+        },
+        {
+          "q": "Amplitude 0.1 m and ω = 5 rad s⁻¹ give maximum speed…",
+          "options": [
+            "2.5 m s⁻¹",
+            "0.02 m s⁻¹",
+            "0.5 m s⁻¹",
+            "50 m s⁻¹"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "ωA."
+        },
+        {
+          "q": "In SHM the phase difference between displacement and velocity is…",
+          "options": [
+            "π",
+            "0",
+            "2π",
+            "π/2"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Quarter cycle."
+        },
+        {
+          "q": "Heavy damping causes…",
+          "options": [
+            "rapid oscillation",
+            "resonance",
+            "slow return without oscillation",
+            "increasing amplitude"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Overdamped."
+        },
+        {
+          "q": "Resonance is reduced by…",
+          "options": [
+            "removing friction",
+            "increasing driving force",
+            "damping",
+            "matching frequencies"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Energy loss."
+        },
+        {
+          "q": "Forced oscillations occur at the…",
+          "options": [
+            "natural frequency always",
+            "zero frequency",
+            "driving frequency",
+            "half the natural frequency"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Driven."
+        },
+        {
+          "q": "A 1 m pendulum (g = 9.81) has period about…",
+          "options": [
+            "1.0 s",
+            "3.1 s",
+            "2.0 s",
+            "6.3 s"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "2π√(1/9.81)."
         }
       ]
     },
@@ -1109,6 +3288,224 @@
           "answer": 3,
           "hint": "Stores heat.",
           "explain": "Cooling systems."
+        },
+        {
+          "q": "Specific heat capacity is the energy needed to raise 1 kg by…",
+          "options": [
+            "10 K",
+            "100 K",
+            "1 K",
+            "its boiling point"
+          ],
+          "answer": 2,
+          "hint": "Definitions.",
+          "explain": "c."
+        },
+        {
+          "q": "Q = mcΔθ is used for…",
+          "options": [
+            "temperature changes",
+            "changes of state",
+            "pressure changes",
+            "electrical energy only"
+          ],
+          "answer": 0,
+          "hint": "Equations.",
+          "explain": "Heating."
+        },
+        {
+          "q": "Specific latent heat is the energy needed to…",
+          "options": [
+            "raise 1 kg by 1 K",
+            "melt any amount",
+            "boil 1 g",
+            "change the state of 1 kg without temperature change"
+          ],
+          "answer": 3,
+          "hint": "Definitions.",
+          "explain": "L."
+        },
+        {
+          "q": "Q = mL is used for…",
+          "options": [
+            "temperature rises",
+            "heat loss to air only",
+            "changes of state",
+            "radiation"
+          ],
+          "answer": 2,
+          "hint": "Equations.",
+          "explain": "Melting and boiling."
+        },
+        {
+          "q": "Absolute zero is…",
+          "options": [
+            "0 °C",
+            "−100 °C",
+            "0 K (−273 °C)",
+            "273 K"
+          ],
+          "answer": 2,
+          "hint": "Temperature.",
+          "explain": "Lowest possible."
+        },
+        {
+          "q": "373 K in Celsius is…",
+          "options": [
+            "0 °C",
+            "273 °C",
+            "100 °C",
+            "646 °C"
+          ],
+          "answer": 2,
+          "hint": "Temperature.",
+          "explain": "Subtract 273."
+        },
+        {
+          "q": "Thermal equilibrium means…",
+          "options": [
+            "both bodies are cold",
+            "no net energy transfer between bodies",
+            "temperatures differ",
+            "energy flows one way"
+          ],
+          "answer": 1,
+          "hint": "Concepts.",
+          "explain": "Same temperature."
+        },
+        {
+          "q": "Heating 2 kg of water by 5 K (c = 4,200) needs…",
+          "options": [
+            "21,000 J",
+            "8,400 J",
+            "42,000 J",
+            "4,200 J"
+          ],
+          "answer": 2,
+          "hint": "Calculation.",
+          "explain": "2 × 4,200 × 5."
+        },
+        {
+          "q": "Evaporation cools a liquid because…",
+          "options": [
+            "the fastest molecules escape",
+            "molecules gain mass",
+            "heat is created",
+            "pressure rises"
+          ],
+          "answer": 0,
+          "hint": "Cooling.",
+          "explain": "Average KE falls."
+        },
+        {
+          "q": "The first law of thermodynamics is ΔU =",
+          "options": [
+            "Q − Q",
+            "W only",
+            "Q + W (heat supplied plus work done on the system)",
+            "mcΔθ only"
+          ],
+          "answer": 2,
+          "hint": "Energy.",
+          "explain": "Conservation."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Melting 0.2 kg of ice (L = 3.34 × 10⁵ J kg⁻¹) needs…",
+          "options": [
+            "3.34 × 10⁵ J",
+            "1.67 × 10⁶ J",
+            "6.68 × 10³ J",
+            "6.68 × 10⁴ J"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "0.2 × 3.34 × 10⁵."
+        },
+        {
+          "q": "During boiling, the energy supplied increases…",
+          "options": [
+            "kinetic energy of molecules",
+            "temperature",
+            "potential energy of molecules",
+            "mass"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Breaking bonds."
+        },
+        {
+          "q": "The unit of specific heat capacity is…",
+          "options": [
+            "J kg⁻¹ K⁻¹",
+            "J kg⁻¹",
+            "J K⁻¹",
+            "W m⁻¹"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Per kg per K."
+        },
+        {
+          "q": "Latent heat of vaporisation is usually larger than of fusion because…",
+          "options": [
+            "molecules must be fully separated",
+            "it happens at lower temperature",
+            "ice is denser",
+            "gases are lighter"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "More bonds broken."
+        },
+        {
+          "q": "0 °C in kelvin is…",
+          "options": [
+            "273 K",
+            "0 K",
+            "100 K",
+            "−273 K"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Add 273."
+        },
+        {
+          "q": "Internal energy increases when…",
+          "options": [
+            "mass decreases only",
+            "temperature falls",
+            "pressure is zero",
+            "temperature rises"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "More KE."
+        },
+        {
+          "q": "An electric heater of 2 kW for 60 s supplies…",
+          "options": [
+            "2,000 J",
+            "120 J",
+            "1.2 × 10⁵ J",
+            "1.2 × 10⁶ J"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "P × t."
+        },
+        {
+          "q": "A cooling curve is flat during…",
+          "options": [
+            "heating",
+            "any temperature change",
+            "evaporation only at room temperature",
+            "a change of state"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Latent heat released."
         }
       ]
     },
@@ -1207,6 +3604,224 @@
           "answer": 2,
           "hint": "KE conserved.",
           "explain": "Elastic."
+        },
+        {
+          "q": "Boyle's law: at constant temperature, pV is…",
+          "options": [
+            "zero",
+            "increasing",
+            "constant",
+            "decreasing"
+          ],
+          "answer": 2,
+          "hint": "Gas laws.",
+          "explain": "p ∝ 1/V."
+        },
+        {
+          "q": "Charles's law: at constant pressure, V is proportional to…",
+          "options": [
+            "absolute temperature",
+            "1/T",
+            "pressure",
+            "mass"
+          ],
+          "answer": 0,
+          "hint": "Gas laws.",
+          "explain": "V ∝ T."
+        },
+        {
+          "q": "The pressure law: at constant volume, p is proportional to…",
+          "options": [
+            "absolute temperature",
+            "1/T",
+            "volume",
+            "density only"
+          ],
+          "answer": 0,
+          "hint": "Gas laws.",
+          "explain": "p ∝ T."
+        },
+        {
+          "q": "The ideal gas equation is…",
+          "options": [
+            "pV = RT/n",
+            "p = nV/RT",
+            "pV = nRT",
+            "V = nRp"
+          ],
+          "answer": 2,
+          "hint": "Equation.",
+          "explain": "Moles."
+        },
+        {
+          "q": "R, the molar gas constant, is about…",
+          "options": [
+            "6.02 × 10²³",
+            "1.38 × 10⁻²³ J K⁻¹",
+            "9.81",
+            "8.31 J mol⁻¹ K⁻¹"
+          ],
+          "answer": 3,
+          "hint": "Constants.",
+          "explain": "R."
+        },
+        {
+          "q": "pV = NkT uses N as…",
+          "options": [
+            "the number of moles",
+            "Newtons",
+            "the gas constant",
+            "the number of molecules"
+          ],
+          "answer": 3,
+          "hint": "Equation.",
+          "explain": "Molecules."
+        },
+        {
+          "q": "Gas pressure is caused by…",
+          "options": [
+            "molecules attracting each other",
+            "heat only",
+            "molecules colliding with container walls",
+            "gravity only"
+          ],
+          "answer": 2,
+          "hint": "Kinetic theory.",
+          "explain": "Momentum change."
+        },
+        {
+          "q": "Average kinetic energy of a gas molecule is…",
+          "options": [
+            "(1/2)kT",
+            "(3/2)kT",
+            "kT²",
+            "3kT"
+          ],
+          "answer": 1,
+          "hint": "Kinetic theory.",
+          "explain": "Temperature."
+        },
+        {
+          "q": "Brownian motion provides evidence for…",
+          "options": [
+            "stationary atoms",
+            "light waves",
+            "moving molecules",
+            "magnetism"
+          ],
+          "answer": 2,
+          "hint": "Evidence.",
+          "explain": "Random motion."
+        },
+        {
+          "q": "An ideal gas has molecules with…",
+          "options": [
+            "large volume",
+            "negligible volume and no intermolecular forces",
+            "strong attractions",
+            "fixed positions"
+          ],
+          "answer": 1,
+          "hint": "Assumptions.",
+          "explain": "Model."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Doubling absolute temperature at constant volume makes pressure…",
+          "options": [
+            "halve",
+            "quadruple",
+            "double",
+            "unchanged"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "p ∝ T."
+        },
+        {
+          "q": "The Avogadro constant is about…",
+          "options": [
+            "8.31 mol⁻¹",
+            "1.38 × 10⁻²³",
+            "3 × 10⁸",
+            "6.02 × 10²³ mol⁻¹"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "N_A."
+        },
+        {
+          "q": "Gases deviate from ideal behaviour at…",
+          "options": [
+            "low pressure",
+            "high pressure and low temperature",
+            "high temperature only",
+            "room conditions always"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Molecules interact."
+        },
+        {
+          "q": "pV has the same units as…",
+          "options": [
+            "force",
+            "energy",
+            "pressure",
+            "momentum"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Pa × m³ = J."
+        },
+        {
+          "q": "Root-mean-square speed increases with…",
+          "options": [
+            "mass of molecules",
+            "pressure only",
+            "volume only",
+            "temperature"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Faster molecules."
+        },
+        {
+          "q": "2 mol of gas at 300 K in 0.05 m³ has pressure about…",
+          "options": [
+            "1.2 × 10⁴ Pa",
+            "1.0 × 10³ Pa",
+            "5.0 × 10⁵ Pa",
+            "1.0 × 10⁵ Pa"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "nRT/V = 2 × 8.31 × 300 ÷ 0.05."
+        },
+        {
+          "q": "Temperature in gas laws must be in…",
+          "options": [
+            "Celsius",
+            "kelvin",
+            "Fahrenheit",
+            "joules"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Absolute scale."
+        },
+        {
+          "q": "The internal energy of an ideal gas is entirely…",
+          "options": [
+            "kinetic",
+            "potential",
+            "chemical",
+            "nuclear"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "No intermolecular forces."
         }
       ]
     },
@@ -1305,6 +3920,224 @@
           "answer": 3,
           "hint": "v = √(GM/r).",
           "explain": "Mass."
+        },
+        {
+          "q": "Gravitational field strength at distance r from mass M is g =",
+          "options": [
+            "GM/r",
+            "GMr",
+            "GM/r²",
+            "M/(Gr²)"
+          ],
+          "answer": 2,
+          "hint": "Field strength.",
+          "explain": "Radial field."
+        },
+        {
+          "q": "Gravitational potential V =",
+          "options": [
+            "GM/r²",
+            "−GM/r²",
+            "GMr",
+            "−GM/r"
+          ],
+          "answer": 3,
+          "hint": "Potential.",
+          "explain": "Negative."
+        },
+        {
+          "q": "G is about…",
+          "options": [
+            "9.81 N kg⁻¹",
+            "6.67 × 10⁻¹¹ N m² kg⁻²",
+            "8.31 J mol⁻¹ K⁻¹",
+            "3.0 × 10⁸ m s⁻¹"
+          ],
+          "answer": 1,
+          "hint": "Constants.",
+          "explain": "Universal."
+        },
+        {
+          "q": "Escape velocity is the minimum speed to…",
+          "options": [
+            "orbit at low height",
+            "land safely",
+            "reach the Moon only",
+            "leave a planet's gravitational field"
+          ],
+          "answer": 3,
+          "hint": "Escape.",
+          "explain": "v = √(2GM/r)."
+        },
+        {
+          "q": "A geostationary satellite orbits…",
+          "options": [
+            "above the equator",
+            "over the poles",
+            "at any latitude",
+            "around the Moon"
+          ],
+          "answer": 0,
+          "hint": "Orbits.",
+          "explain": "Equatorial."
+        },
+        {
+          "q": "For a satellite in orbit, gravitational force provides…",
+          "options": [
+            "thrust",
+            "friction",
+            "centripetal force",
+            "lift"
+          ],
+          "answer": 2,
+          "hint": "Orbits.",
+          "explain": "GMm/r² = mv²/r."
+        },
+        {
+          "q": "Equipotentials are lines of…",
+          "options": [
+            "equal force",
+            "equal potential",
+            "equal mass",
+            "zero field always"
+          ],
+          "answer": 1,
+          "hint": "Fields.",
+          "explain": "No work along them."
+        },
+        {
+          "q": "Work done moving mass m between potentials ΔV is…",
+          "options": [
+            "ΔV/m",
+            "m/ΔV",
+            "mΔV",
+            "m²ΔV"
+          ],
+          "answer": 2,
+          "hint": "Potential.",
+          "explain": "Energy change."
+        },
+        {
+          "q": "The gravitational field inside a uniform field region near Earth's surface is…",
+          "options": [
+            "radial and strong",
+            "zero",
+            "repulsive",
+            "approximately uniform"
+          ],
+          "answer": 3,
+          "hint": "Fields.",
+          "explain": "Near surface."
+        },
+        {
+          "q": "Orbital speed decreases as orbital radius…",
+          "options": [
+            "decreases",
+            "stays the same",
+            "increases",
+            "becomes zero"
+          ],
+          "answer": 2,
+          "hint": "Orbits.",
+          "explain": "v = √(GM/r)."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "If r doubles, g becomes…",
+          "options": [
+            "half",
+            "double",
+            "a quarter",
+            "unchanged"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Inverse square."
+        },
+        {
+          "q": "Polar-orbit satellites are useful for…",
+          "options": [
+            "staying over one point",
+            "communications only",
+            "mapping the whole Earth",
+            "GPS only"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Pass over poles."
+        },
+        {
+          "q": "Escape velocity from Earth is about…",
+          "options": [
+            "3 km s⁻¹",
+            "11 km s⁻¹",
+            "300 km s⁻¹",
+            "1 km s⁻¹"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "11.2 km s⁻¹."
+        },
+        {
+          "q": "The gradient of a potential–distance graph gives…",
+          "options": [
+            "mass",
+            "G",
+            "zero",
+            "−g (field strength)"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "g = −dV/dr."
+        },
+        {
+          "q": "Gravitational potential at infinity is…",
+          "options": [
+            "infinite",
+            "negative infinity",
+            "9.81",
+            "zero"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Reference."
+        },
+        {
+          "q": "Gravitational potential energy of mass m at distance r is…",
+          "options": [
+            "GMm/r²",
+            "−GMm/r",
+            "mgh always",
+            "GMm r"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Radial field."
+        },
+        {
+          "q": "A satellite in a higher orbit has a…",
+          "options": [
+            "shorter period",
+            "same period",
+            "zero period",
+            "longer period"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Kepler."
+        },
+        {
+          "q": "Weightlessness in orbit happens because astronauts are…",
+          "options": [
+            "in free fall with their craft",
+            "outside gravity",
+            "too far away",
+            "heavier"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Falling together."
         }
       ]
     },
@@ -1403,6 +4236,224 @@
           "answer": 3,
           "hint": "Like charges.",
           "explain": "Repel."
+        },
+        {
+          "q": "Electric field strength E =",
+          "options": [
+            "Q ÷ F",
+            "F ÷ Q",
+            "FQ",
+            "Q/r"
+          ],
+          "answer": 1,
+          "hint": "Definition.",
+          "explain": "Force per charge."
+        },
+        {
+          "q": "The field around a point charge is…",
+          "options": [
+            "radial",
+            "uniform",
+            "circular",
+            "absent"
+          ],
+          "answer": 0,
+          "hint": "Field shapes.",
+          "explain": "Spreads out."
+        },
+        {
+          "q": "Electric potential at distance r from charge Q is V =",
+          "options": [
+            "kQ/r",
+            "kQ/r²",
+            "kQr",
+            "Q/kr"
+          ],
+          "answer": 0,
+          "hint": "Potential.",
+          "explain": "1/r."
+        },
+        {
+          "q": "k = 1/(4πε₀) is about…",
+          "options": [
+            "9.0 × 10⁹ N m² C⁻²",
+            "6.67 × 10⁻¹¹",
+            "1.6 × 10⁻¹⁹",
+            "8.85 × 10⁻¹²"
+          ],
+          "answer": 0,
+          "hint": "Constants.",
+          "explain": "Coulomb constant."
+        },
+        {
+          "q": "The work done moving charge Q through p.d. V is…",
+          "options": [
+            "Q/V",
+            "V/Q",
+            "QV²",
+            "QV"
+          ],
+          "answer": 3,
+          "hint": "Energy.",
+          "explain": "W = QV."
+        },
+        {
+          "q": "An electron in a uniform electric field follows a…",
+          "options": [
+            "parabolic path when entering at right angles",
+            "circular path",
+            "straight line only",
+            "spiral"
+          ],
+          "answer": 0,
+          "hint": "Motion.",
+          "explain": "Like a projectile."
+        },
+        {
+          "q": "The charge on an electron is…",
+          "options": [
+            "+1.6 × 10⁻¹⁹ C",
+            "−9.1 × 10⁻³¹ C",
+            "1 C",
+            "−1.6 × 10⁻¹⁹ C"
+          ],
+          "answer": 3,
+          "hint": "Constants.",
+          "explain": "e."
+        },
+        {
+          "q": "Field lines meet conducting surfaces at…",
+          "options": [
+            "45°",
+            "right angles",
+            "parallel",
+            "random angles"
+          ],
+          "answer": 1,
+          "hint": "Field lines.",
+          "explain": "Perpendicular."
+        },
+        {
+          "q": "Equipotentials around a point charge are…",
+          "options": [
+            "parallel lines",
+            "radial lines",
+            "concentric spheres",
+            "spirals"
+          ],
+          "answer": 2,
+          "hint": "Equipotentials.",
+          "explain": "Circles in 2D."
+        },
+        {
+          "q": "Potential gradient is related to field strength by…",
+          "options": [
+            "E = dV × dr",
+            "E = −dV/dr",
+            "E = V × r",
+            "E = V/r²"
+          ],
+          "answer": 1,
+          "hint": "Relations.",
+          "explain": "Gradient."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The force between charges of 2 μC and 3 μC 1 m apart is about…",
+          "options": [
+            "54 N",
+            "0.054 N",
+            "6 N",
+            "0.006 N"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "9 × 10⁹ × 6 × 10⁻¹² ÷ 1."
+        },
+        {
+          "q": "Plates 0.02 m apart with 100 V across give E =",
+          "options": [
+            "2 V m⁻¹",
+            "200 V m⁻¹",
+            "5,000 V m⁻¹",
+            "50 V m⁻¹"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "V ÷ d."
+        },
+        {
+          "q": "An electron gains 1 eV when accelerated through…",
+          "options": [
+            "1 kV",
+            "1.6 V",
+            "1 V",
+            "1 mV"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Definition of eV."
+        },
+        {
+          "q": "Positive charges in an electric field accelerate…",
+          "options": [
+            "along the field direction",
+            "against the field",
+            "perpendicular to the field",
+            "not at all"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Force direction."
+        },
+        {
+          "q": "Electric field strength is a…",
+          "options": [
+            "scalar",
+            "constant always",
+            "unitless quantity",
+            "vector"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Has direction."
+        },
+        {
+          "q": "Electric potential is a…",
+          "options": [
+            "vector",
+            "scalar",
+            "force",
+            "always negative"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "No direction."
+        },
+        {
+          "q": "Millikan's oil-drop experiment showed that charge is…",
+          "options": [
+            "continuous",
+            "always positive",
+            "quantised",
+            "zero"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Multiples of e."
+        },
+        {
+          "q": "The force on an electron in a field of 2,000 N C⁻¹ is…",
+          "options": [
+            "2,000 N",
+            "1.6 × 10⁻¹⁹ N",
+            "3.2 × 10⁻¹⁶ N",
+            "8 × 10⁻²³ N"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "eE."
         }
       ]
     },
@@ -1501,6 +4552,224 @@
           "answer": 2,
           "hint": "V².",
           "explain": "Four times."
+        },
+        {
+          "q": "Capacitance C =",
+          "options": [
+            "V ÷ Q",
+            "Q ÷ V",
+            "QV",
+            "Q²/V"
+          ],
+          "answer": 1,
+          "hint": "Definition.",
+          "explain": "Charge per volt."
+        },
+        {
+          "q": "Capacitors in parallel combine as…",
+          "options": [
+            "1/C₁ + 1/C₂",
+            "C₁C₂",
+            "C₁ − C₂",
+            "C₁ + C₂ + …"
+          ],
+          "answer": 3,
+          "hint": "Combinations.",
+          "explain": "Add."
+        },
+        {
+          "q": "Capacitors in series combine as…",
+          "options": [
+            "1/C = 1/C₁ + 1/C₂ + …",
+            "C = C₁ + C₂",
+            "C = C₁C₂",
+            "C = C₁ − C₂"
+          ],
+          "answer": 0,
+          "hint": "Combinations.",
+          "explain": "Reciprocals."
+        },
+        {
+          "q": "The time constant of an RC circuit is…",
+          "options": [
+            "R/C",
+            "C/R",
+            "RC",
+            "R + C"
+          ],
+          "answer": 2,
+          "hint": "Time constant.",
+          "explain": "τ."
+        },
+        {
+          "q": "During discharge, Q =",
+          "options": [
+            "Q₀(1 − e^(−t/RC))",
+            "Q₀ RC",
+            "Q₀e^(−t/RC)",
+            "Q₀t"
+          ],
+          "answer": 2,
+          "hint": "Discharge.",
+          "explain": "Exponential decay."
+        },
+        {
+          "q": "During charging, V across the capacitor =",
+          "options": [
+            "V₀e^(−t/RC)",
+            "V₀ RC",
+            "V₀/t",
+            "V₀(1 − e^(−t/RC))"
+          ],
+          "answer": 3,
+          "hint": "Charging.",
+          "explain": "Rises to V₀."
+        },
+        {
+          "q": "The area under a Q–V graph gives…",
+          "options": [
+            "energy stored",
+            "capacitance",
+            "charge",
+            "current"
+          ],
+          "answer": 0,
+          "hint": "Energy.",
+          "explain": "½QV."
+        },
+        {
+          "q": "A capacitor with a dielectric has…",
+          "options": [
+            "decreased capacitance",
+            "no capacitance",
+            "increased capacitance",
+            "infinite charge"
+          ],
+          "answer": 2,
+          "hint": "Dielectrics.",
+          "explain": "ε_r."
+        },
+        {
+          "q": "Parallel-plate capacitance C =",
+          "options": [
+            "ε₀ε_r A/d",
+            "ε₀ d/A",
+            "A/(ε₀d)",
+            "ε₀Ad"
+          ],
+          "answer": 0,
+          "hint": "Formula.",
+          "explain": "Geometry."
+        },
+        {
+          "q": "The current in a discharging capacitor…",
+          "options": [
+            "decreases exponentially",
+            "increases",
+            "stays constant",
+            "oscillates always"
+          ],
+          "answer": 0,
+          "hint": "Discharge.",
+          "explain": "Decay."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A 100 μF capacitor charged to 12 V holds charge…",
+          "options": [
+            "1.2 × 10⁻³ C",
+            "1.2 C",
+            "8.3 × 10⁻⁶ C",
+            "12 C"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Q = CV."
+        },
+        {
+          "q": "Energy stored in a 100 μF capacitor at 12 V is…",
+          "options": [
+            "7.2 × 10⁻³ J",
+            "1.2 × 10⁻³ J",
+            "0.72 J",
+            "14.4 J"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "½CV²."
+        },
+        {
+          "q": "After 5 time constants a capacitor is…",
+          "options": [
+            "almost fully discharged (or charged)",
+            "half charged",
+            "exactly empty at 1RC",
+            "unchanged"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "e⁻⁵ ≈ 0.7%."
+        },
+        {
+          "q": "Increasing R in an RC circuit makes discharge…",
+          "options": [
+            "slower",
+            "faster",
+            "instant",
+            "unchanged"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Larger τ."
+        },
+        {
+          "q": "The time to halve the charge is…",
+          "options": [
+            "RC",
+            "2RC",
+            "0.37RC",
+            "0.69RC"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "ln 2 × RC."
+        },
+        {
+          "q": "Capacitors are used in camera flashes to…",
+          "options": [
+            "store data",
+            "amplify sound",
+            "release stored energy quickly",
+            "change frequency"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Fast discharge."
+        },
+        {
+          "q": "A graph of ln V against t for discharge has gradient…",
+          "options": [
+            "−1/RC",
+            "RC",
+            "−RC",
+            "1/RC"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Linearised decay."
+        },
+        {
+          "q": "1 μF equals…",
+          "options": [
+            "1 × 10⁻³ F",
+            "1 × 10⁻⁹ F",
+            "1 × 10⁶ F",
+            "1 × 10⁻⁶ F"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Micro."
         }
       ]
     },
@@ -1599,6 +4868,224 @@
           "answer": 2,
           "hint": "Right angles.",
           "explain": "Perpendicular."
+        },
+        {
+          "q": "The force on a wire at angle θ to the field is F =",
+          "options": [
+            "BIL cos θ",
+            "BIL tan θ",
+            "BIL/θ",
+            "BIL sin θ"
+          ],
+          "answer": 3,
+          "hint": "Motor effect.",
+          "explain": "Angle."
+        },
+        {
+          "q": "A charge moving parallel to a magnetic field experiences…",
+          "options": [
+            "maximum force",
+            "a force along the field",
+            "a circular force always",
+            "no force"
+          ],
+          "answer": 3,
+          "hint": "Moving charges.",
+          "explain": "sin 0 = 0."
+        },
+        {
+          "q": "A charged particle in a uniform magnetic field moving perpendicular to it follows a…",
+          "options": [
+            "straight line",
+            "parabola",
+            "circular path",
+            "spiral always"
+          ],
+          "answer": 2,
+          "hint": "Motion.",
+          "explain": "Centripetal."
+        },
+        {
+          "q": "The radius of a charged particle's circular path is r =",
+          "options": [
+            "mv/(BQ)",
+            "BQ/(mv)",
+            "mvBQ",
+            "v/(BQm)"
+          ],
+          "answer": 0,
+          "hint": "Motion.",
+          "explain": "Balance forces."
+        },
+        {
+          "q": "A cyclotron uses…",
+          "options": [
+            "gravity",
+            "magnetic and electric fields to accelerate particles",
+            "light",
+            "sound waves"
+          ],
+          "answer": 1,
+          "hint": "Applications.",
+          "explain": "Particle accelerator."
+        },
+        {
+          "q": "The magnetic field around a straight wire forms…",
+          "options": [
+            "straight lines",
+            "concentric circles",
+            "parallel lines",
+            "no pattern"
+          ],
+          "answer": 1,
+          "hint": "Field shapes.",
+          "explain": "Right-hand grip."
+        },
+        {
+          "q": "Inside a long solenoid the field is…",
+          "options": [
+            "uniform",
+            "zero",
+            "radial",
+            "circular"
+          ],
+          "answer": 0,
+          "hint": "Field shapes.",
+          "explain": "Parallel lines."
+        },
+        {
+          "q": "Increasing current through a solenoid makes its field…",
+          "options": [
+            "weaker",
+            "stronger",
+            "unchanged",
+            "reversed"
+          ],
+          "answer": 1,
+          "hint": "Solenoids.",
+          "explain": "B ∝ I."
+        },
+        {
+          "q": "Fleming's left-hand rule: the first finger shows…",
+          "options": [
+            "current",
+            "force",
+            "field direction",
+            "motion"
+          ],
+          "answer": 2,
+          "hint": "Rules.",
+          "explain": "Field."
+        },
+        {
+          "q": "A soft iron core in an electromagnet…",
+          "options": [
+            "increases field strength",
+            "removes the field",
+            "stops current",
+            "cools the coil"
+          ],
+          "answer": 0,
+          "hint": "Electromagnets.",
+          "explain": "Magnetised."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A wire 0.5 m long carrying 2 A at right angles to a 0.3 T field feels force…",
+          "options": [
+            "3 N",
+            "0.3 N",
+            "0.03 N",
+            "1.2 N"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "BIL."
+        },
+        {
+          "q": "A proton at 10⁶ m s⁻¹ in 0.5 T experiences force…",
+          "options": [
+            "1.6 × 10⁻¹⁹ N",
+            "8 × 10⁻¹⁴ N",
+            "5 × 10⁵ N",
+            "3.2 × 10⁻¹³ N"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "BQv."
+        },
+        {
+          "q": "In Fleming's left-hand rule, the thumb shows…",
+          "options": [
+            "current",
+            "force (motion)",
+            "field",
+            "voltage"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Thrust."
+        },
+        {
+          "q": "In Fleming's left-hand rule, the second finger shows…",
+          "options": [
+            "field",
+            "force",
+            "current",
+            "motion"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Current."
+        },
+        {
+          "q": "Increasing B for a particle at the same speed makes its circular path…",
+          "options": [
+            "larger",
+            "smaller",
+            "unchanged",
+            "straight"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "r ∝ 1/B."
+        },
+        {
+          "q": "Two parallel wires carrying current in the same direction…",
+          "options": [
+            "repel",
+            "have no effect",
+            "twist",
+            "attract"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Field interaction."
+        },
+        {
+          "q": "A mass spectrometer separates ions by…",
+          "options": [
+            "mass-to-charge ratio",
+            "colour",
+            "temperature",
+            "density"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Different radii."
+        },
+        {
+          "q": "A velocity selector uses…",
+          "options": [
+            "crossed electric and magnetic fields",
+            "only gravity",
+            "only electric fields",
+            "light filters"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "EQ = BQv."
         }
       ]
     },
@@ -1697,6 +5184,224 @@
           "answer": 1,
           "hint": "Insulated layers.",
           "explain": "Eddy currents."
+        },
+        {
+          "q": "Magnetic flux linkage =",
+          "options": [
+            "Φ/N",
+            "N/Φ",
+            "NΦ",
+            "N + Φ"
+          ],
+          "answer": 2,
+          "hint": "Definitions.",
+          "explain": "Turns × flux."
+        },
+        {
+          "q": "The weber is the unit of…",
+          "options": [
+            "magnetic flux",
+            "flux density",
+            "e.m.f.",
+            "current"
+          ],
+          "answer": 0,
+          "hint": "Units.",
+          "explain": "Wb = T m²."
+        },
+        {
+          "q": "Moving a magnet faster into a coil…",
+          "options": [
+            "decreases it",
+            "has no effect",
+            "reverses gravity",
+            "increases the induced e.m.f."
+          ],
+          "answer": 3,
+          "hint": "Faraday.",
+          "explain": "Faster change."
+        },
+        {
+          "q": "A step-down transformer has…",
+          "options": [
+            "more secondary turns",
+            "fewer secondary turns than primary",
+            "equal turns",
+            "no secondary coil"
+          ],
+          "answer": 1,
+          "hint": "Transformers.",
+          "explain": "Lower voltage out."
+        },
+        {
+          "q": "An ideal transformer has…",
+          "options": [
+            "50% efficiency",
+            "no output",
+            "DC output",
+            "100% efficiency"
+          ],
+          "answer": 3,
+          "hint": "Transformers.",
+          "explain": "VₚIₚ = VₛIₛ."
+        },
+        {
+          "q": "Eddy currents are…",
+          "options": [
+            "currents in the primary only",
+            "static charges",
+            "magnetic poles",
+            "induced currents in conducting cores"
+          ],
+          "answer": 3,
+          "hint": "Losses.",
+          "explain": "Heating."
+        },
+        {
+          "q": "An AC generator produces e.m.f. ε =",
+          "options": [
+            "BANω sin ωt",
+            "BAN",
+            "BANω",
+            "BAω/N"
+          ],
+          "answer": 0,
+          "hint": "Generators.",
+          "explain": "Sinusoidal."
+        },
+        {
+          "q": "Transformers only work with…",
+          "options": [
+            "direct current",
+            "static charge",
+            "alternating current",
+            "batteries only"
+          ],
+          "answer": 2,
+          "hint": "Transformers.",
+          "explain": "Changing flux."
+        },
+        {
+          "q": "Back e.m.f. in a motor…",
+          "options": [
+            "opposes the supply voltage",
+            "adds to the supply",
+            "is zero",
+            "reverses current always"
+          ],
+          "answer": 0,
+          "hint": "Motors.",
+          "explain": "Lenz."
+        },
+        {
+          "q": "Power loss in transmission cables is…",
+          "options": [
+            "IR",
+            "V/I",
+            "V²I",
+            "I²R"
+          ],
+          "answer": 3,
+          "hint": "Transmission.",
+          "explain": "Heating."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A coil of 200 turns with flux change of 0.01 Wb in 0.1 s has e.m.f.…",
+          "options": [
+            "2 V",
+            "20 V",
+            "0.2 V",
+            "200 V"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "N ΔΦ/Δt."
+        },
+        {
+          "q": "A transformer steps 240 V down to 12 V with 2,000 primary turns. Secondary turns are…",
+          "options": [
+            "100",
+            "40,000",
+            "200",
+            "10"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "2,000 × 12 ÷ 240."
+        },
+        {
+          "q": "Faraday's law relates e.m.f. to…",
+          "options": [
+            "total charge",
+            "current squared",
+            "resistance",
+            "rate of change of flux linkage"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "ε = −dΦ/dt."
+        },
+        {
+          "q": "Rotating a coil faster in a generator…",
+          "options": [
+            "decreases e.m.f.",
+            "increases e.m.f. and frequency",
+            "stops output",
+            "changes nothing"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "ω increases."
+        },
+        {
+          "q": "A metal sheet falling through a magnetic field slows because of…",
+          "options": [
+            "gravity",
+            "air only",
+            "eddy currents opposing motion",
+            "static charge"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Magnetic braking."
+        },
+        {
+          "q": "A transformer with 100 turns primary and 500 secondary is…",
+          "options": [
+            "step-up",
+            "step-down",
+            "ideal only",
+            "a rectifier"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "More secondary turns."
+        },
+        {
+          "q": "Induction cookers heat pans using…",
+          "options": [
+            "eddy currents",
+            "infrared only",
+            "friction",
+            "gas"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Electromagnetic induction."
+        },
+        {
+          "q": "The induced e.m.f. in a straight conductor moving through a field is…",
+          "options": [
+            "BIL",
+            "B/Lv",
+            "Lv/B",
+            "BLv"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Flux cutting."
         }
       ]
     },
@@ -1795,6 +5500,224 @@
           "answer": 3,
           "hint": "Double.",
           "explain": "20 V."
+        },
+        {
+          "q": "An r.m.s. voltage equals…",
+          "options": [
+            "peak × √2",
+            "peak voltage ÷ √2",
+            "peak ÷ 2",
+            "peak²"
+          ],
+          "answer": 1,
+          "hint": "r.m.s.",
+          "explain": "Sine wave."
+        },
+        {
+          "q": "Peak current from r.m.s. current is…",
+          "options": [
+            "I_rms × √2",
+            "I_rms ÷ √2",
+            "I_rms × 2",
+            "I_rms²"
+          ],
+          "answer": 0,
+          "hint": "r.m.s.",
+          "explain": "Inverse."
+        },
+        {
+          "q": "An oscilloscope's time-base sets…",
+          "options": [
+            "time per horizontal division",
+            "volts per division",
+            "brightness",
+            "frequency directly"
+          ],
+          "answer": 0,
+          "hint": "Oscilloscope.",
+          "explain": "x-axis."
+        },
+        {
+          "q": "The Y-gain of an oscilloscope sets…",
+          "options": [
+            "time per division",
+            "frequency",
+            "brightness",
+            "volts per vertical division"
+          ],
+          "answer": 3,
+          "hint": "Oscilloscope.",
+          "explain": "y-axis."
+        },
+        {
+          "q": "Frequency f =",
+          "options": [
+            "T",
+            "1/T",
+            "2πT",
+            "T/2"
+          ],
+          "answer": 1,
+          "hint": "Waves.",
+          "explain": "Period."
+        },
+        {
+          "q": "Full-wave rectification uses…",
+          "options": [
+            "a bridge of four diodes",
+            "one diode",
+            "a capacitor only",
+            "a transformer only"
+          ],
+          "answer": 0,
+          "hint": "Rectification.",
+          "explain": "Both halves."
+        },
+        {
+          "q": "Smoothing a rectified output uses a…",
+          "options": [
+            "capacitor",
+            "resistor",
+            "fuse",
+            "switch"
+          ],
+          "answer": 0,
+          "hint": "Rectification.",
+          "explain": "Stores charge."
+        },
+        {
+          "q": "Mean power in a resistor with AC is…",
+          "options": [
+            "I_peak² R",
+            "I_rms² R",
+            "I_rms R",
+            "V_peak I_peak"
+          ],
+          "answer": 1,
+          "hint": "Power.",
+          "explain": "r.m.s. values."
+        },
+        {
+          "q": "Nigerian mains has a nominal r.m.s. voltage of about…",
+          "options": [
+            "110 V",
+            "12 V",
+            "230 V",
+            "415 V single-phase"
+          ],
+          "answer": 2,
+          "hint": "Mains.",
+          "explain": "Supply."
+        },
+        {
+          "q": "A sinusoidal AC current changes direction…",
+          "options": [
+            "once per cycle",
+            "never",
+            "four times per cycle",
+            "twice per cycle"
+          ],
+          "answer": 3,
+          "hint": "Waves.",
+          "explain": "Each half-cycle."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "230 V r.m.s. has peak voltage about…",
+          "options": [
+            "230 V",
+            "325 V",
+            "163 V",
+            "460 V"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "230 × √2."
+        },
+        {
+          "q": "A trace with period 4 ms has frequency…",
+          "options": [
+            "4 Hz",
+            "25 Hz",
+            "2,500 Hz",
+            "250 Hz"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "1 ÷ 0.004."
+        },
+        {
+          "q": "A wave 3 divisions high at 2 V/div has peak voltage…",
+          "options": [
+            "3 V",
+            "1.5 V",
+            "6 V",
+            "12 V"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "3 × 2."
+        },
+        {
+          "q": "Half-wave rectification uses…",
+          "options": [
+            "four diodes",
+            "one diode",
+            "a capacitor only",
+            "an inductor"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Removes one half."
+        },
+        {
+          "q": "Peak-to-peak voltage of 20 V means peak voltage of…",
+          "options": [
+            "20 V",
+            "10 V",
+            "40 V",
+            "14.1 V"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Half."
+        },
+        {
+          "q": "A 10 V r.m.s. supply across 5 Ω gives mean power…",
+          "options": [
+            "50 W",
+            "20 W",
+            "2 W",
+            "10 W"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "V²/R."
+        },
+        {
+          "q": "AC is used for mains because it can be…",
+          "options": [
+            "stored in batteries",
+            "used without wires",
+            "made without generators",
+            "easily transformed to different voltages"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Transformers."
+        },
+        {
+          "q": "The r.m.s. value of a 1 A peak sinusoidal current is about…",
+          "options": [
+            "1.41 A",
+            "0.5 A",
+            "0.71 A",
+            "1 A"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "1 ÷ √2."
         }
       ]
     },
@@ -1893,6 +5816,224 @@
           "answer": 0,
           "hint": "Photons.",
           "explain": "Particle properties."
+        },
+        {
+          "q": "Photon energy E =",
+          "options": [
+            "h/f",
+            "hλ",
+            "hf",
+            "f/h"
+          ],
+          "answer": 2,
+          "hint": "Photons.",
+          "explain": "Planck."
+        },
+        {
+          "q": "The Planck constant is about…",
+          "options": [
+            "1.6 × 10⁻¹⁹ J",
+            "3.0 × 10⁸ m s⁻¹",
+            "6.63 × 10⁻³⁴ J s",
+            "9.11 × 10⁻³¹ kg"
+          ],
+          "answer": 2,
+          "hint": "Constants.",
+          "explain": "h."
+        },
+        {
+          "q": "Photon energy can also be written as…",
+          "options": [
+            "hλ/c",
+            "hc/λ",
+            "λ/hc",
+            "hcλ"
+          ],
+          "answer": 1,
+          "hint": "Photons.",
+          "explain": "Wavelength form."
+        },
+        {
+          "q": "The photoelectric equation is…",
+          "options": [
+            "hf = φ − KE",
+            "hf = φ + KE_max",
+            "φ = hf + KE",
+            "KE = hf × φ"
+          ],
+          "answer": 1,
+          "hint": "Equation.",
+          "explain": "Einstein."
+        },
+        {
+          "q": "The threshold frequency f₀ =",
+          "options": [
+            "hφ",
+            "h/φ",
+            "φ × c",
+            "φ/h"
+          ],
+          "answer": 3,
+          "hint": "Threshold.",
+          "explain": "Minimum frequency."
+        },
+        {
+          "q": "Photoelectrons are emitted…",
+          "options": [
+            "after a delay always",
+            "instantly above the threshold frequency",
+            "only in darkness",
+            "only below threshold"
+          ],
+          "answer": 1,
+          "hint": "Observations.",
+          "explain": "No time lag."
+        },
+        {
+          "q": "Stopping potential measures…",
+          "options": [
+            "maximum kinetic energy of photoelectrons",
+            "the work function only",
+            "light intensity",
+            "the number of electrons"
+          ],
+          "answer": 0,
+          "hint": "Measurement.",
+          "explain": "eV_s = KE_max."
+        },
+        {
+          "q": "Wave theory failed to explain…",
+          "options": [
+            "interference",
+            "diffraction",
+            "the threshold frequency",
+            "refraction"
+          ],
+          "answer": 2,
+          "hint": "Evidence.",
+          "explain": "Particle nature."
+        },
+        {
+          "q": "A photon of UV has more energy than one of visible light because UV has…",
+          "options": [
+            "longer wavelength",
+            "higher frequency",
+            "lower speed",
+            "more mass"
+          ],
+          "answer": 1,
+          "hint": "Photons.",
+          "explain": "E ∝ f."
+        },
+        {
+          "q": "Converting 3.2 × 10⁻¹⁹ J to eV gives…",
+          "options": [
+            "3.2 eV",
+            "0.5 eV",
+            "2 eV",
+            "5.1 eV"
+          ],
+          "answer": 2,
+          "hint": "Units.",
+          "explain": "÷ 1.6 × 10⁻¹⁹."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A photon of frequency 5 × 10¹⁴ Hz has energy about…",
+          "options": [
+            "3.3 × 10⁻¹⁹ J",
+            "3.3 × 10⁻²⁰ J",
+            "1.3 × 10⁻⁴⁸ J",
+            "5 × 10¹⁴ J"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "6.63 × 10⁻³⁴ × 5 × 10¹⁴."
+        },
+        {
+          "q": "Increasing light frequency above threshold increases…",
+          "options": [
+            "maximum kinetic energy of electrons",
+            "number of electrons only",
+            "the work function",
+            "the threshold"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "KE_max rises."
+        },
+        {
+          "q": "The work function is measured in…",
+          "options": [
+            "volts",
+            "hertz",
+            "metres",
+            "joules or electronvolts"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Energy."
+        },
+        {
+          "q": "A metal with work function 2 eV illuminated by 5 eV photons emits electrons with KE_max…",
+          "options": [
+            "3 eV",
+            "7 eV",
+            "2 eV",
+            "5 eV"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "5 − 2."
+        },
+        {
+          "q": "Light below the threshold frequency, however bright, causes…",
+          "options": [
+            "no photoemission",
+            "strong photoemission",
+            "delayed emission",
+            "heating only to emission"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Frequency matters."
+        },
+        {
+          "q": "A photocell current increases with…",
+          "options": [
+            "frequency below threshold",
+            "darkness",
+            "light intensity above threshold",
+            "the work function"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "More photons."
+        },
+        {
+          "q": "The photoelectric effect is used in…",
+          "options": [
+            "loudspeakers",
+            "transformers",
+            "solar cells and light sensors",
+            "fuses"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Applications."
+        },
+        {
+          "q": "A graph of KE_max against frequency has gradient…",
+          "options": [
+            "φ",
+            "e",
+            "f₀",
+            "h"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Planck constant."
         }
       ]
     },
@@ -1991,6 +6132,224 @@
           "answer": 3,
           "hint": "hf = ΔE.",
           "explain": "Higher frequency."
+        },
+        {
+          "q": "Electrons in atoms occupy…",
+          "options": [
+            "any energy",
+            "discrete energy levels",
+            "only the nucleus",
+            "continuous bands always"
+          ],
+          "answer": 1,
+          "hint": "Atoms.",
+          "explain": "Quantised."
+        },
+        {
+          "q": "When an electron drops to a lower level it…",
+          "options": [
+            "absorbs a photon",
+            "gains mass",
+            "leaves the atom",
+            "emits a photon"
+          ],
+          "answer": 3,
+          "hint": "Emission.",
+          "explain": "Energy released."
+        },
+        {
+          "q": "Photon energy for a transition equals…",
+          "options": [
+            "the sum of levels",
+            "the difference between energy levels",
+            "the lowest level only",
+            "zero"
+          ],
+          "answer": 1,
+          "hint": "Transitions.",
+          "explain": "ΔE = hf."
+        },
+        {
+          "q": "An emission spectrum consists of…",
+          "options": [
+            "bright lines on a dark background",
+            "dark lines on a bright background",
+            "a continuous rainbow only",
+            "no lines"
+          ],
+          "answer": 0,
+          "hint": "Spectra.",
+          "explain": "Emission."
+        },
+        {
+          "q": "The ground state is the…",
+          "options": [
+            "lowest energy level",
+            "highest level",
+            "ionised state",
+            "excited state"
+          ],
+          "answer": 0,
+          "hint": "Atoms.",
+          "explain": "Most stable."
+        },
+        {
+          "q": "Ionisation energy is the energy needed to…",
+          "options": [
+            "excite an electron slightly",
+            "remove an electron completely from an atom",
+            "add an electron",
+            "split the nucleus"
+          ],
+          "answer": 1,
+          "hint": "Atoms.",
+          "explain": "Remove electron."
+        },
+        {
+          "q": "The de Broglie wavelength λ =",
+          "options": [
+            "p/h",
+            "h/p",
+            "hp",
+            "h/m only"
+          ],
+          "answer": 1,
+          "hint": "Wave–particle duality.",
+          "explain": "Momentum."
+        },
+        {
+          "q": "Fluorescent tubes work by…",
+          "options": [
+            "mercury atoms emitting UV that excites a phosphor",
+            "burning gas",
+            "heating a filament",
+            "reflecting sunlight"
+          ],
+          "answer": 0,
+          "hint": "Applications.",
+          "explain": "Phosphor coating."
+        },
+        {
+          "q": "Excitation occurs when an electron…",
+          "options": [
+            "leaves the atom",
+            "moves to a higher energy level",
+            "joins the nucleus",
+            "loses energy"
+          ],
+          "answer": 1,
+          "hint": "Atoms.",
+          "explain": "Absorbs energy."
+        },
+        {
+          "q": "The electronvolt is the energy gained by an electron accelerated through…",
+          "options": [
+            "1 kV",
+            "1 J",
+            "1 V",
+            "100 V"
+          ],
+          "answer": 2,
+          "hint": "Units.",
+          "explain": "1.6 × 10⁻¹⁹ J."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A transition from −1.5 eV to −3.4 eV emits a photon of…",
+          "options": [
+            "4.9 eV",
+            "3.4 eV",
+            "1.5 eV",
+            "1.9 eV"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Difference."
+        },
+        {
+          "q": "Electron diffraction shows electrons behave as…",
+          "options": [
+            "only particles",
+            "photons",
+            "nuclei",
+            "waves"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Wave behaviour."
+        },
+        {
+          "q": "An electron with momentum 6.63 × 10⁻²⁴ kg m s⁻¹ has de Broglie wavelength…",
+          "options": [
+            "1 × 10⁻¹⁰ m",
+            "1 × 10⁻²⁴ m",
+            "6.63 × 10⁻¹⁰ m",
+            "1 × 10¹⁰ m"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "h ÷ p."
+        },
+        {
+          "q": "Energy levels are given negative values because…",
+          "options": [
+            "electrons have negative mass",
+            "energy is lost",
+            "zero is defined as the ionised state",
+            "atoms are unstable"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Reference."
+        },
+        {
+          "q": "The number of possible photons from transitions among 3 levels is…",
+          "options": [
+            "2",
+            "3",
+            "6",
+            "1"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "3→2, 3→1, 2→1."
+        },
+        {
+          "q": "The photoelectric effect shows light behaves as…",
+          "options": [
+            "only waves",
+            "particles",
+            "sound",
+            "heat"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Photons."
+        },
+        {
+          "q": "Line spectra are evidence for…",
+          "options": [
+            "discrete energy levels",
+            "continuous energies",
+            "nuclear fission",
+            "gravity"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Quantisation."
+        },
+        {
+          "q": "Increasing an electron's speed makes its de Broglie wavelength…",
+          "options": [
+            "longer",
+            "unchanged",
+            "shorter",
+            "zero"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "λ ∝ 1/p."
         }
       ]
     },
@@ -2089,6 +6448,224 @@
           "answer": 1,
           "hint": "Safe, detectable.",
           "explain": "Short half-life, gamma."
+        },
+        {
+          "q": "Activity A =",
+          "options": [
+            "N/λ",
+            "λ/N",
+            "λN",
+            "N²"
+          ],
+          "answer": 2,
+          "hint": "Activity.",
+          "explain": "Decay rate."
+        },
+        {
+          "q": "The decay constant λ relates to half-life by…",
+          "options": [
+            "λ = ln 2 / T½",
+            "λ = T½ ln 2",
+            "λ = 2T½",
+            "λ = 1/T½"
+          ],
+          "answer": 0,
+          "hint": "Half-life.",
+          "explain": "0.693/T½."
+        },
+        {
+          "q": "N =",
+          "options": [
+            "N₀e^(λt)",
+            "N₀e^(−λt)",
+            "N₀λt",
+            "N₀/λt"
+          ],
+          "answer": 1,
+          "hint": "Decay law.",
+          "explain": "Exponential."
+        },
+        {
+          "q": "Radioactive decay is…",
+          "options": [
+            "predictable for each nucleus",
+            "random and spontaneous",
+            "affected by temperature",
+            "caused by light"
+          ],
+          "answer": 1,
+          "hint": "Nature.",
+          "explain": "Random."
+        },
+        {
+          "q": "Beta radiation is stopped by…",
+          "options": [
+            "paper",
+            "thick lead only",
+            "a few millimetres of aluminium",
+            "air only"
+          ],
+          "answer": 2,
+          "hint": "Penetration.",
+          "explain": "Medium."
+        },
+        {
+          "q": "Gamma radiation is reduced by…",
+          "options": [
+            "paper",
+            "thick lead or concrete",
+            "skin",
+            "thin aluminium"
+          ],
+          "answer": 1,
+          "hint": "Penetration.",
+          "explain": "Most penetrating."
+        },
+        {
+          "q": "In alpha decay, the mass number falls by…",
+          "options": [
+            "2",
+            "1",
+            "0",
+            "4"
+          ],
+          "answer": 3,
+          "hint": "Decay equations.",
+          "explain": "Helium nucleus."
+        },
+        {
+          "q": "In alpha decay, the atomic number falls by…",
+          "options": [
+            "4",
+            "1",
+            "2",
+            "0"
+          ],
+          "answer": 2,
+          "hint": "Decay equations.",
+          "explain": "Two protons."
+        },
+        {
+          "q": "In beta-minus decay, the atomic number…",
+          "options": [
+            "decreases by 1",
+            "stays the same",
+            "increases by 2",
+            "increases by 1"
+          ],
+          "answer": 3,
+          "hint": "Decay equations.",
+          "explain": "n → p."
+        },
+        {
+          "q": "Carbon dating uses the isotope…",
+          "options": [
+            "carbon-12",
+            "uranium-238",
+            "carbon-14",
+            "iodine-131"
+          ],
+          "answer": 2,
+          "hint": "Applications.",
+          "explain": "Dating."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "After 3 half-lives the fraction remaining is…",
+          "options": [
+            "1/3",
+            "1/8",
+            "1/6",
+            "1/9"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "(½)³."
+        },
+        {
+          "q": "A half-life of 10 days means λ ≈",
+          "options": [
+            "0.069 day⁻¹",
+            "10 day⁻¹",
+            "0.1 day⁻¹",
+            "6.9 day⁻¹"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "0.693 ÷ 10."
+        },
+        {
+          "q": "Gamma emission changes the nucleus's…",
+          "options": [
+            "energy only",
+            "mass number",
+            "atomic number",
+            "charge"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "No change in A or Z."
+        },
+        {
+          "q": "The becquerel equals…",
+          "options": [
+            "one decay per minute",
+            "one joule",
+            "one gray",
+            "one decay per second"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Bq."
+        },
+        {
+          "q": "800 nuclei after 2 half-lives become…",
+          "options": [
+            "400",
+            "100",
+            "200",
+            "600"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "800 ÷ 4."
+        },
+        {
+          "q": "Smoke detectors use…",
+          "options": [
+            "gamma sources",
+            "beta sources",
+            "neutron sources",
+            "alpha sources"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Ionise air."
+        },
+        {
+          "q": "A graph of ln A against t has gradient…",
+          "options": [
+            "λ",
+            "T½",
+            "−1/λ",
+            "−λ"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Linear decay."
+        },
+        {
+          "q": "Iodine-131 is used medically for…",
+          "options": [
+            "bone fractures",
+            "dating rocks",
+            "smoke detection",
+            "thyroid treatment and imaging"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Thyroid absorbs iodine."
         }
       ]
     },
@@ -2187,6 +6764,224 @@
           "answer": 1,
           "hint": "Positive nuclei.",
           "explain": "Electrostatic repulsion."
+        },
+        {
+          "q": "E = mc² links…",
+          "options": [
+            "force and mass",
+            "charge and energy",
+            "mass and energy",
+            "speed and time"
+          ],
+          "answer": 2,
+          "hint": "Mass–energy.",
+          "explain": "Equivalence."
+        },
+        {
+          "q": "Mass defect is the difference between…",
+          "options": [
+            "protons and electrons",
+            "two isotopes",
+            "atoms and molecules",
+            "the mass of separate nucleons and the nucleus"
+          ],
+          "answer": 3,
+          "hint": "Mass defect.",
+          "explain": "Missing mass."
+        },
+        {
+          "q": "Binding energy is the energy needed to…",
+          "options": [
+            "add an electron",
+            "separate a nucleus into its nucleons",
+            "ionise an atom",
+            "melt a solid"
+          ],
+          "answer": 1,
+          "hint": "Binding energy.",
+          "explain": "Split fully."
+        },
+        {
+          "q": "Fission is…",
+          "options": [
+            "joining light nuclei",
+            "splitting a heavy nucleus into smaller ones",
+            "emitting light",
+            "ionising atoms"
+          ],
+          "answer": 1,
+          "hint": "Fission.",
+          "explain": "Heavy nuclei."
+        },
+        {
+          "q": "Fusion is…",
+          "options": [
+            "splitting heavy nuclei",
+            "joining light nuclei to form a heavier one",
+            "emitting alpha particles",
+            "cooling plasma"
+          ],
+          "answer": 1,
+          "hint": "Fusion.",
+          "explain": "Light nuclei."
+        },
+        {
+          "q": "A chain reaction occurs when…",
+          "options": [
+            "electrons collide",
+            "gamma rays are absorbed",
+            "neutrons from fission cause further fissions",
+            "protons escape"
+          ],
+          "answer": 2,
+          "hint": "Fission.",
+          "explain": "Self-sustaining."
+        },
+        {
+          "q": "Critical mass is the…",
+          "options": [
+            "maximum mass of fuel",
+            "mass of one neutron",
+            "minimum mass needed for a sustained chain reaction",
+            "mass of a control rod"
+          ],
+          "answer": 2,
+          "hint": "Fission.",
+          "explain": "Sustained."
+        },
+        {
+          "q": "Coolant in a reactor…",
+          "options": [
+            "removes heat to generate electricity",
+            "absorbs neutrons",
+            "slows electrons",
+            "shields gamma"
+          ],
+          "answer": 0,
+          "hint": "Reactors.",
+          "explain": "Heat transfer."
+        },
+        {
+          "q": "1 u is equivalent to about…",
+          "options": [
+            "931.5 MeV",
+            "1 MeV",
+            "9.31 eV",
+            "1 J"
+          ],
+          "answer": 0,
+          "hint": "Units.",
+          "explain": "Atomic mass unit."
+        },
+        {
+          "q": "Nuclear waste is dangerous because…",
+          "options": [
+            "it is cold",
+            "it remains radioactive for a long time",
+            "it is light",
+            "it is harmless after a day"
+          ],
+          "answer": 1,
+          "hint": "Safety.",
+          "explain": "Long half-lives."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Uranium-235 fission is usually triggered by…",
+          "options": [
+            "fast electrons",
+            "gamma rays",
+            "slow (thermal) neutrons",
+            "protons"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Moderated neutrons."
+        },
+        {
+          "q": "Graphite or water in a reactor acts as…",
+          "options": [
+            "a control rod",
+            "fuel",
+            "a moderator",
+            "shielding only"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Slows neutrons."
+        },
+        {
+          "q": "Boron or cadmium control rods…",
+          "options": [
+            "release neutrons",
+            "speed up neutrons",
+            "absorb neutrons",
+            "generate heat"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Control reaction rate."
+        },
+        {
+          "q": "Iron-56 has…",
+          "options": [
+            "the lowest binding energy",
+            "no binding energy",
+            "unstable nuclei",
+            "one of the highest binding energies per nucleon"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Peak of the curve."
+        },
+        {
+          "q": "Fusion in the Sun converts…",
+          "options": [
+            "helium into iron only",
+            "uranium into lead",
+            "hydrogen into helium",
+            "carbon into oxygen"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Proton–proton chain."
+        },
+        {
+          "q": "A mass defect of 0.001 u corresponds to about…",
+          "options": [
+            "931.5 MeV",
+            "9.3 MeV",
+            "0.0093 MeV",
+            "0.93 MeV"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "0.001 × 931.5."
+        },
+        {
+          "q": "Fusion is hard to achieve on Earth because it needs…",
+          "options": [
+            "extremely high temperatures and pressures",
+            "low temperatures",
+            "heavy nuclei",
+            "no fuel"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Overcome repulsion."
+        },
+        {
+          "q": "The reactor's thick concrete shield protects against…",
+          "options": [
+            "heat only",
+            "sound",
+            "gamma rays and neutrons",
+            "light"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Radiation shielding."
         }
       ]
     },
@@ -2285,6 +7080,224 @@
           "answer": 2,
           "hint": "Light travels.",
           "explain": "Distance."
+        },
+        {
+          "q": "Hubble's law states v =",
+          "options": [
+            "H₀d",
+            "d/H₀",
+            "H₀/d",
+            "H₀d²"
+          ],
+          "answer": 0,
+          "hint": "Hubble.",
+          "explain": "Recession speed."
+        },
+        {
+          "q": "Redshift z ≈",
+          "options": [
+            "c/v",
+            "vc",
+            "v/c",
+            "λ/v"
+          ],
+          "answer": 2,
+          "hint": "Doppler.",
+          "explain": "Small speeds."
+        },
+        {
+          "q": "A star's life is mostly spent on the…",
+          "options": [
+            "white dwarf stage",
+            "red giant stage",
+            "black hole stage",
+            "main sequence"
+          ],
+          "answer": 3,
+          "hint": "Stellar evolution.",
+          "explain": "Hydrogen fusion."
+        },
+        {
+          "q": "Wien's law states λ_max T =",
+          "options": [
+            "constant",
+            "zero",
+            "T²",
+            "λ only"
+          ],
+          "answer": 0,
+          "hint": "Black bodies.",
+          "explain": "Peak wavelength."
+        },
+        {
+          "q": "The Stefan–Boltzmann law: luminosity L =",
+          "options": [
+            "σT",
+            "4πrσT²",
+            "σT⁴ only",
+            "4πr²σT⁴"
+          ],
+          "answer": 3,
+          "hint": "Black bodies.",
+          "explain": "Power output."
+        },
+        {
+          "q": "A white dwarf forms from a star…",
+          "options": [
+            "like the Sun after its red giant stage",
+            "much more massive",
+            "that never fused",
+            "that exploded as a supernova"
+          ],
+          "answer": 0,
+          "hint": "Stellar evolution.",
+          "explain": "Low-mass end."
+        },
+        {
+          "q": "A supernova occurs when…",
+          "options": [
+            "a massive star's core collapses",
+            "a small star cools",
+            "planets collide",
+            "comets explode"
+          ],
+          "answer": 0,
+          "hint": "Stellar evolution.",
+          "explain": "Explosion."
+        },
+        {
+          "q": "A neutron star is…",
+          "options": [
+            "a gas giant",
+            "a cold planet",
+            "extremely dense and made mostly of neutrons",
+            "a comet"
+          ],
+          "answer": 2,
+          "hint": "Remnants.",
+          "explain": "Dense core."
+        },
+        {
+          "q": "The age of the universe is roughly…",
+          "options": [
+            "H₀",
+            "H₀²",
+            "1/H₀",
+            "c/H₀²"
+          ],
+          "answer": 2,
+          "hint": "Cosmology.",
+          "explain": "Hubble time."
+        },
+        {
+          "q": "A parsec is about…",
+          "options": [
+            "3.26 light-years",
+            "1 light-year",
+            "1 AU",
+            "100 light-years"
+          ],
+          "answer": 0,
+          "hint": "Distances.",
+          "explain": "Parallax."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The cosmic microwave background supports the…",
+          "options": [
+            "Big Bang theory",
+            "steady state theory",
+            "geocentric model",
+            "flat Earth"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Relic radiation."
+        },
+        {
+          "q": "Blueshift indicates a source is…",
+          "options": [
+            "moving away",
+            "moving towards us",
+            "stationary",
+            "getting colder"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Shorter wavelength."
+        },
+        {
+          "q": "A black hole is a region where…",
+          "options": [
+            "gravity is zero",
+            "light is fastest",
+            "escape velocity exceeds the speed of light",
+            "stars are born"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Event horizon."
+        },
+        {
+          "q": "Absolute magnitude is the brightness at a distance of…",
+          "options": [
+            "1 parsec",
+            "1 light-year",
+            "100 AU",
+            "10 parsecs"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Standard distance."
+        },
+        {
+          "q": "The Hertzsprung–Russell diagram plots luminosity against…",
+          "options": [
+            "mass",
+            "temperature",
+            "distance",
+            "age"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "HR diagram."
+        },
+        {
+          "q": "Stellar parallax measures…",
+          "options": [
+            "star temperatures",
+            "star masses",
+            "galaxy speeds",
+            "distances to nearby stars"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Apparent shift."
+        },
+        {
+          "q": "An astronomical unit is the mean distance from…",
+          "options": [
+            "the Earth to the Moon",
+            "the Earth to the Sun",
+            "the Sun to Pluto",
+            "the Sun to the nearest star"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "AU."
+        },
+        {
+          "q": "Dark matter is inferred from…",
+          "options": [
+            "galaxy rotation curves",
+            "visible starlight",
+            "solar wind",
+            "comet tails"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Missing mass."
         }
       ]
     },
@@ -2383,6 +7396,224 @@
           "answer": 3,
           "hint": "Safety principle.",
           "explain": "As low as reasonably achievable."
+        },
+        {
+          "q": "X-rays are produced when…",
+          "options": [
+            "light passes through glass",
+            "fast electrons hit a metal target",
+            "sound waves reflect",
+            "magnets spin"
+          ],
+          "answer": 1,
+          "hint": "X-ray tubes.",
+          "explain": "Bremsstrahlung."
+        },
+        {
+          "q": "The acoustic impedance Z =",
+          "options": [
+            "ρ/c",
+            "c/ρ",
+            "ρc²",
+            "ρc"
+          ],
+          "answer": 3,
+          "hint": "Ultrasound.",
+          "explain": "Density × speed."
+        },
+        {
+          "q": "A coupling gel is used in ultrasound to…",
+          "options": [
+            "increase reflection",
+            "reduce reflection at the skin",
+            "cool the probe",
+            "stop X-rays"
+          ],
+          "answer": 1,
+          "hint": "Ultrasound.",
+          "explain": "Matching impedance."
+        },
+        {
+          "q": "A CT scan builds…",
+          "options": [
+            "3D images from many X-ray slices",
+            "images using sound only",
+            "images from magnets only",
+            "no images"
+          ],
+          "answer": 0,
+          "hint": "Imaging.",
+          "explain": "Computed tomography."
+        },
+        {
+          "q": "MRI uses…",
+          "options": [
+            "strong magnetic fields and radio waves",
+            "X-rays",
+            "ultrasound",
+            "gamma rays"
+          ],
+          "answer": 0,
+          "hint": "Imaging.",
+          "explain": "No ionising radiation."
+        },
+        {
+          "q": "A gamma camera detects…",
+          "options": [
+            "X-rays from outside",
+            "gamma rays from a tracer in the body",
+            "ultrasound",
+            "visible light"
+          ],
+          "answer": 1,
+          "hint": "Nuclear medicine.",
+          "explain": "Tracers."
+        },
+        {
+          "q": "Technetium-99m is useful as a tracer because it…",
+          "options": [
+            "emits alpha particles",
+            "has a long half-life",
+            "emits gamma rays and has a short half-life",
+            "is not radioactive"
+          ],
+          "answer": 2,
+          "hint": "Tracers.",
+          "explain": "6 hours."
+        },
+        {
+          "q": "The intensity of X-rays through a material decreases…",
+          "options": [
+            "linearly to zero",
+            "exponentially with thickness",
+            "not at all",
+            "increases"
+          ],
+          "answer": 1,
+          "hint": "Attenuation.",
+          "explain": "I = I₀e^(−μx)."
+        },
+        {
+          "q": "PET scanning detects…",
+          "options": [
+            "ultrasound echoes",
+            "gamma photons from positron annihilation",
+            "magnetic fields only",
+            "X-ray shadows"
+          ],
+          "answer": 1,
+          "hint": "Imaging.",
+          "explain": "Pairs of photons."
+        },
+        {
+          "q": "Radiotherapy uses radiation to…",
+          "options": [
+            "build bones",
+            "cool tissues",
+            "destroy cancer cells",
+            "improve eyesight"
+          ],
+          "answer": 2,
+          "hint": "Treatment.",
+          "explain": "Targeted."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "An A-scan in ultrasound gives…",
+          "options": [
+            "a 3D image",
+            "a colour photograph",
+            "distance information from echo timing",
+            "an X-ray shadow"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Amplitude scan."
+        },
+        {
+          "q": "A contrast medium such as barium is used to…",
+          "options": [
+            "stop X-rays entirely",
+            "cool patients",
+            "replace ultrasound",
+            "make soft tissues visible on X-rays"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Absorbs X-rays."
+        },
+        {
+          "q": "The piezoelectric effect is used in…",
+          "options": [
+            "X-ray tubes",
+            "MRI magnets",
+            "gamma cameras",
+            "ultrasound transducers"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Crystal vibration."
+        },
+        {
+          "q": "The half-value thickness is the thickness that…",
+          "options": [
+            "stops all X-rays",
+            "halves the X-ray intensity",
+            "doubles intensity",
+            "absorbs no X-rays"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Attenuation."
+        },
+        {
+          "q": "The sievert measures…",
+          "options": [
+            "biological effect of radiation",
+            "activity",
+            "energy only",
+            "half-life"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Dose equivalent."
+        },
+        {
+          "q": "Endoscopes use…",
+          "options": [
+            "optical fibres",
+            "ultrasound only",
+            "X-rays",
+            "magnets"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Total internal reflection."
+        },
+        {
+          "q": "Ultrasound reflects strongly at boundaries with…",
+          "options": [
+            "the same impedance",
+            "no density change",
+            "air only inside the probe",
+            "a large difference in acoustic impedance"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Mismatch."
+        },
+        {
+          "q": "The effective half-life of a tracer combines…",
+          "options": [
+            "only the physical half-life",
+            "only the biological half-life",
+            "physical and biological half-lives",
+            "the dose and activity"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "1/T_eff = 1/T_p + 1/T_b."
         }
       ]
     }
