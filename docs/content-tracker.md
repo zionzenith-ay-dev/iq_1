@@ -26,7 +26,7 @@
 | **MindGames** (games) | 5 | 0 | 5 | 0 | 0 | 5 of 5 playable (steps 2.2 and 3.3) | `░░░░░░░░░░` |
 | **Olympiad, resources, skill graph** | 6 | 0 | 0 | 0 | 6 | see §6 | `░░░░░░░░░░` |
 
-Practice and quiz questions written: **9390** StudyMate practice · **3848** StudyMate end-of-topic quiz · **513** TechKids quiz · **246** EdNet quiz.
+Practice and quiz questions written: **9630** StudyMate practice · **4040** StudyMate end-of-topic quiz · **513** TechKids quiz · **246** EdNet quiz.
 
 ## 2. StudyMate
 
@@ -593,7 +593,7 @@ _Coming later:_ Labs and simulations where useful · More practice items (40+ pe
 | **Economics** | ✅ Complete | 25 | 25 | 0 | 125 | — | `██████████` 100% |
 | **Biology** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
 | **Chemistry** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
-| **Civic Education** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **Civic Education** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
 | **Computer Science** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
 | **English Language** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
 | **Financial Accounting** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
@@ -776,32 +776,32 @@ _Coming later:_ Labs and simulations where useful · More practice items (40+ pe
 
 | # | Topic | Time | Lesson | Practice | Quiz | Status |
 |---|---|---|---|---|---|---|
-| 1 | Values and citizenship | 30 min | ✅ | 5 | — | ✅ Complete |
-| 2 | Human rights | 30 min | ✅ | 5 | — | ✅ Complete |
-| 3 | Rule of law | 30 min | ✅ | 5 | — | ✅ Complete |
-| 4 | Democracy | 30 min | ✅ | 5 | — | ✅ Complete |
-| 5 | National consciousness | 30 min | ✅ | 5 | — | ✅ Complete |
-| 6 | Drug abuse and social issues | 30 min | ✅ | 5 | — | ✅ Complete |
-| 7 | Civic education: meaning and objectives | 20 min | ✅ | 5 | — | ✅ Complete |
-| 8 | Citizenship: acquisition and duties | 20 min | ✅ | 5 | — | ✅ Complete |
-| 9 | Popular participation | 20 min | ✅ | 5 | — | ✅ Complete |
-| 10 | Political apathy | 20 min | ✅ | 5 | — | ✅ Complete |
-| 11 | Public service and civil service | 20 min | ✅ | 5 | — | ✅ Complete |
-| 12 | Responsible parenthood | 20 min | ✅ | 5 | — | ✅ Complete |
-| 13 | HIV/AIDS and public health | 20 min | ✅ | 5 | — | ✅ Complete |
-| 14 | Youth empowerment and skills acquisition | 20 min | ✅ | 5 | — | ✅ Complete |
-| 15 | Freedom of information and the press | 20 min | ✅ | 5 | — | ✅ Complete |
-| 16 | Traffic regulations and road safety | 20 min | ✅ | 5 | — | ✅ Complete |
-| 17 | Inter-group relations and national integration | 20 min | ✅ | 5 | — | ✅ Complete |
-| 18 | Cultism, kidnapping and insecurity | 20 min | ✅ | 5 | — | ✅ Complete |
-| 19 | Public property and its protection | 20 min | ✅ | 5 | — | ✅ Complete |
-| 20 | Constitutional democracy | 20 min | ✅ | 5 | — | ✅ Complete |
-| 21 | Taxation and the citizen | 20 min | ✅ | 5 | — | ✅ Complete |
-| 22 | Leadership and accountability | 20 min | ✅ | 5 | — | ✅ Complete |
-| 23 | Human trafficking and migration | 20 min | ✅ | 5 | — | ✅ Complete |
-| 24 | Environmental citizenship and climate change | 20 min | ✅ | 5 | — | ✅ Complete |
+| 1 | Values and citizenship | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 2 | Human rights | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 3 | Rule of law | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 4 | Democracy | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 5 | National consciousness | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 6 | Drug abuse and social issues | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 7 | Civic education: meaning and objectives | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 8 | Citizenship: acquisition and duties | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 9 | Popular participation | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 10 | Political apathy | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 11 | Public service and civil service | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 12 | Responsible parenthood | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 13 | HIV/AIDS and public health | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 14 | Youth empowerment and skills acquisition | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 15 | Freedom of information and the press | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 16 | Traffic regulations and road safety | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 17 | Inter-group relations and national integration | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 18 | Cultism, kidnapping and insecurity | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 19 | Public property and its protection | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 20 | Constitutional democracy | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 21 | Taxation and the citizen | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 22 | Leadership and accountability | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 23 | Human trafficking and migration | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 24 | Environmental citizenship and climate change | 20 min | ✅ | 15 | 8 | ✅ Complete |
 
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+_Coming later:_ Labs and simulations where useful · More practice items (40+ per topic) and spaced review
 
 </details>
 
