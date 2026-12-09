@@ -26,7 +26,7 @@
 | **MindGames** (games) | 5 | 0 | 5 | 0 | 0 | 5 of 5 playable (steps 2.2 and 3.3) | `░░░░░░░░░░` |
 | **Olympiad, resources, skill graph** | 6 | 0 | 0 | 0 | 6 | see §6 | `░░░░░░░░░░` |
 
-Practice and quiz questions written: **5540** StudyMate practice · **768** StudyMate end-of-topic quiz · **513** TechKids quiz · **246** EdNet quiz.
+Practice and quiz questions written: **5780** StudyMate practice · **960** StudyMate end-of-topic quiz · **513** TechKids quiz · **246** EdNet quiz.
 
 ## 2. StudyMate
 
@@ -38,7 +38,7 @@ Practice and quiz questions written: **5540** StudyMate practice · **768** Stud
 | **Cultural and Creative Arts** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
 | **English Language** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
 | **Mathematics** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
-| **Quantitative Reasoning** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **Quantitative Reasoning** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
 | **Social Studies** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
 | **Verbal Reasoning** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
 
@@ -178,32 +178,32 @@ _Coming later:_ Labs and simulations where useful · More practice items (40+ pe
 
 | # | Topic | Time | Lesson | Practice | Quiz | Status |
 |---|---|---|---|---|---|---|
-| 1 | Counting and comparing groups | 15 min | ✅ | 5 | — | ✅ Complete |
-| 2 | Shape patterns | 20 min | ✅ | 5 | — | ✅ Complete |
-| 3 | Sorting and matching | 15 min | ✅ | 5 | — | ✅ Complete |
-| 4 | Number lines | 15 min | ✅ | 5 | — | ✅ Complete |
-| 5 | Picture graphs and tallies | 15 min | ✅ | 5 | — | ✅ Complete |
-| 6 | Position and direction puzzles | 15 min | ✅ | 5 | — | ✅ Complete |
-| 7 | Before, after and between | 15 min | ✅ | 5 | — | ✅ Complete |
-| 8 | Adding and taking away stories | 15 min | ✅ | 5 | — | ✅ Complete |
-| 9 | Number patterns | 20 min | ✅ | 5 | — | ✅ Complete |
-| 10 | Missing numbers | 20 min | ✅ | 5 | — | ✅ Complete |
-| 11 | Measures and money reasoning | 20 min | ✅ | 5 | — | ✅ Complete |
-| 12 | Times tables puzzles | 20 min | ✅ | 5 | — | ✅ Complete |
-| 13 | Odd one out with numbers | 20 min | ✅ | 5 | — | ✅ Complete |
-| 14 | Shapes and symmetry | 20 min | ✅ | 5 | — | ✅ Complete |
-| 15 | Time and calendar puzzles | 20 min | ✅ | 5 | — | ✅ Complete |
-| 16 | Reading tables and charts | 20 min | ✅ | 5 | — | ✅ Complete |
-| 17 | Number analogies | 20 min | ✅ | 5 | — | ✅ Complete |
-| 18 | Simple operations puzzles | 20 min | ✅ | 5 | — | ✅ Complete |
-| 19 | Number machines and codes | 20 min | ✅ | 5 | — | ✅ Complete |
-| 20 | Fractions, decimals and percentages | 20 min | ✅ | 5 | — | ✅ Complete |
-| 21 | Ratio and proportion | 20 min | ✅ | 5 | — | ✅ Complete |
-| 22 | Symbols and unknowns | 20 min | ✅ | 5 | — | ✅ Complete |
-| 23 | Spatial reasoning | 20 min | ✅ | 5 | — | ✅ Complete |
-| 24 | Speed, distance and time | 20 min | ✅ | 5 | — | ✅ Complete |
+| 1 | Counting and comparing groups | 15 min | ✅ | 15 | 8 | ✅ Complete |
+| 2 | Shape patterns | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 3 | Sorting and matching | 15 min | ✅ | 15 | 8 | ✅ Complete |
+| 4 | Number lines | 15 min | ✅ | 15 | 8 | ✅ Complete |
+| 5 | Picture graphs and tallies | 15 min | ✅ | 15 | 8 | ✅ Complete |
+| 6 | Position and direction puzzles | 15 min | ✅ | 15 | 8 | ✅ Complete |
+| 7 | Before, after and between | 15 min | ✅ | 15 | 8 | ✅ Complete |
+| 8 | Adding and taking away stories | 15 min | ✅ | 15 | 8 | ✅ Complete |
+| 9 | Number patterns | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 10 | Missing numbers | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 11 | Measures and money reasoning | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 12 | Times tables puzzles | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 13 | Odd one out with numbers | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 14 | Shapes and symmetry | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 15 | Time and calendar puzzles | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 16 | Reading tables and charts | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 17 | Number analogies | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 18 | Simple operations puzzles | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 19 | Number machines and codes | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 20 | Fractions, decimals and percentages | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 21 | Ratio and proportion | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 22 | Symbols and unknowns | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 23 | Spatial reasoning | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 24 | Speed, distance and time | 20 min | ✅ | 15 | 8 | ✅ Complete |
 
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+_Coming later:_ Labs and simulations where useful · More practice items (40+ per topic) and spaced review
 
 </details>
 
