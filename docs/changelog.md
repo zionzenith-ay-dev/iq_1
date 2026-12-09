@@ -6,6 +6,8 @@
 ## Unreleased
 
 ### Added
+- **StudyMate quizzes and more practice:** every one of the 916 topics in all 38 subjects now has an 8-question end-of-topic quiz (no hints, 80% to pass, results saved and shown on the subject page) and 15 practice questions, answered in rounds of 5. That is 16,488 new questions: 13,740 practice and 7,328 quiz questions in total. Database: migration 238.
+- **Demo data with Composer:** [local-setup.md](./local-setup.md) shows how to set up, migrate, seed the demo and serve with Composer scripts.
 - **Runs on MySQL and older MariaDB:** IDs are now `CHAR(36)` instead of the `UUID` type, so the database can be MariaDB 10.4+ or MySQL 8.0.19+ (XAMPP, cPanel, Amazon RDS, Azure Database for MySQL). Existing databases convert automatically on the next `php scripts/db-migrate.php`; no data changes. CI now also tests MySQL 8.4.
 - **Hosting guide for cPanel, VPS, AWS and Azure:** step-by-step installs for cPanel shared hosting (with or without a terminal), cPanel/WHM on a VPS, a plain Ubuntu VPS, and AWS and Azure (one server or managed services). See [hosting-guide.md](./hosting-guide.md).
 - **Cloud settings:** `DB_SSL_CA` for encrypted database connections, `rediss://` for Redis over TLS, and `TRUSTED_PROXIES` so rate limits see the real visitor behind a load balancer.

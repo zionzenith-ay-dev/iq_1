@@ -316,6 +316,41 @@
 
 ---
 
+#### PL-050 — Composer demo-data docs; StudyMate quizzes and 15 practice questions for every topic
+
+**Prompt (verbatim):**
+
+> add these composer commands to the local-setup doc
+>
+> then add the remaining content to the studymate
+
+**Interpretation and assumptions**
+- **"These composer commands":** the Composer scripts from the previous reply (`composer setup`, `migrate`, `seed-demo`, `serve`, `migrate:status`). They go in `docs/local-setup.md` as a section on loading the demo data.
+- **"The remaining content":** every StudyMate topic already had a lesson and 5 practice questions. What was missing was a way to check a topic was learnt and enough practice to build it. I asked which to add; the answer was **"Quiz + 10 more practice (Recommended)"**: an 8-question end-of-topic quiz and 10 more practice questions for every topic in all 38 subjects.
+- **Quiz rules:** no hints, 80% to pass, new questions only (a quiz question must not repeat or reword a practice question).
+- **Longer practice:** 15 questions on one page is too long for young learners, so practice is answered in rounds of 5.
+- **Accuracy:** questions follow each topic's key points and level. Nigerian context is used where it helps (naira, states, agencies, exams). Numbers in calculations were checked.
+
+**What changed**
+- **Docs:** `docs/local-setup.md` has "Load the demo data with Composer".
+- **Quiz feature:**
+  - `sm_quiz_results` table (migration 238);
+  - quiz page `public/learn/studymate/quiz.php` and handler; the subject page shows a chip for each passed quiz;
+  - `includes/studymate_functions.php`: quiz loading, scoring and results; practice rounds of 5.
+- **Content (all 38 subjects, 916 topics):**
+  - each topic now has 15 practice questions and 8 quiz questions: 9,160 new practice and 7,328 new quiz questions;
+  - totals: 13,740 practice and 7,328 quiz questions;
+  - authoring files in `scripts/dev/generators/sm_more/<level>/<subject>.txt`, merged into `content/studymate/` by `scripts/dev/generators/sm_more.py`, which refuses repeated stems and malformed lines.
+- **Review pass:** about 310 quiz questions in the 7 Elementary subjects and Middle School Basic Science, Basic Technology and Business Studies only reworded a practice question (some differed only in quote style). They were replaced with new questions. Other subjects were reviewed the same way as they were written.
+- **Checks:** content validation covers quiz items and repeated stems across practice and quiz; unit tests and an auth-smoke journey cover rounds and the quiz.
+- **Regenerated:** `docs/content-tracker.md`, `docs/functionality-summary.md`, database docs.
+
+**Verification**
+- **Tests:** `vendor/bin/phpunit --filter Studymate`: 46 tests, 7,021 assertions, all passing (1 incomplete, as before) after every subject.
+- **Merge checks:** every subject merges with 24 topics, +240 practice and 192 quiz items, with no repeated stems.
+- **Near-duplicate review:** a similarity check across practice and quiz stems was run on every subject; the remaining flags are new examples of the same skill (different numbers, words or sentences), not restatements.
+- **CI:** lint, static analysis, secret scan and MySQL 8.4 passed on the pushed commits. PHPUnit was stopped on most pushes because a newer push replaced it; it is checked on the final push.
+
 #### PL-049 — CHAR(36) IDs on every database, cPanel/VPS/AWS/Azure hosting, PR description
 
 **Prompt (verbatim):**
