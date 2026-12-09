@@ -16,7 +16,6 @@
   ],
   "coming_later": [
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)",
     "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
@@ -116,6 +115,224 @@
           "answer": 0,
           "hint": "Particles spreading.",
           "explain": "Diffusion."
+        },
+        {
+          "q": "Salt is recovered from salt water by…",
+          "options": [
+            "filtration",
+            "evaporation",
+            "decantation",
+            "sublimation"
+          ],
+          "answer": 1,
+          "hint": "Separation.",
+          "explain": "Evaporation."
+        },
+        {
+          "q": "Sand is separated from water by…",
+          "options": [
+            "evaporation",
+            "distillation",
+            "filtration",
+            "chromatography"
+          ],
+          "answer": 2,
+          "hint": "Separation.",
+          "explain": "Filtration."
+        },
+        {
+          "q": "Pure water is obtained from sea water by…",
+          "options": [
+            "distillation",
+            "filtration",
+            "decantation",
+            "chromatography"
+          ],
+          "answer": 0,
+          "hint": "Separation.",
+          "explain": "Distillation."
+        },
+        {
+          "q": "Iodine crystals can be separated from sand by…",
+          "options": [
+            "filtration",
+            "evaporation",
+            "sublimation",
+            "magnetism"
+          ],
+          "answer": 2,
+          "hint": "Separation.",
+          "explain": "Sublimation."
+        },
+        {
+          "q": "Particles in a gas…",
+          "options": [
+            "are fixed in place",
+            "are closely packed",
+            "do not move",
+            "move freely and are far apart"
+          ],
+          "answer": 3,
+          "hint": "States.",
+          "explain": "Gas."
+        },
+        {
+          "q": "Changing from solid directly to gas is…",
+          "options": [
+            "melting",
+            "condensation",
+            "freezing",
+            "sublimation"
+          ],
+          "answer": 3,
+          "hint": "Change.",
+          "explain": "Sublimation."
+        },
+        {
+          "q": "Brownian motion is evidence for…",
+          "options": [
+            "static particles",
+            "random movement of particles",
+            "chemical bonding",
+            "radioactivity"
+          ],
+          "answer": 1,
+          "hint": "Kinetic theory.",
+          "explain": "Brownian motion."
+        },
+        {
+          "q": "Iron filings are separated from sulphur by…",
+          "options": [
+            "a funnel",
+            "boiling",
+            "chromatography",
+            "a magnet"
+          ],
+          "answer": 3,
+          "hint": "Separation.",
+          "explain": "Magnetism."
+        },
+        {
+          "q": "Melting point of a pure substance is…",
+          "options": [
+            "over a wide range",
+            "sharp (fixed)",
+            "always 0 °C",
+            "zero"
+          ],
+          "answer": 1,
+          "hint": "Purity.",
+          "explain": "Sharp."
+        },
+        {
+          "q": "Liquid air is separated into oxygen and nitrogen by…",
+          "options": [
+            "filtration",
+            "fractional distillation",
+            "chromatography",
+            "crystallisation"
+          ],
+          "answer": 1,
+          "hint": "Separation.",
+          "explain": "Fractional distillation."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Gases diffuse faster than liquids because their particles…",
+          "options": [
+            "are heavier",
+            "are bigger",
+            "move faster and are far apart",
+            "are fixed"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Gas particles move freely."
+        },
+        {
+          "q": "When a gas is cooled to a liquid, the process is…",
+          "options": [
+            "evaporation",
+            "condensation",
+            "sublimation",
+            "melting"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Gas → liquid."
+        },
+        {
+          "q": "Impurities in a solid usually make its melting point…",
+          "options": [
+            "higher and sharp",
+            "unchanged",
+            "lower and over a range",
+            "zero"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Impure solids melt over a range."
+        },
+        {
+          "q": "Crystallisation is used to obtain…",
+          "options": [
+            "pure crystals of a soluble solid",
+            "gases from liquids",
+            "insoluble solids",
+            "liquids from liquids"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Crystals form on cooling."
+        },
+        {
+          "q": "Which state has a fixed shape and fixed volume?",
+          "options": [
+            "liquid",
+            "solid",
+            "gas",
+            "plasma"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Solids keep their shape."
+        },
+        {
+          "q": "Two miscible liquids with different boiling points are separated by…",
+          "options": [
+            "fractional distillation",
+            "filtration",
+            "a separating funnel",
+            "magnetism"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Boiling points differ."
+        },
+        {
+          "q": "An Rf value is calculated in…",
+          "options": [
+            "paper chromatography",
+            "distillation",
+            "filtration",
+            "sublimation"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Rf = spot distance ÷ solvent distance."
+        },
+        {
+          "q": "As temperature rises, the kinetic energy of particles…",
+          "options": [
+            "increases",
+            "decreases",
+            "stays the same",
+            "becomes zero"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Hotter particles move faster."
         }
       ]
     },
@@ -216,6 +433,224 @@
           "answer": 0,
           "hint": "Sea of electrons.",
           "explain": "Delocalised electrons carry charge."
+        },
+        {
+          "q": "Protons carry a ___ charge.",
+          "options": [
+            "negative",
+            "zero",
+            "positive",
+            "variable"
+          ],
+          "answer": 2,
+          "hint": "Particles.",
+          "explain": "Positive."
+        },
+        {
+          "q": "Neutrons are found in the…",
+          "options": [
+            "nucleus",
+            "electron shells",
+            "outside the atom",
+            "bonds"
+          ],
+          "answer": 0,
+          "hint": "Particles.",
+          "explain": "Nucleus."
+        },
+        {
+          "q": "Mass number = protons + …",
+          "options": [
+            "electrons",
+            "shells",
+            "ions",
+            "neutrons"
+          ],
+          "answer": 3,
+          "hint": "Definitions.",
+          "explain": "Neutrons."
+        },
+        {
+          "q": "An atom with 11 protons and 12 neutrons has mass number…",
+          "options": [
+            "11",
+            "12",
+            "23",
+            "1"
+          ],
+          "answer": 2,
+          "hint": "Calculation.",
+          "explain": "11 + 12."
+        },
+        {
+          "q": "The electron arrangement of sodium (Z = 11) is…",
+          "options": [
+            "2, 9",
+            "2, 8, 2",
+            "8, 2, 1",
+            "2, 8, 1"
+          ],
+          "answer": 3,
+          "hint": "Configuration.",
+          "explain": "2,8,1."
+        },
+        {
+          "q": "Chlorine (Z = 17) gains one electron to form…",
+          "options": [
+            "Cl⁺",
+            "Cl²⁻",
+            "Cl₂⁺",
+            "Cl⁻"
+          ],
+          "answer": 3,
+          "hint": "Ions.",
+          "explain": "Cl⁻."
+        },
+        {
+          "q": "Covalent bonds involve…",
+          "options": [
+            "transferring electrons",
+            "a sea of electrons",
+            "losing protons",
+            "sharing electrons"
+          ],
+          "answer": 3,
+          "hint": "Bonding.",
+          "explain": "Sharing."
+        },
+        {
+          "q": "Ionic compounds usually have…",
+          "options": [
+            "high melting points",
+            "very low melting points",
+            "no charge",
+            "no structure"
+          ],
+          "answer": 0,
+          "hint": "Properties.",
+          "explain": "High mp."
+        },
+        {
+          "q": "Noble gases are unreactive because they…",
+          "options": [
+            "have full outer shells",
+            "have no electrons",
+            "are metals",
+            "have no protons"
+          ],
+          "answer": 0,
+          "hint": "Stability.",
+          "explain": "Full shells."
+        },
+        {
+          "q": "Elements in the same period have the same number of…",
+          "options": [
+            "outer electrons",
+            "protons",
+            "electron shells",
+            "neutrons"
+          ],
+          "answer": 2,
+          "hint": "Periodic table.",
+          "explain": "Shells."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The electron arrangement of oxygen (Z = 8) is…",
+          "options": [
+            "2, 8",
+            "8",
+            "2, 4, 2",
+            "2, 6"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "8 electrons: 2 then 6."
+        },
+        {
+          "q": "An atom with 17 protons and 18 neutrons has mass number…",
+          "options": [
+            "17",
+            "35",
+            "18",
+            "1"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "17 + 18."
+        },
+        {
+          "q": "Magnesium forms ions with charge…",
+          "options": [
+            "1+",
+            "2−",
+            "3+",
+            "2+"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It loses two electrons."
+        },
+        {
+          "q": "Ionic compounds conduct electricity when…",
+          "options": [
+            "molten or dissolved",
+            "solid",
+            "cold",
+            "powdered dry"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Ions must be free to move."
+        },
+        {
+          "q": "The particle with negligible mass is the…",
+          "options": [
+            "proton",
+            "electron",
+            "neutron",
+            "nucleus"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Electrons are very light."
+        },
+        {
+          "q": "Carbon-12 and carbon-14 are…",
+          "options": [
+            "allotropes",
+            "isomers",
+            "isotopes",
+            "ions"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Same protons, different neutrons."
+        },
+        {
+          "q": "Methane (CH₄) has ___ bonds.",
+          "options": [
+            "ionic",
+            "covalent",
+            "metallic",
+            "hydrogen only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "C and H share electrons."
+        },
+        {
+          "q": "Group 1 metals form ions with charge…",
+          "options": [
+            "2+",
+            "1−",
+            "3+",
+            "1+"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "They lose one electron."
         }
       ]
     },
@@ -316,6 +751,224 @@
           "answer": 1,
           "hint": "250 cm³ = 0.25 dm³.",
           "explain": "0.5 ÷ 0.25 = 2."
+        },
+        {
+          "q": "Molar mass of H₂O (H = 1, O = 16):",
+          "options": [
+            "18 g/mol",
+            "17 g/mol",
+            "10 g/mol",
+            "34 g/mol"
+          ],
+          "answer": 0,
+          "hint": "Molar mass.",
+          "explain": "2 + 16."
+        },
+        {
+          "q": "Moles in 88 g of CO₂ (M = 44):",
+          "options": [
+            "2 mol",
+            "0.5 mol",
+            "44 mol",
+            "4 mol"
+          ],
+          "answer": 0,
+          "hint": "n = m/M.",
+          "explain": "88 ÷ 44."
+        },
+        {
+          "q": "Mass of 3 mol of NaCl (M = 58.5):",
+          "options": [
+            "175.5 g",
+            "58.5 g",
+            "19.5 g",
+            "117 g"
+          ],
+          "answer": 0,
+          "hint": "m = nM.",
+          "explain": "3 × 58.5."
+        },
+        {
+          "q": "Volume of 0.5 mol of gas at s.t.p.:",
+          "options": [
+            "22.4 dm³",
+            "44.8 dm³",
+            "5.6 dm³",
+            "11.2 dm³"
+          ],
+          "answer": 3,
+          "hint": "22.4 × n.",
+          "explain": "11.2."
+        },
+        {
+          "q": "In N₂ + 3H₂ → 2NH₃, moles of NH₃ from 3 mol H₂:",
+          "options": [
+            "3 mol",
+            "6 mol",
+            "2 mol",
+            "1 mol"
+          ],
+          "answer": 2,
+          "hint": "Ratio.",
+          "explain": "3 : 2."
+        },
+        {
+          "q": "Concentration = moles ÷ …",
+          "options": [
+            "mass",
+            "molar mass",
+            "volume (dm³)",
+            "temperature"
+          ],
+          "answer": 2,
+          "hint": "Formula.",
+          "explain": "Volume."
+        },
+        {
+          "q": "0.2 mol in 500 cm³ gives…",
+          "options": [
+            "0.4 mol/dm³",
+            "0.1 mol/dm³",
+            "0.2 mol/dm³",
+            "1 mol/dm³"
+          ],
+          "answer": 0,
+          "hint": "c = n/V.",
+          "explain": "0.2 ÷ 0.5."
+        },
+        {
+          "q": "Molar mass of CaCO₃ (Ca 40, C 12, O 16):",
+          "options": [
+            "68 g/mol",
+            "84 g/mol",
+            "100 g/mol",
+            "116 g/mol"
+          ],
+          "answer": 2,
+          "hint": "Molar mass.",
+          "explain": "40 + 12 + 48."
+        },
+        {
+          "q": "The empirical formula shows the…",
+          "options": [
+            "exact number of atoms",
+            "structure",
+            "simplest whole-number ratio of atoms",
+            "mass only"
+          ],
+          "answer": 2,
+          "hint": "Formula.",
+          "explain": "Simplest ratio."
+        },
+        {
+          "q": "A balanced equation has equal numbers of each…",
+          "options": [
+            "molecule on both sides",
+            "atom on both sides",
+            "state symbol",
+            "mass number"
+          ],
+          "answer": 1,
+          "hint": "Balancing.",
+          "explain": "Atoms."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Moles in 10 g of CaCO₃ (M = 100):",
+          "options": [
+            "0.1 mol",
+            "1 mol",
+            "10 mol",
+            "0.01 mol"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "10 ÷ 100."
+        },
+        {
+          "q": "Volume of 3 mol of gas at s.t.p.:",
+          "options": [
+            "22.4 dm³",
+            "44.8 dm³",
+            "7.47 dm³",
+            "67.2 dm³"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "3 × 22.4."
+        },
+        {
+          "q": "Molar mass of H₂SO₄ (H 1, S 32, O 16):",
+          "options": [
+            "98 g/mol",
+            "49 g/mol",
+            "96 g/mol",
+            "82 g/mol"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "2 + 32 + 64."
+        },
+        {
+          "q": "In CH₄ + 2O₂ → CO₂ + 2H₂O, moles of O₂ to burn 2 mol CH₄:",
+          "options": [
+            "2 mol",
+            "4 mol",
+            "1 mol",
+            "8 mol"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "1 : 2 ratio."
+        },
+        {
+          "q": "1 mol of NaOH in 2 dm³ gives a concentration of…",
+          "options": [
+            "0.5 mol/dm³",
+            "2 mol/dm³",
+            "1 mol/dm³",
+            "0.25 mol/dm³"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "1 ÷ 2."
+        },
+        {
+          "q": "A compound has empirical formula CH₂ and molar mass 28. Molecular formula:",
+          "options": [
+            "C₂H₄",
+            "CH₂",
+            "C₃H₆",
+            "C₄H₈"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "28 ÷ 14 = 2."
+        },
+        {
+          "q": "Moles of gas in 44.8 dm³ at s.t.p.:",
+          "options": [
+            "2 mol",
+            "1 mol",
+            "0.5 mol",
+            "4 mol"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "44.8 ÷ 22.4."
+        },
+        {
+          "q": "Mass of 0.25 mol of NaOH (M = 40):",
+          "options": [
+            "40 g",
+            "160 g",
+            "4 g",
+            "10 g"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "0.25 × 40."
         }
       ]
     },
@@ -416,6 +1069,224 @@
           "answer": 1,
           "hint": "Mix two solutions.",
           "explain": "Precipitation."
+        },
+        {
+          "q": "Acids turn blue litmus…",
+          "options": [
+            "blue",
+            "green",
+            "red",
+            "colourless"
+          ],
+          "answer": 2,
+          "hint": "Indicators.",
+          "explain": "Red."
+        },
+        {
+          "q": "A solution with pH 12 is…",
+          "options": [
+            "strongly acidic",
+            "strongly alkaline",
+            "neutral",
+            "weakly acidic"
+          ],
+          "answer": 1,
+          "hint": "pH.",
+          "explain": "Alkaline."
+        },
+        {
+          "q": "Acid + metal (e.g. Zn) produces salt and…",
+          "options": [
+            "oxygen",
+            "carbon dioxide",
+            "chlorine",
+            "hydrogen"
+          ],
+          "answer": 3,
+          "hint": "Reactions.",
+          "explain": "H₂."
+        },
+        {
+          "q": "Acid + base produces salt and…",
+          "options": [
+            "hydrogen",
+            "oxygen",
+            "carbon dioxide",
+            "water"
+          ],
+          "answer": 3,
+          "hint": "Neutralisation.",
+          "explain": "Water."
+        },
+        {
+          "q": "The ion that makes solutions alkaline is…",
+          "options": [
+            "H⁺",
+            "Cl⁻",
+            "OH⁻",
+            "Na⁺"
+          ],
+          "answer": 2,
+          "hint": "Ions.",
+          "explain": "Hydroxide."
+        },
+        {
+          "q": "A weak acid is one that…",
+          "options": [
+            "fully ionises",
+            "has pH 7",
+            "partially ionises in water",
+            "is always dilute"
+          ],
+          "answer": 2,
+          "hint": "Strength.",
+          "explain": "Partial."
+        },
+        {
+          "q": "Ethanoic acid is a…",
+          "options": [
+            "strong acid",
+            "weak acid",
+            "strong base",
+            "salt"
+          ],
+          "answer": 1,
+          "hint": "Example.",
+          "explain": "Weak."
+        },
+        {
+          "q": "Soluble salts from insoluble bases are made by…",
+          "options": [
+            "precipitation",
+            "titration only",
+            "adding excess base to acid and filtering",
+            "electrolysis"
+          ],
+          "answer": 2,
+          "hint": "Preparation.",
+          "explain": "Excess base."
+        },
+        {
+          "q": "Universal indicator turns ___ in neutral solution.",
+          "options": [
+            "red",
+            "green",
+            "purple",
+            "orange"
+          ],
+          "answer": 1,
+          "hint": "Indicators.",
+          "explain": "Green."
+        },
+        {
+          "q": "A salt formed when only some H⁺ of an acid is replaced is an…",
+          "options": [
+            "normal salt",
+            "acid salt",
+            "basic salt",
+            "double salt"
+          ],
+          "answer": 1,
+          "hint": "Types.",
+          "explain": "Acid salt."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A solution with pH 7 is…",
+          "options": [
+            "neutral",
+            "acidic",
+            "alkaline",
+            "corrosive"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "7 is neutral."
+        },
+        {
+          "q": "Hydrochloric acid is a…",
+          "options": [
+            "weak acid",
+            "base",
+            "salt",
+            "strong acid"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It fully ionises."
+        },
+        {
+          "q": "Ammonia solution is a…",
+          "options": [
+            "weak alkali",
+            "strong acid",
+            "strong alkali",
+            "salt"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "NH₃ partly ionises."
+        },
+        {
+          "q": "NaHSO₄ is an example of an…",
+          "options": [
+            "acid salt",
+            "normal salt",
+            "basic salt",
+            "alkali"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It still has replaceable H."
+        },
+        {
+          "q": "Soluble salts of Group 1 metals are often made by…",
+          "options": [
+            "precipitation",
+            "titration",
+            "filtration of excess solid",
+            "sublimation"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Both reactants are soluble."
+        },
+        {
+          "q": "Bee stings (acidic) can be soothed with…",
+          "options": [
+            "vinegar",
+            "lemon juice",
+            "a mild alkali like baking soda",
+            "hydrochloric acid"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Alkali neutralises acid."
+        },
+        {
+          "q": "Farmers add lime to soil that is too…",
+          "options": [
+            "alkaline",
+            "neutral",
+            "dry",
+            "acidic"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Lime neutralises acidity."
+        },
+        {
+          "q": "Which salt is insoluble?",
+          "options": [
+            "sodium chloride",
+            "potassium nitrate",
+            "ammonium chloride",
+            "barium sulphate"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "BaSO₄ is insoluble."
         }
       ]
     },
@@ -516,6 +1387,224 @@
           "answer": 2,
           "hint": "Plating with a current.",
           "explain": "Electroplating."
+        },
+        {
+          "q": "Reduction is…",
+          "options": [
+            "gain of electrons",
+            "loss of electrons",
+            "gain of oxygen",
+            "loss of hydrogen only"
+          ],
+          "answer": 0,
+          "hint": "OIL RIG.",
+          "explain": "Gain."
+        },
+        {
+          "q": "An oxidising agent…",
+          "options": [
+            "donates electrons",
+            "is oxidised",
+            "accepts electrons",
+            "has no effect"
+          ],
+          "answer": 2,
+          "hint": "Agents.",
+          "explain": "Accepts."
+        },
+        {
+          "q": "In Zn + Cu²⁺ → Zn²⁺ + Cu, zinc is…",
+          "options": [
+            "reduced",
+            "unchanged",
+            "a catalyst",
+            "oxidised"
+          ],
+          "answer": 3,
+          "hint": "Redox.",
+          "explain": "Oxidised."
+        },
+        {
+          "q": "The oxidation number of oxygen in most compounds is…",
+          "options": [
+            "−2",
+            "+2",
+            "0",
+            "−1"
+          ],
+          "answer": 0,
+          "hint": "Oxidation number.",
+          "explain": "−2."
+        },
+        {
+          "q": "The oxidation number of an element in its free state is…",
+          "options": [
+            "+1",
+            "−1",
+            "+2",
+            "0"
+          ],
+          "answer": 3,
+          "hint": "Oxidation number.",
+          "explain": "0."
+        },
+        {
+          "q": "Negative ions move to the…",
+          "options": [
+            "anode",
+            "cathode",
+            "salt bridge",
+            "voltmeter"
+          ],
+          "answer": 0,
+          "hint": "Electrolysis.",
+          "explain": "Anode."
+        },
+        {
+          "q": "In a simple cell, the more reactive metal is the…",
+          "options": [
+            "positive electrode",
+            "salt bridge",
+            "electrolyte",
+            "negative electrode"
+          ],
+          "answer": 3,
+          "hint": "Cells.",
+          "explain": "Negative."
+        },
+        {
+          "q": "Rusting of iron is an example of…",
+          "options": [
+            "reduction only",
+            "oxidation",
+            "neutralisation",
+            "distillation"
+          ],
+          "answer": 1,
+          "hint": "Example.",
+          "explain": "Oxidation."
+        },
+        {
+          "q": "Galvanising protects iron with…",
+          "options": [
+            "copper",
+            "zinc",
+            "tin",
+            "silver"
+          ],
+          "answer": 1,
+          "hint": "Protection.",
+          "explain": "Zinc."
+        },
+        {
+          "q": "Sodium is extracted by electrolysis of…",
+          "options": [
+            "molten sodium chloride",
+            "aqueous sodium chloride",
+            "sodium carbonate solution",
+            "sea water directly"
+          ],
+          "answer": 0,
+          "hint": "Extraction.",
+          "explain": "Molten NaCl."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Loss of electrons is…",
+          "options": [
+            "reduction",
+            "oxidation",
+            "neutralisation",
+            "hydrolysis"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "OIL RIG."
+        },
+        {
+          "q": "The oxidation number of Mn in KMnO₄ is…",
+          "options": [
+            "+2",
+            "+4",
+            "−1",
+            "+7"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "1 + Mn − 8 = 0."
+        },
+        {
+          "q": "In electrolysis, the cathode is the…",
+          "options": [
+            "positive electrode",
+            "electrolyte",
+            "negative electrode",
+            "salt bridge"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Cations go to the cathode."
+        },
+        {
+          "q": "A Daniell cell uses zinc and…",
+          "options": [
+            "iron",
+            "copper",
+            "lead",
+            "silver"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Zn/Cu cell."
+        },
+        {
+          "q": "Sacrificial protection of ships uses blocks of…",
+          "options": [
+            "magnesium or zinc",
+            "copper",
+            "gold",
+            "lead"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "More reactive metals corrode first."
+        },
+        {
+          "q": "In 2Mg + O₂ → 2MgO, oxygen is…",
+          "options": [
+            "reduced",
+            "oxidised",
+            "unchanged",
+            "a catalyst"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Oxygen gains electrons."
+        },
+        {
+          "q": "The oxidation number of S in H₂SO₄ is…",
+          "options": [
+            "+4",
+            "−2",
+            "+2",
+            "+6"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "2 + S − 8 = 0."
+        },
+        {
+          "q": "Purifying copper by electrolysis uses an impure copper…",
+          "options": [
+            "cathode",
+            "electrolyte",
+            "anode",
+            "voltmeter"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Impure copper dissolves at the anode."
         }
       ]
     },
@@ -616,6 +1705,224 @@
           "answer": 1,
           "hint": "More energetic collisions.",
           "explain": "Higher temperature."
+        },
+        {
+          "q": "Powdered marble reacts faster than lumps because of…",
+          "options": [
+            "lower temperature",
+            "less mass",
+            "larger surface area",
+            "no collisions"
+          ],
+          "answer": 2,
+          "hint": "Rates.",
+          "explain": "Surface area."
+        },
+        {
+          "q": "Increasing concentration increases rate by…",
+          "options": [
+            "slowing particles",
+            "increasing collision frequency",
+            "removing energy",
+            "adding a product"
+          ],
+          "answer": 1,
+          "hint": "Rates.",
+          "explain": "Collisions."
+        },
+        {
+          "q": "An endothermic reaction has ΔH that is…",
+          "options": [
+            "negative",
+            "positive",
+            "zero",
+            "undefined"
+          ],
+          "answer": 1,
+          "hint": "Energy.",
+          "explain": "Positive."
+        },
+        {
+          "q": "Enzymes are…",
+          "options": [
+            "inorganic acids",
+            "biological catalysts",
+            "salts",
+            "fuels"
+          ],
+          "answer": 1,
+          "hint": "Catalysts.",
+          "explain": "Enzymes."
+        },
+        {
+          "q": "At equilibrium, concentrations of reactants and products…",
+          "options": [
+            "remain constant",
+            "are always equal",
+            "become zero",
+            "keep rising"
+          ],
+          "answer": 0,
+          "hint": "Equilibrium.",
+          "explain": "Constant."
+        },
+        {
+          "q": "Rate can be measured by collecting…",
+          "options": [
+            "the colour of the label",
+            "gas produced over time",
+            "the mass of the beaker only",
+            "the room temperature"
+          ],
+          "answer": 1,
+          "hint": "Measuring.",
+          "explain": "Gas volume."
+        },
+        {
+          "q": "Light increases the rate of…",
+          "options": [
+            "all reactions equally",
+            "no reactions",
+            "neutralisation only",
+            "photochemical reactions"
+          ],
+          "answer": 3,
+          "hint": "Factors.",
+          "explain": "Photochemical."
+        },
+        {
+          "q": "A catalyst is…",
+          "options": [
+            "not used up in the reaction",
+            "used up completely",
+            "a reactant",
+            "always a liquid"
+          ],
+          "answer": 0,
+          "hint": "Catalysts.",
+          "explain": "Unchanged."
+        },
+        {
+          "q": "Lowering temperature makes reactions…",
+          "options": [
+            "faster",
+            "slower",
+            "explosive",
+            "unchanged always"
+          ],
+          "answer": 1,
+          "hint": "Rates.",
+          "explain": "Slower."
+        },
+        {
+          "q": "Removing product from an equilibrium shifts it…",
+          "options": [
+            "to the left",
+            "nowhere",
+            "to the right",
+            "to stop"
+          ],
+          "answer": 2,
+          "hint": "Le Chatelier.",
+          "explain": "Right."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Raising temperature increases rate because particles…",
+          "options": [
+            "slow down",
+            "stop colliding",
+            "collide more often and with more energy",
+            "lose energy"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "More effective collisions."
+        },
+        {
+          "q": "The symbol ⇌ indicates a…",
+          "options": [
+            "complete reaction",
+            "precipitate",
+            "gas",
+            "reversible reaction"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Reactions go both ways."
+        },
+        {
+          "q": "In 2SO₂ + O₂ ⇌ 2SO₃, increasing pressure favours…",
+          "options": [
+            "SO₂",
+            "SO₃ (fewer moles)",
+            "O₂",
+            "no change"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Fewer gas moles side."
+        },
+        {
+          "q": "A catalyst lowers the…",
+          "options": [
+            "ΔH",
+            "yield",
+            "product mass",
+            "activation energy"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It offers an easier path."
+        },
+        {
+          "q": "The rate of reaction is highest…",
+          "options": [
+            "at the end",
+            "in the middle",
+            "when it stops",
+            "at the start"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Reactants are most concentrated."
+        },
+        {
+          "q": "Changing pressure has no effect on equilibria where…",
+          "options": [
+            "there are gases",
+            "reactions are fast",
+            "gas moles are equal on both sides",
+            "catalysts are used"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Equal moles, no shift."
+        },
+        {
+          "q": "Burning fuel is…",
+          "options": [
+            "endothermic",
+            "exothermic",
+            "neither",
+            "reversible only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Heat is released."
+        },
+        {
+          "q": "Magnesium in 2 mol/dm³ acid reacts faster than in 1 mol/dm³ because…",
+          "options": [
+            "temperature is lower",
+            "surface area is less",
+            "concentration is higher",
+            "no catalyst"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "More particles per volume."
         }
       ]
     },
@@ -716,6 +2023,224 @@
           "answer": 1,
           "hint": "Alcohols.",
           "explain": "The hydroxyl group –OH."
+        },
+        {
+          "q": "The general formula of alkynes is…",
+          "options": [
+            "CₙH₂ₙ₋₂",
+            "CₙH₂ₙ₊₂",
+            "CₙH₂ₙ",
+            "CₙH₂ₙ₊₁OH"
+          ],
+          "answer": 0,
+          "hint": "Formula.",
+          "explain": "Alkynes."
+        },
+        {
+          "q": "Ethene has the formula…",
+          "options": [
+            "C₂H₆",
+            "C₂H₂",
+            "CH₄",
+            "C₂H₄"
+          ],
+          "answer": 3,
+          "hint": "Formula.",
+          "explain": "Ethene."
+        },
+        {
+          "q": "Alkanes react with halogens in light by…",
+          "options": [
+            "addition",
+            "substitution",
+            "polymerisation",
+            "neutralisation"
+          ],
+          "answer": 1,
+          "hint": "Reactions.",
+          "explain": "Substitution."
+        },
+        {
+          "q": "Alkenes react with hydrogen by…",
+          "options": [
+            "substitution",
+            "elimination",
+            "addition (hydrogenation)",
+            "hydrolysis"
+          ],
+          "answer": 2,
+          "hint": "Reactions.",
+          "explain": "Addition."
+        },
+        {
+          "q": "The functional group of alkanoic acids is…",
+          "options": [
+            "–OH",
+            "–COOH",
+            "C=C",
+            "–COO–"
+          ],
+          "answer": 1,
+          "hint": "Groups.",
+          "explain": "Carboxyl."
+        },
+        {
+          "q": "Complete combustion of hydrocarbons gives carbon dioxide and…",
+          "options": [
+            "carbon monoxide",
+            "soot",
+            "hydrogen",
+            "water"
+          ],
+          "answer": 3,
+          "hint": "Combustion.",
+          "explain": "Water."
+        },
+        {
+          "q": "The homologous series members differ by…",
+          "options": [
+            "CH₄",
+            "C₂H₂",
+            "CH₂",
+            "OH"
+          ],
+          "answer": 2,
+          "hint": "Homologous series.",
+          "explain": "CH₂."
+        },
+        {
+          "q": "Natural gas is mainly…",
+          "options": [
+            "ethane",
+            "propane",
+            "methane",
+            "butane"
+          ],
+          "answer": 2,
+          "hint": "Fuels.",
+          "explain": "Methane."
+        },
+        {
+          "q": "Organic chemistry is the study of compounds of…",
+          "options": [
+            "carbon",
+            "sodium",
+            "iron",
+            "chlorine"
+          ],
+          "answer": 0,
+          "hint": "Meaning.",
+          "explain": "Carbon."
+        },
+        {
+          "q": "Ethanol is made industrially by hydration of…",
+          "options": [
+            "ethane",
+            "methane",
+            "ethene",
+            "ethyne"
+          ],
+          "answer": 2,
+          "hint": "Reactions.",
+          "explain": "Ethene."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Ethane is…",
+          "options": [
+            "unsaturated",
+            "an alkene",
+            "saturated",
+            "an alkyne"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Single bonds only."
+        },
+        {
+          "q": "Bromine water is decolourised by…",
+          "options": [
+            "alkanes",
+            "water",
+            "salt",
+            "alkenes"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "C=C adds bromine."
+        },
+        {
+          "q": "The fourth member of the alkane series is…",
+          "options": [
+            "propane",
+            "pentane",
+            "ethane",
+            "butane"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Methane, ethane, propane, butane."
+        },
+        {
+          "q": "LPG is mainly…",
+          "options": [
+            "propane and butane",
+            "methane only",
+            "ethanol",
+            "hydrogen"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Liquefied petroleum gas."
+        },
+        {
+          "q": "Addition polymers are made from…",
+          "options": [
+            "alkenes",
+            "alkanes",
+            "alcohols",
+            "acids"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "C=C opens up."
+        },
+        {
+          "q": "The functional group of esters is…",
+          "options": [
+            "–OH",
+            "–COOH",
+            "–COO–",
+            "C≡C"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Ester linkage."
+        },
+        {
+          "q": "The molecular formula of propene is…",
+          "options": [
+            "C₃H₈",
+            "C₃H₆",
+            "C₃H₄",
+            "C₂H₄"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "CₙH₂ₙ with n = 3."
+        },
+        {
+          "q": "Incomplete combustion of hydrocarbons produces…",
+          "options": [
+            "carbon monoxide and soot",
+            "only CO₂",
+            "only water",
+            "hydrogen"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Limited oxygen."
         }
       ]
     },
@@ -815,6 +2340,224 @@
           "answer": 3,
           "hint": "Burns with a pop.",
           "explain": "Hydrogen."
+        },
+        {
+          "q": "The pipette is used to measure…",
+          "options": [
+            "a fixed volume accurately",
+            "any volume roughly",
+            "mass",
+            "temperature"
+          ],
+          "answer": 0,
+          "hint": "Apparatus.",
+          "explain": "Fixed volume."
+        },
+        {
+          "q": "The pipette should be rinsed with…",
+          "options": [
+            "distilled water last",
+            "the solution it will measure",
+            "acid always",
+            "ethanol"
+          ],
+          "answer": 1,
+          "hint": "Technique.",
+          "explain": "Solution."
+        },
+        {
+          "q": "Burette readings are recorded to…",
+          "options": [
+            "two decimal places",
+            "whole numbers",
+            "one significant figure",
+            "three decimal places"
+          ],
+          "answer": 0,
+          "hint": "Technique.",
+          "explain": "0.05 cm³."
+        },
+        {
+          "q": "Fe²⁺ with sodium hydroxide gives a…",
+          "options": [
+            "blue precipitate",
+            "green precipitate",
+            "white precipitate",
+            "red-brown precipitate"
+          ],
+          "answer": 1,
+          "hint": "Cations.",
+          "explain": "Green."
+        },
+        {
+          "q": "Fe³⁺ with sodium hydroxide gives a…",
+          "options": [
+            "green precipitate",
+            "blue precipitate",
+            "white precipitate",
+            "red-brown precipitate"
+          ],
+          "answer": 3,
+          "hint": "Cations.",
+          "explain": "Red-brown."
+        },
+        {
+          "q": "Chlorine gas…",
+          "options": [
+            "relights a splint",
+            "pops",
+            "bleaches damp litmus paper",
+            "turns limewater milky"
+          ],
+          "answer": 2,
+          "hint": "Gas tests.",
+          "explain": "Bleaches."
+        },
+        {
+          "q": "Ammonia gas turns damp red litmus…",
+          "options": [
+            "red",
+            "white",
+            "colourless",
+            "blue"
+          ],
+          "answer": 3,
+          "hint": "Gas tests.",
+          "explain": "Blue."
+        },
+        {
+          "q": "The conical flask is rinsed with…",
+          "options": [
+            "the acid",
+            "the base",
+            "distilled water only",
+            "ethanol"
+          ],
+          "answer": 2,
+          "hint": "Technique.",
+          "explain": "Water."
+        },
+        {
+          "q": "Reading the burette at eye level avoids…",
+          "options": [
+            "zero error",
+            "random error",
+            "parallax error",
+            "titration error"
+          ],
+          "answer": 2,
+          "hint": "Technique.",
+          "explain": "Parallax."
+        },
+        {
+          "q": "Zn²⁺ with excess NaOH gives…",
+          "options": [
+            "a white precipitate that dissolves",
+            "a blue precipitate",
+            "a green precipitate",
+            "no change"
+          ],
+          "answer": 0,
+          "hint": "Cations.",
+          "explain": "Amphoteric."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Average titre from 24.10, 24.00 and 24.05 cm³ is…",
+          "options": [
+            "24.10 cm³",
+            "24.05 cm³",
+            "24.00 cm³",
+            "72.15 cm³"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Mean of concordant titres."
+        },
+        {
+          "q": "Sulphur dioxide turns acidified potassium dichromate…",
+          "options": [
+            "from green to orange",
+            "from orange to green",
+            "blue",
+            "colourless"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "SO₂ reduces dichromate."
+        },
+        {
+          "q": "Ammonia is detected by…",
+          "options": [
+            "turning damp red litmus blue",
+            "relighting a splint",
+            "squeaky pop",
+            "bleaching litmus"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Ammonia is alkaline."
+        },
+        {
+          "q": "A white precipitate with NaOH that does not dissolve in excess is…",
+          "options": [
+            "Zn²⁺",
+            "Ca²⁺ (or Mg²⁺)",
+            "Al³⁺",
+            "Cu²⁺"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Ca(OH)₂ stays."
+        },
+        {
+          "q": "Which apparatus measures volumes during titration?",
+          "options": [
+            "beaker",
+            "crucible",
+            "Bunsen burner",
+            "burette and pipette"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Both are precise."
+        },
+        {
+          "q": "The gas that turns moist starch-iodide paper blue-black is…",
+          "options": [
+            "chlorine",
+            "oxygen",
+            "hydrogen",
+            "carbon dioxide"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Cl₂ frees iodine."
+        },
+        {
+          "q": "Heating a substance strongly in a crucible is done to…",
+          "options": [
+            "dissolve it",
+            "filter it",
+            "decompose or dry it",
+            "titrate it"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Crucibles take heat."
+        },
+        {
+          "q": "The first titration is usually a…",
+          "options": [
+            "rough (trial) titration",
+            "final result",
+            "blank",
+            "control"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It finds the approximate end point."
         }
       ]
     },
@@ -913,6 +2656,224 @@
           "answer": 2,
           "hint": "Easier loss.",
           "explain": "Increases."
+        },
+        {
+          "q": "The modern periodic table is arranged by…",
+          "options": [
+            "atomic mass",
+            "density",
+            "atomic number",
+            "colour"
+          ],
+          "answer": 2,
+          "hint": "Arrangement.",
+          "explain": "Z."
+        },
+        {
+          "q": "Group 1 elements are the…",
+          "options": [
+            "halogens",
+            "noble gases",
+            "alkali metals",
+            "transition metals"
+          ],
+          "answer": 2,
+          "hint": "Groups.",
+          "explain": "Alkali metals."
+        },
+        {
+          "q": "Group 0 (18) elements are the…",
+          "options": [
+            "halogens",
+            "alkali metals",
+            "metalloids",
+            "noble gases"
+          ],
+          "answer": 3,
+          "hint": "Groups.",
+          "explain": "Noble gases."
+        },
+        {
+          "q": "Down a group, atomic radius…",
+          "options": [
+            "increases",
+            "decreases",
+            "stays the same",
+            "becomes zero"
+          ],
+          "answer": 0,
+          "hint": "Trends.",
+          "explain": "Increases."
+        },
+        {
+          "q": "Across a period, electronegativity…",
+          "options": [
+            "decreases",
+            "stays the same",
+            "increases",
+            "disappears"
+          ],
+          "answer": 2,
+          "hint": "Trends.",
+          "explain": "Increases."
+        },
+        {
+          "q": "Down Group 7, reactivity…",
+          "options": [
+            "increases",
+            "decreases",
+            "stays the same",
+            "disappears"
+          ],
+          "answer": 1,
+          "hint": "Trends.",
+          "explain": "Decreases."
+        },
+        {
+          "q": "Ionisation energy generally ___ across a period.",
+          "options": [
+            "decreases",
+            "stays constant",
+            "falls to zero",
+            "increases"
+          ],
+          "answer": 3,
+          "hint": "Trends.",
+          "explain": "Increases."
+        },
+        {
+          "q": "Elements in the middle block (d-block) are…",
+          "options": [
+            "transition metals",
+            "noble gases",
+            "halogens",
+            "alkali metals"
+          ],
+          "answer": 0,
+          "hint": "Blocks.",
+          "explain": "Transition."
+        },
+        {
+          "q": "Silicon is a…",
+          "options": [
+            "metal",
+            "noble gas",
+            "halogen",
+            "metalloid"
+          ],
+          "answer": 3,
+          "hint": "Classes.",
+          "explain": "Metalloid."
+        },
+        {
+          "q": "The periodic law was developed by…",
+          "options": [
+            "Newton",
+            "Dalton",
+            "Mendeleev",
+            "Rutherford"
+          ],
+          "answer": 2,
+          "hint": "History.",
+          "explain": "Mendeleev."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Group 2 elements are the…",
+          "options": [
+            "halogens",
+            "noble gases",
+            "alkaline earth metals",
+            "chalcogens"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Be, Mg, Ca…"
+        },
+        {
+          "q": "Down Group 1, melting point…",
+          "options": [
+            "increases",
+            "decreases",
+            "stays the same",
+            "doubles"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Metallic bonding weakens."
+        },
+        {
+          "q": "Metallic character across a period…",
+          "options": [
+            "increases",
+            "decreases",
+            "stays the same",
+            "doubles"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Elements become non-metallic."
+        },
+        {
+          "q": "Fluorine is in Group…",
+          "options": [
+            "1",
+            "2",
+            "7 (17)",
+            "0"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It is a halogen."
+        },
+        {
+          "q": "An element with configuration 2, 8, 2 is in Group…",
+          "options": [
+            "2",
+            "8",
+            "3",
+            "12"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Two outer electrons."
+        },
+        {
+          "q": "An element with configuration 2, 8, 7 is in Period…",
+          "options": [
+            "7",
+            "2",
+            "8",
+            "3"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Three shells."
+        },
+        {
+          "q": "Transition metals often form…",
+          "options": [
+            "only white compounds",
+            "coloured compounds",
+            "no compounds",
+            "noble gases"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Coloured ions are typical."
+        },
+        {
+          "q": "Chlorine displaces bromine from bromide because chlorine is…",
+          "options": [
+            "less reactive",
+            "more reactive",
+            "a metal",
+            "a noble gas"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Higher halogens displace lower."
         }
       ]
     },
@@ -1011,6 +2972,224 @@
           "answer": 1,
           "hint": "180°.",
           "explain": "Linear."
+        },
+        {
+          "q": "Hydrogen bonding occurs between molecules containing H bonded to…",
+          "options": [
+            "C only",
+            "Na",
+            "N, O or F",
+            "Cl only"
+          ],
+          "answer": 2,
+          "hint": "H-bonds.",
+          "explain": "N/O/F."
+        },
+        {
+          "q": "The shape of H₂O is…",
+          "options": [
+            "linear",
+            "tetrahedral",
+            "bent (V-shaped)",
+            "trigonal planar"
+          ],
+          "answer": 2,
+          "hint": "Shapes.",
+          "explain": "Bent."
+        },
+        {
+          "q": "The bond angle in methane is about…",
+          "options": [
+            "109.5°",
+            "90°",
+            "120°",
+            "180°"
+          ],
+          "answer": 0,
+          "hint": "Angles.",
+          "explain": "109.5°."
+        },
+        {
+          "q": "The shape of NH₃ is…",
+          "options": [
+            "linear",
+            "tetrahedral exactly",
+            "bent",
+            "trigonal pyramidal"
+          ],
+          "answer": 3,
+          "hint": "Shapes.",
+          "explain": "Pyramidal."
+        },
+        {
+          "q": "Van der Waals forces are…",
+          "options": [
+            "strong ionic bonds",
+            "covalent bonds",
+            "metallic bonds",
+            "weak intermolecular forces"
+          ],
+          "answer": 3,
+          "hint": "Forces.",
+          "explain": "Weak."
+        },
+        {
+          "q": "Diamond is very hard because of its…",
+          "options": [
+            "metallic bonds",
+            "giant covalent structure",
+            "ionic lattice",
+            "weak forces"
+          ],
+          "answer": 1,
+          "hint": "Structure.",
+          "explain": "Giant covalent."
+        },
+        {
+          "q": "Graphite conducts electricity because it has…",
+          "options": [
+            "ions",
+            "delocalised electrons",
+            "no electrons",
+            "hydrogen bonds"
+          ],
+          "answer": 1,
+          "hint": "Structure.",
+          "explain": "Delocalised."
+        },
+        {
+          "q": "A dative bond is formed when…",
+          "options": [
+            "electrons are transferred",
+            "metals bond",
+            "one atom provides both shared electrons",
+            "ions attract"
+          ],
+          "answer": 2,
+          "hint": "Bonding.",
+          "explain": "Coordinate."
+        },
+        {
+          "q": "The shape of BF₃ is…",
+          "options": [
+            "trigonal planar",
+            "tetrahedral",
+            "bent",
+            "pyramidal"
+          ],
+          "answer": 0,
+          "hint": "Shapes.",
+          "explain": "Planar."
+        },
+        {
+          "q": "Ice floats because hydrogen bonds make it…",
+          "options": [
+            "heavier than water",
+            "less dense than water",
+            "ionic",
+            "metallic"
+          ],
+          "answer": 1,
+          "hint": "H-bonds.",
+          "explain": "Open lattice."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The bond angle in water is about…",
+          "options": [
+            "109.5°",
+            "120°",
+            "104.5°",
+            "180°"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Two lone pairs squeeze it."
+        },
+        {
+          "q": "The shape of SF₆ is…",
+          "options": [
+            "tetrahedral",
+            "octahedral",
+            "linear",
+            "trigonal planar"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Six bonding pairs, 90° angles."
+        },
+        {
+          "q": "Water has a high boiling point for its size because of…",
+          "options": [
+            "ionic bonding",
+            "metallic bonding",
+            "no forces",
+            "hydrogen bonding"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "H-bonds hold molecules."
+        },
+        {
+          "q": "The bond in H₃O⁺ formed by a lone pair from oxygen is…",
+          "options": [
+            "ionic",
+            "metallic",
+            "hydrogen",
+            "dative (coordinate)"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Oxygen donates both electrons."
+        },
+        {
+          "q": "Graphite is used as a lubricant because its layers…",
+          "options": [
+            "slide over each other",
+            "are very hard",
+            "are ionic",
+            "are metallic"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Weak forces between layers."
+        },
+        {
+          "q": "Simple molecular substances usually have…",
+          "options": [
+            "low melting points",
+            "very high melting points",
+            "metallic lustre",
+            "ionic lattices"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Weak forces between molecules."
+        },
+        {
+          "q": "Which has a giant ionic lattice?",
+          "options": [
+            "methane",
+            "magnesium oxide",
+            "iodine",
+            "water"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Mg²⁺ and O²⁻."
+        },
+        {
+          "q": "Lone pairs repel ___ than bonding pairs.",
+          "options": [
+            "more",
+            "less",
+            "the same",
+            "not at all"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "So bond angles shrink."
         }
       ]
     },
@@ -1109,6 +3288,224 @@
           "answer": 2,
           "hint": "Add.",
           "explain": "40."
+        },
+        {
+          "q": "Moles in 8 g of oxygen gas O₂ (M = 32):",
+          "options": [
+            "0.5 mol",
+            "4 mol",
+            "0.25 mol",
+            "2 mol"
+          ],
+          "answer": 2,
+          "hint": "n = m/M.",
+          "explain": "8 ÷ 32."
+        },
+        {
+          "q": "Number of molecules in 2 mol:",
+          "options": [
+            "6.02 × 10²³",
+            "3.01 × 10²³",
+            "12",
+            "1.204 × 10²⁴"
+          ],
+          "answer": 3,
+          "hint": "N = n × L.",
+          "explain": "2 × 6.02 × 10²³."
+        },
+        {
+          "q": "Mass of 0.5 mol of CO₂ (M = 44):",
+          "options": [
+            "44 g",
+            "88 g",
+            "11 g",
+            "22 g"
+          ],
+          "answer": 3,
+          "hint": "m = nM.",
+          "explain": "0.5 × 44."
+        },
+        {
+          "q": "Moles of gas in 5.6 dm³ at s.t.p.:",
+          "options": [
+            "0.5 mol",
+            "0.25 mol",
+            "2.5 mol",
+            "4 mol"
+          ],
+          "answer": 1,
+          "hint": "V ÷ 22.4.",
+          "explain": "5.6 ÷ 22.4."
+        },
+        {
+          "q": "Percentage of N in NH₄NO₃ (M = 80; N = 14):",
+          "options": [
+            "35%",
+            "17.5%",
+            "28%",
+            "50%"
+          ],
+          "answer": 0,
+          "hint": "28/80.",
+          "explain": "35%."
+        },
+        {
+          "q": "Molar mass of Na₂CO₃ (Na 23, C 12, O 16):",
+          "options": [
+            "83 g/mol",
+            "106 g/mol",
+            "62 g/mol",
+            "120 g/mol"
+          ],
+          "answer": 1,
+          "hint": "Molar mass.",
+          "explain": "46 + 12 + 48."
+        },
+        {
+          "q": "The mole is the amount containing…",
+          "options": [
+            "100 particles",
+            "6.02 × 10²³ particles",
+            "1 g",
+            "22.4 particles"
+          ],
+          "answer": 1,
+          "hint": "Definition.",
+          "explain": "Avogadro."
+        },
+        {
+          "q": "In CaCO₃ → CaO + CO₂, 100 g CaCO₃ gives CO₂ of…",
+          "options": [
+            "56 g",
+            "100 g",
+            "22 g",
+            "44 g"
+          ],
+          "answer": 3,
+          "hint": "Reacting mass.",
+          "explain": "1 : 1."
+        },
+        {
+          "q": "2 mol/dm³ × 0.1 dm³ =",
+          "options": [
+            "0.2 mol",
+            "2 mol",
+            "20 mol",
+            "0.02 mol"
+          ],
+          "answer": 0,
+          "hint": "n = cV.",
+          "explain": "0.2."
+        },
+        {
+          "q": "Molar volume at room conditions is about…",
+          "options": [
+            "22.4 dm³",
+            "24 dm³",
+            "2.4 dm³",
+            "240 dm³"
+          ],
+          "answer": 1,
+          "hint": "rtp.",
+          "explain": "24."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Moles in 9 g of water (M = 18):",
+          "options": [
+            "2 mol",
+            "9 mol",
+            "0.5 mol",
+            "0.18 mol"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "9 ÷ 18."
+        },
+        {
+          "q": "Number of molecules in 0.5 mol:",
+          "options": [
+            "6.02 × 10²³",
+            "3.01 × 10²³",
+            "1.204 × 10²⁴",
+            "0.5"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "0.5 × L."
+        },
+        {
+          "q": "Mass of 2 mol of MgO (M = 40):",
+          "options": [
+            "40 g",
+            "20 g",
+            "80 g",
+            "160 g"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "2 × 40."
+        },
+        {
+          "q": "In 2Mg + O₂ → 2MgO, mass of MgO from 48 g Mg (Mg = 24):",
+          "options": [
+            "80 g",
+            "48 g",
+            "40 g",
+            "96 g"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "2 mol Mg → 2 mol MgO."
+        },
+        {
+          "q": "Percentage of C in CO₂ (C 12, O 16):",
+          "options": [
+            "12%",
+            "72.7%",
+            "50%",
+            "27.3%"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "12/44."
+        },
+        {
+          "q": "Moles in 0.25 dm³ of 0.4 mol/dm³ solution:",
+          "options": [
+            "1.6 mol",
+            "0.4 mol",
+            "0.1 mol",
+            "0.65 mol"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "0.4 × 0.25."
+        },
+        {
+          "q": "Molar mass of Ca(OH)₂ (Ca 40, O 16, H 1):",
+          "options": [
+            "57 g/mol",
+            "74 g/mol",
+            "58 g/mol",
+            "114 g/mol"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "40 + 34."
+        },
+        {
+          "q": "Volume of 0.1 mol of gas at s.t.p.:",
+          "options": [
+            "2.24 dm³",
+            "22.4 dm³",
+            "0.224 dm³",
+            "224 dm³"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "0.1 × 22.4."
         }
       ]
     },
@@ -1207,6 +3604,224 @@
           "answer": 1,
           "hint": "Finish.",
           "explain": "End point."
+        },
+        {
+          "q": "Methyl orange in acid is…",
+          "options": [
+            "red",
+            "yellow",
+            "pink",
+            "colourless"
+          ],
+          "answer": 0,
+          "hint": "Indicators.",
+          "explain": "Red."
+        },
+        {
+          "q": "Methyl orange in alkali is…",
+          "options": [
+            "red",
+            "pink",
+            "yellow",
+            "blue"
+          ],
+          "answer": 2,
+          "hint": "Indicators.",
+          "explain": "Yellow."
+        },
+        {
+          "q": "Phenolphthalein in acid is…",
+          "options": [
+            "pink",
+            "colourless",
+            "yellow",
+            "red"
+          ],
+          "answer": 1,
+          "hint": "Indicators.",
+          "explain": "Colourless."
+        },
+        {
+          "q": "For HCl + NaOH, the mole ratio nₐ/n_b is…",
+          "options": [
+            "2",
+            "½",
+            "1",
+            "3"
+          ],
+          "answer": 2,
+          "hint": "Ratio.",
+          "explain": "1 : 1."
+        },
+        {
+          "q": "25.0 cm³ of 0.1 mol/dm³ NaOH contains…",
+          "options": [
+            "0.0025 mol",
+            "0.025 mol",
+            "2.5 mol",
+            "0.25 mol"
+          ],
+          "answer": 0,
+          "hint": "n = cV.",
+          "explain": "0.1 × 0.025."
+        },
+        {
+          "q": "For weak acid–strong base titrations, a good indicator is…",
+          "options": [
+            "methyl orange",
+            "litmus",
+            "starch",
+            "phenolphthalein"
+          ],
+          "answer": 3,
+          "hint": "Choice.",
+          "explain": "Phenolphthalein."
+        },
+        {
+          "q": "For strong acid–weak base titrations, a good indicator is…",
+          "options": [
+            "methyl orange",
+            "phenolphthalein",
+            "litmus",
+            "starch"
+          ],
+          "answer": 0,
+          "hint": "Choice.",
+          "explain": "Methyl orange."
+        },
+        {
+          "q": "A standard solution has…",
+          "options": [
+            "an unknown concentration",
+            "no solute",
+            "an accurately known concentration",
+            "only water"
+          ],
+          "answer": 2,
+          "hint": "Terms.",
+          "explain": "Known."
+        },
+        {
+          "q": "The volume of acid used in a titration is the…",
+          "options": [
+            "aliquot",
+            "end point",
+            "indicator",
+            "titre"
+          ],
+          "answer": 3,
+          "hint": "Terms.",
+          "explain": "Titre."
+        },
+        {
+          "q": "Titration results are reliable when titres are…",
+          "options": [
+            "far apart",
+            "all rough",
+            "concordant",
+            "random"
+          ],
+          "answer": 2,
+          "hint": "Reliability.",
+          "explain": "Concordant."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "For Na₂CO₃ + 2HCl, nₐ/n_b (acid/base) is…",
+          "options": [
+            "1",
+            "½",
+            "2",
+            "3"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "2 acid per carbonate."
+        },
+        {
+          "q": "20.0 cm³ of 0.1 mol/dm³ HCl neutralises 25.0 cm³ NaOH. NaOH concentration:",
+          "options": [
+            "0.1 mol/dm³",
+            "0.08 mol/dm³",
+            "0.125 mol/dm³",
+            "0.8 mol/dm³"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "0.002 mol ÷ 0.025 dm³."
+        },
+        {
+          "q": "Phenolphthalein at the end point of an acid-into-base titration turns…",
+          "options": [
+            "from pink to colourless",
+            "colourless to pink",
+            "red to yellow",
+            "yellow to red"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Base is used up."
+        },
+        {
+          "q": "The volume delivered by the pipette is called the…",
+          "options": [
+            "aliquot",
+            "titre",
+            "burette reading",
+            "end point"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Aliquot = pipetted volume."
+        },
+        {
+          "q": "Which is NOT a primary standard?",
+          "options": [
+            "anhydrous sodium carbonate",
+            "potassium hydrogen phthalate",
+            "sodium hydroxide",
+            "oxalic acid"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "NaOH absorbs moisture and CO₂."
+        },
+        {
+          "q": "Concentration in g/dm³ = mol/dm³ × …",
+          "options": [
+            "volume",
+            "titre",
+            "1,000",
+            "molar mass"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Multiply by M."
+        },
+        {
+          "q": "0.1 mol/dm³ NaOH (M = 40) in g/dm³ is…",
+          "options": [
+            "40 g/dm³",
+            "4 g/dm³",
+            "0.4 g/dm³",
+            "400 g/dm³"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "0.1 × 40."
+        },
+        {
+          "q": "A white tile under the flask helps to…",
+          "options": [
+            "heat the flask",
+            "measure volume",
+            "see the colour change clearly",
+            "stir the mixture"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Contrast shows the end point."
         }
       ]
     },
@@ -1305,6 +3920,224 @@
           "answer": 1,
           "hint": "Avogadro.",
           "explain": "Molecules."
+        },
+        {
+          "q": "Boyle’s law states that at constant temperature…",
+          "options": [
+            "P ÷ V is constant",
+            "P × V is constant",
+            "V ÷ T is constant",
+            "P × T is constant"
+          ],
+          "answer": 1,
+          "hint": "Laws.",
+          "explain": "PV = k."
+        },
+        {
+          "q": "Charles’s law states that at constant pressure…",
+          "options": [
+            "V is proportional to absolute T",
+            "V is inversely proportional to T",
+            "P is constant",
+            "V = P"
+          ],
+          "answer": 0,
+          "hint": "Laws.",
+          "explain": "V ∝ T."
+        },
+        {
+          "q": "27 °C in kelvin is…",
+          "options": [
+            "300 K",
+            "273 K",
+            "27 K",
+            "246 K"
+          ],
+          "answer": 0,
+          "hint": "Conversion.",
+          "explain": "27 + 273."
+        },
+        {
+          "q": "A gas at 300 K and 2 dm³ is heated to 600 K at constant P. New volume:",
+          "options": [
+            "4 dm³",
+            "1 dm³",
+            "2 dm³",
+            "6 dm³"
+          ],
+          "answer": 0,
+          "hint": "Charles.",
+          "explain": "Double T, double V."
+        },
+        {
+          "q": "R in PV = nRT is the…",
+          "options": [
+            "Rydberg constant",
+            "resistance",
+            "molar gas constant",
+            "rate"
+          ],
+          "answer": 2,
+          "hint": "Terms.",
+          "explain": "Gas constant."
+        },
+        {
+          "q": "Hydrogen diffuses ___ than oxygen.",
+          "options": [
+            "slower",
+            "at the same rate",
+            "faster",
+            "not at all"
+          ],
+          "answer": 2,
+          "hint": "Graham.",
+          "explain": "Lighter."
+        },
+        {
+          "q": "Graham’s law: rate of diffusion is inversely proportional to…",
+          "options": [
+            "√(molar mass)",
+            "molar mass",
+            "temperature",
+            "volume"
+          ],
+          "answer": 0,
+          "hint": "Law.",
+          "explain": "√M."
+        },
+        {
+          "q": "Absolute zero is…",
+          "options": [
+            "0 °C",
+            "100 K",
+            "0 K (−273 °C)",
+            "−100 °C"
+          ],
+          "answer": 2,
+          "hint": "Temperature.",
+          "explain": "0 K."
+        },
+        {
+          "q": "Avogadro’s law relates volume to…",
+          "options": [
+            "colour",
+            "number of moles",
+            "mass only",
+            "density only"
+          ],
+          "answer": 1,
+          "hint": "Law.",
+          "explain": "Moles."
+        },
+        {
+          "q": "An ideal gas assumes particles have…",
+          "options": [
+            "strong attractions",
+            "large volume",
+            "no motion",
+            "no intermolecular forces"
+          ],
+          "answer": 3,
+          "hint": "Ideal gas.",
+          "explain": "No forces."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A gas at 1 atm and 6 dm³ is compressed to 2 dm³ (T constant). New pressure:",
+          "options": [
+            "2 atm",
+            "6 atm",
+            "0.33 atm",
+            "3 atm"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "P₁V₁ = P₂V₂."
+        },
+        {
+          "q": "−73 °C in kelvin is…",
+          "options": [
+            "346 K",
+            "73 K",
+            "200 K",
+            "−200 K"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "−73 + 273."
+        },
+        {
+          "q": "Rate of diffusion of H₂ compared to O₂ is…",
+          "options": [
+            "2 times faster",
+            "4 times faster",
+            "16 times faster",
+            "the same"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "√(32/2) = 4."
+        },
+        {
+          "q": "At constant volume, raising temperature raises…",
+          "options": [
+            "volume",
+            "mass",
+            "moles",
+            "pressure"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Pressure law."
+        },
+        {
+          "q": "The partial pressure of a gas in a mixture with total 100 kPa and mole fraction 0.2 is…",
+          "options": [
+            "20 kPa",
+            "80 kPa",
+            "0.2 kPa",
+            "100 kPa"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "0.2 × 100."
+        },
+        {
+          "q": "Real gases deviate from ideal behaviour most at…",
+          "options": [
+            "low pressure and high temperature",
+            "room conditions only",
+            "never",
+            "high pressure and low temperature"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Forces and volume matter."
+        },
+        {
+          "q": "Doubling pressure at constant T makes volume…",
+          "options": [
+            "double",
+            "halve",
+            "stay the same",
+            "quadruple"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Boyle’s law."
+        },
+        {
+          "q": "Ammonia (M = 17) diffuses ___ than hydrogen chloride (M = 36.5).",
+          "options": [
+            "faster",
+            "slower",
+            "at the same rate",
+            "not at all"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The white ring forms nearer HCl."
         }
       ]
     },
@@ -1403,6 +4236,224 @@
           "answer": 3,
           "hint": "Needs energy.",
           "explain": "Endothermic."
+        },
+        {
+          "q": "Respiration is…",
+          "options": [
+            "endothermic",
+            "neither",
+            "nuclear",
+            "exothermic"
+          ],
+          "answer": 3,
+          "hint": "Example.",
+          "explain": "Releases energy."
+        },
+        {
+          "q": "Photosynthesis is…",
+          "options": [
+            "exothermic",
+            "endothermic",
+            "neither",
+            "explosive"
+          ],
+          "answer": 1,
+          "hint": "Example.",
+          "explain": "Absorbs energy."
+        },
+        {
+          "q": "Making bonds…",
+          "options": [
+            "absorbs energy",
+            "needs no energy",
+            "releases energy",
+            "destroys energy"
+          ],
+          "answer": 2,
+          "hint": "Bonds.",
+          "explain": "Releases."
+        },
+        {
+          "q": "Bonds broken 800 kJ, bonds formed 1,000 kJ. ΔH =",
+          "options": [
+            "+200 kJ",
+            "+1,800 kJ",
+            "−200 kJ",
+            "−1,800 kJ"
+          ],
+          "answer": 2,
+          "hint": "ΔH = broken − formed.",
+          "explain": "−200."
+        },
+        {
+          "q": "Enthalpy of combustion is the heat change when 1 mol of a substance…",
+          "options": [
+            "dissolves",
+            "burns completely in oxygen",
+            "melts",
+            "is neutralised"
+          ],
+          "answer": 1,
+          "hint": "Definitions.",
+          "explain": "Combustion."
+        },
+        {
+          "q": "Enthalpy of neutralisation of strong acid and base is about…",
+          "options": [
+            "+57 kJ/mol",
+            "−57 kJ/mol",
+            "−570 kJ/mol",
+            "0"
+          ],
+          "answer": 1,
+          "hint": "Value.",
+          "explain": "−57."
+        },
+        {
+          "q": "In an exothermic reaction, the temperature of the surroundings…",
+          "options": [
+            "falls",
+            "stays the same",
+            "becomes zero",
+            "rises"
+          ],
+          "answer": 3,
+          "hint": "Observation.",
+          "explain": "Rises."
+        },
+        {
+          "q": "Hess’s law states that ΔH is…",
+          "options": [
+            "independent of the route",
+            "dependent on the route",
+            "always zero",
+            "always positive"
+          ],
+          "answer": 0,
+          "hint": "Law.",
+          "explain": "Route-independent."
+        },
+        {
+          "q": "Heat change q = m × c × …",
+          "options": [
+            "ΔH",
+            "n",
+            "V",
+            "ΔT"
+          ],
+          "answer": 3,
+          "hint": "Formula.",
+          "explain": "Temperature change."
+        },
+        {
+          "q": "An energy profile diagram shows…",
+          "options": [
+            "rate only",
+            "colour",
+            "energy changes during a reaction",
+            "mass"
+          ],
+          "answer": 2,
+          "hint": "Diagram.",
+          "explain": "Energy."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Bonds broken 1,500 kJ, bonds formed 1,300 kJ. ΔH =",
+          "options": [
+            "−200 kJ",
+            "+2,800 kJ",
+            "−2,800 kJ",
+            "+200 kJ"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Endothermic."
+        },
+        {
+          "q": "When 50 g of water warms by 6 °C during a reaction (c = 4.2 J/g°C), heat released is…",
+          "options": [
+            "300 J",
+            "1,260 J",
+            "2,520 J",
+            "210 J"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "50 × 4.2 × 6."
+        },
+        {
+          "q": "The products of an exothermic reaction have ___ energy than the reactants.",
+          "options": [
+            "more",
+            "the same",
+            "less",
+            "infinite"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Energy is released."
+        },
+        {
+          "q": "Heating 100 g of water by 10 °C (c = 4.2 J/g°C) needs…",
+          "options": [
+            "420 J",
+            "42,000 J",
+            "4,200 J",
+            "1,000 J"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "100 × 4.2 × 10."
+        },
+        {
+          "q": "Standard conditions for ΔH are…",
+          "options": [
+            "273 K and 2 atm",
+            "298 K and 1 atm",
+            "0 K",
+            "373 K"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "25 °C, 1 atm."
+        },
+        {
+          "q": "Melting ice is…",
+          "options": [
+            "endothermic",
+            "exothermic",
+            "neither",
+            "a chemical reaction"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Energy breaks forces."
+        },
+        {
+          "q": "A catalyst changes the ___ but not ΔH.",
+          "options": [
+            "products",
+            "reactants",
+            "activation energy",
+            "heat released"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It lowers Ea only."
+        },
+        {
+          "q": "Enthalpy of formation refers to forming 1 mol of a compound from its…",
+          "options": [
+            "ions",
+            "products",
+            "solutions",
+            "elements"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Elements in standard states."
         }
       ]
     },
@@ -1501,6 +4552,224 @@
           "answer": 0,
           "hint": "Charge.",
           "explain": "96,500 C."
+        },
+        {
+          "q": "Oxidation occurs at the…",
+          "options": [
+            "cathode",
+            "electrolyte",
+            "anode",
+            "voltmeter"
+          ],
+          "answer": 2,
+          "hint": "Electrodes.",
+          "explain": "Anode."
+        },
+        {
+          "q": "Charge (Q) = current × …",
+          "options": [
+            "voltage",
+            "mass",
+            "resistance",
+            "time"
+          ],
+          "answer": 3,
+          "hint": "Formula.",
+          "explain": "Q = It."
+        },
+        {
+          "q": "A current of 3 A for 200 s passes a charge of…",
+          "options": [
+            "600 C",
+            "66.7 C",
+            "203 C",
+            "1,200 C"
+          ],
+          "answer": 0,
+          "hint": "Q = It.",
+          "explain": "3 × 200."
+        },
+        {
+          "q": "Electrolysis of brine gives hydrogen at the…",
+          "options": [
+            "anode",
+            "electrolyte",
+            "cathode",
+            "diaphragm"
+          ],
+          "answer": 2,
+          "hint": "Brine.",
+          "explain": "Cathode."
+        },
+        {
+          "q": "Inert electrodes are made of…",
+          "options": [
+            "zinc",
+            "platinum or graphite",
+            "iron",
+            "copper always"
+          ],
+          "answer": 1,
+          "hint": "Electrodes.",
+          "explain": "Inert."
+        },
+        {
+          "q": "During electrolysis of dilute H₂SO₄, oxygen forms at the…",
+          "options": [
+            "cathode",
+            "anode",
+            "both",
+            "neither"
+          ],
+          "answer": 1,
+          "hint": "Products.",
+          "explain": "Anode."
+        },
+        {
+          "q": "Faraday’s first law: mass deposited is proportional to…",
+          "options": [
+            "colour",
+            "temperature only",
+            "time only",
+            "quantity of electricity"
+          ],
+          "answer": 3,
+          "hint": "Law.",
+          "explain": "Charge."
+        },
+        {
+          "q": "Charge to deposit 1 mol of Ag⁺ as silver:",
+          "options": [
+            "2 F",
+            "0.5 F",
+            "1 F (96,500 C)",
+            "3 F"
+          ],
+          "answer": 2,
+          "hint": "Ag⁺ + e⁻.",
+          "explain": "1 F."
+        },
+        {
+          "q": "Electrolytes conduct by movement of…",
+          "options": [
+            "ions",
+            "electrons in solution",
+            "protons only",
+            "neutrons"
+          ],
+          "answer": 0,
+          "hint": "Conduction.",
+          "explain": "Ions."
+        },
+        {
+          "q": "Electrolysis is used to extract…",
+          "options": [
+            "gold",
+            "copper only",
+            "silver only",
+            "reactive metals like sodium and aluminium"
+          ],
+          "answer": 3,
+          "hint": "Use.",
+          "explain": "Reactive metals."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Charge to deposit 1 mol of Cu²⁺ as copper:",
+          "options": [
+            "1 F",
+            "0.5 F",
+            "2 F",
+            "3 F"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Cu²⁺ needs 2 electrons."
+        },
+        {
+          "q": "A current of 5 A for 60 s passes…",
+          "options": [
+            "300 C",
+            "12 C",
+            "65 C",
+            "3,000 C"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "5 × 60."
+        },
+        {
+          "q": "In electrolysis of molten lead(II) bromide, bromine forms at the…",
+          "options": [
+            "anode",
+            "cathode",
+            "both",
+            "neither"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Br⁻ is oxidised."
+        },
+        {
+          "q": "Electrolysis of concentrated brine produces chlorine, hydrogen and…",
+          "options": [
+            "sodium metal",
+            "oxygen",
+            "hydrochloric acid",
+            "sodium hydroxide"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "NaOH remains."
+        },
+        {
+          "q": "Faraday’s constant is the charge on…",
+          "options": [
+            "1 electron",
+            "1 mole of electrons",
+            "1 proton",
+            "1 atom"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "96,500 C/mol."
+        },
+        {
+          "q": "During electrolysis of CuSO₄ with copper electrodes, the anode…",
+          "options": [
+            "grows",
+            "releases oxygen",
+            "stays the same",
+            "dissolves"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Copper goes into solution."
+        },
+        {
+          "q": "Cations are discharged at the cathode by…",
+          "options": [
+            "losing electrons",
+            "losing protons",
+            "gaining protons",
+            "gaining electrons"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Reduction at the cathode."
+        },
+        {
+          "q": "Anodising aluminium makes its oxide layer…",
+          "options": [
+            "thicker for protection",
+            "thinner",
+            "disappear",
+            "magnetic"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It resists corrosion."
         }
       ]
     },
@@ -1599,6 +4868,224 @@
           "answer": 0,
           "hint": "Use it up.",
           "explain": "Right."
+        },
+        {
+          "q": "For an endothermic forward reaction, raising temperature shifts equilibrium…",
+          "options": [
+            "to the right",
+            "to the left",
+            "nowhere",
+            "stops it"
+          ],
+          "answer": 0,
+          "hint": "Temperature.",
+          "explain": "Right."
+        },
+        {
+          "q": "The Haber process catalyst is…",
+          "options": [
+            "vanadium(V) oxide",
+            "iron",
+            "platinum",
+            "nickel"
+          ],
+          "answer": 1,
+          "hint": "Catalysts.",
+          "explain": "Iron."
+        },
+        {
+          "q": "The contact process makes…",
+          "options": [
+            "sulphuric acid",
+            "ammonia",
+            "nitric acid",
+            "sodium hydroxide"
+          ],
+          "answer": 0,
+          "hint": "Process.",
+          "explain": "H₂SO₄."
+        },
+        {
+          "q": "Removing a reactant shifts equilibrium to the…",
+          "options": [
+            "right",
+            "left",
+            "centre",
+            "nowhere"
+          ],
+          "answer": 1,
+          "hint": "Concentration.",
+          "explain": "Left."
+        },
+        {
+          "q": "The Haber process typically uses a pressure of about…",
+          "options": [
+            "1 atm",
+            "2,000 atm",
+            "10 atm",
+            "200 atm"
+          ],
+          "answer": 3,
+          "hint": "Conditions.",
+          "explain": "200 atm."
+        },
+        {
+          "q": "The Haber process uses a temperature of about…",
+          "options": [
+            "25 °C",
+            "1,000 °C",
+            "100 °C",
+            "450 °C"
+          ],
+          "answer": 3,
+          "hint": "Conditions.",
+          "explain": "450 °C."
+        },
+        {
+          "q": "Equilibrium constant Kc depends only on…",
+          "options": [
+            "pressure",
+            "temperature",
+            "catalyst",
+            "concentration"
+          ],
+          "answer": 1,
+          "hint": "Kc.",
+          "explain": "Temperature."
+        },
+        {
+          "q": "A large Kc means the equilibrium lies…",
+          "options": [
+            "to the right (products favoured)",
+            "to the left",
+            "in the middle",
+            "nowhere"
+          ],
+          "answer": 0,
+          "hint": "Kc.",
+          "explain": "Products."
+        },
+        {
+          "q": "In the Ostwald process ammonia is oxidised to make…",
+          "options": [
+            "sulphuric acid",
+            "nitric acid",
+            "hydrochloric acid",
+            "urea"
+          ],
+          "answer": 1,
+          "hint": "Process.",
+          "explain": "HNO₃."
+        },
+        {
+          "q": "Le Chatelier’s principle says a system at equilibrium will…",
+          "options": [
+            "increase the change",
+            "stop",
+            "explode",
+            "oppose a change imposed on it"
+          ],
+          "answer": 3,
+          "hint": "Principle.",
+          "explain": "Oppose."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Ammonia is removed from the Haber process by…",
+          "options": [
+            "filtering",
+            "dissolving in oil",
+            "burning",
+            "cooling to liquefy it"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Liquid ammonia is separated."
+        },
+        {
+          "q": "A compromise temperature in the Haber process balances…",
+          "options": [
+            "rate and yield",
+            "colour and smell",
+            "cost and colour",
+            "pressure and volume"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Low T gives yield but slow rate."
+        },
+        {
+          "q": "Increasing pressure favours the side with…",
+          "options": [
+            "more gas molecules",
+            "solids only",
+            "fewer gas molecules",
+            "liquids only"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It reduces pressure."
+        },
+        {
+          "q": "In the contact process, SO₂ is oxidised to…",
+          "options": [
+            "SO₃",
+            "H₂S",
+            "S",
+            "SO₄²⁻ only"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "2SO₂ + O₂ ⇌ 2SO₃."
+        },
+        {
+          "q": "Adding a catalyst makes equilibrium…",
+          "options": [
+            "shift right",
+            "shift left",
+            "reached faster",
+            "disappear"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Position unchanged."
+        },
+        {
+          "q": "For H₂ + I₂ ⇌ 2HI, increasing pressure…",
+          "options": [
+            "has no effect on position",
+            "shifts right",
+            "shifts left",
+            "stops the reaction"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Equal gas moles."
+        },
+        {
+          "q": "Ammonia from the Haber process is mainly used to make…",
+          "options": [
+            "plastics only",
+            "fuels",
+            "cosmetics",
+            "fertilisers"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Fertilisers like urea."
+        },
+        {
+          "q": "Lowering temperature in an exothermic equilibrium…",
+          "options": [
+            "increases yield of products",
+            "decreases yield",
+            "has no effect",
+            "stops reaction"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Shifts right."
         }
       ]
     },
@@ -1697,6 +5184,224 @@
           "answer": 0,
           "hint": "Structure.",
           "explain": "Isomers."
+        },
+        {
+          "q": "C₄H₁₀ is…",
+          "options": [
+            "propane",
+            "butene",
+            "pentane",
+            "butane"
+          ],
+          "answer": 3,
+          "hint": "Naming.",
+          "explain": "Butane."
+        },
+        {
+          "q": "Ethyne has the formula…",
+          "options": [
+            "C₂H₄",
+            "C₂H₆",
+            "CH₄",
+            "C₂H₂"
+          ],
+          "answer": 3,
+          "hint": "Formula.",
+          "explain": "Ethyne."
+        },
+        {
+          "q": "Alkenes contain at least one…",
+          "options": [
+            "C≡C triple bond",
+            "–OH group",
+            "C=C double bond",
+            "–COOH group"
+          ],
+          "answer": 2,
+          "hint": "Structure.",
+          "explain": "C=C."
+        },
+        {
+          "q": "Butane has ___ structural isomers.",
+          "options": [
+            "1",
+            "3",
+            "4",
+            "2"
+          ],
+          "answer": 3,
+          "hint": "Isomers.",
+          "explain": "n-butane and isobutane."
+        },
+        {
+          "q": "Hydrogenation of vegetable oils produces…",
+          "options": [
+            "soap",
+            "margarine",
+            "alcohol",
+            "petrol"
+          ],
+          "answer": 1,
+          "hint": "Use.",
+          "explain": "Margarine."
+        },
+        {
+          "q": "Methane reacts with chlorine in sunlight to form…",
+          "options": [
+            "ethene",
+            "chloromethane and HCl",
+            "methanol",
+            "carbon only"
+          ],
+          "answer": 1,
+          "hint": "Substitution.",
+          "explain": "CH₃Cl."
+        },
+        {
+          "q": "Acidified KMnO₄ is decolourised by…",
+          "options": [
+            "alkanes",
+            "water",
+            "alkenes",
+            "noble gases"
+          ],
+          "answer": 2,
+          "hint": "Test.",
+          "explain": "Alkenes."
+        },
+        {
+          "q": "The IUPAC name of CH₃CH=CH₂ is…",
+          "options": [
+            "propene",
+            "propane",
+            "propyne",
+            "ethene"
+          ],
+          "answer": 0,
+          "hint": "Naming.",
+          "explain": "Propene."
+        },
+        {
+          "q": "Alkanes are mainly used as…",
+          "options": [
+            "dyes",
+            "fertilisers",
+            "fuels",
+            "medicines only"
+          ],
+          "answer": 2,
+          "hint": "Use.",
+          "explain": "Fuels."
+        },
+        {
+          "q": "Ethene is used to make…",
+          "options": [
+            "nylon",
+            "glass",
+            "cement",
+            "polythene"
+          ],
+          "answer": 3,
+          "hint": "Use.",
+          "explain": "Polythene."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "C₂H₆ is…",
+          "options": [
+            "ethene",
+            "ethyne",
+            "ethane",
+            "methane"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Two carbons, all single bonds."
+        },
+        {
+          "q": "The general formula of alkanes is CₙH₂ₙ₊₂, so pentane is…",
+          "options": [
+            "C₅H₁₀",
+            "C₅H₈",
+            "C₄H₁₀",
+            "C₅H₁₂"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "n = 5."
+        },
+        {
+          "q": "Alkynes contain a…",
+          "options": [
+            "C≡C triple bond",
+            "C=C double bond",
+            "–OH group",
+            "only single bonds"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Alkynes are triple-bonded."
+        },
+        {
+          "q": "Ethene + bromine gives…",
+          "options": [
+            "bromoethane and HBr",
+            "ethyne",
+            "ethanol",
+            "1,2-dibromoethane"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Addition across C=C."
+        },
+        {
+          "q": "Which hydrocarbon is saturated?",
+          "options": [
+            "propene",
+            "ethyne",
+            "propane",
+            "butene"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Single bonds only."
+        },
+        {
+          "q": "Ethene + steam (catalyst) gives…",
+          "options": [
+            "ethane",
+            "ethanol",
+            "ethanoic acid",
+            "ethyne"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Hydration."
+        },
+        {
+          "q": "Carbide (CaC₂) + water produces…",
+          "options": [
+            "methane",
+            "ethene",
+            "ethanol",
+            "ethyne"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "CaC₂ + 2H₂O → C₂H₂ + Ca(OH)₂."
+        },
+        {
+          "q": "Isomers have the same ___ but different structures.",
+          "options": [
+            "boiling point",
+            "shape",
+            "name",
+            "molecular formula"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Same formula, different arrangement."
         }
       ]
     },
@@ -1795,6 +5500,224 @@
           "answer": 2,
           "hint": "Flavourings.",
           "explain": "Fruity."
+        },
+        {
+          "q": "Ethanol has the formula…",
+          "options": [
+            "CH₃COOH",
+            "CH₃OH",
+            "C₂H₅OH",
+            "C₂H₄"
+          ],
+          "answer": 2,
+          "hint": "Formula.",
+          "explain": "Ethanol."
+        },
+        {
+          "q": "Ethanoic acid is found in…",
+          "options": [
+            "soap",
+            "petrol",
+            "vinegar",
+            "sugar"
+          ],
+          "answer": 2,
+          "hint": "Use.",
+          "explain": "Vinegar."
+        },
+        {
+          "q": "Oxidising ethanol with acidified dichromate gives…",
+          "options": [
+            "ethene",
+            "ethanoic acid",
+            "methane",
+            "ethyl ethanoate"
+          ],
+          "answer": 1,
+          "hint": "Oxidation.",
+          "explain": "Acid."
+        },
+        {
+          "q": "Ethanol + ethanoic acid gives…",
+          "options": [
+            "ethyl ethanoate",
+            "methyl ethanoate",
+            "ethanal",
+            "ethene"
+          ],
+          "answer": 0,
+          "hint": "Esterification.",
+          "explain": "Ethyl ethanoate."
+        },
+        {
+          "q": "The catalyst for esterification is…",
+          "options": [
+            "iron",
+            "concentrated sulphuric acid",
+            "nickel",
+            "yeast"
+          ],
+          "answer": 1,
+          "hint": "Catalyst.",
+          "explain": "Conc. H₂SO₄."
+        },
+        {
+          "q": "Alcohols with –OH on a carbon attached to one other carbon are…",
+          "options": [
+            "secondary",
+            "primary",
+            "tertiary",
+            "quaternary"
+          ],
+          "answer": 1,
+          "hint": "Types.",
+          "explain": "Primary."
+        },
+        {
+          "q": "Methanol is poisonous and can cause…",
+          "options": [
+            "stronger eyes",
+            "better sleep",
+            "weight gain",
+            "blindness"
+          ],
+          "answer": 3,
+          "hint": "Safety.",
+          "explain": "Blindness."
+        },
+        {
+          "q": "Ethanoic acid reacts with sodium carbonate to give…",
+          "options": [
+            "carbon dioxide",
+            "hydrogen",
+            "oxygen",
+            "chlorine"
+          ],
+          "answer": 0,
+          "hint": "Acid reactions.",
+          "explain": "CO₂."
+        },
+        {
+          "q": "Soaps are sodium salts of…",
+          "options": [
+            "short alcohols",
+            "esters only",
+            "alkanes",
+            "long-chain fatty acids"
+          ],
+          "answer": 3,
+          "hint": "Soap.",
+          "explain": "Fatty acids."
+        },
+        {
+          "q": "Dehydration of ethanol gives…",
+          "options": [
+            "ethane",
+            "ethanoic acid",
+            "ethene",
+            "methanol"
+          ],
+          "answer": 2,
+          "hint": "Reaction.",
+          "explain": "Ethene."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Fermentation uses the enzyme zymase from…",
+          "options": [
+            "yeast",
+            "bacteria in yoghurt",
+            "saliva",
+            "the liver"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Yeast ferments sugar."
+        },
+        {
+          "q": "Ethanoic acid is a…",
+          "options": [
+            "strong acid",
+            "weak acid",
+            "base",
+            "salt"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "It partly ionises."
+        },
+        {
+          "q": "The functional group of alkanoic acids is…",
+          "options": [
+            "–OH",
+            "–COOH",
+            "–COO–",
+            "C=C"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Carboxyl group."
+        },
+        {
+          "q": "Hydrolysis of an ester gives…",
+          "options": [
+            "an acid and an alcohol",
+            "an alkene",
+            "an alkane",
+            "a salt and hydrogen"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Reverse of esterification."
+        },
+        {
+          "q": "Soapless detergents work well in…",
+          "options": [
+            "only soft water",
+            "oil only",
+            "hard water",
+            "no water"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "They don't form scum."
+        },
+        {
+          "q": "Propan-2-ol is a…",
+          "options": [
+            "primary alcohol",
+            "secondary alcohol",
+            "tertiary alcohol",
+            "carboxylic acid"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "–OH on the middle carbon."
+        },
+        {
+          "q": "The formula of methanoic acid is…",
+          "options": [
+            "CH₃COOH",
+            "CH₃OH",
+            "C₂H₅OH",
+            "HCOOH"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "One carbon acid."
+        },
+        {
+          "q": "Ethanol is used as a…",
+          "options": [
+            "fuel and solvent",
+            "fertiliser",
+            "metal",
+            "salt"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It burns cleanly and dissolves."
         }
       ]
     },
@@ -1893,6 +5816,224 @@
           "answer": 3,
           "hint": "Vinyl chloride.",
           "explain": "Chloroethene."
+        },
+        {
+          "q": "Polymers are large molecules made of repeating…",
+          "options": [
+            "monomers",
+            "atoms of one element only",
+            "ions",
+            "salts"
+          ],
+          "answer": 0,
+          "hint": "Terms.",
+          "explain": "Monomers."
+        },
+        {
+          "q": "Condensation polymerisation releases a small molecule such as…",
+          "options": [
+            "water",
+            "oxygen",
+            "ethene",
+            "methane"
+          ],
+          "answer": 0,
+          "hint": "Type.",
+          "explain": "Water."
+        },
+        {
+          "q": "Polythene is an…",
+          "options": [
+            "condensation polymer",
+            "natural polymer",
+            "addition polymer",
+            "ionic compound"
+          ],
+          "answer": 2,
+          "hint": "Type.",
+          "explain": "Addition."
+        },
+        {
+          "q": "Starch is a…",
+          "options": [
+            "synthetic polymer",
+            "monomer",
+            "natural polymer",
+            "alkane"
+          ],
+          "answer": 2,
+          "hint": "Natural.",
+          "explain": "Starch."
+        },
+        {
+          "q": "Proteins are polymers of…",
+          "options": [
+            "amino acids",
+            "glucose",
+            "ethene",
+            "fatty acids"
+          ],
+          "answer": 0,
+          "hint": "Natural.",
+          "explain": "Amino acids."
+        },
+        {
+          "q": "Thermoplastics…",
+          "options": [
+            "soften when heated and can be reshaped",
+            "never soften",
+            "burn instantly",
+            "dissolve in water"
+          ],
+          "answer": 0,
+          "hint": "Types.",
+          "explain": "Reshape."
+        },
+        {
+          "q": "Thermosetting plastics…",
+          "options": [
+            "melt easily",
+            "are elastic",
+            "dissolve in water",
+            "do not soften on reheating"
+          ],
+          "answer": 3,
+          "hint": "Types.",
+          "explain": "Rigid."
+        },
+        {
+          "q": "Petrol is obtained from the fraction called…",
+          "options": [
+            "bitumen",
+            "kerosene",
+            "gasoline",
+            "diesel"
+          ],
+          "answer": 2,
+          "hint": "Fractions.",
+          "explain": "Gasoline."
+        },
+        {
+          "q": "Kerosene is used as…",
+          "options": [
+            "road tar",
+            "cooking gas",
+            "wax",
+            "jet and lamp fuel"
+          ],
+          "answer": 3,
+          "hint": "Fractions.",
+          "explain": "Fuel."
+        },
+        {
+          "q": "Plastics cause pollution because they are…",
+          "options": [
+            "biodegradable quickly",
+            "edible",
+            "non-biodegradable",
+            "water-soluble"
+          ],
+          "answer": 2,
+          "hint": "Environment.",
+          "explain": "Persistent."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Polystyrene is made from…",
+          "options": [
+            "ethene",
+            "propene",
+            "phenylethene (styrene)",
+            "chloroethene"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Styrene monomer."
+        },
+        {
+          "q": "Nylon is formed by…",
+          "options": [
+            "condensation polymerisation",
+            "addition polymerisation",
+            "cracking",
+            "fermentation"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Water is released."
+        },
+        {
+          "q": "The fraction with the lowest boiling point is…",
+          "options": [
+            "bitumen",
+            "lubricating oil",
+            "refinery gas",
+            "diesel"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Small molecules rise highest."
+        },
+        {
+          "q": "Cracking is carried out to produce…",
+          "options": [
+            "more bitumen",
+            "more crude oil",
+            "more petrol and alkenes",
+            "salts"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Shorter, useful molecules."
+        },
+        {
+          "q": "Natural rubber is a polymer of…",
+          "options": [
+            "ethene",
+            "isoprene",
+            "glucose",
+            "amino acids"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Isoprene monomers."
+        },
+        {
+          "q": "Bakelite is an example of a…",
+          "options": [
+            "thermoplastic",
+            "natural polymer",
+            "thermosetting plastic",
+            "monomer"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It sets permanently."
+        },
+        {
+          "q": "A Nigerian refinery is located at…",
+          "options": [
+            "Kano",
+            "Jos",
+            "Sokoto",
+            "Port Harcourt"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Port Harcourt, Warri and Kaduna."
+        },
+        {
+          "q": "Lubricating oil fraction is used for…",
+          "options": [
+            "cooking gas",
+            "jet fuel",
+            "road surfaces",
+            "reducing friction in engines"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Lubricants reduce friction."
         }
       ]
     },
@@ -1991,6 +6132,224 @@
           "answer": 1,
           "hint": "Yellow.",
           "explain": "Zinc."
+        },
+        {
+          "q": "The most reactive common metal listed is…",
+          "options": [
+            "potassium",
+            "copper",
+            "gold",
+            "iron"
+          ],
+          "answer": 0,
+          "hint": "Reactivity series.",
+          "explain": "K."
+        },
+        {
+          "q": "Metals below carbon can be extracted by…",
+          "options": [
+            "electrolysis only",
+            "reduction with carbon",
+            "magnetism",
+            "dissolving"
+          ],
+          "answer": 1,
+          "hint": "Extraction.",
+          "explain": "Carbon."
+        },
+        {
+          "q": "In the blast furnace, iron ore is reduced by…",
+          "options": [
+            "oxygen",
+            "limestone",
+            "nitrogen",
+            "carbon monoxide"
+          ],
+          "answer": 3,
+          "hint": "Blast furnace.",
+          "explain": "CO."
+        },
+        {
+          "q": "Limestone in the blast furnace removes…",
+          "options": [
+            "impurities as slag",
+            "iron",
+            "carbon",
+            "air"
+          ],
+          "answer": 0,
+          "hint": "Blast furnace.",
+          "explain": "Slag."
+        },
+        {
+          "q": "Steel is iron mixed with a small amount of…",
+          "options": [
+            "copper",
+            "zinc",
+            "tin only",
+            "carbon"
+          ],
+          "answer": 3,
+          "hint": "Alloys.",
+          "explain": "Carbon."
+        },
+        {
+          "q": "Bronze is an alloy of copper and…",
+          "options": [
+            "tin",
+            "zinc",
+            "iron",
+            "lead"
+          ],
+          "answer": 0,
+          "hint": "Alloys.",
+          "explain": "Tin."
+        },
+        {
+          "q": "Gold is found native because it is…",
+          "options": [
+            "very reactive",
+            "magnetic",
+            "very unreactive",
+            "radioactive"
+          ],
+          "answer": 2,
+          "hint": "Reactivity.",
+          "explain": "Unreactive."
+        },
+        {
+          "q": "Rusting requires…",
+          "options": [
+            "water and oxygen",
+            "only water",
+            "only oxygen",
+            "only salt"
+          ],
+          "answer": 0,
+          "hint": "Corrosion.",
+          "explain": "Both."
+        },
+        {
+          "q": "Aluminium resists corrosion because of its…",
+          "options": [
+            "high reactivity",
+            "magnetism",
+            "protective oxide layer",
+            "low density"
+          ],
+          "answer": 2,
+          "hint": "Property.",
+          "explain": "Oxide."
+        },
+        {
+          "q": "Duralumin is used in aircraft because it is…",
+          "options": [
+            "heavy",
+            "soft",
+            "light and strong",
+            "magnetic"
+          ],
+          "answer": 2,
+          "hint": "Alloys.",
+          "explain": "Light."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Aluminium is extracted by electrolysis of…",
+          "options": [
+            "aqueous aluminium sulphate",
+            "molten alumina in cryolite",
+            "bauxite with carbon",
+            "aluminium chloride solution"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Hall–Héroult process."
+        },
+        {
+          "q": "Pig iron from the blast furnace is brittle because it contains…",
+          "options": [
+            "no carbon",
+            "about 4% carbon",
+            "copper",
+            "aluminium"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Too much carbon."
+        },
+        {
+          "q": "Which metal does NOT react with dilute HCl?",
+          "options": [
+            "copper",
+            "zinc",
+            "magnesium",
+            "iron"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Copper is below hydrogen."
+        },
+        {
+          "q": "Iron ore in Nigeria is found at…",
+          "options": [
+            "Lagos",
+            "Calabar",
+            "Itakpe (Kogi)",
+            "Sokoto"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Itakpe supplies Ajaokuta."
+        },
+        {
+          "q": "Solder is an alloy of tin and…",
+          "options": [
+            "copper",
+            "lead",
+            "iron",
+            "aluminium"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Traditional solder."
+        },
+        {
+          "q": "Displacement happens when a metal is…",
+          "options": [
+            "less reactive",
+            "more reactive than the metal in the salt",
+            "the same metal",
+            "a noble gas"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Reactive metals push out others."
+        },
+        {
+          "q": "Potassium and sodium are stored under…",
+          "options": [
+            "water",
+            "acid",
+            "oil",
+            "air"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "They react with water and air."
+        },
+        {
+          "q": "Stainless steel contains iron, carbon and…",
+          "options": [
+            "copper only",
+            "tin only",
+            "chromium and nickel",
+            "lead"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Chromium resists rust."
         }
       ]
     },
@@ -2089,6 +6448,224 @@
           "answer": 0,
           "hint": "Forms.",
           "explain": "Sulphur."
+        },
+        {
+          "q": "Nitrogen makes up about ___ of air.",
+          "options": [
+            "21%",
+            "1%",
+            "78%",
+            "50%"
+          ],
+          "answer": 2,
+          "hint": "Air.",
+          "explain": "78%."
+        },
+        {
+          "q": "Ammonia is made by the…",
+          "options": [
+            "Haber process",
+            "contact process",
+            "Ostwald process",
+            "Solvay process"
+          ],
+          "answer": 0,
+          "hint": "Process.",
+          "explain": "Haber."
+        },
+        {
+          "q": "Sulphur dioxide causes…",
+          "options": [
+            "ozone formation",
+            "fertile soil",
+            "acid rain",
+            "clean air"
+          ],
+          "answer": 2,
+          "hint": "Environment.",
+          "explain": "Acid rain."
+        },
+        {
+          "q": "Concentrated sulphuric acid is a…",
+          "options": [
+            "reducing gas",
+            "neutral salt",
+            "fuel",
+            "dehydrating agent"
+          ],
+          "answer": 3,
+          "hint": "Property.",
+          "explain": "Dehydrating."
+        },
+        {
+          "q": "Chlorine is prepared in the lab by oxidising concentrated…",
+          "options": [
+            "hydrochloric acid",
+            "sulphuric acid",
+            "nitric acid",
+            "ethanoic acid"
+          ],
+          "answer": 0,
+          "hint": "Preparation.",
+          "explain": "HCl."
+        },
+        {
+          "q": "Hydrogen chloride gas dissolves in water to form…",
+          "options": [
+            "chlorine water",
+            "bleach",
+            "salt",
+            "hydrochloric acid"
+          ],
+          "answer": 3,
+          "hint": "Property.",
+          "explain": "Acid."
+        },
+        {
+          "q": "Nitric acid is used to make…",
+          "options": [
+            "soap only",
+            "glass",
+            "fertilisers and explosives",
+            "cement"
+          ],
+          "answer": 2,
+          "hint": "Use.",
+          "explain": "Fertilisers."
+        },
+        {
+          "q": "Hydrogen sulphide smells like…",
+          "options": [
+            "roses",
+            "vinegar",
+            "nothing",
+            "rotten eggs"
+          ],
+          "answer": 3,
+          "hint": "Property.",
+          "explain": "Rotten eggs."
+        },
+        {
+          "q": "Chlorine is a ___ gas.",
+          "options": [
+            "colourless",
+            "greenish-yellow",
+            "brown",
+            "purple"
+          ],
+          "answer": 1,
+          "hint": "Property.",
+          "explain": "Greenish-yellow."
+        },
+        {
+          "q": "Nitrogen is unreactive because of its…",
+          "options": [
+            "strong triple bond",
+            "weak single bond",
+            "ionic bond",
+            "metallic bond"
+          ],
+          "answer": 0,
+          "hint": "Bonding.",
+          "explain": "N≡N."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Ammonia is collected by…",
+          "options": [
+            "over water",
+            "upward delivery (downward displacement of air)",
+            "downward delivery",
+            "in a syringe of acid"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "It is light and soluble."
+        },
+        {
+          "q": "Sulphuric acid is used to make…",
+          "options": [
+            "glass only",
+            "bread",
+            "steel only",
+            "fertilisers and detergents"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It has many industrial uses."
+        },
+        {
+          "q": "Chlorine water bleaches because it forms…",
+          "options": [
+            "hypochlorous acid (HOCl)",
+            "hydrochloric acid only",
+            "water",
+            "oxygen gas only"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "HOCl oxidises dyes."
+        },
+        {
+          "q": "The test for ammonia using HCl gives…",
+          "options": [
+            "brown fumes",
+            "green flame",
+            "white fumes",
+            "blue solution"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "NH₄Cl forms."
+        },
+        {
+          "q": "Burning sulphur produces…",
+          "options": [
+            "hydrogen sulphide",
+            "sulphuric acid",
+            "sulphur trioxide only",
+            "sulphur dioxide"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "S + O₂ → SO₂."
+        },
+        {
+          "q": "Nitrogen is used in food packaging because it is…",
+          "options": [
+            "unreactive",
+            "highly reactive",
+            "poisonous",
+            "flammable"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It prevents oxidation."
+        },
+        {
+          "q": "The drying agent for ammonia is…",
+          "options": [
+            "calcium oxide (quicklime)",
+            "concentrated sulphuric acid",
+            "calcium chloride",
+            "silica"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Ammonia reacts with the others."
+        },
+        {
+          "q": "Urea fertiliser supplies…",
+          "options": [
+            "phosphorus",
+            "nitrogen",
+            "potassium",
+            "sulphur"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Urea is nitrogen-rich."
         }
       ]
     },
@@ -2187,6 +6764,224 @@
           "answer": 1,
           "hint": "Dissolves many.",
           "explain": "Solvent."
+        },
+        {
+          "q": "Permanent hardness is caused by…",
+          "options": [
+            "calcium hydrogencarbonate",
+            "sodium chloride",
+            "oxygen",
+            "calcium and magnesium sulphates or chlorides"
+          ],
+          "answer": 3,
+          "hint": "Hardness.",
+          "explain": "Sulphates."
+        },
+        {
+          "q": "Boiling removes…",
+          "options": [
+            "permanent hardness",
+            "all salts",
+            "germs only",
+            "temporary hardness"
+          ],
+          "answer": 3,
+          "hint": "Hardness.",
+          "explain": "Temporary."
+        },
+        {
+          "q": "Washing soda is…",
+          "options": [
+            "sodium chloride",
+            "calcium oxide",
+            "sodium carbonate",
+            "alum"
+          ],
+          "answer": 2,
+          "hint": "Softener.",
+          "explain": "Na₂CO₃."
+        },
+        {
+          "q": "Hard water is good for…",
+          "options": [
+            "wasting soap",
+            "kettles",
+            "boilers",
+            "strong teeth and bones (calcium)"
+          ],
+          "answer": 3,
+          "hint": "Advantage.",
+          "explain": "Calcium."
+        },
+        {
+          "q": "A disadvantage of hard water is…",
+          "options": [
+            "furring of kettles",
+            "strong bones",
+            "good taste",
+            "cheap soap use"
+          ],
+          "answer": 0,
+          "hint": "Disadvantage.",
+          "explain": "Scale."
+        },
+        {
+          "q": "Solubility is the mass of solute that dissolves in…",
+          "options": [
+            "any amount of solvent",
+            "100 g of solvent at a given temperature",
+            "1 kg of solute",
+            "air"
+          ],
+          "answer": 1,
+          "hint": "Definition.",
+          "explain": "100 g."
+        },
+        {
+          "q": "A saturated solution…",
+          "options": [
+            "cannot dissolve more solute at that temperature",
+            "has no solute",
+            "is always hot",
+            "is always dilute"
+          ],
+          "answer": 0,
+          "hint": "Terms.",
+          "explain": "Saturated."
+        },
+        {
+          "q": "Solubility of most solids ___ with temperature.",
+          "options": [
+            "decreases",
+            "stays the same",
+            "disappears",
+            "increases"
+          ],
+          "answer": 3,
+          "hint": "Trend.",
+          "explain": "Increases."
+        },
+        {
+          "q": "Solubility of gases in water ___ with temperature.",
+          "options": [
+            "decreases",
+            "increases",
+            "stays the same",
+            "doubles"
+          ],
+          "answer": 0,
+          "hint": "Trend.",
+          "explain": "Decreases."
+        },
+        {
+          "q": "Filtration in water treatment removes…",
+          "options": [
+            "dissolved salts",
+            "suspended particles",
+            "germs only",
+            "hardness"
+          ],
+          "answer": 1,
+          "hint": "Treatment.",
+          "explain": "Particles."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Ion exchange removes…",
+          "options": [
+            "only temporary hardness",
+            "only germs",
+            "only sand",
+            "both temporary and permanent hardness"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Ions are swapped for Na⁺."
+        },
+        {
+          "q": "Temporary hardness is removed on boiling because calcium hydrogencarbonate…",
+          "options": [
+            "evaporates",
+            "turns into gas",
+            "decomposes to insoluble calcium carbonate",
+            "dissolves more"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "CaCO₃ precipitates."
+        },
+        {
+          "q": "Chlorination of water…",
+          "options": [
+            "removes hardness",
+            "removes sand",
+            "kills germs",
+            "adds calcium"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Chlorine disinfects."
+        },
+        {
+          "q": "If 40 g of a salt dissolves in 200 g water, its solubility per 100 g is…",
+          "options": [
+            "40 g",
+            "20 g",
+            "80 g",
+            "10 g"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "40 ÷ 2."
+        },
+        {
+          "q": "A solution containing more solute than it normally can hold is…",
+          "options": [
+            "unsaturated",
+            "dilute",
+            "supersaturated",
+            "neutral"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It is unstable."
+        },
+        {
+          "q": "Fish may die in warm water because…",
+          "options": [
+            "more oxygen dissolves",
+            "water is softer",
+            "less oxygen dissolves",
+            "there is more salt"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Gas solubility falls with heat."
+        },
+        {
+          "q": "Rain water is naturally soft because it…",
+          "options": [
+            "contains lots of calcium",
+            "contains few dissolved minerals",
+            "is salty",
+            "is acidic only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "It has not passed through rocks."
+        },
+        {
+          "q": "Sedimentation in water treatment allows…",
+          "options": [
+            "germs to grow",
+            "salts to dissolve",
+            "particles to settle",
+            "hardness to increase"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Heavy particles sink."
         }
       ]
     },
@@ -2285,6 +7080,224 @@
           "answer": 0,
           "hint": "Supports burning.",
           "explain": "Relights a glowing splint."
+        },
+        {
+          "q": "Potassium gives a ___ flame.",
+          "options": [
+            "lilac",
+            "yellow",
+            "brick-red",
+            "blue-green"
+          ],
+          "answer": 0,
+          "hint": "Flame tests.",
+          "explain": "Lilac."
+        },
+        {
+          "q": "Calcium gives a ___ flame.",
+          "options": [
+            "lilac",
+            "brick-red",
+            "yellow",
+            "blue-green"
+          ],
+          "answer": 1,
+          "hint": "Flame tests.",
+          "explain": "Brick-red."
+        },
+        {
+          "q": "Copper gives a ___ flame.",
+          "options": [
+            "blue-green",
+            "lilac",
+            "yellow",
+            "brick-red"
+          ],
+          "answer": 0,
+          "hint": "Flame tests.",
+          "explain": "Blue-green."
+        },
+        {
+          "q": "A white precipitate with acidified barium chloride indicates…",
+          "options": [
+            "chloride",
+            "carbonate",
+            "sulphate (SO₄²⁻)",
+            "nitrate"
+          ],
+          "answer": 2,
+          "hint": "Anions.",
+          "explain": "Sulphate."
+        },
+        {
+          "q": "Carbonates with dilute acid give…",
+          "options": [
+            "chlorine",
+            "hydrogen",
+            "ammonia",
+            "effervescence of CO₂"
+          ],
+          "answer": 3,
+          "hint": "Anions.",
+          "explain": "CO₂."
+        },
+        {
+          "q": "A cream precipitate with acidified silver nitrate indicates…",
+          "options": [
+            "chloride",
+            "iodide",
+            "sulphate",
+            "bromide"
+          ],
+          "answer": 3,
+          "hint": "Anions.",
+          "explain": "Bromide."
+        },
+        {
+          "q": "A yellow precipitate with acidified silver nitrate indicates…",
+          "options": [
+            "chloride",
+            "bromide",
+            "iodide",
+            "carbonate"
+          ],
+          "answer": 2,
+          "hint": "Anions.",
+          "explain": "Iodide."
+        },
+        {
+          "q": "Ammonium salts warmed with NaOH release…",
+          "options": [
+            "hydrogen",
+            "ammonia",
+            "oxygen",
+            "chlorine"
+          ],
+          "answer": 1,
+          "hint": "Cations.",
+          "explain": "NH₃."
+        },
+        {
+          "q": "Nitrates warmed with NaOH and aluminium foil release…",
+          "options": [
+            "nitrogen dioxide",
+            "oxygen",
+            "ammonia",
+            "hydrogen chloride"
+          ],
+          "answer": 2,
+          "hint": "Anions.",
+          "explain": "NH₃."
+        },
+        {
+          "q": "Hydrogen burns with a…",
+          "options": [
+            "relit splint",
+            "milky limewater",
+            "bleaching",
+            "squeaky pop"
+          ],
+          "answer": 3,
+          "hint": "Gas tests.",
+          "explain": "Pop."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Lithium gives a ___ flame.",
+          "options": [
+            "yellow",
+            "crimson red",
+            "lilac",
+            "blue-green"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Lithium is crimson."
+        },
+        {
+          "q": "A gelatinous white precipitate with NaOH that dissolves in excess is…",
+          "options": [
+            "Al³⁺ (or Zn²⁺)",
+            "Ca²⁺",
+            "Fe³⁺",
+            "Cu²⁺"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Amphoteric hydroxides dissolve."
+        },
+        {
+          "q": "Cu²⁺ with excess ammonia solution gives a…",
+          "options": [
+            "white precipitate",
+            "deep blue solution",
+            "green precipitate",
+            "colourless solution"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "A complex ion forms."
+        },
+        {
+          "q": "Brown fumes from heating a nitrate are…",
+          "options": [
+            "chlorine",
+            "ammonia",
+            "hydrogen",
+            "nitrogen dioxide"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "NO₂ is brown."
+        },
+        {
+          "q": "Acidifying with nitric acid before adding AgNO₃ removes…",
+          "options": [
+            "chloride ions",
+            "carbonate ions that would interfere",
+            "sulphate ions",
+            "water"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Carbonates would precipitate too."
+        },
+        {
+          "q": "Sulphite ions with dilute acid release…",
+          "options": [
+            "hydrogen",
+            "chlorine",
+            "sulphur dioxide",
+            "ammonia"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "SO₂ is released."
+        },
+        {
+          "q": "Barium gives a ___ flame.",
+          "options": [
+            "lilac",
+            "brick-red",
+            "apple-green",
+            "crimson"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Ba²⁺ gives a pale green flame."
+        },
+        {
+          "q": "Water turns anhydrous copper(II) sulphate…",
+          "options": [
+            "blue to white",
+            "from white to blue",
+            "white to pink",
+            "green to red"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Test for water."
         }
       ]
     },
@@ -2383,6 +7396,224 @@
           "answer": 3,
           "hint": "Cars.",
           "explain": "Harmful exhaust gases."
+        },
+        {
+          "q": "Carbon monoxide is poisonous because it…",
+          "options": [
+            "binds to haemoglobin",
+            "dissolves bones",
+            "causes acid rain only",
+            "smells bad"
+          ],
+          "answer": 0,
+          "hint": "Pollutant.",
+          "explain": "Haemoglobin."
+        },
+        {
+          "q": "Gas flaring in the Niger Delta releases…",
+          "options": [
+            "greenhouse gases and soot",
+            "pure oxygen",
+            "fresh water",
+            "fertiliser"
+          ],
+          "answer": 0,
+          "hint": "Pollution.",
+          "explain": "Emissions."
+        },
+        {
+          "q": "The ozone layer protects Earth from…",
+          "options": [
+            "infrared only",
+            "radio waves",
+            "ultraviolet radiation",
+            "sound"
+          ],
+          "answer": 2,
+          "hint": "Ozone.",
+          "explain": "UV."
+        },
+        {
+          "q": "Oil spills harm…",
+          "options": [
+            "aquatic life and farmland",
+            "only cars",
+            "only air",
+            "nothing"
+          ],
+          "answer": 0,
+          "hint": "Pollution.",
+          "explain": "Ecosystems."
+        },
+        {
+          "q": "Lead in old petrol caused…",
+          "options": [
+            "cleaner air",
+            "better engines only",
+            "air pollution and health damage",
+            "ozone repair"
+          ],
+          "answer": 2,
+          "hint": "Pollutant.",
+          "explain": "Lead."
+        },
+        {
+          "q": "Methane is released by…",
+          "options": [
+            "solar panels",
+            "rotting waste and livestock",
+            "wind turbines",
+            "trees only"
+          ],
+          "answer": 1,
+          "hint": "Sources.",
+          "explain": "Methane."
+        },
+        {
+          "q": "Acid rain damages…",
+          "options": [
+            "buildings and plants",
+            "only plastic",
+            "nothing",
+            "clouds"
+          ],
+          "answer": 0,
+          "hint": "Effect.",
+          "explain": "Damage."
+        },
+        {
+          "q": "Green chemistry aims to…",
+          "options": [
+            "increase pollution",
+            "reduce waste and hazards",
+            "use more toxic solvents",
+            "burn more fuel"
+          ],
+          "answer": 1,
+          "hint": "Aim.",
+          "explain": "Less waste."
+        },
+        {
+          "q": "Biodegradable materials…",
+          "options": [
+            "last forever",
+            "are always toxic",
+            "break down naturally",
+            "cannot be recycled"
+          ],
+          "answer": 2,
+          "hint": "Terms.",
+          "explain": "Decompose."
+        },
+        {
+          "q": "Global warming leads to…",
+          "options": [
+            "more ice everywhere",
+            "colder oceans",
+            "less rainfall everywhere",
+            "rising sea levels"
+          ],
+          "answer": 3,
+          "hint": "Effect.",
+          "explain": "Sea levels."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Sulphur dioxide in the air mainly comes from…",
+          "options": [
+            "burning fossil fuels containing sulphur",
+            "photosynthesis",
+            "evaporation",
+            "ocean waves"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Coal and oil contain sulphur."
+        },
+        {
+          "q": "The gas that damages the ozone layer is…",
+          "options": [
+            "oxygen",
+            "nitrogen",
+            "chlorofluorocarbons (CFCs)",
+            "argon"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "CFCs release chlorine."
+        },
+        {
+          "q": "Eutrophication leads to…",
+          "options": [
+            "oxygen depletion and fish deaths",
+            "more fish",
+            "clearer water",
+            "less algae"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Algal blooms use up oxygen."
+        },
+        {
+          "q": "Which reduces air pollution?",
+          "options": [
+            "burning tyres",
+            "gas flaring",
+            "using public transport",
+            "open burning of refuse"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Fewer vehicles, less smoke."
+        },
+        {
+          "q": "Particulates in air cause…",
+          "options": [
+            "stronger lungs",
+            "ozone repair",
+            "better sight",
+            "respiratory diseases"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Fine particles harm lungs."
+        },
+        {
+          "q": "Recycling metals helps to…",
+          "options": [
+            "conserve resources and energy",
+            "waste ores",
+            "increase mining",
+            "create more waste"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Recycling saves resources."
+        },
+        {
+          "q": "Nitrogen oxides from car engines form when…",
+          "options": [
+            "nitrogen and oxygen react at high temperature",
+            "petrol evaporates",
+            "tyres wear",
+            "brakes are used"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "High heat combines N₂ and O₂."
+        },
+        {
+          "q": "Carbon dioxide traps heat, causing the…",
+          "options": [
+            "ozone hole",
+            "acid rain",
+            "eutrophication",
+            "greenhouse effect"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "CO₂ absorbs infrared."
         }
       ]
     }
