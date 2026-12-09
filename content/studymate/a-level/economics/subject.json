@@ -16,7 +16,6 @@
   ],
   "coming_later": [
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)",
     "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
@@ -117,6 +116,224 @@
           "answer": 2,
           "hint": "Used together.",
           "explain": "Negative."
+        },
+        {
+          "q": "The law of demand says that as price rises, quantity demanded…",
+          "options": [
+            "rises",
+            "stays the same",
+            "falls",
+            "doubles"
+          ],
+          "answer": 2,
+          "hint": "Demand.",
+          "explain": "Inverse relationship."
+        },
+        {
+          "q": "A movement along the demand curve is caused by a change in…",
+          "options": [
+            "income",
+            "tastes",
+            "prices of substitutes",
+            "the good's own price"
+          ],
+          "answer": 3,
+          "hint": "Demand.",
+          "explain": "Price only."
+        },
+        {
+          "q": "Equilibrium price is where…",
+          "options": [
+            "demand exceeds supply",
+            "supply is zero",
+            "quantity demanded equals quantity supplied",
+            "price is highest"
+          ],
+          "answer": 2,
+          "hint": "Markets.",
+          "explain": "Market clears."
+        },
+        {
+          "q": "PED is calculated as…",
+          "options": [
+            "% change in price ÷ % change in Qd",
+            "change in income ÷ Qd",
+            "% change in Qd ÷ % change in price",
+            "Qd × price"
+          ],
+          "answer": 2,
+          "hint": "Elasticity.",
+          "explain": "Formula."
+        },
+        {
+          "q": "Average cost =",
+          "options": [
+            "total cost × output",
+            "total cost ÷ output",
+            "total revenue ÷ output",
+            "fixed cost − variable cost"
+          ],
+          "answer": 1,
+          "hint": "Costs.",
+          "explain": "Per unit."
+        },
+        {
+          "q": "Fixed costs…",
+          "options": [
+            "rise with output",
+            "fall to zero",
+            "equal revenue",
+            "do not change with output"
+          ],
+          "answer": 3,
+          "hint": "Costs.",
+          "explain": "e.g. rent."
+        },
+        {
+          "q": "A monopoly is a market with…",
+          "options": [
+            "many sellers",
+            "two buyers",
+            "a single seller",
+            "no barriers"
+          ],
+          "answer": 2,
+          "hint": "Structures.",
+          "explain": "One firm."
+        },
+        {
+          "q": "Allocative efficiency occurs where…",
+          "options": [
+            "P = MC",
+            "P = AC",
+            "MR = AR",
+            "MC = 0"
+          ],
+          "answer": 0,
+          "hint": "Efficiency.",
+          "explain": "Resources match preferences."
+        },
+        {
+          "q": "Productive efficiency occurs where…",
+          "options": [
+            "P = MC",
+            "output is at the lowest point of AC",
+            "revenue is highest",
+            "MC = MR"
+          ],
+          "answer": 1,
+          "hint": "Efficiency.",
+          "explain": "Minimum AC."
+        },
+        {
+          "q": "Barriers to entry include…",
+          "options": [
+            "low costs",
+            "high start-up costs and patents",
+            "free information",
+            "many firms"
+          ],
+          "answer": 1,
+          "hint": "Structures.",
+          "explain": "Keep rivals out."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Total revenue =",
+          "options": [
+            "price ÷ quantity",
+            "cost × quantity",
+            "profit − cost",
+            "price × quantity"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Revenue."
+        },
+        {
+          "q": "Variable costs…",
+          "options": [
+            "stay constant",
+            "are always zero",
+            "change with output",
+            "only include rent"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "e.g. raw materials."
+        },
+        {
+          "q": "Monopolistic competition has…",
+          "options": [
+            "many firms selling differentiated products",
+            "one firm",
+            "identical products only",
+            "two firms"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Brands."
+        },
+        {
+          "q": "Normal goods have YED that is…",
+          "options": [
+            "negative",
+            "zero always",
+            "positive",
+            "undefined"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Demand rises with income."
+        },
+        {
+          "q": "A shortage occurs when price is…",
+          "options": [
+            "above equilibrium",
+            "at equilibrium",
+            "zero",
+            "below equilibrium"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Excess demand."
+        },
+        {
+          "q": "Marginal cost is the…",
+          "options": [
+            "average cost",
+            "total fixed cost",
+            "revenue per unit",
+            "cost of producing one extra unit"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Extra unit."
+        },
+        {
+          "q": "A contestable market has…",
+          "options": [
+            "one dominant firm only",
+            "low barriers to entry and exit",
+            "no buyers",
+            "high sunk costs"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Threat of entry."
+        },
+        {
+          "q": "The law of diminishing returns applies in the…",
+          "options": [
+            "long run only",
+            "short run",
+            "very long run only",
+            "never"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Fixed factor."
         }
       ]
     },
@@ -217,6 +434,224 @@
           "answer": 2,
           "hint": "Government failure.",
           "explain": "Capture."
+        },
+        {
+          "q": "Market failure occurs when…",
+          "options": [
+            "prices are high",
+            "firms make profits",
+            "goods are scarce",
+            "the free market allocates resources inefficiently"
+          ],
+          "answer": 3,
+          "hint": "Definition.",
+          "explain": "Inefficiency."
+        },
+        {
+          "q": "A negative externality is…",
+          "options": [
+            "a benefit to third parties",
+            "a cost to the producer only",
+            "a tax",
+            "a cost to third parties"
+          ],
+          "answer": 3,
+          "hint": "Externalities.",
+          "explain": "External cost."
+        },
+        {
+          "q": "A positive externality is…",
+          "options": [
+            "a cost to third parties",
+            "a private benefit only",
+            "a benefit to third parties",
+            "a subsidy"
+          ],
+          "answer": 2,
+          "hint": "Externalities.",
+          "explain": "External benefit."
+        },
+        {
+          "q": "Public goods are…",
+          "options": [
+            "rival and excludable",
+            "non-rival and non-excludable",
+            "always private",
+            "sold for profit"
+          ],
+          "answer": 1,
+          "hint": "Public goods.",
+          "explain": "Characteristics."
+        },
+        {
+          "q": "Merit goods are…",
+          "options": [
+            "over-consumed",
+            "public goods",
+            "under-consumed in a free market",
+            "always harmful"
+          ],
+          "answer": 2,
+          "hint": "Merit goods.",
+          "explain": "e.g. healthcare."
+        },
+        {
+          "q": "Demerit goods are…",
+          "options": [
+            "under-consumed",
+            "over-consumed in a free market",
+            "public goods",
+            "always beneficial"
+          ],
+          "answer": 1,
+          "hint": "Demerit goods.",
+          "explain": "e.g. tobacco."
+        },
+        {
+          "q": "Asymmetric information means…",
+          "options": [
+            "both know everything",
+            "no one knows prices",
+            "prices are fixed",
+            "one party knows more than the other"
+          ],
+          "answer": 3,
+          "hint": "Information.",
+          "explain": "Imbalance."
+        },
+        {
+          "q": "A subsidy is used to encourage consumption of…",
+          "options": [
+            "demerit goods",
+            "merit goods",
+            "public bads",
+            "imports"
+          ],
+          "answer": 1,
+          "hint": "Intervention.",
+          "explain": "Lower price."
+        },
+        {
+          "q": "Tradable pollution permits…",
+          "options": [
+            "ban all pollution",
+            "subsidise polluters",
+            "remove limits",
+            "cap total emissions and allow trading"
+          ],
+          "answer": 3,
+          "hint": "Intervention.",
+          "explain": "Cap and trade."
+        },
+        {
+          "q": "Monopoly power can cause market failure because it…",
+          "options": [
+            "increases output",
+            "restricts output and raises price",
+            "lowers prices always",
+            "improves efficiency"
+          ],
+          "answer": 1,
+          "hint": "Failure.",
+          "explain": "Underproduction."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Social cost =",
+          "options": [
+            "private cost − external cost",
+            "external cost only",
+            "revenue",
+            "private cost + external cost"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Total cost."
+        },
+        {
+          "q": "Social benefit =",
+          "options": [
+            "private benefit only",
+            "external cost",
+            "private benefit + external benefit",
+            "tax revenue"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Total benefit."
+        },
+        {
+          "q": "Moral hazard is when…",
+          "options": [
+            "prices fall",
+            "firms merge",
+            "governments tax",
+            "insured people take more risks"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Behaviour change."
+        },
+        {
+          "q": "Adverse selection is common in…",
+          "options": [
+            "perfectly competitive markets",
+            "public goods",
+            "labour unions",
+            "insurance markets"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Hidden information."
+        },
+        {
+          "q": "Street lighting is a…",
+          "options": [
+            "public good",
+            "private good",
+            "demerit good",
+            "luxury good"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Non-excludable."
+        },
+        {
+          "q": "A minimum price above equilibrium creates…",
+          "options": [
+            "excess supply",
+            "excess demand",
+            "equilibrium",
+            "no effect"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Surplus."
+        },
+        {
+          "q": "Indirect taxes on demerit goods aim to…",
+          "options": [
+            "increase consumption",
+            "subsidise producers",
+            "reduce consumption",
+            "lower prices"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Internalise costs."
+        },
+        {
+          "q": "Information campaigns are used to correct…",
+          "options": [
+            "information failure",
+            "public goods",
+            "monopoly",
+            "inflation"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Better decisions."
         }
       ]
     },
@@ -317,6 +752,224 @@
           "answer": 2,
           "hint": "Too much spending.",
           "explain": "Demand-pull."
+        },
+        {
+          "q": "Aggregate demand =",
+          "options": [
+            "C + I + G",
+            "C + I + G + (X − M)",
+            "C × I × G",
+            "X − M only"
+          ],
+          "answer": 1,
+          "hint": "AD.",
+          "explain": "Components."
+        },
+        {
+          "q": "Expansionary fiscal policy involves…",
+          "options": [
+            "higher taxes",
+            "higher interest rates",
+            "less spending",
+            "higher government spending or lower taxes"
+          ],
+          "answer": 3,
+          "hint": "Fiscal policy.",
+          "explain": "Boost AD."
+        },
+        {
+          "q": "Lowering interest rates is…",
+          "options": [
+            "contractionary fiscal policy",
+            "supply-side policy",
+            "expansionary monetary policy",
+            "protectionism"
+          ],
+          "answer": 2,
+          "hint": "Monetary policy.",
+          "explain": "Boost AD."
+        },
+        {
+          "q": "Cost-push inflation is caused by…",
+          "options": [
+            "excess demand",
+            "rising production costs",
+            "falling costs",
+            "lower wages"
+          ],
+          "answer": 1,
+          "hint": "Inflation.",
+          "explain": "Costs."
+        },
+        {
+          "q": "Unemployment due to a recession is…",
+          "options": [
+            "frictional",
+            "structural",
+            "seasonal",
+            "cyclical"
+          ],
+          "answer": 3,
+          "hint": "Unemployment.",
+          "explain": "Demand-deficient."
+        },
+        {
+          "q": "Economic growth is measured by…",
+          "options": [
+            "change in nominal GDP only",
+            "population growth",
+            "change in real GDP",
+            "inflation"
+          ],
+          "answer": 2,
+          "hint": "Growth.",
+          "explain": "Real GDP."
+        },
+        {
+          "q": "The multiplier =",
+          "options": [
+            "1 ÷ MPC",
+            "MPC × 2",
+            "1 − MPC",
+            "1 ÷ (1 − MPC)"
+          ],
+          "answer": 3,
+          "hint": "Multiplier.",
+          "explain": "Formula."
+        },
+        {
+          "q": "Macroeconomic objectives include…",
+          "options": [
+            "only high profits",
+            "only high taxes",
+            "only exports",
+            "growth, low inflation, low unemployment and balanced trade"
+          ],
+          "answer": 3,
+          "hint": "Objectives.",
+          "explain": "Key aims."
+        },
+        {
+          "q": "The LRAS curve is shifted by…",
+          "options": [
+            "changes in AD",
+            "interest rates only",
+            "changes in productive capacity",
+            "consumer confidence"
+          ],
+          "answer": 2,
+          "hint": "Supply.",
+          "explain": "Capacity."
+        },
+        {
+          "q": "Deflation is…",
+          "options": [
+            "a sustained fall in the general price level",
+            "a slowing inflation rate",
+            "rising prices",
+            "a fall in GDP only"
+          ],
+          "answer": 0,
+          "hint": "Prices.",
+          "explain": "Negative inflation."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "If MPC = 0.5, the multiplier is…",
+          "options": [
+            "2",
+            "0.5",
+            "1.5",
+            "5"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "1 ÷ 0.5."
+        },
+        {
+          "q": "Contractionary fiscal policy is used to reduce…",
+          "options": [
+            "unemployment",
+            "exports",
+            "growth deliberately for no reason",
+            "inflation"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Cool the economy."
+        },
+        {
+          "q": "Disinflation means…",
+          "options": [
+            "prices are falling",
+            "inflation is falling but still positive",
+            "inflation is rising",
+            "no change"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Slower price rises."
+        },
+        {
+          "q": "Stagflation is…",
+          "options": [
+            "low inflation with growth",
+            "deflation with growth",
+            "full employment",
+            "high inflation with high unemployment"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Stagnation plus inflation."
+        },
+        {
+          "q": "Investment is spending on…",
+          "options": [
+            "capital goods",
+            "consumer goods",
+            "imports",
+            "welfare"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Machinery and buildings."
+        },
+        {
+          "q": "Nominal GDP is measured at…",
+          "options": [
+            "constant prices",
+            "base-year prices",
+            "current prices",
+            "zero prices"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Not adjusted."
+        },
+        {
+          "q": "A budget deficit occurs when…",
+          "options": [
+            "revenue exceeds spending",
+            "exports exceed imports",
+            "government spending exceeds revenue",
+            "savings exceed investment"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Spending > revenue."
+        },
+        {
+          "q": "The MPC is…",
+          "options": [
+            "the proportion of extra income spent",
+            "income saved",
+            "total income",
+            "tax rate"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Marginal propensity to consume."
         }
       ]
     },
@@ -417,6 +1070,224 @@
           "answer": 3,
           "hint": "Balance of payments.",
           "explain": "Current account."
+        },
+        {
+          "q": "Absolute advantage means a country can produce…",
+          "options": [
+            "more of a good with the same resources",
+            "at lower opportunity cost",
+            "only one good",
+            "nothing"
+          ],
+          "answer": 0,
+          "hint": "Trade.",
+          "explain": "More output."
+        },
+        {
+          "q": "Free trade means…",
+          "options": [
+            "high tariffs",
+            "quotas everywhere",
+            "no barriers to trade",
+            "no imports"
+          ],
+          "answer": 2,
+          "hint": "Trade.",
+          "explain": "Open markets."
+        },
+        {
+          "q": "An appreciation of the naira makes imports…",
+          "options": [
+            "more expensive",
+            "unchanged",
+            "cheaper",
+            "banned"
+          ],
+          "answer": 2,
+          "hint": "Exchange rates.",
+          "explain": "Stronger currency."
+        },
+        {
+          "q": "A current account deficit means…",
+          "options": [
+            "more is spent on imports than earned from exports",
+            "exports exceed imports",
+            "the budget is balanced",
+            "no trade"
+          ],
+          "answer": 0,
+          "hint": "BoP.",
+          "explain": "Imports > exports."
+        },
+        {
+          "q": "The terms of trade =",
+          "options": [
+            "(export price index ÷ import price index) × 100",
+            "import ÷ export",
+            "exports − imports",
+            "GDP ÷ exports"
+          ],
+          "answer": 0,
+          "hint": "Terms of trade.",
+          "explain": "Index."
+        },
+        {
+          "q": "A customs union has…",
+          "options": [
+            "free trade plus a common external tariff",
+            "no trade",
+            "separate tariffs",
+            "a single currency"
+          ],
+          "answer": 0,
+          "hint": "Trading blocs.",
+          "explain": "CET."
+        },
+        {
+          "q": "A fixed exchange rate is…",
+          "options": [
+            "set by market forces only",
+            "always rising",
+            "set by the government or central bank",
+            "random"
+          ],
+          "answer": 2,
+          "hint": "Exchange rates.",
+          "explain": "Pegged."
+        },
+        {
+          "q": "Globalisation is…",
+          "options": [
+            "reduced trade",
+            "increasing integration of world economies",
+            "isolation of countries",
+            "higher tariffs"
+          ],
+          "answer": 1,
+          "hint": "Globalisation.",
+          "explain": "Integration."
+        },
+        {
+          "q": "ECOWAS is a…",
+          "options": [
+            "global bank",
+            "oil cartel",
+            "West African regional economic community",
+            "currency"
+          ],
+          "answer": 2,
+          "hint": "Blocs.",
+          "explain": "Regional."
+        },
+        {
+          "q": "Infant industry protection aims to…",
+          "options": [
+            "help new industries grow",
+            "close old firms",
+            "raise imports",
+            "cut exports"
+          ],
+          "answer": 0,
+          "hint": "Protectionism.",
+          "explain": "Young firms."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The financial account records…",
+          "options": [
+            "investment flows",
+            "trade in goods",
+            "remittances",
+            "tourism"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Capital flows."
+        },
+        {
+          "q": "A subsidy to domestic producers is a form of…",
+          "options": [
+            "free trade",
+            "protectionism",
+            "quota",
+            "embargo"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Gives an advantage."
+        },
+        {
+          "q": "An embargo is…",
+          "options": [
+            "a tax",
+            "a quota",
+            "a subsidy",
+            "a ban on trade with a country"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Total ban."
+        },
+        {
+          "q": "Depreciation makes exports…",
+          "options": [
+            "more expensive abroad",
+            "illegal",
+            "cheaper abroad",
+            "unchanged"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Weaker currency."
+        },
+        {
+          "q": "The World Bank mainly provides…",
+          "options": [
+            "short-term currency loans only",
+            "trade rules",
+            "development loans and grants",
+            "military aid"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Development finance."
+        },
+        {
+          "q": "The IMF mainly provides…",
+          "options": [
+            "development loans only",
+            "trade rules",
+            "balance of payments support",
+            "insurance"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Stability lending."
+        },
+        {
+          "q": "OPEC is an example of a…",
+          "options": [
+            "free trade area",
+            "central bank",
+            "cartel of oil-exporting countries",
+            "customs union"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Oil producers."
+        },
+        {
+          "q": "A monetary union shares a…",
+          "options": [
+            "common language",
+            "common currency",
+            "common army",
+            "common tax only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "e.g. eurozone."
         }
       ]
     },
@@ -517,6 +1388,224 @@
           "answer": 1,
           "hint": "FDI.",
           "explain": "FDI."
+        },
+        {
+          "q": "Economic development is broader than growth because it includes…",
+          "options": [
+            "only GDP",
+            "only population",
+            "improvements in living standards",
+            "only exports"
+          ],
+          "answer": 2,
+          "hint": "Development.",
+          "explain": "Welfare."
+        },
+        {
+          "q": "GNI per capita measures…",
+          "options": [
+            "total wealth",
+            "inequality",
+            "average income per person",
+            "life expectancy"
+          ],
+          "answer": 2,
+          "hint": "Indicators.",
+          "explain": "Income."
+        },
+        {
+          "q": "A Gini coefficient of 1 means…",
+          "options": [
+            "perfect inequality",
+            "perfect equality",
+            "average inequality",
+            "no income"
+          ],
+          "answer": 0,
+          "hint": "Inequality.",
+          "explain": "One person has all."
+        },
+        {
+          "q": "The poverty trap is when…",
+          "options": [
+            "rich get richer only",
+            "high taxes reduce income",
+            "low income leads to low savings and low investment",
+            "inflation rises"
+          ],
+          "answer": 2,
+          "hint": "Barriers.",
+          "explain": "Vicious cycle."
+        },
+        {
+          "q": "Primary product dependency causes…",
+          "options": [
+            "stable incomes",
+            "volatile export earnings",
+            "high diversification",
+            "low risk"
+          ],
+          "answer": 1,
+          "hint": "Barriers.",
+          "explain": "Price swings."
+        },
+        {
+          "q": "Foreign aid can be…",
+          "options": [
+            "bilateral or multilateral",
+            "only private",
+            "only military",
+            "only loans"
+          ],
+          "answer": 0,
+          "hint": "Aid.",
+          "explain": "Types."
+        },
+        {
+          "q": "Tied aid requires the recipient to…",
+          "options": [
+            "spend it on goods from the donor",
+            "repay with interest only",
+            "spend it anywhere",
+            "refuse it"
+          ],
+          "answer": 0,
+          "hint": "Aid.",
+          "explain": "Conditions."
+        },
+        {
+          "q": "Import substitution aims to…",
+          "options": [
+            "increase imports",
+            "ban exports",
+            "remove tariffs",
+            "replace imports with domestic production"
+          ],
+          "answer": 3,
+          "hint": "Strategies.",
+          "explain": "Home production."
+        },
+        {
+          "q": "Export-led growth aims to…",
+          "options": [
+            "cut exports",
+            "raise imports",
+            "expand exports to drive growth",
+            "close borders"
+          ],
+          "answer": 2,
+          "hint": "Strategies.",
+          "explain": "Exports."
+        },
+        {
+          "q": "Infrastructure development helps by…",
+          "options": [
+            "raising transport costs",
+            "reducing trade",
+            "lowering business costs",
+            "cutting education"
+          ],
+          "answer": 2,
+          "hint": "Strategies.",
+          "explain": "Roads and power."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The Lewis model involves moving labour from…",
+          "options": [
+            "industry to agriculture",
+            "services to farming",
+            "cities to villages",
+            "agriculture to industry"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Dual-sector model."
+        },
+        {
+          "q": "Debt relief can free funds for…",
+          "options": [
+            "arms",
+            "luxury imports",
+            "health and education",
+            "more debt"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Spending priorities."
+        },
+        {
+          "q": "Corruption hinders development by…",
+          "options": [
+            "increasing efficiency",
+            "lowering costs",
+            "diverting resources",
+            "raising trust"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Misallocation."
+        },
+        {
+          "q": "The Harrod–Domar model links growth to…",
+          "options": [
+            "savings and capital productivity",
+            "population only",
+            "tariffs",
+            "inflation"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Investment."
+        },
+        {
+          "q": "Fair trade schemes aim to…",
+          "options": [
+            "raise tariffs",
+            "give producers a fair price",
+            "lower wages",
+            "ban trade"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Producer welfare."
+        },
+        {
+          "q": "Human capital is improved through…",
+          "options": [
+            "tariffs",
+            "quotas",
+            "education and health",
+            "devaluation"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Skills."
+        },
+        {
+          "q": "The Sustainable Development Goals were set by the…",
+          "options": [
+            "IMF",
+            "WTO",
+            "United Nations",
+            "OPEC"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "2015–2030."
+        },
+        {
+          "q": "Low-income countries often have…",
+          "options": [
+            "large informal sectors",
+            "no agriculture",
+            "high savings rates",
+            "high capital stocks"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Unregistered work."
         }
       ]
     },
@@ -615,6 +1704,224 @@
           "answer": 0,
           "hint": "Both.",
           "explain": "Markets and government."
+        },
+        {
+          "q": "The basic economic problem is…",
+          "options": [
+            "inflation",
+            "unemployment",
+            "taxation",
+            "scarcity"
+          ],
+          "answer": 3,
+          "hint": "Fundamentals.",
+          "explain": "Unlimited wants."
+        },
+        {
+          "q": "Opportunity cost is…",
+          "options": [
+            "the next best alternative forgone",
+            "the money price",
+            "total cost",
+            "the cheapest option"
+          ],
+          "answer": 0,
+          "hint": "Fundamentals.",
+          "explain": "Forgone."
+        },
+        {
+          "q": "A point on the PPF shows…",
+          "options": [
+            "unemployment",
+            "an unattainable point",
+            "efficient use of resources",
+            "inflation"
+          ],
+          "answer": 2,
+          "hint": "PPF.",
+          "explain": "Efficient."
+        },
+        {
+          "q": "A point outside the PPF is…",
+          "options": [
+            "inefficient",
+            "currently unattainable",
+            "efficient",
+            "impossible forever"
+          ],
+          "answer": 1,
+          "hint": "PPF.",
+          "explain": "Beyond capacity."
+        },
+        {
+          "q": "A positive statement is…",
+          "options": [
+            "a value judgement",
+            "testable against evidence",
+            "always true",
+            "an opinion"
+          ],
+          "answer": 1,
+          "hint": "Methodology.",
+          "explain": "Facts."
+        },
+        {
+          "q": "A normative statement…",
+          "options": [
+            "can be tested",
+            "is a fact",
+            "uses data only",
+            "contains a value judgement"
+          ],
+          "answer": 3,
+          "hint": "Methodology.",
+          "explain": "Opinion."
+        },
+        {
+          "q": "The factors of production are…",
+          "options": [
+            "money, banks, shares and bonds",
+            "goods and services",
+            "land, labour, capital and enterprise",
+            "wages and rent"
+          ],
+          "answer": 2,
+          "hint": "Factors.",
+          "explain": "Four."
+        },
+        {
+          "q": "The reward for labour is…",
+          "options": [
+            "rent",
+            "wages",
+            "interest",
+            "profit"
+          ],
+          "answer": 1,
+          "hint": "Factor rewards.",
+          "explain": "Wages."
+        },
+        {
+          "q": "A free market economy allocates resources through…",
+          "options": [
+            "government planning",
+            "the price mechanism",
+            "tradition",
+            "lottery"
+          ],
+          "answer": 1,
+          "hint": "Systems.",
+          "explain": "Prices."
+        },
+        {
+          "q": "Ceteris paribus means…",
+          "options": [
+            "everything changes",
+            "all other things being equal",
+            "prices are fixed",
+            "markets fail"
+          ],
+          "answer": 1,
+          "hint": "Methodology.",
+          "explain": "Assumption."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The reward for capital is…",
+          "options": [
+            "wages",
+            "rent",
+            "profit",
+            "interest"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Factor rewards."
+        },
+        {
+          "q": "The reward for land is…",
+          "options": [
+            "rent",
+            "interest",
+            "wages",
+            "profit"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Factor rewards."
+        },
+        {
+          "q": "A command economy allocates resources by…",
+          "options": [
+            "government decisions",
+            "prices",
+            "tradition",
+            "markets only"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Planning."
+        },
+        {
+          "q": "A PPF curve bowed outward shows…",
+          "options": [
+            "increasing opportunity cost",
+            "constant opportunity cost",
+            "zero cost",
+            "falling cost"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Specialised resources."
+        },
+        {
+          "q": "Specialisation increases…",
+          "options": [
+            "costs always",
+            "productivity",
+            "scarcity",
+            "unemployment"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Division of labour."
+        },
+        {
+          "q": "\"Unemployment in Nigeria rose in 2023\" is…",
+          "options": [
+            "a positive statement",
+            "a normative statement",
+            "a value judgement",
+            "a forecast only"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Testable."
+        },
+        {
+          "q": "A straight-line PPF shows…",
+          "options": [
+            "increasing opportunity cost",
+            "zero output",
+            "constant opportunity cost",
+            "falling cost"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Perfect substitutes."
+        },
+        {
+          "q": "Economic goods are…",
+          "options": [
+            "scarce and have an opportunity cost",
+            "free and unlimited",
+            "always public",
+            "never traded"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Scarce."
         }
       ]
     },
@@ -713,6 +2020,224 @@
           "answer": 1,
           "hint": "Willing to pay more.",
           "explain": "Consumer surplus."
+        },
+        {
+          "q": "A rise in price of a substitute shifts demand…",
+          "options": [
+            "right",
+            "left",
+            "not at all",
+            "downward along the curve"
+          ],
+          "answer": 0,
+          "hint": "Demand.",
+          "explain": "Switch to this good."
+        },
+        {
+          "q": "A rise in price of a complement shifts demand…",
+          "options": [
+            "right",
+            "not at all",
+            "left",
+            "upward along the curve"
+          ],
+          "answer": 2,
+          "hint": "Demand.",
+          "explain": "Joint demand."
+        },
+        {
+          "q": "An indirect tax shifts supply…",
+          "options": [
+            "right",
+            "not at all",
+            "left",
+            "downward"
+          ],
+          "answer": 2,
+          "hint": "Supply.",
+          "explain": "Higher costs."
+        },
+        {
+          "q": "Improved technology shifts supply…",
+          "options": [
+            "right",
+            "left",
+            "not at all",
+            "upward"
+          ],
+          "answer": 0,
+          "hint": "Supply.",
+          "explain": "Lower costs."
+        },
+        {
+          "q": "Excess demand causes price to…",
+          "options": [
+            "fall",
+            "rise",
+            "stay the same",
+            "become zero"
+          ],
+          "answer": 1,
+          "hint": "Price mechanism.",
+          "explain": "Shortage."
+        },
+        {
+          "q": "Consumer surplus is the…",
+          "options": [
+            "producer's profit",
+            "difference between willingness to pay and price paid",
+            "tax revenue",
+            "total cost"
+          ],
+          "answer": 1,
+          "hint": "Surplus.",
+          "explain": "Area under demand."
+        },
+        {
+          "q": "Producer surplus is the area…",
+          "options": [
+            "above supply and below price",
+            "below supply",
+            "above demand",
+            "under MC only"
+          ],
+          "answer": 0,
+          "hint": "Surplus.",
+          "explain": "Gain to sellers."
+        },
+        {
+          "q": "The price mechanism has functions of…",
+          "options": [
+            "taxing and spending",
+            "signalling, incentivising and rationing",
+            "planning",
+            "borrowing"
+          ],
+          "answer": 1,
+          "hint": "Prices.",
+          "explain": "Three functions."
+        },
+        {
+          "q": "Joint supply means…",
+          "options": [
+            "goods are complements in demand",
+            "supply is fixed",
+            "producing one good also produces another",
+            "firms merge"
+          ],
+          "answer": 2,
+          "hint": "Supply.",
+          "explain": "e.g. beef and leather."
+        },
+        {
+          "q": "A fall in income for an inferior good shifts demand…",
+          "options": [
+            "right",
+            "left",
+            "not at all",
+            "along the curve"
+          ],
+          "answer": 0,
+          "hint": "Demand.",
+          "explain": "Inferior."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A rise in population shifts demand…",
+          "options": [
+            "right",
+            "left",
+            "not at all",
+            "down"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "More buyers."
+        },
+        {
+          "q": "Bad weather for crops shifts supply…",
+          "options": [
+            "right",
+            "left",
+            "not at all",
+            "along the curve"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Lower output."
+        },
+        {
+          "q": "An increase in both demand and supply always raises…",
+          "options": [
+            "quantity traded",
+            "price",
+            "costs",
+            "taxes"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Price uncertain."
+        },
+        {
+          "q": "Advertising that succeeds shifts demand…",
+          "options": [
+            "left",
+            "not at all",
+            "right",
+            "along the curve"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Tastes."
+        },
+        {
+          "q": "Derived demand means demand comes from…",
+          "options": [
+            "government only",
+            "exports",
+            "demand for another product",
+            "savings"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "e.g. labour."
+        },
+        {
+          "q": "Composite demand means a good has…",
+          "options": [
+            "one use",
+            "no demand",
+            "several different uses",
+            "only export demand"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "e.g. oil."
+        },
+        {
+          "q": "A price rise caused by increased demand leads to…",
+          "options": [
+            "an extension of supply",
+            "a contraction of supply",
+            "a shift of supply left",
+            "no change"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Movement along supply."
+        },
+        {
+          "q": "Removing a producer subsidy shifts supply…",
+          "options": [
+            "right",
+            "not at all",
+            "along the curve",
+            "left"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Higher costs."
         }
       ]
     },
@@ -811,6 +2336,224 @@
           "answer": 0,
           "hint": "Necessity.",
           "explain": "Inelastic."
+        },
+        {
+          "q": "PED of −2 means demand is…",
+          "options": [
+            "price inelastic",
+            "unit elastic",
+            "price elastic",
+            "perfectly inelastic"
+          ],
+          "answer": 2,
+          "hint": "PED.",
+          "explain": "Greater than 1."
+        },
+        {
+          "q": "If demand is elastic, cutting price…",
+          "options": [
+            "decreases total revenue",
+            "increases total revenue",
+            "leaves revenue unchanged",
+            "stops sales"
+          ],
+          "answer": 1,
+          "hint": "Revenue.",
+          "explain": "Elastic."
+        },
+        {
+          "q": "YED =",
+          "options": [
+            "% change in income ÷ % change in Qd",
+            "% change in price ÷ Qd",
+            "% change in Qd ÷ % change in income",
+            "income × Qd"
+          ],
+          "answer": 2,
+          "hint": "YED.",
+          "explain": "Formula."
+        },
+        {
+          "q": "A luxury good has YED…",
+          "options": [
+            "greater than 1",
+            "between 0 and 1",
+            "negative",
+            "zero"
+          ],
+          "answer": 0,
+          "hint": "YED.",
+          "explain": "Income elastic."
+        },
+        {
+          "q": "XED for complements is…",
+          "options": [
+            "negative",
+            "positive",
+            "zero",
+            "always 1"
+          ],
+          "answer": 0,
+          "hint": "XED.",
+          "explain": "Joint demand."
+        },
+        {
+          "q": "XED for substitutes is…",
+          "options": [
+            "negative",
+            "zero",
+            "positive",
+            "always −1"
+          ],
+          "answer": 2,
+          "hint": "XED.",
+          "explain": "Competitive demand."
+        },
+        {
+          "q": "PES =",
+          "options": [
+            "% change in price ÷ % change in Qs",
+            "Qs × price",
+            "% change in Qs ÷ % change in price",
+            "income ÷ Qs"
+          ],
+          "answer": 2,
+          "hint": "PES.",
+          "explain": "Formula."
+        },
+        {
+          "q": "Supply is more elastic in the…",
+          "options": [
+            "long run",
+            "short run",
+            "momentary period always",
+            "never"
+          ],
+          "answer": 0,
+          "hint": "PES.",
+          "explain": "Time to adjust."
+        },
+        {
+          "q": "Unit elastic demand has PED of…",
+          "options": [
+            "0",
+            "−1",
+            "−2",
+            "infinity"
+          ],
+          "answer": 1,
+          "hint": "PED.",
+          "explain": "Proportional."
+        },
+        {
+          "q": "Perfectly inelastic demand has PED of…",
+          "options": [
+            "1",
+            "infinity",
+            "−1",
+            "0"
+          ],
+          "answer": 3,
+          "hint": "PED.",
+          "explain": "Vertical curve."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Price rises 10% and Qd falls 20%. PED is…",
+          "options": [
+            "−2",
+            "−0.5",
+            "2",
+            "−20"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "−20 ÷ 10."
+        },
+        {
+          "q": "Income rises 5% and Qd rises 10%. YED is…",
+          "options": [
+            "2",
+            "0.5",
+            "−2",
+            "5"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "10 ÷ 5."
+        },
+        {
+          "q": "Demand for addictive goods is usually…",
+          "options": [
+            "price inelastic",
+            "price elastic",
+            "perfectly elastic",
+            "unit elastic"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Habit."
+        },
+        {
+          "q": "Producers with spare capacity have supply that is…",
+          "options": [
+            "inelastic",
+            "fixed",
+            "zero",
+            "elastic"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Can expand quickly."
+        },
+        {
+          "q": "Governments tax goods with inelastic demand because…",
+          "options": [
+            "demand disappears",
+            "prices fall",
+            "revenue stays high",
+            "costs fall"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Revenue raising."
+        },
+        {
+          "q": "Price rises 4% and Qs rises 2%. PES is…",
+          "options": [
+            "2",
+            "0.5",
+            "−0.5",
+            "8"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "2 ÷ 4."
+        },
+        {
+          "q": "Perfectly elastic demand appears as a…",
+          "options": [
+            "horizontal line",
+            "vertical line",
+            "curve",
+            "diagonal"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Infinite PED."
+        },
+        {
+          "q": "Necessities usually have YED…",
+          "options": [
+            "greater than 1",
+            "between 0 and 1",
+            "negative",
+            "undefined"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Income inelastic."
         }
       ]
     },
@@ -909,6 +2652,224 @@
           "answer": 0,
           "hint": "Zero economic profit.",
           "explain": "Normal profit."
+        },
+        {
+          "q": "Economies of scale cause long-run average cost to…",
+          "options": [
+            "rise as output rises",
+            "stay constant always",
+            "become zero",
+            "fall as output rises"
+          ],
+          "answer": 3,
+          "hint": "Scale.",
+          "explain": "LRAC falls."
+        },
+        {
+          "q": "Diseconomies of scale cause LRAC to…",
+          "options": [
+            "fall",
+            "stay at zero",
+            "disappear",
+            "rise"
+          ],
+          "answer": 3,
+          "hint": "Scale.",
+          "explain": "Inefficiency."
+        },
+        {
+          "q": "Marginal revenue is…",
+          "options": [
+            "revenue from selling one more unit",
+            "total revenue",
+            "average revenue only",
+            "profit"
+          ],
+          "answer": 0,
+          "hint": "Revenue.",
+          "explain": "Extra unit."
+        },
+        {
+          "q": "Supernormal profit occurs when…",
+          "options": [
+            "TR = TC",
+            "TR < TC",
+            "costs are zero",
+            "TR > TC including normal profit"
+          ],
+          "answer": 3,
+          "hint": "Profit.",
+          "explain": "Abnormal."
+        },
+        {
+          "q": "In the long run, all factors are…",
+          "options": [
+            "fixed",
+            "unavailable",
+            "free",
+            "variable"
+          ],
+          "answer": 3,
+          "hint": "Time.",
+          "explain": "Long run."
+        },
+        {
+          "q": "Total cost =",
+          "options": [
+            "fixed − variable",
+            "revenue − profit",
+            "AC ÷ output",
+            "fixed cost + variable cost"
+          ],
+          "answer": 3,
+          "hint": "Costs.",
+          "explain": "Formula."
+        },
+        {
+          "q": "Technical economies of scale come from…",
+          "options": [
+            "bulk buying",
+            "cheaper loans",
+            "advertising",
+            "using larger, more efficient machinery"
+          ],
+          "answer": 3,
+          "hint": "Scale.",
+          "explain": "Technology."
+        },
+        {
+          "q": "Financial economies of scale mean large firms…",
+          "options": [
+            "pay more for loans",
+            "cannot borrow",
+            "avoid banks",
+            "borrow at lower interest rates"
+          ],
+          "answer": 3,
+          "hint": "Scale.",
+          "explain": "Cheaper finance."
+        },
+        {
+          "q": "External economies of scale arise from…",
+          "options": [
+            "one firm's growth only",
+            "government taxes",
+            "growth of the whole industry",
+            "inflation"
+          ],
+          "answer": 2,
+          "hint": "Scale.",
+          "explain": "Industry-wide."
+        },
+        {
+          "q": "Minimum efficient scale is the…",
+          "options": [
+            "highest output",
+            "lowest output at which LRAC is minimised",
+            "zero output",
+            "break-even point"
+          ],
+          "answer": 1,
+          "hint": "Scale.",
+          "explain": "MES."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A firm should shut down in the long run if price is below…",
+          "options": [
+            "average variable cost only",
+            "marginal revenue",
+            "average total cost",
+            "zero"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Long-run exit."
+        },
+        {
+          "q": "Average revenue equals…",
+          "options": [
+            "profit",
+            "marginal cost",
+            "total cost",
+            "price"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "AR = TR ÷ Q."
+        },
+        {
+          "q": "Revenue maximisation occurs where…",
+          "options": [
+            "MC = MR",
+            "MR = 0",
+            "AC = AR",
+            "MC = 0"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Highest TR."
+        },
+        {
+          "q": "Sales maximisation occurs where…",
+          "options": [
+            "MR = 0",
+            "AC = AR",
+            "MC = MR",
+            "MC = AC"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Most output without loss."
+        },
+        {
+          "q": "Managerial diseconomies arise from…",
+          "options": [
+            "bulk buying",
+            "communication and coordination problems",
+            "cheaper loans",
+            "specialisation"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Large firms."
+        },
+        {
+          "q": "Sunk costs are…",
+          "options": [
+            "variable costs",
+            "future costs",
+            "profits",
+            "costs that cannot be recovered"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Irrecoverable."
+        },
+        {
+          "q": "Profit =",
+          "options": [
+            "total cost − total revenue",
+            "price × cost",
+            "revenue + cost",
+            "total revenue − total cost"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Basic formula."
+        },
+        {
+          "q": "Satisficing means…",
+          "options": [
+            "maximising profit",
+            "making a loss",
+            "making enough profit to satisfy stakeholders",
+            "ignoring shareholders"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Divorce of ownership and control."
         }
       ]
     },
@@ -1007,6 +2968,224 @@
           "answer": 1,
           "hint": "Strategic.",
           "explain": "Oligopoly."
+        },
+        {
+          "q": "Perfect competition assumes…",
+          "options": [
+            "one firm",
+            "differentiated products",
+            "many firms, identical products and perfect information",
+            "high barriers"
+          ],
+          "answer": 2,
+          "hint": "Assumptions.",
+          "explain": "Many firms."
+        },
+        {
+          "q": "In perfect competition, long-run profit is…",
+          "options": [
+            "supernormal",
+            "negative",
+            "normal",
+            "infinite"
+          ],
+          "answer": 2,
+          "hint": "Long run.",
+          "explain": "Entry erodes profit."
+        },
+        {
+          "q": "A monopolist maximises profit where…",
+          "options": [
+            "MC = MR",
+            "P = MC",
+            "AC = AR",
+            "MR = 0"
+          ],
+          "answer": 0,
+          "hint": "Monopoly.",
+          "explain": "Profit max."
+        },
+        {
+          "q": "Oligopolists may collude to…",
+          "options": [
+            "lower prices",
+            "increase competition",
+            "raise prices and profits",
+            "end production"
+          ],
+          "answer": 2,
+          "hint": "Oligopoly.",
+          "explain": "Cartel."
+        },
+        {
+          "q": "A kinked demand curve explains…",
+          "options": [
+            "price rigidity in oligopoly",
+            "monopoly pricing",
+            "perfect competition",
+            "deflation"
+          ],
+          "answer": 0,
+          "hint": "Oligopoly.",
+          "explain": "Sticky prices."
+        },
+        {
+          "q": "Third-degree price discrimination needs…",
+          "options": [
+            "one market",
+            "separable markets with different PEDs",
+            "identical buyers",
+            "resale allowed"
+          ],
+          "answer": 1,
+          "hint": "Discrimination.",
+          "explain": "Conditions."
+        },
+        {
+          "q": "Non-price competition includes…",
+          "options": [
+            "cutting prices only",
+            "price wars",
+            "advertising and branding",
+            "dumping"
+          ],
+          "answer": 2,
+          "hint": "Competition.",
+          "explain": "Marketing."
+        },
+        {
+          "q": "A natural monopoly exists when…",
+          "options": [
+            "many firms compete",
+            "one firm can supply the market at lowest cost",
+            "products are differentiated",
+            "there are no fixed costs"
+          ],
+          "answer": 1,
+          "hint": "Monopoly.",
+          "explain": "High fixed costs."
+        },
+        {
+          "q": "Monopolies may benefit consumers through…",
+          "options": [
+            "economies of scale and research",
+            "higher prices always",
+            "lower quality",
+            "less choice"
+          ],
+          "answer": 0,
+          "hint": "Monopoly.",
+          "explain": "Dynamic efficiency."
+        },
+        {
+          "q": "In monopolistic competition, firms in the long run earn…",
+          "options": [
+            "supernormal profit",
+            "losses",
+            "infinite profit",
+            "normal profit"
+          ],
+          "answer": 3,
+          "hint": "Long run.",
+          "explain": "Free entry."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The prisoner's dilemma shows…",
+          "options": [
+            "perfect competition",
+            "why firms may not cooperate",
+            "how monopolies form",
+            "how taxes work"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Game theory."
+        },
+        {
+          "q": "Tacit collusion is…",
+          "options": [
+            "cooperation without a formal agreement",
+            "an illegal written contract",
+            "a merger",
+            "a price war"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Informal."
+        },
+        {
+          "q": "Firms in perfect competition face a…",
+          "options": [
+            "downward-sloping demand curve",
+            "vertical demand curve",
+            "kinked curve",
+            "horizontal demand curve"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Perfectly elastic."
+        },
+        {
+          "q": "A merger of firms at the same stage of production is…",
+          "options": [
+            "vertical integration",
+            "conglomerate",
+            "horizontal integration",
+            "diversification"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Same stage."
+        },
+        {
+          "q": "A merger of a firm with its supplier is…",
+          "options": [
+            "horizontal integration",
+            "conglomerate",
+            "backward vertical integration",
+            "forward integration"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Supplier."
+        },
+        {
+          "q": "Limit pricing involves…",
+          "options": [
+            "setting price low to deter entry",
+            "raising prices",
+            "copying rivals",
+            "dumping abroad"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Entry deterrence."
+        },
+        {
+          "q": "Predatory pricing aims to…",
+          "options": [
+            "help rivals",
+            "raise prices immediately",
+            "drive rivals out of the market",
+            "increase costs"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Below cost."
+        },
+        {
+          "q": "Nigeria's competition regulator is the…",
+          "options": [
+            "CBN",
+            "NBS",
+            "FCCPC",
+            "SEC"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Federal Competition and Consumer Protection Commission."
         }
       ]
     },
@@ -1105,6 +3284,224 @@
           "answer": 2,
           "hint": "Value.",
           "explain": "Marginal revenue."
+        },
+        {
+          "q": "The demand for labour slopes downward because of…",
+          "options": [
+            "rising prices",
+            "diminishing marginal returns",
+            "minimum wages",
+            "unions"
+          ],
+          "answer": 1,
+          "hint": "Demand.",
+          "explain": "MRP falls."
+        },
+        {
+          "q": "The supply of labour to an industry rises with…",
+          "options": [
+            "higher wages",
+            "lower wages",
+            "more taxes",
+            "fewer jobs"
+          ],
+          "answer": 0,
+          "hint": "Supply.",
+          "explain": "Incentive."
+        },
+        {
+          "q": "A national minimum wage set above equilibrium may cause…",
+          "options": [
+            "labour shortages",
+            "falling wages",
+            "unemployment",
+            "no effect always"
+          ],
+          "answer": 2,
+          "hint": "Minimum wage.",
+          "explain": "Excess supply."
+        },
+        {
+          "q": "Trade unions aim to…",
+          "options": [
+            "lower wages",
+            "cut jobs",
+            "reduce safety",
+            "raise wages and improve conditions"
+          ],
+          "answer": 3,
+          "hint": "Unions.",
+          "explain": "Collective bargaining."
+        },
+        {
+          "q": "Wage differentials can result from…",
+          "options": [
+            "identical jobs",
+            "equal productivity",
+            "the same demand",
+            "differences in skills and training"
+          ],
+          "answer": 3,
+          "hint": "Wages.",
+          "explain": "Differences."
+        },
+        {
+          "q": "Geographical immobility means workers…",
+          "options": [
+            "cannot easily move location for jobs",
+            "lack skills",
+            "refuse to work",
+            "are all employed"
+          ],
+          "answer": 0,
+          "hint": "Mobility.",
+          "explain": "Location."
+        },
+        {
+          "q": "Occupational immobility means workers…",
+          "options": [
+            "lack skills to change job",
+            "cannot move house",
+            "have no transport",
+            "are retired"
+          ],
+          "answer": 0,
+          "hint": "Mobility.",
+          "explain": "Skills."
+        },
+        {
+          "q": "A monopsony employer can pay…",
+          "options": [
+            "higher wages always",
+            "lower wages than in a competitive market",
+            "no wages",
+            "equal wages"
+          ],
+          "answer": 1,
+          "hint": "Monopsony.",
+          "explain": "Wage-setter."
+        },
+        {
+          "q": "Elasticity of labour demand is higher when…",
+          "options": [
+            "labour is easily replaced by machines",
+            "labour costs are tiny",
+            "demand for the product is inelastic",
+            "there are no substitutes"
+          ],
+          "answer": 0,
+          "hint": "Elasticity.",
+          "explain": "Substitutes."
+        },
+        {
+          "q": "Discrimination in labour markets causes…",
+          "options": [
+            "higher productivity",
+            "lower pay for some groups doing equal work",
+            "equal pay",
+            "full employment"
+          ],
+          "answer": 1,
+          "hint": "Failure.",
+          "explain": "Unequal pay."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Transfer earnings are…",
+          "options": [
+            "the wage above that",
+            "taxes",
+            "the minimum needed to keep a worker in a job",
+            "pensions"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Opportunity cost of labour."
+        },
+        {
+          "q": "Economic rent in labour is…",
+          "options": [
+            "minimum wage",
+            "tax paid",
+            "pension income",
+            "earnings above transfer earnings"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Surplus."
+        },
+        {
+          "q": "The informal sector includes…",
+          "options": [
+            "government jobs",
+            "unregistered businesses and workers",
+            "listed companies",
+            "banks"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Off the books."
+        },
+        {
+          "q": "A union may raise wages without job losses if…",
+          "options": [
+            "demand is elastic",
+            "firms are tiny",
+            "the employer is a monopsony",
+            "wages are flexible"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Countervailing power."
+        },
+        {
+          "q": "Gig economy work is often…",
+          "options": [
+            "permanent and secure",
+            "flexible but insecure",
+            "unionised always",
+            "unpaid"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Short-term tasks."
+        },
+        {
+          "q": "Training subsidies aim to reduce…",
+          "options": [
+            "inflation",
+            "trade deficits",
+            "geographical immobility only",
+            "occupational immobility"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Skills."
+        },
+        {
+          "q": "Labour productivity =",
+          "options": [
+            "workers ÷ output",
+            "wages ÷ output",
+            "output ÷ number of workers",
+            "hours × output"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Output per worker."
+        },
+        {
+          "q": "MRP stands for…",
+          "options": [
+            "maximum retail price",
+            "marginal revenue product",
+            "market rate pay",
+            "minimum real pay"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Value of extra worker."
         }
       ]
     },
@@ -1203,6 +3600,224 @@
           "answer": 2,
           "hint": "Welfare.",
           "explain": "Deadweight loss."
+        },
+        {
+          "q": "Overconsumption of demerit goods occurs because consumers…",
+          "options": [
+            "have perfect information",
+            "value them correctly",
+            "never buy them",
+            "underestimate private costs"
+          ],
+          "answer": 3,
+          "hint": "Demerit.",
+          "explain": "Information failure."
+        },
+        {
+          "q": "A positive consumption externality means the free market…",
+          "options": [
+            "over-consumes",
+            "consumes efficiently",
+            "under-consumes the good",
+            "bans the good"
+          ],
+          "answer": 2,
+          "hint": "Positive.",
+          "explain": "MSB > MPB."
+        },
+        {
+          "q": "Vaccination is an example of a…",
+          "options": [
+            "positive consumption externality",
+            "negative production externality",
+            "public bad",
+            "demerit good"
+          ],
+          "answer": 0,
+          "hint": "Positive.",
+          "explain": "Herd immunity."
+        },
+        {
+          "q": "Non-rival means…",
+          "options": [
+            "only one can use it",
+            "it is excludable",
+            "one person's use does not reduce availability to others",
+            "it is scarce"
+          ],
+          "answer": 2,
+          "hint": "Public goods.",
+          "explain": "Shared."
+        },
+        {
+          "q": "Non-excludable means…",
+          "options": [
+            "only payers can use it",
+            "it is rival",
+            "people cannot be prevented from using it",
+            "it is private"
+          ],
+          "answer": 2,
+          "hint": "Public goods.",
+          "explain": "Free access."
+        },
+        {
+          "q": "The socially optimal output is where…",
+          "options": [
+            "MPC = MPB",
+            "MC = 0",
+            "AC = AR",
+            "MSC = MSB"
+          ],
+          "answer": 3,
+          "hint": "Optimum.",
+          "explain": "Social efficiency."
+        },
+        {
+          "q": "Noise pollution from a factory is a…",
+          "options": [
+            "negative production externality",
+            "positive consumption externality",
+            "public good",
+            "merit good"
+          ],
+          "answer": 0,
+          "hint": "Negative.",
+          "explain": "Third-party cost."
+        },
+        {
+          "q": "Quasi-public goods…",
+          "options": [
+            "have some public good characteristics",
+            "are fully private",
+            "are always free",
+            "are demerit goods"
+          ],
+          "answer": 0,
+          "hint": "Public goods.",
+          "explain": "e.g. roads."
+        },
+        {
+          "q": "Property rights can reduce externalities by…",
+          "options": [
+            "allowing parties to negotiate",
+            "banning trade",
+            "raising prices",
+            "removing laws"
+          ],
+          "answer": 0,
+          "hint": "Solutions.",
+          "explain": "Coase."
+        },
+        {
+          "q": "Merit goods are under-consumed partly due to…",
+          "options": [
+            "perfect information",
+            "high externalities only",
+            "information failure",
+            "low prices"
+          ],
+          "answer": 2,
+          "hint": "Merit.",
+          "explain": "Underestimated benefits."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "National defence is a…",
+          "options": [
+            "private good",
+            "pure public good",
+            "merit good",
+            "demerit good"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Non-rival, non-excludable."
+        },
+        {
+          "q": "A positive production externality means the free market…",
+          "options": [
+            "over-produces",
+            "produces efficiently",
+            "under-produces",
+            "stops producing"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "MSC < MPC."
+        },
+        {
+          "q": "A congested road is…",
+          "options": [
+            "non-rival",
+            "a pure public good",
+            "a merit good",
+            "rival"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Becomes rival."
+        },
+        {
+          "q": "Toll roads make roads…",
+          "options": [
+            "non-excludable",
+            "public goods",
+            "excludable",
+            "free"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Charges."
+        },
+        {
+          "q": "Smoking in public places creates a…",
+          "options": [
+            "negative consumption externality",
+            "positive externality",
+            "public good",
+            "merit good"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Passive smoking."
+        },
+        {
+          "q": "The external cost is the vertical gap between…",
+          "options": [
+            "MSB and MPB",
+            "AR and AC",
+            "MR and MC",
+            "MSC and MPC"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Cost gap."
+        },
+        {
+          "q": "Planting trees creates…",
+          "options": [
+            "negative externalities",
+            "public bads",
+            "no externalities",
+            "positive externalities"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Cleaner air."
+        },
+        {
+          "q": "Governments often provide public goods because…",
+          "options": [
+            "they are profitable",
+            "firms demand it",
+            "markets fail to provide them",
+            "they are rival"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Missing market."
         }
       ]
     },
@@ -1301,6 +3916,224 @@
           "answer": 3,
           "hint": "Budget.",
           "explain": "Fiscal costs."
+        },
+        {
+          "q": "A specific tax is…",
+          "options": [
+            "a fixed amount per unit",
+            "a percentage of price",
+            "a tax on income",
+            "a subsidy"
+          ],
+          "answer": 0,
+          "hint": "Taxes.",
+          "explain": "Per unit."
+        },
+        {
+          "q": "An ad valorem tax is…",
+          "options": [
+            "a fixed amount per unit",
+            "a tax on profits",
+            "a quota",
+            "a percentage of price"
+          ],
+          "answer": 3,
+          "hint": "Taxes.",
+          "explain": "Percentage."
+        },
+        {
+          "q": "The incidence of tax falls mainly on consumers when demand is…",
+          "options": [
+            "elastic",
+            "inelastic",
+            "perfectly elastic",
+            "unit elastic"
+          ],
+          "answer": 1,
+          "hint": "Incidence.",
+          "explain": "Can't avoid."
+        },
+        {
+          "q": "Government failure occurs when intervention…",
+          "options": [
+            "makes resource allocation worse",
+            "improves efficiency",
+            "has no cost",
+            "corrects all failures"
+          ],
+          "answer": 0,
+          "hint": "Failure.",
+          "explain": "Worse outcome."
+        },
+        {
+          "q": "Unintended consequences include…",
+          "options": [
+            "lower prices always",
+            "higher efficiency",
+            "black markets from price controls",
+            "perfect information"
+          ],
+          "answer": 2,
+          "hint": "Failure.",
+          "explain": "Side effects."
+        },
+        {
+          "q": "Maximum prices are used to…",
+          "options": [
+            "make essentials affordable",
+            "raise farmers' incomes",
+            "reduce demand",
+            "increase taxes"
+          ],
+          "answer": 0,
+          "hint": "Price controls.",
+          "explain": "Ceiling."
+        },
+        {
+          "q": "Minimum prices are used to…",
+          "options": [
+            "make goods cheaper",
+            "support producers' incomes",
+            "increase demand",
+            "cut supply"
+          ],
+          "answer": 1,
+          "hint": "Price controls.",
+          "explain": "Floor."
+        },
+        {
+          "q": "Buffer stock schemes…",
+          "options": [
+            "ban imports",
+            "tax exports",
+            "stabilise commodity prices by buying and selling stocks",
+            "fix wages"
+          ],
+          "answer": 2,
+          "hint": "Intervention.",
+          "explain": "Stabilise."
+        },
+        {
+          "q": "Regulation includes…",
+          "options": [
+            "laws setting standards or limits",
+            "subsidies only",
+            "market prices",
+            "advertising"
+          ],
+          "answer": 0,
+          "hint": "Intervention.",
+          "explain": "Rules."
+        },
+        {
+          "q": "Information gaps can cause government failure because…",
+          "options": [
+            "policymakers lack full information",
+            "governments know everything",
+            "markets work perfectly",
+            "taxes are low"
+          ],
+          "answer": 0,
+          "hint": "Failure.",
+          "explain": "Imperfect knowledge."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A subsidy causes the supply curve to shift…",
+          "options": [
+            "left",
+            "not at all",
+            "right",
+            "upward"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Lower costs."
+        },
+        {
+          "q": "The cost of a subsidy to government is…",
+          "options": [
+            "subsidy per unit × quantity",
+            "price × quantity",
+            "tax × price",
+            "zero"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Total spending."
+        },
+        {
+          "q": "Tax revenue from a specific tax =",
+          "options": [
+            "price × quantity",
+            "tax ÷ quantity",
+            "tax per unit × quantity sold",
+            "zero"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Area on diagram."
+        },
+        {
+          "q": "Black markets develop when…",
+          "options": [
+            "maximum prices create shortages",
+            "minimum prices create surpluses only",
+            "there is no regulation",
+            "prices are at equilibrium"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Illegal trading."
+        },
+        {
+          "q": "Nationalisation means…",
+          "options": [
+            "selling state firms",
+            "deregulating",
+            "cutting taxes",
+            "taking firms into state ownership"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "State control."
+        },
+        {
+          "q": "Deregulation means…",
+          "options": [
+            "removing rules to increase competition",
+            "adding rules",
+            "nationalising",
+            "banning firms"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Fewer barriers."
+        },
+        {
+          "q": "The incidence of tax falls mainly on producers when demand is…",
+          "options": [
+            "elastic",
+            "inelastic",
+            "perfectly inelastic",
+            "zero"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Consumers switch."
+        },
+        {
+          "q": "Excess burden of tax is shown by…",
+          "options": [
+            "consumer surplus",
+            "producer surplus",
+            "deadweight loss",
+            "revenue"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Welfare loss."
         }
       ]
     },
@@ -1399,6 +4232,224 @@
           "answer": 3,
           "hint": "Capacity.",
           "explain": "PPF out."
+        },
+        {
+          "q": "GDP measures…",
+          "options": [
+            "the value of exports only",
+            "the value of goods and services produced in a country",
+            "population",
+            "total savings"
+          ],
+          "answer": 1,
+          "hint": "Measurement.",
+          "explain": "Output."
+        },
+        {
+          "q": "GDP can be measured by output, income and…",
+          "options": [
+            "taxes",
+            "expenditure",
+            "savings",
+            "imports only"
+          ],
+          "answer": 1,
+          "hint": "Measurement.",
+          "explain": "Three methods."
+        },
+        {
+          "q": "GNI =",
+          "options": [
+            "GDP − exports",
+            "GDP × population",
+            "GDP + imports",
+            "GDP + net income from abroad"
+          ],
+          "answer": 3,
+          "hint": "Measurement.",
+          "explain": "Nationals' income."
+        },
+        {
+          "q": "Real GDP per capita =",
+          "options": [
+            "GDP × population",
+            "nominal GDP ÷ inflation",
+            "GNI − GDP",
+            "real GDP ÷ population"
+          ],
+          "answer": 3,
+          "hint": "Measurement.",
+          "explain": "Per person."
+        },
+        {
+          "q": "A positive output gap means actual output is…",
+          "options": [
+            "below potential",
+            "equal to potential",
+            "zero",
+            "above potential output"
+          ],
+          "answer": 3,
+          "hint": "Output gaps.",
+          "explain": "Overheating."
+        },
+        {
+          "q": "Short-run growth is shown by…",
+          "options": [
+            "outward shift of the PPF",
+            "movement from inside the PPF towards it",
+            "inward shift",
+            "movement along PPF"
+          ],
+          "answer": 1,
+          "hint": "Growth.",
+          "explain": "Using spare capacity."
+        },
+        {
+          "q": "Causes of long-run growth include…",
+          "options": [
+            "higher interest rates",
+            "lower exports",
+            "investment, technology and education",
+            "falling population always"
+          ],
+          "answer": 2,
+          "hint": "Growth.",
+          "explain": "Capacity."
+        },
+        {
+          "q": "The economic cycle has phases of boom, downturn, recession and…",
+          "options": [
+            "stagnation only",
+            "inflation",
+            "deflation",
+            "recovery"
+          ],
+          "answer": 3,
+          "hint": "Cycle.",
+          "explain": "Phases."
+        },
+        {
+          "q": "Purchasing power parity adjusts GDP for…",
+          "options": [
+            "exchange rate changes only",
+            "inflation over time",
+            "differences in cost of living",
+            "population"
+          ],
+          "answer": 2,
+          "hint": "Comparison.",
+          "explain": "PPP."
+        },
+        {
+          "q": "Limitations of GDP include ignoring…",
+          "options": [
+            "exports",
+            "government spending",
+            "the informal economy and inequality",
+            "investment"
+          ],
+          "answer": 2,
+          "hint": "Limitations.",
+          "explain": "Hidden activity."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The GDP deflator is used to convert…",
+          "options": [
+            "real GDP to nominal",
+            "GDP to GNI",
+            "nominal GDP to real GDP",
+            "imports to exports"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Price index."
+        },
+        {
+          "q": "Nominal GDP rises 8% and inflation is 5%. Real GDP growth is about…",
+          "options": [
+            "3%",
+            "13%",
+            "8%",
+            "5%"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "8 − 5."
+        },
+        {
+          "q": "A boom often features…",
+          "options": [
+            "falling employment",
+            "falling output",
+            "rising inflation",
+            "deflation"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Overheating."
+        },
+        {
+          "q": "Costs of economic growth include…",
+          "options": [
+            "higher living standards",
+            "lower unemployment",
+            "more tax revenue",
+            "environmental damage"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Trade-offs."
+        },
+        {
+          "q": "Sustainable growth means growth that…",
+          "options": [
+            "is very fast",
+            "does not harm future generations",
+            "uses up resources",
+            "is temporary"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Long-term."
+        },
+        {
+          "q": "Nigeria's GDP data are published by the…",
+          "options": [
+            "CBN only",
+            "IMF only",
+            "NNPC",
+            "National Bureau of Statistics"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "NBS."
+        },
+        {
+          "q": "Economic welfare is broader than GDP because it includes…",
+          "options": [
+            "only output",
+            "only exports",
+            "quality of life factors",
+            "only money supply"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Wellbeing."
+        },
+        {
+          "q": "A trend growth rate is the…",
+          "options": [
+            "long-run average growth rate",
+            "growth in one quarter",
+            "highest growth rate",
+            "inflation rate"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Average over time."
         }
       ]
     },
@@ -1497,6 +4548,224 @@
           "answer": 1,
           "hint": "Trade.",
           "explain": "X − M."
+        },
+        {
+          "q": "The AD curve slopes downward because of…",
+          "options": [
+            "wealth, interest rate and trade effects",
+            "rising costs",
+            "population growth",
+            "government spending"
+          ],
+          "answer": 0,
+          "hint": "AD.",
+          "explain": "Price level effects."
+        },
+        {
+          "q": "Higher consumer confidence shifts AD…",
+          "options": [
+            "right",
+            "left",
+            "not at all",
+            "along the curve"
+          ],
+          "answer": 0,
+          "hint": "AD.",
+          "explain": "Spending rises."
+        },
+        {
+          "q": "SRAS is affected by…",
+          "options": [
+            "consumer confidence",
+            "costs of production",
+            "interest rates only",
+            "exports only"
+          ],
+          "answer": 1,
+          "hint": "SRAS.",
+          "explain": "Costs."
+        },
+        {
+          "q": "The Keynesian AS curve is…",
+          "options": [
+            "always vertical",
+            "always horizontal",
+            "downward-sloping",
+            "horizontal at low output then vertical at full capacity"
+          ],
+          "answer": 3,
+          "hint": "AS.",
+          "explain": "Spare capacity."
+        },
+        {
+          "q": "The classical LRAS curve is…",
+          "options": [
+            "horizontal",
+            "downward-sloping",
+            "vertical",
+            "upward-sloping"
+          ],
+          "answer": 2,
+          "hint": "AS.",
+          "explain": "Fixed capacity."
+        },
+        {
+          "q": "An increase in AD with spare capacity mainly raises…",
+          "options": [
+            "prices only",
+            "unemployment",
+            "real output",
+            "imports only"
+          ],
+          "answer": 2,
+          "hint": "AD/AS.",
+          "explain": "Spare capacity."
+        },
+        {
+          "q": "An increase in AD near full capacity mainly raises…",
+          "options": [
+            "real output",
+            "unemployment",
+            "productivity",
+            "the price level"
+          ],
+          "answer": 3,
+          "hint": "AD/AS.",
+          "explain": "Inflation."
+        },
+        {
+          "q": "Higher interest rates shift AD…",
+          "options": [
+            "right",
+            "not at all",
+            "along the curve",
+            "left"
+          ],
+          "answer": 3,
+          "hint": "AD.",
+          "explain": "Less borrowing."
+        },
+        {
+          "q": "The accelerator links investment to…",
+          "options": [
+            "interest rates only",
+            "taxes only",
+            "changes in output",
+            "exports"
+          ],
+          "answer": 2,
+          "hint": "Investment.",
+          "explain": "Growth in demand."
+        },
+        {
+          "q": "The marginal propensity to withdraw includes savings, taxes and…",
+          "options": [
+            "exports",
+            "investment",
+            "imports",
+            "government spending"
+          ],
+          "answer": 2,
+          "hint": "Multiplier.",
+          "explain": "Leakages."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Multiplier = 1 ÷ MPW. If MPW = 0.25, the multiplier is…",
+          "options": [
+            "0.25",
+            "4",
+            "2.5",
+            "1.25"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "1 ÷ 0.25."
+        },
+        {
+          "q": "A fall in the exchange rate shifts AD…",
+          "options": [
+            "left",
+            "not at all",
+            "right",
+            "along the curve"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Cheaper exports."
+        },
+        {
+          "q": "The aggregate supply curve in the short run slopes…",
+          "options": [
+            "downward",
+            "upward",
+            "vertically always",
+            "horizontally always"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Higher prices encourage more output."
+        },
+        {
+          "q": "Injections into the circular flow include…",
+          "options": [
+            "savings, taxes and imports",
+            "investment, government spending and exports",
+            "wages only",
+            "consumption only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Additions."
+        },
+        {
+          "q": "Withdrawals from the circular flow include…",
+          "options": [
+            "investment",
+            "exports",
+            "government spending",
+            "savings, taxes and imports"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Leakages."
+        },
+        {
+          "q": "Demand-side shocks include…",
+          "options": [
+            "sudden falls in consumer confidence",
+            "oil price rises",
+            "natural disasters",
+            "technology breakthroughs"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "AD shock."
+        },
+        {
+          "q": "Supply-side shocks include…",
+          "options": [
+            "interest rate cuts",
+            "tax cuts on income",
+            "sharp rises in oil prices",
+            "higher confidence"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "SRAS shock."
+        },
+        {
+          "q": "Investment by firms is more likely when…",
+          "options": [
+            "business confidence is high",
+            "interest rates are rising",
+            "demand is falling",
+            "costs are rising"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Expectations."
         }
       ]
     },
@@ -1595,6 +4864,224 @@
           "answer": 2,
           "hint": "Search.",
           "explain": "Frictional."
+        },
+        {
+          "q": "Inflation is…",
+          "options": [
+            "a one-off price rise",
+            "a fall in prices",
+            "rising wages only",
+            "a sustained rise in the general price level"
+          ],
+          "answer": 3,
+          "hint": "Definition.",
+          "explain": "Sustained."
+        },
+        {
+          "q": "The CPI measures…",
+          "options": [
+            "GDP",
+            "unemployment",
+            "changes in prices of a basket of goods",
+            "exports"
+          ],
+          "answer": 2,
+          "hint": "Measurement.",
+          "explain": "Price index."
+        },
+        {
+          "q": "The labour force survey measures…",
+          "options": [
+            "unemployment",
+            "inflation",
+            "GDP",
+            "trade"
+          ],
+          "answer": 0,
+          "hint": "Unemployment.",
+          "explain": "ILO measure."
+        },
+        {
+          "q": "Seasonal unemployment is caused by…",
+          "options": [
+            "technology",
+            "recession",
+            "minimum wages",
+            "changes in demand at times of year"
+          ],
+          "answer": 3,
+          "hint": "Types.",
+          "explain": "Seasons."
+        },
+        {
+          "q": "Structural unemployment is caused by…",
+          "options": [
+            "short job searches",
+            "seasons",
+            "recessions only",
+            "changes in the structure of the economy"
+          ],
+          "answer": 3,
+          "hint": "Types.",
+          "explain": "Decline of industries."
+        },
+        {
+          "q": "Costs of high inflation include…",
+          "options": [
+            "lower prices",
+            "more saving",
+            "higher competitiveness",
+            "menu and shoe-leather costs"
+          ],
+          "answer": 3,
+          "hint": "Costs.",
+          "explain": "Uncertainty."
+        },
+        {
+          "q": "Costs of unemployment include…",
+          "options": [
+            "lost output and lower tax revenue",
+            "higher GDP",
+            "more spending",
+            "lower welfare costs"
+          ],
+          "answer": 0,
+          "hint": "Costs.",
+          "explain": "Waste."
+        },
+        {
+          "q": "The long-run Phillips curve is…",
+          "options": [
+            "downward-sloping",
+            "horizontal",
+            "vertical at the natural rate of unemployment",
+            "upward-sloping"
+          ],
+          "answer": 2,
+          "hint": "Phillips.",
+          "explain": "No trade-off."
+        },
+        {
+          "q": "Expectations of inflation can cause…",
+          "options": [
+            "deflation always",
+            "unemployment to fall",
+            "lower costs",
+            "wage-price spirals"
+          ],
+          "answer": 3,
+          "hint": "Inflation.",
+          "explain": "Self-fulfilling."
+        },
+        {
+          "q": "The unemployment rate =",
+          "options": [
+            "(unemployed ÷ labour force) × 100",
+            "unemployed ÷ population",
+            "employed ÷ unemployed",
+            "labour force ÷ population"
+          ],
+          "answer": 0,
+          "hint": "Measurement.",
+          "explain": "Formula."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Hyperinflation is…",
+          "options": [
+            "extremely rapid inflation",
+            "mild inflation",
+            "falling prices",
+            "stable prices"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Very high."
+        },
+        {
+          "q": "Inflation erodes the real value of…",
+          "options": [
+            "debts' burden increases",
+            "wages rise in real terms",
+            "savings",
+            "imports"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Purchasing power."
+        },
+        {
+          "q": "The natural rate of unemployment includes…",
+          "options": [
+            "frictional and structural unemployment",
+            "cyclical only",
+            "seasonal only",
+            "zero unemployment"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "No cyclical."
+        },
+        {
+          "q": "Imported inflation can be caused by…",
+          "options": [
+            "an appreciating currency",
+            "a depreciating currency",
+            "lower oil prices",
+            "falling demand"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Dearer imports."
+        },
+        {
+          "q": "Underemployment means…",
+          "options": [
+            "full employment",
+            "no jobs exist",
+            "people work fewer hours or below their skills than they want",
+            "overtime"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Hidden slack."
+        },
+        {
+          "q": "The quantity theory of money is…",
+          "options": [
+            "PV = MT",
+            "MV = PT",
+            "M = PT",
+            "V = MP"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Monetarism."
+        },
+        {
+          "q": "Inflation targeting in Nigeria is the responsibility of the…",
+          "options": [
+            "NBS",
+            "FIRS",
+            "Ministry of Trade",
+            "Central Bank of Nigeria"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Monetary authority."
+        },
+        {
+          "q": "Price rises from 100 to 112 in a year. The inflation rate is…",
+          "options": [
+            "112%",
+            "1.2%",
+            "10%",
+            "12%"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "(112 − 100) ÷ 100."
         }
       ]
     },
@@ -1693,6 +5180,224 @@
           "answer": 0,
           "hint": "Reserves.",
           "explain": "Bank lending."
+        },
+        {
+          "q": "The Monetary Policy Rate is set by the…",
+          "options": [
+            "National Assembly",
+            "NBS",
+            "CBN's Monetary Policy Committee",
+            "Ministry of Finance"
+          ],
+          "answer": 2,
+          "hint": "Monetary policy.",
+          "explain": "MPC."
+        },
+        {
+          "q": "Lowering interest rates tends to…",
+          "options": [
+            "reduce borrowing",
+            "strengthen the currency",
+            "increase borrowing and spending",
+            "increase saving"
+          ],
+          "answer": 2,
+          "hint": "Monetary policy.",
+          "explain": "Expansionary."
+        },
+        {
+          "q": "Commercial banks create money through…",
+          "options": [
+            "lending",
+            "printing notes",
+            "taxation",
+            "exporting"
+          ],
+          "answer": 0,
+          "hint": "Banks.",
+          "explain": "Credit creation."
+        },
+        {
+          "q": "Open market operations involve…",
+          "options": [
+            "changing tax rates",
+            "buying and selling government securities",
+            "setting tariffs",
+            "printing coins"
+          ],
+          "answer": 1,
+          "hint": "Tools.",
+          "explain": "OMO."
+        },
+        {
+          "q": "Raising the cash reserve ratio…",
+          "options": [
+            "reduces banks' ability to lend",
+            "increases lending",
+            "cuts interest rates",
+            "raises exports"
+          ],
+          "answer": 0,
+          "hint": "Tools.",
+          "explain": "Tighter."
+        },
+        {
+          "q": "The lender of last resort is the…",
+          "options": [
+            "commercial bank",
+            "IMF only",
+            "central bank",
+            "stock exchange"
+          ],
+          "answer": 2,
+          "hint": "Central bank.",
+          "explain": "Emergency loans."
+        },
+        {
+          "q": "The functions of money include…",
+          "options": [
+            "only a store of value",
+            "only barter",
+            "only a tax",
+            "medium of exchange and store of value"
+          ],
+          "answer": 3,
+          "hint": "Money.",
+          "explain": "Functions."
+        },
+        {
+          "q": "A rise in interest rates usually makes the currency…",
+          "options": [
+            "depreciate",
+            "appreciate",
+            "unchanged",
+            "worthless"
+          ],
+          "answer": 1,
+          "hint": "Exchange rates.",
+          "explain": "Hot money."
+        },
+        {
+          "q": "Systemic risk is the risk that…",
+          "options": [
+            "a single customer defaults",
+            "one bank failing harms the whole system",
+            "prices rise",
+            "taxes fall"
+          ],
+          "answer": 1,
+          "hint": "Finance.",
+          "explain": "Contagion."
+        },
+        {
+          "q": "Capital markets deal in…",
+          "options": [
+            "short-term loans only",
+            "foreign currency only",
+            "long-term finance such as shares and bonds",
+            "goods"
+          ],
+          "answer": 2,
+          "hint": "Markets.",
+          "explain": "Long term."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Money markets deal in…",
+          "options": [
+            "long-term shares",
+            "short-term borrowing and lending",
+            "property",
+            "commodities only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Short term."
+        },
+        {
+          "q": "The Nigerian Exchange (NGX) is a…",
+          "options": [
+            "central bank",
+            "commercial bank",
+            "insurance firm",
+            "stock exchange"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Capital market."
+        },
+        {
+          "q": "Contractionary monetary policy is used to…",
+          "options": [
+            "reduce inflation",
+            "increase unemployment deliberately",
+            "raise imports",
+            "boost borrowing"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Tighten."
+        },
+        {
+          "q": "Interest rate changes affect the economy…",
+          "options": [
+            "instantly",
+            "never",
+            "with a time lag",
+            "only in exports"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Transmission lags."
+        },
+        {
+          "q": "Liquidity of an asset is…",
+          "options": [
+            "its profitability",
+            "its size",
+            "its risk",
+            "how easily it can be turned into cash"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Ease of conversion."
+        },
+        {
+          "q": "Banks face a trade-off between…",
+          "options": [
+            "liquidity and profitability",
+            "inflation and growth only",
+            "taxes and spending",
+            "imports and exports"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Balance sheet."
+        },
+        {
+          "q": "Forward guidance means the central bank…",
+          "options": [
+            "prints money secretly",
+            "fixes the exchange rate",
+            "communicates likely future policy",
+            "cuts taxes"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Expectations."
+        },
+        {
+          "q": "Microfinance banks mainly serve…",
+          "options": [
+            "large corporations only",
+            "governments",
+            "foreign banks",
+            "small businesses and low-income people"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Financial inclusion."
         }
       ]
     },
@@ -1791,6 +5496,224 @@
           "answer": 2,
           "hint": "Automatic.",
           "explain": "Automatic stabiliser."
+        },
+        {
+          "q": "Fiscal policy uses…",
+          "options": [
+            "interest rates",
+            "government spending and taxation",
+            "exchange rates",
+            "money supply"
+          ],
+          "answer": 1,
+          "hint": "Fiscal.",
+          "explain": "Budget."
+        },
+        {
+          "q": "A progressive tax takes…",
+          "options": [
+            "the same percentage from all",
+            "a higher percentage from higher incomes",
+            "a lower percentage from the rich",
+            "a fixed amount"
+          ],
+          "answer": 1,
+          "hint": "Taxes.",
+          "explain": "Rising rate."
+        },
+        {
+          "q": "A regressive tax takes…",
+          "options": [
+            "a higher percentage from the rich",
+            "the same amount",
+            "nothing",
+            "a higher percentage from lower incomes"
+          ],
+          "answer": 3,
+          "hint": "Taxes.",
+          "explain": "Burden on poor."
+        },
+        {
+          "q": "Direct taxes are levied on…",
+          "options": [
+            "spending",
+            "imports only",
+            "goods only",
+            "income and wealth"
+          ],
+          "answer": 3,
+          "hint": "Taxes.",
+          "explain": "e.g. PIT."
+        },
+        {
+          "q": "Indirect taxes are levied on…",
+          "options": [
+            "income",
+            "wealth",
+            "spending",
+            "profits only"
+          ],
+          "answer": 2,
+          "hint": "Taxes.",
+          "explain": "e.g. VAT."
+        },
+        {
+          "q": "Automatic stabilisers…",
+          "options": [
+            "change without new government decisions",
+            "need new laws",
+            "never change",
+            "increase inflation always"
+          ],
+          "answer": 0,
+          "hint": "Fiscal.",
+          "explain": "Built-in."
+        },
+        {
+          "q": "Supply-side policies aim to…",
+          "options": [
+            "raise AD only",
+            "increase inflation",
+            "increase productive capacity",
+            "reduce exports"
+          ],
+          "answer": 2,
+          "hint": "Supply side.",
+          "explain": "LRAS right."
+        },
+        {
+          "q": "Crowding out means government borrowing…",
+          "options": [
+            "increases private investment",
+            "lowers interest rates",
+            "raises exports",
+            "reduces private investment"
+          ],
+          "answer": 3,
+          "hint": "Fiscal.",
+          "explain": "Competing for funds."
+        },
+        {
+          "q": "Discretionary fiscal policy involves…",
+          "options": [
+            "deliberate changes in spending or tax",
+            "automatic changes",
+            "monetary tools",
+            "exchange rates"
+          ],
+          "answer": 0,
+          "hint": "Fiscal.",
+          "explain": "Active."
+        },
+        {
+          "q": "Market-based supply-side policies include…",
+          "options": [
+            "tax cuts and deregulation",
+            "more state ownership",
+            "higher tariffs",
+            "more red tape"
+          ],
+          "answer": 0,
+          "hint": "Supply side.",
+          "explain": "Incentives."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Interventionist supply-side policies include…",
+          "options": [
+            "tax cuts only",
+            "deregulation only",
+            "spending on education and infrastructure",
+            "privatisation"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Government-led."
+        },
+        {
+          "q": "A budget surplus occurs when…",
+          "options": [
+            "spending exceeds revenue",
+            "imports exceed exports",
+            "savings fall",
+            "revenue exceeds spending"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Revenue > spending."
+        },
+        {
+          "q": "The national debt is…",
+          "options": [
+            "one year's deficit",
+            "private debt",
+            "foreign reserves",
+            "the total amount owed by the government"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Stock of debt."
+        },
+        {
+          "q": "Nigeria's main federal tax collector is the…",
+          "options": [
+            "CBN",
+            "NBS",
+            "FIRS",
+            "SEC"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Federal Inland Revenue Service."
+        },
+        {
+          "q": "The Laffer curve suggests that very high tax rates can…",
+          "options": [
+            "reduce tax revenue",
+            "always raise revenue",
+            "have no effect",
+            "end inflation"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Disincentives."
+        },
+        {
+          "q": "A structural deficit…",
+          "options": [
+            "disappears in a boom",
+            "is cyclical",
+            "is a surplus",
+            "remains even when the economy is at full capacity"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Underlying."
+        },
+        {
+          "q": "Infrastructure spending affects…",
+          "options": [
+            "only AD",
+            "only exports",
+            "nothing",
+            "both AD and LRAS"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Dual effect."
+        },
+        {
+          "q": "Supply-side policies usually work…",
+          "options": [
+            "instantly",
+            "in the long run",
+            "only in recessions",
+            "never"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Time lags."
         }
       ]
     },
@@ -1889,6 +5812,224 @@
           "answer": 1,
           "hint": "Index up.",
           "explain": "Relative to imports."
+        },
+        {
+          "q": "Comparative advantage means producing at…",
+          "options": [
+            "higher opportunity cost",
+            "zero cost",
+            "the highest output",
+            "lower opportunity cost"
+          ],
+          "answer": 3,
+          "hint": "Trade theory.",
+          "explain": "Ricardo."
+        },
+        {
+          "q": "Gains from trade include…",
+          "options": [
+            "higher prices",
+            "less choice",
+            "lower prices and more choice",
+            "fewer exports"
+          ],
+          "answer": 2,
+          "hint": "Benefits.",
+          "explain": "Consumers gain."
+        },
+        {
+          "q": "A tariff raises…",
+          "options": [
+            "the price of exports",
+            "quotas",
+            "exchange rates",
+            "the price of imports"
+          ],
+          "answer": 3,
+          "hint": "Protection.",
+          "explain": "Import tax."
+        },
+        {
+          "q": "A tariff reduces…",
+          "options": [
+            "consumer surplus",
+            "producer surplus at home",
+            "government revenue",
+            "domestic output"
+          ],
+          "answer": 0,
+          "hint": "Welfare.",
+          "explain": "Consumers lose."
+        },
+        {
+          "q": "Arguments for protection include…",
+          "options": [
+            "lowering prices for all",
+            "increasing efficiency always",
+            "protecting infant industries and jobs",
+            "reducing jobs"
+          ],
+          "answer": 2,
+          "hint": "Protection.",
+          "explain": "Reasons."
+        },
+        {
+          "q": "Arguments against protection include…",
+          "options": [
+            "retaliation and inefficiency",
+            "more choice",
+            "lower prices",
+            "greater competition"
+          ],
+          "answer": 0,
+          "hint": "Protection.",
+          "explain": "Costs."
+        },
+        {
+          "q": "The WTO aims to…",
+          "options": [
+            "increase tariffs",
+            "fix exchange rates",
+            "reduce trade barriers",
+            "lend money"
+          ],
+          "answer": 2,
+          "hint": "Institutions.",
+          "explain": "Free trade."
+        },
+        {
+          "q": "A free trade area removes…",
+          "options": [
+            "all barriers worldwide",
+            "common currency issues",
+            "labour movement",
+            "barriers between members only"
+          ],
+          "answer": 3,
+          "hint": "Blocs.",
+          "explain": "Internal free trade."
+        },
+        {
+          "q": "Trade creation occurs when…",
+          "options": [
+            "higher-cost imports replace cheaper ones",
+            "trade stops",
+            "lower-cost imports from members replace domestic production",
+            "tariffs rise"
+          ],
+          "answer": 2,
+          "hint": "Blocs.",
+          "explain": "Efficiency gain."
+        },
+        {
+          "q": "Trade diversion occurs when…",
+          "options": [
+            "trade increases efficiently",
+            "tariffs fall globally",
+            "imports shift from a cheaper non-member to a dearer member",
+            "exports rise"
+          ],
+          "answer": 2,
+          "hint": "Blocs.",
+          "explain": "Efficiency loss."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Non-tariff barriers include…",
+          "options": [
+            "tariffs",
+            "subsidies only",
+            "exchange rates",
+            "regulations and quality standards"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Hidden barriers."
+        },
+        {
+          "q": "Terms of trade index rises from 100 to 110. This means…",
+          "options": [
+            "imports became cheaper only",
+            "exports fell",
+            "nothing changed",
+            "export prices rose relative to import prices"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Improvement."
+        },
+        {
+          "q": "Nigeria's land border closure in 2019 aimed to…",
+          "options": [
+            "reduce smuggling and protect local rice farmers",
+            "increase imports",
+            "lower food prices",
+            "join a monetary union"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Protection."
+        },
+        {
+          "q": "Specialisation based on comparative advantage increases…",
+          "options": [
+            "world output",
+            "world prices",
+            "trade barriers",
+            "unemployment"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Efficiency."
+        },
+        {
+          "q": "AfCFTA aims to create…",
+          "options": [
+            "an African single currency now",
+            "a military alliance",
+            "a single African market for goods and services",
+            "a central bank"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Free trade."
+        },
+        {
+          "q": "Retaliation means…",
+          "options": [
+            "other countries imposing their own barriers",
+            "removing tariffs",
+            "lowering prices",
+            "joining the WTO"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Trade war."
+        },
+        {
+          "q": "Import quotas give revenue to…",
+          "options": [
+            "government always",
+            "consumers",
+            "import licence holders",
+            "exporters abroad only"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Quota rent."
+        },
+        {
+          "q": "Protection can lead to inefficiency because domestic firms…",
+          "options": [
+            "face more competition",
+            "lose customers",
+            "face less competition",
+            "export more"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Complacency."
         }
       ]
     },
@@ -1987,6 +6128,224 @@
           "answer": 2,
           "hint": "Weaker currency.",
           "explain": "More expensive."
+        },
+        {
+          "q": "The current account includes trade in goods, services, primary and…",
+          "options": [
+            "secondary income",
+            "capital investment",
+            "reserves",
+            "loans only"
+          ],
+          "answer": 0,
+          "hint": "BoP.",
+          "explain": "Transfers."
+        },
+        {
+          "q": "Primary income includes…",
+          "options": [
+            "remittances",
+            "investment income and wages from abroad",
+            "aid",
+            "tourism"
+          ],
+          "answer": 1,
+          "hint": "BoP.",
+          "explain": "Factor income."
+        },
+        {
+          "q": "A floating exchange rate is determined by…",
+          "options": [
+            "the government",
+            "the IMF",
+            "supply and demand for the currency",
+            "OPEC"
+          ],
+          "answer": 2,
+          "hint": "Exchange rates.",
+          "explain": "Market."
+        },
+        {
+          "q": "A managed float involves…",
+          "options": [
+            "central bank intervention in a floating system",
+            "a fixed peg",
+            "no intervention",
+            "barter"
+          ],
+          "answer": 0,
+          "hint": "Exchange rates.",
+          "explain": "Dirty float."
+        },
+        {
+          "q": "Devaluation is…",
+          "options": [
+            "a market-driven fall",
+            "a rise in value",
+            "a tax",
+            "a deliberate reduction in a fixed exchange rate"
+          ],
+          "answer": 3,
+          "hint": "Exchange rates.",
+          "explain": "Fixed system."
+        },
+        {
+          "q": "The Marshall–Lerner condition says depreciation improves the current account if…",
+          "options": [
+            "PEDx + PEDm < 1",
+            "PEDx + PEDm > 1",
+            "exports are inelastic",
+            "imports are zero"
+          ],
+          "answer": 1,
+          "hint": "Conditions.",
+          "explain": "Elastic trade."
+        },
+        {
+          "q": "Demand for naira rises when…",
+          "options": [
+            "foreigners buy more Nigerian exports",
+            "Nigerians buy more imports",
+            "interest rates fall",
+            "inflation rises"
+          ],
+          "answer": 0,
+          "hint": "Exchange rates.",
+          "explain": "Exports."
+        },
+        {
+          "q": "Supply of naira rises when…",
+          "options": [
+            "foreigners invest in Nigeria",
+            "Nigerians buy more imports",
+            "exports rise",
+            "interest rates rise"
+          ],
+          "answer": 1,
+          "hint": "Exchange rates.",
+          "explain": "Imports."
+        },
+        {
+          "q": "Foreign exchange reserves are used to…",
+          "options": [
+            "support the currency",
+            "pay salaries",
+            "build roads",
+            "fund elections"
+          ],
+          "answer": 0,
+          "hint": "Reserves.",
+          "explain": "Intervention."
+        },
+        {
+          "q": "A persistent current account deficit may be financed by…",
+          "options": [
+            "printing more exports",
+            "raising imports",
+            "cutting reserves to zero",
+            "financial account inflows"
+          ],
+          "answer": 3,
+          "hint": "BoP.",
+          "explain": "Capital inflows."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The balance of payments always…",
+          "options": [
+            "shows a deficit",
+            "balances overall",
+            "shows a surplus",
+            "excludes trade"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Accounting identity."
+        },
+        {
+          "q": "An appreciation makes exports…",
+          "options": [
+            "cheaper abroad",
+            "more expensive abroad",
+            "illegal",
+            "tax-free"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Stronger currency."
+        },
+        {
+          "q": "Hot money is…",
+          "options": [
+            "aid",
+            "remittances",
+            "short-term capital seeking high interest",
+            "long-term FDI"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Speculative flows."
+        },
+        {
+          "q": "Expenditure-switching policies include…",
+          "options": [
+            "income tax rises",
+            "cutting government spending",
+            "deflation",
+            "devaluation and tariffs"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Switch spending."
+        },
+        {
+          "q": "Expenditure-reducing policies include…",
+          "options": [
+            "devaluation",
+            "tariffs",
+            "higher taxes to cut demand",
+            "quotas"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Lower spending."
+        },
+        {
+          "q": "Falling oil prices tend to weaken the naira because…",
+          "options": [
+            "imports fall",
+            "inflation falls",
+            "export earnings fall",
+            "reserves rise"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Oil dependency."
+        },
+        {
+          "q": "Purchasing power parity theory says exchange rates adjust to…",
+          "options": [
+            "equalise price levels",
+            "equalise interest rates",
+            "fix trade",
+            "remove imports"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Law of one price."
+        },
+        {
+          "q": "A trade surplus means…",
+          "options": [
+            "imports exceed exports",
+            "exports exceed imports",
+            "the budget balances",
+            "there is no trade"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Goods balance."
         }
       ]
     },
@@ -2085,6 +6444,224 @@
           "answer": 3,
           "hint": "Access.",
           "explain": "Financial inclusion."
+        },
+        {
+          "q": "Nigeria's economy is heavily dependent on…",
+          "options": [
+            "crude oil exports",
+            "car manufacturing",
+            "tourism",
+            "tech hardware exports"
+          ],
+          "answer": 0,
+          "hint": "Structure.",
+          "explain": "Oil."
+        },
+        {
+          "q": "Diversification reduces dependence on…",
+          "options": [
+            "all trade",
+            "foreign aid only",
+            "a single export",
+            "education"
+          ],
+          "answer": 2,
+          "hint": "Strategies.",
+          "explain": "Spread risk."
+        },
+        {
+          "q": "Remittances to Nigeria are…",
+          "options": [
+            "foreign aid",
+            "oil revenue",
+            "money sent home by Nigerians abroad",
+            "loans"
+          ],
+          "answer": 2,
+          "hint": "Income.",
+          "explain": "Diaspora."
+        },
+        {
+          "q": "Infrastructure deficits in Nigeria include…",
+          "options": [
+            "too many roads",
+            "surplus electricity",
+            "excess rail capacity",
+            "unreliable power supply"
+          ],
+          "answer": 3,
+          "hint": "Barriers.",
+          "explain": "Power."
+        },
+        {
+          "q": "The informal sector in Nigeria…",
+          "options": [
+            "is very small",
+            "is illegal entirely",
+            "employs a large share of workers",
+            "pays high taxes"
+          ],
+          "answer": 2,
+          "hint": "Structure.",
+          "explain": "Large."
+        },
+        {
+          "q": "Human Development Index includes life expectancy, education and…",
+          "options": [
+            "military spending",
+            "exports",
+            "inflation",
+            "income per capita"
+          ],
+          "answer": 3,
+          "hint": "HDI.",
+          "explain": "Three dimensions."
+        },
+        {
+          "q": "Agricultural productivity can be raised by…",
+          "options": [
+            "removing farmers",
+            "banning fertiliser",
+            "better seeds, irrigation and credit",
+            "cutting roads"
+          ],
+          "answer": 2,
+          "hint": "Strategies.",
+          "explain": "Inputs."
+        },
+        {
+          "q": "Capital flight harms development by…",
+          "options": [
+            "raising investment",
+            "increasing reserves",
+            "lowering debt",
+            "reducing funds for investment"
+          ],
+          "answer": 3,
+          "hint": "Barriers.",
+          "explain": "Lost capital."
+        },
+        {
+          "q": "Population growth can…",
+          "options": [
+            "always increase GDP per head",
+            "strain public services",
+            "reduce demand",
+            "lower unemployment"
+          ],
+          "answer": 1,
+          "hint": "Demography.",
+          "explain": "Pressure."
+        },
+        {
+          "q": "Financial inclusion means…",
+          "options": [
+            "only banks exist",
+            "cash is banned",
+            "people have access to financial services",
+            "loans are free"
+          ],
+          "answer": 2,
+          "hint": "Finance.",
+          "explain": "Access."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The Dutch disease is associated with…",
+          "options": [
+            "a flower market",
+            "a resource boom harming other sectors",
+            "inflation in Europe only",
+            "farming growth"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Resource curse."
+        },
+        {
+          "q": "Nigeria's fintech growth has improved…",
+          "options": [
+            "oil output",
+            "rainfall",
+            "access to digital payments",
+            "tariffs"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Digital finance."
+        },
+        {
+          "q": "Brain drain is…",
+          "options": [
+            "the inflow of experts",
+            "the emigration of skilled workers",
+            "a type of tax",
+            "falling literacy"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Skilled emigration."
+        },
+        {
+          "q": "Conflict and insecurity harm development by…",
+          "options": [
+            "increasing tourism",
+            "raising savings",
+            "disrupting production and investment",
+            "improving trade"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Instability."
+        },
+        {
+          "q": "A Lorenz curve on the diagonal means…",
+          "options": [
+            "perfect inequality",
+            "high poverty",
+            "no income",
+            "perfect equality"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Line of equality."
+        },
+        {
+          "q": "The demographic dividend can arise when…",
+          "options": [
+            "the population ages rapidly",
+            "birth rates rise",
+            "the working-age share of the population grows",
+            "education falls"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Labour force."
+        },
+        {
+          "q": "Gas flaring wastes…",
+          "options": [
+            "water",
+            "farmland only",
+            "a potential energy resource",
+            "nothing"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Lost gas."
+        },
+        {
+          "q": "The Nigerian Sovereign Investment Authority manages…",
+          "options": [
+            "the stock exchange",
+            "savings from oil revenue",
+            "tax collection",
+            "the naira"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Sovereign wealth fund."
         }
       ]
     },
@@ -2183,6 +6760,224 @@
           "answer": 2,
           "hint": "Stock.",
           "explain": "Stock of assets."
+        },
+        {
+          "q": "Relative poverty is measured…",
+          "options": [
+            "against a fixed standard",
+            "by GDP only",
+            "by inflation",
+            "against average incomes in a society"
+          ],
+          "answer": 3,
+          "hint": "Poverty.",
+          "explain": "Relative."
+        },
+        {
+          "q": "The World Bank's international poverty line is about…",
+          "options": [
+            "$20 a day",
+            "$2.15 a day",
+            "$100 a month",
+            "$0.10 a day"
+          ],
+          "answer": 1,
+          "hint": "Poverty.",
+          "explain": "Absolute measure."
+        },
+        {
+          "q": "The Lorenz curve shows…",
+          "options": [
+            "inflation over time",
+            "the distribution of income",
+            "trade balance",
+            "unemployment"
+          ],
+          "answer": 1,
+          "hint": "Inequality.",
+          "explain": "Cumulative share."
+        },
+        {
+          "q": "The Gini coefficient is calculated from…",
+          "options": [
+            "the Lorenz curve",
+            "the Phillips curve",
+            "the PPF",
+            "the AD curve"
+          ],
+          "answer": 0,
+          "hint": "Inequality.",
+          "explain": "Area ratio."
+        },
+        {
+          "q": "Causes of inequality include…",
+          "options": [
+            "equal opportunities",
+            "differences in education and wealth",
+            "identical skills",
+            "equal wages"
+          ],
+          "answer": 1,
+          "hint": "Causes.",
+          "explain": "Differences."
+        },
+        {
+          "q": "A progressive income tax can reduce…",
+          "options": [
+            "economic growth always",
+            "income inequality",
+            "poverty to zero",
+            "tax revenue"
+          ],
+          "answer": 1,
+          "hint": "Redistribution.",
+          "explain": "Narrows gaps."
+        },
+        {
+          "q": "Transfer payments include…",
+          "options": [
+            "wages",
+            "profits",
+            "rent",
+            "pensions and welfare benefits"
+          ],
+          "answer": 3,
+          "hint": "Redistribution.",
+          "explain": "No output."
+        },
+        {
+          "q": "Universal basic income gives…",
+          "options": [
+            "payments only to the rich",
+            "a regular payment to everyone",
+            "loans",
+            "tax rises"
+          ],
+          "answer": 1,
+          "hint": "Policies.",
+          "explain": "Unconditional."
+        },
+        {
+          "q": "Wealth inequality is often greater than income inequality because…",
+          "options": [
+            "wealth is taxed heavily",
+            "income is fixed",
+            "wealth is spent quickly",
+            "wealth accumulates over generations"
+          ],
+          "answer": 3,
+          "hint": "Wealth.",
+          "explain": "Inheritance."
+        },
+        {
+          "q": "Equity in economics means…",
+          "options": [
+            "equality of outcomes always",
+            "efficiency",
+            "profits",
+            "fairness"
+          ],
+          "answer": 3,
+          "hint": "Concepts.",
+          "explain": "Fairness."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A Gini coefficient of 0.45 suggests…",
+          "options": [
+            "perfect equality",
+            "no income",
+            "considerable inequality",
+            "perfect inequality"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Moderate to high."
+        },
+        {
+          "q": "Absolute poverty means…",
+          "options": [
+            "lacking basic necessities",
+            "earning below average",
+            "being unemployed only",
+            "having no savings"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Basic needs."
+        },
+        {
+          "q": "The Kuznets curve suggests inequality first…",
+          "options": [
+            "always falls",
+            "always rises",
+            "rises then falls as an economy develops",
+            "stays constant"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Inverted U."
+        },
+        {
+          "q": "National Social Investment Programmes in Nigeria include…",
+          "options": [
+            "tariffs",
+            "oil subsidies only",
+            "conditional cash transfers and school feeding",
+            "interest rate cuts"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Social protection."
+        },
+        {
+          "q": "Means-tested benefits are given…",
+          "options": [
+            "to everyone",
+            "only to the rich",
+            "based on income or wealth",
+            "randomly"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Targeted."
+        },
+        {
+          "q": "Inequality can harm growth by…",
+          "options": [
+            "raising productivity",
+            "increasing demand",
+            "limiting education and opportunity for the poor",
+            "lowering crime"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Wasted talent."
+        },
+        {
+          "q": "A disincentive effect of high benefits may…",
+          "options": [
+            "increase labour supply",
+            "reduce the incentive to work",
+            "raise wages",
+            "cut taxes"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Poverty trap."
+        },
+        {
+          "q": "Equality of opportunity means…",
+          "options": [
+            "everyone earns the same",
+            "no taxes",
+            "no competition",
+            "everyone has the same chances"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Fair start."
         }
       ]
     },
@@ -2281,6 +7076,224 @@
           "answer": 1,
           "hint": "Shortcuts.",
           "explain": "Heuristics."
+        },
+        {
+          "q": "Bounded rationality means…",
+          "options": [
+            "people are perfectly rational",
+            "markets always clear",
+            "people make decisions with limited information and time",
+            "prices are fixed"
+          ],
+          "answer": 2,
+          "hint": "Concepts.",
+          "explain": "Limits."
+        },
+        {
+          "q": "Bounded self-control means…",
+          "options": [
+            "perfect willpower",
+            "firms control consumers",
+            "governments control prices",
+            "people struggle to act in their own long-term interest"
+          ],
+          "answer": 3,
+          "hint": "Concepts.",
+          "explain": "Willpower."
+        },
+        {
+          "q": "Loss aversion means…",
+          "options": [
+            "losses are felt more strongly than equal gains",
+            "gains matter more",
+            "people ignore losses",
+            "people love risk"
+          ],
+          "answer": 0,
+          "hint": "Biases.",
+          "explain": "Losses hurt."
+        },
+        {
+          "q": "Anchoring means…",
+          "options": [
+            "relying heavily on the first piece of information",
+            "following the crowd",
+            "avoiding losses",
+            "planning ahead"
+          ],
+          "answer": 0,
+          "hint": "Biases.",
+          "explain": "First number."
+        },
+        {
+          "q": "Herd behaviour means…",
+          "options": [
+            "acting independently",
+            "copying what others do",
+            "avoiding risk",
+            "saving more"
+          ],
+          "answer": 1,
+          "hint": "Biases.",
+          "explain": "Following."
+        },
+        {
+          "q": "A nudge…",
+          "options": [
+            "bans products",
+            "changes choices without restricting options",
+            "taxes heavily",
+            "forces decisions"
+          ],
+          "answer": 1,
+          "hint": "Policy.",
+          "explain": "Gentle push."
+        },
+        {
+          "q": "Choice architecture is…",
+          "options": [
+            "how choices are presented",
+            "the number of shops",
+            "store design only",
+            "market structure"
+          ],
+          "answer": 0,
+          "hint": "Policy.",
+          "explain": "Framing options."
+        },
+        {
+          "q": "Default options are powerful because…",
+          "options": [
+            "people always change them",
+            "they are illegal",
+            "they are expensive",
+            "people tend to stick with them"
+          ],
+          "answer": 3,
+          "hint": "Policy.",
+          "explain": "Inertia."
+        },
+        {
+          "q": "Framing effects mean…",
+          "options": [
+            "the way information is presented affects choices",
+            "prices determine everything",
+            "choices are random",
+            "only income matters"
+          ],
+          "answer": 0,
+          "hint": "Biases.",
+          "explain": "Presentation."
+        },
+        {
+          "q": "Present bias means people…",
+          "options": [
+            "prefer future rewards",
+            "ignore the present",
+            "overvalue immediate rewards",
+            "save too much"
+          ],
+          "answer": 2,
+          "hint": "Biases.",
+          "explain": "Now over later."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Heuristics are…",
+          "options": [
+            "detailed calculations",
+            "government laws",
+            "mental shortcuts",
+            "prices"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Rules of thumb."
+        },
+        {
+          "q": "Availability bias means judging likelihood by…",
+          "options": [
+            "statistics only",
+            "how easily examples come to mind",
+            "prices",
+            "expert advice only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Recent events."
+        },
+        {
+          "q": "Altruism means…",
+          "options": [
+            "maximising own profit only",
+            "avoiding taxes",
+            "loss aversion",
+            "caring about others' welfare"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Selflessness."
+        },
+        {
+          "q": "Social norms influence behaviour by…",
+          "options": [
+            "showing what others typically do",
+            "setting prices",
+            "fixing wages",
+            "banning goods"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Peer influence."
+        },
+        {
+          "q": "Mandated choice requires people to…",
+          "options": [
+            "make an active decision",
+            "accept the default",
+            "pay a tax",
+            "avoid choosing"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Forced choice."
+        },
+        {
+          "q": "Placing healthy food at eye level is an example of a…",
+          "options": [
+            "tax",
+            "nudge",
+            "subsidy",
+            "ban"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Choice architecture."
+        },
+        {
+          "q": "Restricted choice limits…",
+          "options": [
+            "prices",
+            "income",
+            "the number of options",
+            "information only"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Fewer options."
+        },
+        {
+          "q": "Behavioural economics challenges the assumption that people are…",
+          "options": [
+            "perfectly rational",
+            "social",
+            "emotional",
+            "limited"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Homo economicus."
         }
       ]
     },
@@ -2379,6 +7392,224 @@
           "answer": 0,
           "hint": "Spread.",
           "explain": "Contagion."
+        },
+        {
+          "q": "Benefits of MNCs to host countries include…",
+          "options": [
+            "lower tax revenue always",
+            "fewer jobs",
+            "less trade",
+            "jobs, investment and technology transfer"
+          ],
+          "answer": 3,
+          "hint": "MNCs.",
+          "explain": "Gains."
+        },
+        {
+          "q": "Costs of MNCs to host countries include…",
+          "options": [
+            "higher local wages always",
+            "more competition locally",
+            "profit repatriation and environmental damage",
+            "more tax revenue"
+          ],
+          "answer": 2,
+          "hint": "MNCs.",
+          "explain": "Drawbacks."
+        },
+        {
+          "q": "Improvements in transport and communication have…",
+          "options": [
+            "slowed globalisation",
+            "ended trade",
+            "driven globalisation",
+            "raised tariffs"
+          ],
+          "answer": 2,
+          "hint": "Causes.",
+          "explain": "Lower costs."
+        },
+        {
+          "q": "Containerisation reduced…",
+          "options": [
+            "world trade",
+            "internet use",
+            "shipping costs",
+            "tariffs"
+          ],
+          "answer": 2,
+          "hint": "Causes.",
+          "explain": "Cheaper transport."
+        },
+        {
+          "q": "Outsourcing means…",
+          "options": [
+            "hiring more locally",
+            "closing a firm",
+            "raising tariffs",
+            "contracting work to other firms, often abroad"
+          ],
+          "answer": 3,
+          "hint": "MNCs.",
+          "explain": "External supply."
+        },
+        {
+          "q": "Global supply chains mean products are…",
+          "options": [
+            "made in stages across several countries",
+            "made in one factory",
+            "never exported",
+            "only services"
+          ],
+          "answer": 0,
+          "hint": "Globalisation.",
+          "explain": "Fragmentation."
+        },
+        {
+          "q": "Globalisation may increase…",
+          "options": [
+            "isolation",
+            "income inequality within countries",
+            "trade barriers",
+            "self-sufficiency"
+          ],
+          "answer": 1,
+          "hint": "Effects.",
+          "explain": "Winners and losers."
+        },
+        {
+          "q": "Anti-globalisation concerns include…",
+          "options": [
+            "more choice",
+            "lower prices",
+            "loss of local culture and jobs",
+            "more trade"
+          ],
+          "answer": 2,
+          "hint": "Criticism.",
+          "explain": "Concerns."
+        },
+        {
+          "q": "MNCs may locate in Nigeria to…",
+          "options": [
+            "avoid all customers",
+            "pay higher costs",
+            "access a large market and resources",
+            "reduce sales"
+          ],
+          "answer": 2,
+          "hint": "MNCs.",
+          "explain": "Market access."
+        },
+        {
+          "q": "Deglobalisation refers to…",
+          "options": [
+            "reduced integration of world economies",
+            "more trade",
+            "more migration",
+            "lower tariffs"
+          ],
+          "answer": 0,
+          "hint": "Trends.",
+          "explain": "Reversal."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Profit repatriation means…",
+          "options": [
+            "reinvesting locally",
+            "paying more tax",
+            "hiring locals",
+            "sending profits back to the home country"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Outflow."
+        },
+        {
+          "q": "A race to the bottom refers to countries…",
+          "options": [
+            "cutting standards to attract investment",
+            "raising standards",
+            "banning MNCs",
+            "raising taxes"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Competition for FDI."
+        },
+        {
+          "q": "Financial globalisation increases…",
+          "options": [
+            "trade barriers",
+            "exchange controls",
+            "capital mobility",
+            "isolation"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Capital flows."
+        },
+        {
+          "q": "The internet has helped globalisation by…",
+          "options": [
+            "reducing communication costs",
+            "raising tariffs",
+            "limiting trade",
+            "closing borders"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Connectivity."
+        },
+        {
+          "q": "Reshoring means…",
+          "options": [
+            "moving production abroad",
+            "bringing production back to the home country",
+            "closing a business",
+            "merging firms"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Return home."
+        },
+        {
+          "q": "Multinationals can transfer technology through…",
+          "options": [
+            "ignoring local staff",
+            "closing plants",
+            "avoiding investment",
+            "training local workers"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Spillovers."
+        },
+        {
+          "q": "Global brands operating in Nigeria include…",
+          "options": [
+            "NNPC only",
+            "local markets only",
+            "Coca-Cola and MTN",
+            "the CBN"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Examples."
+        },
+        {
+          "q": "Globalisation has helped lift many people out of poverty in…",
+          "options": [
+            "East Asia",
+            "nowhere",
+            "only Europe",
+            "only North America"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Export-led growth."
         }
       ]
     }
