@@ -26,7 +26,7 @@
 | **MindGames** (games) | 5 | 0 | 5 | 0 | 0 | 5 of 5 playable (steps 2.2 and 3.3) | `░░░░░░░░░░` |
 | **Olympiad, resources, skill graph** | 6 | 0 | 0 | 0 | 6 | see §6 | `░░░░░░░░░░` |
 
-Practice and quiz questions written: **9870** StudyMate practice · **4232** StudyMate end-of-topic quiz · **513** TechKids quiz · **246** EdNet quiz.
+Practice and quiz questions written: **10120** StudyMate practice · **4432** StudyMate end-of-topic quiz · **513** TechKids quiz · **246** EdNet quiz.
 
 ## 2. StudyMate
 
@@ -590,7 +590,7 @@ _Coming later:_ Labs and simulations where useful · More practice items (40+ pe
 |---|---|---|---|---|---|---|---|
 | **Physics** | ✅ Complete | 26 | 26 | 0 | 130 | — | `██████████` 100% |
 | **Agricultural Science** | ✅ Complete | 25 | 25 | 0 | 375 | 200 | `██████████` 100% |
-| **Economics** | ✅ Complete | 25 | 25 | 0 | 125 | — | `██████████` 100% |
+| **Economics** | ✅ Complete | 25 | 25 | 0 | 375 | 200 | `██████████` 100% |
 | **Biology** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
 | **Chemistry** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
 | **Civic Education** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
@@ -676,33 +676,33 @@ _Coming later:_ Labs and simulations where useful · More practice items (40+ pe
 
 | # | Topic | Time | Lesson | Practice | Quiz | Status |
 |---|---|---|---|---|---|---|
-| 1 | Basic concepts | 30 min | ✅ | 5 | — | ✅ Complete |
-| 2 | Demand and supply | 30 min | ✅ | 5 | — | ✅ Complete |
-| 3 | Production and costs | 30 min | ✅ | 5 | — | ✅ Complete |
-| 4 | Market structures | 30 min | ✅ | 5 | — | ✅ Complete |
-| 5 | Money and banking | 30 min | ✅ | 5 | — | ✅ Complete |
-| 6 | National income | 30 min | ✅ | 5 | — | ✅ Complete |
-| 7 | Public finance | 30 min | ✅ | 5 | — | ✅ Complete |
-| 8 | International trade | 30 min | ✅ | 5 | — | ✅ Complete |
-| 9 | Economic systems | 20 min | ✅ | 5 | — | ✅ Complete |
-| 10 | Elasticity of demand and supply | 20 min | ✅ | 5 | — | ✅ Complete |
-| 11 | Price control and government intervention | 20 min | ✅ | 5 | — | ✅ Complete |
-| 12 | Theory of consumer behaviour | 20 min | ✅ | 5 | — | ✅ Complete |
-| 13 | Labour market and wages | 20 min | ✅ | 5 | — | ✅ Complete |
-| 14 | Business organisations | 20 min | ✅ | 5 | — | ✅ Complete |
-| 15 | Location and localisation of industries | 20 min | ✅ | 5 | — | ✅ Complete |
-| 16 | Agriculture in the Nigerian economy | 20 min | ✅ | 5 | — | ✅ Complete |
-| 17 | Industrialisation and the petroleum sector | 20 min | ✅ | 5 | — | ✅ Complete |
-| 18 | Population and the economy | 20 min | ✅ | 5 | — | ✅ Complete |
-| 19 | Inflation and deflation | 20 min | ✅ | 5 | — | ✅ Complete |
-| 20 | Unemployment | 20 min | ✅ | 5 | — | ✅ Complete |
-| 21 | Economic development and planning | 20 min | ✅ | 5 | — | ✅ Complete |
-| 22 | Balance of payments and exchange rates | 20 min | ✅ | 5 | — | ✅ Complete |
-| 23 | Financial institutions and the capital market | 20 min | ✅ | 5 | — | ✅ Complete |
-| 24 | Economic integration: ECOWAS and international bodies | 20 min | ✅ | 5 | — | ✅ Complete |
-| 25 | Tools of economic analysis | 20 min | ✅ | 5 | — | ✅ Complete |
+| 1 | Basic concepts | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 2 | Demand and supply | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 3 | Production and costs | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 4 | Market structures | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 5 | Money and banking | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 6 | National income | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 7 | Public finance | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 8 | International trade | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 9 | Economic systems | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 10 | Elasticity of demand and supply | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 11 | Price control and government intervention | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 12 | Theory of consumer behaviour | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 13 | Labour market and wages | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 14 | Business organisations | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 15 | Location and localisation of industries | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 16 | Agriculture in the Nigerian economy | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 17 | Industrialisation and the petroleum sector | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 18 | Population and the economy | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 19 | Inflation and deflation | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 20 | Unemployment | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 21 | Economic development and planning | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 22 | Balance of payments and exchange rates | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 23 | Financial institutions and the capital market | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 24 | Economic integration: ECOWAS and international bodies | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 25 | Tools of economic analysis | 20 min | ✅ | 15 | 8 | ✅ Complete |
 
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+_Coming later:_ Labs and simulations where useful · More practice items (40+ per topic) and spaced review
 
 </details>
 
