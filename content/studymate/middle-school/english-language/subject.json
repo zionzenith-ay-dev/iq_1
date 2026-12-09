@@ -14,7 +14,6 @@
   ],
   "coming_later": [
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)",
     "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
@@ -116,6 +115,224 @@
           "answer": 1,
           "hint": "Examiners check expression too.",
           "explain": "Use complete sentences in your own words."
+        },
+        {
+          "q": "\"Ada ran to the gate when she heard her father’s car.\" You can infer that Ada…",
+          "options": [
+            "was afraid of cars",
+            "wanted to leave home",
+            "disliked her father",
+            "was happy to see her father"
+          ],
+          "answer": 3,
+          "hint": "Inference.",
+          "explain": "Running to meet him suggests joy."
+        },
+        {
+          "q": "A summary should be…",
+          "options": [
+            "longer than the original",
+            "a copy of the passage",
+            "shorter than the original",
+            "full of examples"
+          ],
+          "answer": 2,
+          "hint": "Length.",
+          "explain": "Shorter."
+        },
+        {
+          "q": "The main idea of a passage is…",
+          "options": [
+            "what it is mostly about",
+            "a small detail",
+            "the title only",
+            "the last word"
+          ],
+          "answer": 0,
+          "hint": "Central point.",
+          "explain": "What it is mostly about."
+        },
+        {
+          "q": "\"The farmer looked at the dry sky and sighed.\" The farmer is probably worried about…",
+          "options": [
+            "too much rain",
+            "lack of rain",
+            "his car",
+            "a football match"
+          ],
+          "answer": 1,
+          "hint": "Inference.",
+          "explain": "Dry sky = no rain."
+        },
+        {
+          "q": "Answers to fact questions are found…",
+          "options": [
+            "directly in the passage",
+            "only in your imagination",
+            "in the dictionary",
+            "nowhere"
+          ],
+          "answer": 0,
+          "hint": "Facts.",
+          "explain": "In the text."
+        },
+        {
+          "q": "Reading quickly to get the general idea is…",
+          "options": [
+            "scanning",
+            "memorising",
+            "dictating",
+            "skimming"
+          ],
+          "answer": 3,
+          "hint": "Reading skill.",
+          "explain": "Skimming."
+        },
+        {
+          "q": "Reading quickly to find a specific detail is…",
+          "options": [
+            "scanning",
+            "skimming",
+            "summarising",
+            "inferring"
+          ],
+          "answer": 0,
+          "hint": "Reading skill.",
+          "explain": "Scanning."
+        },
+        {
+          "q": "In a summary, examples and repetitions are…",
+          "options": [
+            "copied word for word",
+            "doubled",
+            "underlined",
+            "left out"
+          ],
+          "answer": 3,
+          "hint": "Summary.",
+          "explain": "Omitted."
+        },
+        {
+          "q": "\"Chidi’s eyes widened and his mouth fell open.\" Chidi was…",
+          "options": [
+            "bored",
+            "asleep",
+            "surprised",
+            "angry"
+          ],
+          "answer": 2,
+          "hint": "Inference.",
+          "explain": "Surprised."
+        },
+        {
+          "q": "The writer’s attitude in a passage is their…",
+          "options": [
+            "tone",
+            "plot",
+            "title",
+            "setting"
+          ],
+          "answer": 0,
+          "hint": "Attitude.",
+          "explain": "Tone."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "\"Grandma wrapped herself in two blankets and moved closer to the fire.\" You can infer that it was…",
+          "options": [
+            "hot",
+            "cold",
+            "noisy",
+            "sunny"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Blankets and fire suggest cold."
+        },
+        {
+          "q": "Looking quickly through a timetable to find Monday’s first lesson is…",
+          "options": [
+            "skimming",
+            "scanning",
+            "summarising",
+            "paraphrasing"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Scanning finds specific details."
+        },
+        {
+          "q": "Saying something in your own words is…",
+          "options": [
+            "copying",
+            "quoting",
+            "paraphrasing",
+            "dictating"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Paraphrasing restates."
+        },
+        {
+          "q": "\"The streets were empty and shops had their shutters down.\" The time was probably…",
+          "options": [
+            "a busy market day",
+            "school break time",
+            "late at night or a public holiday",
+            "rush hour"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Empty streets suggest closure."
+        },
+        {
+          "q": "A suitable title for a passage should…",
+          "options": [
+            "reflect its main idea",
+            "name a minor character only",
+            "be very long",
+            "be unrelated"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Titles capture the main idea."
+        },
+        {
+          "q": "Which is the best summary sentence for “Rain, wind and hail damaged many farms in Kaduna last week”?",
+          "options": [
+            "Bad weather damaged farms in Kaduna.",
+            "Kaduna has farms.",
+            "It rained.",
+            "Hail is ice."
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It keeps the main point."
+        },
+        {
+          "q": "\"The goats had eaten every leaf, and the gate hung open.\" You can infer that…",
+          "options": [
+            "the goats were asleep",
+            "someone left the gate open",
+            "it was raining",
+            "the farm was locked"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The open gate let the goats in."
+        },
+        {
+          "q": "\"Tolu slammed the door and refused to speak.\" Tolu was probably…",
+          "options": [
+            "delighted",
+            "angry",
+            "sleepy",
+            "calm"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Slamming suggests anger."
         }
       ]
     },
@@ -216,6 +433,224 @@
           "answer": 1,
           "hint": "An earlier past action.",
           "explain": "The past perfect \"had started\" shows the earlier action."
+        },
+        {
+          "q": "Choose the correct verb: \"Each of the boys ___ a bag.\"",
+          "options": [
+            "has",
+            "have",
+            "are having",
+            "were"
+          ],
+          "answer": 0,
+          "hint": "Each = singular.",
+          "explain": "Has."
+        },
+        {
+          "q": "Choose the correct pronoun: \"My sister and ___ went to the market.\"",
+          "options": [
+            "me",
+            "I",
+            "myself",
+            "mine"
+          ],
+          "answer": 1,
+          "hint": "Subject pronoun.",
+          "explain": "I."
+        },
+        {
+          "q": "Choose the correct preposition: \"He is afraid ___ dogs.\"",
+          "options": [
+            "from",
+            "with",
+            "at",
+            "of"
+          ],
+          "answer": 3,
+          "hint": "Fixed.",
+          "explain": "Afraid of."
+        },
+        {
+          "q": "Choose the correct form: \"If I ___ rich, I would build a school.\"",
+          "options": [
+            "am",
+            "will be",
+            "is",
+            "were"
+          ],
+          "answer": 3,
+          "hint": "Conditional.",
+          "explain": "Were."
+        },
+        {
+          "q": "\"She has lived here ___ 2015.\"",
+          "options": [
+            "for",
+            "since",
+            "from",
+            "by"
+          ],
+          "answer": 1,
+          "hint": "Point in time.",
+          "explain": "Since."
+        },
+        {
+          "q": "\"We have waited ___ two hours.\"",
+          "options": [
+            "since",
+            "from",
+            "for",
+            "at"
+          ],
+          "answer": 2,
+          "hint": "Duration.",
+          "explain": "For."
+        },
+        {
+          "q": "Choose the correct sentence about liking rice.",
+          "options": [
+            "He don’t like rice.",
+            "He not like rice.",
+            "He doesn’t like rice.",
+            "He doesn’t likes rice."
+          ],
+          "answer": 2,
+          "hint": "Agreement.",
+          "explain": "Doesn’t + base verb."
+        },
+        {
+          "q": "Choose the correct preposition: \"She arrived ___ Lagos yesterday.\"",
+          "options": [
+            "at",
+            "to",
+            "on",
+            "in"
+          ],
+          "answer": 3,
+          "hint": "Big place.",
+          "explain": "Arrive in a city."
+        },
+        {
+          "q": "Choose the correct pronoun: \"The book is ___.\"",
+          "options": [
+            "hers",
+            "her’s",
+            "she",
+            "her"
+          ],
+          "answer": 0,
+          "hint": "Possessive.",
+          "explain": "Hers."
+        },
+        {
+          "q": "Choose the comparative: \"Kano is ___ than Jos.\"",
+          "options": [
+            "more hot",
+            "hottest",
+            "hot",
+            "hotter"
+          ],
+          "answer": 3,
+          "hint": "Comparison.",
+          "explain": "Hotter."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Choose the correct verb: \"The children ___ playing outside.\"",
+          "options": [
+            "is",
+            "was",
+            "has",
+            "are"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Plural subject."
+        },
+        {
+          "q": "Choose the correct pronoun: \"The teacher gave Ngozi and ___ a prize.\"",
+          "options": [
+            "I",
+            "myself",
+            "mine",
+            "me"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Object pronoun."
+        },
+        {
+          "q": "Choose the correct preposition: \"She is interested ___ music.\"",
+          "options": [
+            "on",
+            "in",
+            "at",
+            "for"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Interested in."
+        },
+        {
+          "q": "Choose the superlative: \"Zuma Rock is the ___ rock I have seen.\"",
+          "options": [
+            "bigger",
+            "biggest",
+            "more big",
+            "big"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Superlative of big."
+        },
+        {
+          "q": "Choose the correct form: \"I have known him ___ ten years.\"",
+          "options": [
+            "since",
+            "from",
+            "for",
+            "by"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "For + duration."
+        },
+        {
+          "q": "Choose the correct sentence about speaking English.",
+          "options": [
+            "She speak English well.",
+            "She speaking English well.",
+            "She speaks English good.",
+            "She speaks English well."
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Verb agreement and adverb."
+        },
+        {
+          "q": "Choose the correct preposition: \"The cat jumped ___ the wall.\"",
+          "options": [
+            "at",
+            "over",
+            "of",
+            "since"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Movement over."
+        },
+        {
+          "q": "Choose the correct form: \"If it rains, we ___ stay at home.\"",
+          "options": [
+            "will",
+            "would",
+            "was",
+            "are"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "First conditional uses will."
         }
       ]
     },
@@ -315,6 +750,224 @@
           "answer": 1,
           "hint": "Why would no crops grow?",
           "explain": "Arid means very dry."
+        },
+        {
+          "q": "\"The hall was packed to the rafters.\" The hall was…",
+          "options": [
+            "empty",
+            "dirty",
+            "very full",
+            "dark"
+          ],
+          "answer": 2,
+          "hint": "Idiom.",
+          "explain": "Very full."
+        },
+        {
+          "q": "A word family includes \"happy\", \"happiness\" and…",
+          "options": [
+            "unhappy",
+            "happen",
+            "hope",
+            "happily-go"
+          ],
+          "answer": 0,
+          "hint": "Family.",
+          "explain": "Same root."
+        },
+        {
+          "q": "A synonym of \"rapid\" is…",
+          "options": [
+            "slow",
+            "heavy",
+            "fast",
+            "late"
+          ],
+          "answer": 2,
+          "hint": "Synonym.",
+          "explain": "Fast."
+        },
+        {
+          "q": "An antonym of \"ancient\" is…",
+          "options": [
+            "modern",
+            "old",
+            "historic",
+            "aged"
+          ],
+          "answer": 0,
+          "hint": "Antonym.",
+          "explain": "Modern."
+        },
+        {
+          "q": "\"The medicine alleviated his pain.\" \"Alleviated\" means…",
+          "options": [
+            "increased",
+            "reduced",
+            "caused",
+            "hid"
+          ],
+          "answer": 1,
+          "hint": "Context.",
+          "explain": "Reduced."
+        },
+        {
+          "q": "\"He was over the moon about his results.\" He was…",
+          "options": [
+            "very happy",
+            "sad",
+            "angry",
+            "confused"
+          ],
+          "answer": 0,
+          "hint": "Idiom.",
+          "explain": "Delighted."
+        },
+        {
+          "q": "The prefix \"un-\" in \"unkind\" means…",
+          "options": [
+            "again",
+            "before",
+            "not",
+            "very"
+          ],
+          "answer": 2,
+          "hint": "Prefix.",
+          "explain": "Not."
+        },
+        {
+          "q": "The suffix \"-less\" in \"careless\" means…",
+          "options": [
+            "without",
+            "full of",
+            "again",
+            "before"
+          ],
+          "answer": 0,
+          "hint": "Suffix.",
+          "explain": "Without."
+        },
+        {
+          "q": "\"The diligent student always finished early.\" \"Diligent\" means…",
+          "options": [
+            "lazy",
+            "hardworking",
+            "rude",
+            "late"
+          ],
+          "answer": 1,
+          "hint": "Context.",
+          "explain": "Hardworking."
+        },
+        {
+          "q": "An antonym of \"victory\" is…",
+          "options": [
+            "defeat",
+            "triumph",
+            "win",
+            "success"
+          ],
+          "answer": 0,
+          "hint": "Antonym.",
+          "explain": "Defeat."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "\"The meal was delicious; we devoured every bite.\" \"Devoured\" means…",
+          "options": [
+            "refused",
+            "cooked",
+            "threw away",
+            "ate eagerly"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Context shows eager eating."
+        },
+        {
+          "q": "A synonym of \"brave\" is…",
+          "options": [
+            "timid",
+            "courageous",
+            "weak",
+            "lazy"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Courageous means brave."
+        },
+        {
+          "q": "An antonym of \"expand\" is…",
+          "options": [
+            "contract",
+            "grow",
+            "widen",
+            "enlarge"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Contract is the opposite."
+        },
+        {
+          "q": "The prefix \"re-\" in \"rewrite\" means…",
+          "options": [
+            "not",
+            "again",
+            "before",
+            "against"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Re- means again."
+        },
+        {
+          "q": "\"She kept her friend’s secret under her hat.\" She…",
+          "options": [
+            "kept it private",
+            "wore a hat",
+            "lost it",
+            "shouted it"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The idiom means keep secret."
+        },
+        {
+          "q": "The suffix \"-ful\" in \"hopeful\" means…",
+          "options": [
+            "without",
+            "again",
+            "full of",
+            "not"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "-ful means full of."
+        },
+        {
+          "q": "\"The noisy, boisterous crowd cheered loudly.\" \"Boisterous\" means…",
+          "options": [
+            "quiet",
+            "sleepy",
+            "lively and noisy",
+            "sad"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Context: noisy, cheering."
+        },
+        {
+          "q": "Which word belongs to the same family as \"nation\"?",
+          "options": [
+            "notion",
+            "national",
+            "station",
+            "nature"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Same root."
         }
       ]
     },
@@ -415,6 +1068,224 @@
           "answer": 0,
           "hint": "Keep paragraphs focused.",
           "explain": "One main idea per paragraph keeps essays clear."
+        },
+        {
+          "q": "A story about something that happened is a…",
+          "options": [
+            "argumentative essay",
+            "narrative essay",
+            "expository essay",
+            "formal letter"
+          ],
+          "answer": 1,
+          "hint": "Type.",
+          "explain": "Narrative."
+        },
+        {
+          "q": "An essay that describes a place in detail is…",
+          "options": [
+            "argumentative",
+            "expository",
+            "descriptive",
+            "formal"
+          ],
+          "answer": 2,
+          "hint": "Type.",
+          "explain": "Descriptive."
+        },
+        {
+          "q": "A formal letter that begins \"Dear Sir\" ends with…",
+          "options": [
+            "Yours sincerely",
+            "Your friend",
+            "Love",
+            "Yours faithfully"
+          ],
+          "answer": 3,
+          "hint": "Closing.",
+          "explain": "Faithfully."
+        },
+        {
+          "q": "An informal letter ends with…",
+          "options": [
+            "Yours faithfully",
+            "Sir",
+            "no closing",
+            "Yours sincerely (or a friendly closing)"
+          ],
+          "answer": 3,
+          "hint": "Closing.",
+          "explain": "Friendly."
+        },
+        {
+          "q": "The introduction of an essay should…",
+          "options": [
+            "give the conclusion only",
+            "introduce the topic",
+            "list references",
+            "be empty"
+          ],
+          "answer": 1,
+          "hint": "Structure.",
+          "explain": "Introduce."
+        },
+        {
+          "q": "The conclusion of an essay should…",
+          "options": [
+            "start a new topic",
+            "repeat the title only",
+            "be the longest part",
+            "sum up the main points"
+          ],
+          "answer": 3,
+          "hint": "Structure.",
+          "explain": "Sum up."
+        },
+        {
+          "q": "A letter to a newspaper editor is a…",
+          "options": [
+            "informal letter",
+            "formal letter",
+            "narrative essay",
+            "poem"
+          ],
+          "answer": 1,
+          "hint": "Type.",
+          "explain": "Formal."
+        },
+        {
+          "q": "Slang is suitable in…",
+          "options": [
+            "formal letters",
+            "official reports",
+            "job applications",
+            "informal letters to friends only"
+          ],
+          "answer": 3,
+          "hint": "Register.",
+          "explain": "Informal only."
+        },
+        {
+          "q": "A formal letter includes the receiver’s…",
+          "options": [
+            "birthday",
+            "nickname",
+            "phone password",
+            "address"
+          ],
+          "answer": 3,
+          "hint": "Format.",
+          "explain": "Address."
+        },
+        {
+          "q": "Planning an essay before writing helps to…",
+          "options": [
+            "waste time",
+            "organise ideas",
+            "add errors",
+            "make it shorter only"
+          ],
+          "answer": 1,
+          "hint": "Planning.",
+          "explain": "Organise."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A letter to your cousin about your holiday is…",
+          "options": [
+            "a formal letter",
+            "an expository essay",
+            "an article",
+            "an informal letter"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Letters to family are informal."
+        },
+        {
+          "q": "A formal letter to a company manager should open with…",
+          "options": [
+            "Hi buddy",
+            "Dear Sir or Madam",
+            "Hello pal",
+            "Yo"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Formal greeting."
+        },
+        {
+          "q": "An essay explaining how to plant maize is…",
+          "options": [
+            "narrative",
+            "expository",
+            "descriptive",
+            "argumentative"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Expository explains."
+        },
+        {
+          "q": "A formal letter to a newspaper editor begins…",
+          "options": [
+            "Dear Pal",
+            "Hi Editor",
+            "Hello there",
+            "Dear Sir/Madam"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Formal salutation."
+        },
+        {
+          "q": "Which opening suits an informal letter to a friend?",
+          "options": [
+            "Dear Sir,",
+            "To whom it may concern,",
+            "The Manager,",
+            "Dear Tunde,"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Use a first name."
+        },
+        {
+          "q": "Which closing suits a formal letter that starts \"Dear Mr Okafor\"?",
+          "options": [
+            "Yours faithfully",
+            "Yours sincerely",
+            "Your pal",
+            "Cheers"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Named recipient → sincerely."
+        },
+        {
+          "q": "Which is suitable in a formal letter?",
+          "options": [
+            "Hey, what’s up?",
+            "I am writing to apply for the post.",
+            "Gimme the job.",
+            "LOL"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Formal tone."
+        },
+        {
+          "q": "An essay describing your favourite market is mainly…",
+          "options": [
+            "argumentative",
+            "descriptive",
+            "expository",
+            "formal"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Descriptive uses the senses."
         }
       ]
     },
@@ -515,6 +1386,224 @@
           "answer": 1,
           "hint": "It is a yes/no question.",
           "explain": "Yes/no questions usually rise."
+        },
+        {
+          "q": "In which word is \"gh\" silent?",
+          "options": [
+            "ghost",
+            "ghetto",
+            "tough",
+            "night"
+          ],
+          "answer": 3,
+          "hint": "Silent letters.",
+          "explain": "Night."
+        },
+        {
+          "q": "Which word has the stress on the first syllable?",
+          "options": [
+            "beGIN",
+            "TAble",
+            "toDAY",
+            "aBOUT"
+          ],
+          "answer": 1,
+          "hint": "Stress.",
+          "explain": "TAble."
+        },
+        {
+          "q": "\"This is a REcord of attendance.\" Here \"record\" is a…",
+          "options": [
+            "verb",
+            "adjective",
+            "adverb",
+            "noun"
+          ],
+          "answer": 3,
+          "hint": "Stress.",
+          "explain": "Noun."
+        },
+        {
+          "q": "Which word contains the /θ/ sound?",
+          "options": [
+            "thin",
+            "this",
+            "then",
+            "that"
+          ],
+          "answer": 0,
+          "hint": "th sounds.",
+          "explain": "Thin."
+        },
+        {
+          "q": "Statements usually end with a…",
+          "options": [
+            "rising tone",
+            "falling tone",
+            "shout",
+            "whisper"
+          ],
+          "answer": 1,
+          "hint": "Intonation.",
+          "explain": "Falling."
+        },
+        {
+          "q": "\"Where do you live?\" usually ends with a…",
+          "options": [
+            "falling tone",
+            "rising tone",
+            "level tone always",
+            "silence"
+          ],
+          "answer": 0,
+          "hint": "Wh-question.",
+          "explain": "Falling."
+        },
+        {
+          "q": "Which word rhymes with \"bread\"?",
+          "options": [
+            "said",
+            "bead",
+            "bride",
+            "bird"
+          ],
+          "answer": 0,
+          "hint": "Sound.",
+          "explain": "Said."
+        },
+        {
+          "q": "Which word has a silent \"k\"?",
+          "options": [
+            "knee",
+            "kite",
+            "kick",
+            "book"
+          ],
+          "answer": 0,
+          "hint": "Silent letters.",
+          "explain": "Knee."
+        },
+        {
+          "q": "The vowel in \"sheep\" is…",
+          "options": [
+            "short /ɪ/",
+            "/e/",
+            "long /iː/",
+            "/æ/"
+          ],
+          "answer": 2,
+          "hint": "Length.",
+          "explain": "Long ee."
+        },
+        {
+          "q": "Which word has the /dʒ/ sound?",
+          "options": [
+            "go",
+            "yes",
+            "judge",
+            "zoo"
+          ],
+          "answer": 2,
+          "hint": "Sounds.",
+          "explain": "Judge."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "In which word is \"ch\" pronounced /ʃ/?",
+          "options": [
+            "church",
+            "machine",
+            "chair",
+            "chemistry"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "\"ch\" in machine is /ʃ/."
+        },
+        {
+          "q": "Which word has a silent \"b\"?",
+          "options": [
+            "bat",
+            "bubble",
+            "thumb",
+            "rib"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The b in thumb is silent."
+        },
+        {
+          "q": "Which word has stress on the second syllable?",
+          "options": [
+            "HAPpy",
+            "GARden",
+            "aWAY",
+            "MONey"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "aWAY is stressed on the second."
+        },
+        {
+          "q": "\"They will obJECT to the plan.\" Here \"object\" is a…",
+          "options": [
+            "verb",
+            "noun",
+            "adjective",
+            "adverb"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Verbs stress the second syllable."
+        },
+        {
+          "q": "Which word contains the /ð/ sound?",
+          "options": [
+            "mother",
+            "thank",
+            "think",
+            "thumb"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The th in mother is voiced."
+        },
+        {
+          "q": "The vowel in \"ship\" is…",
+          "options": [
+            "short /ɪ/",
+            "long /iː/",
+            "/aɪ/",
+            "/ʊ/"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Short i."
+        },
+        {
+          "q": "Which word rhymes with \"though\"?",
+          "options": [
+            "sew",
+            "tough",
+            "through",
+            "cough"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Though and sew share /əʊ/."
+        },
+        {
+          "q": "\"You’re coming tomorrow?\" said as a question usually ends with a…",
+          "options": [
+            "falling tone",
+            "rising tone",
+            "silence",
+            "shout"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Yes/no-type questions rise."
         }
       ]
     },
@@ -615,6 +1704,224 @@
           "answer": 1,
           "hint": "Like a paragraph in poetry.",
           "explain": "Poems are divided into stanzas."
+        },
+        {
+          "q": "A long work of prose fiction is a…",
+          "options": [
+            "poem",
+            "play",
+            "song",
+            "novel"
+          ],
+          "answer": 3,
+          "hint": "Genre.",
+          "explain": "Novel."
+        },
+        {
+          "q": "The person who tells a story is the…",
+          "options": [
+            "playwright",
+            "director",
+            "audience",
+            "narrator"
+          ],
+          "answer": 3,
+          "hint": "Telling.",
+          "explain": "Narrator."
+        },
+        {
+          "q": "The time and place of a story is its…",
+          "options": [
+            "theme",
+            "setting",
+            "plot",
+            "character"
+          ],
+          "answer": 1,
+          "hint": "Background.",
+          "explain": "Setting."
+        },
+        {
+          "q": "Words that end with the same sound in poems are…",
+          "options": [
+            "rhymes",
+            "stanzas",
+            "scenes",
+            "chapters"
+          ],
+          "answer": 0,
+          "hint": "Sound.",
+          "explain": "Rhyme."
+        },
+        {
+          "q": "A play is divided into…",
+          "options": [
+            "chapters only",
+            "stanzas",
+            "acts and scenes",
+            "verses only"
+          ],
+          "answer": 2,
+          "hint": "Drama.",
+          "explain": "Acts and scenes."
+        },
+        {
+          "q": "The main character in a story is the…",
+          "options": [
+            "protagonist",
+            "antagonist",
+            "narrator",
+            "audience"
+          ],
+          "answer": 0,
+          "hint": "Character.",
+          "explain": "Protagonist."
+        },
+        {
+          "q": "The character who opposes the hero is the…",
+          "options": [
+            "protagonist",
+            "narrator",
+            "author",
+            "antagonist"
+          ],
+          "answer": 3,
+          "hint": "Character.",
+          "explain": "Antagonist."
+        },
+        {
+          "q": "Words spoken by characters in a play are…",
+          "options": [
+            "stanzas",
+            "chapters",
+            "dialogue",
+            "footnotes"
+          ],
+          "answer": 2,
+          "hint": "Speech.",
+          "explain": "Dialogue."
+        },
+        {
+          "q": "A story told by \"I\" is in the…",
+          "options": [
+            "third person",
+            "second person",
+            "no person",
+            "first person"
+          ],
+          "answer": 3,
+          "hint": "Point of view.",
+          "explain": "First person."
+        },
+        {
+          "q": "A writer of plays is a…",
+          "options": [
+            "poet",
+            "playwright",
+            "novelist",
+            "narrator"
+          ],
+          "answer": 1,
+          "hint": "Writer.",
+          "explain": "Playwright."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The sequence of events in a story is the…",
+          "options": [
+            "plot",
+            "setting",
+            "theme",
+            "stanza"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Plot is the events."
+        },
+        {
+          "q": "A person who writes poems is a…",
+          "options": [
+            "playwright",
+            "novelist",
+            "critic",
+            "poet"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Poets write poetry."
+        },
+        {
+          "q": "The lesson a fable teaches is its…",
+          "options": [
+            "setting",
+            "rhyme",
+            "moral",
+            "stage direction"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Fables end with a moral."
+        },
+        {
+          "q": "Instructions in a play telling actors how to move are…",
+          "options": [
+            "stanzas",
+            "chapters",
+            "stage directions",
+            "footnotes"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Stage directions guide actors."
+        },
+        {
+          "q": "A story told using \"he\", \"she\" and \"they\" is in the…",
+          "options": [
+            "first person",
+            "third person",
+            "second person",
+            "no person"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Third-person narration."
+        },
+        {
+          "q": "Which is an example of drama?",
+          "options": [
+            "a novel",
+            "a poem",
+            "a play",
+            "a short story"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Drama is performed."
+        },
+        {
+          "q": "\"The wind whispered through the trees\" is an example of…",
+          "options": [
+            "simile",
+            "personification",
+            "rhyme",
+            "alliteration"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Wind is given a human action."
+        },
+        {
+          "q": "A poem of fourteen lines is a…",
+          "options": [
+            "sonnet",
+            "novel",
+            "stanza",
+            "act"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Sonnets have 14 lines."
         }
       ]
     },
@@ -713,6 +2020,224 @@
           "answer": 3,
           "hint": "Describes noun.",
           "explain": "Adjective."
+        },
+        {
+          "q": "In \"The dog barked\", \"dog\" is a…",
+          "options": [
+            "verb",
+            "noun",
+            "adjective",
+            "adverb"
+          ],
+          "answer": 1,
+          "hint": "Naming word.",
+          "explain": "Noun."
+        },
+        {
+          "q": "In \"She ran quickly\", \"ran\" is a…",
+          "options": [
+            "noun",
+            "verb",
+            "adjective",
+            "preposition"
+          ],
+          "answer": 1,
+          "hint": "Action.",
+          "explain": "Verb."
+        },
+        {
+          "q": "\"They\" is a…",
+          "options": [
+            "noun",
+            "pronoun",
+            "verb",
+            "conjunction"
+          ],
+          "answer": 1,
+          "hint": "Replaces nouns.",
+          "explain": "Pronoun."
+        },
+        {
+          "q": "\"And\" and \"but\" are…",
+          "options": [
+            "prepositions",
+            "adverbs",
+            "interjections",
+            "conjunctions"
+          ],
+          "answer": 3,
+          "hint": "Joining words.",
+          "explain": "Conjunctions."
+        },
+        {
+          "q": "In \"a red car\", \"red\" is an…",
+          "options": [
+            "adverb",
+            "adjective",
+            "noun",
+            "verb"
+          ],
+          "answer": 1,
+          "hint": "Describes noun.",
+          "explain": "Adjective."
+        },
+        {
+          "q": "\"Wow!\" is an…",
+          "options": [
+            "interjection",
+            "adverb",
+            "noun",
+            "verb"
+          ],
+          "answer": 0,
+          "hint": "Exclamation.",
+          "explain": "Interjection."
+        },
+        {
+          "q": "In \"He spoke loudly\", \"loudly\" is an…",
+          "options": [
+            "adverb",
+            "adjective",
+            "noun",
+            "verb"
+          ],
+          "answer": 0,
+          "hint": "Describes verb.",
+          "explain": "Adverb."
+        },
+        {
+          "q": "\"On\" in \"on the shelf\" is a…",
+          "options": [
+            "conjunction",
+            "adverb",
+            "preposition",
+            "pronoun"
+          ],
+          "answer": 2,
+          "hint": "Position.",
+          "explain": "Preposition."
+        },
+        {
+          "q": "\"Lagos\" is a…",
+          "options": [
+            "proper noun",
+            "common noun",
+            "verb",
+            "adjective"
+          ],
+          "answer": 0,
+          "hint": "Name.",
+          "explain": "Proper noun."
+        },
+        {
+          "q": "\"Happiness\" is an…",
+          "options": [
+            "concrete noun",
+            "verb",
+            "abstract noun",
+            "adjective"
+          ],
+          "answer": 2,
+          "hint": "Idea.",
+          "explain": "Abstract."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "In \"The baby slept peacefully\", \"slept\" is a…",
+          "options": [
+            "noun",
+            "adjective",
+            "verb",
+            "adverb"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Slept is the action."
+        },
+        {
+          "q": "In \"Bayo is clever\", \"clever\" is an…",
+          "options": [
+            "adverb",
+            "noun",
+            "adjective",
+            "verb"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It describes Bayo."
+        },
+        {
+          "q": "\"Although\" is a…",
+          "options": [
+            "preposition",
+            "adverb",
+            "noun",
+            "conjunction"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It joins clauses."
+        },
+        {
+          "q": "In \"We walked slowly home\", \"slowly\" is an…",
+          "options": [
+            "adjective",
+            "noun",
+            "adverb",
+            "preposition"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It describes walked."
+        },
+        {
+          "q": "\"Hurray!\" is an…",
+          "options": [
+            "interjection",
+            "noun",
+            "verb",
+            "adverb"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It expresses emotion."
+        },
+        {
+          "q": "In \"Kemi gave him a pen\", \"him\" is a…",
+          "options": [
+            "noun",
+            "pronoun",
+            "adjective",
+            "verb"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Him replaces a noun."
+        },
+        {
+          "q": "\"Courage\" is an…",
+          "options": [
+            "abstract noun",
+            "concrete noun",
+            "adjective",
+            "verb"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Courage is an idea."
+        },
+        {
+          "q": "\"Between\" in \"between the houses\" is a…",
+          "options": [
+            "conjunction",
+            "adverb",
+            "pronoun",
+            "preposition"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It shows position."
         }
       ]
     },
@@ -811,6 +2336,224 @@
           "answer": 2,
           "hint": "Future.",
           "explain": "will."
+        },
+        {
+          "q": "\"She ___ to school every day.\"",
+          "options": [
+            "walked",
+            "walks",
+            "walking",
+            "walk"
+          ],
+          "answer": 1,
+          "hint": "Habit.",
+          "explain": "Present simple."
+        },
+        {
+          "q": "\"They ___ dinner now.\"",
+          "options": [
+            "are eating",
+            "ate",
+            "eat",
+            "have ate"
+          ],
+          "answer": 0,
+          "hint": "Now.",
+          "explain": "Present continuous."
+        },
+        {
+          "q": "\"We ___ the film last night.\"",
+          "options": [
+            "watch",
+            "watching",
+            "will watch",
+            "watched"
+          ],
+          "answer": 3,
+          "hint": "Past.",
+          "explain": "Past simple."
+        },
+        {
+          "q": "\"He ___ his keys.\" (just now, result matters)",
+          "options": [
+            "lose",
+            "losing",
+            "has lost",
+            "will lose"
+          ],
+          "answer": 2,
+          "hint": "Present perfect.",
+          "explain": "Has lost."
+        },
+        {
+          "q": "\"She ___ when the lights went out.\"",
+          "options": [
+            "reads",
+            "has read",
+            "will read",
+            "was reading"
+          ],
+          "answer": 3,
+          "hint": "Past continuous.",
+          "explain": "Was reading."
+        },
+        {
+          "q": "\"By next year, I ___ finished school.\"",
+          "options": [
+            "had",
+            "will have",
+            "have",
+            "was"
+          ],
+          "answer": 1,
+          "hint": "Future perfect.",
+          "explain": "Will have."
+        },
+        {
+          "q": "The past participle of \"write\" is…",
+          "options": [
+            "wrote",
+            "writed",
+            "writing",
+            "written"
+          ],
+          "answer": 3,
+          "hint": "Irregular.",
+          "explain": "Written."
+        },
+        {
+          "q": "The past tense of \"go\" is…",
+          "options": [
+            "goed",
+            "gone",
+            "going",
+            "went"
+          ],
+          "answer": 3,
+          "hint": "Irregular.",
+          "explain": "Went."
+        },
+        {
+          "q": "\"Look! It ___.\"",
+          "options": [
+            "is raining",
+            "rains",
+            "rained",
+            "has rain"
+          ],
+          "answer": 0,
+          "hint": "Now.",
+          "explain": "Present continuous."
+        },
+        {
+          "q": "\"I ___ Abuja twice.\"",
+          "options": [
+            "visit",
+            "visiting",
+            "am visit",
+            "have visited"
+          ],
+          "answer": 3,
+          "hint": "Experience.",
+          "explain": "Present perfect."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "\"Every morning, he ___ his teeth.\"",
+          "options": [
+            "brushes",
+            "brushed",
+            "brushing",
+            "brush"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Habitual present."
+        },
+        {
+          "q": "\"Listen! The baby ___.\"",
+          "options": [
+            "cries",
+            "cried",
+            "is crying",
+            "has cry"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Happening now."
+        },
+        {
+          "q": "\"Last Sunday we ___ to church.\"",
+          "options": [
+            "go",
+            "goes",
+            "went",
+            "will go"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Past simple."
+        },
+        {
+          "q": "\"She ___ her keys, so she can’t open the door.\"",
+          "options": [
+            "lose",
+            "has lost",
+            "losing",
+            "will lose"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Present perfect for result."
+        },
+        {
+          "q": "\"While I ___, the phone rang.\"",
+          "options": [
+            "cook",
+            "have cooked",
+            "will cook",
+            "was cooking"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Past continuous."
+        },
+        {
+          "q": "The past participle of \"eat\" is…",
+          "options": [
+            "ate",
+            "eated",
+            "eaten",
+            "eating"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Eat – ate – eaten."
+        },
+        {
+          "q": "\"Next week, they ___ travel to Jos.\"",
+          "options": [
+            "did",
+            "have",
+            "will",
+            "were"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Future with will."
+        },
+        {
+          "q": "\"Before the guests arrived, we ___ cleaned the house.\"",
+          "options": [
+            "have",
+            "will",
+            "had",
+            "are"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Past perfect."
         }
       ]
     },
@@ -909,6 +2652,224 @@
           "answer": 2,
           "hint": "Plural.",
           "explain": "were."
+        },
+        {
+          "q": "\"The boy ___ tall.\"",
+          "options": [
+            "are",
+            "were",
+            "be",
+            "is"
+          ],
+          "answer": 3,
+          "hint": "Singular.",
+          "explain": "Is."
+        },
+        {
+          "q": "\"The girls ___ singing.\"",
+          "options": [
+            "are",
+            "is",
+            "was",
+            "has"
+          ],
+          "answer": 0,
+          "hint": "Plural.",
+          "explain": "Are."
+        },
+        {
+          "q": "\"Every pupil ___ a uniform.\"",
+          "options": [
+            "wear",
+            "wearing",
+            "wears",
+            "are wearing"
+          ],
+          "answer": 2,
+          "hint": "Every = singular.",
+          "explain": "Wears."
+        },
+        {
+          "q": "\"Mathematics ___ my best subject.\"",
+          "options": [
+            "are",
+            "is",
+            "were",
+            "have"
+          ],
+          "answer": 1,
+          "hint": "Singular meaning.",
+          "explain": "Is."
+        },
+        {
+          "q": "\"The team ___ won the cup.\"",
+          "options": [
+            "has",
+            "have",
+            "are",
+            "were"
+          ],
+          "answer": 0,
+          "hint": "Collective (as one).",
+          "explain": "Has."
+        },
+        {
+          "q": "\"Either Ada or Bola ___ the key.\"",
+          "options": [
+            "have",
+            "has",
+            "are",
+            "were"
+          ],
+          "answer": 1,
+          "hint": "Either…or singular.",
+          "explain": "Has."
+        },
+        {
+          "q": "\"The teacher, with her pupils, ___ coming.\"",
+          "options": [
+            "are",
+            "is",
+            "were",
+            "have"
+          ],
+          "answer": 1,
+          "hint": "Ignore phrase.",
+          "explain": "Is."
+        },
+        {
+          "q": "\"Two kilometres ___ a long walk.\"",
+          "options": [
+            "is",
+            "are",
+            "were",
+            "have"
+          ],
+          "answer": 0,
+          "hint": "Distance as one.",
+          "explain": "Is."
+        },
+        {
+          "q": "\"My friends ___ from Kano.\"",
+          "options": [
+            "are",
+            "is",
+            "was",
+            "has"
+          ],
+          "answer": 0,
+          "hint": "Plural.",
+          "explain": "Are."
+        },
+        {
+          "q": "\"Nobody ___ the answer.\"",
+          "options": [
+            "knows",
+            "know",
+            "are knowing",
+            "have known always"
+          ],
+          "answer": 0,
+          "hint": "Indefinite singular.",
+          "explain": "Knows."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "\"The cows ___ grazing in the field.\"",
+          "options": [
+            "is",
+            "was",
+            "has",
+            "are"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Cows is plural."
+        },
+        {
+          "q": "\"Each of the girls ___ a book.\"",
+          "options": [
+            "have",
+            "are",
+            "has",
+            "were"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Each is singular."
+        },
+        {
+          "q": "\"The pen, together with the pencils, ___ on the desk.\"",
+          "options": [
+            "is",
+            "are",
+            "were",
+            "have"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Ignore \"together with\"."
+        },
+        {
+          "q": "\"Physics ___ difficult for some students.\"",
+          "options": [
+            "are",
+            "were",
+            "have",
+            "is"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Physics is singular."
+        },
+        {
+          "q": "\"Somebody ___ at the door.\"",
+          "options": [
+            "is",
+            "are",
+            "were",
+            "have"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Somebody is singular."
+        },
+        {
+          "q": "\"Neither the pupils nor the teacher ___ here.\"",
+          "options": [
+            "is",
+            "are",
+            "were",
+            "have"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The nearer subject is singular."
+        },
+        {
+          "q": "\"Fifty naira ___ not enough for lunch.\"",
+          "options": [
+            "are",
+            "is",
+            "were",
+            "have"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "An amount is treated as one."
+        },
+        {
+          "q": "\"The players ___ tired after the match.\"",
+          "options": [
+            "was",
+            "were",
+            "is",
+            "has"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Players is plural."
         }
       ]
     },
@@ -1007,6 +2968,224 @@
           "answer": 3,
           "hint": "Speech.",
           "explain": "Quotation marks."
+        },
+        {
+          "q": "Which shows one girl’s bag correctly?",
+          "options": [
+            "the girls’s bag",
+            "the girl’s’ bag",
+            "the girl’s bag",
+            "the girls bag’s"
+          ],
+          "answer": 2,
+          "hint": "Possession.",
+          "explain": "girl’s."
+        },
+        {
+          "q": "\"Its tail is long\" uses \"its\" to show…",
+          "options": [
+            "\"it is\"",
+            "possession",
+            "plural",
+            "a question"
+          ],
+          "answer": 1,
+          "hint": "Its vs it’s.",
+          "explain": "Possession."
+        },
+        {
+          "q": "A sentence showing strong feeling ends with an…",
+          "options": [
+            "comma",
+            "colon",
+            "full stop always",
+            "exclamation mark"
+          ],
+          "answer": 3,
+          "hint": "Emotion.",
+          "explain": "!"
+        },
+        {
+          "q": "Which sentence uses commas correctly?",
+          "options": [
+            "I, bought rice beans yam and oil.",
+            "I bought rice, beans, yam and oil.",
+            "I bought, rice beans yam, and oil.",
+            "I bought rice beans, yam and, oil."
+          ],
+          "answer": 1,
+          "hint": "Lists.",
+          "explain": "Commas separate items."
+        },
+        {
+          "q": "Capital letters are used for…",
+          "options": [
+            "every word",
+            "names of people and places",
+            "verbs only",
+            "nothing"
+          ],
+          "answer": 1,
+          "hint": "Proper nouns.",
+          "explain": "Names."
+        },
+        {
+          "q": "Which punctuates the speech \"Come here\" correctly?",
+          "options": [
+            "\"Come here\" said Mum,",
+            "\"Come here,\" said Mum.",
+            "Come here, \"said Mum.\"",
+            "\"Come here said Mum.\""
+          ],
+          "answer": 1,
+          "hint": "Speech.",
+          "explain": "Comma inside."
+        },
+        {
+          "q": "The apostrophe in \"don’t\" shows…",
+          "options": [
+            "possession",
+            "a missing letter",
+            "plural",
+            "a question"
+          ],
+          "answer": 1,
+          "hint": "Contraction.",
+          "explain": "Missing o."
+        },
+        {
+          "q": "\"The children’s toys\" shows…",
+          "options": [
+            "toys belonging to the children",
+            "one child",
+            "a contraction",
+            "a plural only"
+          ],
+          "answer": 0,
+          "hint": "Possession.",
+          "explain": "Belonging."
+        },
+        {
+          "q": "A semicolon can join…",
+          "options": [
+            "a name and surname",
+            "two letters",
+            "a list of one word",
+            "two closely related sentences"
+          ],
+          "answer": 3,
+          "hint": "Use.",
+          "explain": "Related clauses."
+        },
+        {
+          "q": "Brackets are used to…",
+          "options": [
+            "add extra information",
+            "end a sentence",
+            "ask a question",
+            "show possession"
+          ],
+          "answer": 0,
+          "hint": "Use.",
+          "explain": "Extra info."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which sentence about the dog’s tail is correct?",
+          "options": [
+            "The dog wagged it’s tail.",
+            "The dog wagged its’ tail.",
+            "The dog wagged it is tail.",
+            "The dog wagged its tail."
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Its shows possession."
+        },
+        {
+          "q": "\"Can’t\" is short for…",
+          "options": [
+            "cannot",
+            "can it",
+            "can to",
+            "can not be"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The apostrophe replaces letters."
+        },
+        {
+          "q": "Which needs a question mark?",
+          "options": [
+            "Close the door",
+            "Where is the library",
+            "I like rice",
+            "What a day"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "It asks something."
+        },
+        {
+          "q": "Which shows the books belonging to several boys?",
+          "options": [
+            "the boy’s books",
+            "the boys books’",
+            "the boys’ books",
+            "the boys’s books"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Plural possession."
+        },
+        {
+          "q": "Which is punctuated correctly?",
+          "options": [
+            "We need: three things chalk dusters and books.",
+            "We need three things: chalk, dusters and books.",
+            "We need three things chalk; dusters, and books.",
+            "We, need three things: chalk dusters and books"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "A colon introduces a list."
+        },
+        {
+          "q": "Which word should start with a capital letter?",
+          "options": [
+            "city",
+            "Abuja",
+            "river",
+            "market"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Place names are proper nouns."
+        },
+        {
+          "q": "\"What a beautiful day\" should end with…",
+          "options": [
+            "!",
+            "?",
+            ",",
+            ";"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It is an exclamation."
+        },
+        {
+          "q": "Which uses a comma correctly after an introductory word?",
+          "options": [
+            "However the, rain stopped.",
+            "However, the rain stopped.",
+            "However the rain, stopped.",
+            "However the rain stopped,"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "A comma follows \"However\"."
         }
       ]
     },
@@ -1105,6 +3284,224 @@
           "answer": 1,
           "hint": "Prefix il-.",
           "explain": "illegal."
+        },
+        {
+          "q": "A synonym of \"assist\" is…",
+          "options": [
+            "help",
+            "hinder",
+            "ignore",
+            "stop"
+          ],
+          "answer": 0,
+          "hint": "Similar.",
+          "explain": "Help."
+        },
+        {
+          "q": "An antonym of \"brave\" is…",
+          "options": [
+            "cowardly",
+            "bold",
+            "daring",
+            "fearless"
+          ],
+          "answer": 0,
+          "hint": "Opposite.",
+          "explain": "Cowardly."
+        },
+        {
+          "q": "A synonym of \"big\" is…",
+          "options": [
+            "small",
+            "tiny",
+            "large",
+            "narrow"
+          ],
+          "answer": 2,
+          "hint": "Similar.",
+          "explain": "Large."
+        },
+        {
+          "q": "An antonym of \"increase\" is…",
+          "options": [
+            "rise",
+            "grow",
+            "add",
+            "decrease"
+          ],
+          "answer": 3,
+          "hint": "Opposite.",
+          "explain": "Decrease."
+        },
+        {
+          "q": "A synonym of \"quick\" is…",
+          "options": [
+            "swift",
+            "slow",
+            "lazy",
+            "dull"
+          ],
+          "answer": 0,
+          "hint": "Similar.",
+          "explain": "Swift."
+        },
+        {
+          "q": "An antonym of \"ancient\" is…",
+          "options": [
+            "modern",
+            "old",
+            "aged",
+            "antique"
+          ],
+          "answer": 0,
+          "hint": "Opposite.",
+          "explain": "Modern."
+        },
+        {
+          "q": "A synonym of \"angry\" is…",
+          "options": [
+            "calm",
+            "furious",
+            "glad",
+            "cheerful"
+          ],
+          "answer": 1,
+          "hint": "Similar.",
+          "explain": "Furious."
+        },
+        {
+          "q": "An antonym of \"accept\" is…",
+          "options": [
+            "receive",
+            "reject",
+            "take",
+            "agree"
+          ],
+          "answer": 1,
+          "hint": "Opposite.",
+          "explain": "Reject."
+        },
+        {
+          "q": "A synonym of \"wealthy\" is…",
+          "options": [
+            "rich",
+            "poor",
+            "needy",
+            "broke"
+          ],
+          "answer": 0,
+          "hint": "Similar.",
+          "explain": "Rich."
+        },
+        {
+          "q": "An antonym of \"noisy\" is…",
+          "options": [
+            "loud",
+            "rowdy",
+            "busy",
+            "quiet"
+          ],
+          "answer": 3,
+          "hint": "Opposite.",
+          "explain": "Quiet."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A synonym of \"difficult\" is…",
+          "options": [
+            "easy",
+            "simple",
+            "hard",
+            "light"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Hard means difficult."
+        },
+        {
+          "q": "An antonym of \"maximum\" is…",
+          "options": [
+            "minimum",
+            "most",
+            "highest",
+            "top"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Minimum is the opposite."
+        },
+        {
+          "q": "A synonym of \"purchase\" is…",
+          "options": [
+            "sell",
+            "lose",
+            "buy",
+            "borrow"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "To purchase is to buy."
+        },
+        {
+          "q": "An antonym of \"friend\" is…",
+          "options": [
+            "enemy",
+            "ally",
+            "mate",
+            "partner"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Enemy is the opposite."
+        },
+        {
+          "q": "A synonym of \"begin\" is…",
+          "options": [
+            "end",
+            "finish",
+            "stop",
+            "start"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Begin means start."
+        },
+        {
+          "q": "An antonym of \"polite\" is…",
+          "options": [
+            "rude",
+            "kind",
+            "gentle",
+            "courteous"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Rude is the opposite."
+        },
+        {
+          "q": "A synonym of \"tiny\" is…",
+          "options": [
+            "huge",
+            "wide",
+            "tall",
+            "minute"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Minute (my-NEWT) means tiny."
+        },
+        {
+          "q": "An antonym of \"ascend\" is…",
+          "options": [
+            "climb",
+            "descend",
+            "rise",
+            "mount"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Descend means go down."
         }
       ]
     },
@@ -1203,6 +3600,224 @@
           "answer": 1,
           "hint": "Hidden good.",
           "explain": "Good from bad."
+        },
+        {
+          "q": "\"Hit the books\" means…",
+          "options": [
+            "beat books",
+            "study hard",
+            "throw books",
+            "sell books"
+          ],
+          "answer": 1,
+          "hint": "Idiom.",
+          "explain": "Study."
+        },
+        {
+          "q": "\"Under the weather\" means…",
+          "options": [
+            "outdoors",
+            "wet",
+            "unwell",
+            "cold"
+          ],
+          "answer": 2,
+          "hint": "Idiom.",
+          "explain": "Sick."
+        },
+        {
+          "q": "\"Spill the beans\" means…",
+          "options": [
+            "reveal a secret",
+            "cook food",
+            "drop food",
+            "clean up"
+          ],
+          "answer": 0,
+          "hint": "Idiom.",
+          "explain": "Tell secret."
+        },
+        {
+          "q": "\"Cost an arm and a leg\" means…",
+          "options": [
+            "painful",
+            "cheap",
+            "dangerous",
+            "very expensive"
+          ],
+          "answer": 3,
+          "hint": "Idiom.",
+          "explain": "Expensive."
+        },
+        {
+          "q": "\"Once in a blue moon\" means…",
+          "options": [
+            "every night",
+            "often",
+            "never",
+            "very rarely"
+          ],
+          "answer": 3,
+          "hint": "Idiom.",
+          "explain": "Rarely."
+        },
+        {
+          "q": "\"Burn the midnight oil\" means…",
+          "options": [
+            "waste fuel",
+            "cook at night",
+            "work late into the night",
+            "start a fire"
+          ],
+          "answer": 2,
+          "hint": "Idiom.",
+          "explain": "Work late."
+        },
+        {
+          "q": "\"Keep an eye on\" means…",
+          "options": [
+            "close one eye",
+            "watch carefully",
+            "stare rudely",
+            "ignore"
+          ],
+          "answer": 1,
+          "hint": "Idiom.",
+          "explain": "Watch."
+        },
+        {
+          "q": "\"Cold feet\" means…",
+          "options": [
+            "nervousness before an event",
+            "frozen toes",
+            "illness",
+            "walking barefoot"
+          ],
+          "answer": 0,
+          "hint": "Idiom.",
+          "explain": "Nervousness."
+        },
+        {
+          "q": "\"Pull someone’s leg\" means…",
+          "options": [
+            "injure them",
+            "help them walk",
+            "trip them",
+            "tease or joke with them"
+          ],
+          "answer": 3,
+          "hint": "Idiom.",
+          "explain": "Tease."
+        },
+        {
+          "q": "\"Hold your horses\" means…",
+          "options": [
+            "ride fast",
+            "feed horses",
+            "wait, be patient",
+            "hurry"
+          ],
+          "answer": 2,
+          "hint": "Idiom.",
+          "explain": "Wait."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "\"Raining cats and dogs\" means…",
+          "options": [
+            "raining heavily",
+            "animals falling",
+            "light drizzle",
+            "a dry day"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It describes heavy rain."
+        },
+        {
+          "q": "\"Hit the nail on the head\" means…",
+          "options": [
+            "say exactly the right thing",
+            "hurt your hand",
+            "build a house",
+            "make a mistake"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Exactly right."
+        },
+        {
+          "q": "\"Feel blue\" means…",
+          "options": [
+            "feel cold",
+            "feel happy",
+            "turn blue",
+            "feel sad"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Blue means sad."
+        },
+        {
+          "q": "\"Turn over a new leaf\" means…",
+          "options": [
+            "plant a tree",
+            "change your behaviour for the better",
+            "read a book",
+            "clean a garden"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "It means start afresh."
+        },
+        {
+          "q": "\"On cloud nine\" means…",
+          "options": [
+            "very tired",
+            "flying",
+            "extremely happy",
+            "confused"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Cloud nine is joy."
+        },
+        {
+          "q": "\"Beat around the bush\" means…",
+          "options": [
+            "clear a farm",
+            "avoid the main point",
+            "win a race",
+            "hunt animals"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "It means not being direct."
+        },
+        {
+          "q": "\"Bite off more than you can chew\" means…",
+          "options": [
+            "eat quickly",
+            "take on too much",
+            "be greedy for food",
+            "lose teeth"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Taking on too much."
+        },
+        {
+          "q": "\"See eye to eye\" means…",
+          "options": [
+            "stare",
+            "fight",
+            "agree",
+            "wear glasses"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It means to agree."
         }
       ]
     },
@@ -1301,6 +3916,224 @@
           "answer": 1,
           "hint": "Gentle.",
           "explain": "Euphemism."
+        },
+        {
+          "q": "\"He is as strong as an ox\" is a…",
+          "options": [
+            "metaphor",
+            "hyperbole",
+            "personification",
+            "simile"
+          ],
+          "answer": 3,
+          "hint": "Like/as.",
+          "explain": "Simile."
+        },
+        {
+          "q": "\"The classroom was a zoo\" is a…",
+          "options": [
+            "simile",
+            "onomatopoeia",
+            "metaphor",
+            "alliteration"
+          ],
+          "answer": 2,
+          "hint": "Is.",
+          "explain": "Metaphor."
+        },
+        {
+          "q": "\"Peter Piper picked a peck\" is…",
+          "options": [
+            "simile",
+            "irony",
+            "alliteration",
+            "euphemism"
+          ],
+          "answer": 2,
+          "hint": "Repeated sounds.",
+          "explain": "Alliteration."
+        },
+        {
+          "q": "\"The sun smiled down on us\" is…",
+          "options": [
+            "personification",
+            "simile",
+            "hyperbole",
+            "alliteration"
+          ],
+          "answer": 0,
+          "hint": "Human action.",
+          "explain": "Personification."
+        },
+        {
+          "q": "\"I’ve told you a million times!\" is…",
+          "options": [
+            "hyperbole",
+            "simile",
+            "metaphor",
+            "euphemism"
+          ],
+          "answer": 0,
+          "hint": "Exaggeration.",
+          "explain": "Hyperbole."
+        },
+        {
+          "q": "\"Bang!\" and \"sizzle\" are…",
+          "options": [
+            "alliteration",
+            "onomatopoeia",
+            "irony",
+            "metaphor"
+          ],
+          "answer": 1,
+          "hint": "Sound words.",
+          "explain": "Onomatopoeia."
+        },
+        {
+          "q": "Saying \"a fireman’s house burnt down\" is an example of…",
+          "options": [
+            "irony",
+            "simile",
+            "hyperbole",
+            "alliteration"
+          ],
+          "answer": 0,
+          "hint": "Unexpected.",
+          "explain": "Irony."
+        },
+        {
+          "q": "\"Bitter-sweet\" is an…",
+          "options": [
+            "simile",
+            "hyperbole",
+            "alliteration",
+            "oxymoron"
+          ],
+          "answer": 3,
+          "hint": "Contradiction.",
+          "explain": "Oxymoron."
+        },
+        {
+          "q": "\"Senior citizen\" for \"old person\" is a…",
+          "options": [
+            "euphemism",
+            "hyperbole",
+            "simile",
+            "metaphor"
+          ],
+          "answer": 0,
+          "hint": "Polite.",
+          "explain": "Euphemism."
+        },
+        {
+          "q": "\"Her eyes were stars\" is a…",
+          "options": [
+            "simile",
+            "personification",
+            "alliteration",
+            "metaphor"
+          ],
+          "answer": 3,
+          "hint": "Direct comparison.",
+          "explain": "Metaphor."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "\"She swims like a fish\" is a…",
+          "options": [
+            "metaphor",
+            "hyperbole",
+            "simile",
+            "irony"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It uses \"like\"."
+        },
+        {
+          "q": "\"The stars winked at us\" is…",
+          "options": [
+            "simile",
+            "alliteration",
+            "hyperbole",
+            "personification"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Stars do a human action."
+        },
+        {
+          "q": "\"Silly Sally sang songs\" shows…",
+          "options": [
+            "onomatopoeia",
+            "simile",
+            "alliteration",
+            "irony"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Repeated s sounds."
+        },
+        {
+          "q": "\"My bag weighs a ton\" is…",
+          "options": [
+            "simile",
+            "metaphor",
+            "hyperbole",
+            "euphemism"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It is exaggeration."
+        },
+        {
+          "q": "\"The clock went tick-tock\" uses…",
+          "options": [
+            "metaphor",
+            "onomatopoeia",
+            "irony",
+            "euphemism"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Tick-tock imitates sound."
+        },
+        {
+          "q": "\"Deafening silence\" is an…",
+          "options": [
+            "simile",
+            "alliteration",
+            "metaphor",
+            "oxymoron"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It joins opposites."
+        },
+        {
+          "q": "\"He is a lion in battle\" is a…",
+          "options": [
+            "metaphor",
+            "simile",
+            "personification",
+            "onomatopoeia"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It says he is a lion."
+        },
+        {
+          "q": "Calling a failing student \"a late bloomer\" is a…",
+          "options": [
+            "hyperbole",
+            "alliteration",
+            "euphemism",
+            "onomatopoeia"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It softens the truth."
         }
       ]
     },
@@ -1399,6 +4232,224 @@
           "answer": 0,
           "hint": "Unknown.",
           "explain": "Unknown."
+        },
+        {
+          "q": "Passive of \"Ada cooked the rice\":",
+          "options": [
+            "The rice was cooked by Ada.",
+            "Ada was cooked by the rice.",
+            "The rice cooked Ada.",
+            "Ada is cooking the rice."
+          ],
+          "answer": 0,
+          "hint": "Object first.",
+          "explain": "Rice was cooked."
+        },
+        {
+          "q": "\"The window was broken\" is in the…",
+          "options": [
+            "passive voice",
+            "active voice",
+            "future tense only",
+            "question form"
+          ],
+          "answer": 0,
+          "hint": "Be + participle.",
+          "explain": "Passive."
+        },
+        {
+          "q": "In an active sentence the subject…",
+          "options": [
+            "does the action",
+            "receives the action",
+            "is missing",
+            "is the object"
+          ],
+          "answer": 0,
+          "hint": "Doer.",
+          "explain": "Does it."
+        },
+        {
+          "q": "Passive of \"They sell bread here\":",
+          "options": [
+            "Bread sells them here.",
+            "They are sold bread.",
+            "Bread is sold here.",
+            "Here sells bread."
+          ],
+          "answer": 2,
+          "hint": "Present passive.",
+          "explain": "Is sold."
+        },
+        {
+          "q": "Active of \"The song was sung by the choir\":",
+          "options": [
+            "The song sang the choir.",
+            "The choir was sung.",
+            "The choir sang the song.",
+            "The song is singing."
+          ],
+          "answer": 2,
+          "hint": "Doer first.",
+          "explain": "Choir sang."
+        },
+        {
+          "q": "Passive of \"The teacher will mark the scripts\":",
+          "options": [
+            "The scripts will be marked by the teacher.",
+            "The teacher will be marked.",
+            "The scripts marked the teacher.",
+            "The scripts are marking."
+          ],
+          "answer": 0,
+          "hint": "Future passive.",
+          "explain": "Will be marked."
+        },
+        {
+          "q": "\"The thief was caught\" does not say…",
+          "options": [
+            "what happened",
+            "who was caught",
+            "the tense",
+            "who caught the thief"
+          ],
+          "answer": 3,
+          "hint": "Doer hidden.",
+          "explain": "The doer."
+        },
+        {
+          "q": "Which sentence is active?",
+          "options": [
+            "The fence was painted.",
+            "The fence has been painted.",
+            "Musa painted the fence.",
+            "The fence is being painted."
+          ],
+          "answer": 2,
+          "hint": "Doer first.",
+          "explain": "Musa painted."
+        },
+        {
+          "q": "The past participle of \"steal\" is…",
+          "options": [
+            "stole",
+            "stealed",
+            "stolen",
+            "stealing"
+          ],
+          "answer": 2,
+          "hint": "Participle.",
+          "explain": "Stolen."
+        },
+        {
+          "q": "Passive of \"Someone has opened the gate\":",
+          "options": [
+            "The gate opened someone.",
+            "Someone was opened.",
+            "The gate is opening.",
+            "The gate has been opened."
+          ],
+          "answer": 3,
+          "hint": "Perfect passive.",
+          "explain": "Has been opened."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Passive of \"Chika wrote a poem\":",
+          "options": [
+            "Chika was written by a poem.",
+            "A poem wrote Chika.",
+            "Chika is writing a poem.",
+            "A poem was written by Chika."
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Object becomes subject."
+        },
+        {
+          "q": "Which sentence is in the passive voice?",
+          "options": [
+            "Enyimba won the match.",
+            "The match was won by Enyimba.",
+            "Enyimba is winning.",
+            "Enyimba will win."
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Was won is passive."
+        },
+        {
+          "q": "Active of \"The cake was eaten by the children\":",
+          "options": [
+            "The cake ate the children.",
+            "The children were eaten.",
+            "The cake is eating.",
+            "The children ate the cake."
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The doer comes first."
+        },
+        {
+          "q": "Passive of \"People speak Hausa in Kano\":",
+          "options": [
+            "Kano speaks Hausa people.",
+            "People are spoken in Kano.",
+            "Hausa speaks Kano.",
+            "Hausa is spoken in Kano."
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Present passive."
+        },
+        {
+          "q": "Passive of \"The cook is preparing lunch\":",
+          "options": [
+            "Lunch is being prepared by the cook.",
+            "The cook is being prepared.",
+            "Lunch prepared the cook.",
+            "Lunch was prepare."
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Continuous passive."
+        },
+        {
+          "q": "In \"The letter was posted by Uche\", who did the action?",
+          "options": [
+            "the letter",
+            "nobody",
+            "Uche",
+            "the post office"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Uche is the doer."
+        },
+        {
+          "q": "The past participle of \"give\" is…",
+          "options": [
+            "gave",
+            "gived",
+            "given",
+            "giving"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Give – gave – given."
+        },
+        {
+          "q": "Passive of \"They will build a bridge\":",
+          "options": [
+            "A bridge will build them.",
+            "They will be built.",
+            "A bridge is building.",
+            "A bridge will be built."
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Future passive."
         }
       ]
     },
@@ -1497,6 +4548,224 @@
           "answer": 2,
           "hint": "Place shift.",
           "explain": "there."
+        },
+        {
+          "q": "\"I am tired,\" she said → She said that she ___ tired.",
+          "options": [
+            "is",
+            "am",
+            "was",
+            "will be"
+          ],
+          "answer": 2,
+          "hint": "Backshift.",
+          "explain": "Was."
+        },
+        {
+          "q": "\"We play football,\" they said → They said that they ___ football.",
+          "options": [
+            "play",
+            "playing",
+            "will play",
+            "played"
+          ],
+          "answer": 3,
+          "hint": "Backshift.",
+          "explain": "Played."
+        },
+        {
+          "q": "\"Yesterday\" in reported speech often becomes…",
+          "options": [
+            "tomorrow",
+            "today",
+            "the day before",
+            "next day"
+          ],
+          "answer": 2,
+          "hint": "Time words.",
+          "explain": "The day before."
+        },
+        {
+          "q": "\"Now\" in reported speech becomes…",
+          "options": [
+            "soon",
+            "here",
+            "then",
+            "today"
+          ],
+          "answer": 2,
+          "hint": "Time words.",
+          "explain": "Then."
+        },
+        {
+          "q": "\"Sit down,\" the teacher said → The teacher told us ___ sit down.",
+          "options": [
+            "that",
+            "if",
+            "for",
+            "to"
+          ],
+          "answer": 3,
+          "hint": "Commands.",
+          "explain": "To."
+        },
+        {
+          "q": "\"Where do you live?\" she asked → She asked where I ___.",
+          "options": [
+            "lived",
+            "live",
+            "do live",
+            "living"
+          ],
+          "answer": 0,
+          "hint": "Question.",
+          "explain": "Lived."
+        },
+        {
+          "q": "\"This\" in reported speech becomes…",
+          "options": [
+            "these",
+            "that",
+            "here",
+            "now"
+          ],
+          "answer": 1,
+          "hint": "Words.",
+          "explain": "That."
+        },
+        {
+          "q": "\"I have finished,\" he said → He said that he ___ finished.",
+          "options": [
+            "has",
+            "had",
+            "have",
+            "was"
+          ],
+          "answer": 1,
+          "hint": "Backshift.",
+          "explain": "Had."
+        },
+        {
+          "q": "\"Don’t shout,\" Mum said → Mum told me ___ shout.",
+          "options": [
+            "not to",
+            "to not",
+            "don’t",
+            "that not"
+          ],
+          "answer": 0,
+          "hint": "Negative command.",
+          "explain": "Not to."
+        },
+        {
+          "q": "\"Are you ready?\" he asked → He asked ___ I was ready.",
+          "options": [
+            "if",
+            "that",
+            "what",
+            "to"
+          ],
+          "answer": 0,
+          "hint": "Yes/no.",
+          "explain": "If/whether."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "\"I can swim,\" Ada said → Ada said that she ___ swim.",
+          "options": [
+            "can",
+            "will",
+            "could",
+            "cans"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Can becomes could."
+        },
+        {
+          "q": "\"I am reading,\" he said → He said that he ___ reading.",
+          "options": [
+            "was",
+            "is",
+            "am",
+            "were being"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Present continuous backshifts."
+        },
+        {
+          "q": "\"Today\" in reported speech often becomes…",
+          "options": [
+            "yesterday",
+            "tomorrow",
+            "that day",
+            "next week"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Today → that day."
+        },
+        {
+          "q": "\"Wash your hands,\" the nurse said → The nurse told us ___ our hands.",
+          "options": [
+            "washing",
+            "wash",
+            "that wash",
+            "to wash"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Commands use to + verb."
+        },
+        {
+          "q": "\"What is your name?\" he asked → He asked me what my name ___.",
+          "options": [
+            "was",
+            "is",
+            "be",
+            "were being"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Question word order and backshift."
+        },
+        {
+          "q": "\"These\" in reported speech becomes…",
+          "options": [
+            "them",
+            "this",
+            "those",
+            "there"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "These → those."
+        },
+        {
+          "q": "\"I saw the film,\" she said → She said that she ___ the film.",
+          "options": [
+            "saw",
+            "had seen",
+            "sees",
+            "has seen"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Past simple → past perfect."
+        },
+        {
+          "q": "\"Is it raining?\" she asked → She asked ___ it was raining.",
+          "options": [
+            "that",
+            "what",
+            "whether",
+            "how"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Yes/no questions use whether/if."
         }
       ]
     },
@@ -1595,6 +4864,224 @@
           "answer": 2,
           "hint": "One.",
           "explain": "Simple."
+        },
+        {
+          "q": "A clause must contain a subject and a…",
+          "options": [
+            "verb",
+            "adjective",
+            "preposition",
+            "full stop only"
+          ],
+          "answer": 0,
+          "hint": "Clause.",
+          "explain": "Verb."
+        },
+        {
+          "q": "\"I was tired, so I slept\" is…",
+          "options": [
+            "compound",
+            "simple",
+            "complex",
+            "incomplete"
+          ],
+          "answer": 0,
+          "hint": "Joined by so.",
+          "explain": "Compound."
+        },
+        {
+          "q": "\"When the bell rang, we left\" is…",
+          "options": [
+            "simple",
+            "compound",
+            "a phrase",
+            "complex"
+          ],
+          "answer": 3,
+          "hint": "Subordinate.",
+          "explain": "Complex."
+        },
+        {
+          "q": "\"What a lovely dress!\" is…",
+          "options": [
+            "interrogative",
+            "imperative",
+            "declarative",
+            "exclamatory"
+          ],
+          "answer": 3,
+          "hint": "Exclamation.",
+          "explain": "Exclamatory."
+        },
+        {
+          "q": "\"Where is my pen?\" is…",
+          "options": [
+            "declarative",
+            "interrogative",
+            "imperative",
+            "exclamatory"
+          ],
+          "answer": 1,
+          "hint": "Question.",
+          "explain": "Interrogative."
+        },
+        {
+          "q": "\"The sun rises in the east\" is…",
+          "options": [
+            "interrogative",
+            "imperative",
+            "declarative",
+            "exclamatory"
+          ],
+          "answer": 2,
+          "hint": "Statement.",
+          "explain": "Declarative."
+        },
+        {
+          "q": "\"Because it rained\" is a…",
+          "options": [
+            "subordinate clause",
+            "main clause",
+            "complete sentence",
+            "phrase"
+          ],
+          "answer": 0,
+          "hint": "Dependent.",
+          "explain": "Subordinate."
+        },
+        {
+          "q": "\"In the morning\" is a…",
+          "options": [
+            "clause",
+            "phrase",
+            "sentence",
+            "verb"
+          ],
+          "answer": 1,
+          "hint": "No verb.",
+          "explain": "Phrase."
+        },
+        {
+          "q": "Words like \"and\", \"but\", \"or\" join…",
+          "options": [
+            "only nouns",
+            "subordinate clauses only",
+            "letters",
+            "main clauses"
+          ],
+          "answer": 3,
+          "hint": "Coordination.",
+          "explain": "Main clauses."
+        },
+        {
+          "q": "\"If you study, you will pass\" has…",
+          "options": [
+            "two main clauses",
+            "no clause",
+            "a subordinate and a main clause",
+            "only a phrase"
+          ],
+          "answer": 2,
+          "hint": "Complex.",
+          "explain": "Both."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "\"Close the window\" is…",
+          "options": [
+            "interrogative",
+            "declarative",
+            "exclamatory",
+            "imperative"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It is a command."
+        },
+        {
+          "q": "\"She sings and he dances\" is…",
+          "options": [
+            "simple",
+            "complex",
+            "a phrase",
+            "compound"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Two main clauses joined by and."
+        },
+        {
+          "q": "\"The man who lives next door is a doctor\" contains a…",
+          "options": [
+            "relative clause",
+            "phrase only",
+            "question",
+            "command"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "\"Who lives next door\" is relative."
+        },
+        {
+          "q": "\"Under the old bridge\" is a…",
+          "options": [
+            "phrase",
+            "clause",
+            "sentence",
+            "verb"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It has no verb."
+        },
+        {
+          "q": "\"Are you coming?\" is…",
+          "options": [
+            "declarative",
+            "imperative",
+            "interrogative",
+            "exclamatory"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It asks a question."
+        },
+        {
+          "q": "\"Since he was late, he missed the bus\" is…",
+          "options": [
+            "simple",
+            "compound",
+            "complex",
+            "a phrase"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It has a subordinate clause."
+        },
+        {
+          "q": "\"The children played football\" is…",
+          "options": [
+            "compound",
+            "complex",
+            "imperative",
+            "simple"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "One main clause."
+        },
+        {
+          "q": "\"Unless you hurry\" is a…",
+          "options": [
+            "main clause",
+            "subordinate clause",
+            "phrase",
+            "sentence"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "It cannot stand alone."
         }
       ]
     },
@@ -1693,6 +5180,224 @@
           "answer": 1,
           "hint": "So.",
           "explain": "Result."
+        },
+        {
+          "q": "Supporting sentences in a paragraph…",
+          "options": [
+            "change the topic",
+            "repeat the title",
+            "are not needed",
+            "explain or prove the topic sentence"
+          ],
+          "answer": 3,
+          "hint": "Support.",
+          "explain": "Explain."
+        },
+        {
+          "q": "\"Firstly\" and \"secondly\" show…",
+          "options": [
+            "contrast",
+            "order",
+            "cause",
+            "example"
+          ],
+          "answer": 1,
+          "hint": "Sequence.",
+          "explain": "Order."
+        },
+        {
+          "q": "\"Because\" shows…",
+          "options": [
+            "reason",
+            "contrast",
+            "example",
+            "time"
+          ],
+          "answer": 0,
+          "hint": "Linking.",
+          "explain": "Reason."
+        },
+        {
+          "q": "A concluding sentence…",
+          "options": [
+            "starts a new topic",
+            "lists examples",
+            "closes the paragraph",
+            "asks a question always"
+          ],
+          "answer": 2,
+          "hint": "End.",
+          "explain": "Closes."
+        },
+        {
+          "q": "A new paragraph usually starts when…",
+          "options": [
+            "every sentence",
+            "the page ends",
+            "you are bored",
+            "the idea changes"
+          ],
+          "answer": 3,
+          "hint": "Structure.",
+          "explain": "New idea."
+        },
+        {
+          "q": "\"In addition\" shows…",
+          "options": [
+            "contrast",
+            "result",
+            "adding information",
+            "time"
+          ],
+          "answer": 2,
+          "hint": "Linking.",
+          "explain": "Addition."
+        },
+        {
+          "q": "\"Similarly\" shows…",
+          "options": [
+            "contrast",
+            "result",
+            "comparison",
+            "reason"
+          ],
+          "answer": 2,
+          "hint": "Linking.",
+          "explain": "Similarity."
+        },
+        {
+          "q": "Indenting the first line shows…",
+          "options": [
+            "the end of an essay",
+            "a quotation",
+            "the start of a paragraph",
+            "a title"
+          ],
+          "answer": 2,
+          "hint": "Layout.",
+          "explain": "New paragraph."
+        },
+        {
+          "q": "A good paragraph is…",
+          "options": [
+            "random",
+            "one word",
+            "focused and well organised",
+            "full of unrelated ideas"
+          ],
+          "answer": 2,
+          "hint": "Quality.",
+          "explain": "Focused."
+        },
+        {
+          "q": "\"Finally\" shows…",
+          "options": [
+            "the first point",
+            "contrast",
+            "example",
+            "the last point"
+          ],
+          "answer": 3,
+          "hint": "Sequence.",
+          "explain": "Last."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which word shows contrast?",
+          "options": [
+            "and",
+            "but",
+            "also",
+            "firstly"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "\"But\" contrasts."
+        },
+        {
+          "q": "Which word introduces a result?",
+          "options": [
+            "similarly",
+            "consequently",
+            "firstly",
+            "for instance"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Consequently shows result."
+        },
+        {
+          "q": "Which sentence would end a paragraph on saving water well?",
+          "options": [
+            "Water is wet.",
+            "So, every drop we save helps our community.",
+            "I have a bucket.",
+            "Rain falls."
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "It concludes the point."
+        },
+        {
+          "q": "Which linker adds information?",
+          "options": [
+            "however",
+            "furthermore",
+            "although",
+            "instead"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Furthermore adds."
+        },
+        {
+          "q": "Which word shows time order?",
+          "options": [
+            "because",
+            "then",
+            "although",
+            "unless"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "\"Then\" shows sequence."
+        },
+        {
+          "q": "Which sentence would best support the topic “Exercise keeps us healthy”?",
+          "options": [
+            "I like jollof rice.",
+            "Running strengthens the heart and lungs.",
+            "Lagos is a big city.",
+            "My bag is red."
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "It supports the topic."
+        },
+        {
+          "q": "\"For instance\" introduces…",
+          "options": [
+            "an example",
+            "a contrast",
+            "a conclusion",
+            "a reason"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It gives examples."
+        },
+        {
+          "q": "When should you start a new paragraph?",
+          "options": [
+            "after every sentence",
+            "never",
+            "when you move to a new idea",
+            "in the middle of an idea"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "One idea per paragraph."
         }
       ]
     },
@@ -1791,6 +5496,224 @@
           "answer": 0,
           "hint": "Ending.",
           "explain": "Resolution."
+        },
+        {
+          "q": "The order of events in a narrative is the…",
+          "options": [
+            "setting",
+            "plot",
+            "theme",
+            "tone"
+          ],
+          "answer": 1,
+          "hint": "Events.",
+          "explain": "Plot."
+        },
+        {
+          "q": "The problem a character faces is the…",
+          "options": [
+            "setting",
+            "conflict",
+            "resolution",
+            "title"
+          ],
+          "answer": 1,
+          "hint": "Problem.",
+          "explain": "Conflict."
+        },
+        {
+          "q": "\"The bread smelt warm and sweet\" appeals to…",
+          "options": [
+            "sight",
+            "hearing",
+            "smell",
+            "touch"
+          ],
+          "answer": 2,
+          "hint": "Senses.",
+          "explain": "Smell."
+        },
+        {
+          "q": "Dialogue in a narrative is…",
+          "options": [
+            "the setting",
+            "the characters’ spoken words",
+            "the title",
+            "the plot summary"
+          ],
+          "answer": 1,
+          "hint": "Speech.",
+          "explain": "Spoken words."
+        },
+        {
+          "q": "A narrative is mainly written to…",
+          "options": [
+            "tell a story",
+            "argue a point",
+            "give instructions",
+            "advertise"
+          ],
+          "answer": 0,
+          "hint": "Purpose.",
+          "explain": "Story."
+        },
+        {
+          "q": "Vivid adjectives make descriptions…",
+          "options": [
+            "clearer and livelier",
+            "duller",
+            "shorter only",
+            "confusing"
+          ],
+          "answer": 0,
+          "hint": "Style.",
+          "explain": "Vivid."
+        },
+        {
+          "q": "The beginning of a story introduces the…",
+          "options": [
+            "ending",
+            "resolution",
+            "moral only",
+            "characters and setting"
+          ],
+          "answer": 3,
+          "hint": "Opening.",
+          "explain": "Characters and setting."
+        },
+        {
+          "q": "A good narrative title should be…",
+          "options": [
+            "very long",
+            "unrelated",
+            "interesting and relevant",
+            "a full paragraph"
+          ],
+          "answer": 2,
+          "hint": "Title.",
+          "explain": "Catchy."
+        },
+        {
+          "q": "\"The drums thundered\" appeals to…",
+          "options": [
+            "taste",
+            "smell",
+            "hearing",
+            "touch"
+          ],
+          "answer": 2,
+          "hint": "Senses.",
+          "explain": "Hearing."
+        },
+        {
+          "q": "Flashback in a story…",
+          "options": [
+            "jumps to the future",
+            "ends the story",
+            "shows events from the past",
+            "describes the setting only"
+          ],
+          "answer": 2,
+          "hint": "Technique.",
+          "explain": "Past events."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "\"The rough bark scratched my hands\" appeals to the sense of…",
+          "options": [
+            "sight",
+            "taste",
+            "hearing",
+            "touch"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Rough and scratched are touch."
+        },
+        {
+          "q": "A short story is usually…",
+          "options": [
+            "longer than a novel",
+            "always a poem",
+            "shorter than a novel with few characters",
+            "a play"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Short stories are brief prose."
+        },
+        {
+          "q": "Which sentence is most descriptive?",
+          "options": [
+            "The golden sun sank slowly behind the green hills.",
+            "The sun set.",
+            "It was evening.",
+            "Night came."
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It uses vivid detail."
+        },
+        {
+          "q": "Hints about what will happen later in a story are…",
+          "options": [
+            "flashback",
+            "foreshadowing",
+            "resolution",
+            "dialogue"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Foreshadowing hints at the future."
+        },
+        {
+          "q": "A story told from memory about your first day at school is a…",
+          "options": [
+            "argumentative essay",
+            "expository essay",
+            "formal letter",
+            "narrative essay"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It tells a story."
+        },
+        {
+          "q": "A story’s turning point of highest tension is the…",
+          "options": [
+            "introduction",
+            "climax",
+            "setting",
+            "title"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The climax is the peak."
+        },
+        {
+          "q": "\"The pepper soup burned my tongue\" appeals to…",
+          "options": [
+            "hearing",
+            "sight",
+            "taste",
+            "smell only"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Tongue and pepper suggest taste."
+        },
+        {
+          "q": "The events leading up to the climax are the…",
+          "options": [
+            "rising action",
+            "resolution",
+            "setting",
+            "title"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Rising action builds tension."
         }
       ]
     },
@@ -1889,6 +5812,224 @@
           "answer": 3,
           "hint": "Facts.",
           "explain": "Evidence."
+        },
+        {
+          "q": "The writer’s main claim in an argument is the…",
+          "options": [
+            "anecdote",
+            "thesis",
+            "setting",
+            "plot"
+          ],
+          "answer": 1,
+          "hint": "Claim.",
+          "explain": "Thesis."
+        },
+        {
+          "q": "Facts and statistics in an argument are…",
+          "options": [
+            "evidence",
+            "opinions only",
+            "jokes",
+            "titles"
+          ],
+          "answer": 0,
+          "hint": "Support.",
+          "explain": "Evidence."
+        },
+        {
+          "q": "An expository essay mainly…",
+          "options": [
+            "tells a story",
+            "explains or informs",
+            "describes feelings only",
+            "entertains"
+          ],
+          "answer": 1,
+          "hint": "Purpose.",
+          "explain": "Explains."
+        },
+        {
+          "q": "\"Some people believe… however…\" is used to…",
+          "options": [
+            "tell a story",
+            "describe a place",
+            "answer the opposing view",
+            "give a recipe"
+          ],
+          "answer": 2,
+          "hint": "Counter-argument.",
+          "explain": "Rebut."
+        },
+        {
+          "q": "A debate is a…",
+          "options": [
+            "story",
+            "poem",
+            "formal argument between two sides",
+            "recipe"
+          ],
+          "answer": 2,
+          "hint": "Type.",
+          "explain": "Formal argument."
+        },
+        {
+          "q": "\"Should school uniforms be banned?\" is a topic for an…",
+          "options": [
+            "argumentative essay",
+            "narrative essay",
+            "descriptive essay",
+            "informal letter"
+          ],
+          "answer": 0,
+          "hint": "Type.",
+          "explain": "Argumentative."
+        },
+        {
+          "q": "\"The causes of flooding in Lagos\" is a topic for an…",
+          "options": [
+            "expository essay",
+            "narrative essay",
+            "descriptive essay",
+            "poem"
+          ],
+          "answer": 0,
+          "hint": "Type.",
+          "explain": "Expository."
+        },
+        {
+          "q": "A strong conclusion in an argument…",
+          "options": [
+            "restates the position",
+            "introduces a new topic",
+            "has no point",
+            "asks the reader to stop reading"
+          ],
+          "answer": 0,
+          "hint": "End.",
+          "explain": "Restate."
+        },
+        {
+          "q": "Emotional appeals try to…",
+          "options": [
+            "count facts",
+            "define words",
+            "list dates",
+            "move the reader’s feelings"
+          ],
+          "answer": 3,
+          "hint": "Persuasion.",
+          "explain": "Feelings."
+        },
+        {
+          "q": "\"Firstly\", \"secondly\", \"lastly\" help to…",
+          "options": [
+            "confuse readers",
+            "end the essay",
+            "order arguments",
+            "add jokes"
+          ],
+          "answer": 2,
+          "hint": "Structure.",
+          "explain": "Sequence."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "\"Why we should plant more trees\" is best written as an…",
+          "options": [
+            "argumentative essay",
+            "narrative essay",
+            "descriptive essay",
+            "informal letter"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It argues for a position."
+        },
+        {
+          "q": "\"How a bill becomes law\" is best written as an…",
+          "options": [
+            "narrative essay",
+            "expository essay",
+            "argumentative essay",
+            "poem"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "It explains a process."
+        },
+        {
+          "q": "Which is an opinion, not a fact?",
+          "options": [
+            "Nigeria has 36 states.",
+            "Water boils at 100 °C.",
+            "Football is the best sport.",
+            "Abuja is the capital."
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Opinions cannot be proved."
+        },
+        {
+          "q": "Which phrase best opens an argumentative conclusion?",
+          "options": [
+            "In conclusion, it is clear that…",
+            "Once upon a time…",
+            "Dear Sir…",
+            "Ingredients:"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It restates the position."
+        },
+        {
+          "q": "Which is evidence?",
+          "options": [
+            "I think walking is fun.",
+            "60% of pupils walk to school.",
+            "Walking is the best!",
+            "Everyone agrees with me."
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Statistics are evidence."
+        },
+        {
+          "q": "In a debate, the first speaker usually…",
+          "options": [
+            "greets the audience and states the motion",
+            "gives the final vote",
+            "attacks the judges",
+            "leaves early"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Debates begin formally."
+        },
+        {
+          "q": "An expository essay should be written in a…",
+          "options": [
+            "angry tone",
+            "slang-filled tone",
+            "confusing tone",
+            "clear, neutral tone"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Expository writing is neutral."
+        },
+        {
+          "q": "Which linking phrase introduces a counter-argument?",
+          "options": [
+            "For example",
+            "In addition",
+            "On the other hand",
+            "Firstly"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It introduces the opposite view."
         }
       ]
     },
@@ -1987,6 +6128,224 @@
           "answer": 3,
           "hint": "Formal.",
           "explain": "Formal letter."
+        },
+        {
+          "q": "An informal letter begins with…",
+          "options": [
+            "Dear Ada (a first name)",
+            "Dear Sir",
+            "To whom it may concern",
+            "The Principal"
+          ],
+          "answer": 0,
+          "hint": "Greeting.",
+          "explain": "First name."
+        },
+        {
+          "q": "The writer’s address goes at the…",
+          "options": [
+            "bottom left",
+            "middle",
+            "top right",
+            "last line"
+          ],
+          "answer": 2,
+          "hint": "Layout.",
+          "explain": "Top right."
+        },
+        {
+          "q": "\"Yours faithfully\" is followed by the…",
+          "options": [
+            "date",
+            "address",
+            "writer’s signature and full name",
+            "greeting"
+          ],
+          "answer": 2,
+          "hint": "Close.",
+          "explain": "Signature and name."
+        },
+        {
+          "q": "A complaint letter to a council is…",
+          "options": [
+            "informal",
+            "formal",
+            "a poem",
+            "a narrative"
+          ],
+          "answer": 1,
+          "hint": "Type.",
+          "explain": "Formal."
+        },
+        {
+          "q": "Contractions such as \"can’t\" are best avoided in…",
+          "options": [
+            "informal letters",
+            "text messages",
+            "formal letters",
+            "chats"
+          ],
+          "answer": 2,
+          "hint": "Style.",
+          "explain": "Formal."
+        },
+        {
+          "q": "The date in a letter appears…",
+          "options": [
+            "at the bottom",
+            "in the body only",
+            "under the writer’s address",
+            "nowhere"
+          ],
+          "answer": 2,
+          "hint": "Layout.",
+          "explain": "Under address."
+        },
+        {
+          "q": "An informal letter may ask about…",
+          "options": [
+            "the reader’s bank PIN",
+            "the reader’s family and health",
+            "nothing",
+            "legal matters only"
+          ],
+          "answer": 1,
+          "hint": "Content.",
+          "explain": "Personal news."
+        },
+        {
+          "q": "A formal letter should be…",
+          "options": [
+            "full of slang",
+            "very chatty",
+            "brief and to the point",
+            "rude"
+          ],
+          "answer": 2,
+          "hint": "Style.",
+          "explain": "Concise."
+        },
+        {
+          "q": "A letter of application is…",
+          "options": [
+            "formal",
+            "informal",
+            "a poem",
+            "a diary"
+          ],
+          "answer": 0,
+          "hint": "Type.",
+          "explain": "Formal."
+        },
+        {
+          "q": "\"Dear Mrs Bello\" ends with…",
+          "options": [
+            "Yours faithfully",
+            "Yours sincerely",
+            "Your friend",
+            "Bye"
+          ],
+          "answer": 1,
+          "hint": "Named.",
+          "explain": "Sincerely."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A letter to your pen friend in Ghana is…",
+          "options": [
+            "informal",
+            "formal",
+            "official",
+            "a report"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Friends get informal letters."
+        },
+        {
+          "q": "Which salutation suits a letter to a bank manager you don’t know?",
+          "options": [
+            "Hi friend",
+            "Dear Sir/Madam",
+            "Dear Bisi",
+            "Yo"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Formal and unnamed."
+        },
+        {
+          "q": "Where does the receiver’s address go in a formal letter?",
+          "options": [
+            "at the top right",
+            "at the very end",
+            "nowhere",
+            "on the left, below the writer’s address and date"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Layout of formal letters."
+        },
+        {
+          "q": "Which is suitable in an informal letter?",
+          "options": [
+            "How is your mum doing?",
+            "I write to complain about the service.",
+            "Yours faithfully",
+            "Re: Application"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Friendly tone."
+        },
+        {
+          "q": "Which detail is NOT needed in an informal letter?",
+          "options": [
+            "the receiver’s address",
+            "the writer’s address",
+            "the date",
+            "a greeting"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Informal letters have one address."
+        },
+        {
+          "q": "Which closing suits a letter to your aunt?",
+          "options": [
+            "Yours faithfully",
+            "Your loving nephew",
+            "Sir",
+            "Regards, The Management"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Warm closing."
+        },
+        {
+          "q": "The main content of a letter is the…",
+          "options": [
+            "body",
+            "heading",
+            "salutation",
+            "address"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The body carries the message."
+        },
+        {
+          "q": "In a formal letter, the writer’s full name is written…",
+          "options": [
+            "above the date",
+            "in the heading",
+            "before the salutation",
+            "below the signature"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The name follows the signature."
         }
       ]
     },
@@ -2085,6 +6444,224 @@
           "answer": 3,
           "hint": "Persuade.",
           "explain": "Call to action."
+        },
+        {
+          "q": "A speech to welcome new students should sound…",
+          "options": [
+            "angry",
+            "bored",
+            "rude",
+            "warm and friendly"
+          ],
+          "answer": 3,
+          "hint": "Tone.",
+          "explain": "Warm."
+        },
+        {
+          "q": "Addressing the audience directly uses words like…",
+          "options": [
+            "\"it\" only",
+            "\"they\" only",
+            "no pronouns",
+            "\"you\" and \"we\""
+          ],
+          "answer": 3,
+          "hint": "Style.",
+          "explain": "You/we."
+        },
+        {
+          "q": "An article’s title should be…",
+          "options": [
+            "very long",
+            "catchy and relevant",
+            "unrelated",
+            "hidden"
+          ],
+          "answer": 1,
+          "hint": "Title.",
+          "explain": "Catchy."
+        },
+        {
+          "q": "Rhetorical questions in speeches…",
+          "options": [
+            "need answers aloud",
+            "end the speech",
+            "make the audience think",
+            "are rude"
+          ],
+          "answer": 2,
+          "hint": "Device.",
+          "explain": "Make them think."
+        },
+        {
+          "q": "A speech to the PTA is likely…",
+          "options": [
+            "slang-filled",
+            "formal",
+            "rude",
+            "a text message"
+          ],
+          "answer": 1,
+          "hint": "Audience.",
+          "explain": "Formal."
+        },
+        {
+          "q": "An article for a school magazine usually includes the writer’s…",
+          "options": [
+            "bank details",
+            "password",
+            "name",
+            "home address"
+          ],
+          "answer": 2,
+          "hint": "Byline.",
+          "explain": "Name."
+        },
+        {
+          "q": "Repeating a key phrase in a speech helps…",
+          "options": [
+            "bore them",
+            "the audience remember it",
+            "confuse them",
+            "shorten it"
+          ],
+          "answer": 1,
+          "hint": "Device.",
+          "explain": "Memory."
+        },
+        {
+          "q": "A vote of thanks…",
+          "options": [
+            "opens the meeting",
+            "criticises guests",
+            "starts a debate",
+            "thanks people who contributed"
+          ],
+          "answer": 3,
+          "hint": "Type.",
+          "explain": "Thanks."
+        },
+        {
+          "q": "Paragraphs in an article should…",
+          "options": [
+            "each cover one main point",
+            "have no point",
+            "be one word",
+            "repeat the title"
+          ],
+          "answer": 0,
+          "hint": "Structure.",
+          "explain": "One point each."
+        },
+        {
+          "q": "A speech should end with…",
+          "options": [
+            "an unrelated joke",
+            "a new topic",
+            "silence only",
+            "a strong closing message"
+          ],
+          "answer": 3,
+          "hint": "Ending.",
+          "explain": "Strong close."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which greeting suits a speech at a school prize-giving?",
+          "options": [
+            "Hey guys…",
+            "Yo everybody…",
+            "Dear diary…",
+            "The Principal, staff, parents and fellow students…"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It is formal and polite."
+        },
+        {
+          "q": "\"Is it right that our town has no clean water?\" is a…",
+          "options": [
+            "command",
+            "rhetorical question",
+            "simile",
+            "heading"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "It makes listeners think."
+        },
+        {
+          "q": "The audience of a speech decides its…",
+          "options": [
+            "length only",
+            "tone and language",
+            "font",
+            "paper size"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Know your audience."
+        },
+        {
+          "q": "A welcome address is given…",
+          "options": [
+            "at the end only",
+            "after guests leave",
+            "at the start of an event",
+            "in writing only"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It welcomes guests at the start."
+        },
+        {
+          "q": "Which is the best article title?",
+          "options": [
+            "Article",
+            "My Writing",
+            "Words About Things",
+            "Saving Water at Home: Five Easy Tips"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It is catchy and clear."
+        },
+        {
+          "q": "Which phrase suits the close of a speech?",
+          "options": [
+            "Let me begin.",
+            "Firstly…",
+            "Thank you for listening.",
+            "Good morning everyone."
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It closes politely."
+        },
+        {
+          "q": "Articles for magazines should be written…",
+          "options": [
+            "in clear paragraphs with a title",
+            "as one long sentence",
+            "without a title",
+            "in random order"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Structure helps readers."
+        },
+        {
+          "q": "Using \"we\" in a speech helps to…",
+          "options": [
+            "involve the audience",
+            "confuse listeners",
+            "shorten the speech",
+            "avoid the topic"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Inclusive language engages."
         }
       ]
     },
@@ -2183,6 +6760,224 @@
           "answer": 1,
           "hint": "Velar nasal.",
           "explain": "/ŋ/."
+        },
+        {
+          "q": "Which word has the long /uː/ sound?",
+          "options": [
+            "foot",
+            "but",
+            "food",
+            "cut"
+          ],
+          "answer": 2,
+          "hint": "Long u.",
+          "explain": "Food."
+        },
+        {
+          "q": "Which word has the /æ/ sound?",
+          "options": [
+            "cat",
+            "cut",
+            "cart",
+            "kite"
+          ],
+          "answer": 0,
+          "hint": "Short a.",
+          "explain": "Cat."
+        },
+        {
+          "q": "The \"th\" in \"this\" is…",
+          "options": [
+            "voiceless /θ/",
+            "voiced /ð/",
+            "/t/",
+            "/d/"
+          ],
+          "answer": 1,
+          "hint": "Voicing.",
+          "explain": "Voiced."
+        },
+        {
+          "q": "Which word contains /tʃ/?",
+          "options": [
+            "chair",
+            "ship",
+            "shoe",
+            "sure"
+          ],
+          "answer": 0,
+          "hint": "ch.",
+          "explain": "Chair."
+        },
+        {
+          "q": "Which word has the /ɔɪ/ diphthong?",
+          "options": [
+            "bay",
+            "boy",
+            "buy",
+            "bee"
+          ],
+          "answer": 1,
+          "hint": "Diphthong.",
+          "explain": "Boy."
+        },
+        {
+          "q": "How many vowel sounds does English have?",
+          "options": [
+            "5",
+            "20",
+            "26",
+            "44"
+          ],
+          "answer": 1,
+          "hint": "Sounds.",
+          "explain": "20."
+        },
+        {
+          "q": "Which pair is a minimal pair for /ɪ/ and /iː/?",
+          "options": [
+            "ship / shop",
+            "sheep / sheet",
+            "ship / chip",
+            "ship / sheep"
+          ],
+          "answer": 3,
+          "hint": "Minimal pair.",
+          "explain": "/ɪ/ vs /iː/."
+        },
+        {
+          "q": "The sound at the start of \"yes\" is…",
+          "options": [
+            "/dʒ/",
+            "/ʒ/",
+            "/j/",
+            "/i/"
+          ],
+          "answer": 2,
+          "hint": "Consonant.",
+          "explain": "/j/."
+        },
+        {
+          "q": "Which word has the /ʒ/ sound?",
+          "options": [
+            "measure",
+            "mesh",
+            "match",
+            "mess"
+          ],
+          "answer": 0,
+          "hint": "Sound.",
+          "explain": "Measure."
+        },
+        {
+          "q": "How many consonant sounds does English have?",
+          "options": [
+            "21",
+            "24",
+            "20",
+            "26"
+          ],
+          "answer": 1,
+          "hint": "Sounds.",
+          "explain": "24."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which word has the long /ɑː/ sound?",
+          "options": [
+            "cat",
+            "cut",
+            "cot",
+            "car"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Car has a long a."
+        },
+        {
+          "q": "Which word has the /aʊ/ diphthong?",
+          "options": [
+            "horse",
+            "hose",
+            "his",
+            "house"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "House has /aʊ/."
+        },
+        {
+          "q": "The first sound in \"thank\" is…",
+          "options": [
+            "/ð/",
+            "/θ/",
+            "/t/",
+            "/f/"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Voiceless th."
+        },
+        {
+          "q": "Which word begins with /dʒ/?",
+          "options": [
+            "yam",
+            "ham",
+            "game",
+            "jam"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "J in jam is /dʒ/."
+        },
+        {
+          "q": "Which pair is a minimal pair for /ʊ/ and /uː/?",
+          "options": [
+            "full / fool",
+            "full / pull",
+            "fool / food",
+            "pull / push"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "/ʊ/ vs /uː/."
+        },
+        {
+          "q": "The final sound in \"watch\" is…",
+          "options": [
+            "/ʃ/",
+            "/k/",
+            "/dʒ/",
+            "/tʃ/"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Watch ends in /tʃ/."
+        },
+        {
+          "q": "Which word has the /ʊ/ sound?",
+          "options": [
+            "boot",
+            "boat",
+            "but",
+            "book"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Short oo."
+        },
+        {
+          "q": "The \"s\" in \"pleasure\" is pronounced…",
+          "options": [
+            "/s/",
+            "/z/",
+            "/ʒ/",
+            "/ʃ/"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Pleasure has /ʒ/."
         }
       ]
     },
@@ -2281,6 +7076,224 @@
           "answer": 2,
           "hint": "Verb pattern.",
           "explain": "Second."
+        },
+        {
+          "q": "Stress in \"PHOtograph\" falls on the…",
+          "options": [
+            "second syllable",
+            "third syllable",
+            "first syllable",
+            "last letter"
+          ],
+          "answer": 2,
+          "hint": "Stress.",
+          "explain": "First."
+        },
+        {
+          "q": "Stress in \"phoTOgraphy\" falls on the…",
+          "options": [
+            "first syllable",
+            "second syllable",
+            "third syllable",
+            "fourth syllable"
+          ],
+          "answer": 1,
+          "hint": "Shift.",
+          "explain": "Second."
+        },
+        {
+          "q": "\"PREsent\" (first syllable stressed) is a…",
+          "options": [
+            "verb",
+            "noun",
+            "adverb",
+            "preposition"
+          ],
+          "answer": 1,
+          "hint": "Noun–verb.",
+          "explain": "Noun."
+        },
+        {
+          "q": "Stress in \"information\" falls on…",
+          "options": [
+            "IN-",
+            "-for-",
+            "-MA-",
+            "-tion"
+          ],
+          "answer": 2,
+          "hint": "-tion rule.",
+          "explain": "infor-MA-tion."
+        },
+        {
+          "q": "Stress in \"beLIEVE\" is on the…",
+          "options": [
+            "first syllable",
+            "no syllable",
+            "second syllable",
+            "third syllable"
+          ],
+          "answer": 2,
+          "hint": "Verb.",
+          "explain": "Second."
+        },
+        {
+          "q": "\"Can you help me?\" usually ends with a…",
+          "options": [
+            "falling tone",
+            "flat tone always",
+            "rising tone",
+            "shout"
+          ],
+          "answer": 2,
+          "hint": "Yes/no.",
+          "explain": "Rising."
+        },
+        {
+          "q": "Commands such as \"Sit down.\" usually have a…",
+          "options": [
+            "rising tone",
+            "no tone",
+            "question tone",
+            "falling tone"
+          ],
+          "answer": 3,
+          "hint": "Intonation.",
+          "explain": "Falling."
+        },
+        {
+          "q": "Stress in \"TEAcher\" is on the…",
+          "options": [
+            "second syllable",
+            "third syllable",
+            "no syllable",
+            "first syllable"
+          ],
+          "answer": 3,
+          "hint": "Stress.",
+          "explain": "First."
+        },
+        {
+          "q": "Stress in \"conTRIBute\" is on the…",
+          "options": [
+            "first syllable",
+            "third syllable",
+            "second syllable",
+            "last letter"
+          ],
+          "answer": 2,
+          "hint": "Stress.",
+          "explain": "Second."
+        },
+        {
+          "q": "In \"suSPECT\" (verb), stress is on the…",
+          "options": [
+            "first syllable",
+            "both equally",
+            "neither",
+            "second syllable"
+          ],
+          "answer": 3,
+          "hint": "Verb.",
+          "explain": "Second."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Stress in \"examiNAtion\" falls on…",
+          "options": [
+            "-NA-",
+            "EX-",
+            "-am-",
+            "-tion"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Stress falls before -tion."
+        },
+        {
+          "q": "\"conDUCT\" (second syllable stressed) is a…",
+          "options": [
+            "verb",
+            "noun",
+            "adjective",
+            "adverb"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Verbs stress the second syllable."
+        },
+        {
+          "q": "Stress in \"BEAUtiful\" is on the…",
+          "options": [
+            "second syllable",
+            "third syllable",
+            "last letter",
+            "first syllable"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "BEAU-ti-ful."
+        },
+        {
+          "q": "Stress in \"toMORrow\" is on the…",
+          "options": [
+            "first syllable",
+            "third syllable",
+            "second syllable",
+            "no syllable"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "to-MOR-row."
+        },
+        {
+          "q": "\"Where are you going?\" usually has a…",
+          "options": [
+            "rising tone",
+            "no tone",
+            "falling tone",
+            "whispered tone"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Wh-questions fall."
+        },
+        {
+          "q": "\"Did you see it?\" usually has a…",
+          "options": [
+            "falling tone",
+            "flat tone",
+            "no tone",
+            "rising tone"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Yes/no questions rise."
+        },
+        {
+          "q": "\"PROduce\" (first syllable stressed) means…",
+          "options": [
+            "to make (verb)",
+            "farm products (noun)",
+            "quickly (adverb)",
+            "big (adjective)"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The noun is stressed first."
+        },
+        {
+          "q": "Stress in \"comPUter\" is on the…",
+          "options": [
+            "first syllable",
+            "third syllable",
+            "second syllable",
+            "last letter"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "com-PU-ter."
         }
       ]
     },
@@ -2379,6 +7392,224 @@
           "answer": 1,
           "hint": "Id est.",
           "explain": "That is."
+        },
+        {
+          "q": "Signpost words like \"firstly\" help listeners…",
+          "options": [
+            "fall asleep",
+            "ignore the speaker",
+            "write everything",
+            "follow the structure"
+          ],
+          "answer": 3,
+          "hint": "Signposts.",
+          "explain": "Structure."
+        },
+        {
+          "q": "Good notes include…",
+          "options": [
+            "every single word",
+            "doodles only",
+            "nothing",
+            "key points"
+          ],
+          "answer": 3,
+          "hint": "Notes.",
+          "explain": "Key points."
+        },
+        {
+          "q": "\"etc.\" means…",
+          "options": [
+            "for example",
+            "that is",
+            "and so on",
+            "note well"
+          ],
+          "answer": 2,
+          "hint": "Abbreviation.",
+          "explain": "And so on."
+        },
+        {
+          "q": "\"N.B.\" means…",
+          "options": [
+            "not bad",
+            "new book",
+            "no break",
+            "note well"
+          ],
+          "answer": 3,
+          "hint": "Abbreviation.",
+          "explain": "Note well."
+        },
+        {
+          "q": "While listening, you should avoid…",
+          "options": [
+            "distractions",
+            "taking notes",
+            "looking at the speaker",
+            "asking questions after"
+          ],
+          "answer": 0,
+          "hint": "Focus.",
+          "explain": "Distractions."
+        },
+        {
+          "q": "An arrow (→) in notes often means…",
+          "options": [
+            "stop",
+            "leads to / causes",
+            "question",
+            "delete"
+          ],
+          "answer": 1,
+          "hint": "Symbol.",
+          "explain": "Leads to."
+        },
+        {
+          "q": "Notes should be reviewed…",
+          "options": [
+            "never",
+            "only before exams a year later",
+            "soon after the lesson",
+            "by someone else only"
+          ],
+          "answer": 2,
+          "hint": "Revision.",
+          "explain": "Soon after."
+        },
+        {
+          "q": "\"On the other hand\" signals…",
+          "options": [
+            "an example",
+            "a conclusion",
+            "a contrast",
+            "the first point"
+          ],
+          "answer": 2,
+          "hint": "Signpost.",
+          "explain": "Contrast."
+        },
+        {
+          "q": "Mind maps organise notes…",
+          "options": [
+            "in a random list",
+            "without words",
+            "around a central idea",
+            "only in sentences"
+          ],
+          "answer": 2,
+          "hint": "Method.",
+          "explain": "Central idea."
+        },
+        {
+          "q": "Asking questions after a talk shows…",
+          "options": [
+            "rudeness",
+            "active listening",
+            "boredom",
+            "confusion only"
+          ],
+          "answer": 1,
+          "hint": "Listening.",
+          "explain": "Engagement."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "\"Most importantly\" signals…",
+          "options": [
+            "an example",
+            "a key point",
+            "the end",
+            "a joke"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "It flags importance."
+        },
+        {
+          "q": "Which is the best note for \"The Niger is the longest river in Nigeria\"?",
+          "options": [
+            "The Niger is the longest river in the country of Nigeria.",
+            "River.",
+            "Long.",
+            "Niger – longest river, Nig."
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Notes are short but complete."
+        },
+        {
+          "q": "\"vs\" in notes means…",
+          "options": [
+            "very soft",
+            "versus (against)",
+            "visit",
+            "verse"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "vs = versus."
+        },
+        {
+          "q": "Which helps active listening?",
+          "options": [
+            "chatting with friends",
+            "using your phone",
+            "looking at the speaker and nodding",
+            "sleeping"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Attention shows active listening."
+        },
+        {
+          "q": "\"To sum up\" signals…",
+          "options": [
+            "a summary or conclusion",
+            "a new topic",
+            "an example",
+            "a question"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It introduces the conclusion."
+        },
+        {
+          "q": "Which symbol often means \"therefore\" in notes?",
+          "options": [
+            "?",
+            "!",
+            "∴",
+            "#"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "∴ means therefore."
+        },
+        {
+          "q": "Which heading best organises notes on “Causes of malaria”?",
+          "options": [
+            "Causes of malaria",
+            "Things",
+            "Notes 1",
+            "Stuff I heard"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Headings name the topic."
+        },
+        {
+          "q": "Why use abbreviations in notes?",
+          "options": [
+            "to confuse others",
+            "to waste paper",
+            "to write faster",
+            "to avoid listening"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "They save time."
         }
       ]
     }
