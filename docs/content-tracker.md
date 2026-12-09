@@ -26,7 +26,7 @@
 | **MindGames** (games) | 5 | 0 | 5 | 0 | 0 | 5 of 5 playable (steps 2.2 and 3.3) | `░░░░░░░░░░` |
 | **Olympiad, resources, skill graph** | 6 | 0 | 0 | 0 | 6 | see §6 | `░░░░░░░░░░` |
 
-Practice and quiz questions written: **12060** StudyMate practice · **5984** StudyMate end-of-topic quiz · **513** TechKids quiz · **246** EdNet quiz.
+Practice and quiz questions written: **12300** StudyMate practice · **6176** StudyMate end-of-topic quiz · **513** TechKids quiz · **246** EdNet quiz.
 
 ## 2. StudyMate
 
@@ -1074,7 +1074,7 @@ _Coming later:_ Labs and simulations where useful · More practice items (40+ pe
 | Subject | Status | Topics | ✅ | 📝 | Practice Qs | Quiz Qs | Progress |
 |---|---|---|---|---|---|---|---|
 | **Biology** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
-| **Chemistry** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **Chemistry** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
 | **Computer Science** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
 | **Economics** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
 | **English Literature** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
@@ -1119,32 +1119,32 @@ _Coming later:_ Labs and simulations where useful · More practice items (40+ pe
 
 | # | Topic | Time | Lesson | Practice | Quiz | Status |
 |---|---|---|---|---|---|---|
-| 1 | Physical chemistry | 40 min | ✅ | 5 | — | ✅ Complete |
-| 2 | Inorganic chemistry | 40 min | ✅ | 5 | — | ✅ Complete |
-| 3 | Organic chemistry | 40 min | ✅ | 5 | — | ✅ Complete |
-| 4 | Analysis and spectroscopy | 40 min | ✅ | 5 | — | ✅ Complete |
-| 5 | Practical skills | 40 min | ✅ | 5 | — | ✅ Complete |
-| 6 | Atomic structure and electron configuration | 40 min | ✅ | 5 | — | ✅ Complete |
-| 7 | Amount of substance and calculations | 40 min | ✅ | 5 | — | ✅ Complete |
-| 8 | Chemical bonding and shapes of molecules | 40 min | ✅ | 5 | — | ✅ Complete |
-| 9 | Energetics and Hess's law | 40 min | ✅ | 5 | — | ✅ Complete |
-| 10 | Reaction kinetics | 40 min | ✅ | 5 | — | ✅ Complete |
-| 11 | Chemical equilibria and Kc | 40 min | ✅ | 5 | — | ✅ Complete |
-| 12 | Acids, bases and pH | 40 min | ✅ | 5 | — | ✅ Complete |
-| 13 | Redox and electrochemistry | 40 min | ✅ | 5 | — | ✅ Complete |
-| 14 | Periodicity and Group 2 | 40 min | ✅ | 5 | — | ✅ Complete |
-| 15 | Group 7 halogens | 40 min | ✅ | 5 | — | ✅ Complete |
-| 16 | Transition metals | 40 min | ✅ | 5 | — | ✅ Complete |
-| 17 | Alkanes and halogenoalkanes | 40 min | ✅ | 5 | — | ✅ Complete |
-| 18 | Alkenes and polymers | 40 min | ✅ | 5 | — | ✅ Complete |
-| 19 | Alcohols, aldehydes and ketones | 40 min | ✅ | 5 | — | ✅ Complete |
-| 20 | Carboxylic acids, esters and amides | 40 min | ✅ | 5 | — | ✅ Complete |
-| 21 | Aromatic chemistry, amines and amino acids | 40 min | ✅ | 5 | — | ✅ Complete |
-| 22 | Organic synthesis and chromatography | 40 min | ✅ | 5 | — | ✅ Complete |
-| 23 | NMR and infrared spectroscopy | 40 min | ✅ | 5 | — | ✅ Complete |
-| 24 | Thermodynamics: entropy and free energy | 40 min | ✅ | 5 | — | ✅ Complete |
+| 1 | Physical chemistry | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 2 | Inorganic chemistry | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 3 | Organic chemistry | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 4 | Analysis and spectroscopy | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 5 | Practical skills | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 6 | Atomic structure and electron configuration | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 7 | Amount of substance and calculations | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 8 | Chemical bonding and shapes of molecules | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 9 | Energetics and Hess's law | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 10 | Reaction kinetics | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 11 | Chemical equilibria and Kc | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 12 | Acids, bases and pH | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 13 | Redox and electrochemistry | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 14 | Periodicity and Group 2 | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 15 | Group 7 halogens | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 16 | Transition metals | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 17 | Alkanes and halogenoalkanes | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 18 | Alkenes and polymers | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 19 | Alcohols, aldehydes and ketones | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 20 | Carboxylic acids, esters and amides | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 21 | Aromatic chemistry, amines and amino acids | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 22 | Organic synthesis and chromatography | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 23 | NMR and infrared spectroscopy | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 24 | Thermodynamics: entropy and free energy | 40 min | ✅ | 15 | 8 | ✅ Complete |
 
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+_Coming later:_ Labs and simulations where useful · More practice items (40+ per topic) and spaced review
 
 </details>
 

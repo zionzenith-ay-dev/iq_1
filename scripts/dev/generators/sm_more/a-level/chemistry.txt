@@ -1,0 +1,456 @@
+# physical-chemistry
+P Moles in 9 g of water (Mr = 18) are… | 0.5 mol | 2 mol ~ 162 mol ~ 0.25 mol | n = m/Mr. | 9 ÷ 18.
+P Concentration of 0.2 mol in 0.5 dm³ is… | 0.4 mol dm⁻³ | 0.1 mol dm⁻³ ~ 2.5 mol dm⁻³ ~ 0.7 mol dm⁻³ | c = n/V. | 0.2 ÷ 0.5.
+P Hess's law says the enthalpy change is… | independent of the route taken | always negative ~ equal to activation energy ~ dependent on catalyst | Energetics. | Route-independent.
+P Heating 100 g of water by 10 K (c = 4.18 J g⁻¹ K⁻¹) needs… | 4,180 J | 418 J ~ 41.8 J ~ 41,800 J | q = mcΔT. | 100 × 4.18 × 10.
+P In ΔG = ΔH − TΔS, T is measured in… | kelvin | degrees Celsius ~ joules ~ seconds | Thermodynamics. | Kelvin.
+P pH 3 means [H⁺] is… | 1 × 10⁻³ mol dm⁻³ | 3 mol dm⁻³ ~ 1 × 10³ mol dm⁻³ ~ 0.3 mol dm⁻³ | pH. | 10⁻pH.
+P Le Chatelier's principle says a system at equilibrium… | shifts to oppose a change | stops reacting ~ always moves right ~ ignores changes | Equilibria. | Opposes change.
+P Activation energy is the… | minimum energy needed for a reaction | energy released ~ enthalpy of products ~ total kinetic energy | Kinetics. | Ea.
+P The Avogadro constant is about… | 6.02 × 10²³ mol⁻¹ | 6.02 × 10²³ g ~ 3.0 × 10⁸ ~ 1.6 × 10⁻¹⁹ | Mole. | Particles per mole.
+P Covalent bonds involve… | shared pairs of electrons | transferred electrons ~ delocalised ions ~ only protons | Bonding. | Sharing.
+Q The units of concentration are… | mol dm⁻³ | g ~ dm³ mol⁻¹ ~ J mol⁻¹ | Moles per volume.
+Q pH 7 at 298 K is… | neutral | strongly acidic ~ strongly basic ~ impossible | [H⁺] = [OH⁻].
+Q Ionic bonding occurs between… | metals and non-metals | two non-metals ~ two noble gases ~ metal atoms only | Electron transfer.
+Q Mass of 0.25 mol of NaCl (Mr = 58.5) is… | 14.6 g | 58.5 g ~ 234 g ~ 0.25 g | m = n × Mr.
+Q ΔS is positive when… | disorder increases | particles become ordered ~ gas turns to solid ~ temperature falls | More ways to arrange.
+Q An exothermic reaction releases… | heat to the surroundings | heat from the surroundings ~ no energy ~ only light | ΔH negative.
+Q Increasing concentration increases rate because… | collisions are more frequent | Ea rises ~ particles get bigger ~ ΔH changes | More particles per volume.
+Q Metallic bonding is attraction between… | positive ions and delocalised electrons | two anions ~ shared pairs ~ neutral atoms only | Electron sea.
+# inorganic-chemistry
+P Ionisation energy generally… | increases across a period | decreases across a period ~ stays constant ~ is zero for metals | Periodicity. | Nuclear charge.
+P Adding AgNO₃ to chloride ions gives a… | white precipitate | yellow precipitate ~ cream precipitate ~ blue solution | Halide tests. | AgCl.
+P Silver bromide precipitate is… | cream | white ~ yellow ~ purple | Halide tests. | AgBr.
+P Transition metals often form… | coloured compounds | only white compounds ~ no compounds ~ noble gases | Properties. | Colour.
+P Group 1 metals react with water to form… | hydroxides and hydrogen | oxides and oxygen ~ chlorides ~ carbonates | Groups. | Alkali + H₂.
+P Electronegativity increases… | across a period and up a group | down a group ~ only in metals ~ randomly | Periodicity. | Fluorine highest.
+P Transition metals have… | variable oxidation states | one fixed oxidation state ~ no electrons in d orbitals ~ no catalytic use | Properties. | Many states.
+P The flame colour of potassium is… | lilac | red ~ yellow ~ green | Tests. | K⁺.
+P Noble gases are unreactive because they have… | full outer shells | no electrons ~ many protons ~ metallic bonds | Group 0. | Stable.
+P [Cu(H₂O)₆]²⁺ is… | blue | green ~ colourless ~ pink | Complexes. | Aqua copper.
+Q Sulfate ions are confirmed with… | acidified BaCl₂ giving a white precipitate | AgNO₃ ~ NaOH ~ limewater | BaSO₄.
+Q The flame colour of sodium is… | yellow-orange | lilac ~ green ~ red | Na⁺.
+Q Concentrated ammonia dissolves… | AgCl | AgI ~ BaSO₄ ~ CaCO₃ | Halide confirmation.
+Q The first ionisation energy of He is… | the highest of all elements | the lowest ~ zero ~ equal to H | Small, full shell.
+Q A complex ion contains… | a central metal ion with ligands | only anions ~ only noble gases ~ no bonds | Coordination.
+Q A coordination number of 6 usually gives… | an octahedral shape | a linear shape ~ a tetrahedral shape always ~ a trigonal shape | Six ligands.
+Q Group 2 elements form ions with charge… | 2+ | 1+ ~ 2− ~ 3+ | Lose two electrons.
+Q Metal hydroxide precipitate Fe(OH)₃ is… | orange-brown | green ~ blue ~ white | Iron(III).
+# organic-chemistry
+P A curly arrow shows… | movement of an electron pair | movement of an atom ~ a single proton ~ heat flow | Mechanisms. | Electron pair.
+P A chiral molecule has… | a non-superimposable mirror image | a plane of symmetry ~ no carbon ~ only double bonds | Isomerism. | Optical.
+P Primary alcohols oxidise first to… | aldehydes | ketones ~ alkenes ~ esters | Oxidation. | Then acids.
+P The functional group C=C belongs to… | alkenes | alkanes ~ alcohols ~ ketones | Functional groups. | Double bond.
+P Structural isomers have the same… | molecular formula but different structures | structure ~ physical properties always ~ boiling points | Isomerism. | Same formula.
+P A nucleophile is… | an electron-pair donor | an electron-pair acceptor ~ a free radical only ~ a proton | Mechanisms. | Lone pair.
+P An electrophile is… | an electron-pair acceptor | an electron-pair donor ~ a nucleophile ~ a neutral alkane | Mechanisms. | Seeks electrons.
+P A homologous series differs by… | CH₂ | CH₃ ~ OH ~ H₂O | Series. | Methylene.
+P The functional group –OH belongs to… | alcohols | ketones ~ esters ~ alkenes | Functional groups. | Hydroxyl.
+P Fully oxidising a primary alcohol under reflux gives a… | carboxylic acid | ketone ~ alkene ~ alkane | Oxidation. | Reflux.
+Q The general formula of alkanes is… | CₙH₂ₙ₊₂ | CₙH₂ₙ ~ CₙH₂ₙ₋₂ ~ CₙH₂ₙO | Saturated.
+Q The functional group C=O in the middle of a chain is a… | ketone | aldehyde ~ ester ~ alcohol | Carbonyl not at end.
+Q Optical isomers rotate… | plane-polarised light | sound waves ~ magnetic fields only ~ infrared only | Enantiomers.
+Q Propan-1-ol is a… | primary alcohol | secondary alcohol ~ tertiary alcohol ~ ketone | OH on end carbon.
+Q E/Z isomers are a type of… | stereoisomer | structural isomer ~ polymer ~ radical | Spatial arrangement.
+Q The suffix -al indicates an… | aldehyde | alcohol ~ alkene ~ amine | Naming.
+Q Free-radical substitution of methane needs… | UV light | a catalyst only ~ water ~ darkness | Initiation.
+Q A racemic mixture contains… | equal amounts of two enantiomers | one enantiomer ~ only E isomers ~ structural isomers | Optically inactive.
+# analysis-and-spectroscopy
+P The M⁺ peak in mass spectrometry gives the… | relative molecular mass | functional group ~ boiling point ~ number of isomers | Mass spec. | Molecular ion.
+P IR spectroscopy identifies… | functional groups | molecular mass ~ number of protons ~ melting point | IR. | Bond vibrations.
+P In ¹H NMR, a singlet means… | no hydrogens on adjacent carbons | one neighbouring H ~ two neighbouring H ~ three neighbouring H | NMR. | n + 1 = 1.
+P A doublet in ¹H NMR has how many neighbouring H atoms? | 1 | 0 ~ 2 ~ 3 | NMR. | n + 1 = 2.
+P An O–H stretch in alcohols appears as a… | broad peak near 3200–3550 cm⁻¹ | sharp peak at 1700 cm⁻¹ ~ peak at 500 cm⁻¹ ~ no peak | IR. | Broad.
+P Rf for a spot at 2 cm with solvent front at 8 cm is… | 0.25 | 4 ~ 0.5 ~ 6 | Chromatography. | 2 ÷ 8.
+P The M+1 peak is caused by… | carbon-13 | hydrogen-2 only ~ oxygen-18 only ~ impurities | Mass spec. | ¹³C.
+P Integration of a ¹H NMR peak shows… | the relative number of H atoms | the bond type ~ molecular mass ~ the solvent | NMR. | Peak area.
+P Chemical shift is measured in… | ppm | cm⁻¹ ~ nm ~ g mol⁻¹ | NMR. | δ.
+P The fingerprint region in IR is below… | 1500 cm⁻¹ | 3000 cm⁻¹ ~ 4000 cm⁻¹ ~ 2500 cm⁻¹ | IR. | Unique pattern.
+Q ¹³C NMR shows the number of… | carbon environments | hydrogen atoms ~ oxygen atoms ~ isomers | Carbon types.
+Q Deuterated solvents are used in NMR because they… | contain no ¹H signals | are cheaper ~ react with samples ~ absorb IR | No interference.
+Q A peak at m/z = 15 often indicates… | CH₃⁺ | OH⁺ ~ C₂H₅⁺ ~ CO⁺ | Methyl fragment.
+Q Gas chromatography separates by… | retention time | colour ~ mass only ~ magnetism | Time in column.
+Q A sharp peak near 1700 cm⁻¹ shows a… | C=O bond | O–H bond ~ C–H bond ~ N–H bond | Carbonyl.
+Q Mass spectrometry ionises molecules using… | electron impact or electrospray | UV light only ~ heat only ~ magnets only | Ion formation.
+Q Methane has how many ¹H NMR environments? | 1 | 4 ~ 2 ~ 0 | All H equivalent.
+Q A higher Rf means the substance is… | more soluble in the mobile phase | less soluble in the solvent ~ larger ~ coloured | Travels further.
+# practical-skills
+P Concordant titres agree within… | 0.10 cm³ | 1.00 cm³ ~ 0.50 cm³ ~ 5.00 cm³ | Titration. | Close results.
+P Distillation is used to… | collect a volatile product | keep vapours in the flask ~ dry a solid ~ measure pH | Techniques. | Collect.
+P A broad melting range indicates… | an impure solid | a pure solid ~ a gas ~ a liquid | Purity. | Impurities.
+P Recrystallisation purifies a solid by… | dissolving it in minimum hot solvent and cooling | boiling to dryness ~ adding acid ~ melting it | Techniques. | Purify.
+P A volumetric pipette delivers… | a fixed accurate volume | any volume ~ approximate volumes ~ gases | Equipment. | Accurate.
+P Percentage uncertainty = | (uncertainty ÷ reading) × 100 | reading ÷ uncertainty ~ uncertainty × reading ~ reading − uncertainty | Errors. | Formula.
+P A standard solution has a… | known concentration | unknown concentration ~ variable volume ~ coloured indicator | Titration. | Known.
+P Anhydrous MgSO₄ is used to… | dry organic liquids | neutralise acids ~ catalyse reactions ~ test for water | Techniques. | Drying.
+P The end point is shown by… | an indicator colour change | a precipitate always ~ gas production ~ temperature only | Titration. | Colour.
+P A separating funnel separates… | immiscible liquids | solids from liquids ~ gases ~ dissolved salts | Techniques. | Layers.
+Q Read a burette at the… | bottom of the meniscus | top of the meniscus ~ side ~ highest point | Eye level.
+Q A conical flask is rinsed with… | distilled water | the acid ~ the alkali ~ ethanol | Doesn't change moles.
+Q Systematic errors affect… | all readings in the same direction | random readings ~ only one result ~ nothing | Consistent bias.
+Q Random errors are reduced by… | repeating and averaging | changing indicator ~ using a different method ~ ignoring outliers | Repeat.
+Q Anti-bumping granules are added to… | ensure smooth boiling | speed up reactions ~ dry liquids ~ change colour | Prevent bumping.
+Q Phenolphthalein in alkali is… | pink | colourless ~ yellow ~ blue | Indicator colours.
+Q Methyl orange in acid is… | red | yellow ~ pink ~ colourless | Indicator colours.
+Q Mean titre from 22.40 and 22.50 cm³ is… | 22.45 cm³ | 22.40 cm³ ~ 44.90 cm³ ~ 22.50 cm³ | Average concordant titres.
+# atomic-structure-and-electron-configuration
+P An s sub-shell holds up to… | 2 electrons | 6 electrons ~ 10 electrons ~ 14 electrons | Sub-shells. | One orbital.
+P A p sub-shell holds up to… | 6 electrons | 2 electrons ~ 10 electrons ~ 8 electrons | Sub-shells. | Three orbitals.
+P An f sub-shell holds up to… | 14 electrons | 10 electrons ~ 6 electrons ~ 18 electrons | Sub-shells. | Seven orbitals.
+P The 4s sub-shell fills before… | 3d | 3p ~ 3s ~ 2p | Filling order. | Lower energy.
+P The relative atomic mass is a… | weighted mean of isotope masses | mass of the heaviest isotope ~ proton count ~ neutron count | Mass spec. | Abundance.
+P Isotopes have the same number of… | protons | neutrons ~ nucleons ~ mass number | Isotopes. | Same element.
+P Electron configuration of Cl is… | 1s² 2s² 2p⁶ 3s² 3p⁵ | 1s² 2s² 2p⁶ 3s² 3p⁶ ~ 1s² 2s² 2p⁵ ~ 1s² 2s² 2p⁶ 3s¹ | Configurations. | 17 electrons.
+P Chromium's configuration ends… | 3d⁵ 4s¹ | 3d⁴ 4s² ~ 3d⁶ ~ 3d³ 4s² | Exceptions. | Half-filled stability.
+P Successive ionisation energies show a big jump when… | an electron is removed from a new inner shell | the outer shell starts ~ electrons pair ~ a neutron is lost | Ionisation. | Shell evidence.
+P The dip from P to S in first ionisation energy is due to… | electron pair repulsion in a 3p orbital | a new shell ~ lower nuclear charge ~ s-orbital stability | Ionisation. | Paired electrons.
+Q Ar from ³⁵Cl (75%) and ³⁷Cl (25%) is… | 35.5 | 36 ~ 35 ~ 37 | (35 × 75 + 37 × 25)/100.
+Q Copper's configuration ends… | 3d¹⁰ 4s¹ | 3d⁹ 4s² ~ 3d⁸ 4s² ~ 3d¹⁰ 4s² | Full d stability.
+Q A 3d sub-shell starts filling at… | scandium | calcium ~ potassium ~ zinc | Element 21.
+Q The second ionisation energy is always… | larger than the first | smaller than the first ~ equal to the first ~ zero | Removing from a positive ion.
+Q First ionisation energy is for… | removing one electron from each atom in a mole of gaseous atoms | adding an electron ~ removing a proton ~ breaking a bond | Definition.
+Q The 4s electrons are removed before 3d when forming… | transition metal ions | anions ~ noble gases ~ molecules | Ion formation.
+Q An orbital can hold at most… | 2 electrons | 1 electron ~ 6 electrons ~ 8 electrons | Opposite spins.
+Q The number of neutrons in ²³Na is… | 12 | 11 ~ 23 ~ 34 | 23 − 11.
+# amount-of-substance-and-calculations
+P Moles in 25 cm³ of 0.1 mol dm⁻³ HCl are… | 0.0025 mol | 2.5 mol ~ 0.025 mol ~ 0.25 mol | n = cV. | 0.025 × 0.1.
+P Molar gas volume at r.t.p. is… | 24 dm³ mol⁻¹ | 22.4 cm³ ~ 1 dm³ ~ 100 dm³ | Gases. | 24 dm³.
+P Atom economy = | (Mr of desired product ÷ Mr of all reactants) × 100 | mass of product ÷ mass of reactants ~ actual ÷ theoretical yield ~ moles × Mr | Green chemistry. | Formula.
+P Empirical formula is the… | simplest whole-number ratio of atoms | actual number of atoms ~ structural formula ~ displayed formula | Formulae. | Simplest ratio.
+P The ideal gas equation is… | pV = nRT | pV = RT/n ~ p = nV/RT ~ V = nRp | Gases. | Ideal gas.
+P In the ideal gas equation, volume is in… | m³ | dm³ ~ cm³ ~ litres | Units. | SI.
+P Moles of CO₂ in 48 dm³ at r.t.p. are… | 2 mol | 0.5 mol ~ 48 mol ~ 1,152 mol | Gases. | 48 ÷ 24.
+P In 2H₂ + O₂ → 2H₂O, 4 mol H₂ reacts with… | 2 mol O₂ | 4 mol O₂ ~ 1 mol O₂ ~ 8 mol O₂ | Ratios. | 2:1.
+P Percentage yield = | (actual ÷ theoretical) × 100 | theoretical ÷ actual ~ actual − theoretical ~ atom economy × 100 | Yield. | Formula.
+P A limiting reagent is… | used up first | in excess ~ a catalyst ~ always water | Reactions. | Limits product.
+Q Molar mass of H₂SO₄ is… | 98 g mol⁻¹ | 96 g mol⁻¹ ~ 49 g mol⁻¹ ~ 100 g mol⁻¹ | 2 + 32 + 64.
+Q 100 cm³ = | 0.1 dm³ | 1 dm³ ~ 10 dm³ ~ 0.01 dm³ | Divide by 1,000.
+Q Mass of 2 mol of CaCO₃ (M = 100) is… | 200 g | 50 g ~ 100 g ~ 2 g | m = nM.
+Q A compound with 40% C, 6.7% H and 53.3% O has empirical formula… | CH₂O | CHO ~ C₂H₄O ~ CH₃O | Divide by Ar, then simplest ratio.
+Q A low atom economy means… | much waste product | high efficiency ~ no by-products ~ high yield always | Waste.
+Q 1 mol of any gas at r.t.p. occupies… | 24 dm³ | 24 cm³ ~ 2.4 dm³ ~ 240 dm³ | Molar volume.
+Q Water of crystallisation is lost by… | heating to constant mass | adding acid ~ cooling ~ filtering | Anhydrous salt.
+Q Number of molecules in 2 mol is… | 1.204 × 10²⁴ | 6.02 × 10²³ ~ 3.01 × 10²³ ~ 2 × 10²³ | 2 × Avogadro.
+# chemical-bonding-and-shapes-of-molecules
+P The shape of NH₃ is… | trigonal pyramidal | tetrahedral ~ trigonal planar ~ linear | VSEPR. | One lone pair.
+P The shape of CO₂ is… | linear | bent ~ trigonal planar ~ tetrahedral | VSEPR. | 180°.
+P The bond angle in BF₃ is… | 120° | 109.5° ~ 90° ~ 180° | VSEPR. | Trigonal planar.
+P Lone pairs repel… | more than bonding pairs | less than bonding pairs ~ equally ~ not at all | VSEPR. | Stronger.
+P The strongest type of intermolecular force is… | hydrogen bonding | van der Waals ~ permanent dipole only ~ London forces in small molecules | IMFs. | H-bonds.
+P Diamond is a… | giant covalent structure | simple molecular solid ~ ionic lattice ~ metallic lattice | Structures. | Network.
+P Graphite conducts electricity because it has… | delocalised electrons | free ions ~ no bonds ~ hydrogen bonds | Structures. | Between layers.
+P Electronegativity is the… | ability of an atom to attract a bonding pair | energy to remove an electron ~ size of an atom ~ number of shells | Polarity. | Pull on electrons.
+P A polar bond forms when atoms have… | different electronegativities | the same electronegativity ~ no electrons ~ full shells | Polarity. | δ+ δ−.
+P Ice is less dense than water because of… | hydrogen bonding in an open lattice | ionic bonds ~ metallic bonds ~ no bonding | Hydrogen bonding. | Open structure.
+Q The bond angle in NH₃ is about… | 107° | 109.5° ~ 104.5° ~ 120° | One lone pair.
+Q PCl₅ has a… | trigonal bipyramidal shape | octahedral shape ~ tetrahedral shape ~ linear shape | Five bond pairs.
+Q London forces increase with… | more electrons | fewer electrons ~ higher electronegativity only ~ more lone pairs only | Larger molecules.
+Q CO₂ is non-polar because… | its dipoles cancel | it has no polar bonds ~ it is ionic ~ it has lone pairs on C | Symmetry.
+Q Sodium chloride conducts electricity when… | molten or dissolved | solid ~ cold ~ powdered | Mobile ions.
+Q The NH₄⁺ ion contains a… | dative covalent bond | metallic bond ~ ionic bond only ~ hydrogen bond | Lone pair donated.
+Q A σ bond is formed by… | direct overlap of orbitals | sideways overlap of p orbitals ~ ion attraction ~ delocalisation | Head-on overlap.
+Q A π bond is formed by… | sideways overlap of p orbitals | head-on overlap ~ ionic attraction ~ s orbitals only | Above and below.
+# energetics-and-hesss-law
+P An endothermic reaction has ΔH that is… | positive | negative ~ zero ~ undefined | Signs. | Heat absorbed.
+P Standard pressure for enthalpy data is… | 100 kPa | 1 kPa ~ 50 kPa ~ 1,000 kPa | Standard conditions. | 100 kPa.
+P Bond making is… | exothermic | endothermic ~ thermoneutral ~ impossible | Bond enthalpies. | Releases energy.
+P ΔH from bond enthalpies = | bonds broken − bonds formed | formed − broken ~ broken + formed ~ formed × broken | Bond enthalpies. | Sum.
+P Standard enthalpy of combustion is for… | burning 1 mol of a substance completely in oxygen | forming 1 mol from elements ~ neutralising 1 mol of acid ~ melting 1 mol | Definitions. | ΔcH.
+P Standard enthalpy of formation is for… | forming 1 mol of compound from its elements | burning 1 mol ~ breaking 1 mol of bonds ~ dissolving 1 mol | Definitions. | ΔfH.
+P In calorimetry, ΔH = | −q ÷ n | q × n ~ n ÷ q ~ q + n | Calculations. | Per mole.
+P Heat loss in calorimetry makes ΔH values… | less exothermic than true values | more exothermic ~ exactly correct ~ positive always | Errors. | Lost heat.
+P Hess cycles can find enthalpy changes that are… | hard to measure directly | always positive ~ zero ~ only for gases | Hess. | Indirect.
+P Enthalpy of neutralisation forms… | 1 mol of water | 1 mol of acid ~ 1 mol of salt only ~ 1 mol of H⁺ | Definitions. | ΔneutH.
+Q Bonds broken 1,000 kJ and formed 1,200 kJ give ΔH… | −200 kJ mol⁻¹ | +200 kJ mol⁻¹ ~ +2,200 kJ mol⁻¹ ~ −2,200 kJ mol⁻¹ | 1,000 − 1,200.
+Q Heating 50 g of water by 6 K (c = 4.18) gives q of… | 1,254 J | 125.4 J ~ 300 J ~ 2,508 J | 50 × 4.18 × 6.
+Q From formation enthalpies, ΔrH = | Σ ΔfH(products) − Σ ΔfH(reactants) | reactants − products ~ products + reactants ~ products × reactants | Formation route.
+Q From combustion enthalpies, ΔrH = | Σ ΔcH(reactants) − Σ ΔcH(products) | products − reactants ~ reactants + products ~ zero | Combustion route.
+Q A polystyrene cup is used because it is a… | good insulator | good conductor ~ catalyst ~ reactant | Reduces heat loss.
+Q Standard enthalpies are quoted at… | 298 K and 100 kPa | 273 K and 1 kPa ~ 373 K ~ 0 K | Standard conditions.
+Q An enthalpy profile for an exothermic reaction shows products… | lower than reactants | higher than reactants ~ at the same level ~ above Ea | Energy released.
+Q Combustion reactions are always… | exothermic | endothermic ~ reversible ~ zero ΔH | Release energy.
+# reaction-kinetics
+P Collision theory says reactions need collisions with… | energy at least Ea and correct orientation | any energy ~ no energy ~ only light | Collisions. | Successful.
+P The Maxwell–Boltzmann curve starts at… | the origin | high energy ~ the Ea line ~ maximum height | Distribution. | Zero particles at zero energy.
+P Raising temperature makes the Maxwell–Boltzmann peak… | lower and shift right | higher and shift left ~ disappear ~ stay the same | Distribution. | Broader.
+P A second-order reaction with respect to A means doubling [A]… | quadruples the rate | doubles the rate ~ has no effect ~ halves the rate | Orders. | 2² = 4.
+P The rate constant k changes with… | temperature | concentration ~ volume ~ mass of reactants | Rate equations. | Arrhenius.
+P The Arrhenius equation links k with… | temperature and activation energy | pressure only ~ concentration ~ volume | Arrhenius. | k = Ae^(−Ea/RT).
+P Heterogeneous catalysts are… | in a different phase from reactants | in the same phase ~ always enzymes ~ used up | Catalysts. | Different phase.
+P Homogeneous catalysts are… | in the same phase as reactants | in a different phase ~ solids always ~ never reused | Catalysts. | Same phase.
+P The half-life of a first-order reaction is… | constant | doubling ~ halving ~ zero | Orders. | Independent of concentration.
+P Rate is measured in… | mol dm⁻³ s⁻¹ | mol dm⁻³ ~ s⁻¹ only ~ J mol⁻¹ | Units. | Concentration per time.
+Q For rate = k[A], the units of k are… | s⁻¹ | mol dm⁻³ s⁻¹ ~ dm³ mol⁻¹ s⁻¹ ~ mol² dm⁻⁶ | First order.
+Q For rate = k[A]², the units of k are… | dm³ mol⁻¹ s⁻¹ | s⁻¹ ~ mol dm⁻³ s⁻¹ ~ mol⁻² dm⁶ s⁻¹ | Second order.
+Q Increasing surface area increases rate by… | exposing more particles to collisions | raising Ea ~ lowering temperature ~ changing ΔH | More collisions.
+Q The overall order of rate = k[A][B]² is… | 3 | 2 ~ 1 ~ 4 | 1 + 2.
+Q A catalyst is… | not used up in the reaction | used up ~ a product ~ a reactant | Regenerated.
+Q The initial rate is found from the… | gradient at time zero | final concentration ~ area under curve ~ intercept only | Tangent at t = 0.
+Q A zero-order concentration–time graph is a… | straight line with negative gradient | curve ~ horizontal line ~ vertical line | Constant rate.
+Q A clock reaction measures… | the time until a colour change | the mass of product ~ the pH only ~ volume of gas | 1/t ∝ rate.
+# chemical-equilibria-and-kc
+P For aA + bB ⇌ cC, Kc = | [C]ᶜ / ([A]ᵃ[B]ᵇ) | [A]ᵃ[B]ᵇ / [C]ᶜ ~ [C] × [A] ~ [A] + [B] | Kc. | Products over reactants.
+P Increasing concentration of a reactant shifts equilibrium… | to the right | to the left ~ nowhere ~ randomly | Le Chatelier. | Use up reactant.
+P For an endothermic forward reaction, raising temperature… | increases Kc | decreases Kc ~ has no effect on Kc ~ stops the reaction | Temperature. | Favours endothermic.
+P A large Kc means the equilibrium lies to the… | right | left ~ middle ~ nowhere | Kc. | Mostly products.
+P Pressure has no effect when… | both sides have equal moles of gas | only solids react ~ catalysts are used ~ temperature rises | Pressure. | Equal gas moles.
+P The Haber process uses about… | 450 °C and 200 atm | 25 °C and 1 atm ~ 1,000 °C and 1 atm ~ 100 °C and 1,000 atm | Industry. | Compromise.
+P The catalyst in the Haber process is… | iron | platinum ~ vanadium(V) oxide ~ nickel | Industry. | Fe.
+P Kp uses… | partial pressures | concentrations ~ masses ~ volumes | Kp. | Gases.
+P Partial pressure = | mole fraction × total pressure | total ÷ mole fraction ~ moles × volume ~ Kc × T | Kp. | Formula.
+P A closed system is needed for… | equilibrium to be established | reactions to stop ~ catalysts to work ~ products to escape | Equilibrium. | Nothing escapes.
+Q Removing product from an equilibrium shifts it… | to the right | to the left ~ nowhere ~ backwards permanently | Replace product.
+Q Kc for H₂ + I₂ ⇌ 2HI has units… | none | mol dm⁻³ ~ mol⁻¹ dm³ ~ mol² dm⁻⁶ | Units cancel.
+Q A catalyst affects equilibrium by… | reaching it faster without changing position | shifting it right ~ shifting it left ~ changing Kc | Speeds both directions.
+Q Mole fraction = | moles of gas ÷ total moles | total ÷ moles ~ moles × pressure ~ pressure ÷ volume | Fraction.
+Q For N₂O₄ ⇌ 2NO₂, increasing pressure favours… | N₂O₄ | NO₂ ~ neither ~ both equally | Fewer gas moles.
+Q The Contact process makes… | sulfuric acid | ammonia ~ nitric acid ~ methanol | Industry.
+Q Low temperature in the Haber process gives… | higher yield but a slow rate | lower yield and fast rate ~ no reaction ~ more catalyst | Compromise.
+Q Kc of 1 × 10⁻¹⁰ means equilibrium lies… | far to the left | far to the right ~ in the middle ~ nowhere | Mostly reactants.
+# acids-bases-and-ph
+P A Brønsted–Lowry base is a… | proton acceptor | proton donor ~ electron donor only ~ neutral salt | Definitions. | Accepts H⁺.
+P Strong acids… | fully dissociate | partially dissociate ~ do not dissociate ~ are always concentrated | Strength. | Complete.
+P Ka = | [H⁺][A⁻] / [HA] | [HA] / [H⁺][A⁻] ~ [H⁺] + [A⁻] ~ [H⁺]² | Weak acids. | Dissociation constant.
+P pKa = | −log Ka | log Ka ~ 1/Ka ~ Ka² | Weak acids. | Smaller pKa, stronger acid.
+P Kw = | [H⁺][OH⁻] | [H⁺]/[OH⁻] ~ [H⁺] + [OH⁻] ~ [H₂O] | Water. | Ionic product.
+P A buffer contains… | a weak acid and its conjugate base | a strong acid only ~ a strong base only ~ pure water | Buffers. | Resists change.
+P The conjugate base of HCl is… | Cl⁻ | H⁺ ~ H₂O ~ OH⁻ | Conjugates. | Lost H⁺.
+P At half-neutralisation of a weak acid, pH = | pKa | 7 ~ 14 ~ 0 | Titrations. | [HA] = [A⁻].
+P The pH of 0.01 mol dm⁻³ NaOH at 298 K is… | 12 | 2 ~ 10 ~ 14 | Strong bases. | pOH 2.
+P The pH of 0.1 mol dm⁻³ HCl is… | 1 | 0.1 ~ 13 ~ 2 | Strong acids. | −log 0.1.
+Q For a weak acid, [H⁺] ≈ | √(Ka × [HA]) | Ka × [HA] ~ Ka / [HA] ~ [HA]² | Approximation.
+Q A strong acid–weak base titration needs… | methyl orange | phenolphthalein ~ no indicator ~ universal indicator only | Acidic end point.
+Q A weak acid–strong base titration needs… | phenolphthalein | methyl orange ~ litmus only ~ no indicator | Alkaline end point.
+Q The conjugate acid of NH₃ is… | NH₄⁺ | NH₂⁻ ~ N₂ ~ H⁺ | Gains H⁺.
+Q Diluting a strong acid tenfold raises pH by… | 1 | 10 ~ 0.1 ~ 2 | Log scale.
+Q At the equivalence point of a strong acid–strong base titration, pH is… | 7 | 3 ~ 11 ~ 1 | Neutral salt.
+Q A buffer works by… | shifting equilibrium to remove added H⁺ or OH⁻ | consuming water ~ precipitating ions ~ changing temperature | Equilibrium shift.
+Q A lower pKa means… | a stronger acid | a weaker acid ~ a stronger base ~ no acidity | Larger Ka.
+# redox-and-electrochemistry
+P Oxidation is… | loss of electrons | gain of electrons ~ gain of hydrogen ~ loss of oxygen | OILRIG. | Loss.
+P Reduction is… | gain of electrons | loss of electrons ~ gain of oxygen ~ loss of hydrogen | OILRIG. | Gain.
+P The oxidation state of S in H₂SO₄ is… | +6 | +4 ~ −2 ~ +2 | Oxidation states. | 2 + S − 8 = 0.
+P E°cell = | E°(positive electrode) − E°(negative electrode) | negative − positive ~ sum of both ~ product of both | Cells. | Right − left.
+P A cell reaction is feasible when E°cell is… | positive | negative ~ zero ~ undefined | Feasibility. | Positive.
+P An oxidising agent… | gains electrons | loses electrons ~ is oxidised ~ is always a metal | Agents. | Is reduced.
+P Salt bridges contain… | an inert electrolyte such as KNO₃ | metal wire ~ pure water ~ acid only | Cells. | Ion flow.
+P The SHE has E° of… | 0.00 V | 1.00 V ~ −1.00 V ~ 1.23 V | Reference. | Zero.
+P Electrons in a cell flow from… | the negative electrode to the positive electrode | positive to negative ~ through the salt bridge ~ nowhere | Cells. | External circuit.
+P Fuel cells generate electricity from… | a fuel reacting with oxygen | heat only ~ light only ~ nuclear decay | Applications. | Hydrogen fuel.
+Q The oxidation state of Cr in Cr₂O₇²⁻ is… | +6 | +3 ~ +7 ~ +12 | 2Cr − 14 = −2.
+Q The oxidation state of oxygen in H₂O₂ is… | −1 | −2 ~ 0 ~ +1 | Peroxide.
+Q In a disproportionation reaction, one element is… | both oxidised and reduced | only oxidised ~ only reduced ~ unchanged | E.g. Cl₂ in NaOH.
+Q E°(Cu²⁺/Cu) = +0.34 V and E°(Zn²⁺/Zn) = −0.76 V. E°cell = | 1.10 V | −1.10 V ~ 0.42 V ~ −0.42 V | 0.34 − (−0.76).
+Q A more negative E° means the species is a stronger… | reducing agent | oxidising agent ~ acid ~ catalyst | Loses electrons easily.
+Q Uncombined elements have oxidation state… | 0 | +1 ~ −1 ~ +2 | Elements.
+Q Lithium-ion cells are… | rechargeable | single-use only ~ fuel cells ~ non-electrochemical | Reversible reactions.
+Q MnO₄⁻ is reduced to Mn²⁺, gaining… | 5 electrons | 2 electrons ~ 7 electrons ~ 3 electrons | +7 to +2.
+# periodicity-and-group-2
+P Across Period 3, melting point peaks at… | silicon | sodium ~ argon ~ chlorine | Periodicity. | Giant covalent.
+P Period 3 oxides change from… | basic to acidic across the period | acidic to basic ~ all neutral ~ all basic | Oxides. | Trend.
+P Group 2 reactivity… | increases down the group | decreases down the group ~ stays the same ~ is zero | Group 2. | Easier to lose electrons.
+P Magnesium reacts with steam to form… | MgO and H₂ | Mg(OH)₂ and O₂ ~ MgH₂ ~ MgCO₃ | Group 2. | Oxide.
+P Down Group 2, sulfate solubility… | decreases | increases ~ stays the same ~ doubles | Group 2. | BaSO₄ insoluble.
+P Na₂O dissolves in water to give a… | strongly alkaline solution | acidic solution ~ neutral solution ~ precipitate | Oxides. | NaOH.
+P SO₂ in water forms a… | acidic solution | basic solution ~ neutral solution ~ salt | Oxides. | Sulfurous acid.
+P Atomic radius increases down a group because of… | more electron shells | more protons only ~ fewer shells ~ lower charge | Periodicity. | Shielding.
+P First ionisation energy decreases down Group 2 because… | outer electrons are further from the nucleus | nuclear charge falls ~ shells decrease ~ electrons pair | Group 2. | Distance and shielding.
+P Antacids may contain… | magnesium hydroxide | barium hydroxide ~ sodium chloride ~ calcium sulfate | Uses. | Neutralise acid.
+Q Mg(OH)₂ is… | sparingly soluble | very soluble ~ a gas ~ an acid | Least soluble hydroxide.
+Q Calcium reacts with cold water to form… | Ca(OH)₂ and H₂ | CaO and O₂ ~ CaH₂ ~ CaCO₃ | Group 2 with water.
+Q Electrical conductivity across Period 3 is highest in… | aluminium | sodium ~ silicon ~ argon | More delocalised electrons.
+Q Phosphorus(V) oxide is… | acidic | basic ~ amphoteric ~ neutral | Non-metal oxide.
+Q Argon has a low melting point because it… | exists as single atoms with weak London forces | is giant covalent ~ is metallic ~ is ionic | Monatomic.
+Q Group 2 elements are oxidised to… | M²⁺ ions | M⁺ ions ~ M²⁻ ions ~ M³⁺ ions | Lose two electrons.
+Q Limestone (CaCO₃) on heating forms… | CaO and CO₂ | Ca and O₂ ~ CaC₂ ~ Ca(OH)₂ | Thermal decomposition.
+Q MgO has a high melting point because of… | strong ionic bonds between 2+ and 2− ions | weak London forces ~ hydrogen bonds ~ covalent molecules | Lattice strength.
+# group-7-halogens
+P Halogen oxidising power… | decreases down the group | increases down the group ~ stays constant ~ is zero | Group 7. | F₂ strongest.
+P Chlorine displaces… | bromide and iodide | fluoride ~ only nothing ~ chloride | Displacement. | More reactive.
+P AgBr dissolves in… | concentrated ammonia | dilute ammonia only ~ water ~ acid | Halide tests. | Cream ppt.
+P Chlorine is used to… | disinfect water | make water hard ~ add fluoride ~ colour water | Uses. | Kills bacteria.
+P Iodine in hexane is… | purple | brown ~ green ~ colourless | Colours. | Violet.
+P Bromine at room temperature is a… | red-brown liquid | green gas ~ grey solid ~ colourless gas | Physical state. | Liquid.
+P Halogen boiling points increase down the group because of… | stronger London forces | stronger hydrogen bonds ~ ionic bonding ~ fewer electrons | Trends. | Bigger molecules.
+P Halide reducing power… | increases down the group | decreases down the group ~ stays the same ~ is zero | Halides. | I⁻ strongest.
+P Concentrated H₂SO₄ with NaI produces… | iodine, H₂S and other products | only HI ~ only HCl ~ no reaction | Halides. | Strong reduction.
+P Chlorine with cold dilute NaOH gives… | NaCl and NaClO | NaCl only ~ NaClO₃ only ~ HCl | Bleach. | Disproportionation.
+Q Chlorine at room temperature is a… | pale green gas | red-brown liquid ~ grey solid ~ colourless gas | Physical state.
+Q Bromine water added to KI turns… | brown (iodine forms) | colourless ~ green ~ blue | Br₂ displaces I⁻.
+Q Chlorine with water forms… | HCl and HClO | HCl only ~ Cl₂O ~ NaCl | Disproportionation.
+Q Electronegativity down Group 7… | decreases | increases ~ stays the same ~ doubles | Larger atoms.
+Q AgI is insoluble in… | concentrated ammonia | none of these ~ nothing ~ every solvent except ammonia | Yellow stays.
+Q Fluorine is the most… | electronegative element | metallic element ~ unreactive element ~ dense halogen | Top of Group 7.
+Q Iodine at room temperature is a… | grey-black solid | green gas ~ red-brown liquid ~ colourless gas | Physical state.
+Q The halide tests are acidified with nitric acid to… | remove carbonate ions | add chloride ~ dissolve silver ~ make precipitates colourful | Avoid false positives.
+# transition-metals
+P A ligand is a… | lone-pair donor that bonds to a metal ion | proton acceptor only ~ electron acceptor ~ metal | Complexes. | Donor.
+P Bidentate ligands form… | two coordinate bonds | one coordinate bond ~ six bonds ~ no bonds | Ligands. | Two donors.
+P Ethanedioate is a… | bidentate ligand | monodentate ligand ~ hexadentate ligand ~ metal | Ligands. | C₂O₄²⁻.
+P Colour arises when d electrons… | absorb visible light and move to higher energy | lose protons ~ emit X-rays ~ form ions | Colour. | d–d transitions.
+P Changing a ligand can change a complex's… | colour | atomic number ~ proton count ~ mass number of the metal | Colour. | Splitting changes.
+P Iron catalyses the… | Haber process | Contact process ~ fermentation ~ cracking only | Catalysis. | NH₃.
+P Tollens' reagent contains… | [Ag(NH₃)₂]⁺ | [Cu(H₂O)₆]²⁺ ~ [Fe(CN)₆]³⁻ ~ CrO₄²⁻ | Complexes. | Linear.
+P Tetrahedral complexes often form with… | large ligands like Cl⁻ | small ligands like water only ~ no ligands ~ EDTA only | Shapes. | Four ligands.
+P The chelate effect is driven by… | an increase in entropy | a decrease in entropy ~ a rise in enthalpy only ~ loss of ligands | Stability. | More particles.
+P A transition element forms at least one ion with… | an incomplete d sub-shell | a full d sub-shell ~ no d electrons ~ only s electrons | Definition. | Partly filled d.
+Q Zinc is not a transition metal because Zn²⁺ has… | a full d sub-shell | no electrons ~ an empty s sub-shell only ~ a half-filled d sub-shell | 3d¹⁰.
+Q Cu²⁺ with excess ammonia gives a… | deep blue solution | green precipitate ~ white precipitate ~ colourless solution | [Cu(NH₃)₄(H₂O)₂]²⁺.
+Q Fe²⁺ with NaOH gives a… | green precipitate | orange-brown precipitate ~ blue precipitate ~ white precipitate | Fe(OH)₂.
+Q Cu²⁺ with NaOH gives a… | blue precipitate | green precipitate ~ brown precipitate ~ white precipitate | Cu(OH)₂.
+Q Vanadium(V) oxide catalyses the… | Contact process | Haber process ~ hydrogenation ~ fermentation | SO₂ to SO₃.
+Q ΔE = hν links energy gap to… | light frequency | mass ~ temperature ~ pressure | Colour absorption.
+Q Square planar complexes include… | cisplatin | [Cu(H₂O)₆]²⁺ ~ [CoCl₄]²⁻ ~ [Ag(NH₃)₂]⁺ | Pt(II).
+Q Autocatalysis occurs when… | a product catalyses the reaction | no catalyst is present ~ a reactant inhibits ~ temperature falls | E.g. Mn²⁺ with MnO₄⁻.
+# alkanes-and-halogenoalkanes
+P Complete combustion of alkanes produces… | CO₂ and water | CO and water ~ carbon only ~ hydrogen | Combustion. | Plenty of O₂.
+P Incomplete combustion can produce… | carbon monoxide | only CO₂ ~ oxygen ~ hydrogen | Combustion. | Toxic CO.
+P The propagation step of free-radical substitution… | uses one radical and makes another | creates two radicals from a molecule ~ removes all radicals ~ needs no radicals | Mechanism. | Chain.
+P Termination steps… | join two radicals | create radicals ~ need UV ~ break C–H bonds | Mechanism. | End chain.
+P Aqueous KOH with bromoethane gives… | ethanol | ethene ~ ethane ~ ethanoic acid | Substitution. | Nucleophilic substitution.
+P Ammonia with a halogenoalkane forms… | an amine | an alcohol ~ an alkene ~ a nitrile | Substitution. | NH₃ nucleophile.
+P KCN with a halogenoalkane forms a… | nitrile | amine ~ alcohol ~ ester | Substitution. | Adds a carbon.
+P The C–X bond is polar with carbon… | δ+ | δ− ~ neutral ~ fully positive | Polarity. | Electrophilic carbon.
+P Fractional distillation separates crude oil by… | boiling point | colour ~ density only ~ solubility in water | Crude oil. | Fractions.
+P Cracking produces… | shorter alkanes and alkenes | longer alkanes only ~ alcohols ~ polymers | Cracking. | More useful products.
+Q C–F is the strongest carbon–halogen bond, so fluoroalkanes are… | least reactive | most reactive ~ explosive ~ ionic | Bond enthalpy.
+Q Catalytic converters change CO into… | CO₂ | C ~ CH₄ ~ O₂ | Pollution control.
+Q Alkanes are… | saturated hydrocarbons | unsaturated hydrocarbons ~ alcohols ~ aromatics | Single bonds only.
+Q Nitrogen oxides in car exhausts form because of… | high engine temperatures | sulfur in fuel ~ low oxygen ~ catalysts | N₂ + O₂ react.
+Q Sulfur dioxide from fuels causes… | acid rain | ozone formation ~ global cooling ~ fresh water | Pollution.
+Q Silver nitrate in ethanol shows hydrolysis rate by… | how fast a precipitate forms | colour of flame ~ gas volume ~ pH change only | Halide release.
+Q Elimination of HBr from 2-bromopropane gives… | propene | propan-2-ol ~ propane ~ propanal | Alkene forms.
+Q Thermal cracking needs… | high temperature and pressure | low temperature ~ UV light only ~ water | Harsh conditions.
+# alkenes-and-polymers
+P Alkenes decolourise… | bromine water | limewater ~ universal indicator ~ silver nitrate | Tests. | Addition.
+P The general formula of alkenes is… | CₙH₂ₙ | CₙH₂ₙ₊₂ ~ CₙH₂ₙ₋₂ ~ CₙHₙ | Formula. | One C=C.
+P Markovnikov's rule says H adds to the carbon with… | more hydrogens already | fewer hydrogens ~ the halogen ~ no hydrogens | Addition. | Stable carbocation.
+P Ethene with steam forms… | ethanol | ethane ~ ethanoic acid ~ ethanal | Hydration. | Phosphoric acid catalyst.
+P Hydrogenation of alkenes uses a… | nickel catalyst | iron catalyst ~ platinum oxide only ~ V₂O₅ catalyst | Addition. | Ni.
+P A tertiary carbocation is more stable than a primary one because of… | more electron-donating alkyl groups | fewer alkyl groups ~ higher charge ~ lone pairs | Stability. | Inductive effect.
+P HBr adds to propene to give mainly… | 2-bromopropane | 1-bromopropane ~ propane ~ propan-1-ol | Markovnikov. | Major product.
+P PVC is made from… | chloroethene | ethene ~ propene ~ styrene | Polymers. | Vinyl chloride.
+P Addition polymers are hard to biodegrade because they have… | strong non-polar C–C bonds | ester links ~ weak bonds ~ ionic bonds | Environment. | Inert.
+P Z isomers have the higher-priority groups on… | the same side | opposite sides ~ the same carbon ~ no side | E/Z. | Zusammen.
+Q E isomers have the higher-priority groups on… | opposite sides | the same side ~ the same carbon ~ both ends of one bond | Entgegen.
+Q The repeat unit of poly(propene) has… | a CH₃ side group | a Cl side group ~ no side group ~ a benzene ring | From propene.
+Q Alkenes are more reactive than alkanes because of… | the high electron density of the π bond | weaker σ bonds ~ more hydrogens ~ ionic bonding | Electron-rich.
+Q Margarine production uses… | hydrogenation | polymerisation ~ hydration ~ cracking | Saturating oils.
+Q Recycling polymers reduces… | landfill and use of crude oil | strength of new polymers ~ CO₂ capture ~ biodiversity | Sustainability.
+Q Incinerating PVC can release… | HCl | O₂ ~ N₂ ~ H₂ | Chlorine content.
+Q The C=C bond has… | one σ and one π bond | two σ bonds ~ two π bonds ~ one π bond only | Double bond.
+Q Electrophilic addition of Br₂ to ethene gives… | 1,2-dibromoethane | bromoethane ~ 1,1-dibromoethane ~ ethanol | Both carbons gain Br.
+# alcohols-aldehydes-and-ketones
+P Acidified dichromate turns from orange to… | green | blue ~ purple ~ colourless | Oxidation. | Cr³⁺.
+P Fehling's solution gives a brick-red precipitate with… | aldehydes | ketones ~ tertiary alcohols ~ alkanes | Tests. | Cu₂O.
+P Secondary alcohols oxidise to… | ketones | aldehydes ~ carboxylic acids ~ alkenes | Oxidation. | Ketone.
+P Dehydration of alcohols forms… | alkenes | alkanes ~ ketones ~ esters | Elimination. | Loss of water.
+P A tertiary alcohol has the OH carbon bonded to… | three other carbons | one carbon ~ two carbons ~ no carbons | Classification. | 3°.
+P Ethanol for fuel can be made by… | fermentation of sugars | cracking only ~ hydrogenation of ethane ~ chlorination | Production. | Biofuel.
+P NaBH₄ reduces aldehydes to… | primary alcohols | secondary alcohols ~ carboxylic acids ~ ketones | Reduction. | Hydride.
+P NaBH₄ reduces ketones to… | secondary alcohols | primary alcohols ~ aldehydes ~ tertiary alcohols | Reduction. | Hydride.
+P HCN adds to carbonyl compounds by… | nucleophilic addition | electrophilic addition ~ free-radical substitution ~ elimination | Mechanisms. | CN⁻ attacks.
+P Alcohols have higher boiling points than alkanes because of… | hydrogen bonding | London forces only ~ ionic bonds ~ metallic bonds | Properties. | O–H groups.
+Q Ketones give no reaction with… | Tollens' reagent | 2,4-DNPH ~ NaBH₄ ~ HCN | Not oxidised.
+Q Propanone is a… | ketone | aldehyde ~ alcohol ~ ester | Simplest ketone.
+Q Distilling during oxidation of a primary alcohol gives… | an aldehyde | a carboxylic acid ~ a ketone ~ an ester | Removed before further oxidation.
+Q The catalyst for dehydrating alcohols is… | concentrated H₂SO₄ or H₃PO₄ | nickel ~ iron ~ V₂O₅ | Acid catalyst.
+Q Butan-2-ol is a… | secondary alcohol | primary alcohol ~ tertiary alcohol ~ ketone | OH on second carbon.
+Q Fermentation produces ethanol and… | carbon dioxide | oxygen ~ water only ~ methane | Yeast.
+Q Methanal is the simplest… | aldehyde | ketone ~ alcohol ~ acid | HCHO.
+Q Ethanol is soluble in water because it… | forms hydrogen bonds with water | is ionic ~ is non-polar ~ has no OH | Hydrogen bonding.
+# carboxylic-acids-esters-and-amides
+P Esterification needs… | a carboxylic acid, an alcohol and an acid catalyst | an alkane and water ~ a ketone and base ~ an amine only | Esters. | Conc. H₂SO₄.
+P Ethanoic acid with ethanol forms… | ethyl ethanoate | methyl ethanoate ~ ethanal ~ ethene | Esters. | Naming.
+P Acid hydrolysis of an ester gives… | a carboxylic acid and an alcohol | a salt and alcohol only ~ an alkene ~ an aldehyde | Hydrolysis. | Reversible.
+P Alkaline hydrolysis of an ester gives… | a carboxylate salt and an alcohol | a carboxylic acid and alkene ~ ketones ~ only water | Hydrolysis. | Irreversible.
+P Polyesters are made from… | a diol and a dicarboxylic acid | ethene ~ amino acids only ~ alkanes | Polymers. | Condensation.
+P Polyamides contain… | amide links | ester links ~ ether links ~ C=C bonds | Polymers. | –CONH–.
+P Carboxylic acids are… | weak acids | strong acids ~ bases ~ neutral | Acidity. | Partial dissociation.
+P Acyl chlorides react with water to form… | a carboxylic acid and HCl | an ester ~ an amide ~ an alkene | Acyl chlorides. | Vigorous.
+P Acyl chlorides react with ammonia to form… | amides | esters ~ alcohols ~ alkenes | Acyl chlorides. | Nucleophilic addition–elimination.
+P Condensation polymers can be broken down by… | hydrolysis | addition ~ cracking only ~ hydrogenation | Polymers. | Biodegradable.
+Q Fats are esters of glycerol and… | fatty acids | amino acids ~ alcohols only ~ ketones | Triglycerides.
+Q Ethanoic acid with NaOH forms… | sodium ethanoate and water | ethanol ~ ethyl ethanoate ~ CO₂ | Neutralisation.
+Q Methyl propanoate is made from… | methanol and propanoic acid | propanol and methanoic acid ~ ethanol and ethanoic acid ~ methane and propane | Naming esters.
+Q Kevlar is a… | polyamide | polyester ~ addition polymer ~ protein | Aramid.
+Q Biodiesel is made by… | transesterification of oils | cracking ~ fermentation ~ hydrogenation | Methyl esters.
+Q Acid anhydrides are used to make aspirin because they… | react less violently than acyl chlorides | are cheaper gases ~ are stronger acids ~ need no heating | Safer, cheaper.
+Q The functional group of an ester is… | –COO– | –COOH ~ –OH ~ –CHO | Ester link.
+Q Esters are used in… | perfumes and flavourings | fuels only ~ fertilisers ~ explosives only | Fruity smells.
+# aromatic-chemistry-amines-and-amino-acids
+P Benzene's stability comes from… | delocalised π electrons | three separate C=C bonds ~ ionic bonds ~ hydrogen bonds | Benzene. | Delocalisation.
+P Benzene's C–C bond lengths are… | all equal | alternating short and long ~ random ~ all double | Benzene. | Intermediate.
+P The electrophile in nitration is… | NO₂⁺ | NO₂⁻ ~ NO₃⁻ ~ HNO₃ | Nitration. | Nitronium ion.
+P Friedel–Crafts acylation uses… | an acyl chloride and AlCl₃ | bromine water ~ NaOH ~ H₂ and Ni | Benzene reactions. | Halogen carrier.
+P Phenylamine is made by reducing… | nitrobenzene | benzene ~ phenol ~ benzoic acid | Amines. | Sn/HCl.
+P Primary aliphatic amines are… | stronger bases than ammonia | weaker bases than ammonia ~ acids ~ neutral | Basicity. | Alkyl donation.
+P Phenylamine is a weaker base than ammonia because… | the lone pair is delocalised into the ring | it has no lone pair ~ it is ionic ~ it is an acid | Basicity. | Delocalisation.
+P A zwitterion has… | both a positive and a negative charge | only a positive charge ~ only a negative charge ~ no charges | Amino acids. | Isoelectric point.
+P Amino acids in proteins join by… | peptide bonds | ester bonds ~ glycosidic bonds ~ ionic bonds | Proteins. | Condensation.
+P Azo dyes are made from… | diazonium salts and phenols | alkanes and halogens ~ esters and acids ~ alcohols only | Dyes. | Coupling.
+Q The bond angle in benzene is… | 120° | 109.5° ~ 90° ~ 180° | Planar hexagon.
+Q Benzene's enthalpy of hydrogenation is… | less exothermic than expected | more exothermic than expected ~ zero ~ positive | Extra stability.
+Q Nitration of benzene is carried out at about… | 50 °C | 200 °C ~ 0 °C ~ 500 °C | Avoid multiple substitution.
+Q Hydrolysing a protein gives… | amino acids | fatty acids ~ glucose ~ glycerol | Breaks peptide bonds.
+Q The isoelectric point is the pH where an amino acid has… | no overall charge | maximum positive charge ~ maximum negative charge ~ no structure | Zwitterion.
+Q At low pH, an amino acid is mainly… | positively charged | negatively charged ~ neutral ~ a zwitterion only | NH₃⁺ group.
+Q Glycine is not chiral because its R group is… | H | CH₃ ~ CH₂OH ~ COOH | Two H on α-carbon.
+Q Kekulé's model of benzene could not explain… | its resistance to addition reactions | its formula C₆H₆ ~ its ring shape ~ its carbon count | Too stable.
+# organic-synthesis-and-chromatography
+P A synthesis route should have… | as few steps as possible | as many steps as possible ~ random steps ~ only one reagent | Planning. | Higher yield.
+P Converting an alcohol to a halogenoalkane uses… | PCl₅ or HX | NaOH ~ H₂ and Ni ~ Tollens' | Functional group interconversion. | Substitution.
+P Converting a nitrile to a carboxylic acid uses… | acid hydrolysis | hydrogenation ~ oxidation with Tollens' ~ dehydration | Interconversion. | H₂O/H⁺.
+P Reducing a nitrile gives a… | primary amine | carboxylic acid ~ alcohol ~ alkene | Interconversion. | LiAlH₄ or H₂/Ni.
+P Thin-layer chromatography uses a stationary phase of… | silica or alumina on a plate | water only ~ a gas ~ a liquid column only | TLC. | Coated plate.
+P Column chromatography is used to… | purify a product | measure pH ~ find melting points ~ dry solids | Techniques. | Separation.
+P In gas chromatography the mobile phase is… | an inert carrier gas | a liquid solvent ~ silica ~ paper | GC. | e.g. helium.
+P Spots on a TLC plate may be seen using… | UV light or iodine | a flame ~ litmus ~ a thermometer | TLC. | Visualising.
+P A high-yield step followed by a low-yield step gives… | a low overall yield | a high overall yield ~ 100% yield ~ no product | Yields. | Multiply.
+P Steam distillation is used for… | heat-sensitive volatile compounds | ionic solids ~ metals ~ gases only | Techniques. | Lower temperature.
+Q Overall yield of two steps at 80% and 50% is… | 40% | 130% ~ 65% ~ 30% | 0.8 × 0.5.
+Q Converting an aldehyde to a hydroxynitrile uses… | HCN or KCN with acid | NaBH₄ ~ Tollens' ~ H₂SO₄ only | Nucleophilic addition.
+Q Converting a primary alcohol to an ester uses… | a carboxylic acid with acid catalyst | NaOH ~ bromine water ~ HCN | Esterification.
+Q Comparing Rf with a known standard helps to… | identify a compound | dry a compound ~ heat a compound ~ make a compound | Identification.
+Q Retention time in GC depends on… | how the compound interacts with the stationary phase | the colour of the compound ~ the size of the plate ~ the solvent front | Stationary phase.
+Q Hot filtration removes… | insoluble impurities | soluble impurities ~ the product ~ water | Recrystallisation step.
+Q Washing crystals with cold solvent removes… | soluble impurities on the surface | the crystals themselves ~ water of crystallisation ~ insoluble impurities only | Minimal loss.
+Q Converting an alkene to an alcohol industrially uses… | steam with a phosphoric acid catalyst | H₂ and Ni ~ HBr ~ KMnO₄ only | Hydration.
+# nmr-and-infrared-spectroscopy
+P A quartet means the neighbouring carbon has… | three hydrogens | one hydrogen ~ two hydrogens ~ four hydrogens | n + 1 rule. | 3 + 1.
+P Propanone shows how many ¹H NMR environments? | 1 | 2 ~ 3 ~ 6 | Environments. | Symmetrical.
+P Ethanal (CH₃CHO) shows how many ¹H NMR environments? | 2 | 1 ~ 3 ~ 4 | Environments. | CH₃ and CHO.
+P The CHO proton in ¹H NMR appears near… | 9–10 ppm | 1 ppm ~ 3 ppm ~ 5 ppm | Chemical shift. | Deshielded.
+P An N–H stretch in IR appears near… | 3300–3500 cm⁻¹ | 1700 cm⁻¹ ~ 1000 cm⁻¹ ~ 2200 cm⁻¹ | IR. | Amines.
+P A C≡N stretch appears near… | 2220–2260 cm⁻¹ | 1700 cm⁻¹ ~ 3300 cm⁻¹ ~ 1000 cm⁻¹ | IR. | Nitriles.
+P Greenhouse gases absorb… | infrared radiation | ultraviolet only ~ visible light only ~ radio waves | IR. | Bond vibrations.
+P Protons near electronegative atoms have… | higher chemical shifts | lower chemical shifts ~ no signal ~ negative shifts | Chemical shift. | Deshielding.
+P In ¹³C NMR, a C=O carbon appears near… | 160–220 ppm | 10–30 ppm ~ 50–90 ppm ~ 0 ppm | ¹³C shifts. | Carbonyl.
+P An O–H proton can be identified by adding… | D₂O, which removes the peak | water ~ TMS ~ acid only | NMR. | Deuterium exchange.
+Q Ethyl ethanoate's CH₃CH₂ group gives… | a triplet and a quartet | two singlets ~ two doublets ~ one singlet | Ethyl pattern.
+Q Butane shows how many ¹³C NMR peaks? | 2 | 4 ~ 1 ~ 3 | Symmetry.
+Q An IR peak at 1050 cm⁻¹ often indicates a… | C–O bond | C=O bond ~ O–H bond ~ C≡N bond | Fingerprint region.
+Q TMS gives a single peak because… | all its H atoms are equivalent | it has no hydrogen ~ it is ionic ~ it boils high | 12 equivalent H.
+Q A peak integration ratio of 3 : 2 suggests… | CH₃ and CH₂ groups | two CH₃ groups ~ OH and CH ~ NH₂ only | Relative H numbers.
+Q Benzene ring protons appear near… | 7–8 ppm | 1 ppm ~ 3 ppm ~ 10–12 ppm | Aromatic H.
+Q MRI scanning in medicine uses the same principle as… | NMR | IR ~ mass spectrometry ~ X-ray crystallography | Nuclear spin.
+Q A carboxylic acid OH proton appears near… | 10–12 ppm | 1–2 ppm ~ 3–4 ppm ~ 7 ppm | Very deshielded.
+# thermodynamics-entropy-and-free-energy
+P Lattice enthalpy of formation is… | the enthalpy change forming 1 mol of solid from gaseous ions | breaking a lattice into atoms ~ melting a solid ~ dissolving in water | Born–Haber. | Exothermic.
+P A Born–Haber cycle includes… | atomisation, ionisation and electron affinity | only combustion ~ only neutralisation ~ only bond enthalpy | Cycles. | Steps.
+P The first electron affinity is usually… | exothermic | endothermic ~ zero ~ undefined | Born–Haber. | Released.
+P The second electron affinity of oxygen is… | endothermic | exothermic ~ zero ~ impossible | Born–Haber. | Repulsion.
+P ΔS = | ΣS(products) − ΣS(reactants) | reactants − products ~ products + reactants ~ products × reactants | Entropy. | Change.
+P Solids have… | the lowest entropy | the highest entropy ~ the same entropy as gases ~ zero entropy always | Entropy. | Ordered.
+P A reaction with ΔH < 0 and ΔS > 0 is… | feasible at all temperatures | never feasible ~ only feasible at high T ~ only at low T | Feasibility. | Always negative ΔG.
+P A reaction with ΔH > 0 and ΔS < 0 is… | never feasible | always feasible ~ feasible at high T ~ feasible at low T | Feasibility. | ΔG always positive.
+P The temperature where ΔG = 0 is… | ΔH ÷ ΔS | ΔS ÷ ΔH ~ ΔH × ΔS ~ ΔH − ΔS | Feasibility. | T = ΔH/ΔS.
+P Enthalpy of hydration is for… | gaseous ions dissolving in water | solids melting ~ gases condensing ~ atoms ionising | Solutions. | Exothermic.
+Q Enthalpy of solution = | −lattice enthalpy of formation + Σ hydration enthalpies | lattice + hydration ~ hydration only ~ lattice only | Hess cycle.
+Q ΔH = +50 kJ mol⁻¹ and ΔS = +200 J K⁻¹ mol⁻¹ give feasibility above… | 250 K | 4 K ~ 25 K ~ 2,500 K | 50,000 ÷ 200.
+Q Units of ΔG are usually… | kJ mol⁻¹ | J K⁻¹ mol⁻¹ ~ K ~ mol dm⁻³ | Energy per mole.
+Q Smaller ions with higher charge give… | more exothermic hydration enthalpies | less exothermic hydration ~ no hydration ~ positive lattice enthalpies | Stronger attraction to water.
+Q A feasible reaction may not happen quickly because of… | a high activation energy | a negative ΔG ~ a positive ΔS ~ low entropy | Kinetics vs thermodynamics.
+Q Dissolving NH₄NO₃ in water is endothermic but feasible because… | entropy increases | entropy decreases ~ ΔH is negative ~ ΔG is positive | TΔS outweighs ΔH.
+Q Differences between theoretical and Born–Haber lattice enthalpies show… | covalent character | pure ionic bonding ~ metallic bonding ~ hydrogen bonding | Polarisation.
+Q Atomisation enthalpy is for forming… | 1 mol of gaseous atoms from the element | 1 mol of ions ~ 1 mol of solid ~ 1 mol of molecules | Always endothermic.

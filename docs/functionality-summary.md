@@ -11,7 +11,7 @@
 | Area | Total | Live | Described only | Live share | Practice / quiz items |
 |---|---|---|---|---|---|
 | StudyMate subjects | 38 | 38 | 0 | 100% | — |
-| StudyMate topics | 916 | 916 | 0 | 100% | 12060 practice questions |
+| StudyMate topics | 916 | 916 | 0 | 100% | 12300 practice questions |
 | TechKids courses | 23 | 23 | 0 | 100% | — |
 | TechKids modules | 171 | 171 | 0 | 100% | 513 quiz questions |
 | EdNet courses (adults) | 20 | 20 | 0 coming soon | 100% | 82 lessons · 246 quiz questions |
@@ -27,7 +27,7 @@ Every StudyMate topic and TechKids module — live or described — has a title,
 | Elementary | 7 | 7 | 0 | 168 | 168 | 2520 |
 | Middle School | 9 | 9 | 0 | 216 | 216 | 3240 |
 | High School | 14 | 14 | 0 | 340 | 340 | 5100 |
-| A Level | 8 | 8 | 0 | 192 | 192 | 1200 |
+| A Level | 8 | 8 | 0 | 192 | 192 | 1440 |
 
 ### TechKids by plan tier
 
