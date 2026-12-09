@@ -16,7 +16,6 @@
   ],
   "coming_later": [
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)",
     "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
@@ -117,6 +116,224 @@
           "answer": 0,
           "hint": "Against the gradient.",
           "explain": "Active transport needs energy."
+        },
+        {
+          "q": "The control centre of the cell is the…",
+          "options": [
+            "ribosome",
+            "vacuole",
+            "nucleus",
+            "cell wall"
+          ],
+          "answer": 2,
+          "hint": "Organelles.",
+          "explain": "Nucleus."
+        },
+        {
+          "q": "Proteins are made on…",
+          "options": [
+            "ribosomes",
+            "lysosomes",
+            "vacuoles",
+            "cell walls"
+          ],
+          "answer": 0,
+          "hint": "Organelles.",
+          "explain": "Ribosomes."
+        },
+        {
+          "q": "The cell wall of plants is made of…",
+          "options": [
+            "cellulose",
+            "chitin",
+            "protein",
+            "fat"
+          ],
+          "answer": 0,
+          "hint": "Structure.",
+          "explain": "Cellulose."
+        },
+        {
+          "q": "Movement of particles from high to low concentration is…",
+          "options": [
+            "osmosis only",
+            "diffusion",
+            "active transport",
+            "pinocytosis"
+          ],
+          "answer": 1,
+          "hint": "Transport.",
+          "explain": "Diffusion."
+        },
+        {
+          "q": "A cell placed in pure water swells because water enters by…",
+          "options": [
+            "diffusion of salt",
+            "active transport",
+            "osmosis",
+            "phagocytosis"
+          ],
+          "answer": 2,
+          "hint": "Osmosis.",
+          "explain": "Osmosis."
+        },
+        {
+          "q": "A plant cell that loses water and whose membrane pulls away from the wall is…",
+          "options": [
+            "turgid",
+            "lysed",
+            "plasmolysed",
+            "dividing"
+          ],
+          "answer": 2,
+          "hint": "Osmosis.",
+          "explain": "Plasmolysis."
+        },
+        {
+          "q": "Red blood cells in pure water…",
+          "options": [
+            "shrink",
+            "stay the same",
+            "burst (haemolysis)",
+            "divide"
+          ],
+          "answer": 2,
+          "hint": "Osmosis.",
+          "explain": "Burst."
+        },
+        {
+          "q": "The jelly-like fluid of the cell is the…",
+          "options": [
+            "nucleus",
+            "cytoplasm",
+            "cell wall",
+            "chlorophyll"
+          ],
+          "answer": 1,
+          "hint": "Structure.",
+          "explain": "Cytoplasm."
+        },
+        {
+          "q": "Chloroplasts contain the green pigment…",
+          "options": [
+            "haemoglobin",
+            "chlorophyll",
+            "melanin",
+            "carotene only"
+          ],
+          "answer": 1,
+          "hint": "Organelles.",
+          "explain": "Chlorophyll."
+        },
+        {
+          "q": "Prokaryotic cells lack…",
+          "options": [
+            "ribosomes",
+            "a true nucleus",
+            "cytoplasm",
+            "a cell membrane"
+          ],
+          "answer": 1,
+          "hint": "Cell types.",
+          "explain": "No nucleus."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The cell membrane is…",
+          "options": [
+            "fully permeable",
+            "impermeable",
+            "made of cellulose",
+            "partially permeable"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It controls what enters."
+        },
+        {
+          "q": "The organelle that packages and secretes proteins is the…",
+          "options": [
+            "mitochondrion",
+            "chloroplast",
+            "Golgi apparatus",
+            "nucleolus"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Golgi modifies and exports."
+        },
+        {
+          "q": "A turgid plant cell is one that is…",
+          "options": [
+            "shrunken",
+            "firm and full of water",
+            "dead",
+            "dividing"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Water presses on the wall."
+        },
+        {
+          "q": "Which is found in both plant and animal cells?",
+          "options": [
+            "cell wall",
+            "chloroplasts",
+            "large central vacuole",
+            "mitochondria"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Both respire."
+        },
+        {
+          "q": "Root hair cells absorb mineral salts against a concentration gradient by…",
+          "options": [
+            "osmosis",
+            "diffusion",
+            "active transport",
+            "plasmolysis"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It needs energy."
+        },
+        {
+          "q": "The smallest unit of life is the…",
+          "options": [
+            "cell",
+            "organ",
+            "tissue",
+            "system"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Cells are basic units."
+        },
+        {
+          "q": "Lysosomes contain…",
+          "options": [
+            "chlorophyll",
+            "digestive enzymes",
+            "DNA only",
+            "starch"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "They break down waste."
+        },
+        {
+          "q": "A group of similar cells performing one function is a…",
+          "options": [
+            "organ",
+            "system",
+            "tissue",
+            "organism"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Cells → tissues."
         }
       ]
     },
@@ -217,6 +434,224 @@
           "answer": 2,
           "hint": "Flowering plants.",
           "explain": "Angiosperms produce fruits."
+        },
+        {
+          "q": "The largest group in classification is the…",
+          "options": [
+            "species",
+            "genus",
+            "family",
+            "kingdom"
+          ],
+          "answer": 3,
+          "hint": "Hierarchy.",
+          "explain": "Kingdom."
+        },
+        {
+          "q": "Organisms that can interbreed to give fertile offspring belong to the same…",
+          "options": [
+            "species",
+            "kingdom",
+            "phylum",
+            "class"
+          ],
+          "answer": 0,
+          "hint": "Hierarchy.",
+          "explain": "Species."
+        },
+        {
+          "q": "Viruses are not classified in any kingdom because they…",
+          "options": [
+            "are not made of cells",
+            "are too large",
+            "make their own food",
+            "have many cells"
+          ],
+          "answer": 0,
+          "hint": "Viruses.",
+          "explain": "Acellular."
+        },
+        {
+          "q": "Animals with a backbone are…",
+          "options": [
+            "invertebrates",
+            "arthropods",
+            "fungi",
+            "vertebrates"
+          ],
+          "answer": 3,
+          "hint": "Groups.",
+          "explain": "Vertebrates."
+        },
+        {
+          "q": "Spiders have…",
+          "options": [
+            "six legs",
+            "ten legs",
+            "eight legs",
+            "no legs"
+          ],
+          "answer": 2,
+          "hint": "Arthropods.",
+          "explain": "8 legs."
+        },
+        {
+          "q": "Frogs are…",
+          "options": [
+            "reptiles",
+            "mammals",
+            "amphibians",
+            "fish"
+          ],
+          "answer": 2,
+          "hint": "Vertebrates.",
+          "explain": "Amphibians."
+        },
+        {
+          "q": "Ferns reproduce by…",
+          "options": [
+            "spores",
+            "seeds",
+            "fruits",
+            "flowers"
+          ],
+          "answer": 0,
+          "hint": "Plants.",
+          "explain": "Spores."
+        },
+        {
+          "q": "Mammals are distinguished by…",
+          "options": [
+            "feathers",
+            "hair and mammary glands",
+            "scales only",
+            "gills"
+          ],
+          "answer": 1,
+          "hint": "Vertebrates.",
+          "explain": "Mammary glands."
+        },
+        {
+          "q": "Monocot plants have…",
+          "options": [
+            "net veins",
+            "parallel leaf veins",
+            "two cotyledons",
+            "taproots"
+          ],
+          "answer": 1,
+          "hint": "Plants.",
+          "explain": "Parallel veins."
+        },
+        {
+          "q": "Binomial nomenclature was introduced by…",
+          "options": [
+            "Carolus Linnaeus",
+            "Charles Darwin",
+            "Gregor Mendel",
+            "Robert Hooke"
+          ],
+          "answer": 0,
+          "hint": "History.",
+          "explain": "Linnaeus."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "In the name Panthera leo, Panthera is the…",
+          "options": [
+            "species",
+            "family",
+            "order",
+            "genus"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Genus comes first."
+        },
+        {
+          "q": "Insects have…",
+          "options": [
+            "six legs and three body parts",
+            "eight legs",
+            "ten legs",
+            "two body parts"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Insects: 3 pairs of legs."
+        },
+        {
+          "q": "Which kingdom includes yeast?",
+          "options": [
+            "Plantae",
+            "Monera",
+            "Animalia",
+            "Fungi"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Yeast is a fungus."
+        },
+        {
+          "q": "Snakes and lizards are…",
+          "options": [
+            "amphibians",
+            "mammals",
+            "fish",
+            "reptiles"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "They have dry scaly skin."
+        },
+        {
+          "q": "Plants with naked seeds (e.g. pine) are…",
+          "options": [
+            "angiosperms",
+            "ferns",
+            "mosses",
+            "gymnosperms"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Gymnosperm = naked seed."
+        },
+        {
+          "q": "Dicot plants have…",
+          "options": [
+            "one cotyledon",
+            "parallel veins",
+            "fibrous roots only",
+            "two cotyledons"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Di = two."
+        },
+        {
+          "q": "Amoeba belongs to the kingdom…",
+          "options": [
+            "Monera",
+            "Fungi",
+            "Protista (Protoctista)",
+            "Plantae"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Amoeba is a protist."
+        },
+        {
+          "q": "Animals without a backbone are…",
+          "options": [
+            "vertebrates",
+            "invertebrates",
+            "mammals",
+            "reptiles"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "No vertebral column."
         }
       ]
     },
@@ -317,6 +752,224 @@
           "answer": 1,
           "hint": "Leaf test.",
           "explain": "Iodine detects starch."
+        },
+        {
+          "q": "The raw materials for photosynthesis are carbon dioxide and…",
+          "options": [
+            "water",
+            "oxygen",
+            "glucose",
+            "nitrogen"
+          ],
+          "answer": 0,
+          "hint": "Photosynthesis.",
+          "explain": "Water."
+        },
+        {
+          "q": "Carbohydrates are mainly needed for…",
+          "options": [
+            "growth only",
+            "vision",
+            "energy",
+            "clotting"
+          ],
+          "answer": 2,
+          "hint": "Food classes.",
+          "explain": "Energy."
+        },
+        {
+          "q": "Kwashiorkor is caused by lack of…",
+          "options": [
+            "vitamin A",
+            "iron",
+            "fat",
+            "protein"
+          ],
+          "answer": 3,
+          "hint": "Deficiency.",
+          "explain": "Protein."
+        },
+        {
+          "q": "Rickets is caused by lack of…",
+          "options": [
+            "vitamin D",
+            "vitamin C",
+            "iodine",
+            "protein"
+          ],
+          "answer": 0,
+          "hint": "Deficiency.",
+          "explain": "Vitamin D."
+        },
+        {
+          "q": "Anaemia can result from lack of…",
+          "options": [
+            "iron",
+            "iodine",
+            "vitamin D",
+            "carbohydrate"
+          ],
+          "answer": 0,
+          "hint": "Deficiency.",
+          "explain": "Iron."
+        },
+        {
+          "q": "Organisms that make their own food are…",
+          "options": [
+            "heterotrophs",
+            "parasites",
+            "saprophytes",
+            "autotrophs"
+          ],
+          "answer": 3,
+          "hint": "Nutrition.",
+          "explain": "Autotrophs."
+        },
+        {
+          "q": "Benedict’s solution tests for…",
+          "options": [
+            "reducing sugars",
+            "starch",
+            "protein",
+            "fat"
+          ],
+          "answer": 0,
+          "hint": "Food tests.",
+          "explain": "Sugars."
+        },
+        {
+          "q": "Biuret test is for…",
+          "options": [
+            "protein",
+            "starch",
+            "sugar",
+            "fat"
+          ],
+          "answer": 0,
+          "hint": "Food tests.",
+          "explain": "Protein."
+        },
+        {
+          "q": "Roughage helps to…",
+          "options": [
+            "build muscle",
+            "give energy only",
+            "prevent constipation",
+            "form bones"
+          ],
+          "answer": 2,
+          "hint": "Food classes.",
+          "explain": "Fibre."
+        },
+        {
+          "q": "An organism that feeds on dead matter is a…",
+          "options": [
+            "parasite",
+            "autotroph",
+            "saprophyte",
+            "predator"
+          ],
+          "answer": 2,
+          "hint": "Nutrition.",
+          "explain": "Saprophyte."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The pigment that traps light energy is…",
+          "options": [
+            "chlorophyll",
+            "haemoglobin",
+            "melanin",
+            "keratin"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Chlorophyll absorbs light."
+        },
+        {
+          "q": "Night blindness is caused by lack of…",
+          "options": [
+            "vitamin C",
+            "vitamin A",
+            "vitamin D",
+            "vitamin K"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Vitamin A aids vision."
+        },
+        {
+          "q": "The test for fat is the…",
+          "options": [
+            "iodine test",
+            "Benedict’s test",
+            "grease spot or emulsion test",
+            "Biuret test"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Fat leaves a translucent spot."
+        },
+        {
+          "q": "Beriberi is caused by lack of…",
+          "options": [
+            "vitamin C",
+            "iron",
+            "vitamin B1 (thiamine)",
+            "calcium"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Thiamine deficiency."
+        },
+        {
+          "q": "An organism living on a host and harming it is a…",
+          "options": [
+            "saprophyte",
+            "parasite",
+            "autotroph",
+            "producer"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Parasites harm hosts."
+        },
+        {
+          "q": "Goitre is linked to lack of…",
+          "options": [
+            "iron",
+            "calcium",
+            "iodine",
+            "vitamin C"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Iodine is needed by the thyroid."
+        },
+        {
+          "q": "A balanced diet contains…",
+          "options": [
+            "only protein",
+            "all food classes in the right amounts",
+            "only carbohydrates",
+            "only fats"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Balance is key."
+        },
+        {
+          "q": "Starch is made of many units of…",
+          "options": [
+            "amino acids",
+            "fatty acids",
+            "glycerol only",
+            "glucose"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Starch is a glucose polymer."
         }
       ]
     },
@@ -417,6 +1070,224 @@
           "answer": 1,
           "hint": "Tiny air sacs.",
           "explain": "In the alveoli."
+        },
+        {
+          "q": "Phloem transports…",
+          "options": [
+            "manufactured food",
+            "water only",
+            "oxygen",
+            "urine"
+          ],
+          "answer": 0,
+          "hint": "Plants.",
+          "explain": "Food."
+        },
+        {
+          "q": "Loss of water vapour from leaves is…",
+          "options": [
+            "transpiration",
+            "translocation",
+            "guttation",
+            "respiration"
+          ],
+          "answer": 0,
+          "hint": "Plants.",
+          "explain": "Transpiration."
+        },
+        {
+          "q": "Veins carry blood…",
+          "options": [
+            "away from the heart",
+            "only to lungs",
+            "to the heart",
+            "only to legs"
+          ],
+          "answer": 2,
+          "hint": "Vessels.",
+          "explain": "To the heart."
+        },
+        {
+          "q": "Capillaries are…",
+          "options": [
+            "very thin-walled vessels for exchange",
+            "thick muscular arteries",
+            "heart valves",
+            "lymph nodes"
+          ],
+          "answer": 0,
+          "hint": "Vessels.",
+          "explain": "Capillaries."
+        },
+        {
+          "q": "Aerobic respiration releases energy and produces carbon dioxide and…",
+          "options": [
+            "lactic acid",
+            "alcohol",
+            "water",
+            "oxygen"
+          ],
+          "answer": 2,
+          "hint": "Respiration.",
+          "explain": "Water."
+        },
+        {
+          "q": "Anaerobic respiration in muscles produces…",
+          "options": [
+            "lactic acid",
+            "alcohol",
+            "oxygen",
+            "urea"
+          ],
+          "answer": 0,
+          "hint": "Respiration.",
+          "explain": "Lactic acid."
+        },
+        {
+          "q": "White blood cells protect the body by…",
+          "options": [
+            "fighting infection",
+            "carrying oxygen",
+            "clotting only",
+            "making urea"
+          ],
+          "answer": 0,
+          "hint": "Blood.",
+          "explain": "Defence."
+        },
+        {
+          "q": "The movement of food in phloem is…",
+          "options": [
+            "transpiration",
+            "osmosis only",
+            "guttation",
+            "translocation"
+          ],
+          "answer": 3,
+          "hint": "Plants.",
+          "explain": "Translocation."
+        },
+        {
+          "q": "The heart chamber that pumps blood to the body is the…",
+          "options": [
+            "right atrium",
+            "right ventricle",
+            "left ventricle",
+            "left atrium"
+          ],
+          "answer": 2,
+          "hint": "Heart.",
+          "explain": "Left ventricle."
+        },
+        {
+          "q": "Wind increases the rate of…",
+          "options": [
+            "transpiration",
+            "photosynthesis only",
+            "germination",
+            "pollination only"
+          ],
+          "answer": 0,
+          "hint": "Plants.",
+          "explain": "Transpiration."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Water moves up the xylem mainly due to…",
+          "options": [
+            "gravity",
+            "transpiration pull",
+            "phloem pressure",
+            "active pumping by leaves"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Evaporation pulls water."
+        },
+        {
+          "q": "The liquid part of blood is…",
+          "options": [
+            "platelets",
+            "plasma",
+            "haemoglobin",
+            "lymph only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Plasma carries dissolved substances."
+        },
+        {
+          "q": "Red blood cells carry…",
+          "options": [
+            "antibodies",
+            "hormones only",
+            "urea only",
+            "oxygen"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Haemoglobin binds oxygen."
+        },
+        {
+          "q": "Which releases the most energy per glucose?",
+          "options": [
+            "aerobic respiration",
+            "anaerobic respiration in yeast",
+            "anaerobic respiration in muscle",
+            "fermentation"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Oxygen allows full breakdown."
+        },
+        {
+          "q": "The potometer measures…",
+          "options": [
+            "blood pressure",
+            "rate of water uptake (transpiration)",
+            "heart rate",
+            "light"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "It tracks water uptake."
+        },
+        {
+          "q": "The main artery of the body is the…",
+          "options": [
+            "vena cava",
+            "pulmonary vein",
+            "carotid vein",
+            "aorta"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The aorta leaves the left ventricle."
+        },
+        {
+          "q": "Oxygen debt after exercise is repaid by…",
+          "options": [
+            "sleeping only",
+            "breathing deeply to break down lactic acid",
+            "eating salt",
+            "drinking alcohol"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Extra oxygen removes lactic acid."
+        },
+        {
+          "q": "Guard cells control the opening of…",
+          "options": [
+            "lenticels",
+            "root hairs",
+            "stomata",
+            "xylem"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "They open and close stomata."
         }
       ]
     },
@@ -517,6 +1388,224 @@
           "answer": 0,
           "hint": "Comes before fertilisation.",
           "explain": "Pollination."
+        },
+        {
+          "q": "The female part of a flower is the…",
+          "options": [
+            "stamen",
+            "petal",
+            "carpel (pistil)",
+            "sepal"
+          ],
+          "answer": 2,
+          "hint": "Flower.",
+          "explain": "Carpel."
+        },
+        {
+          "q": "Pollen is produced in the…",
+          "options": [
+            "stigma",
+            "ovary",
+            "anther",
+            "style"
+          ],
+          "answer": 2,
+          "hint": "Flower.",
+          "explain": "Anther."
+        },
+        {
+          "q": "After fertilisation, the ovary becomes the…",
+          "options": [
+            "seed",
+            "flower",
+            "leaf",
+            "fruit"
+          ],
+          "answer": 3,
+          "hint": "Development.",
+          "explain": "Fruit."
+        },
+        {
+          "q": "After fertilisation, the ovule becomes the…",
+          "options": [
+            "fruit",
+            "petal",
+            "anther",
+            "seed"
+          ],
+          "answer": 3,
+          "hint": "Development.",
+          "explain": "Seed."
+        },
+        {
+          "q": "Insect-pollinated flowers usually have…",
+          "options": [
+            "bright petals and nectar",
+            "no petals",
+            "feathery stigmas",
+            "light, dry pollen in huge amounts"
+          ],
+          "answer": 0,
+          "hint": "Pollination.",
+          "explain": "Bright."
+        },
+        {
+          "q": "Male gametes in humans are made in the…",
+          "options": [
+            "ovaries",
+            "uterus",
+            "testes",
+            "placenta"
+          ],
+          "answer": 2,
+          "hint": "Human.",
+          "explain": "Testes."
+        },
+        {
+          "q": "The fetus develops in the…",
+          "options": [
+            "ovary",
+            "uterus",
+            "oviduct",
+            "vagina"
+          ],
+          "answer": 1,
+          "hint": "Human.",
+          "explain": "Uterus."
+        },
+        {
+          "q": "Asexual reproduction produces offspring that are…",
+          "options": [
+            "always different",
+            "sterile",
+            "larger",
+            "genetically identical to the parent"
+          ],
+          "answer": 3,
+          "hint": "Types.",
+          "explain": "Clones."
+        },
+        {
+          "q": "Binary fission occurs in…",
+          "options": [
+            "humans",
+            "flowering plants",
+            "bacteria and amoeba",
+            "birds"
+          ],
+          "answer": 2,
+          "hint": "Asexual.",
+          "explain": "Fission."
+        },
+        {
+          "q": "The fluid that protects the fetus is…",
+          "options": [
+            "bile",
+            "plasma",
+            "amniotic fluid",
+            "lymph"
+          ],
+          "answer": 2,
+          "hint": "Human.",
+          "explain": "Amniotic fluid."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wind-pollinated flowers have…",
+          "options": [
+            "bright petals",
+            "feathery stigmas and light pollen",
+            "nectar",
+            "scent"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Wind needs exposed parts."
+        },
+        {
+          "q": "Ovulation is the release of an egg from the…",
+          "options": [
+            "uterus",
+            "ovary",
+            "oviduct",
+            "placenta"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Eggs leave the ovary."
+        },
+        {
+          "q": "Self-pollination is transfer of pollen…",
+          "options": [
+            "to a stigma of the same flower or plant",
+            "between different species",
+            "by water only",
+            "to a leaf"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Same plant."
+        },
+        {
+          "q": "Budding is a form of asexual reproduction seen in…",
+          "options": [
+            "humans",
+            "yeast and hydra",
+            "maize",
+            "birds"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "They grow buds."
+        },
+        {
+          "q": "The umbilical cord connects the fetus to the…",
+          "options": [
+            "placenta",
+            "ovary",
+            "oviduct",
+            "cervix"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It carries blood to the placenta."
+        },
+        {
+          "q": "In humans, the sperm duct is also called the…",
+          "options": [
+            "oviduct",
+            "urethra only",
+            "ureter",
+            "vas deferens"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It carries sperm."
+        },
+        {
+          "q": "Germination needs water, oxygen and…",
+          "options": [
+            "a suitable temperature",
+            "light always",
+            "soil always",
+            "fertiliser"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Seeds need warmth."
+        },
+        {
+          "q": "The embryo in a seed is protected by the…",
+          "options": [
+            "stigma",
+            "testa (seed coat)",
+            "anther",
+            "petal"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The testa protects."
         }
       ]
     },
@@ -617,6 +1706,224 @@
           "answer": 2,
           "hint": "On the Origin of Species.",
           "explain": "Charles Darwin."
+        },
+        {
+          "q": "A gene is a…",
+          "options": [
+            "whole chromosome",
+            "section of DNA that controls a trait",
+            "cell organelle",
+            "protein only"
+          ],
+          "answer": 1,
+          "hint": "Terms.",
+          "explain": "DNA segment."
+        },
+        {
+          "q": "Alternative forms of a gene are…",
+          "options": [
+            "chromosomes",
+            "genotypes",
+            "phenotypes",
+            "alleles"
+          ],
+          "answer": 3,
+          "hint": "Terms.",
+          "explain": "Alleles."
+        },
+        {
+          "q": "An organism with Aa is…",
+          "options": [
+            "homozygous",
+            "recessive",
+            "haploid",
+            "heterozygous"
+          ],
+          "answer": 3,
+          "hint": "Terms.",
+          "explain": "Hetero."
+        },
+        {
+          "q": "Human females have sex chromosomes…",
+          "options": [
+            "XY",
+            "YY",
+            "XX",
+            "XO"
+          ],
+          "answer": 2,
+          "hint": "Sex.",
+          "explain": "XX."
+        },
+        {
+          "q": "The father of genetics is…",
+          "options": [
+            "Charles Darwin",
+            "Louis Pasteur",
+            "Gregor Mendel",
+            "Robert Hooke"
+          ],
+          "answer": 2,
+          "hint": "History.",
+          "explain": "Mendel."
+        },
+        {
+          "q": "Aa × aa gives a phenotype ratio of…",
+          "options": [
+            "3 : 1",
+            "1 : 2 : 1",
+            "1 : 1",
+            "all dominant"
+          ],
+          "answer": 2,
+          "hint": "Cross.",
+          "explain": "1:1."
+        },
+        {
+          "q": "A trait shown only when two copies of the allele are present is…",
+          "options": [
+            "recessive",
+            "dominant",
+            "codominant",
+            "lethal always"
+          ],
+          "answer": 0,
+          "hint": "Terms.",
+          "explain": "Recessive."
+        },
+        {
+          "q": "Sickle cell anaemia occurs in people with genotype…",
+          "options": [
+            "AA",
+            "SS",
+            "AS",
+            "AO"
+          ],
+          "answer": 1,
+          "hint": "Genetics.",
+          "explain": "SS."
+        },
+        {
+          "q": "A sudden change in genetic material is a…",
+          "options": [
+            "adaptation",
+            "selection",
+            "variation only",
+            "mutation"
+          ],
+          "answer": 3,
+          "hint": "Terms.",
+          "explain": "Mutation."
+        },
+        {
+          "q": "Lamarck’s theory is based on…",
+          "options": [
+            "natural selection",
+            "mutation",
+            "genetics",
+            "use and disuse of organs"
+          ],
+          "answer": 3,
+          "hint": "Evolution.",
+          "explain": "Use/disuse."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Two AS parents have what chance of an SS child?",
+          "options": [
+            "1 in 2",
+            "1 in 4 (25%)",
+            "0%",
+            "100%"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "AS × AS gives 1 SS in 4."
+        },
+        {
+          "q": "The genotype AA × aa gives offspring that are all…",
+          "options": [
+            "AA",
+            "Aa",
+            "aa",
+            "a mixture of AA and aa"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Each parent gives one allele."
+        },
+        {
+          "q": "The physical expression of genes is the…",
+          "options": [
+            "phenotype",
+            "genotype",
+            "allele",
+            "chromosome"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "What you see."
+        },
+        {
+          "q": "The sex of a child is determined by the…",
+          "options": [
+            "mother’s egg only",
+            "diet",
+            "climate",
+            "father’s sperm (X or Y)"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Sperm carries X or Y."
+        },
+        {
+          "q": "Haemophilia is an example of a…",
+          "options": [
+            "blood group",
+            "continuous variation",
+            "sex-linked trait",
+            "acquired trait"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It is carried on the X chromosome."
+        },
+        {
+          "q": "DNA is found mainly in the…",
+          "options": [
+            "cell wall",
+            "vacuole",
+            "nucleus",
+            "cytoplasm only"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Chromosomes are in the nucleus."
+        },
+        {
+          "q": "Fossils provide evidence for…",
+          "options": [
+            "photosynthesis",
+            "digestion",
+            "osmosis",
+            "evolution"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "They show change over time."
+        },
+        {
+          "q": "In blood groups, A and B alleles are…",
+          "options": [
+            "recessive",
+            "mutations",
+            "codominant",
+            "sex-linked"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Both are expressed in AB."
         }
       ]
     },
@@ -717,6 +2024,224 @@
           "answer": 3,
           "hint": "Conservation area.",
           "explain": "Yankari Game Reserve in Bauchi State."
+        },
+        {
+          "q": "The place where an organism lives is its…",
+          "options": [
+            "niche",
+            "population",
+            "habitat",
+            "community"
+          ],
+          "answer": 2,
+          "hint": "Terms.",
+          "explain": "Habitat."
+        },
+        {
+          "q": "All the organisms of one species in an area form a…",
+          "options": [
+            "community",
+            "population",
+            "ecosystem",
+            "biome"
+          ],
+          "answer": 1,
+          "hint": "Terms.",
+          "explain": "Population."
+        },
+        {
+          "q": "All the populations in an area form a…",
+          "options": [
+            "community",
+            "species",
+            "habitat",
+            "niche"
+          ],
+          "answer": 0,
+          "hint": "Terms.",
+          "explain": "Community."
+        },
+        {
+          "q": "Energy flow in an ecosystem begins with…",
+          "options": [
+            "decomposers",
+            "carnivores",
+            "the sun",
+            "soil"
+          ],
+          "answer": 2,
+          "hint": "Energy.",
+          "explain": "Sun."
+        },
+        {
+          "q": "A carnivore that eats herbivores is a…",
+          "options": [
+            "producer",
+            "primary consumer",
+            "secondary consumer",
+            "decomposer"
+          ],
+          "answer": 2,
+          "hint": "Food chain.",
+          "explain": "Secondary."
+        },
+        {
+          "q": "About ___ of energy passes from one trophic level to the next.",
+          "options": [
+            "50%",
+            "10%",
+            "90%",
+            "100%"
+          ],
+          "answer": 1,
+          "hint": "Energy.",
+          "explain": "10%."
+        },
+        {
+          "q": "Converting nitrogen gas into nitrates in the soil is…",
+          "options": [
+            "denitrification",
+            "nitrogen fixation",
+            "decay",
+            "respiration"
+          ],
+          "answer": 1,
+          "hint": "Cycle.",
+          "explain": "Fixation."
+        },
+        {
+          "q": "Converting nitrates back to nitrogen gas is…",
+          "options": [
+            "denitrification",
+            "nitrification",
+            "fixation",
+            "photosynthesis"
+          ],
+          "answer": 0,
+          "hint": "Cycle.",
+          "explain": "Denitrification."
+        },
+        {
+          "q": "The greenhouse effect is increased by…",
+          "options": [
+            "oxygen only",
+            "nitrogen",
+            "argon",
+            "carbon dioxide and methane"
+          ],
+          "answer": 3,
+          "hint": "Pollution.",
+          "explain": "CO₂."
+        },
+        {
+          "q": "Conservation of wildlife protects…",
+          "options": [
+            "pollution",
+            "deforestation",
+            "erosion",
+            "biodiversity"
+          ],
+          "answer": 3,
+          "hint": "Conservation.",
+          "explain": "Biodiversity."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A food web is made of…",
+          "options": [
+            "one food chain",
+            "many interlinked food chains",
+            "only producers",
+            "only decomposers"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Chains link into webs."
+        },
+        {
+          "q": "The role of an organism in its habitat is its…",
+          "options": [
+            "population",
+            "biome",
+            "niche",
+            "community"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Niche = role."
+        },
+        {
+          "q": "Plants take in carbon dioxide during…",
+          "options": [
+            "respiration",
+            "photosynthesis",
+            "transpiration",
+            "decay"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "CO₂ is fixed into sugar."
+        },
+        {
+          "q": "Nitrifying bacteria convert ammonia into…",
+          "options": [
+            "nitrites and nitrates",
+            "nitrogen gas",
+            "urea",
+            "proteins"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Nitrification makes nitrates."
+        },
+        {
+          "q": "Acid rain is mainly caused by…",
+          "options": [
+            "oxygen",
+            "water vapour",
+            "argon",
+            "sulphur dioxide and nitrogen oxides"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "These gases form acids."
+        },
+        {
+          "q": "A pyramid of numbers shows…",
+          "options": [
+            "energy only",
+            "rainfall",
+            "soil types",
+            "numbers of organisms at each trophic level"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It counts organisms."
+        },
+        {
+          "q": "Eutrophication is caused by…",
+          "options": [
+            "excess fertiliser entering water",
+            "low rainfall",
+            "cold weather",
+            "planting trees"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Nutrients cause algal blooms."
+        },
+        {
+          "q": "Which is a renewable resource?",
+          "options": [
+            "coal",
+            "forests (if managed)",
+            "crude oil",
+            "natural gas"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Trees can be replanted."
         }
       ]
     },
@@ -817,6 +2342,224 @@
           "answer": 1,
           "hint": "You set it.",
           "explain": "The independent variable."
+        },
+        {
+          "q": "Eyepiece ×10 and objective ×10 give…",
+          "options": [
+            "×20",
+            "×1",
+            "×1,000",
+            "×100"
+          ],
+          "answer": 3,
+          "hint": "Magnification.",
+          "explain": "10 × 10."
+        },
+        {
+          "q": "Drawing 12 cm, specimen 3 cm. Magnification =",
+          "options": [
+            "×36",
+            "×4",
+            "×9",
+            "×15"
+          ],
+          "answer": 1,
+          "hint": "Formula.",
+          "explain": "12 ÷ 3."
+        },
+        {
+          "q": "Label lines in a drawing should be…",
+          "options": [
+            "wavy",
+            "ruled and not crossing",
+            "crossing",
+            "shaded"
+          ],
+          "answer": 1,
+          "hint": "Drawing.",
+          "explain": "Ruled."
+        },
+        {
+          "q": "A control in an experiment is used to…",
+          "options": [
+            "change the variable",
+            "cause errors",
+            "save time only",
+            "compare results"
+          ],
+          "answer": 3,
+          "hint": "Design.",
+          "explain": "Comparison."
+        },
+        {
+          "q": "The variable you measure is the…",
+          "options": [
+            "independent variable",
+            "controlled variable",
+            "dependent variable",
+            "constant"
+          ],
+          "answer": 2,
+          "hint": "Design.",
+          "explain": "Dependent."
+        },
+        {
+          "q": "Repeating an experiment improves…",
+          "options": [
+            "colour",
+            "error",
+            "reliability",
+            "bias"
+          ],
+          "answer": 2,
+          "hint": "Design.",
+          "explain": "Reliability."
+        },
+        {
+          "q": "A slide specimen is covered with a…",
+          "options": [
+            "cover slip",
+            "test tube",
+            "petri dish lid",
+            "beaker"
+          ],
+          "answer": 0,
+          "hint": "Equipment.",
+          "explain": "Cover slip."
+        },
+        {
+          "q": "Iodine stains onion cells to show the…",
+          "options": [
+            "chloroplasts",
+            "mitochondria",
+            "cell wall only",
+            "nucleus"
+          ],
+          "answer": 3,
+          "hint": "Staining.",
+          "explain": "Nucleus."
+        },
+        {
+          "q": "In a table, units should be placed in the…",
+          "options": [
+            "each cell",
+            "column headings",
+            "the title only",
+            "nowhere"
+          ],
+          "answer": 1,
+          "hint": "Tables.",
+          "explain": "Headings."
+        },
+        {
+          "q": "On a graph, the independent variable goes on the…",
+          "options": [
+            "y-axis",
+            "title",
+            "key",
+            "x-axis"
+          ],
+          "answer": 3,
+          "hint": "Graphs.",
+          "explain": "x-axis."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Eyepiece ×5 and objective ×40 give…",
+          "options": [
+            "×45",
+            "×200",
+            "×8",
+            "×400"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "5 × 40."
+        },
+        {
+          "q": "Drawing 20 cm, magnification ×4. Actual size =",
+          "options": [
+            "80 cm",
+            "24 cm",
+            "5 cm",
+            "16 cm"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "20 ÷ 4."
+        },
+        {
+          "q": "Variables kept the same in a fair test are…",
+          "options": [
+            "controlled variables",
+            "dependent variables",
+            "independent variables",
+            "results"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "They are held constant."
+        },
+        {
+          "q": "A hand lens is used to…",
+          "options": [
+            "heat specimens",
+            "cut specimens",
+            "weigh specimens",
+            "magnify small specimens"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It enlarges objects."
+        },
+        {
+          "q": "The fine adjustment knob is used to…",
+          "options": [
+            "move the slide",
+            "change the lens",
+            "switch on the light",
+            "sharpen the focus"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It focuses finely."
+        },
+        {
+          "q": "A specimen preserved in formalin is usually kept in a…",
+          "options": [
+            "Bunsen burner",
+            "crucible",
+            "specimen bottle",
+            "funnel"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Bottles hold preserved specimens."
+        },
+        {
+          "q": "A good biological drawing should have a…",
+          "options": [
+            "shaded background",
+            "colours",
+            "arrows everywhere",
+            "title and magnification"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Titles and scale are required."
+        },
+        {
+          "q": "An anomalous result is one that…",
+          "options": [
+            "is the average",
+            "does not fit the pattern",
+            "is the control",
+            "is always correct"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Anomalies stand out."
         }
       ]
     },
@@ -915,6 +2658,224 @@
           "answer": 1,
           "hint": "Apart.",
           "explain": "Anaphase."
+        },
+        {
+          "q": "The stage where the nuclear membrane breaks down and chromosomes condense is…",
+          "options": [
+            "anaphase",
+            "telophase",
+            "prophase",
+            "interphase"
+          ],
+          "answer": 2,
+          "hint": "Stages.",
+          "explain": "Prophase."
+        },
+        {
+          "q": "Two new nuclei form during…",
+          "options": [
+            "prophase",
+            "telophase",
+            "metaphase",
+            "anaphase"
+          ],
+          "answer": 1,
+          "hint": "Stages.",
+          "explain": "Telophase."
+        },
+        {
+          "q": "Division of the cytoplasm is…",
+          "options": [
+            "cytokinesis",
+            "karyokinesis",
+            "crossing over",
+            "replication"
+          ],
+          "answer": 0,
+          "hint": "Term.",
+          "explain": "Cytokinesis."
+        },
+        {
+          "q": "DNA replicates during…",
+          "options": [
+            "metaphase",
+            "interphase",
+            "anaphase",
+            "telophase"
+          ],
+          "answer": 1,
+          "hint": "Stages.",
+          "explain": "Interphase."
+        },
+        {
+          "q": "Mitosis is important for…",
+          "options": [
+            "making gametes only",
+            "growth and repair",
+            "variation only",
+            "halving chromosomes"
+          ],
+          "answer": 1,
+          "hint": "Role.",
+          "explain": "Growth."
+        },
+        {
+          "q": "Meiosis takes place in the…",
+          "options": [
+            "skin",
+            "reproductive organs",
+            "liver",
+            "heart"
+          ],
+          "answer": 1,
+          "hint": "Location.",
+          "explain": "Gonads."
+        },
+        {
+          "q": "A human body cell has…",
+          "options": [
+            "46 chromosomes",
+            "23 chromosomes",
+            "92 chromosomes",
+            "12 chromosomes"
+          ],
+          "answer": 0,
+          "hint": "Number.",
+          "explain": "46."
+        },
+        {
+          "q": "A human gamete has…",
+          "options": [
+            "23 chromosomes",
+            "46",
+            "92",
+            "2"
+          ],
+          "answer": 0,
+          "hint": "Number.",
+          "explain": "23."
+        },
+        {
+          "q": "Pairing of homologous chromosomes occurs in…",
+          "options": [
+            "mitosis",
+            "meiosis I",
+            "interphase only",
+            "cytokinesis"
+          ],
+          "answer": 1,
+          "hint": "Meiosis.",
+          "explain": "Meiosis I."
+        },
+        {
+          "q": "The spindle fibres attach to chromosomes at the…",
+          "options": [
+            "nucleolus",
+            "cell wall",
+            "ribosome",
+            "centromere"
+          ],
+          "answer": 3,
+          "hint": "Structure.",
+          "explain": "Centromere."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Mitosis produces…",
+          "options": [
+            "two diploid identical cells",
+            "four haploid cells",
+            "two haploid cells",
+            "one cell"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Mitosis copies cells."
+        },
+        {
+          "q": "Meiosis produces how many daughter cells?",
+          "options": [
+            "two",
+            "four",
+            "one",
+            "eight"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Two divisions give four."
+        },
+        {
+          "q": "The diploid number is represented as…",
+          "options": [
+            "n",
+            "3n",
+            "2n",
+            "4n"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Diploid = two sets."
+        },
+        {
+          "q": "Uncontrolled mitosis can lead to…",
+          "options": [
+            "variation",
+            "gamete formation",
+            "fertilisation",
+            "cancer"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Tumours grow."
+        },
+        {
+          "q": "Independent assortment occurs during…",
+          "options": [
+            "mitosis",
+            "meiosis",
+            "interphase",
+            "cytokinesis only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "It shuffles chromosomes."
+        },
+        {
+          "q": "Fertilisation restores the…",
+          "options": [
+            "haploid number",
+            "triploid number",
+            "zero",
+            "diploid number"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "n + n = 2n."
+        },
+        {
+          "q": "Asexual reproduction relies on…",
+          "options": [
+            "meiosis",
+            "mitosis",
+            "fertilisation",
+            "crossing over"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Offspring are copies."
+        },
+        {
+          "q": "In plant cells, cytokinesis forms a…",
+          "options": [
+            "cell plate",
+            "cleavage furrow",
+            "spindle",
+            "nucleolus"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "A new wall forms."
         }
       ]
     },
@@ -1013,6 +2974,224 @@
           "answer": 3,
           "hint": "Lipids.",
           "explain": "Fats."
+        },
+        {
+          "q": "Enzymes speed up reactions by…",
+          "options": [
+            "raising temperature",
+            "being used up",
+            "lowering activation energy",
+            "adding energy"
+          ],
+          "answer": 2,
+          "hint": "Mechanism.",
+          "explain": "Activation energy."
+        },
+        {
+          "q": "The substance an enzyme acts on is the…",
+          "options": [
+            "product",
+            "inhibitor",
+            "substrate",
+            "cofactor"
+          ],
+          "answer": 2,
+          "hint": "Terms.",
+          "explain": "Substrate."
+        },
+        {
+          "q": "The part of an enzyme where the substrate binds is the…",
+          "options": [
+            "nucleus",
+            "active site",
+            "cell wall",
+            "ribosome"
+          ],
+          "answer": 1,
+          "hint": "Terms.",
+          "explain": "Active site."
+        },
+        {
+          "q": "Human enzymes work best at about…",
+          "options": [
+            "0 °C",
+            "100 °C",
+            "60 °C",
+            "37 °C"
+          ],
+          "answer": 3,
+          "hint": "Temperature.",
+          "explain": "Body temperature."
+        },
+        {
+          "q": "Enzymes can be used again because they are…",
+          "options": [
+            "destroyed each time",
+            "made of fat",
+            "living",
+            "not used up in the reaction"
+          ],
+          "answer": 3,
+          "hint": "Property.",
+          "explain": "Reusable."
+        },
+        {
+          "q": "Trypsin digests…",
+          "options": [
+            "proteins",
+            "starch",
+            "fats",
+            "cellulose"
+          ],
+          "answer": 0,
+          "hint": "Enzyme.",
+          "explain": "Proteins."
+        },
+        {
+          "q": "Maltase breaks maltose into…",
+          "options": [
+            "glucose",
+            "amino acids",
+            "fatty acids",
+            "sucrose"
+          ],
+          "answer": 0,
+          "hint": "Enzyme.",
+          "explain": "Glucose."
+        },
+        {
+          "q": "Low temperature makes enzymes…",
+          "options": [
+            "denatured permanently",
+            "work faster",
+            "work slowly (inactive)",
+            "explode"
+          ],
+          "answer": 2,
+          "hint": "Temperature.",
+          "explain": "Slow."
+        },
+        {
+          "q": "Salivary amylase works best in…",
+          "options": [
+            "strong acid",
+            "neutral to slightly alkaline conditions",
+            "strong alkali",
+            "boiling water"
+          ],
+          "answer": 1,
+          "hint": "pH.",
+          "explain": "Neutral."
+        },
+        {
+          "q": "Enzymes used in washing powders are…",
+          "options": [
+            "inorganic catalysts",
+            "biological detergents",
+            "antibiotics",
+            "hormones"
+          ],
+          "answer": 1,
+          "hint": "Use.",
+          "explain": "Biological."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The lock-and-key model explains enzyme…",
+          "options": [
+            "denaturation",
+            "temperature range",
+            "colour",
+            "specificity"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "One enzyme fits one substrate."
+        },
+        {
+          "q": "Increasing temperature above the optimum causes enzymes to…",
+          "options": [
+            "work faster forever",
+            "denature",
+            "multiply",
+            "split cells"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Shape is lost."
+        },
+        {
+          "q": "Protease breaks proteins into…",
+          "options": [
+            "amino acids",
+            "glucose",
+            "fatty acids",
+            "glycerol only"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Proteins are made of amino acids."
+        },
+        {
+          "q": "Enzymes are…",
+          "options": [
+            "hormones",
+            "biological catalysts",
+            "vitamins",
+            "minerals"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "They speed up reactions."
+        },
+        {
+          "q": "Catalase breaks down hydrogen peroxide into…",
+          "options": [
+            "carbon dioxide",
+            "water and oxygen",
+            "glucose",
+            "ammonia"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "2H₂O₂ → 2H₂O + O₂."
+        },
+        {
+          "q": "Pepsin is produced in the…",
+          "options": [
+            "mouth",
+            "small intestine",
+            "stomach",
+            "liver"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Gastric glands make pepsin."
+        },
+        {
+          "q": "A substance that slows enzyme activity is an…",
+          "options": [
+            "activator",
+            "inhibitor",
+            "substrate",
+            "product"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Inhibitors block activity."
+        },
+        {
+          "q": "Enzymes that work inside cells are…",
+          "options": [
+            "extracellular",
+            "inorganic",
+            "synthetic",
+            "intracellular"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "They act within cells."
         }
       ]
     },
@@ -1111,6 +3290,224 @@
           "answer": 3,
           "hint": "Pores.",
           "explain": "Stomata."
+        },
+        {
+          "q": "The light stage produces ATP, NADPH and…",
+          "options": [
+            "glucose",
+            "oxygen",
+            "carbon dioxide",
+            "starch"
+          ],
+          "answer": 1,
+          "hint": "Light stage.",
+          "explain": "Oxygen."
+        },
+        {
+          "q": "The light stage takes place in the…",
+          "options": [
+            "stroma",
+            "grana (thylakoids)",
+            "nucleus",
+            "cytoplasm"
+          ],
+          "answer": 1,
+          "hint": "Location.",
+          "explain": "Grana."
+        },
+        {
+          "q": "The dark stage fixes…",
+          "options": [
+            "oxygen",
+            "water",
+            "nitrogen",
+            "carbon dioxide"
+          ],
+          "answer": 3,
+          "hint": "Dark stage.",
+          "explain": "CO₂."
+        },
+        {
+          "q": "The dark stage is also called the…",
+          "options": [
+            "Krebs cycle",
+            "Calvin cycle",
+            "glycolysis",
+            "urea cycle"
+          ],
+          "answer": 1,
+          "hint": "Name.",
+          "explain": "Calvin."
+        },
+        {
+          "q": "Glucose made in photosynthesis is stored as…",
+          "options": [
+            "glycogen",
+            "fat only",
+            "protein",
+            "starch"
+          ],
+          "answer": 3,
+          "hint": "Storage.",
+          "explain": "Starch."
+        },
+        {
+          "q": "Destarching a plant is done by…",
+          "options": [
+            "watering it",
+            "adding fertiliser",
+            "keeping it in the dark for 48 hours",
+            "exposing it to light"
+          ],
+          "answer": 2,
+          "hint": "Experiment.",
+          "explain": "Darkness."
+        },
+        {
+          "q": "Variegated leaves show that photosynthesis needs…",
+          "options": [
+            "water",
+            "oxygen",
+            "soil",
+            "chlorophyll"
+          ],
+          "answer": 3,
+          "hint": "Experiment.",
+          "explain": "Chlorophyll."
+        },
+        {
+          "q": "Sodium hydroxide in an experiment removes…",
+          "options": [
+            "oxygen",
+            "water",
+            "carbon dioxide",
+            "light"
+          ],
+          "answer": 2,
+          "hint": "Experiment.",
+          "explain": "Absorbs CO₂."
+        },
+        {
+          "q": "Palisade cells are found in the…",
+          "options": [
+            "roots",
+            "upper part of the leaf",
+            "stem",
+            "flower"
+          ],
+          "answer": 1,
+          "hint": "Leaf.",
+          "explain": "Upper leaf."
+        },
+        {
+          "q": "Increasing light intensity raises the rate of photosynthesis until…",
+          "options": [
+            "another factor becomes limiting",
+            "the plant dies",
+            "it reaches zero",
+            "water boils"
+          ],
+          "answer": 0,
+          "hint": "Limiting factors.",
+          "explain": "Plateau."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The oxygen released in photosynthesis comes from…",
+          "options": [
+            "carbon dioxide",
+            "water",
+            "glucose",
+            "chlorophyll"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Photolysis splits water."
+        },
+        {
+          "q": "The enzyme that fixes CO₂ in the Calvin cycle is…",
+          "options": [
+            "amylase",
+            "pepsin",
+            "catalase",
+            "RuBisCO"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "RuBisCO fixes carbon."
+        },
+        {
+          "q": "Starch in a leaf is tested with…",
+          "options": [
+            "Benedict’s solution",
+            "Biuret reagent",
+            "limewater",
+            "iodine solution"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Iodine turns blue-black."
+        },
+        {
+          "q": "The dark stage needs products of the light stage: ATP and…",
+          "options": [
+            "oxygen",
+            "glucose",
+            "water",
+            "NADPH"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "They power the Calvin cycle."
+        },
+        {
+          "q": "The overall equation of photosynthesis produces glucose and…",
+          "options": [
+            "carbon dioxide",
+            "oxygen",
+            "water only",
+            "nitrogen"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂."
+        },
+        {
+          "q": "Why is a leaf boiled in alcohol during the starch test?",
+          "options": [
+            "to add starch",
+            "to kill iodine",
+            "to add colour",
+            "to remove chlorophyll"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Decolourising shows the result."
+        },
+        {
+          "q": "The gas that limits photosynthesis on a bright warm day is usually…",
+          "options": [
+            "oxygen",
+            "nitrogen",
+            "argon",
+            "carbon dioxide"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "CO₂ is often limiting."
+        },
+        {
+          "q": "Stomata are mostly found on the…",
+          "options": [
+            "upper surface only",
+            "lower surface of leaves",
+            "roots",
+            "flowers"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "This reduces water loss."
         }
       ]
     },
@@ -1209,6 +3606,224 @@
           "answer": 2,
           "hint": "Lymph.",
           "explain": "Lacteals."
+        },
+        {
+          "q": "Digestion begins in the…",
+          "options": [
+            "stomach",
+            "small intestine",
+            "mouth",
+            "large intestine"
+          ],
+          "answer": 2,
+          "hint": "Start.",
+          "explain": "Mouth."
+        },
+        {
+          "q": "Salivary amylase digests…",
+          "options": [
+            "protein",
+            "fat",
+            "starch",
+            "cellulose"
+          ],
+          "answer": 2,
+          "hint": "Enzyme.",
+          "explain": "Starch."
+        },
+        {
+          "q": "Hydrochloric acid in the stomach…",
+          "options": [
+            "digests fat",
+            "kills germs and activates pepsin",
+            "absorbs water",
+            "makes bile"
+          ],
+          "answer": 1,
+          "hint": "Stomach.",
+          "explain": "Kills germs."
+        },
+        {
+          "q": "Bile is stored in the…",
+          "options": [
+            "pancreas",
+            "gall bladder",
+            "stomach",
+            "appendix"
+          ],
+          "answer": 1,
+          "hint": "Bile.",
+          "explain": "Gall bladder."
+        },
+        {
+          "q": "Villi increase the…",
+          "options": [
+            "acidity",
+            "length of the stomach",
+            "size of teeth",
+            "surface area for absorption"
+          ],
+          "answer": 3,
+          "hint": "Absorption.",
+          "explain": "Surface area."
+        },
+        {
+          "q": "The pancreas releases enzymes into the…",
+          "options": [
+            "stomach",
+            "duodenum",
+            "oesophagus",
+            "rectum"
+          ],
+          "answer": 1,
+          "hint": "Pancreas.",
+          "explain": "Duodenum."
+        },
+        {
+          "q": "Chewing food is…",
+          "options": [
+            "mechanical digestion",
+            "chemical digestion",
+            "absorption",
+            "egestion"
+          ],
+          "answer": 0,
+          "hint": "Type.",
+          "explain": "Mechanical."
+        },
+        {
+          "q": "Removal of undigested food is…",
+          "options": [
+            "excretion",
+            "absorption",
+            "ingestion",
+            "egestion"
+          ],
+          "answer": 3,
+          "hint": "Process.",
+          "explain": "Egestion."
+        },
+        {
+          "q": "The food pipe is the…",
+          "options": [
+            "trachea",
+            "oesophagus",
+            "duodenum",
+            "colon"
+          ],
+          "answer": 1,
+          "hint": "Structure.",
+          "explain": "Oesophagus."
+        },
+        {
+          "q": "Glucose is absorbed into the…",
+          "options": [
+            "lacteals only",
+            "blood capillaries of the villi",
+            "stomach wall only",
+            "colon only"
+          ],
+          "answer": 1,
+          "hint": "Absorption.",
+          "explain": "Capillaries."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The ring of muscle that controls food leaving the stomach is the…",
+          "options": [
+            "epiglottis",
+            "pyloric sphincter",
+            "diaphragm",
+            "uvula"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The pyloric sphincter opens to the duodenum."
+        },
+        {
+          "q": "Bile emulsifies…",
+          "options": [
+            "proteins",
+            "starch",
+            "vitamins",
+            "fats"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It breaks fat into droplets."
+        },
+        {
+          "q": "Absorbed nutrients go to the liver through the…",
+          "options": [
+            "aorta",
+            "pulmonary vein",
+            "renal artery",
+            "hepatic portal vein"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The portal vein drains the gut."
+        },
+        {
+          "q": "The flap that stops food entering the windpipe is the…",
+          "options": [
+            "uvula",
+            "epiglottis",
+            "tongue",
+            "sphincter"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "It covers the trachea."
+        },
+        {
+          "q": "The enamel of teeth is made mainly of…",
+          "options": [
+            "protein",
+            "calcium salts",
+            "fat",
+            "starch"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Enamel is mineralised."
+        },
+        {
+          "q": "Lacteals in villi absorb…",
+          "options": [
+            "glucose",
+            "fatty acids and glycerol",
+            "amino acids",
+            "water only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Fats enter the lymph."
+        },
+        {
+          "q": "Teeth used for grinding are…",
+          "options": [
+            "incisors",
+            "canines",
+            "none",
+            "molars"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Molars grind food."
+        },
+        {
+          "q": "Ingestion means…",
+          "options": [
+            "removing faeces",
+            "absorbing food",
+            "digesting food",
+            "taking food into the mouth"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Ingestion = eating."
         }
       ]
     },
@@ -1307,6 +3922,224 @@
           "answer": 2,
           "hint": "Low pressure.",
           "explain": "Valves."
+        },
+        {
+          "q": "Blood leaves the right ventricle through the…",
+          "options": [
+            "aorta",
+            "pulmonary artery",
+            "vena cava",
+            "pulmonary vein"
+          ],
+          "answer": 1,
+          "hint": "Heart.",
+          "explain": "To lungs."
+        },
+        {
+          "q": "Oxygenated blood returns to the heart through the…",
+          "options": [
+            "pulmonary vein",
+            "pulmonary artery",
+            "vena cava",
+            "aorta"
+          ],
+          "answer": 0,
+          "hint": "Heart.",
+          "explain": "From lungs."
+        },
+        {
+          "q": "The valve between the left atrium and left ventricle is the…",
+          "options": [
+            "tricuspid valve",
+            "semilunar valve only",
+            "bicuspid (mitral) valve",
+            "pyloric valve"
+          ],
+          "answer": 2,
+          "hint": "Valves.",
+          "explain": "Bicuspid."
+        },
+        {
+          "q": "The heart muscle is supplied by the…",
+          "options": [
+            "pulmonary veins",
+            "coronary arteries",
+            "hepatic vein",
+            "renal artery"
+          ],
+          "answer": 1,
+          "hint": "Supply.",
+          "explain": "Coronary."
+        },
+        {
+          "q": "Blood group AB can receive blood from…",
+          "options": [
+            "only AB",
+            "only O",
+            "only A",
+            "all groups (universal recipient)"
+          ],
+          "answer": 3,
+          "hint": "Groups.",
+          "explain": "Universal recipient."
+        },
+        {
+          "q": "Antibodies are made by…",
+          "options": [
+            "red blood cells",
+            "platelets",
+            "plasma proteins only",
+            "lymphocytes"
+          ],
+          "answer": 3,
+          "hint": "Immunity.",
+          "explain": "Lymphocytes."
+        },
+        {
+          "q": "A normal resting heart rate for adults is about…",
+          "options": [
+            "72 beats per minute",
+            "20",
+            "200",
+            "5"
+          ],
+          "answer": 0,
+          "hint": "Heart.",
+          "explain": "72."
+        },
+        {
+          "q": "Blood pressure is highest in the…",
+          "options": [
+            "arteries",
+            "veins",
+            "capillaries",
+            "lymph vessels"
+          ],
+          "answer": 0,
+          "hint": "Vessels.",
+          "explain": "Arteries."
+        },
+        {
+          "q": "Lymph returns tissue fluid to the…",
+          "options": [
+            "blood",
+            "lungs",
+            "kidneys",
+            "stomach"
+          ],
+          "answer": 0,
+          "hint": "Lymph.",
+          "explain": "Blood."
+        },
+        {
+          "q": "Fibrinogen is a plasma protein involved in…",
+          "options": [
+            "carrying oxygen",
+            "digestion",
+            "clotting",
+            "immunity only"
+          ],
+          "answer": 2,
+          "hint": "Blood.",
+          "explain": "Clotting."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Blood passes through the heart twice in one circuit of the body; this is…",
+          "options": [
+            "single circulation",
+            "double circulation",
+            "open circulation",
+            "portal circulation"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Lungs and body loops."
+        },
+        {
+          "q": "The valve on the right side of the heart is the…",
+          "options": [
+            "bicuspid valve",
+            "mitral valve",
+            "pyloric valve",
+            "tricuspid valve"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Three flaps."
+        },
+        {
+          "q": "The vena cava carries…",
+          "options": [
+            "deoxygenated blood to the heart",
+            "oxygenated blood to the body",
+            "blood to the lungs",
+            "lymph"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Main vein to right atrium."
+        },
+        {
+          "q": "Which wall is thickest?",
+          "options": [
+            "left ventricle",
+            "right atrium",
+            "left atrium",
+            "right ventricle"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It pumps to the whole body."
+        },
+        {
+          "q": "Exchange of materials between blood and tissues takes place in…",
+          "options": [
+            "arteries",
+            "capillaries",
+            "veins",
+            "the aorta"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Thin walls allow exchange."
+        },
+        {
+          "q": "A person with group O blood can receive blood from group…",
+          "options": [
+            "A",
+            "B",
+            "AB",
+            "O only"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "O has anti-A and anti-B."
+        },
+        {
+          "q": "The pacemaker of the heart is the…",
+          "options": [
+            "aorta",
+            "tricuspid valve",
+            "septum",
+            "sinoatrial (SA) node"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It starts each beat."
+        },
+        {
+          "q": "Phagocytes destroy germs by…",
+          "options": [
+            "making haemoglobin",
+            "clotting",
+            "engulfing them",
+            "carrying oxygen"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Phagocytosis."
         }
       ]
     },
@@ -1405,6 +4238,224 @@
           "answer": 3,
           "hint": "Efficient.",
           "explain": "Large surface area."
+        },
+        {
+          "q": "Air passes from the trachea into the…",
+          "options": [
+            "bronchi",
+            "alveoli directly",
+            "oesophagus",
+            "stomach"
+          ],
+          "answer": 0,
+          "hint": "Pathway.",
+          "explain": "Bronchi."
+        },
+        {
+          "q": "During inhalation the ribcage moves…",
+          "options": [
+            "down and in",
+            "not at all",
+            "up and out",
+            "backwards"
+          ],
+          "answer": 2,
+          "hint": "Breathing.",
+          "explain": "Up and out."
+        },
+        {
+          "q": "Cilia in the airways…",
+          "options": [
+            "absorb oxygen",
+            "sweep mucus and dust out",
+            "digest food",
+            "make blood"
+          ],
+          "answer": 1,
+          "hint": "Defence.",
+          "explain": "Sweep."
+        },
+        {
+          "q": "Gas exchange happens by…",
+          "options": [
+            "active transport",
+            "diffusion",
+            "osmosis",
+            "filtration"
+          ],
+          "answer": 1,
+          "hint": "Process.",
+          "explain": "Diffusion."
+        },
+        {
+          "q": "Exhaled air contains more…",
+          "options": [
+            "carbon dioxide",
+            "oxygen",
+            "nitrogen gas as a percentage",
+            "argon"
+          ],
+          "answer": 0,
+          "hint": "Composition.",
+          "explain": "CO₂."
+        },
+        {
+          "q": "Plants exchange gases through stomata and…",
+          "options": [
+            "xylem",
+            "lenticels",
+            "phloem",
+            "root caps"
+          ],
+          "answer": 1,
+          "hint": "Plants.",
+          "explain": "Lenticels."
+        },
+        {
+          "q": "Smoking damages the…",
+          "options": [
+            "stomach",
+            "alveoli and cilia",
+            "kidneys",
+            "bones"
+          ],
+          "answer": 1,
+          "hint": "Health.",
+          "explain": "Lungs."
+        },
+        {
+          "q": "The ribs are moved by the…",
+          "options": [
+            "biceps",
+            "diaphragm only",
+            "abdominal muscles only",
+            "intercostal muscles"
+          ],
+          "answer": 3,
+          "hint": "Breathing.",
+          "explain": "Intercostals."
+        },
+        {
+          "q": "The windpipe is supported by rings of…",
+          "options": [
+            "bone",
+            "muscle",
+            "fat",
+            "cartilage"
+          ],
+          "answer": 3,
+          "hint": "Structure.",
+          "explain": "Cartilage."
+        },
+        {
+          "q": "Alveoli are surrounded by…",
+          "options": [
+            "thick bone",
+            "fat layers",
+            "many capillaries",
+            "cartilage"
+          ],
+          "answer": 2,
+          "hint": "Adaptation.",
+          "explain": "Capillaries."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "During inhalation the diaphragm…",
+          "options": [
+            "contracts and flattens",
+            "relaxes and domes",
+            "stays still",
+            "moves up"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It lowers pressure in the chest."
+        },
+        {
+          "q": "Limewater turns milky with…",
+          "options": [
+            "oxygen",
+            "nitrogen",
+            "hydrogen",
+            "carbon dioxide"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "CO₂ test."
+        },
+        {
+          "q": "Earthworms exchange gases through their…",
+          "options": [
+            "gills",
+            "lungs",
+            "moist skin",
+            "spiracles"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Skin is the surface."
+        },
+        {
+          "q": "Tadpoles breathe using…",
+          "options": [
+            "gills",
+            "lungs",
+            "tracheae",
+            "spiracles"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Young frogs have gills."
+        },
+        {
+          "q": "The lungs are enclosed in the…",
+          "options": [
+            "pleural membranes",
+            "pericardium",
+            "peritoneum",
+            "meninges"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Pleura reduce friction."
+        },
+        {
+          "q": "Bronchitis is inflammation of the…",
+          "options": [
+            "bronchi",
+            "alveoli",
+            "stomach",
+            "heart"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Bronchi become inflamed."
+        },
+        {
+          "q": "Tidal volume is the volume of air…",
+          "options": [
+            "in the lungs after full exhalation",
+            "breathed in a day",
+            "in one alveolus",
+            "breathed in or out in a normal breath"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Normal quiet breathing."
+        },
+        {
+          "q": "Alveoli walls are…",
+          "options": [
+            "one cell thick",
+            "very thick",
+            "made of bone",
+            "waxy"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Short diffusion distance."
         }
       ]
     },
@@ -1503,6 +4554,224 @@
           "answer": 0,
           "hint": "First stage.",
           "explain": "Cytoplasm."
+        },
+        {
+          "q": "The products of aerobic respiration are carbon dioxide, water and…",
+          "options": [
+            "lactic acid",
+            "alcohol",
+            "oxygen",
+            "energy (ATP)"
+          ],
+          "answer": 3,
+          "hint": "Products.",
+          "explain": "Energy."
+        },
+        {
+          "q": "Respiration releases energy from…",
+          "options": [
+            "food (glucose)",
+            "sunlight directly",
+            "oxygen alone",
+            "water"
+          ],
+          "answer": 0,
+          "hint": "Source.",
+          "explain": "Glucose."
+        },
+        {
+          "q": "Glycolysis breaks glucose into…",
+          "options": [
+            "lactic acid only",
+            "amino acids",
+            "starch",
+            "pyruvate"
+          ],
+          "answer": 3,
+          "hint": "Stage.",
+          "explain": "Pyruvate."
+        },
+        {
+          "q": "The Krebs cycle occurs in the…",
+          "options": [
+            "cytoplasm",
+            "nucleus",
+            "chloroplast",
+            "mitochondrial matrix"
+          ],
+          "answer": 3,
+          "hint": "Location.",
+          "explain": "Matrix."
+        },
+        {
+          "q": "Aerobic respiration yields about…",
+          "options": [
+            "2 ATP",
+            "38 ATP per glucose",
+            "100 ATP",
+            "0 ATP"
+          ],
+          "answer": 1,
+          "hint": "Yield.",
+          "explain": "36–38."
+        },
+        {
+          "q": "Anaerobic respiration yields about…",
+          "options": [
+            "2 ATP per glucose",
+            "38 ATP",
+            "100 ATP",
+            "10 ATP"
+          ],
+          "answer": 0,
+          "hint": "Yield.",
+          "explain": "2."
+        },
+        {
+          "q": "Yeast is used in baking because it produces…",
+          "options": [
+            "oxygen",
+            "lactic acid",
+            "carbon dioxide that makes dough rise",
+            "protein"
+          ],
+          "answer": 2,
+          "hint": "Use.",
+          "explain": "CO₂."
+        },
+        {
+          "q": "Muscle fatigue after hard exercise is due to…",
+          "options": [
+            "excess oxygen",
+            "too much glucose",
+            "lactic acid build-up",
+            "water"
+          ],
+          "answer": 2,
+          "hint": "Anaerobic.",
+          "explain": "Lactic acid."
+        },
+        {
+          "q": "Respiratory quotient (RQ) =",
+          "options": [
+            "O₂ used ÷ CO₂ produced",
+            "glucose ÷ ATP",
+            "CO₂ produced ÷ O₂ used",
+            "ATP ÷ glucose"
+          ],
+          "answer": 2,
+          "hint": "RQ.",
+          "explain": "CO₂/O₂."
+        },
+        {
+          "q": "ATP stands for…",
+          "options": [
+            "adenosine triphosphate",
+            "amino tri-protein",
+            "active transport protein",
+            "acid triphosphate"
+          ],
+          "answer": 0,
+          "hint": "Terms.",
+          "explain": "ATP."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Respiration takes place in…",
+          "options": [
+            "only leaves",
+            "only lungs",
+            "all living cells",
+            "only muscles"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Every cell respires."
+        },
+        {
+          "q": "The RQ for carbohydrate is about…",
+          "options": [
+            "0.7",
+            "1.0",
+            "0.9",
+            "2.0"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "CO₂ equals O₂ for glucose."
+        },
+        {
+          "q": "Anaerobic respiration in yeast is used to make…",
+          "options": [
+            "yoghurt only",
+            "cheese only",
+            "vinegar only",
+            "bread and alcoholic drinks"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Fermentation."
+        },
+        {
+          "q": "The electron transport chain is located on the…",
+          "options": [
+            "cell wall",
+            "nucleus",
+            "inner mitochondrial membrane",
+            "ribosome"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Cristae hold it."
+        },
+        {
+          "q": "Which process uses oxygen?",
+          "options": [
+            "anaerobic respiration",
+            "aerobic respiration",
+            "fermentation",
+            "glycolysis alone"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Aerobic needs O₂."
+        },
+        {
+          "q": "Germinating seeds release heat because they…",
+          "options": [
+            "photosynthesise",
+            "respire",
+            "transpire",
+            "absorb light"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Respiration releases heat."
+        },
+        {
+          "q": "Breathing differs from respiration because breathing is…",
+          "options": [
+            "release of energy in cells",
+            "digestion",
+            "movement of air in and out of the lungs",
+            "excretion"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Breathing is ventilation."
+        },
+        {
+          "q": "Mitochondria are numerous in cells that…",
+          "options": [
+            "store fat",
+            "are dead",
+            "make starch",
+            "need a lot of energy, like muscle"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Active cells need ATP."
         }
       ]
     },
@@ -1601,6 +4870,224 @@
           "answer": 0,
           "hint": "Blood sugar.",
           "explain": "Diabetes."
+        },
+        {
+          "q": "The kidneys remove urea, excess water and…",
+          "options": [
+            "glucose normally",
+            "proteins",
+            "red blood cells",
+            "excess salts"
+          ],
+          "answer": 3,
+          "hint": "Function.",
+          "explain": "Salts."
+        },
+        {
+          "q": "Urine is carried from the kidney to the bladder by the…",
+          "options": [
+            "urethra",
+            "renal vein",
+            "ureter",
+            "aorta"
+          ],
+          "answer": 2,
+          "hint": "Structure.",
+          "explain": "Ureter."
+        },
+        {
+          "q": "Urine leaves the body through the…",
+          "options": [
+            "ureter",
+            "renal artery",
+            "bladder wall",
+            "urethra"
+          ],
+          "answer": 3,
+          "hint": "Structure.",
+          "explain": "Urethra."
+        },
+        {
+          "q": "Selective reabsorption happens in the…",
+          "options": [
+            "glomerulus",
+            "bladder",
+            "urethra",
+            "renal tubules"
+          ],
+          "answer": 3,
+          "hint": "Kidney.",
+          "explain": "Tubules."
+        },
+        {
+          "q": "The skin excretes…",
+          "options": [
+            "urine",
+            "bile",
+            "sweat (water, salts, urea)",
+            "carbon dioxide mainly"
+          ],
+          "answer": 2,
+          "hint": "Organs.",
+          "explain": "Sweat."
+        },
+        {
+          "q": "ADH makes the kidney…",
+          "options": [
+            "lose more water",
+            "make glucose",
+            "reabsorb more water",
+            "stop working"
+          ],
+          "answer": 2,
+          "hint": "Hormone.",
+          "explain": "Water."
+        },
+        {
+          "q": "The liver breaks down excess amino acids by…",
+          "options": [
+            "photosynthesis",
+            "filtration",
+            "deamination",
+            "fermentation"
+          ],
+          "answer": 2,
+          "hint": "Liver.",
+          "explain": "Deamination."
+        },
+        {
+          "q": "Blood enters the kidney through the…",
+          "options": [
+            "renal vein",
+            "ureter",
+            "renal artery",
+            "urethra"
+          ],
+          "answer": 2,
+          "hint": "Blood supply.",
+          "explain": "Renal artery."
+        },
+        {
+          "q": "A kidney machine treats kidney failure by…",
+          "options": [
+            "transfusion",
+            "dialysis",
+            "vaccination",
+            "surgery only"
+          ],
+          "answer": 1,
+          "hint": "Treatment.",
+          "explain": "Dialysis."
+        },
+        {
+          "q": "Plants excrete waste through…",
+          "options": [
+            "stomata and leaf fall",
+            "kidneys",
+            "lungs",
+            "skin"
+          ],
+          "answer": 0,
+          "hint": "Plants.",
+          "explain": "Leaves."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The cup-shaped structure around the glomerulus is the…",
+          "options": [
+            "loop of Henle",
+            "ureter",
+            "Bowman’s capsule",
+            "collecting duct"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It collects filtrate."
+        },
+        {
+          "q": "Proteins are not found in normal urine because they are…",
+          "options": [
+            "too large to pass the filter",
+            "always reabsorbed",
+            "broken down in the bladder",
+            "destroyed by ADH"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Large molecules stay in blood."
+        },
+        {
+          "q": "The excretory product of the liver from haemoglobin is…",
+          "options": [
+            "bile pigments",
+            "urea only",
+            "sweat",
+            "carbon dioxide"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Bile pigments come from old red cells."
+        },
+        {
+          "q": "Excretion means…",
+          "options": [
+            "removal of metabolic waste",
+            "removal of undigested food",
+            "taking in food",
+            "breathing in"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Egestion is different."
+        },
+        {
+          "q": "The loop of Henle helps to…",
+          "options": [
+            "conserve water",
+            "filter blood",
+            "make urea",
+            "store urine"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It concentrates urine."
+        },
+        {
+          "q": "In very hot weather, urine is…",
+          "options": [
+            "small in volume and concentrated",
+            "large and dilute",
+            "absent",
+            "full of protein"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Water is lost as sweat."
+        },
+        {
+          "q": "The kidneys help control blood…",
+          "options": [
+            "sugar only",
+            "clotting",
+            "water and salt balance",
+            "colour"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "They regulate fluids."
+        },
+        {
+          "q": "Kidney stones can block the…",
+          "options": [
+            "trachea",
+            "oesophagus",
+            "aorta",
+            "ureter"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Stones block urine flow."
         }
       ]
     },
@@ -1699,6 +5186,224 @@
           "answer": 0,
           "hint": "Automatic.",
           "explain": "Reflex."
+        },
+        {
+          "q": "A neurone carrying impulses from receptors to the CNS is a…",
+          "options": [
+            "motor neurone",
+            "sensory neurone",
+            "relay neurone",
+            "effector"
+          ],
+          "answer": 1,
+          "hint": "Types.",
+          "explain": "Sensory."
+        },
+        {
+          "q": "A neurone that links sensory and motor neurones is a…",
+          "options": [
+            "effector",
+            "receptor",
+            "relay (intermediate) neurone",
+            "synapse"
+          ],
+          "answer": 2,
+          "hint": "Types.",
+          "explain": "Relay."
+        },
+        {
+          "q": "The fatty layer around nerve fibres is the…",
+          "options": [
+            "cell wall",
+            "cuticle",
+            "myelin sheath",
+            "dendrite"
+          ],
+          "answer": 2,
+          "hint": "Structure.",
+          "explain": "Myelin."
+        },
+        {
+          "q": "The cerebellum controls…",
+          "options": [
+            "thinking",
+            "heartbeat",
+            "hunger",
+            "balance and coordination"
+          ],
+          "answer": 3,
+          "hint": "Brain.",
+          "explain": "Balance."
+        },
+        {
+          "q": "The hypothalamus controls…",
+          "options": [
+            "balance",
+            "vision",
+            "body temperature and hunger",
+            "hearing"
+          ],
+          "answer": 2,
+          "hint": "Brain.",
+          "explain": "Temperature."
+        },
+        {
+          "q": "Muscles and glands that respond to impulses are…",
+          "options": [
+            "receptors",
+            "neurones",
+            "synapses",
+            "effectors"
+          ],
+          "answer": 3,
+          "hint": "Terms.",
+          "explain": "Effectors."
+        },
+        {
+          "q": "Impulses cross synapses using…",
+          "options": [
+            "blood",
+            "light",
+            "chemical neurotransmitters",
+            "sound"
+          ],
+          "answer": 2,
+          "hint": "Synapse.",
+          "explain": "Chemicals."
+        },
+        {
+          "q": "The spinal cord is protected by the…",
+          "options": [
+            "skull",
+            "vertebral column",
+            "ribs",
+            "pelvis"
+          ],
+          "answer": 1,
+          "hint": "Protection.",
+          "explain": "Vertebrae."
+        },
+        {
+          "q": "The knee-jerk is a…",
+          "options": [
+            "voluntary action",
+            "hormone response",
+            "learned skill",
+            "spinal reflex"
+          ],
+          "answer": 3,
+          "hint": "Reflex.",
+          "explain": "Spinal."
+        },
+        {
+          "q": "The brain is protected by the…",
+          "options": [
+            "ribs",
+            "skull (cranium)",
+            "vertebrae only",
+            "pelvis"
+          ],
+          "answer": 1,
+          "hint": "Protection.",
+          "explain": "Skull."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The path of a reflex action is called a…",
+          "options": [
+            "synapse",
+            "neurone",
+            "cortex",
+            "reflex arc"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Receptor → CNS → effector."
+        },
+        {
+          "q": "The central nervous system consists of the…",
+          "options": [
+            "nerves only",
+            "brain and spinal cord",
+            "heart and lungs",
+            "eyes and ears"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "CNS = brain + cord."
+        },
+        {
+          "q": "Blinking when dust enters the eye is a…",
+          "options": [
+            "voluntary action",
+            "reflex action",
+            "hormone action",
+            "conditioned reflex only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "It is automatic."
+        },
+        {
+          "q": "The long fibre carrying impulses away from the cell body is the…",
+          "options": [
+            "dendrite",
+            "synapse",
+            "axon",
+            "myelin"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Axons carry impulses away."
+        },
+        {
+          "q": "Voluntary actions are controlled by the…",
+          "options": [
+            "medulla",
+            "cerebrum",
+            "spinal cord only",
+            "cerebellum only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Conscious control."
+        },
+        {
+          "q": "Nervous responses are faster than hormonal ones because…",
+          "options": [
+            "impulses travel along nerves",
+            "hormones are slow to make only",
+            "nerves use blood",
+            "hormones travel by air"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Electrical impulses are fast."
+        },
+        {
+          "q": "The peripheral nervous system is made of…",
+          "options": [
+            "the brain only",
+            "the spinal cord only",
+            "the heart",
+            "nerves outside the brain and spinal cord"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "PNS links CNS to the body."
+        },
+        {
+          "q": "Damage to the medulla can be fatal because it controls…",
+          "options": [
+            "breathing and heartbeat",
+            "memory",
+            "balance",
+            "vision"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It controls vital functions."
         }
       ]
     },
@@ -1797,6 +5502,224 @@
           "answer": 0,
           "hint": "Lose heat.",
           "explain": "Dilate."
+        },
+        {
+          "q": "Insulin is produced by the…",
+          "options": [
+            "liver",
+            "thyroid",
+            "adrenal gland",
+            "pancreas"
+          ],
+          "answer": 3,
+          "hint": "Gland.",
+          "explain": "Pancreas."
+        },
+        {
+          "q": "Glucagon raises blood…",
+          "options": [
+            "glucose",
+            "oxygen",
+            "urea",
+            "calcium"
+          ],
+          "answer": 0,
+          "hint": "Hormone.",
+          "explain": "Glucose."
+        },
+        {
+          "q": "Thyroxine controls…",
+          "options": [
+            "blood clotting",
+            "hearing",
+            "metabolic rate",
+            "digestion only"
+          ],
+          "answer": 2,
+          "hint": "Hormone.",
+          "explain": "Metabolism."
+        },
+        {
+          "q": "Testosterone is produced in the…",
+          "options": [
+            "testes",
+            "ovaries",
+            "pancreas",
+            "thyroid"
+          ],
+          "answer": 0,
+          "hint": "Gland.",
+          "explain": "Testes."
+        },
+        {
+          "q": "Oestrogen is produced in the…",
+          "options": [
+            "ovaries",
+            "testes",
+            "pituitary",
+            "adrenal gland"
+          ],
+          "answer": 0,
+          "hint": "Gland.",
+          "explain": "Ovaries."
+        },
+        {
+          "q": "Hormones are carried in the…",
+          "options": [
+            "blood",
+            "nerves",
+            "lymph only",
+            "air"
+          ],
+          "answer": 0,
+          "hint": "Transport.",
+          "explain": "Blood."
+        },
+        {
+          "q": "Diabetes mellitus results from lack of…",
+          "options": [
+            "adrenaline",
+            "insulin",
+            "thyroxine",
+            "oestrogen"
+          ],
+          "answer": 1,
+          "hint": "Disorder.",
+          "explain": "Insulin."
+        },
+        {
+          "q": "Sweating cools the body by…",
+          "options": [
+            "evaporation",
+            "conduction",
+            "shivering",
+            "vasoconstriction"
+          ],
+          "answer": 0,
+          "hint": "Temperature.",
+          "explain": "Evaporation."
+        },
+        {
+          "q": "Shivering helps to…",
+          "options": [
+            "lose heat",
+            "lose water",
+            "generate heat",
+            "lose salt"
+          ],
+          "answer": 2,
+          "hint": "Temperature.",
+          "explain": "Heat."
+        },
+        {
+          "q": "Negative feedback means a change triggers a response that…",
+          "options": [
+            "increases the change",
+            "stops the body",
+            "has no effect",
+            "reverses the change"
+          ],
+          "answer": 3,
+          "hint": "Homeostasis.",
+          "explain": "Reverses."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Adrenaline is produced by the…",
+          "options": [
+            "pituitary",
+            "thyroid",
+            "pancreas",
+            "adrenal glands"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Adrenals sit on the kidneys."
+        },
+        {
+          "q": "Insulin lowers blood glucose by…",
+          "options": [
+            "causing the liver to store glucose as glycogen",
+            "releasing more glucose",
+            "stopping digestion",
+            "raising temperature"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Excess glucose is stored."
+        },
+        {
+          "q": "In cold weather, skin blood vessels…",
+          "options": [
+            "dilate",
+            "burst",
+            "constrict",
+            "disappear"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Less heat is lost."
+        },
+        {
+          "q": "Growth hormone is produced by the…",
+          "options": [
+            "thyroid",
+            "pancreas",
+            "testes",
+            "pituitary gland"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The pituitary makes it."
+        },
+        {
+          "q": "Endocrine glands are…",
+          "options": [
+            "always with ducts",
+            "found only in the gut",
+            "muscles",
+            "ductless"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "They secrete into the blood."
+        },
+        {
+          "q": "The hormone that prepares the uterus wall for pregnancy is…",
+          "options": [
+            "insulin",
+            "progesterone",
+            "adrenaline",
+            "glucagon"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Progesterone maintains the lining."
+        },
+        {
+          "q": "Excess thyroxine may cause…",
+          "options": [
+            "goitre from lack of iodine",
+            "high metabolic rate and weight loss",
+            "dwarfism",
+            "diabetes"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Overactive thyroid speeds metabolism."
+        },
+        {
+          "q": "Body temperature is monitored by the…",
+          "options": [
+            "cerebellum",
+            "medulla",
+            "hypothalamus",
+            "thyroid"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It acts as a thermostat."
         }
       ]
     },
@@ -1895,6 +5818,224 @@
           "answer": 0,
           "hint": "Diverging.",
           "explain": "Concave lens."
+        },
+        {
+          "q": "The lens is held by…",
+          "options": [
+            "ciliary hairs",
+            "tendons",
+            "cartilage",
+            "suspensory ligaments"
+          ],
+          "answer": 3,
+          "hint": "Eye.",
+          "explain": "Ligaments."
+        },
+        {
+          "q": "Light-sensitive cells are found in the…",
+          "options": [
+            "cornea",
+            "iris",
+            "lens",
+            "retina"
+          ],
+          "answer": 3,
+          "hint": "Eye.",
+          "explain": "Retina."
+        },
+        {
+          "q": "The pupil gets smaller in…",
+          "options": [
+            "dim light",
+            "bright light",
+            "darkness",
+            "sleep"
+          ],
+          "answer": 1,
+          "hint": "Eye.",
+          "explain": "Bright."
+        },
+        {
+          "q": "The optic nerve carries impulses to the…",
+          "options": [
+            "ear",
+            "heart",
+            "spinal cord only",
+            "brain"
+          ],
+          "answer": 3,
+          "hint": "Eye.",
+          "explain": "Brain."
+        },
+        {
+          "q": "Cone cells detect…",
+          "options": [
+            "dim light only",
+            "sound",
+            "colour",
+            "smell"
+          ],
+          "answer": 2,
+          "hint": "Eye.",
+          "explain": "Colour."
+        },
+        {
+          "q": "Long sight is corrected with a…",
+          "options": [
+            "convex (converging) lens",
+            "concave lens",
+            "plane mirror",
+            "prism"
+          ],
+          "answer": 0,
+          "hint": "Defects.",
+          "explain": "Convex."
+        },
+        {
+          "q": "The eardrum is also called the…",
+          "options": [
+            "tympanic membrane",
+            "cochlea",
+            "pinna",
+            "oval window"
+          ],
+          "answer": 0,
+          "hint": "Ear.",
+          "explain": "Tympanum."
+        },
+        {
+          "q": "The cochlea is responsible for…",
+          "options": [
+            "balance",
+            "smell",
+            "hearing",
+            "sight"
+          ],
+          "answer": 2,
+          "hint": "Ear.",
+          "explain": "Hearing."
+        },
+        {
+          "q": "The Eustachian tube connects the middle ear to the…",
+          "options": [
+            "brain",
+            "throat",
+            "outer ear",
+            "eye"
+          ],
+          "answer": 1,
+          "hint": "Ear.",
+          "explain": "Pharynx."
+        },
+        {
+          "q": "The blind spot has no…",
+          "options": [
+            "blood vessels",
+            "nerves",
+            "lens",
+            "rods or cones"
+          ],
+          "answer": 3,
+          "hint": "Eye.",
+          "explain": "No receptors."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The transparent front of the eye is the…",
+          "options": [
+            "iris",
+            "cornea",
+            "retina",
+            "sclera"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Light enters through the cornea."
+        },
+        {
+          "q": "The tough white outer coat of the eye is the…",
+          "options": [
+            "choroid",
+            "retina",
+            "lens",
+            "sclera"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Sclera protects the eye."
+        },
+        {
+          "q": "Focusing on near objects makes the lens…",
+          "options": [
+            "thicker (more convex)",
+            "thinner",
+            "flat",
+            "opaque"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Ciliary muscles contract."
+        },
+        {
+          "q": "The area of sharpest vision is the…",
+          "options": [
+            "blind spot",
+            "iris",
+            "fovea (yellow spot)",
+            "cornea"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Cones are packed there."
+        },
+        {
+          "q": "Sound waves are collected by the…",
+          "options": [
+            "cochlea",
+            "semicircular canals",
+            "pinna",
+            "eardrum only"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The outer ear funnels sound."
+        },
+        {
+          "q": "Taste buds are found on the…",
+          "options": [
+            "tongue",
+            "nose",
+            "ear",
+            "skin"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Taste receptors are on the tongue."
+        },
+        {
+          "q": "Cataract is clouding of the…",
+          "options": [
+            "retina",
+            "lens",
+            "cornea only",
+            "iris"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "A cloudy lens blurs vision."
+        },
+        {
+          "q": "The semicircular canals detect…",
+          "options": [
+            "head movement (balance)",
+            "sound pitch",
+            "light",
+            "taste"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "They sense rotation."
         }
       ]
     },
@@ -1993,6 +6134,224 @@
           "answer": 0,
           "hint": "Water.",
           "explain": "Turgor."
+        },
+        {
+          "q": "Earthworms have a…",
+          "options": [
+            "exoskeleton",
+            "endoskeleton",
+            "hydrostatic skeleton",
+            "no support"
+          ],
+          "answer": 2,
+          "hint": "Types.",
+          "explain": "Fluid."
+        },
+        {
+          "q": "Humans have an…",
+          "options": [
+            "exoskeleton",
+            "hydrostatic skeleton",
+            "endoskeleton",
+            "shell"
+          ],
+          "answer": 2,
+          "hint": "Types.",
+          "explain": "Internal."
+        },
+        {
+          "q": "The elbow is a…",
+          "options": [
+            "ball-and-socket joint",
+            "hinge joint",
+            "fixed joint",
+            "gliding joint"
+          ],
+          "answer": 1,
+          "hint": "Joints.",
+          "explain": "Hinge."
+        },
+        {
+          "q": "Bones of the skull are joined by…",
+          "options": [
+            "hinge joints",
+            "ball-and-socket joints",
+            "fixed (immovable) joints",
+            "pivot joints"
+          ],
+          "answer": 2,
+          "hint": "Joints.",
+          "explain": "Fixed."
+        },
+        {
+          "q": "Synovial fluid…",
+          "options": [
+            "makes bone",
+            "carries oxygen",
+            "lubricates joints",
+            "forms blood"
+          ],
+          "answer": 2,
+          "hint": "Joints.",
+          "explain": "Lubricant."
+        },
+        {
+          "q": "The biceps and triceps are…",
+          "options": [
+            "antagonistic muscles",
+            "the same muscle",
+            "tendons",
+            "ligaments"
+          ],
+          "answer": 0,
+          "hint": "Muscles.",
+          "explain": "Antagonistic."
+        },
+        {
+          "q": "Contracting the biceps…",
+          "options": [
+            "straightens the arm",
+            "rotates the head",
+            "bends the arm",
+            "moves the leg"
+          ],
+          "answer": 2,
+          "hint": "Muscles.",
+          "explain": "Flexion."
+        },
+        {
+          "q": "Woody plants are supported by…",
+          "options": [
+            "turgor only",
+            "bones",
+            "lignified xylem (wood)",
+            "cartilage"
+          ],
+          "answer": 2,
+          "hint": "Plants.",
+          "explain": "Lignin."
+        },
+        {
+          "q": "Red blood cells are made in the…",
+          "options": [
+            "liver in adults only",
+            "kidneys",
+            "heart",
+            "bone marrow"
+          ],
+          "answer": 3,
+          "hint": "Bone.",
+          "explain": "Marrow."
+        },
+        {
+          "q": "Cartilage at joint ends…",
+          "options": [
+            "makes blood",
+            "joins muscles",
+            "reduces friction and absorbs shock",
+            "stores fat"
+          ],
+          "answer": 2,
+          "hint": "Joints.",
+          "explain": "Cushion."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The shoulder is a…",
+          "options": [
+            "hinge joint",
+            "fixed joint",
+            "ball-and-socket joint",
+            "pivot joint"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It allows rotation."
+        },
+        {
+          "q": "Insects and crabs have an…",
+          "options": [
+            "endoskeleton",
+            "hydrostatic skeleton",
+            "exoskeleton made of chitin",
+            "bony skeleton"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "External skeleton."
+        },
+        {
+          "q": "Tendons attach…",
+          "options": [
+            "bones to bones",
+            "skin to muscle",
+            "muscles to bones",
+            "nerves to bones"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Tendons connect muscle."
+        },
+        {
+          "q": "The joint between the atlas and axis vertebrae is a…",
+          "options": [
+            "hinge joint",
+            "fixed joint",
+            "ball-and-socket joint",
+            "pivot joint"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It lets the head turn."
+        },
+        {
+          "q": "The triceps contracts to…",
+          "options": [
+            "bend the arm",
+            "raise the shoulder",
+            "straighten the arm",
+            "close the hand"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It extends the elbow."
+        },
+        {
+          "q": "Bones are strong because they contain…",
+          "options": [
+            "calcium phosphate",
+            "cellulose",
+            "chitin",
+            "starch"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Minerals harden bone."
+        },
+        {
+          "q": "The vertebral column protects the…",
+          "options": [
+            "heart",
+            "lungs",
+            "spinal cord",
+            "brain"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It encloses the cord."
+        },
+        {
+          "q": "Arthritis is inflammation of the…",
+          "options": [
+            "muscles only",
+            "skin",
+            "joints",
+            "stomach"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Joints become painful."
         }
       ]
     },
@@ -2091,6 +6450,224 @@
           "answer": 2,
           "hint": "Seen.",
           "explain": "Phenotype."
+        },
+        {
+          "q": "Weight is an example of…",
+          "options": [
+            "discontinuous variation",
+            "mutation",
+            "continuous variation",
+            "sex linkage"
+          ],
+          "answer": 2,
+          "hint": "Type.",
+          "explain": "Continuous."
+        },
+        {
+          "q": "Ability to roll the tongue is…",
+          "options": [
+            "continuous variation",
+            "discontinuous variation",
+            "acquired trait",
+            "environmental only"
+          ],
+          "answer": 1,
+          "hint": "Type.",
+          "explain": "Discontinuous."
+        },
+        {
+          "q": "Continuous variation is shown on a…",
+          "options": [
+            "bar chart of categories only",
+            "pie chart only",
+            "histogram (normal curve)",
+            "map"
+          ],
+          "answer": 2,
+          "hint": "Graph.",
+          "explain": "Histogram."
+        },
+        {
+          "q": "Variation can be caused by genes and the…",
+          "options": [
+            "moon",
+            "calendar",
+            "colour of clothes",
+            "environment"
+          ],
+          "answer": 3,
+          "hint": "Causes.",
+          "explain": "Environment."
+        },
+        {
+          "q": "A scar from an injury is an…",
+          "options": [
+            "inherited trait",
+            "mutation",
+            "acquired (environmental) characteristic",
+            "allele"
+          ],
+          "answer": 2,
+          "hint": "Causes.",
+          "explain": "Acquired."
+        },
+        {
+          "q": "TT is…",
+          "options": [
+            "heterozygous",
+            "homozygous recessive",
+            "homozygous dominant",
+            "haploid"
+          ],
+          "answer": 2,
+          "hint": "Genotype.",
+          "explain": "TT."
+        },
+        {
+          "q": "Crossing two short plants (tt) gives offspring that are all…",
+          "options": [
+            "TT",
+            "tt",
+            "Tt",
+            "a mixture"
+          ],
+          "answer": 1,
+          "hint": "Cross.",
+          "explain": "tt."
+        },
+        {
+          "q": "A test cross uses a…",
+          "options": [
+            "homozygous dominant",
+            "homozygous recessive individual",
+            "heterozygous",
+            "wild animal"
+          ],
+          "answer": 1,
+          "hint": "Cross.",
+          "explain": "Recessive."
+        },
+        {
+          "q": "Identical twins come from…",
+          "options": [
+            "two eggs",
+            "three eggs",
+            "one fertilised egg",
+            "no egg"
+          ],
+          "answer": 2,
+          "hint": "Twins.",
+          "explain": "One zygote."
+        },
+        {
+          "q": "Fingerprints are an example of…",
+          "options": [
+            "homeostasis",
+            "excretion",
+            "respiration",
+            "variation"
+          ],
+          "answer": 3,
+          "hint": "Variation.",
+          "explain": "Unique."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Ear lobe shape (attached or free) is…",
+          "options": [
+            "discontinuous variation",
+            "continuous variation",
+            "acquired variation",
+            "no variation"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Clear categories."
+        },
+        {
+          "q": "Crossing a heterozygous tall plant (Tt) with a short one (tt) gives a phenotypic ratio of…",
+          "options": [
+            "3 : 1",
+            "all tall",
+            "1 : 1",
+            "all short"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Half Tt, half tt."
+        },
+        {
+          "q": "TT × tt gives offspring that are all…",
+          "options": [
+            "Tt (tall)",
+            "TT",
+            "tt",
+            "half short"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "All heterozygous."
+        },
+        {
+          "q": "Variation is important because it…",
+          "options": [
+            "stops evolution",
+            "makes all organisms the same",
+            "allows natural selection and adaptation",
+            "prevents breeding"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Diversity aids survival."
+        },
+        {
+          "q": "The genetic make-up of an organism is its…",
+          "options": [
+            "genotype",
+            "phenotype",
+            "habitat",
+            "niche"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Genotype = alleles."
+        },
+        {
+          "q": "Skin colour shows…",
+          "options": [
+            "discontinuous variation only",
+            "no variation",
+            "sex linkage",
+            "continuous variation"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It has a range."
+        },
+        {
+          "q": "Non-identical twins come from…",
+          "options": [
+            "two eggs fertilised by two sperm",
+            "one egg splitting",
+            "one sperm only",
+            "no fertilisation"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Fraternal twins."
+        },
+        {
+          "q": "In a cross between two Tt plants, the fraction that is tt is…",
+          "options": [
+            "½",
+            "¾",
+            "0",
+            "¼"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "1 in 4."
         }
       ]
     },
@@ -2189,6 +6766,224 @@
           "answer": 3,
           "hint": "Fit environment.",
           "explain": "Adapted."
+        },
+        {
+          "q": "Evolution is…",
+          "options": [
+            "sudden creation",
+            "gradual change in organisms over generations",
+            "growth of one animal",
+            "daily change"
+          ],
+          "answer": 1,
+          "hint": "Meaning.",
+          "explain": "Change."
+        },
+        {
+          "q": "Darwin travelled on the ship…",
+          "options": [
+            "Titanic",
+            "Mayflower",
+            "HMS Beagle",
+            "Victory"
+          ],
+          "answer": 2,
+          "hint": "History.",
+          "explain": "Beagle."
+        },
+        {
+          "q": "Darwin studied finches on the…",
+          "options": [
+            "Canary Islands",
+            "Madagascar",
+            "Galápagos Islands",
+            "Iceland"
+          ],
+          "answer": 2,
+          "hint": "History.",
+          "explain": "Galápagos."
+        },
+        {
+          "q": "Structures with different functions but similar origin are…",
+          "options": [
+            "analogous",
+            "vestigial",
+            "homologous",
+            "fossil"
+          ],
+          "answer": 2,
+          "hint": "Evidence.",
+          "explain": "Homologous."
+        },
+        {
+          "q": "Structures with the same function but different origins are…",
+          "options": [
+            "homologous",
+            "analogous",
+            "vestigial",
+            "embryonic"
+          ],
+          "answer": 1,
+          "hint": "Evidence.",
+          "explain": "Analogous."
+        },
+        {
+          "q": "The human appendix is a…",
+          "options": [
+            "homologous limb",
+            "fossil",
+            "vestigial organ",
+            "new organ"
+          ],
+          "answer": 2,
+          "hint": "Evidence.",
+          "explain": "Vestigial."
+        },
+        {
+          "q": "Lamarck said giraffes got long necks by…",
+          "options": [
+            "stretching and passing on the trait",
+            "natural selection",
+            "mutation",
+            "breeding by humans"
+          ],
+          "answer": 0,
+          "hint": "Lamarck.",
+          "explain": "Use."
+        },
+        {
+          "q": "Selective breeding by humans is…",
+          "options": [
+            "natural selection",
+            "mutation",
+            "artificial selection",
+            "extinction"
+          ],
+          "answer": 2,
+          "hint": "Type.",
+          "explain": "Artificial."
+        },
+        {
+          "q": "Bacteria becoming resistant to antibiotics is an example of…",
+          "options": [
+            "Lamarckism",
+            "extinction",
+            "natural selection",
+            "photosynthesis"
+          ],
+          "answer": 2,
+          "hint": "Example.",
+          "explain": "Resistance."
+        },
+        {
+          "q": "The peppered moth shows…",
+          "options": [
+            "natural selection due to pollution",
+            "Lamarck’s theory",
+            "artificial selection",
+            "mutation only"
+          ],
+          "answer": 0,
+          "hint": "Example.",
+          "explain": "Industrial melanism."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Bird wings and insect wings are…",
+          "options": [
+            "homologous structures",
+            "vestigial",
+            "fossils",
+            "analogous structures"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Same job, different origin."
+        },
+        {
+          "q": "Darwin’s theory states that individuals with helpful traits are more likely to…",
+          "options": [
+            "die early",
+            "survive and reproduce",
+            "stop breeding",
+            "change on purpose"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Fit individuals pass on genes."
+        },
+        {
+          "q": "Organisms that no longer exist anywhere are…",
+          "options": [
+            "endangered",
+            "extinct",
+            "vestigial",
+            "adapted"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Extinct species are gone."
+        },
+        {
+          "q": "Fossils are commonly found in…",
+          "options": [
+            "igneous rocks",
+            "the atmosphere",
+            "ice only always",
+            "sedimentary rocks"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Sediments preserve remains."
+        },
+        {
+          "q": "Developing new breeds of cattle by choosing parents is…",
+          "options": [
+            "natural selection",
+            "mutation",
+            "artificial selection",
+            "isolation"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Humans choose traits."
+        },
+        {
+          "q": "Variation among offspring is the raw material for…",
+          "options": [
+            "photosynthesis",
+            "natural selection",
+            "respiration",
+            "excretion"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Selection acts on variation."
+        },
+        {
+          "q": "Acquired characteristics are NOT inherited, which disproves…",
+          "options": [
+            "Darwin’s theory",
+            "Lamarck’s theory",
+            "Mendel’s laws",
+            "cell theory"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Changes in life don’t pass on."
+        },
+        {
+          "q": "Similar early embryos of vertebrates support…",
+          "options": [
+            "spontaneous creation",
+            "Lamarck only",
+            "common ancestry",
+            "extinction"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Embryology is evidence."
         }
       ]
     },
@@ -2287,6 +7082,224 @@
           "answer": 2,
           "hint": "Line.",
           "explain": "Transect."
+        },
+        {
+          "q": "Mark 30, recapture 40, 6 marked. Population =",
+          "options": [
+            "200",
+            "120",
+            "76",
+            "180"
+          ],
+          "answer": 0,
+          "hint": "Lincoln index.",
+          "explain": "30 × 40 ÷ 6."
+        },
+        {
+          "q": "Population density is…",
+          "options": [
+            "total weight",
+            "birth rate",
+            "death rate",
+            "number of organisms per unit area"
+          ],
+          "answer": 3,
+          "hint": "Term.",
+          "explain": "Density."
+        },
+        {
+          "q": "Factors such as disease and predation that depend on population size are…",
+          "options": [
+            "density-independent",
+            "abiotic only",
+            "density-dependent",
+            "unrelated"
+          ],
+          "answer": 2,
+          "hint": "Factors.",
+          "explain": "Density-dependent."
+        },
+        {
+          "q": "A flood that kills animals regardless of numbers is…",
+          "options": [
+            "density-independent",
+            "density-dependent",
+            "predation",
+            "competition"
+          ],
+          "answer": 0,
+          "hint": "Factors.",
+          "explain": "Independent."
+        },
+        {
+          "q": "Succession on bare rock is…",
+          "options": [
+            "secondary succession",
+            "climax",
+            "primary succession",
+            "decay"
+          ],
+          "answer": 2,
+          "hint": "Type.",
+          "explain": "Primary."
+        },
+        {
+          "q": "Succession after a forest fire is…",
+          "options": [
+            "secondary succession",
+            "primary succession",
+            "extinction",
+            "climax only"
+          ],
+          "answer": 0,
+          "hint": "Type.",
+          "explain": "Secondary."
+        },
+        {
+          "q": "Lichens are…",
+          "options": [
+            "climax species",
+            "predators",
+            "pioneer organisms",
+            "decomposers only"
+          ],
+          "answer": 2,
+          "hint": "Succession.",
+          "explain": "Pioneers."
+        },
+        {
+          "q": "The maximum population an environment can support is its…",
+          "options": [
+            "birth rate",
+            "niche",
+            "carrying capacity",
+            "habitat"
+          ],
+          "answer": 2,
+          "hint": "Term.",
+          "explain": "Carrying capacity."
+        },
+        {
+          "q": "A population growth curve is usually…",
+          "options": [
+            "straight",
+            "S-shaped (sigmoid)",
+            "circular",
+            "V-shaped"
+          ],
+          "answer": 1,
+          "hint": "Growth.",
+          "explain": "Sigmoid."
+        },
+        {
+          "q": "Quadrat size should be…",
+          "options": [
+            "different each time",
+            "as small as possible always",
+            "the same for every sample",
+            "random"
+          ],
+          "answer": 2,
+          "hint": "Sampling.",
+          "explain": "Consistent."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Mark 20, recapture 30, 5 marked. Population =",
+          "options": [
+            "150",
+            "120",
+            "100",
+            "55"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "20 × 30 ÷ 5."
+        },
+        {
+          "q": "Placing quadrats randomly helps to…",
+          "options": [
+            "increase bias",
+            "count animals only",
+            "avoid bias",
+            "catch insects"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Random sampling is fair."
+        },
+        {
+          "q": "A pitfall trap is used to sample…",
+          "options": [
+            "flying birds",
+            "small ground-dwelling animals",
+            "fish",
+            "trees"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Animals fall in."
+        },
+        {
+          "q": "A sweep net is used to catch…",
+          "options": [
+            "fish in deep water",
+            "soil worms",
+            "birds",
+            "insects in grass"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It sweeps through vegetation."
+        },
+        {
+          "q": "During succession, plant diversity usually…",
+          "options": [
+            "increases",
+            "decreases",
+            "stays at zero",
+            "disappears"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Communities become richer."
+        },
+        {
+          "q": "The phase of rapid population increase is the…",
+          "options": [
+            "lag phase",
+            "stationary phase",
+            "death phase",
+            "exponential (log) phase"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Numbers rise fast."
+        },
+        {
+          "q": "Grassland left ungrazed and unburnt in southern Nigeria will slowly become…",
+          "options": [
+            "desert",
+            "bare rock",
+            "forest",
+            "a lake"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Succession moves toward forest."
+        },
+        {
+          "q": "Competition between members of the same species is…",
+          "options": [
+            "interspecific",
+            "intraspecific",
+            "mutualism",
+            "predation"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Intra = within."
         }
       ]
     },
@@ -2385,6 +7398,224 @@
           "answer": 2,
           "hint": "Mastomys.",
           "explain": "Rats."
+        },
+        {
+          "q": "Malaria is caused by…",
+          "options": [
+            "a virus",
+            "a bacterium",
+            "a fungus",
+            "Plasmodium (a protozoan)"
+          ],
+          "answer": 3,
+          "hint": "Cause.",
+          "explain": "Plasmodium."
+        },
+        {
+          "q": "Malaria is spread by the female…",
+          "options": [
+            "Anopheles mosquito",
+            "tsetse fly",
+            "housefly",
+            "Aedes only"
+          ],
+          "answer": 0,
+          "hint": "Vector.",
+          "explain": "Anopheles."
+        },
+        {
+          "q": "Tuberculosis is caused by a…",
+          "options": [
+            "virus",
+            "bacterium",
+            "fungus",
+            "protozoan"
+          ],
+          "answer": 1,
+          "hint": "Cause.",
+          "explain": "Bacterium."
+        },
+        {
+          "q": "Ringworm is caused by a…",
+          "options": [
+            "worm",
+            "virus",
+            "bacterium",
+            "fungus"
+          ],
+          "answer": 3,
+          "hint": "Cause.",
+          "explain": "Fungus."
+        },
+        {
+          "q": "Cholera is spread mainly through…",
+          "options": [
+            "mosquito bites",
+            "contaminated water",
+            "air only",
+            "handshakes only"
+          ],
+          "answer": 1,
+          "hint": "Spread.",
+          "explain": "Water."
+        },
+        {
+          "q": "Antibiotics kill…",
+          "options": [
+            "viruses",
+            "all germs",
+            "worms only",
+            "bacteria"
+          ],
+          "answer": 3,
+          "hint": "Treatment.",
+          "explain": "Bacteria."
+        },
+        {
+          "q": "Bacteria used to make yoghurt include…",
+          "options": [
+            "Lactobacillus",
+            "Plasmodium",
+            "HIV",
+            "Trypanosoma"
+          ],
+          "answer": 0,
+          "hint": "Use.",
+          "explain": "Lactobacillus."
+        },
+        {
+          "q": "Vaccines work by…",
+          "options": [
+            "killing all bacteria directly",
+            "adding blood",
+            "stimulating the body to make antibodies",
+            "removing viruses"
+          ],
+          "answer": 2,
+          "hint": "Immunity.",
+          "explain": "Antibodies."
+        },
+        {
+          "q": "Pasteurisation of milk…",
+          "options": [
+            "adds bacteria",
+            "adds sugar",
+            "removes fat",
+            "kills harmful microorganisms"
+          ],
+          "answer": 3,
+          "hint": "Use.",
+          "explain": "Heat treatment."
+        },
+        {
+          "q": "Decomposers return nutrients to the soil by…",
+          "options": [
+            "breaking down dead matter",
+            "photosynthesis",
+            "pollination",
+            "eating soil"
+          ],
+          "answer": 0,
+          "hint": "Role.",
+          "explain": "Decay."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Yellow fever is caused by a…",
+          "options": [
+            "bacterium",
+            "virus",
+            "protozoan",
+            "fungus"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Yellow fever is viral."
+        },
+        {
+          "q": "The vector of yellow fever is the…",
+          "options": [
+            "Aedes mosquito",
+            "Anopheles mosquito",
+            "tsetse fly",
+            "housefly"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Aedes spreads it."
+        },
+        {
+          "q": "Typhoid is caused by…",
+          "options": [
+            "Salmonella typhi bacteria",
+            "a virus",
+            "a fungus",
+            "a worm"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Salmonella typhi."
+        },
+        {
+          "q": "HIV attacks the body’s…",
+          "options": [
+            "bones",
+            "skin only",
+            "immune system (T-helper cells)",
+            "liver only"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It weakens immunity."
+        },
+        {
+          "q": "Using bed nets helps prevent…",
+          "options": [
+            "cholera",
+            "malaria",
+            "typhoid",
+            "ringworm"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Nets stop mosquito bites."
+        },
+        {
+          "q": "Sleeping sickness is caused by…",
+          "options": [
+            "Plasmodium",
+            "HIV",
+            "Salmonella",
+            "Trypanosoma"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It is a protozoan disease."
+        },
+        {
+          "q": "Boiling drinking water prevents…",
+          "options": [
+            "malaria",
+            "waterborne diseases like cholera",
+            "HIV",
+            "ringworm"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Heat kills germs."
+        },
+        {
+          "q": "Penicillin was discovered by…",
+          "options": [
+            "Louis Pasteur",
+            "Alexander Fleming",
+            "Edward Jenner",
+            "Robert Koch"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Fleming found it in 1928."
         }
       ]
     }

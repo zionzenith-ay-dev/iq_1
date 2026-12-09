@@ -26,7 +26,7 @@
 | **MindGames** (games) | 5 | 0 | 5 | 0 | 0 | 5 of 5 playable (steps 2.2 and 3.3) | `░░░░░░░░░░` |
 | **Olympiad, resources, skill graph** | 6 | 0 | 0 | 0 | 6 | see §6 | `░░░░░░░░░░` |
 
-Practice and quiz questions written: **8910** StudyMate practice · **3464** StudyMate end-of-topic quiz · **513** TechKids quiz · **246** EdNet quiz.
+Practice and quiz questions written: **9150** StudyMate practice · **3656** StudyMate end-of-topic quiz · **513** TechKids quiz · **246** EdNet quiz.
 
 ## 2. StudyMate
 
@@ -591,7 +591,7 @@ _Coming later:_ Labs and simulations where useful · More practice items (40+ pe
 | **Physics** | ✅ Complete | 26 | 26 | 0 | 130 | — | `██████████` 100% |
 | **Agricultural Science** | ✅ Complete | 25 | 25 | 0 | 375 | 200 | `██████████` 100% |
 | **Economics** | ✅ Complete | 25 | 25 | 0 | 125 | — | `██████████` 100% |
-| **Biology** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **Biology** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
 | **Chemistry** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
 | **Civic Education** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
 | **Computer Science** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
@@ -710,32 +710,32 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 | # | Topic | Time | Lesson | Practice | Quiz | Status |
 |---|---|---|---|---|---|---|
-| 1 | Cell biology | 30 min | ✅ | 5 | — | ✅ Complete |
-| 2 | Classification | 30 min | ✅ | 5 | — | ✅ Complete |
-| 3 | Nutrition | 30 min | ✅ | 5 | — | ✅ Complete |
-| 4 | Transport and respiration | 30 min | ✅ | 5 | — | ✅ Complete |
-| 5 | Reproduction | 30 min | ✅ | 5 | — | ✅ Complete |
-| 6 | Genetics and evolution | 30 min | ✅ | 5 | — | ✅ Complete |
-| 7 | Ecology | 30 min | ✅ | 5 | — | ✅ Complete |
-| 8 | Practical biology | 30 min | ✅ | 5 | — | ✅ Complete |
-| 9 | Cell division: mitosis and meiosis | 20 min | ✅ | 5 | — | ✅ Complete |
-| 10 | Enzymes | 20 min | ✅ | 5 | — | ✅ Complete |
-| 11 | Photosynthesis in depth | 20 min | ✅ | 5 | — | ✅ Complete |
-| 12 | Human digestive system | 20 min | ✅ | 5 | — | ✅ Complete |
-| 13 | Circulatory system | 20 min | ✅ | 5 | — | ✅ Complete |
-| 14 | Respiratory system and gaseous exchange | 20 min | ✅ | 5 | — | ✅ Complete |
-| 15 | Cellular respiration | 20 min | ✅ | 5 | — | ✅ Complete |
-| 16 | Excretion and the kidney | 20 min | ✅ | 5 | — | ✅ Complete |
-| 17 | Nervous coordination | 20 min | ✅ | 5 | — | ✅ Complete |
-| 18 | Hormones and homeostasis | 20 min | ✅ | 5 | — | ✅ Complete |
-| 19 | Sense organs | 20 min | ✅ | 5 | — | ✅ Complete |
-| 20 | Support and movement | 20 min | ✅ | 5 | — | ✅ Complete |
-| 21 | Variation and heredity | 20 min | ✅ | 5 | — | ✅ Complete |
-| 22 | Evolution and natural selection | 20 min | ✅ | 5 | — | ✅ Complete |
-| 23 | Ecology: populations and succession | 20 min | ✅ | 5 | — | ✅ Complete |
-| 24 | Microorganisms and disease | 20 min | ✅ | 5 | — | ✅ Complete |
+| 1 | Cell biology | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 2 | Classification | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 3 | Nutrition | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 4 | Transport and respiration | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 5 | Reproduction | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 6 | Genetics and evolution | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 7 | Ecology | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 8 | Practical biology | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 9 | Cell division: mitosis and meiosis | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 10 | Enzymes | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 11 | Photosynthesis in depth | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 12 | Human digestive system | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 13 | Circulatory system | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 14 | Respiratory system and gaseous exchange | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 15 | Cellular respiration | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 16 | Excretion and the kidney | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 17 | Nervous coordination | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 18 | Hormones and homeostasis | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 19 | Sense organs | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 20 | Support and movement | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 21 | Variation and heredity | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 22 | Evolution and natural selection | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 23 | Ecology: populations and succession | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 24 | Microorganisms and disease | 20 min | ✅ | 15 | 8 | ✅ Complete |
 
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+_Coming later:_ Labs and simulations where useful · More practice items (40+ per topic) and spaced review
 
 </details>
 
