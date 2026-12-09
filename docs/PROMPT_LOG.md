@@ -343,13 +343,15 @@
   - authoring files in `scripts/dev/generators/sm_more/<level>/<subject>.txt`, merged into `content/studymate/` by `scripts/dev/generators/sm_more.py`, which refuses repeated stems and malformed lines.
 - **Review pass:** about 310 quiz questions in the 7 Elementary subjects and Middle School Basic Science, Basic Technology and Business Studies only reworded a practice question (some differed only in quote style). They were replaced with new questions. Other subjects were reviewed the same way as they were written.
 - **Checks:** content validation covers quiz items and repeated stems across practice and quiz; unit tests and an auth-smoke journey cover rounds and the quiz.
+- **Browser tests:** the StudyMate practice and offline journeys now answer round 1 (the first 5 questions), since a topic's 15 questions no longer fit on one page.
 - **Regenerated:** `docs/content-tracker.md`, `docs/functionality-summary.md`, database docs.
 
 **Verification**
 - **Tests:** `vendor/bin/phpunit --filter Studymate`: 46 tests, 7,021 assertions, all passing (1 incomplete, as before) after every subject.
 - **Merge checks:** every subject merges with 24 topics, +240 practice and 192 quiz items, with no repeated stems.
 - **Near-duplicate review:** a similarity check across practice and quiz stems was run on every subject; the remaining flags are new examples of the same skill (different numbers, words or sentences), not restatements.
-- **CI:** lint, static analysis, secret scan and MySQL 8.4 passed on the pushed commits. PHPUnit was stopped on most pushes because a newer push replaced it; it is checked on the final push.
+- **Browser journeys:** all 17 pass locally (desktop and phone).
+- **CI:** every check passes on 0c25a64 (lint, static analysis, secret scan, MySQL 8.4, and PHPUnit with smoke and end-to-end). The run before it failed because three browser tests still answered all 15 questions on one page; that is fixed.
 
 #### PL-049 — CHAR(36) IDs on every database, cPanel/VPS/AWS/Azure hosting, PR description
 
