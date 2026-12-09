@@ -158,7 +158,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/account/security` | learner, parent, teacher, tutor, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | Account security: linked Google / Facebook / LinkedIn sign-in (link and unlink), password reset link, two-step verification status |
 | ✅ | `/notifications` | learner, parent, teacher, tutor, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | Notification centre: in-app messages for adults and children, mark as read |
 
-### Learner (30)
+### Learner (31)
 
 | | URL | Who | What it is for |
 |---|---|---|---|
@@ -178,7 +178,8 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/learn/studymate/helper` | learner | Study helper: Socratic hints for practice questions (8+), and questions about a topic for 12–17 when a guardian has switched it on; never answers |
 | ✅ | `/learn/studymate/labs` | learner | Labs: interactive labs for the learner's level, drawn on the server and checked straight away |
 | ✅ | `/learn/studymate/lesson` | learner | StudyMate lesson: explanation, worked example, key points |
-| ✅ | `/learn/studymate/practice` | learner | StudyMate practice: a topic's question set with hints, marked with explanations; ≥ 80% masters the topic |
+| ✅ | `/learn/studymate/practice` | learner | StudyMate practice: a topic's questions with hints, answered in rounds of 5 and marked with explanations; ≥ 80% in a round masters the topic |
+| ✅ | `/learn/studymate/quiz` | learner | StudyMate end-of-topic quiz: 8–10 new questions on the whole topic, no hints, marked with explanations; ≥ 80% passes |
 | ✅ | `/learn/studymate/review` | learner | StudyMate spaced review: practice questions come back when they are due (Leitner boxes 1–5: 1, 3, 7, 14 and 30 days); right answers move up a box, wrong ones go back to box 1 |
 | ✅ | `/learn/studymate/roadmap` | learner | My roadmaps: one plan per subject (read the lesson, then master the practice), built from a placement test or from the first topic; steps tick off from topic progress |
 | ✅ | `/learn/studymate/subject` | learner | StudyMate subject: outcomes, topics with status and next step |

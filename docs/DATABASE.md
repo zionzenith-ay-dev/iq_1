@@ -567,6 +567,13 @@ CREATE TABLE sm_topic_progress (                       -- migration 185: drives 
   PRIMARY KEY (learner_id, level_code, subject_code, topic_code)
 );
 
+CREATE TABLE sm_quiz_results (                         -- migration 238: end-of-topic quiz (8 questions, no hints)
+  learner_id CHAR(36), level_code VARCHAR(20), subject_code VARCHAR(40), topic_code VARCHAR(60), org_id CHAR(36),
+  attempts SMALLINT UNSIGNED, best_pct TINYINT UNSIGNED, last_pct TINYINT UNSIGNED,
+  passed_at DATETIME(3) NULL,                           -- first attempt scoring >= 80%
+  PRIMARY KEY (learner_id, level_code, subject_code, topic_code)
+);
+
 CREATE TABLE sm_mastery_states (
   org_id           CHAR(36) NOT NULL,
   learner_id       CHAR(36) NOT NULL,

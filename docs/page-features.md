@@ -4,7 +4,7 @@
 
 > What every page shows and does, who can open it, and what it is built from — read from each page's header comment and code. Related: [workflows.md](./workflows.md) · [dashboards.csv](./dashboards.csv) · [functionality-summary.md](./functionality-summary.md) · [progress-tracking.md](./progress-tracking.md)
 
-**262 pages:** 240 ✅ built · 16 ◐ working shell (tools coming) · 6 ⬜ placeholder.
+**263 pages:** 241 ✅ built · 16 ◐ working shell (tools coming) · 6 ⬜ placeholder.
 
 Every page uses the layout for its role (public header and footer, the sign-in card, or the dashboard with the role menu), escapes output with `e()`, needs no inline script or style, and has a feature test in `tests/Feature/Pages/` (dashboard pages also in `tests/Feature/DashboardPagesTest.php`). Building blocks are `templates/partials/*` and `templates/sections/*`; see them all at `/admin/ui`.
 
@@ -12,7 +12,7 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 
 - [Public, sign-in and checkout](#public-sign-in-and-checkout) (70)
 - [Account](#account) (9)
-- [Learner](#learner) (30)
+- [Learner](#learner) (31)
 - [MindGames](#mindgames) (12)
 - [Parent](#parent) (14)
 - [Teacher and EdNet](#teacher-and-ednet) (24)
@@ -133,7 +133,8 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | `/learn/studymate/helper` | ✅ | Study helper (/learn/studymate/helper?level=&subject=&topic=&q=): Socratic hints for practice questions (8+), and questions about a topic for 12–17 when a guardian has switched it on; never answers | learner | dashboard | — | `/handlers/ai-helper` | 2.3 |
 | `/learn/studymate/labs` | ✅ | Labs (/learn/studymate/labs, ?lab=slug): interactive labs for the learner's level, drawn on the server and checked straight away | learner | dashboard | lab | — | 1.2 |
 | `/learn/studymate/lesson` | ✅ | StudyMate lesson (/learn/studymate/lesson?level=&subject=&topic=): explanation, worked example, key points | learner | dashboard | band-theme | `/handlers/studymate-lesson-complete` | 1.2 |
-| `/learn/studymate/practice` | ✅ | StudyMate practice (/learn/studymate/practice?level=&subject=&topic=): a topic's question set with hints, marked with explanations; ≥ 80% masters the topic. Without a topic: topics to practise next | learner | dashboard | band-theme | `/handlers/studymate-practice-submit` | 1.2 |
+| `/learn/studymate/practice` | ✅ | StudyMate practice (/learn/studymate/practice?level=&subject=&topic=&round=): a topic's questions with hints, answered in rounds of 5 and marked with explanations; ≥ 80% in a round masters the topic. Without a topic: topics to practise next | learner | dashboard | band-theme | `/handlers/studymate-practice-submit` | 1.2 |
+| `/learn/studymate/quiz` | ✅ | StudyMate end-of-topic quiz (/learn/studymate/quiz?level=&subject=&topic=): 8–10 new questions on the whole topic, no hints, marked with explanations; ≥ 80% passes. Best and last scores: sm_quiz_results | learner | dashboard | band-theme | `/handlers/studymate-quiz-submit` | 1.2 |
 | `/learn/studymate/review` | ✅ | StudyMate spaced review (/learn/studymate/review): practice questions come back when they are due (Leitner boxes 1–5: 1, 3, 7, 14 and 30 days); right answers move up a box, wrong ones go back to box 1 | learner | dashboard | band-theme | `/handlers/studymate-review-submit` | 1.2 |
 | `/learn/studymate/roadmap` | ✅ | My roadmaps (/learn/studymate/roadmap): one plan per subject (read the lesson, then master the practice), built from a placement test or from the first topic; steps tick off from topic progress | learner | dashboard | — | `/handlers/studymate-roadmap-create` | 1.2 |
 | `/learn/studymate/subject` | ✅ | StudyMate subject (/learn/studymate/subject?level=&subject=): outcomes, topics with status and next step. Elementary topics are grouped by class group (Primary 1–2, 3–4, 5–6) with progress and a gap check for each group | learner | dashboard | plan-includes | — | 1.2 |

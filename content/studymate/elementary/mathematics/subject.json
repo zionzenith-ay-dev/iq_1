@@ -16,7 +16,6 @@
   ],
   "coming_later": [
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)",
     "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
@@ -117,6 +116,224 @@
           "answer": 3,
           "hint": "Add ten each time.",
           "explain": "30 + 10 = 40."
+        },
+        {
+          "q": "What number comes just before 40?",
+          "options": [
+            "41",
+            "30",
+            "49",
+            "39"
+          ],
+          "answer": 3,
+          "hint": "Count back by one.",
+          "explain": "One less than 40 is 39."
+        },
+        {
+          "q": "How many ones are in 58?",
+          "options": [
+            "5",
+            "8",
+            "58",
+            "13"
+          ],
+          "answer": 1,
+          "hint": "The ones digit is on the right.",
+          "explain": "58 is 5 tens and 8 ones."
+        },
+        {
+          "q": "Which number is 6 tens and 2 ones?",
+          "options": [
+            "26",
+            "8",
+            "602",
+            "62"
+          ],
+          "answer": 3,
+          "hint": "Tens first, then ones.",
+          "explain": "6 tens = 60, plus 2 ones = 62."
+        },
+        {
+          "q": "Count in tens: 40, 50, 60, __",
+          "options": [
+            "61",
+            "70",
+            "80",
+            "65"
+          ],
+          "answer": 1,
+          "hint": "Add ten each time.",
+          "explain": "60 + 10 = 70."
+        },
+        {
+          "q": "What is one more than 89?",
+          "options": [
+            "90",
+            "88",
+            "99",
+            "80"
+          ],
+          "answer": 0,
+          "hint": "Count on by one.",
+          "explain": "89 + 1 = 90."
+        },
+        {
+          "q": "Which number is the smallest?",
+          "options": [
+            "91",
+            "19",
+            "29",
+            "39"
+          ],
+          "answer": 1,
+          "hint": "Compare the tens first.",
+          "explain": "19 has only 1 ten, the fewest."
+        },
+        {
+          "q": "How do you write “forty-seven” in figures?",
+          "options": [
+            "74",
+            "407",
+            "4",
+            "47"
+          ],
+          "answer": 3,
+          "hint": "Forty is 4 tens.",
+          "explain": "Forty = 40 and seven = 7, so 47."
+        },
+        {
+          "q": "Ada counts 10 oranges in each bag. She has 3 bags. How many oranges?",
+          "options": [
+            "13",
+            "10",
+            "33",
+            "30"
+          ],
+          "answer": 3,
+          "hint": "Count in tens: 10, 20, …",
+          "explain": "10, 20, 30: there are 30 oranges."
+        },
+        {
+          "q": "Which number is between 72 and 74?",
+          "options": [
+            "71",
+            "73",
+            "75",
+            "70"
+          ],
+          "answer": 1,
+          "hint": "It comes after 72.",
+          "explain": "72, 73, 74: 73 is in the middle."
+        },
+        {
+          "q": "Count back in ones: 25, 24, 23, __",
+          "options": [
+            "22",
+            "21",
+            "26",
+            "20"
+          ],
+          "answer": 0,
+          "hint": "Take one away each time.",
+          "explain": "23 − 1 = 22."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What number comes after 59?",
+          "options": [
+            "60",
+            "50",
+            "58",
+            "69"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "59 + 1 = 60."
+        },
+        {
+          "q": "How many tens are in 90?",
+          "options": [
+            "90",
+            "9",
+            "0",
+            "19"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "90 is 9 tens and 0 ones."
+        },
+        {
+          "q": "Which number is 3 tens and 8 ones?",
+          "options": [
+            "83",
+            "11",
+            "308",
+            "38"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "3 tens = 30, plus 8 = 38."
+        },
+        {
+          "q": "What is one less than 70?",
+          "options": [
+            "71",
+            "60",
+            "69",
+            "79"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "70 − 1 = 69."
+        },
+        {
+          "q": "Which number is the greatest: 59, 89, 90 or 95?",
+          "options": [
+            "95",
+            "59",
+            "89",
+            "90"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "95 has 9 tens and 5 ones, more than 90."
+        },
+        {
+          "q": "Count in tens: 70, 80, 90, __",
+          "options": [
+            "91",
+            "100",
+            "99",
+            "110"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "90 + 10 = 100."
+        },
+        {
+          "q": "How do you write “sixty” in figures?",
+          "options": [
+            "60",
+            "16",
+            "6",
+            "600"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Sixty is 6 tens: 60."
+        },
+        {
+          "q": "Which number is between 49 and 51?",
+          "options": [
+            "48",
+            "52",
+            "50",
+            "41"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "49, 50, 51: 50 is in the middle."
         }
       ]
     },
@@ -217,6 +434,224 @@
           "answer": 0,
           "hint": "Make 10 first: 9 + 1 + 5.",
           "explain": "15."
+        },
+        {
+          "q": "6 + 7 =",
+          "options": [
+            "12",
+            "13",
+            "14",
+            "1"
+          ],
+          "answer": 1,
+          "hint": "Make 10 first: 6 + 4 = 10, then add 3.",
+          "explain": "6 + 7 = 13."
+        },
+        {
+          "q": "15 − 6 =",
+          "options": [
+            "11",
+            "8",
+            "21",
+            "9"
+          ],
+          "answer": 3,
+          "hint": "Count back 6 from 15.",
+          "explain": "15 − 5 = 10, then 1 more back is 9."
+        },
+        {
+          "q": "8 + 8 =",
+          "options": [
+            "14",
+            "18",
+            "16",
+            "88"
+          ],
+          "answer": 2,
+          "hint": "Double 8.",
+          "explain": "8 + 8 = 16."
+        },
+        {
+          "q": "4 + __ = 11",
+          "options": [
+            "6",
+            "7",
+            "15",
+            "8"
+          ],
+          "answer": 1,
+          "hint": "Count on from 4 to 11.",
+          "explain": "4 + 7 = 11."
+        },
+        {
+          "q": "20 − 3 =",
+          "options": [
+            "23",
+            "16",
+            "17",
+            "7"
+          ],
+          "answer": 2,
+          "hint": "Count back 3.",
+          "explain": "20 − 3 = 17."
+        },
+        {
+          "q": "Tobi has 9 marbles and gets 5 more. How many now?",
+          "options": [
+            "13",
+            "4",
+            "14",
+            "15"
+          ],
+          "answer": 2,
+          "hint": "Gets more means add.",
+          "explain": "9 + 5 = 14."
+        },
+        {
+          "q": "There are 16 apples. 8 are eaten. How many are left?",
+          "options": [
+            "24",
+            "6",
+            "8",
+            "9"
+          ],
+          "answer": 2,
+          "hint": "Eaten means take away.",
+          "explain": "16 − 8 = 8."
+        },
+        {
+          "q": "11 + 5 =",
+          "options": [
+            "16",
+            "15",
+            "6",
+            "17"
+          ],
+          "answer": 0,
+          "hint": "Count on from 11.",
+          "explain": "11 + 5 = 16."
+        },
+        {
+          "q": "18 − __ = 10",
+          "options": [
+            "10",
+            "28",
+            "9",
+            "8"
+          ],
+          "answer": 3,
+          "hint": "What takes 18 down to 10?",
+          "explain": "18 − 8 = 10."
+        },
+        {
+          "q": "Which sum makes 12?",
+          "options": [
+            "7 + 5",
+            "6 + 5",
+            "8 + 5",
+            "9 + 4"
+          ],
+          "answer": 0,
+          "hint": "Work out each one.",
+          "explain": "7 + 5 = 12; the others make 11, 13 and 13."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "9 + 4 =",
+          "options": [
+            "12",
+            "5",
+            "13",
+            "14"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "9 + 1 = 10, then 3 more makes 13."
+        },
+        {
+          "q": "14 − 7 =",
+          "options": [
+            "6",
+            "8",
+            "21",
+            "7"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Double 7 is 14, so 14 − 7 = 7."
+        },
+        {
+          "q": "3 + __ = 12",
+          "options": [
+            "8",
+            "15",
+            "10",
+            "9"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "3 + 9 = 12."
+        },
+        {
+          "q": "17 − 9 =",
+          "options": [
+            "8",
+            "9",
+            "7",
+            "26"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "17 − 7 = 10, then 2 more back is 8."
+        },
+        {
+          "q": "A tray has 6 eggs and another has 6. How many eggs in all?",
+          "options": [
+            "11",
+            "12",
+            "6",
+            "66"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "6 + 6 = 12."
+        },
+        {
+          "q": "19 children are in class. 4 go home. How many stay?",
+          "options": [
+            "23",
+            "15",
+            "14",
+            "16"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "19 − 4 = 15."
+        },
+        {
+          "q": "5 + 9 =",
+          "options": [
+            "13",
+            "4",
+            "15",
+            "14"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Count on 5 from 9: 14."
+        },
+        {
+          "q": "13 + 6 =",
+          "options": [
+            "18",
+            "7",
+            "20",
+            "19"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "13 + 6 = 19."
         }
       ]
     },
@@ -317,6 +752,218 @@
           "answer": 1,
           "hint": "Bigger container.",
           "explain": "The bucket."
+        },
+        {
+          "q": "How many sides does a square have?",
+          "options": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "answer": 1,
+          "hint": "Count the straight edges.",
+          "explain": "A square has 4 equal sides."
+        },
+        {
+          "q": "A tin of milk is shaped like a…",
+          "options": [
+            "cube",
+            "cone",
+            "cylinder",
+            "sphere"
+          ],
+          "answer": 2,
+          "hint": "It has flat round ends.",
+          "explain": "A tin has two flat circles and a curved side: a cylinder."
+        },
+        {
+          "q": "Which is longer, a pencil or a ruler?",
+          "options": [
+            "A pencil",
+            "A ruler",
+            "They are always the same"
+          ],
+          "answer": 1,
+          "hint": "Think of a school ruler.",
+          "explain": "A school ruler (30 cm) is longer than most pencils."
+        },
+        {
+          "q": "A circle has how many corners?",
+          "options": [
+            "1",
+            "2",
+            "4",
+            "0"
+          ],
+          "answer": 3,
+          "hint": "It is round all the way.",
+          "explain": "A circle has no corners."
+        },
+        {
+          "q": "Which shape has 3 sides?",
+          "options": [
+            "Square",
+            "Circle",
+            "Triangle",
+            "Rectangle"
+          ],
+          "answer": 2,
+          "hint": "Tri means three.",
+          "explain": "A triangle has 3 sides."
+        },
+        {
+          "q": "A dice is shaped like a…",
+          "options": [
+            "cylinder",
+            "sphere",
+            "cone",
+            "cube"
+          ],
+          "answer": 3,
+          "hint": "All its faces are squares.",
+          "explain": "A dice is a cube with 6 square faces."
+        },
+        {
+          "q": "Which is lighter, a feather or a stone?",
+          "options": [
+            "A stone",
+            "They weigh the same",
+            "A feather"
+          ],
+          "answer": 2,
+          "hint": "Which is easier to lift?",
+          "explain": "A feather is much lighter than a stone."
+        },
+        {
+          "q": "To compare lengths fairly, the things must start…",
+          "options": [
+            "at the same line",
+            "anywhere",
+            "on top of each other",
+            "far apart"
+          ],
+          "answer": 0,
+          "hint": "Line them up.",
+          "explain": "Start at the same line, then see which goes further."
+        },
+        {
+          "q": "A party hat is shaped like a…",
+          "options": [
+            "cone",
+            "cube",
+            "cylinder",
+            "cuboid"
+          ],
+          "answer": 0,
+          "hint": "It has a point at the top.",
+          "explain": "A party hat is a cone."
+        },
+        {
+          "q": "Which holds less water, a spoon or a bucket?",
+          "options": [
+            "A bucket",
+            "They hold the same",
+            "A spoon"
+          ],
+          "answer": 2,
+          "hint": "Think of their size.",
+          "explain": "A spoon holds much less than a bucket."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "How many sides does a rectangle have?",
+          "options": [
+            "3",
+            "5",
+            "2",
+            "4"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "A rectangle has 4 sides."
+        },
+        {
+          "q": "An orange is shaped like a…",
+          "options": [
+            "cube",
+            "cone",
+            "sphere",
+            "cylinder"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "An orange is round like a ball: a sphere."
+        },
+        {
+          "q": "Which shape has 4 equal sides?",
+          "options": [
+            "Square",
+            "Triangle",
+            "Circle",
+            "Rectangle"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "A square has 4 equal sides."
+        },
+        {
+          "q": "Which is heavier, a bag of rice or a pencil?",
+          "options": [
+            "A bag of rice",
+            "A pencil",
+            "They weigh the same"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "A bag of rice is much heavier."
+        },
+        {
+          "q": "A shoe box is shaped like a…",
+          "options": [
+            "sphere",
+            "cone",
+            "cuboid",
+            "cylinder"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "A box with rectangle faces is a cuboid."
+        },
+        {
+          "q": "Which is taller, a door or a chair?",
+          "options": [
+            "A door",
+            "A chair",
+            "They are the same height"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "A door is taller than a chair."
+        },
+        {
+          "q": "How many corners does a triangle have?",
+          "options": [
+            "4",
+            "3",
+            "0",
+            "2"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "A triangle has 3 corners."
+        },
+        {
+          "q": "Which holds more, a jug or a cup?",
+          "options": [
+            "A cup",
+            "A jug",
+            "They hold the same"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "A jug holds more than a cup."
         }
       ]
     },
@@ -416,6 +1063,224 @@
           "answer": 1,
           "hint": "9 + 11 = 20.",
           "explain": "11."
+        },
+        {
+          "q": "3 + __ = 10",
+          "options": [
+            "6",
+            "13",
+            "8",
+            "7"
+          ],
+          "answer": 3,
+          "hint": "Count on from 3 to 10.",
+          "explain": "3 + 7 = 10."
+        },
+        {
+          "q": "9 + __ = 10",
+          "options": [
+            "0",
+            "19",
+            "2",
+            "1"
+          ],
+          "answer": 3,
+          "hint": "9 is just one less than 10.",
+          "explain": "9 + 1 = 10."
+        },
+        {
+          "q": "12 + __ = 20",
+          "options": [
+            "8",
+            "7",
+            "32",
+            "18"
+          ],
+          "answer": 0,
+          "hint": "2 + 8 = 10, so 12 + 8 = 20.",
+          "explain": "12 + 8 = 20."
+        },
+        {
+          "q": "__ + 6 = 10",
+          "options": [
+            "4",
+            "6",
+            "16",
+            "5"
+          ],
+          "answer": 0,
+          "hint": "Which number goes with 6 to make 10?",
+          "explain": "4 + 6 = 10."
+        },
+        {
+          "q": "10 − 2 =",
+          "options": [
+            "12",
+            "7",
+            "8",
+            "9"
+          ],
+          "answer": 2,
+          "hint": "Use the bond 2 + 8 = 10.",
+          "explain": "10 − 2 = 8."
+        },
+        {
+          "q": "15 + __ = 20",
+          "options": [
+            "4",
+            "35",
+            "10",
+            "5"
+          ],
+          "answer": 3,
+          "hint": "5 + 5 = 10.",
+          "explain": "15 + 5 = 20."
+        },
+        {
+          "q": "Which pair makes 20?",
+          "options": [
+            "10 + 9",
+            "12 + 9",
+            "11 + 8",
+            "11 + 9"
+          ],
+          "answer": 3,
+          "hint": "Check each sum.",
+          "explain": "11 + 9 = 20."
+        },
+        {
+          "q": "20 − 6 =",
+          "options": [
+            "16",
+            "26",
+            "14",
+            "13"
+          ],
+          "answer": 2,
+          "hint": "6 + 14 = 20.",
+          "explain": "20 − 6 = 14."
+        },
+        {
+          "q": "If 7 + 3 = 10, then 3 + 7 =",
+          "options": [
+            "10",
+            "4",
+            "37",
+            "11"
+          ],
+          "answer": 0,
+          "hint": "Turning the pair round keeps the total.",
+          "explain": "3 + 7 = 10 too."
+        },
+        {
+          "q": "17 + 3 =",
+          "options": [
+            "20",
+            "10",
+            "21",
+            "19"
+          ],
+          "answer": 0,
+          "hint": "7 + 3 = 10.",
+          "explain": "17 + 3 = 20."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "5 + __ = 10",
+          "options": [
+            "4",
+            "5",
+            "15",
+            "6"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "5 + 5 = 10."
+        },
+        {
+          "q": "2 + __ = 10",
+          "options": [
+            "7",
+            "8",
+            "12",
+            "9"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "2 + 8 = 10."
+        },
+        {
+          "q": "16 + __ = 20",
+          "options": [
+            "6",
+            "36",
+            "4",
+            "3"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "6 + 4 = 10, so 16 + 4 = 20."
+        },
+        {
+          "q": "10 − 7 =",
+          "options": [
+            "4",
+            "17",
+            "2",
+            "3"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "7 + 3 = 10, so 10 − 7 = 3."
+        },
+        {
+          "q": "Which pair of numbers adds up to 10?",
+          "options": [
+            "6 + 3",
+            "5 + 4",
+            "7 + 4",
+            "6 + 4"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "6 + 4 = 10."
+        },
+        {
+          "q": "20 − 13 =",
+          "options": [
+            "7",
+            "13",
+            "33",
+            "6"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "13 + 7 = 20."
+        },
+        {
+          "q": "__ + 11 = 20",
+          "options": [
+            "11",
+            "9",
+            "31",
+            "8"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "9 + 11 = 20."
+        },
+        {
+          "q": "8 + 2 + 10 =",
+          "options": [
+            "18",
+            "10",
+            "20",
+            "22"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "8 + 2 = 10, and 10 + 10 = 20."
         }
       ]
     },
@@ -515,6 +1380,220 @@
           "answer": 0,
           "hint": "Check each last digit.",
           "explain": "2, 4, 6."
+        },
+        {
+          "q": "Which of 13, 14, 15 and 17 is even?",
+          "options": [
+            "14",
+            "13",
+            "15",
+            "17"
+          ],
+          "answer": 0,
+          "hint": "Even numbers end in 0, 2, 4, 6 or 8.",
+          "explain": "14 ends in 4, so it is even."
+        },
+        {
+          "q": "Which of 4, 6, 9 and 10 is odd?",
+          "options": [
+            "9",
+            "6",
+            "10",
+            "4"
+          ],
+          "answer": 0,
+          "hint": "Odd numbers end in 1, 3, 5, 7 or 9.",
+          "explain": "9 is odd."
+        },
+        {
+          "q": "What comes after the odd number 7?",
+          "options": [
+            "9",
+            "6",
+            "8",
+            "10"
+          ],
+          "answer": 2,
+          "hint": "Odd and even take turns.",
+          "explain": "After 7 comes 8, an even number."
+        },
+        {
+          "q": "10 socks make how many pairs?",
+          "options": [
+            "10",
+            "20",
+            "2",
+            "5"
+          ],
+          "answer": 3,
+          "hint": "A pair is 2.",
+          "explain": "10 ÷ 2 = 5 pairs."
+        },
+        {
+          "q": "Is 21 odd or even?",
+          "options": [
+            "Even",
+            "Odd"
+          ],
+          "answer": 1,
+          "hint": "Look at the last digit.",
+          "explain": "21 ends in 1, so it is odd."
+        },
+        {
+          "q": "Which list has only odd numbers?",
+          "options": [
+            "2, 3, 5",
+            "1, 3, 5",
+            "1, 4, 5",
+            "2, 4, 6"
+          ],
+          "answer": 1,
+          "hint": "Check every number.",
+          "explain": "1, 3 and 5 are all odd."
+        },
+        {
+          "q": "7 sweets shared by 2 children leaves…",
+          "options": [
+            "none left over",
+            "1 left over",
+            "2 left over",
+            "3 left over"
+          ],
+          "answer": 1,
+          "hint": "7 is odd.",
+          "explain": "Each gets 3 and 1 sweet is left over."
+        },
+        {
+          "q": "The next even number after 16 is…",
+          "options": [
+            "17",
+            "20",
+            "18",
+            "15"
+          ],
+          "answer": 2,
+          "hint": "Skip the odd number.",
+          "explain": "16, 17, 18: 18 is the next even number."
+        },
+        {
+          "q": "Which of 30, 31, 33 and 35 is even?",
+          "options": [
+            "30",
+            "31",
+            "33",
+            "35"
+          ],
+          "answer": 0,
+          "hint": "Look at the last digit.",
+          "explain": "30 ends in 0, so it is even."
+        },
+        {
+          "q": "Odd numbers between 10 and 16 are…",
+          "options": [
+            "12, 14, 16",
+            "10, 12, 14",
+            "11, 12, 13",
+            "11, 13, 15"
+          ],
+          "answer": 3,
+          "hint": "Odd numbers end in 1, 3, 5, 7 or 9.",
+          "explain": "11, 13 and 15 are odd."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which of 20, 22, 23 and 24 is odd?",
+          "options": [
+            "22",
+            "24",
+            "23",
+            "20"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "23 ends in 3, so it is odd."
+        },
+        {
+          "q": "Which of 7, 8, 9 and 11 is even?",
+          "options": [
+            "8",
+            "7",
+            "9",
+            "11"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "8 ends in 8, so it is even."
+        },
+        {
+          "q": "What comes after the even number 12?",
+          "options": [
+            "13",
+            "14",
+            "11",
+            "15"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "After 12 comes 13, an odd number."
+        },
+        {
+          "q": "Is 40 odd or even?",
+          "options": [
+            "Odd",
+            "Even"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "40 ends in 0, so it is even."
+        },
+        {
+          "q": "6 shoes make how many pairs?",
+          "options": [
+            "3",
+            "6",
+            "12",
+            "2"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "6 ÷ 2 = 3 pairs."
+        },
+        {
+          "q": "Which of these lists is made only of even numbers?",
+          "options": [
+            "10, 11, 12",
+            "1, 2, 3",
+            "5, 10, 15",
+            "10, 12, 14"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "10, 12 and 14 are all even."
+        },
+        {
+          "q": "The odd number before 20 is…",
+          "options": [
+            "19",
+            "18",
+            "21",
+            "17"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "19 comes just before 20 and is odd."
+        },
+        {
+          "q": "9 children make pairs. How many are left without a partner?",
+          "options": [
+            "1",
+            "0",
+            "2",
+            "3"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "9 is odd: 4 pairs and 1 left over."
         }
       ]
     },
@@ -614,6 +1693,223 @@
           "answer": 3,
           "hint": "Share into 2.",
           "explain": "₦10."
+        },
+        {
+          "q": "Half of 10 is…",
+          "options": [
+            "5",
+            "2",
+            "20",
+            "4"
+          ],
+          "answer": 0,
+          "hint": "Share into 2 equal groups.",
+          "explain": "10 ÷ 2 = 5."
+        },
+        {
+          "q": "A quarter of 8 is…",
+          "options": [
+            "4",
+            "6",
+            "2",
+            "3"
+          ],
+          "answer": 2,
+          "hint": "Share into 4 equal groups.",
+          "explain": "8 ÷ 4 = 2."
+        },
+        {
+          "q": "How many halves make a whole?",
+          "options": [
+            "2",
+            "4",
+            "1",
+            "3"
+          ],
+          "answer": 0,
+          "hint": "Half means 2 equal parts.",
+          "explain": "2 halves make 1 whole."
+        },
+        {
+          "q": "How many quarters make a whole?",
+          "options": [
+            "2",
+            "3",
+            "4",
+            "8"
+          ],
+          "answer": 2,
+          "hint": "Quarter means 4 equal parts.",
+          "explain": "4 quarters make 1 whole."
+        },
+        {
+          "q": "Half of 16 is…",
+          "options": [
+            "8",
+            "4",
+            "6",
+            "32"
+          ],
+          "answer": 0,
+          "hint": "Double 8 is 16.",
+          "explain": "16 ÷ 2 = 8."
+        },
+        {
+          "q": "A cake is cut into 2 equal parts. Each part is…",
+          "options": [
+            "a quarter",
+            "a half",
+            "a whole",
+            "a third"
+          ],
+          "answer": 1,
+          "hint": "2 equal parts are halves.",
+          "explain": "Each part is one half."
+        },
+        {
+          "q": "A quarter of 20 is…",
+          "options": [
+            "10",
+            "4",
+            "5",
+            "2"
+          ],
+          "answer": 2,
+          "hint": "Halve, then halve again.",
+          "explain": "Half of 20 is 10, half of 10 is 5."
+        },
+        {
+          "q": "Which shows halves?",
+          "options": [
+            "2 parts of different sizes",
+            "3 equal parts",
+            "2 equal parts",
+            "4 equal parts"
+          ],
+          "answer": 2,
+          "hint": "The parts must be equal.",
+          "explain": "Halves are 2 equal parts."
+        },
+        {
+          "q": "Half of ₦50 is…",
+          "options": [
+            "₦20",
+            "₦30",
+            "₦100",
+            "₦25"
+          ],
+          "answer": 3,
+          "hint": "Share ₦50 into two.",
+          "explain": "₦50 ÷ 2 = ₦25."
+        },
+        {
+          "q": "Three quarters of 4 oranges is…",
+          "options": [
+            "1 orange",
+            "2 oranges",
+            "4 oranges",
+            "3 oranges"
+          ],
+          "answer": 3,
+          "hint": "A quarter of 4 is 1.",
+          "explain": "3 quarters = 3 × 1 = 3 oranges."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Half of 14 is…",
+          "options": [
+            "6",
+            "28",
+            "7",
+            "4"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "14 ÷ 2 = 7."
+        },
+        {
+          "q": "A quarter of 16 is…",
+          "options": [
+            "8",
+            "2",
+            "12",
+            "4"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "16 ÷ 4 = 4."
+        },
+        {
+          "q": "A bread is cut into 4 equal slices. Each slice is…",
+          "options": [
+            "a quarter",
+            "a half",
+            "a whole",
+            "a third"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "4 equal parts are quarters."
+        },
+        {
+          "q": "Two halves make…",
+          "options": [
+            "a quarter",
+            "a half",
+            "a whole",
+            "two wholes"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "2 halves make 1 whole."
+        },
+        {
+          "q": "Half of 30 is…",
+          "options": [
+            "10",
+            "60",
+            "15",
+            "13"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "30 ÷ 2 = 15."
+        },
+        {
+          "q": "A quarter of 40 is…",
+          "options": [
+            "10",
+            "20",
+            "4",
+            "8"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Half of 40 is 20, half of 20 is 10."
+        },
+        {
+          "q": "Which is bigger, a half or a quarter of the same cake?",
+          "options": [
+            "A half",
+            "A quarter",
+            "They are the same"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Cutting into fewer parts makes bigger parts."
+        },
+        {
+          "q": "Half of 12 sweets is…",
+          "options": [
+            "6 sweets",
+            "4 sweets",
+            "3 sweets",
+            "24 sweets"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "12 ÷ 2 = 6."
         }
       ]
     },
@@ -713,6 +2009,224 @@
           "answer": 0,
           "hint": "Mon, Tue, Wed.",
           "explain": "Third."
+        },
+        {
+          "q": "Which is the 2nd letter in A, B, C, D?",
+          "options": [
+            "A",
+            "C",
+            "B",
+            "D"
+          ],
+          "answer": 2,
+          "hint": "Count from the start.",
+          "explain": "1st A, 2nd B."
+        },
+        {
+          "q": "“Fifth” is written as…",
+          "options": [
+            "5th",
+            "5st",
+            "5nd",
+            "5rd"
+          ],
+          "answer": 0,
+          "hint": "Most ordinals end in “th”.",
+          "explain": "Fifth = 5th."
+        },
+        {
+          "q": "Bola is first in a race and Tayo is just behind her. Tayo is…",
+          "options": [
+            "second",
+            "first",
+            "third",
+            "last"
+          ],
+          "answer": 0,
+          "hint": "Just behind first is second.",
+          "explain": "Tayo is second (2nd)."
+        },
+        {
+          "q": "The cat is ___ the table (on the floor, with the table on top).",
+          "options": [
+            "under",
+            "on",
+            "above",
+            "beside"
+          ],
+          "answer": 0,
+          "hint": "The table is over the cat.",
+          "explain": "The cat is under the table."
+        },
+        {
+          "q": "In the line 3, 6, 9, 12, which number is fourth?",
+          "options": [
+            "9",
+            "3",
+            "12",
+            "6"
+          ],
+          "answer": 2,
+          "hint": "Count four places.",
+          "explain": "1st 3, 2nd 6, 3rd 9, 4th 12."
+        },
+        {
+          "q": "Friday is which school day if Monday is the first?",
+          "options": [
+            "Fourth",
+            "Third",
+            "Fifth",
+            "Sixth"
+          ],
+          "answer": 2,
+          "hint": "Count Monday to Friday.",
+          "explain": "Mon 1st, Tue 2nd, Wed 3rd, Thu 4th, Fri 5th."
+        },
+        {
+          "q": "The 3rd month of the year is…",
+          "options": [
+            "February",
+            "April",
+            "January",
+            "March"
+          ],
+          "answer": 3,
+          "hint": "January is the 1st.",
+          "explain": "Jan, Feb, Mar: March is 3rd."
+        },
+        {
+          "q": "In the row ball, cup, pen, the cup is ___ the ball and the pen.",
+          "options": [
+            "under",
+            "above",
+            "behind",
+            "between"
+          ],
+          "answer": 3,
+          "hint": "It is in the middle.",
+          "explain": "The cup is between the ball and the pen."
+        },
+        {
+          "q": "“1st” is read as…",
+          "options": [
+            "one",
+            "first",
+            "once",
+            "oneth"
+          ],
+          "answer": 1,
+          "hint": "Ordinals tell position.",
+          "explain": "1st = first."
+        },
+        {
+          "q": "In a queue of 10, who is last?",
+          "options": [
+            "The 10th person",
+            "The 1st person",
+            "The 9th person",
+            "The 5th person"
+          ],
+          "answer": 0,
+          "hint": "Last is the end of the line.",
+          "explain": "In a queue of 10, the 10th is last."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which is the 3rd letter in P, Q, R, S?",
+          "options": [
+            "Q",
+            "S",
+            "R",
+            "P"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "1st P, 2nd Q, 3rd R."
+        },
+        {
+          "q": "“Ninth” is written as…",
+          "options": [
+            "9st",
+            "9nd",
+            "9th",
+            "9rd"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Ninth = 9th."
+        },
+        {
+          "q": "The bird flies ___ the house.",
+          "options": [
+            "under",
+            "inside",
+            "between",
+            "above"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "A bird in the sky is above the house."
+        },
+        {
+          "q": "The 1st month of the year is…",
+          "options": [
+            "December",
+            "March",
+            "February",
+            "January"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "January is the first month."
+        },
+        {
+          "q": "In the line 2, 4, 6, 8, 10, which number is fifth?",
+          "options": [
+            "8",
+            "10",
+            "5",
+            "6"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Count five places: 2, 4, 6, 8, 10."
+        },
+        {
+          "q": "Ade is 4th in a queue. How many people are in front of him?",
+          "options": [
+            "4",
+            "5",
+            "3",
+            "2"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "1st, 2nd and 3rd are in front: 3 people."
+        },
+        {
+          "q": "“Second” is written as…",
+          "options": [
+            "2nd",
+            "2st",
+            "2th",
+            "2rd"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Second = 2nd."
+        },
+        {
+          "q": "Which word tells position?",
+          "options": [
+            "three",
+            "third",
+            "thirty",
+            "thirteen"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Third tells a place in order."
         }
       ]
     },
@@ -812,6 +2326,224 @@
           "answer": 2,
           "hint": "Take away 10.",
           "explain": "60."
+        },
+        {
+          "q": "10, 12, 14, __",
+          "options": [
+            "15",
+            "18",
+            "24",
+            "16"
+          ],
+          "answer": 3,
+          "hint": "Add 2 each time.",
+          "explain": "14 + 2 = 16."
+        },
+        {
+          "q": "20, 25, 30, __",
+          "options": [
+            "31",
+            "35",
+            "40",
+            "45"
+          ],
+          "answer": 1,
+          "hint": "Add 5 each time.",
+          "explain": "30 + 5 = 35."
+        },
+        {
+          "q": "60, 70, 80, __",
+          "options": [
+            "81",
+            "100",
+            "90",
+            "85"
+          ],
+          "answer": 2,
+          "hint": "Add 10 each time.",
+          "explain": "80 + 10 = 90."
+        },
+        {
+          "q": "Count back in 2s: 20, 18, 16, __",
+          "options": [
+            "15",
+            "14",
+            "12",
+            "17"
+          ],
+          "answer": 1,
+          "hint": "Take 2 away each time.",
+          "explain": "16 − 2 = 14."
+        },
+        {
+          "q": "How many fingers are on 4 hands?",
+          "options": [
+            "16",
+            "25",
+            "9",
+            "20"
+          ],
+          "answer": 3,
+          "hint": "Count in 5s.",
+          "explain": "5, 10, 15, 20."
+        },
+        {
+          "q": "Count back in 5s: 50, 45, 40, __",
+          "options": [
+            "30",
+            "39",
+            "35",
+            "45"
+          ],
+          "answer": 2,
+          "hint": "Take 5 away each time.",
+          "explain": "40 − 5 = 35."
+        },
+        {
+          "q": "Which number is in the 10s count?",
+          "options": [
+            "75",
+            "70",
+            "17",
+            "71"
+          ],
+          "answer": 1,
+          "hint": "10s end in 0.",
+          "explain": "70 ends in 0."
+        },
+        {
+          "q": "How many eyes do 6 children have?",
+          "options": [
+            "12",
+            "6",
+            "10",
+            "14"
+          ],
+          "answer": 0,
+          "hint": "Count in 2s.",
+          "explain": "2, 4, 6, 8, 10, 12."
+        },
+        {
+          "q": "5 boxes have 10 pencils each. How many pencils?",
+          "options": [
+            "15",
+            "50",
+            "10",
+            "55"
+          ],
+          "answer": 1,
+          "hint": "Count in 10s five times.",
+          "explain": "10, 20, 30, 40, 50."
+        },
+        {
+          "q": "Which number is in the 5s count?",
+          "options": [
+            "44",
+            "45",
+            "42",
+            "48"
+          ],
+          "answer": 1,
+          "hint": "5s end in 5 or 0.",
+          "explain": "45 ends in 5."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "2, 4, 6, __, 10",
+          "options": [
+            "7",
+            "9",
+            "12",
+            "8"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "6 + 2 = 8."
+        },
+        {
+          "q": "15, 20, 25, __",
+          "options": [
+            "26",
+            "35",
+            "40",
+            "30"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "25 + 5 = 30."
+        },
+        {
+          "q": "40, 50, 60, __",
+          "options": [
+            "61",
+            "80",
+            "70",
+            "65"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "60 + 10 = 70."
+        },
+        {
+          "q": "Count back in 10s: 100, 90, 80, __",
+          "options": [
+            "70",
+            "79",
+            "60",
+            "75"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "80 − 10 = 70."
+        },
+        {
+          "q": "How many wheels do 4 bicycles have?",
+          "options": [
+            "4",
+            "6",
+            "8",
+            "10"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "2, 4, 6, 8."
+        },
+        {
+          "q": "3 hands have how many fingers?",
+          "options": [
+            "15",
+            "10",
+            "13",
+            "20"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "5, 10, 15."
+        },
+        {
+          "q": "Which number is NOT in the 2s count?",
+          "options": [
+            "12",
+            "14",
+            "13",
+            "16"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "13 is odd, so it is not in the 2s count."
+        },
+        {
+          "q": "7 ₦10 coins make…",
+          "options": [
+            "₦17",
+            "₦7",
+            "₦70",
+            "₦77"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Count in 10s seven times: ₦70."
         }
       ]
     },
@@ -915,6 +2647,224 @@
           "answer": 1,
           "hint": "Round each number to the nearest hundred.",
           "explain": "398 ≈ 400 and 503 ≈ 500, so about 900."
+        },
+        {
+          "q": "356 + 128 = ?",
+          "options": [
+            "474",
+            "228",
+            "494",
+            "484"
+          ],
+          "answer": 3,
+          "hint": "Carry from the ones column.",
+          "explain": "6 + 8 = 14: write 4, carry 1. 5 + 2 + 1 = 8, 3 + 1 = 4: 484."
+        },
+        {
+          "q": "702 − 245 = ?",
+          "options": [
+            "543",
+            "467",
+            "947",
+            "457"
+          ],
+          "answer": 3,
+          "hint": "Borrow across the zero.",
+          "explain": "702 − 245 = 457. Check: 457 + 245 = 702."
+        },
+        {
+          "q": "1,345 + 2,655 = ?",
+          "options": [
+            "3,990",
+            "4,000",
+            "3,000",
+            "4,100"
+          ],
+          "answer": 1,
+          "hint": "Add column by column, carrying.",
+          "explain": "5 + 5 = 10, carry; all columns carry to make 4,000."
+        },
+        {
+          "q": "Mrs Bello sold 238 loaves on Monday and 197 on Tuesday. How many in all?",
+          "options": [
+            "425",
+            "41",
+            "335",
+            "435"
+          ],
+          "answer": 3,
+          "hint": "In all means add.",
+          "explain": "238 + 197 = 435."
+        },
+        {
+          "q": "500 − 199 = ?",
+          "options": [
+            "399",
+            "311",
+            "301",
+            "299"
+          ],
+          "answer": 2,
+          "hint": "Take away 200, then add 1 back.",
+          "explain": "500 − 200 = 300, + 1 = 301."
+        },
+        {
+          "q": "What must be added to 645 to make 1,000?",
+          "options": [
+            "355",
+            "455",
+            "365",
+            "345"
+          ],
+          "answer": 0,
+          "hint": "Count on from 645.",
+          "explain": "645 + 355 = 1,000."
+        },
+        {
+          "q": "A school has 612 pupils. 287 are boys. How many are girls?",
+          "options": [
+            "335",
+            "325",
+            "899",
+            "425"
+          ],
+          "answer": 1,
+          "hint": "Take the boys from the total.",
+          "explain": "612 − 287 = 325."
+        },
+        {
+          "q": "Which is the best estimate of 612 − 198?",
+          "options": [
+            "300",
+            "500",
+            "400",
+            "800"
+          ],
+          "answer": 2,
+          "hint": "Round to the nearest hundred.",
+          "explain": "600 − 200 = 400."
+        },
+        {
+          "q": "3,000 − 1 = ?",
+          "options": [
+            "2,000",
+            "3,001",
+            "2,990",
+            "2,999"
+          ],
+          "answer": 3,
+          "hint": "One less.",
+          "explain": "3,000 − 1 = 2,999."
+        },
+        {
+          "q": "476 + 99 = ?",
+          "options": [
+            "575",
+            "565",
+            "585",
+            "577"
+          ],
+          "answer": 0,
+          "hint": "Add 100, then take 1 away.",
+          "explain": "476 + 100 = 576, − 1 = 575."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "527 + 368 = ?",
+          "options": [
+            "885",
+            "159",
+            "995",
+            "895"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "7 + 8 = 15: write 5, carry 1. 2 + 6 + 1 = 9, 5 + 3 = 8: 895."
+        },
+        {
+          "q": "800 − 365 = ?",
+          "options": [
+            "435",
+            "565",
+            "445",
+            "535"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "800 − 365 = 435. Check: 435 + 365 = 800."
+        },
+        {
+          "q": "Uche had ₦2,000 and spent ₦1,350. How much is left?",
+          "options": [
+            "₦650",
+            "₦750",
+            "₦3,350",
+            "₦550"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "2,000 − 1,350 = 650."
+        },
+        {
+          "q": "What number added to 720 makes 1,000?",
+          "options": [
+            "280",
+            "380",
+            "290",
+            "180"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "720 + 280 = 1,000."
+        },
+        {
+          "q": "Which is the best estimate of 297 + 402?",
+          "options": [
+            "600",
+            "800",
+            "700",
+            "500"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "300 + 400 = 700."
+        },
+        {
+          "q": "1,234 + 1,234 = ?",
+          "options": [
+            "2,458",
+            "1,468",
+            "2,468",
+            "2,568"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Double each digit: 2,468."
+        },
+        {
+          "q": "1,000 − 1 = ?",
+          "options": [
+            "900",
+            "999",
+            "990",
+            "1,001"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "One less than 1,000 is 999."
+        },
+        {
+          "q": "To check 653 − 278 = 375, you can work out…",
+          "options": [
+            "375 + 278",
+            "375 − 278",
+            "653 + 278",
+            "653 + 375"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Adding the answer and the number taken away gives back 653."
         }
       ]
     },
@@ -1016,6 +2966,224 @@
           "answer": 1,
           "hint": "Rows times desks in each row.",
           "explain": "6 × 7 = 42 desks."
+        },
+        {
+          "q": "6 × 9 = ?",
+          "options": [
+            "54",
+            "56",
+            "45",
+            "63"
+          ],
+          "answer": 0,
+          "hint": "6 × 10 = 60, take away one 6.",
+          "explain": "60 − 6 = 54."
+        },
+        {
+          "q": "56 ÷ 7 = ?",
+          "options": [
+            "7",
+            "9",
+            "6",
+            "8"
+          ],
+          "answer": 3,
+          "hint": "Which number times 7 is 56?",
+          "explain": "7 × 8 = 56, so 56 ÷ 7 = 8."
+        },
+        {
+          "q": "12 × 5 = ?",
+          "options": [
+            "55",
+            "17",
+            "60",
+            "65"
+          ],
+          "answer": 2,
+          "hint": "10 × 5 + 2 × 5.",
+          "explain": "50 + 10 = 60."
+        },
+        {
+          "q": "23 × 4 = ?",
+          "options": [
+            "92",
+            "82",
+            "27",
+            "812"
+          ],
+          "answer": 0,
+          "hint": "20 × 4 + 3 × 4.",
+          "explain": "80 + 12 = 92."
+        },
+        {
+          "q": "72 ÷ 8 = ?",
+          "options": [
+            "9",
+            "8",
+            "7",
+            "64"
+          ],
+          "answer": 0,
+          "hint": "8 × 9 = 72.",
+          "explain": "72 ÷ 8 = 9."
+        },
+        {
+          "q": "30 pupils sit in groups of 6. How many groups?",
+          "options": [
+            "5",
+            "6",
+            "24",
+            "36"
+          ],
+          "answer": 0,
+          "hint": "Share 30 into sixes.",
+          "explain": "30 ÷ 6 = 5 groups."
+        },
+        {
+          "q": "50 mangoes are shared among 8 children. How many are left over?",
+          "options": [
+            "6",
+            "2",
+            "0",
+            "8"
+          ],
+          "answer": 1,
+          "hint": "8 × 6 = 48.",
+          "explain": "50 − 48 = 2 left over."
+        },
+        {
+          "q": "15 × 12 = ?",
+          "options": [
+            "170",
+            "150",
+            "180",
+            "27"
+          ],
+          "answer": 2,
+          "hint": "15 × 10 + 15 × 2.",
+          "explain": "150 + 30 = 180."
+        },
+        {
+          "q": "9 × 0 = ?",
+          "options": [
+            "9",
+            "0",
+            "1",
+            "90"
+          ],
+          "answer": 1,
+          "hint": "Nine lots of nothing.",
+          "explain": "Any number times 0 is 0."
+        },
+        {
+          "q": "A crate holds 24 bottles. How many bottles in 3 crates?",
+          "options": [
+            "72",
+            "27",
+            "64",
+            "48"
+          ],
+          "answer": 0,
+          "hint": "24 × 3.",
+          "explain": "20 × 3 + 4 × 3 = 60 + 12 = 72."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "8 × 7 = ?",
+          "options": [
+            "56",
+            "54",
+            "63",
+            "15"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "8 × 7 = 56."
+        },
+        {
+          "q": "45 ÷ 5 = ?",
+          "options": [
+            "9",
+            "8",
+            "40",
+            "7"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "5 × 9 = 45."
+        },
+        {
+          "q": "14 × 6 = ?",
+          "options": [
+            "74",
+            "20",
+            "86",
+            "84"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "10 × 6 + 4 × 6 = 60 + 24 = 84."
+        },
+        {
+          "q": "81 ÷ 9 = ?",
+          "options": [
+            "8",
+            "72",
+            "9",
+            "7"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "9 × 9 = 81."
+        },
+        {
+          "q": "4 boxes have 25 pens each. How many pens?",
+          "options": [
+            "29",
+            "75",
+            "100",
+            "125"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "25 × 4 = 100."
+        },
+        {
+          "q": "38 chairs are put in rows of 5. How many full rows?",
+          "options": [
+            "8",
+            "6",
+            "33",
+            "7"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "5 × 7 = 35, and 3 chairs are left over: 7 full rows."
+        },
+        {
+          "q": "20 × 30 = ?",
+          "options": [
+            "60",
+            "50",
+            "600",
+            "6,000"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "2 × 3 = 6, then add two zeros: 600."
+        },
+        {
+          "q": "Which is the same as 6 × 4?",
+          "options": [
+            "6 + 4",
+            "6 × 6",
+            "4 × 6",
+            "4 + 4"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "You can multiply in any order: both are 24."
         }
       ]
     },
@@ -1119,6 +3287,223 @@
           "answer": 1,
           "hint": "Water is a liquid: think capacity.",
           "explain": "Liquids are measured in litres (or millilitres)."
+        },
+        {
+          "q": "How many kobo are in ₦3?",
+          "options": [
+            "300 kobo",
+            "30 kobo",
+            "3 kobo",
+            "3,000 kobo"
+          ],
+          "answer": 0,
+          "hint": "₦1 = 100 kobo.",
+          "explain": "3 × 100 = 300 kobo."
+        },
+        {
+          "q": "A pen costs ₦150. How much do 6 pens cost?",
+          "options": [
+            "₦156",
+            "₦600",
+            "₦850",
+            "₦900"
+          ],
+          "answer": 3,
+          "hint": "Multiply the price by 6.",
+          "explain": "150 × 6 = 900."
+        },
+        {
+          "q": "You pay ₦500 for a snack of ₦285. What is your change?",
+          "options": [
+            "₦225",
+            "₦215",
+            "₦315",
+            "₦785"
+          ],
+          "answer": 1,
+          "hint": "Change = paid − cost.",
+          "explain": "500 − 285 = 215."
+        },
+        {
+          "q": "How many millilitres are in 2 litres?",
+          "options": [
+            "200 ml",
+            "20 ml",
+            "20,000 ml",
+            "2,000 ml"
+          ],
+          "answer": 3,
+          "hint": "1 litre = 1,000 ml.",
+          "explain": "2 × 1,000 = 2,000 ml."
+        },
+        {
+          "q": "4,000 g is how many kilograms?",
+          "options": [
+            "40 kg",
+            "400 kg",
+            "0.4 kg",
+            "4 kg"
+          ],
+          "answer": 3,
+          "hint": "1,000 g = 1 kg.",
+          "explain": "4,000 ÷ 1,000 = 4 kg."
+        },
+        {
+          "q": "Which unit is best for the length of a classroom?",
+          "options": [
+            "kilograms",
+            "metres",
+            "millilitres",
+            "grams"
+          ],
+          "answer": 1,
+          "hint": "Length is long, not heavy.",
+          "explain": "Rooms are measured in metres."
+        },
+        {
+          "q": "150 cm is how many metres?",
+          "options": [
+            "15 m",
+            "150 m",
+            "1.5 m",
+            "0.15 m"
+          ],
+          "answer": 2,
+          "hint": "100 cm = 1 m.",
+          "explain": "150 ÷ 100 = 1.5 m."
+        },
+        {
+          "q": "Ngozi buys rice for ₦1,200 and beans for ₦850. What is the total?",
+          "options": [
+            "₦1,950",
+            "₦2,050",
+            "₦350",
+            "₦2,150"
+          ],
+          "answer": 1,
+          "hint": "Add the prices.",
+          "explain": "1,200 + 850 = 2,050."
+        },
+        {
+          "q": "How many ₦50 notes make ₦500?",
+          "options": [
+            "5",
+            "50",
+            "25",
+            "10"
+          ],
+          "answer": 3,
+          "hint": "500 ÷ 50.",
+          "explain": "10 × 50 = 500."
+        },
+        {
+          "q": "Which is heavier: 1 kg of rice or 800 g of sugar?",
+          "options": [
+            "1 kg of rice",
+            "800 g of sugar",
+            "They weigh the same"
+          ],
+          "answer": 0,
+          "hint": "1 kg = 1,000 g.",
+          "explain": "1,000 g is more than 800 g."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "How many centimetres are in 5 metres?",
+          "options": [
+            "500 cm",
+            "50 cm",
+            "5,000 cm",
+            "5 cm"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "5 × 100 = 500 cm."
+        },
+        {
+          "q": "A loaf costs ₦450. How much do 2 loaves cost?",
+          "options": [
+            "₦452",
+            "₦800",
+            "₦900",
+            "₦950"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "450 × 2 = 900."
+        },
+        {
+          "q": "You pay ₦2,000 for shoes costing ₦1,650. What is your change?",
+          "options": [
+            "₦350",
+            "₦450",
+            "₦650",
+            "₦3,650"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "2,000 − 1,650 = 350."
+        },
+        {
+          "q": "3 kg is how many grams?",
+          "options": [
+            "3,000 g",
+            "300 g",
+            "30 g",
+            "30,000 g"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "3 × 1,000 = 3,000 g."
+        },
+        {
+          "q": "How many kobo are in ₦1.50?",
+          "options": [
+            "150 kobo",
+            "15 kobo",
+            "105 kobo",
+            "1,500 kobo"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "₦1 = 100 kobo, plus 50 kobo: 150 kobo."
+        },
+        {
+          "q": "Which unit is best for the weight of a bag of yam?",
+          "options": [
+            "kilograms",
+            "centimetres",
+            "litres",
+            "metres"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Heavy things are weighed in kilograms."
+        },
+        {
+          "q": "1,500 ml is how many litres?",
+          "options": [
+            "15 l",
+            "150 l",
+            "1.5 l",
+            "0.15 l"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "1,500 ÷ 1,000 = 1.5 l."
+        },
+        {
+          "q": "How many ₦100 notes make ₦1,000?",
+          "options": [
+            "100",
+            "1",
+            "10",
+            "20"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "1,000 ÷ 100 = 10."
         }
       ]
     },
@@ -1220,6 +3605,224 @@
           "answer": 1,
           "hint": "1 week = 7 days.",
           "explain": "3 × 7 = 21 days."
+        },
+        {
+          "q": "What is 3:00 p.m. in the 24-hour clock?",
+          "options": [
+            "03:00",
+            "13:00",
+            "12:03",
+            "15:00"
+          ],
+          "answer": 3,
+          "hint": "Add 12 to p.m. hours.",
+          "explain": "3 + 12 = 15, so 15:00."
+        },
+        {
+          "q": "How many minutes are in 1½ hours?",
+          "options": [
+            "90 minutes",
+            "60 minutes",
+            "150 minutes",
+            "30 minutes"
+          ],
+          "answer": 0,
+          "hint": "1 hour = 60 minutes.",
+          "explain": "60 + 30 = 90 minutes."
+        },
+        {
+          "q": "A lesson starts at 9:15 and lasts 45 minutes. When does it end?",
+          "options": [
+            "9:45",
+            "9:60",
+            "10:00",
+            "10:15"
+          ],
+          "answer": 2,
+          "hint": "Count on 45 minutes.",
+          "explain": "9:15 + 45 min = 10:00."
+        },
+        {
+          "q": "What is 20:30 in the 12-hour clock?",
+          "options": [
+            "2:30 p.m.",
+            "8:30 a.m.",
+            "8:30 p.m.",
+            "10:30 p.m."
+          ],
+          "answer": 2,
+          "hint": "Take away 12 from the hour.",
+          "explain": "20 − 12 = 8, so 8:30 p.m."
+        },
+        {
+          "q": "How many hours are in 2 days?",
+          "options": [
+            "48 hours",
+            "24 hours",
+            "36 hours",
+            "12 hours"
+          ],
+          "answer": 0,
+          "hint": "1 day = 24 hours.",
+          "explain": "2 × 24 = 48 hours."
+        },
+        {
+          "q": "Which time is “quarter past seven”?",
+          "options": [
+            "7:45",
+            "7:30",
+            "6:45",
+            "7:15"
+          ],
+          "answer": 3,
+          "hint": "Quarter past is 15 minutes past.",
+          "explain": "Quarter past seven = 7:15."
+        },
+        {
+          "q": "A bus leaves at 10:40 a.m. and arrives at 1:10 p.m. How long is the trip?",
+          "options": [
+            "3 hours 30 minutes",
+            "2 hours",
+            "1 hour 30 minutes",
+            "2 hours 30 minutes"
+          ],
+          "answer": 3,
+          "hint": "Count on to 12:40, then to 1:10.",
+          "explain": "10:40 → 12:40 is 2 h, then 30 min more."
+        },
+        {
+          "q": "How many seconds are in 2 minutes?",
+          "options": [
+            "60 seconds",
+            "200 seconds",
+            "120 seconds",
+            "100 seconds"
+          ],
+          "answer": 2,
+          "hint": "1 minute = 60 seconds.",
+          "explain": "2 × 60 = 120."
+        },
+        {
+          "q": "Which month has 28 or 29 days?",
+          "options": [
+            "January",
+            "April",
+            "December",
+            "February"
+          ],
+          "answer": 3,
+          "hint": "It is the shortest month.",
+          "explain": "February has 28 days, or 29 in a leap year."
+        },
+        {
+          "q": "What time is 35 minutes before 2:20?",
+          "options": [
+            "1:45",
+            "1:55",
+            "2:55",
+            "1:35"
+          ],
+          "answer": 0,
+          "hint": "Go back 20 minutes to 2:00, then 15 more.",
+          "explain": "2:20 − 20 = 2:00, − 15 = 1:45."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What is 9:45 p.m. in the 24-hour clock?",
+          "options": [
+            "09:45",
+            "19:45",
+            "21:45",
+            "22:45"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "9 + 12 = 21, so 21:45."
+        },
+        {
+          "q": "How many minutes are in 3 hours?",
+          "options": [
+            "300 minutes",
+            "180 minutes",
+            "120 minutes",
+            "36 minutes"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "3 × 60 = 180."
+        },
+        {
+          "q": "A match starts at 4:30 and lasts 1 hour 15 minutes. When does it end?",
+          "options": [
+            "5:15",
+            "5:45",
+            "5:30",
+            "6:45"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "4:30 + 1 h = 5:30, + 15 min = 5:45."
+        },
+        {
+          "q": "What is 14:00 in the 12-hour clock?",
+          "options": [
+            "4:00 p.m.",
+            "2:00 a.m.",
+            "12:00 p.m.",
+            "2:00 p.m."
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "14 − 12 = 2, so 2:00 p.m."
+        },
+        {
+          "q": "“Half past eleven” is…",
+          "options": [
+            "11:30",
+            "11:15",
+            "12:30",
+            "10:30"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Half past is 30 minutes past: 11:30."
+        },
+        {
+          "q": "How many days are in a week?",
+          "options": [
+            "5",
+            "10",
+            "7",
+            "12"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "A week has 7 days."
+        },
+        {
+          "q": "How many months are in 2 years?",
+          "options": [
+            "24",
+            "12",
+            "20",
+            "14"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "2 × 12 = 24 months."
+        },
+        {
+          "q": "School ends at 1:50 p.m. It is 1:25 p.m. How long until school ends?",
+          "options": [
+            "35 minutes",
+            "25 minutes",
+            "15 minutes",
+            "75 minutes"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "1:25 to 1:50 is 25 minutes."
         }
       ]
     },
@@ -1319,6 +3922,222 @@
           "answer": 1,
           "hint": "No hundreds or tens.",
           "explain": "9 009."
+        },
+        {
+          "q": "The value of 4 in 2 487 is…",
+          "options": [
+            "400",
+            "4",
+            "40",
+            "4 000"
+          ],
+          "answer": 0,
+          "hint": "4 is in the hundreds place.",
+          "explain": "4 hundreds = 400."
+        },
+        {
+          "q": "Which number is the largest?",
+          "options": [
+            "8 210",
+            "8 012",
+            "8 102",
+            "8 120"
+          ],
+          "answer": 0,
+          "hint": "All have 8 thousands, so compare the hundreds.",
+          "explain": "8 210 has 2 hundreds, more than the others."
+        },
+        {
+          "q": "5 thousands, 3 hundreds, 0 tens, 7 ones =",
+          "options": [
+            "5 370",
+            "537",
+            "5 307",
+            "53 007"
+          ],
+          "answer": 2,
+          "hint": "Write a zero for the empty tens.",
+          "explain": "5 000 + 300 + 0 + 7 = 5 307."
+        },
+        {
+          "q": "One hundred less than 4 050 is…",
+          "options": [
+            "4 040",
+            "4 950",
+            "3 050",
+            "3 950"
+          ],
+          "answer": 3,
+          "hint": "Take 1 from the hundreds.",
+          "explain": "4 050 − 100 = 3 950."
+        },
+        {
+          "q": "Six thousand and sixty written in figures:",
+          "options": [
+            "6 600",
+            "6 006",
+            "6 060",
+            "660"
+          ],
+          "answer": 2,
+          "hint": "Thousands, hundreds, tens, ones.",
+          "explain": "6 thousands, 0 hundreds, 6 tens, 0 ones: 6 060."
+        },
+        {
+          "q": "In 9 315, which digit is in the tens place?",
+          "options": [
+            "3",
+            "1",
+            "5",
+            "9"
+          ],
+          "answer": 1,
+          "hint": "Ones are on the right, tens next.",
+          "explain": "9 315: 5 ones, 1 ten."
+        },
+        {
+          "q": "Which sign makes 3 099 __ 3 909 true?",
+          "options": [
+            ">",
+            "<",
+            "="
+          ],
+          "answer": 1,
+          "hint": "Compare the hundreds.",
+          "explain": "0 hundreds is less than 9 hundreds, so 3 099 < 3 909."
+        },
+        {
+          "q": "Ten more than 2 995 is…",
+          "options": [
+            "2 905",
+            "3 095",
+            "2 996",
+            "3 005"
+          ],
+          "answer": 3,
+          "hint": "Adding 10 crosses into the next thousand.",
+          "explain": "2 995 + 10 = 3 005."
+        },
+        {
+          "q": "Order from smallest: 1 200, 1 020, 2 100",
+          "options": [
+            "2 100, 1 200, 1 020",
+            "1 200, 1 020, 2 100",
+            "1 020, 1 200, 2 100",
+            "1 020, 2 100, 1 200"
+          ],
+          "answer": 2,
+          "hint": "Compare thousands, then hundreds.",
+          "explain": "1 020 < 1 200 < 2 100."
+        },
+        {
+          "q": "7 000 + 40 + 2 =",
+          "options": [
+            "7 420",
+            "742",
+            "7 042",
+            "7 402"
+          ],
+          "answer": 2,
+          "hint": "No hundreds, so write 0 there.",
+          "explain": "7 thousands, 0 hundreds, 4 tens, 2 ones."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The value of 9 in 9 230 is…",
+          "options": [
+            "900",
+            "90",
+            "9 000",
+            "9"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "9 is in the thousands place."
+        },
+        {
+          "q": "Which number is the smallest?",
+          "options": [
+            "4 098",
+            "4 089",
+            "4 809",
+            "4 890"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "All have 4 thousands; 4 089 has 0 hundreds and 8 tens, the fewest."
+        },
+        {
+          "q": "3 thousands, 4 hundreds, 5 tens, 0 ones =",
+          "options": [
+            "3 405",
+            "345",
+            "3 450",
+            "3 045"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "3 000 + 400 + 50 + 0 = 3 450."
+        },
+        {
+          "q": "One thousand less than 6 250 is…",
+          "options": [
+            "5 250",
+            "6 150",
+            "5 150",
+            "7 250"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "6 250 − 1 000 = 5 250."
+        },
+        {
+          "q": "Two thousand and five in figures:",
+          "options": [
+            "2 050",
+            "2 500",
+            "2 005",
+            "25"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "2 thousands, 0 hundreds, 0 tens, 5 ones."
+        },
+        {
+          "q": "In 1 874, which digit is in the hundreds place?",
+          "options": [
+            "1",
+            "7",
+            "8",
+            "4"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "1 874: 4 ones, 7 tens, 8 hundreds."
+        },
+        {
+          "q": "10 000 is the same as…",
+          "options": [
+            "one thousand",
+            "one hundred thousand",
+            "ten thousand",
+            "one million"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "10 000 is read “ten thousand”."
+        },
+        {
+          "q": "Which is true?",
+          "options": [
+            "5 610 < 5 601",
+            "5 610 > 5 601",
+            "5 610 = 5 601"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Same thousands and hundreds; 1 ten is more than 0 tens."
         }
       ]
     },
@@ -1418,6 +4237,223 @@
           "answer": 3,
           "hint": "Tens digit 8.",
           "explain": "₦2 000."
+        },
+        {
+          "q": "Round 58 to the nearest 10.",
+          "options": [
+            "50",
+            "60",
+            "58",
+            "70"
+          ],
+          "answer": 1,
+          "hint": "8 is 5 or more: round up.",
+          "explain": "58 → 60."
+        },
+        {
+          "q": "Round 42 to the nearest 10.",
+          "options": [
+            "50",
+            "40",
+            "45",
+            "42"
+          ],
+          "answer": 1,
+          "hint": "2 is 4 or less: round down.",
+          "explain": "42 → 40."
+        },
+        {
+          "q": "Round 350 to the nearest 100.",
+          "options": [
+            "300",
+            "350",
+            "500",
+            "400"
+          ],
+          "answer": 3,
+          "hint": "Look at the tens digit.",
+          "explain": "The tens digit is 5, so round up to 400."
+        },
+        {
+          "q": "Round 1 249 to the nearest 100.",
+          "options": [
+            "1 300",
+            "1 200",
+            "1 250",
+            "1 000"
+          ],
+          "answer": 1,
+          "hint": "Look at the tens digit.",
+          "explain": "The tens digit is 4, so round down."
+        },
+        {
+          "q": "Estimate 61 + 29 by rounding to tens.",
+          "options": [
+            "80",
+            "100",
+            "90",
+            "70"
+          ],
+          "answer": 2,
+          "hint": "61 → 60, 29 → 30.",
+          "explain": "60 + 30 = 90."
+        },
+        {
+          "q": "Estimate 785 − 412 by rounding to hundreds.",
+          "options": [
+            "400",
+            "300",
+            "500",
+            "1 200"
+          ],
+          "answer": 0,
+          "hint": "785 → 800, 412 → 400.",
+          "explain": "800 − 400 = 400."
+        },
+        {
+          "q": "Which number rounds to 70 (nearest 10)?",
+          "options": [
+            "64",
+            "66",
+            "75",
+            "61"
+          ],
+          "answer": 1,
+          "hint": "Numbers from 65 to 74 round to 70.",
+          "explain": "66 is 65 or more, so it rounds up to 70."
+        },
+        {
+          "q": "Round ₦2 960 to the nearest ₦100.",
+          "options": [
+            "₦2 900",
+            "₦2 000",
+            "₦3 000",
+            "₦2 950"
+          ],
+          "answer": 2,
+          "hint": "Look at the tens digit.",
+          "explain": "The tens digit is 6, so round up."
+        },
+        {
+          "q": "Tunde worked out 48 + 51 = 199. Is that sensible?",
+          "options": [
+            "No, it should be about 100",
+            "Yes, it is about 200",
+            "Yes, it is exactly right"
+          ],
+          "answer": 0,
+          "hint": "Estimate first: 50 + 50.",
+          "explain": "About 100, so 199 is wrong (the answer is 99)."
+        },
+        {
+          "q": "Round 95 to the nearest 10.",
+          "options": [
+            "90",
+            "95",
+            "110",
+            "100"
+          ],
+          "answer": 3,
+          "hint": "5 or more: round up.",
+          "explain": "95 → 100."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Round 37 to the nearest 10.",
+          "options": [
+            "40",
+            "30",
+            "35",
+            "37"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "7 is 5 or more: round up."
+        },
+        {
+          "q": "Round 724 to the nearest 100.",
+          "options": [
+            "800",
+            "700",
+            "720",
+            "730"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Tens digit 2: round down."
+        },
+        {
+          "q": "Round 65 to the nearest 10.",
+          "options": [
+            "60",
+            "65",
+            "50",
+            "70"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "5 or more: round up."
+        },
+        {
+          "q": "Estimate 198 + 305 by rounding to hundreds.",
+          "options": [
+            "400",
+            "600",
+            "500",
+            "300"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "200 + 300 = 500."
+        },
+        {
+          "q": "Round 4 450 to the nearest 1 000.",
+          "options": [
+            "5 000",
+            "4 500",
+            "4 400",
+            "4 000"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The hundreds digit is 4: round down."
+        },
+        {
+          "q": "Which number rounds to 300 (nearest 100)?",
+          "options": [
+            "240",
+            "350",
+            "280",
+            "220"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "250 to 349 round to 300; 280 is in that range."
+        },
+        {
+          "q": "A bag costs ₦3 049. Rounded to the nearest ₦100 it is about…",
+          "options": [
+            "₦3 000",
+            "₦3 100",
+            "₦3 050",
+            "₦4 000"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The tens digit is 4: round down."
+        },
+        {
+          "q": "Estimate 9 × 21.",
+          "options": [
+            "about 180",
+            "about 90",
+            "about 300",
+            "about 30"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "9 × 20 = 180."
         }
       ]
     },
@@ -1517,6 +4553,222 @@
           "answer": 0,
           "hint": "Shaded over total.",
           "explain": "⅜."
+        },
+        {
+          "q": "In 3/8 the numerator is…",
+          "options": [
+            "8",
+            "3",
+            "11",
+            "5"
+          ],
+          "answer": 1,
+          "hint": "The numerator is on top.",
+          "explain": "3 is on top."
+        },
+        {
+          "q": "1/4 of 20 =",
+          "options": [
+            "4",
+            "5",
+            "10",
+            "80"
+          ],
+          "answer": 1,
+          "hint": "Divide by 4.",
+          "explain": "20 ÷ 4 = 5."
+        },
+        {
+          "q": "Which is bigger, 1/3 or 1/5?",
+          "options": [
+            "1/5",
+            "They are equal",
+            "1/3"
+          ],
+          "answer": 2,
+          "hint": "Fewer equal parts means bigger parts.",
+          "explain": "Thirds are bigger than fifths."
+        },
+        {
+          "q": "3/4 of 12 =",
+          "options": [
+            "3",
+            "4",
+            "9",
+            "16"
+          ],
+          "answer": 2,
+          "hint": "Divide by 4, then multiply by 3.",
+          "explain": "12 ÷ 4 = 3, × 3 = 9."
+        },
+        {
+          "q": "A cake has 10 equal slices. 7 are eaten. What fraction is eaten?",
+          "options": [
+            "7/10",
+            "3/10",
+            "10/7",
+            "7/3"
+          ],
+          "answer": 0,
+          "hint": "Parts eaten over parts in all.",
+          "explain": "7 out of 10: 7/10."
+        },
+        {
+          "q": "Which fraction is the same as 1/2?",
+          "options": [
+            "5/10",
+            "1/10",
+            "2/10",
+            "5/5"
+          ],
+          "answer": 0,
+          "hint": "Half of the parts.",
+          "explain": "5 out of 10 is half."
+        },
+        {
+          "q": "1/10 of 50 =",
+          "options": [
+            "10",
+            "40",
+            "5",
+            "500"
+          ],
+          "answer": 2,
+          "hint": "Divide by 10.",
+          "explain": "50 ÷ 10 = 5."
+        },
+        {
+          "q": "Order from smallest: 1/2, 1/8, 1/4",
+          "options": [
+            "1/2, 1/4, 1/8",
+            "1/4, 1/8, 1/2",
+            "1/8, 1/4, 1/2",
+            "1/8, 1/2, 1/4"
+          ],
+          "answer": 2,
+          "hint": "The bigger the denominator, the smaller the part.",
+          "explain": "Eighths < quarters < halves."
+        },
+        {
+          "q": "2/5 + 1/5 =",
+          "options": [
+            "3/5",
+            "3/10",
+            "2/5",
+            "1/5"
+          ],
+          "answer": 0,
+          "hint": "Same denominator: add the tops.",
+          "explain": "2 + 1 = 3 fifths."
+        },
+        {
+          "q": "What fraction of a week is 1 day?",
+          "options": [
+            "1/7",
+            "1/5",
+            "1/10",
+            "7/1"
+          ],
+          "answer": 0,
+          "hint": "A week has 7 days.",
+          "explain": "1 day out of 7: 1/7."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "In 5/9 the denominator is…",
+          "options": [
+            "5",
+            "14",
+            "9",
+            "4"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The denominator is at the bottom: 9."
+        },
+        {
+          "q": "1/5 of 25 =",
+          "options": [
+            "5",
+            "20",
+            "125",
+            "4"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "25 ÷ 5 = 5."
+        },
+        {
+          "q": "2/3 of 15 =",
+          "options": [
+            "5",
+            "2",
+            "10",
+            "13"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "15 ÷ 3 = 5, × 2 = 10."
+        },
+        {
+          "q": "Which is bigger, 1/4 or 1/10?",
+          "options": [
+            "1/4",
+            "1/10",
+            "They are equal"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Quarters are bigger than tenths."
+        },
+        {
+          "q": "6 of 9 squares are shaded. The fraction shaded is…",
+          "options": [
+            "3/9",
+            "6/9",
+            "9/6",
+            "6/15"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "6 out of 9 parts: 6/9."
+        },
+        {
+          "q": "3/7 + 2/7 =",
+          "options": [
+            "5/7",
+            "5/14",
+            "1/7",
+            "6/7"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Same denominator: 3 + 2 = 5 sevenths."
+        },
+        {
+          "q": "Which fraction is the same as 2/4?",
+          "options": [
+            "1/4",
+            "2/8",
+            "1/2",
+            "4/2"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "2 out of 4 is half."
+        },
+        {
+          "q": "1/2 of ₦300 =",
+          "options": [
+            "₦100",
+            "₦600",
+            "₦150",
+            "₦200"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "300 ÷ 2 = 150."
         }
       ]
     },
@@ -1616,6 +4868,223 @@
           "answer": 3,
           "hint": "40 ÷ 4.",
           "explain": "10 m."
+        },
+        {
+          "q": "A square has sides of 9 cm. Its perimeter is…",
+          "options": [
+            "36 cm",
+            "18 cm",
+            "81 cm",
+            "27 cm"
+          ],
+          "answer": 0,
+          "hint": "4 × side.",
+          "explain": "4 × 9 = 36 cm."
+        },
+        {
+          "q": "A rectangle is 10 cm long and 4 cm wide. Its perimeter is…",
+          "options": [
+            "14 cm",
+            "40 cm",
+            "28 cm",
+            "24 cm"
+          ],
+          "answer": 2,
+          "hint": "2 × length + 2 × width.",
+          "explain": "20 + 8 = 28 cm."
+        },
+        {
+          "q": "A triangle has sides 3 cm, 4 cm and 5 cm. Its perimeter is…",
+          "options": [
+            "60 cm",
+            "9 cm",
+            "12 cm",
+            "7 cm"
+          ],
+          "answer": 2,
+          "hint": "Add the three sides.",
+          "explain": "3 + 4 + 5 = 12 cm."
+        },
+        {
+          "q": "A square garden has perimeter 24 m. Each side is…",
+          "options": [
+            "4 m",
+            "12 m",
+            "8 m",
+            "6 m"
+          ],
+          "answer": 3,
+          "hint": "Divide by 4.",
+          "explain": "24 ÷ 4 = 6 m."
+        },
+        {
+          "q": "A rectangle has perimeter 20 cm and length 6 cm. Its width is…",
+          "options": [
+            "14 cm",
+            "8 cm",
+            "2 cm",
+            "4 cm"
+          ],
+          "answer": 3,
+          "hint": "Half the perimeter is length + width.",
+          "explain": "20 ÷ 2 = 10, 10 − 6 = 4 cm."
+        },
+        {
+          "q": "Which tool is best to measure the perimeter of a desk?",
+          "options": [
+            "A weighing scale",
+            "A clock",
+            "A jug",
+            "A tape measure"
+          ],
+          "answer": 3,
+          "hint": "Perimeter is a length.",
+          "explain": "Use a tape measure or ruler."
+        },
+        {
+          "q": "A regular hexagon has sides of 5 cm. Its perimeter is…",
+          "options": [
+            "25 cm",
+            "20 cm",
+            "30 cm",
+            "35 cm"
+          ],
+          "answer": 2,
+          "hint": "A hexagon has 6 equal sides.",
+          "explain": "6 × 5 = 30 cm."
+        },
+        {
+          "q": "A football pitch is 100 m by 60 m. How far is one lap round the edge?",
+          "options": [
+            "320 m",
+            "160 m",
+            "6 000 m",
+            "260 m"
+          ],
+          "answer": 0,
+          "hint": "2 × 100 + 2 × 60.",
+          "explain": "200 + 120 = 320 m."
+        },
+        {
+          "q": "The perimeter of a shape is…",
+          "options": [
+            "the distance around it",
+            "the space inside it",
+            "its weight",
+            "its height"
+          ],
+          "answer": 0,
+          "hint": "Think of walking round the edge.",
+          "explain": "Perimeter is the total length of the edges."
+        },
+        {
+          "q": "A rectangle is 8 m by 2 m and a square has 5 m sides. Which has the bigger perimeter?",
+          "options": [
+            "They are the same",
+            "The rectangle",
+            "The square"
+          ],
+          "answer": 0,
+          "hint": "Work out both.",
+          "explain": "Rectangle: 8 + 8 + 2 + 2 = 20 m; square: 4 × 5 = 20 m. Both are 20 m."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A square has sides of 11 cm. Its perimeter is…",
+          "options": [
+            "44 cm",
+            "22 cm",
+            "121 cm",
+            "33 cm"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "4 × 11 = 44 cm."
+        },
+        {
+          "q": "A rectangle 9 cm by 5 cm has perimeter…",
+          "options": [
+            "14 cm",
+            "45 cm",
+            "28 cm",
+            "19 cm"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "2 × 9 + 2 × 5 = 18 + 10 = 28 cm."
+        },
+        {
+          "q": "A triangle has sides 6 cm, 6 cm and 4 cm. Its perimeter is…",
+          "options": [
+            "16 cm",
+            "12 cm",
+            "10 cm",
+            "144 cm"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "6 + 6 + 4 = 16 cm."
+        },
+        {
+          "q": "A square has perimeter 32 cm. Each side is…",
+          "options": [
+            "4 cm",
+            "16 cm",
+            "28 cm",
+            "8 cm"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "32 ÷ 4 = 8 cm."
+        },
+        {
+          "q": "Perimeter is measured in units of…",
+          "options": [
+            "weight",
+            "time",
+            "capacity",
+            "length"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Perimeter is a distance, so it uses cm, m or km."
+        },
+        {
+          "q": "A pentagon has 5 equal sides of 7 cm. Its perimeter is…",
+          "options": [
+            "12 cm",
+            "35 cm",
+            "28 cm",
+            "42 cm"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "5 × 7 = 35 cm."
+        },
+        {
+          "q": "A rectangle has perimeter 30 m and width 5 m. Its length is…",
+          "options": [
+            "25 m",
+            "20 m",
+            "15 m",
+            "10 m"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "30 ÷ 2 = 15, 15 − 5 = 10 m."
+        },
+        {
+          "q": "A fence goes round a field 50 m by 20 m. How long is the fence?",
+          "options": [
+            "70 m",
+            "140 m",
+            "1 000 m",
+            "120 m"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "2 × 50 + 2 × 20 = 100 + 40 = 140 m."
         }
       ]
     },
@@ -1717,6 +5186,224 @@
           "answer": 0,
           "hint": "Ten thousands is the fifth place from the right.",
           "explain": "From the right: 1 ones, 3 tens, 2 hundreds, 8 thousands, 5 ten thousands."
+        },
+        {
+          "q": "What is the value of 3 in 437,215?",
+          "options": [
+            "3,000",
+            "300,000",
+            "300",
+            "30,000"
+          ],
+          "answer": 3,
+          "hint": "Count places from the right: ones, tens, hundreds, thousands, ten-thousands.",
+          "explain": "3 is in the ten-thousands place: 30,000."
+        },
+        {
+          "q": "Which number is the smallest?",
+          "options": [
+            "100,000",
+            "99,999",
+            "100,001",
+            "909,999"
+          ],
+          "answer": 1,
+          "hint": "Fewer digits means a smaller whole number.",
+          "explain": "99,999 has only 5 digits."
+        },
+        {
+          "q": "Round 3,672 to the nearest hundred.",
+          "options": [
+            "3,600",
+            "3,670",
+            "4,000",
+            "3,700"
+          ],
+          "answer": 3,
+          "hint": "Look at the tens digit.",
+          "explain": "The tens digit is 7, so round up."
+        },
+        {
+          "q": "Write “two million, five hundred thousand” in figures.",
+          "options": [
+            "2,000,500",
+            "250,000",
+            "2,050,000",
+            "2,500,000"
+          ],
+          "answer": 3,
+          "hint": "Millions, then hundred-thousands.",
+          "explain": "2,000,000 + 500,000 = 2,500,000."
+        },
+        {
+          "q": "Which digit is in the hundred-thousands place in 8,412,907?",
+          "options": [
+            "8",
+            "1",
+            "4",
+            "2"
+          ],
+          "answer": 2,
+          "hint": "Millions come first, then hundred-thousands.",
+          "explain": "8 millions, 4 hundred-thousands."
+        },
+        {
+          "q": "10,000 more than 45,600 is…",
+          "options": [
+            "46,600",
+            "55,600",
+            "45,700",
+            "145,600"
+          ],
+          "answer": 1,
+          "hint": "Add 1 to the ten-thousands digit.",
+          "explain": "45,600 + 10,000 = 55,600."
+        },
+        {
+          "q": "Round 849,500 to the nearest thousand.",
+          "options": [
+            "849,000",
+            "800,000",
+            "849,500",
+            "850,000"
+          ],
+          "answer": 3,
+          "hint": "Look at the hundreds digit.",
+          "explain": "It is 5, so round up to 850,000."
+        },
+        {
+          "q": "Order from largest: 60,300, 63,000, 60,030",
+          "options": [
+            "60,030, 60,300, 63,000",
+            "60,300, 63,000, 60,030",
+            "63,000, 60,300, 60,030",
+            "63,000, 60,030, 60,300"
+          ],
+          "answer": 2,
+          "hint": "Compare from the left.",
+          "explain": "63,000 > 60,300 > 60,030."
+        },
+        {
+          "q": "7,000,000 + 30,000 + 5 =",
+          "options": [
+            "7,300,005",
+            "7,030,050",
+            "730,005",
+            "7,030,005"
+          ],
+          "answer": 3,
+          "hint": "Put zeros in the empty places.",
+          "explain": "7 millions, 0 hundred-thousands, 3 ten-thousands, 0, 0, 0, 5."
+        },
+        {
+          "q": "How many thousands make one million?",
+          "options": [
+            "100",
+            "1,000",
+            "10",
+            "10,000"
+          ],
+          "answer": 1,
+          "hint": "1,000 × 1,000.",
+          "explain": "1,000 thousands = 1,000,000."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What is the value of 6 in 162,000?",
+          "options": [
+            "60,000",
+            "6,000",
+            "600,000",
+            "600"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "6 is in the ten-thousands place."
+        },
+        {
+          "q": "Which of these numbers is the largest?",
+          "options": [
+            "1,001,000",
+            "1,010,000",
+            "1,000,100",
+            "999,999"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "All but one have 1 million; compare the next places: 1,010,000 has 1 ten-thousand."
+        },
+        {
+          "q": "Round 7,451 to the nearest thousand.",
+          "options": [
+            "8,000",
+            "7,500",
+            "7,000",
+            "7,400"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The hundreds digit is 4: round down."
+        },
+        {
+          "q": "Write “forty thousand and forty” in figures.",
+          "options": [
+            "40,400",
+            "4,040",
+            "40,040",
+            "400,040"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "40,000 + 40 = 40,040."
+        },
+        {
+          "q": "Which digit is in the millions place in 3,621,450?",
+          "options": [
+            "6",
+            "2",
+            "3",
+            "1"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The first digit of a 7-digit number is the millions digit."
+        },
+        {
+          "q": "1,000 less than 20,500 is…",
+          "options": [
+            "19,500",
+            "20,400",
+            "10,500",
+            "21,500"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "20,500 − 1,000 = 19,500."
+        },
+        {
+          "q": "Round 2,349 to the nearest ten.",
+          "options": [
+            "2,340",
+            "2,300",
+            "2,350",
+            "2,400"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The ones digit is 9: round up."
+        },
+        {
+          "q": "500,000 + 500,000 =",
+          "options": [
+            "1,000,000",
+            "100,000",
+            "550,000",
+            "10,000,000"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Two half-millions make one million."
         }
       ]
     },
@@ -1819,6 +5506,222 @@
           "answer": 1,
           "hint": "Divide by the denominator.",
           "explain": "18 ÷ 3 = 6."
+        },
+        {
+          "q": "Which fraction is equal to 3/4?",
+          "options": [
+            "6/8",
+            "3/8",
+            "4/3",
+            "6/4"
+          ],
+          "answer": 0,
+          "hint": "Multiply top and bottom by the same number.",
+          "explain": "3 × 2 = 6, 4 × 2 = 8."
+        },
+        {
+          "q": "4/9 + 3/9 = ?",
+          "options": [
+            "7/18",
+            "1/9",
+            "12/9",
+            "7/9"
+          ],
+          "answer": 3,
+          "hint": "Same denominator: add the numerators.",
+          "explain": "4 + 3 = 7 ninths."
+        },
+        {
+          "q": "Write 7/10 as a decimal.",
+          "options": [
+            "0.7",
+            "7.10",
+            "0.07",
+            "7.0"
+          ],
+          "answer": 0,
+          "hint": "Tenths come straight after the point.",
+          "explain": "7 tenths = 0.7."
+        },
+        {
+          "q": "Which is smaller: 0.6 or 0.58?",
+          "options": [
+            "0.6",
+            "They are equal",
+            "0.58"
+          ],
+          "answer": 2,
+          "hint": "Write 0.6 as 0.60.",
+          "explain": "0.58 < 0.60."
+        },
+        {
+          "q": "What is 2/5 of 30?",
+          "options": [
+            "6",
+            "12",
+            "15",
+            "75"
+          ],
+          "answer": 1,
+          "hint": "Divide by 5, then multiply by 2.",
+          "explain": "30 ÷ 5 = 6, × 2 = 12."
+        },
+        {
+          "q": "Simplify 8/12.",
+          "options": [
+            "4/6",
+            "3/4",
+            "2/3",
+            "1/2"
+          ],
+          "answer": 2,
+          "hint": "Divide top and bottom by their biggest common factor.",
+          "explain": "8 ÷ 4 = 2, 12 ÷ 4 = 3."
+        },
+        {
+          "q": "0.4 + 0.35 = ?",
+          "options": [
+            "0.39",
+            "0.7",
+            "7.5",
+            "0.75"
+          ],
+          "answer": 3,
+          "hint": "Line up the decimal points.",
+          "explain": "0.40 + 0.35 = 0.75."
+        },
+        {
+          "q": "Write 1/4 as a decimal.",
+          "options": [
+            "0.4",
+            "0.25",
+            "0.14",
+            "1.4"
+          ],
+          "answer": 1,
+          "hint": "1/4 = 25/100.",
+          "explain": "25 hundredths = 0.25."
+        },
+        {
+          "q": "5/6 − 1/6 = ?",
+          "options": [
+            "4/0",
+            "6/6",
+            "5/36",
+            "4/6"
+          ],
+          "answer": 3,
+          "hint": "Same denominator: subtract the numerators.",
+          "explain": "5 − 1 = 4 sixths (which is also 2/3)."
+        },
+        {
+          "q": "Which fraction is biggest?",
+          "options": [
+            "1/6",
+            "3/6",
+            "4/6",
+            "5/6"
+          ],
+          "answer": 3,
+          "hint": "Same denominator: the bigger numerator wins.",
+          "explain": "5 sixths is the most."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which fraction is equal to 2/3?",
+          "options": [
+            "2/6",
+            "4/6",
+            "3/2",
+            "4/3"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Multiply top and bottom by 2: 4/6."
+        },
+        {
+          "q": "1/8 + 5/8 = ?",
+          "options": [
+            "6/16",
+            "4/8",
+            "6/8",
+            "5/64"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "1 + 5 = 6 eighths."
+        },
+        {
+          "q": "Write 0.9 as a fraction.",
+          "options": [
+            "9/100",
+            "9/10",
+            "1/9",
+            "90/10"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "0.9 is 9 tenths."
+        },
+        {
+          "q": "Which is larger: 0.3 or 0.29?",
+          "options": [
+            "0.3",
+            "0.29",
+            "They are equal"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "0.3 = 0.30, which is more than 0.29."
+        },
+        {
+          "q": "What is 3/4 of 40?",
+          "options": [
+            "10",
+            "120",
+            "34",
+            "30"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "40 ÷ 4 = 10, × 3 = 30."
+        },
+        {
+          "q": "Simplify 6/10.",
+          "options": [
+            "2/3",
+            "6/5",
+            "1/2",
+            "3/5"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Divide top and bottom by 2."
+        },
+        {
+          "q": "1.5 + 2.3 = ?",
+          "options": [
+            "3.5",
+            "4.8",
+            "38",
+            "3.8"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Add the ones and the tenths: 3 and 8 tenths."
+        },
+        {
+          "q": "Write 1/2 as a decimal.",
+          "options": [
+            "0.5",
+            "0.2",
+            "1.2",
+            "0.12"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "1/2 = 5/10 = 0.5."
         }
       ]
     },
@@ -1920,6 +5823,224 @@
           "answer": 2,
           "hint": "“Tri” means three.",
           "explain": "A triangle has 3 sides and 3 corners."
+        },
+        {
+          "q": "How many sides does a pentagon have?",
+          "options": [
+            "6",
+            "5",
+            "4",
+            "8"
+          ],
+          "answer": 1,
+          "hint": "Penta means five.",
+          "explain": "A pentagon has 5 sides."
+        },
+        {
+          "q": "A right angle measures…",
+          "options": [
+            "90°",
+            "45°",
+            "180°",
+            "360°"
+          ],
+          "answer": 0,
+          "hint": "It is a square corner.",
+          "explain": "A right angle is 90°."
+        },
+        {
+          "q": "Area of a square with 5 cm sides?",
+          "options": [
+            "20 cm²",
+            "10 cm²",
+            "25 cm",
+            "25 cm²"
+          ],
+          "answer": 3,
+          "hint": "length × width.",
+          "explain": "5 × 5 = 25 cm²."
+        },
+        {
+          "q": "How many edges does a cube have?",
+          "options": [
+            "6",
+            "12",
+            "8",
+            "4"
+          ],
+          "answer": 1,
+          "hint": "Count the lines where faces meet.",
+          "explain": "A cube has 12 edges."
+        },
+        {
+          "q": "Which shape has all sides equal and all angles 90°?",
+          "options": [
+            "Square",
+            "Rectangle",
+            "Rhombus",
+            "Triangle"
+          ],
+          "answer": 0,
+          "hint": "A rectangle's sides are not all equal.",
+          "explain": "A square has 4 equal sides and 4 right angles."
+        },
+        {
+          "q": "An angle smaller than a right angle is called…",
+          "options": [
+            "acute",
+            "obtuse",
+            "straight",
+            "reflex"
+          ],
+          "answer": 0,
+          "hint": "Acute angles are “sharp”.",
+          "explain": "Acute angles are less than 90°."
+        },
+        {
+          "q": "Perimeter of a rectangle 9 cm by 4 cm?",
+          "options": [
+            "26 cm",
+            "36 cm",
+            "13 cm",
+            "22 cm"
+          ],
+          "answer": 0,
+          "hint": "Add all four sides.",
+          "explain": "9 + 9 + 4 + 4 = 26 cm."
+        },
+        {
+          "q": "How many vertices (corners) does a triangular pyramid have?",
+          "options": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "answer": 1,
+          "hint": "3 at the base and 1 at the top.",
+          "explain": "3 + 1 = 4 vertices."
+        },
+        {
+          "q": "The angles in a straight line add up to…",
+          "options": [
+            "90°",
+            "360°",
+            "180°",
+            "100°"
+          ],
+          "answer": 2,
+          "hint": "A straight line is half a turn.",
+          "explain": "Half of 360° is 180°."
+        },
+        {
+          "q": "A rectangle has area 24 cm² and length 6 cm. Its width is…",
+          "options": [
+            "18 cm",
+            "4 cm",
+            "30 cm",
+            "3 cm"
+          ],
+          "answer": 1,
+          "hint": "Area ÷ length.",
+          "explain": "24 ÷ 6 = 4 cm."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "How many sides does an octagon have?",
+          "options": [
+            "8",
+            "6",
+            "10",
+            "5"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Octo means eight."
+        },
+        {
+          "q": "A full turn is…",
+          "options": [
+            "180°",
+            "90°",
+            "100°",
+            "360°"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "One full turn is 360°."
+        },
+        {
+          "q": "Area of a rectangle 8 cm by 3 cm?",
+          "options": [
+            "22 cm²",
+            "24 cm²",
+            "11 cm²",
+            "24 cm"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "8 × 3 = 24 cm²."
+        },
+        {
+          "q": "How many faces does a cuboid have?",
+          "options": [
+            "4",
+            "6",
+            "8",
+            "12"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "A cuboid, like a box, has 6 faces."
+        },
+        {
+          "q": "An angle between 90° and 180° is called…",
+          "options": [
+            "acute",
+            "right",
+            "obtuse",
+            "reflex"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Obtuse angles are wider than a right angle."
+        },
+        {
+          "q": "A triangle with all sides equal is called…",
+          "options": [
+            "isosceles",
+            "scalene",
+            "equilateral",
+            "right-angled"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Equilateral means equal sides."
+        },
+        {
+          "q": "The angles in a triangle add up to…",
+          "options": [
+            "360°",
+            "90°",
+            "180°",
+            "270°"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Every triangle's angles add up to 180°."
+        },
+        {
+          "q": "Perimeter of a square with 12 cm sides?",
+          "options": [
+            "144 cm",
+            "48 cm",
+            "24 cm",
+            "36 cm"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "4 × 12 = 48 cm."
         }
       ]
     },
@@ -2022,6 +6143,224 @@
           "answer": 1,
           "hint": "“Picto” sounds like picture.",
           "explain": "A pictogram uses pictures with a key."
+        },
+        {
+          "q": "A pictogram key says one book picture = 5 books. How many books do 4 pictures show?",
+          "options": [
+            "9",
+            "20",
+            "4",
+            "45"
+          ],
+          "answer": 1,
+          "hint": "Multiply by the key.",
+          "explain": "4 × 5 = 20."
+        },
+        {
+          "q": "What is the mean of 3, 5 and 7?",
+          "options": [
+            "5",
+            "15",
+            "3",
+            "7"
+          ],
+          "answer": 0,
+          "hint": "Add, then divide by how many.",
+          "explain": "15 ÷ 3 = 5."
+        },
+        {
+          "q": "A tally has 3 gates and 2 single marks. What number is that?",
+          "options": [
+            "17",
+            "32",
+            "15",
+            "5"
+          ],
+          "answer": 0,
+          "hint": "Each gate is 5.",
+          "explain": "3 × 5 + 2 = 17."
+        },
+        {
+          "q": "In a bar chart, Monday has 14 and Friday has 9. What is the difference?",
+          "options": [
+            "5",
+            "23",
+            "9",
+            "14"
+          ],
+          "answer": 0,
+          "hint": "Subtract.",
+          "explain": "14 − 9 = 5."
+        },
+        {
+          "q": "Which graph is best to show how a plant's height changes each week?",
+          "options": [
+            "A pictogram",
+            "A tally chart",
+            "A list of names",
+            "A line graph"
+          ],
+          "answer": 3,
+          "hint": "Change over time joins points.",
+          "explain": "Line graphs show change over time."
+        },
+        {
+          "q": "Five pupils scored 6, 8, 7, 9 and 10. What is the total?",
+          "options": [
+            "35",
+            "8",
+            "40",
+            "45"
+          ],
+          "answer": 2,
+          "hint": "Add them all.",
+          "explain": "6 + 8 + 7 + 9 + 10 = 40."
+        },
+        {
+          "q": "From those scores (6, 8, 7, 9, 10), what is the mean?",
+          "options": [
+            "7",
+            "8",
+            "10",
+            "40"
+          ],
+          "answer": 1,
+          "hint": "Total ÷ 5.",
+          "explain": "40 ÷ 5 = 8."
+        },
+        {
+          "q": "A bar chart's scale goes up in 2s. A bar ends halfway between 10 and 12. What does it show?",
+          "options": [
+            "10",
+            "12",
+            "22",
+            "11"
+          ],
+          "answer": 3,
+          "hint": "Halfway between two marks.",
+          "explain": "Halfway between 10 and 12 is 11."
+        },
+        {
+          "q": "What should you read first on any chart?",
+          "options": [
+            "The key or scale",
+            "The last bar",
+            "The colours only",
+            "The biggest number"
+          ],
+          "answer": 0,
+          "hint": "It tells you what each mark means.",
+          "explain": "The key or scale tells you the value of each mark."
+        },
+        {
+          "q": "In a pictogram, one circle = 10 pupils. Half a circle shows…",
+          "options": [
+            "10 pupils",
+            "2 pupils",
+            "15 pupils",
+            "5 pupils"
+          ],
+          "answer": 3,
+          "hint": "Half of 10.",
+          "explain": "Half a circle = 5 pupils."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A pictogram key says one smiley = 2 pupils. How many pupils do 6 smileys show?",
+          "options": [
+            "8",
+            "12",
+            "6",
+            "3"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "6 × 2 = 12."
+        },
+        {
+          "q": "What is the mean of 4, 6, 8 and 10?",
+          "options": [
+            "28",
+            "7",
+            "6",
+            "8"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "28 ÷ 4 = 7."
+        },
+        {
+          "q": "A tally shows 4 gates and 1 single mark. What number is that?",
+          "options": [
+            "41",
+            "21",
+            "20",
+            "5"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "4 × 5 + 1 = 21."
+        },
+        {
+          "q": "Rice got 25 votes and beans got 17. How many votes in all?",
+          "options": [
+            "42",
+            "8",
+            "32",
+            "52"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "25 + 17 = 42."
+        },
+        {
+          "q": "Which chart uses bars of different heights?",
+          "options": [
+            "A pictogram",
+            "A tally chart",
+            "A table of names",
+            "A bar chart"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Bar charts compare amounts using bars."
+        },
+        {
+          "q": "The mean of 10, 10 and 16 is…",
+          "options": [
+            "10",
+            "36",
+            "12",
+            "16"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "36 ÷ 3 = 12."
+        },
+        {
+          "q": "Tallies are grouped in…",
+          "options": [
+            "twos",
+            "tens",
+            "threes",
+            "fives"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Four marks and a line across make a group of five."
+        },
+        {
+          "q": "In a bar chart, blue has 18 and red has 6. How many times bigger is blue?",
+          "options": [
+            "3 times",
+            "2 times",
+            "12 times",
+            "6 times"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "18 ÷ 6 = 3."
         }
       ]
     },
@@ -2123,6 +6462,224 @@
           "answer": 0,
           "hint": "Two steps: multiply, then subtract.",
           "explain": "4 × 30 = 120; 120 − 7 = 113."
+        },
+        {
+          "q": "A class has 32 pupils. 15 are girls. How many are boys?",
+          "options": [
+            "47",
+            "27",
+            "18",
+            "17"
+          ],
+          "answer": 3,
+          "hint": "Take the girls from the total.",
+          "explain": "32 − 15 = 17."
+        },
+        {
+          "q": "A pack has 12 pencils. How many pencils in 7 packs?",
+          "options": [
+            "19",
+            "74",
+            "84",
+            "72"
+          ],
+          "answer": 2,
+          "hint": "Equal packs: multiply.",
+          "explain": "12 × 7 = 84."
+        },
+        {
+          "q": "96 chairs are put in 8 equal rows. How many in each row?",
+          "options": [
+            "88",
+            "12",
+            "104",
+            "11"
+          ],
+          "answer": 1,
+          "hint": "Equal sharing: divide.",
+          "explain": "96 ÷ 8 = 12."
+        },
+        {
+          "q": "Musa has ₦850 and his sister gives him ₦475. How much does he have now?",
+          "options": [
+            "₦1,325",
+            "₦375",
+            "₦1,225",
+            "₦1,335"
+          ],
+          "answer": 0,
+          "hint": "Gives him means add.",
+          "explain": "850 + 475 = 1,325."
+        },
+        {
+          "q": "A trader buys 5 bags of rice at ₦9,000 each. What is the total cost?",
+          "options": [
+            "₦9,005",
+            "₦14,000",
+            "₦40,500",
+            "₦45,000"
+          ],
+          "answer": 3,
+          "hint": "5 equal prices: multiply.",
+          "explain": "9,000 × 5 = 45,000."
+        },
+        {
+          "q": "A bus carries 48 people. How many buses are needed for 200 people?",
+          "options": [
+            "4",
+            "6",
+            "3",
+            "5"
+          ],
+          "answer": 3,
+          "hint": "4 buses carry 192, which is not enough.",
+          "explain": "4 × 48 = 192, so a 5th bus is needed."
+        },
+        {
+          "q": "Ade buys 3 books at ₦600 each and pays with ₦2,000. What is his change?",
+          "options": [
+            "₦1,400",
+            "₦200",
+            "₦1,800",
+            "₦600"
+          ],
+          "answer": 1,
+          "hint": "First find the cost, then the change.",
+          "explain": "3 × 600 = 1,800; 2,000 − 1,800 = 200."
+        },
+        {
+          "q": "A farmer plants 6 rows of 25 maize plants. 18 die. How many are left?",
+          "options": [
+            "150",
+            "168",
+            "31",
+            "132"
+          ],
+          "answer": 3,
+          "hint": "Two steps: multiply, then subtract.",
+          "explain": "6 × 25 = 150; 150 − 18 = 132."
+        },
+        {
+          "q": "Which word usually means “add”?",
+          "options": [
+            "left",
+            "shared",
+            "altogether",
+            "each"
+          ],
+          "answer": 2,
+          "hint": "Think about joining groups.",
+          "explain": "“Altogether” asks for a total."
+        },
+        {
+          "q": "A rope is 120 m long. It is cut into pieces of 15 m. How many pieces?",
+          "options": [
+            "105",
+            "135",
+            "6",
+            "8"
+          ],
+          "answer": 3,
+          "hint": "How many 15s in 120?",
+          "explain": "120 ÷ 15 = 8."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A shop had 250 eggs and sold 168. How many are left?",
+          "options": [
+            "418",
+            "92",
+            "82",
+            "182"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "250 − 168 = 82."
+        },
+        {
+          "q": "Each box holds 24 tins. How many tins in 6 boxes?",
+          "options": [
+            "144",
+            "30",
+            "124",
+            "164"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "24 × 6 = 144."
+        },
+        {
+          "q": "₦3,600 is shared equally among 9 pupils. How much does each get?",
+          "options": [
+            "₦300",
+            "₦400",
+            "₦3,591",
+            "₦450"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "3,600 ÷ 9 = 400."
+        },
+        {
+          "q": "Bisi saved ₦1,250 in May and ₦1,800 in June. How much in total?",
+          "options": [
+            "₦550",
+            "₦3,050",
+            "₦2,950",
+            "₦3,150"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "1,250 + 1,800 = 3,050."
+        },
+        {
+          "q": "A minibus seats 14. How many minibuses are needed for 60 children?",
+          "options": [
+            "5",
+            "4",
+            "6",
+            "46"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "4 × 14 = 56, not enough, so 5 are needed."
+        },
+        {
+          "q": "Tolu buys 2 drinks at ₦250 and a snack at ₦300. What does she spend?",
+          "options": [
+            "₦800",
+            "₦550",
+            "₦1,050",
+            "₦750"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "2 × 250 + 300 = 500 + 300 = 800."
+        },
+        {
+          "q": "Which word usually means “divide”?",
+          "options": [
+            "altogether",
+            "more than",
+            "share equally",
+            "in total"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Sharing equally splits into equal groups."
+        },
+        {
+          "q": "A school orders 15 boxes of 40 exercise books and gives out 520. How many are left?",
+          "options": [
+            "600",
+            "560",
+            "120",
+            "80"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "15 × 40 = 600; 600 − 520 = 80."
         }
       ]
     },
@@ -2222,6 +6779,224 @@
           "answer": 3,
           "hint": "10% = 15, double it.",
           "explain": "30."
+        },
+        {
+          "q": "25% of 80 =",
+          "options": [
+            "25",
+            "20",
+            "40",
+            "55"
+          ],
+          "answer": 1,
+          "hint": "25% is a quarter.",
+          "explain": "80 ÷ 4 = 20."
+        },
+        {
+          "q": "10% of ₦900 =",
+          "options": [
+            "₦9",
+            "₦10",
+            "₦90",
+            "₦900"
+          ],
+          "answer": 2,
+          "hint": "Divide by 10.",
+          "explain": "900 ÷ 10 = 90."
+        },
+        {
+          "q": "1/2 as a percentage is…",
+          "options": [
+            "20%",
+            "12%",
+            "50%",
+            "2%"
+          ],
+          "answer": 2,
+          "hint": "Out of 100.",
+          "explain": "1/2 = 50/100 = 50%."
+        },
+        {
+          "q": "Ola scored 15 out of 25. What percentage is that?",
+          "options": [
+            "15%",
+            "40%",
+            "75%",
+            "60%"
+          ],
+          "answer": 3,
+          "hint": "Make it out of 100.",
+          "explain": "15/25 = 60/100 = 60%."
+        },
+        {
+          "q": "30% of 200 =",
+          "options": [
+            "30",
+            "600",
+            "170",
+            "60"
+          ],
+          "answer": 3,
+          "hint": "10% is 20.",
+          "explain": "3 × 20 = 60."
+        },
+        {
+          "q": "A ₦2,000 shirt has 20% off. How much is the discount?",
+          "options": [
+            "₦200",
+            "₦400",
+            "₦1,600",
+            "₦20"
+          ],
+          "answer": 1,
+          "hint": "10% is ₦200.",
+          "explain": "2 × 200 = ₦400."
+        },
+        {
+          "q": "Using that discount, what is the new price of the ₦2,000 shirt?",
+          "options": [
+            "₦400",
+            "₦1,800",
+            "₦1,600",
+            "₦2,400"
+          ],
+          "answer": 2,
+          "hint": "Take the discount away.",
+          "explain": "2,000 − 400 = 1,600."
+        },
+        {
+          "q": "Which is the largest?",
+          "options": [
+            "70%",
+            "3/4",
+            "0.8",
+            "0.65"
+          ],
+          "answer": 2,
+          "hint": "Change them all to percentages.",
+          "explain": "0.8 = 80%, 3/4 = 75%, 0.65 = 65%."
+        },
+        {
+          "q": "100% of 45 =",
+          "options": [
+            "100",
+            "4.5",
+            "0",
+            "45"
+          ],
+          "answer": 3,
+          "hint": "100% means all of it.",
+          "explain": "All of 45 is 45."
+        },
+        {
+          "q": "5% of 60 =",
+          "options": [
+            "6",
+            "12",
+            "3",
+            "30"
+          ],
+          "answer": 2,
+          "hint": "5% is half of 10%.",
+          "explain": "10% = 6, so 5% = 3."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "50% of 120 =",
+          "options": [
+            "50",
+            "240",
+            "60",
+            "70"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "50% is half: 120 ÷ 2 = 60."
+        },
+        {
+          "q": "10% of 350 =",
+          "options": [
+            "3.5",
+            "350",
+            "35",
+            "340"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "350 ÷ 10 = 35."
+        },
+        {
+          "q": "1/4 as a percentage is…",
+          "options": [
+            "4%",
+            "40%",
+            "25%",
+            "14%"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "1/4 = 25/100 = 25%."
+        },
+        {
+          "q": "Kemi got 9 out of 10. Her percentage is…",
+          "options": [
+            "9%",
+            "90%",
+            "10%",
+            "19%"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "9/10 = 90/100 = 90%."
+        },
+        {
+          "q": "20% of 50 =",
+          "options": [
+            "20",
+            "10",
+            "5",
+            "30"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "10% = 5, so 20% = 10."
+        },
+        {
+          "q": "A ₦500 toy is reduced by 10%. What is the new price?",
+          "options": [
+            "₦490",
+            "₦400",
+            "₦450",
+            "₦50"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "10% of 500 = 50; 500 − 50 = 450."
+        },
+        {
+          "q": "0.3 as a percentage is…",
+          "options": [
+            "30%",
+            "3%",
+            "0.3%",
+            "300%"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "0.3 = 30/100 = 30%."
+        },
+        {
+          "q": "75% of 40 =",
+          "options": [
+            "10",
+            "75",
+            "30",
+            "35"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "25% = 10, so 75% = 30."
         }
       ]
     },
@@ -2321,6 +7096,222 @@
           "answer": 3,
           "hint": "Multiply.",
           "explain": "2 m³."
+        },
+        {
+          "q": "Area of a rectangle 9 m by 4 m:",
+          "options": [
+            "13 m²",
+            "26 m²",
+            "36 m",
+            "36 m²"
+          ],
+          "answer": 3,
+          "hint": "l × w.",
+          "explain": "9 × 4 = 36 m²."
+        },
+        {
+          "q": "Area of a triangle with base 8 cm and height 5 cm:",
+          "options": [
+            "40 cm²",
+            "13 cm²",
+            "26 cm²",
+            "20 cm²"
+          ],
+          "answer": 3,
+          "hint": "½ × base × height.",
+          "explain": "½ × 8 × 5 = 20 cm²."
+        },
+        {
+          "q": "Volume of a cuboid 5 cm × 2 cm × 3 cm:",
+          "options": [
+            "30 cm³",
+            "10 cm³",
+            "15 cm³",
+            "30 cm²"
+          ],
+          "answer": 0,
+          "hint": "l × w × h.",
+          "explain": "5 × 2 × 3 = 30 cm³."
+        },
+        {
+          "q": "Volume is measured in…",
+          "options": [
+            "square units, like cm²",
+            "cm only",
+            "cubic units, like cm³",
+            "kg"
+          ],
+          "answer": 2,
+          "hint": "Volume has three lengths.",
+          "explain": "Volume uses cubic units."
+        },
+        {
+          "q": "A square room has sides of 6 m. What is its floor area?",
+          "options": [
+            "24 m²",
+            "36 m²",
+            "12 m²",
+            "36 m"
+          ],
+          "answer": 1,
+          "hint": "side × side.",
+          "explain": "6 × 6 = 36 m²."
+        },
+        {
+          "q": "A cube has sides of 4 cm. Its volume is…",
+          "options": [
+            "16 cm³",
+            "64 cm³",
+            "12 cm³",
+            "48 cm³"
+          ],
+          "answer": 1,
+          "hint": "side × side × side.",
+          "explain": "4 × 4 × 4 = 64 cm³."
+        },
+        {
+          "q": "A rectangle has area 45 cm² and width 5 cm. Its length is…",
+          "options": [
+            "40 cm",
+            "9 cm",
+            "50 cm",
+            "225 cm"
+          ],
+          "answer": 1,
+          "hint": "Area ÷ width.",
+          "explain": "45 ÷ 5 = 9 cm."
+        },
+        {
+          "q": "How many 1 cm cubes fill a box 3 cm × 3 cm × 2 cm?",
+          "options": [
+            "8",
+            "18",
+            "12",
+            "9"
+          ],
+          "answer": 1,
+          "hint": "l × w × h.",
+          "explain": "3 × 3 × 2 = 18."
+        },
+        {
+          "q": "A tank holds 1,000 cm³. How many litres is that?",
+          "options": [
+            "10 litres",
+            "100 litres",
+            "1,000 litres",
+            "1 litre"
+          ],
+          "answer": 3,
+          "hint": "1,000 cm³ = 1 litre.",
+          "explain": "It holds exactly 1 litre."
+        },
+        {
+          "q": "Which has the bigger area: 5 cm × 5 cm or 6 cm × 4 cm?",
+          "options": [
+            "6 cm × 4 cm",
+            "5 cm × 5 cm",
+            "They are the same"
+          ],
+          "answer": 1,
+          "hint": "Work out both.",
+          "explain": "25 cm² is more than 24 cm²."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Area of a rectangle 7 cm by 6 cm:",
+          "options": [
+            "13 cm²",
+            "42 cm²",
+            "26 cm²",
+            "48 cm²"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "7 × 6 = 42 cm²."
+        },
+        {
+          "q": "Area of a triangle with base 6 m and height 4 m:",
+          "options": [
+            "24 m²",
+            "12 m²",
+            "10 m²",
+            "20 m²"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "½ × 6 × 4 = 12 m²."
+        },
+        {
+          "q": "Volume of a cuboid 4 m × 3 m × 2 m:",
+          "options": [
+            "24 m³",
+            "9 m³",
+            "12 m³",
+            "24 m²"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "4 × 3 × 2 = 24 m³."
+        },
+        {
+          "q": "A cube has sides of 5 cm. Its volume is…",
+          "options": [
+            "25 cm³",
+            "125 cm³",
+            "15 cm³",
+            "100 cm³"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "5 × 5 × 5 = 125 cm³."
+        },
+        {
+          "q": "The area of a flat shape is measured in…",
+          "options": [
+            "cubic units",
+            "litres",
+            "square units",
+            "kilograms"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Area covers a flat surface: cm², m²."
+        },
+        {
+          "q": "A floor 10 m by 8 m is tiled. How many 1 m² tiles are needed?",
+          "options": [
+            "18",
+            "36",
+            "800",
+            "80"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Area = 10 × 8 = 80 m², so 80 tiles."
+        },
+        {
+          "q": "A box has volume 60 cm³, length 5 cm and width 4 cm. Its height is…",
+          "options": [
+            "20 cm",
+            "51 cm",
+            "3 cm",
+            "2 cm"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "5 × 4 = 20; 60 ÷ 20 = 3 cm."
+        },
+        {
+          "q": "A rectangle 12 cm by 3 cm and a square with 6 cm sides: which has the bigger area?",
+          "options": [
+            "The rectangle",
+            "The square",
+            "They are the same"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "12 × 3 = 36 cm² and 6 × 6 = 36 cm²."
         }
       ]
     },
@@ -2420,6 +7411,224 @@
           "answer": 0,
           "hint": "Two equal outcomes.",
           "explain": "½."
+        },
+        {
+          "q": "The mode of 2, 4, 4, 6, 8 is…",
+          "options": [
+            "2",
+            "6",
+            "4",
+            "8"
+          ],
+          "answer": 2,
+          "hint": "Mode is the most common.",
+          "explain": "4 appears twice."
+        },
+        {
+          "q": "The median of 3, 8, 5 is…",
+          "options": [
+            "8",
+            "3",
+            "5",
+            "16"
+          ],
+          "answer": 2,
+          "hint": "Put them in order first.",
+          "explain": "3, 5, 8: the middle is 5."
+        },
+        {
+          "q": "The mean of 6, 8 and 10 is…",
+          "options": [
+            "24",
+            "8",
+            "6",
+            "10"
+          ],
+          "answer": 1,
+          "hint": "Total ÷ 3.",
+          "explain": "24 ÷ 3 = 8."
+        },
+        {
+          "q": "The range of 4, 9, 2, 7 is…",
+          "options": [
+            "7",
+            "9",
+            "5",
+            "22"
+          ],
+          "answer": 0,
+          "hint": "Largest − smallest.",
+          "explain": "9 − 2 = 7."
+        },
+        {
+          "q": "A bag has 3 red and 1 blue ball. Picking blue is…",
+          "options": [
+            "certain",
+            "impossible",
+            "unlikely",
+            "very likely"
+          ],
+          "answer": 2,
+          "hint": "Only 1 of 4 balls is blue.",
+          "explain": "1 out of 4 is unlikely."
+        },
+        {
+          "q": "The probability of rolling a 6 on a fair dice is…",
+          "options": [
+            "1/2",
+            "6/1",
+            "1/3",
+            "1/6"
+          ],
+          "answer": 3,
+          "hint": "A dice has 6 faces.",
+          "explain": "1 face out of 6."
+        },
+        {
+          "q": "The sun rising tomorrow is…",
+          "options": [
+            "impossible",
+            "unlikely",
+            "even chance",
+            "certain"
+          ],
+          "answer": 3,
+          "hint": "It happens every day.",
+          "explain": "It is certain."
+        },
+        {
+          "q": "The median of 1, 3, 6, 8 is…",
+          "options": [
+            "3",
+            "6",
+            "4.5",
+            "4"
+          ],
+          "answer": 2,
+          "hint": "Even count: average the two middle numbers.",
+          "explain": "(3 + 6) ÷ 2 = 4.5."
+        },
+        {
+          "q": "A spinner has 4 equal parts: red, red, blue, green. The probability of red is…",
+          "options": [
+            "1/2",
+            "1/4",
+            "3/4",
+            "2/3"
+          ],
+          "answer": 0,
+          "hint": "2 of the 4 parts are red.",
+          "explain": "2/4 = 1/2."
+        },
+        {
+          "q": "Which is the mode of the shoe sizes 5, 6, 6, 6, 7, 7?",
+          "options": [
+            "7",
+            "6",
+            "5",
+            "6.5"
+          ],
+          "answer": 1,
+          "hint": "The size that appears most.",
+          "explain": "6 appears three times."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The mode of 1, 3, 3, 3, 5, 5 is…",
+          "options": [
+            "3",
+            "5",
+            "1",
+            "4"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "3 appears most often (three times)."
+        },
+        {
+          "q": "The median of 7, 2, 9, 4, 6 is…",
+          "options": [
+            "4",
+            "9",
+            "6",
+            "2"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "In order: 2, 4, 6, 7, 9. The middle is 6."
+        },
+        {
+          "q": "The mean of 5, 5, 8 and 10 is…",
+          "options": [
+            "28",
+            "7",
+            "5",
+            "8"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "28 ÷ 4 = 7."
+        },
+        {
+          "q": "The range of 12, 3, 8, 15 is…",
+          "options": [
+            "12",
+            "15",
+            "3",
+            "9"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "15 − 3 = 12."
+        },
+        {
+          "q": "Picking a red ball from a bag of only red balls is…",
+          "options": [
+            "impossible",
+            "unlikely",
+            "certain",
+            "even chance"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Every ball is red, so it is certain."
+        },
+        {
+          "q": "The probability of an even number on a fair dice is…",
+          "options": [
+            "1/6",
+            "1/2",
+            "1/3",
+            "2/3"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "2, 4 and 6 are even: 3 out of 6 = 1/2."
+        },
+        {
+          "q": "A month having 40 days is…",
+          "options": [
+            "certain",
+            "likely",
+            "impossible",
+            "even chance"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "No month has more than 31 days."
+        },
+        {
+          "q": "A bag has 5 green and 5 yellow sweets. The chance of green is…",
+          "options": [
+            "certain",
+            "impossible",
+            "even (1/2)",
+            "1/5"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "5 out of 10 = 1/2."
         }
       ]
     }

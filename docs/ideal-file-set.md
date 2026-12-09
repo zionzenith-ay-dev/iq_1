@@ -17,7 +17,7 @@
 
 | Area | Planned | ✅ Built | 🟦 Shell | ⬜ Placeholder | ❌ Missing | Built share |
 |---|---|---|---|---|---|---|
-| **Learner pages** | 41 | 41 | 0 | 0 | 0 | 100% |
+| **Learner pages** | 42 | 42 | 0 | 0 | 0 | 100% |
 | **Tutor pages** | 9 | 9 | 0 | 0 | 0 | 100% |
 | Account pages (all adults) | 9 | 9 | 0 | 0 | 0 | 100% |
 | Admin pages | 16 | 16 | 0 | 0 | 0 | 100% |
@@ -27,12 +27,12 @@
 | CI | 1 | 1 | 0 | 0 | 0 | 100% |
 | Configuration | 15 | 15 | 0 | 0 | 0 | 100% |
 | Database (generated SQL) | 7 | 7 | 0 | 0 | 0 | 100% |
-| Database migrations | 237 | 237 | 0 | 0 | 0 | 100% |
+| Database migrations | 238 | 238 | 0 | 0 | 0 | 100% |
 | Documentation | 79 | 79 | 0 | 0 | 0 | 100% |
 | Error pages | 6 | 6 | 0 | 0 | 0 | 100% |
 | Exam-manager pages | 6 | 6 | 0 | 0 | 0 | 100% |
 | Finance pages | 8 | 8 | 0 | 0 | 0 | 100% |
-| Form handlers | 163 | 163 | 0 | 0 | 0 | 100% |
+| Form handlers | 164 | 164 | 0 | 0 | 0 | 100% |
 | Front-end assets (CSS, JS, images) | 33 | 33 | 0 | 0 | 0 | 100% |
 | Game-manager pages | 10 | 0 | 10 | 0 | 0 | 0% |
 | Infrastructure and deployment | 23 | 23 | 0 | 0 | 0 | 100% |
@@ -56,7 +56,7 @@
 | Tests | 186 | 153 | 0 | 33 | 0 | 82% |
 | Translations | 108 | 36 | 0 | 72 | 0 | 33% |
 | Webhooks | 6 | 6 | 0 | 0 | 0 | 100% |
-| **All files** | **1786** | **1488** | **16** | **282** | **0** | **83%** |
+| **All files** | **1789** | **1491** | **16** | **282** | **0** | **83%** |
 
 The learner and tutor rows count their pages. The functions, handlers, templates, content and tests behind those pages are counted in their own areas below.
 

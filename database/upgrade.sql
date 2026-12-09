@@ -239,3 +239,4 @@
 -- 235_create_en_payout_kyc  sha256=860e03f1cafd0229dfd8b022c4ac728f59e3e1c9615d5b00630ab4a811f26632
 -- 236_create_sys_rate_limits  sha256=059fb85440a051aac797472cef8443da18db221e3fd2ed85ce6ce079a9070285
 -- 237_create_sys_job_heartbeats  sha256=1f41fa5ed186847331d8faadd491248e6ca4352a73e6951f43139114bb4a4b51
+-- 238_create_sm_quiz_results  sha256=504fcbf6a5bb3f6948b05eb8b5f55ba2f12ae6c65992fc82296f7e52d74ec284

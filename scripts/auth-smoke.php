@@ -588,6 +588,29 @@ if (db_available()) {
     check('60% does not master the topic', str_contains(get(sm_url('practice', 'middle-school', 'mathematics', $t0['code']))['body'], 'You got 3 of 5 (60%)'));
     submit(sm_url('practice', 'middle-school', 'mathematics', $t0['code']), '/handlers/studymate-practice-submit', $base0 + ['a' => $answers($t0)]);
     check('100% masters the topic', str_contains(get(sm_url('practice', 'middle-school', 'mathematics', $t0['code']))['body'], 'Topic mastered'));
+    $e0 = sm_subject('elementary', 'mathematics')['topics'][0];
+    $eb = ['level' => 'elementary', 'subject' => 'mathematics', 'topic' => $e0['code']];
+    $ePractice = sm_url('practice', 'elementary', 'mathematics', $e0['code']);
+    $eQuiz = sm_url('quiz', 'elementary', 'mathematics', $e0['code']);
+    $rounds = sm_practice_rounds($e0);
+    check('practice comes in rounds of 5', $rounds >= 2 && str_contains($pp = get($ePractice . '&round=2')['body'], "Round 2 of $rounds")
+        && str_contains($pp, e($e0['practice'][5]['q'])) && !str_contains($pp, e($e0['practice'][0]['q'])));
+    submit($ePractice . '&round=2', '/handlers/studymate-practice-submit', $eb + ['round' => 2, 'a' => array_slice($answers($e0), 5, 5, true)]);
+    check('a round is marked on its own', str_contains(get($ePractice)['body'], 'You got 5 of 5 (100%)'));
+    $qa = array_map(fn ($q) => (string) $q['answer'], $e0['quiz']);
+    $qw = $qa;
+    foreach ([0, 1] as $k) {
+        $qw[$k] = (string) (((int) $qw[$k] + 1) % count($e0['quiz'][$k]['options']));
+    }
+    check('the end-of-topic quiz shows its own questions without hints', str_contains($qp = get($eQuiz)['body'], e($e0['quiz'][0]['q']))
+        && !str_contains($qp, e($e0['practice'][0]['q'])) && !str_contains($qp, '>Hint<'));
+    submit($eQuiz, '/handlers/studymate-quiz-submit', $eb + ['a' => array_slice($qa, 0, 7, true)]);
+    check('a quiz with a missing answer is refused', str_contains(get($eQuiz)['body'], 'Answer every question'));
+    submit($eQuiz, '/handlers/studymate-quiz-submit', $eb + ['a' => $qw]);
+    check('a quiz at 75% is not passed', str_contains(get($eQuiz)['body'], 'You got 6 of 8 (75%)'));
+    submit($eQuiz, '/handlers/studymate-quiz-submit', $eb + ['a' => $qa]);
+    check('a quiz at 100% is passed and shown on the subject page', str_contains(get($eQuiz)['body'], 'Quiz passed — well done')
+        && str_contains(get(sm_url('subject', 'elementary', 'mathematics'))['body'], 'Quiz passed'));
     check('topic 2 is locked on Free', str_contains(get(sm_url('lesson', 'middle-school', 'mathematics', $t1['code']))['body'], 'included in Pro'));
     submit(sm_url('subject', 'middle-school', 'mathematics'), '/handlers/studymate-practice-submit', ['topic' => $t1['code']] + $base0 + ['a' => $answers($t1)]);
     $prof = db_one('SELECT id FROM prf_learner_profiles WHERE user_id = ?', [auth_find_user_by_email($student)['id']]);

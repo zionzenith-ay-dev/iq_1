@@ -137,6 +137,19 @@
        ]
       },
       {
+       "path": "/learn/studymate/quiz",
+       "label": "Topic quiz",
+       "icon": "check",
+       "step": "1.2",
+       "summary": "End-of-topic quiz: new questions, no hints, 80% to pass",
+       "features": [
+        "8–10 questions per topic",
+        "Marked with explanations",
+        "Best score kept"
+       ],
+       "hidden": true
+      },
+      {
        "path": "/learn/studymate/review",
        "label": "Review",
        "icon": "repeat",

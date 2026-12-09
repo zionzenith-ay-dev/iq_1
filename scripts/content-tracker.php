@@ -51,25 +51,30 @@ $smLevels = ['elementary', 'middle-school', 'high-school', 'a-level'];
 $sm = [];
 $smTot = $tally();
 $smItems = 0;
+$smQuiz = 0;
 foreach ($smLevels as $lv) {
     foreach (glob("$root/content/studymate/$lv/*/subject.json") ?: [] as $f) {
         $d = $json($f);
         $t = $tally();
         $topics = [];
         $items = 0;
+        $quiz = 0;
         foreach ($d['topics'] as $i => $tp) {
             $hasLesson = !empty($tp['lesson']);
             $n = count($tp['practice'] ?? []);
+            $nq = count($tp['quiz'] ?? []);
+            $quiz += $nq;
             $st = $hasLesson && $n >= 5 ? 'complete' : (($hasLesson || $n > 0) ? 'partial' : (!empty($tp['summary']) ? 'described' : 'outline'));
             $t[$st]++;
             $items += $n;
-            $topics[] = [$i + 1, $cell($tp['title']), ($tp['minutes'] ?? '—') . ' min', $hasLesson ? '✅' : '—', $n ?: '—', MARK[$st]];
+            $topics[] = [$i + 1, $cell($tp['title']), ($tp['minutes'] ?? '—') . ' min', $hasLesson ? '✅' : '—', $n ?: '—', $nq ?: '—', MARK[$st]];
         }
         foreach ($t as $k => $v) {
             $smTot[$k] += $v;
         }
         $smItems += $items;
-        $sm[$lv][] = ['title' => $d['title'], 'status' => $overall($t), 't' => $t, 'items' => $items, 'topics' => $topics, 'later' => $d['coming_later'] ?? []];
+        $smQuiz += $quiz;
+        $sm[$lv][] = ['title' => $d['title'], 'status' => $overall($t), 't' => $t, 'items' => $items, 'quiz' => $quiz, 'topics' => $topics, 'later' => $d['coming_later'] ?? []];
     }
     usort($sm[$lv], fn ($a, $b) => [$b['t']['complete'], $a['title']] <=> [$a['t']['complete'], $b['title']]);
 }
@@ -176,7 +181,7 @@ $md[] = '| 🟡 Partial | Some of the parts above are written, not all. |';
 $md[] = '| 📝 Described | On sale and visible with its title, one-line description, time estimate and price; the lessons and questions are still to write. |';
 $md[] = '| 📄 Outline | The structure is approved (a README in `content/`); no titles for learners yet. |';
 $md[] = '';
-$md[] = '"Complete" is the scope of this release. Labs, end-of-topic quizzes and more practice come later for every subject and course — listed under each one.';
+$md[] = '"Complete" is the scope of this release. StudyMate end-of-topic quizzes (8 questions) and 15 practice questions per topic are being added subject by subject — the Quiz column shows which are done. Labs and further practice come later — listed under each subject and course.';
 $md[] = '';
 $md[] = '## 1. Overview';
 $md[] = '';
@@ -195,7 +200,7 @@ $gp = count(array_filter($games, fn ($g) => $g[1] === MARK['partial']));
 $md[] = $row(['**MindGames** (games)', count($games), 0, $gp, 0, count($games) - $gp, "$gp of " . count($games) . ' playable (steps 2.2 and 3.3)', '`' . $bar(0, 1) . '`']);
 $md[] = $row(['**Olympiad, resources, skill graph**', count($other), 0, 0, 0, count($other), 'see §6', '`' . $bar(0, 1) . '`']);
 $md[] = '';
-$md[] = "Practice and quiz questions written: **$smItems** StudyMate practice · **$tkQuiz** TechKids quiz · **$edQuiz** EdNet quiz.";
+$md[] = "Practice and quiz questions written: **$smItems** StudyMate practice · **$smQuiz** StudyMate end-of-topic quiz · **$tkQuiz** TechKids quiz · **$edQuiz** EdNet quiz.";
 $md[] = '';
 
 $md[] = '## 2. StudyMate';
@@ -206,18 +211,18 @@ foreach ($smLevels as $lv) {
     $all = array_sum(array_map(fn ($u) => array_sum($u['t']), $units));
     $md[] = '### ' . $level($lv) . ' — ' . count($units) . ' subjects, ' . "$done of $all topics complete";
     $md[] = '';
-    $md[] = '| Subject | Status | Topics | ✅ | 📝 | Practice Qs | Progress |';
-    $md[] = '|---|---|---|---|---|---|---|';
+    $md[] = '| Subject | Status | Topics | ✅ | 📝 | Practice Qs | Quiz Qs | Progress |';
+    $md[] = '|---|---|---|---|---|---|---|---|';
     foreach ($units as $u) {
         $n = array_sum($u['t']);
-        $md[] = $row(['**' . $cell($u['title']) . '**', MARK[$u['status']], $n, $u['t']['complete'], $u['t']['described'], $u['items'] ?: '—', '`' . $bar($u['t']['complete'], $n) . '` ' . $pct($u['t']['complete'], $n)]);
+        $md[] = $row(['**' . $cell($u['title']) . '**', MARK[$u['status']], $n, $u['t']['complete'], $u['t']['described'], $u['items'] ?: '—', $u['quiz'] ?: '—', '`' . $bar($u['t']['complete'], $n) . '` ' . $pct($u['t']['complete'], $n)]);
     }
     $md[] = '';
     foreach ($units as $u) {
         $md[] = '<details><summary><b>' . htmlspecialchars($u['title'], ENT_NOQUOTES) . '</b> (' . $level($lv) . ') — ' . MARK[$u['status']] . ' · ' . count($u['topics']) . ' topics</summary>';
         $md[] = '';
-        $md[] = '| # | Topic | Time | Lesson | Practice | Status |';
-        $md[] = '|---|---|---|---|---|---|';
+        $md[] = '| # | Topic | Time | Lesson | Practice | Quiz | Status |';
+        $md[] = '|---|---|---|---|---|---|---|';
         foreach ($u['topics'] as $tp) {
             $md[] = $row($tp);
         }

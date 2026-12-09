@@ -1224,6 +1224,7 @@ public/handlers/social-unlink.php	handler	0	0.7	POST handler: social unlink
 public/handlers/studymate-diagnostic-submit.php	handler	1	1.2	POST handler: studymate diagnostic submit
 public/handlers/studymate-lesson-complete.php	handler	1	1.2	POST handler: studymate lesson complete
 public/handlers/studymate-practice-submit.php	handler	1	1.2	POST handler: studymate practice submit
+public/handlers/studymate-quiz-submit.php	handler	1	1.2	POST handler: studymate quiz submit
 public/handlers/studymate-review-submit.php	handler	1	1.2	POST handler: studymate review submit
 public/handlers/studymate-roadmap-create.php	handler	1	1.2	POST handler: studymate roadmap create
 public/handlers/subscription-cancel.php	handler	0	0.9	POST handler: subscription cancel
@@ -1276,6 +1277,7 @@ public/learn/studymate/index.php	page	1	1.2	My subjects by level and progress
 public/learn/studymate/labs.php	page	1	1.2	Interactive labs and simulations
 public/learn/studymate/lesson.php	page	1	1.2	Lesson player with 240p option and read-aloud
 public/learn/studymate/practice.php	page	1	1.2	Adaptive practice with hint ladder
+public/learn/studymate/quiz.php	page	1	1.2	End-of-topic quiz: new questions, no hints, 80% to pass
 public/learn/studymate/review.php	page	1	1.2	Spaced-repetition review
 public/learn/studymate/roadmap.php	page	1	1.2	Personal learning roadmap
 public/learn/studymate/subject.php	page	1	1.2	Subject page: topics, mastery, next step
@@ -1761,6 +1763,7 @@ tests/bootstrap.php	include	0	0.2	PHPUnit bootstrap
 tests/fixtures/.gitkeep	keep	0	0.3	Test fixtures
 database/migrations/236_create_sys_rate_limits.sql	migration	0	0.10	Rate-limit counters shared across servers (database store when Redis is absent)
 database/migrations/237_create_sys_job_heartbeats.sql	migration	0	0.10	Scheduled job heartbeats: last start, finish, exit code, last success, failures in a row
+database/migrations/238_create_sm_quiz_results.sql	migration	1	1.2	StudyMate end-of-topic quiz results per learner and topic
 config/ops.php	config	0	0.10	Operations: job lateness limits, alert thresholds, alert email, retention of logs and rejected KYC
 includes/ops_functions.php	include	0	0.10	Job heartbeats, operations check and alerts, health answer, retention of logs, rate-limit counters and KYC files
 scripts/cron.php	script	0	0.10	Runs one scheduled job with a lock and records its heartbeat

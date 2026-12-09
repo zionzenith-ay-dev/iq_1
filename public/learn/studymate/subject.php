@@ -17,6 +17,7 @@ dashboard_page('/learn/studymate/subject', function (array $user): void {
         return;
     }
     $progress = $profile ? sm_progress($profile['id'], $level, $s['subject']) : [];
+    $quiz = $profile ? sm_quiz_results((string) $profile['id'], $level, $s['subject']) : [];
     $pct = sm_subject_pct($s, $progress);
     $next = sm_next_step($s, $progress, $profile);
     $isPaid = learner_has_tier($profile['id'] ?? null, 'pro');
@@ -54,6 +55,7 @@ dashboard_page('/learn/studymate/subject', function (array $user): void {
             <span class="chip<?= $p && $p['mastered_at'] ? ' chip--win' : '' ?>"><?= e($p === null ? t('learner.topic_new') : ($p['mastered_at'] ? t('learner.topic_mastered') : ($p['best_pct'] !== null ? t('learner.topic_best', ['pct' => $p['best_pct']]) : t('learner.topic_read')))) ?></span>
             <a class="btn btn--secondary btn--sm" href="<?= e(sm_url('lesson', $level, $s['subject'], $tp['code'])) ?>"><?= e(t('learner.open_lesson')) ?></a>
             <a class="btn btn--primary btn--sm" href="<?= e(sm_url('practice', $level, $s['subject'], $tp['code'])) ?>"><?= e(t('learner.open_practice')) ?></a>
+            <?php if (sm_topic_has_quiz($tp)): $qz = $quiz[$tp['code']] ?? null; ?><a class="btn btn--secondary btn--sm" href="<?= e(sm_url('quiz', $level, $s['subject'], $tp['code'])) ?>"><?= e($qz === null ? t('learner.open_quiz') : ($qz['passed_at'] ? t('learner.quiz_done') : t('learner.quiz_best', ['pct' => $qz['best_pct']]))) ?></a><?php endif; ?>
           <?php endif; ?></div></div></li>
     <?php endforeach; ?></ol>
     <?php endforeach; ?>

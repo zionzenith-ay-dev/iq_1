@@ -36,6 +36,13 @@ return [
     'correct' => 'Correct', 'not_quite' => 'Not quite', 'explanation' => 'Why',
     'next_topic' => 'Next topic', 'practice_pick' => 'Choose a topic to practise', 'practice_pick_lead' => 'Topics you have started but not yet mastered come first.',
     'practice_none' => 'Start a lesson in any subject and it will appear here for practice.',
+    'round_n' => 'Round {n} of {total}', 'round_lead' => 'Answer these {n} questions. Open a hint if you are stuck — it doesn’t lose marks.',
+    'round_next' => 'Next round', 'rounds_label' => 'Practice rounds',
+    'open_quiz' => 'Quiz', 'quiz_title' => 'End-of-topic quiz: {topic}',
+    'sm_quiz_lead' => '{n} new questions on the whole topic, with no hints. Score 80% or more to pass.',
+    'quiz_check' => 'Mark my quiz', 'sm_quiz_passed' => 'Quiz passed — well done!', 'quiz_keep' => 'Score 80% or more to pass. Read the explanations, then try again.',
+    'quiz_best' => 'Quiz {pct}%', 'quiz_done' => 'Quiz passed', 'quiz_none' => 'This topic has no quiz yet.',
+    'quiz_after_practice' => 'Ready to check yourself? Take the end-of-topic quiz.',
 
     // TechKids
     'tk_title' => 'TechKids courses', 'tk_lead' => 'Build real projects in coding, design, data and more. Module 1 of every course is free to try; the full course is included in the plan shown on it.',

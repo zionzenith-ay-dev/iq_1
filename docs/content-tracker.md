@@ -13,7 +13,7 @@
 | 📝 Described | On sale and visible with its title, one-line description, time estimate and price; the lessons and questions are still to write. |
 | 📄 Outline | The structure is approved (a README in `content/`); no titles for learners yet. |
 
-"Complete" is the scope of this release. Labs, end-of-topic quizzes and more practice come later for every subject and course — listed under each one.
+"Complete" is the scope of this release. StudyMate end-of-topic quizzes (8 questions) and 15 practice questions per topic are being added subject by subject — the Quiz column shows which are done. Labs and further practice come later — listed under each subject and course.
 
 ## 1. Overview
 
@@ -26,50 +26,50 @@
 | **MindGames** (games) | 5 | 0 | 5 | 0 | 0 | 5 of 5 playable (steps 2.2 and 3.3) | `░░░░░░░░░░` |
 | **Olympiad, resources, skill graph** | 6 | 0 | 0 | 0 | 6 | see §6 | `░░░░░░░░░░` |
 
-Practice and quiz questions written: **4580** StudyMate practice · **513** TechKids quiz · **246** EdNet quiz.
+Practice and quiz questions written: **4820** StudyMate practice · **192** StudyMate end-of-topic quiz · **513** TechKids quiz · **246** EdNet quiz.
 
 ## 2. StudyMate
 
 ### Elementary — 7 subjects, 168 of 168 topics complete
 
-| Subject | Status | Topics | ✅ | 📝 | Practice Qs | Progress |
-|---|---|---|---|---|---|---|
-| **Basic Science and Technology** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
-| **Cultural and Creative Arts** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
-| **English Language** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
-| **Mathematics** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
-| **Quantitative Reasoning** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
-| **Social Studies** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
-| **Verbal Reasoning** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
+| Subject | Status | Topics | ✅ | 📝 | Practice Qs | Quiz Qs | Progress |
+|---|---|---|---|---|---|---|---|
+| **Basic Science and Technology** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **Cultural and Creative Arts** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **English Language** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **Mathematics** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
+| **Quantitative Reasoning** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **Social Studies** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **Verbal Reasoning** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
 
 <details><summary><b>Basic Science and Technology</b> (Elementary) — ✅ Complete · 24 topics</summary>
 
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Living and non-living things | 20 min | ✅ | 5 | ✅ Complete |
-| 2 | The human body and health | 20 min | ✅ | 5 | ✅ Complete |
-| 3 | Basic computer studies | 20 min | ✅ | 5 | ✅ Complete |
-| 4 | Our five senses | 15 min | ✅ | 5 | ✅ Complete |
-| 5 | Water and its uses | 15 min | ✅ | 5 | ✅ Complete |
-| 6 | Day and night, the sun and the moon | 15 min | ✅ | 5 | ✅ Complete |
-| 7 | Keeping clean and safe | 15 min | ✅ | 5 | ✅ Complete |
-| 8 | Animals and their homes | 15 min | ✅ | 5 | ✅ Complete |
-| 9 | Plants and animals | 20 min | ✅ | 5 | ✅ Complete |
-| 10 | Materials | 20 min | ✅ | 5 | ✅ Complete |
-| 11 | Weather and the environment | 20 min | ✅ | 5 | ✅ Complete |
-| 12 | Food and nutrition | 20 min | ✅ | 5 | ✅ Complete |
-| 13 | Soil | 20 min | ✅ | 5 | ✅ Complete |
-| 14 | Air and its properties | 20 min | ✅ | 5 | ✅ Complete |
-| 15 | Solids, liquids and gases | 20 min | ✅ | 5 | ✅ Complete |
-| 16 | Computer parts and uses | 20 min | ✅ | 5 | ✅ Complete |
-| 17 | Energy, light and sound | 20 min | ✅ | 5 | ✅ Complete |
-| 18 | Simple machines | 20 min | ✅ | 5 | ✅ Complete |
-| 19 | Electricity and magnetism | 25 min | ✅ | 5 | ✅ Complete |
-| 20 | The solar system | 20 min | ✅ | 5 | ✅ Complete |
-| 21 | Human body systems | 20 min | ✅ | 5 | ✅ Complete |
-| 22 | Ecosystems and food chains | 20 min | ✅ | 5 | ✅ Complete |
-| 23 | Pollution and conservation | 20 min | ✅ | 5 | ✅ Complete |
-| 24 | The internet and digital safety | 20 min | ✅ | 5 | ✅ Complete |
+| # | Topic | Time | Lesson | Practice | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Living and non-living things | 20 min | ✅ | 5 | — | ✅ Complete |
+| 2 | The human body and health | 20 min | ✅ | 5 | — | ✅ Complete |
+| 3 | Basic computer studies | 20 min | ✅ | 5 | — | ✅ Complete |
+| 4 | Our five senses | 15 min | ✅ | 5 | — | ✅ Complete |
+| 5 | Water and its uses | 15 min | ✅ | 5 | — | ✅ Complete |
+| 6 | Day and night, the sun and the moon | 15 min | ✅ | 5 | — | ✅ Complete |
+| 7 | Keeping clean and safe | 15 min | ✅ | 5 | — | ✅ Complete |
+| 8 | Animals and their homes | 15 min | ✅ | 5 | — | ✅ Complete |
+| 9 | Plants and animals | 20 min | ✅ | 5 | — | ✅ Complete |
+| 10 | Materials | 20 min | ✅ | 5 | — | ✅ Complete |
+| 11 | Weather and the environment | 20 min | ✅ | 5 | — | ✅ Complete |
+| 12 | Food and nutrition | 20 min | ✅ | 5 | — | ✅ Complete |
+| 13 | Soil | 20 min | ✅ | 5 | — | ✅ Complete |
+| 14 | Air and its properties | 20 min | ✅ | 5 | — | ✅ Complete |
+| 15 | Solids, liquids and gases | 20 min | ✅ | 5 | — | ✅ Complete |
+| 16 | Computer parts and uses | 20 min | ✅ | 5 | — | ✅ Complete |
+| 17 | Energy, light and sound | 20 min | ✅ | 5 | — | ✅ Complete |
+| 18 | Simple machines | 20 min | ✅ | 5 | — | ✅ Complete |
+| 19 | Electricity and magnetism | 25 min | ✅ | 5 | — | ✅ Complete |
+| 20 | The solar system | 20 min | ✅ | 5 | — | ✅ Complete |
+| 21 | Human body systems | 20 min | ✅ | 5 | — | ✅ Complete |
+| 22 | Ecosystems and food chains | 20 min | ✅ | 5 | — | ✅ Complete |
+| 23 | Pollution and conservation | 20 min | ✅ | 5 | — | ✅ Complete |
+| 24 | The internet and digital safety | 20 min | ✅ | 5 | — | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
@@ -77,32 +77,32 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 <details><summary><b>Cultural and Creative Arts</b> (Elementary) — ✅ Complete · 24 topics</summary>
 
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Drawing: lines and shapes | 20 min | ✅ | 5 | ✅ Complete |
-| 2 | Colour and painting | 20 min | ✅ | 5 | ✅ Complete |
-| 3 | Modelling with clay | 15 min | ✅ | 5 | ✅ Complete |
-| 4 | Songs and rhymes | 15 min | ✅ | 5 | ✅ Complete |
-| 5 | Paper folding and cutting | 15 min | ✅ | 5 | ✅ Complete |
-| 6 | Collage with found materials | 15 min | ✅ | 5 | ✅ Complete |
-| 7 | Movement and simple dances | 15 min | ✅ | 5 | ✅ Complete |
-| 8 | Storytelling and role play | 15 min | ✅ | 5 | ✅ Complete |
-| 9 | Crafts from local materials | 20 min | ✅ | 5 | ✅ Complete |
-| 10 | Music: rhythm and instruments | 20 min | ✅ | 5 | ✅ Complete |
-| 11 | Pattern and print making | 20 min | ✅ | 5 | ✅ Complete |
-| 12 | Drawing from observation | 20 min | ✅ | 5 | ✅ Complete |
-| 13 | Weaving and basketry | 20 min | ✅ | 5 | ✅ Complete |
-| 14 | Nigerian folk songs | 20 min | ✅ | 5 | ✅ Complete |
-| 15 | Puppetry | 20 min | ✅ | 5 | ✅ Complete |
-| 16 | Bead making and jewellery | 20 min | ✅ | 5 | ✅ Complete |
-| 17 | Dance and drama | 20 min | ✅ | 5 | ✅ Complete |
-| 18 | Nigerian art and artists | 20 min | ✅ | 5 | ✅ Complete |
-| 19 | Design and textiles | 20 min | ✅ | 5 | ✅ Complete |
-| 20 | Perspective and shading | 20 min | ✅ | 5 | ✅ Complete |
-| 21 | Sculpture and carving | 20 min | ✅ | 5 | ✅ Complete |
-| 22 | Composing simple music | 20 min | ✅ | 5 | ✅ Complete |
-| 23 | Stage production | 20 min | ✅ | 5 | ✅ Complete |
-| 24 | Photography and digital art | 20 min | ✅ | 5 | ✅ Complete |
+| # | Topic | Time | Lesson | Practice | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Drawing: lines and shapes | 20 min | ✅ | 5 | — | ✅ Complete |
+| 2 | Colour and painting | 20 min | ✅ | 5 | — | ✅ Complete |
+| 3 | Modelling with clay | 15 min | ✅ | 5 | — | ✅ Complete |
+| 4 | Songs and rhymes | 15 min | ✅ | 5 | — | ✅ Complete |
+| 5 | Paper folding and cutting | 15 min | ✅ | 5 | — | ✅ Complete |
+| 6 | Collage with found materials | 15 min | ✅ | 5 | — | ✅ Complete |
+| 7 | Movement and simple dances | 15 min | ✅ | 5 | — | ✅ Complete |
+| 8 | Storytelling and role play | 15 min | ✅ | 5 | — | ✅ Complete |
+| 9 | Crafts from local materials | 20 min | ✅ | 5 | — | ✅ Complete |
+| 10 | Music: rhythm and instruments | 20 min | ✅ | 5 | — | ✅ Complete |
+| 11 | Pattern and print making | 20 min | ✅ | 5 | — | ✅ Complete |
+| 12 | Drawing from observation | 20 min | ✅ | 5 | — | ✅ Complete |
+| 13 | Weaving and basketry | 20 min | ✅ | 5 | — | ✅ Complete |
+| 14 | Nigerian folk songs | 20 min | ✅ | 5 | — | ✅ Complete |
+| 15 | Puppetry | 20 min | ✅ | 5 | — | ✅ Complete |
+| 16 | Bead making and jewellery | 20 min | ✅ | 5 | — | ✅ Complete |
+| 17 | Dance and drama | 20 min | ✅ | 5 | — | ✅ Complete |
+| 18 | Nigerian art and artists | 20 min | ✅ | 5 | — | ✅ Complete |
+| 19 | Design and textiles | 20 min | ✅ | 5 | — | ✅ Complete |
+| 20 | Perspective and shading | 20 min | ✅ | 5 | — | ✅ Complete |
+| 21 | Sculpture and carving | 20 min | ✅ | 5 | — | ✅ Complete |
+| 22 | Composing simple music | 20 min | ✅ | 5 | — | ✅ Complete |
+| 23 | Stage production | 20 min | ✅ | 5 | — | ✅ Complete |
+| 24 | Photography and digital art | 20 min | ✅ | 5 | — | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
@@ -110,32 +110,32 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 <details><summary><b>English Language</b> (Elementary) — ✅ Complete · 24 topics</summary>
 
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Phonics and reading | 20 min | ✅ | 5 | ✅ Complete |
-| 2 | Simple sentences | 15 min | ✅ | 5 | ✅ Complete |
-| 3 | Speaking and listening | 15 min | ✅ | 5 | ✅ Complete |
-| 4 | Capital letters and full stops | 15 min | ✅ | 5 | ✅ Complete |
-| 5 | Naming words (nouns) | 15 min | ✅ | 5 | ✅ Complete |
-| 6 | Action words (verbs) | 15 min | ✅ | 5 | ✅ Complete |
-| 7 | Reading short stories | 15 min | ✅ | 5 | ✅ Complete |
-| 8 | Handwriting and letter formation | 15 min | ✅ | 5 | ✅ Complete |
-| 9 | Spelling | 20 min | ✅ | 5 | ✅ Complete |
-| 10 | Punctuation | 20 min | ✅ | 5 | ✅ Complete |
-| 11 | Vocabulary | 20 min | ✅ | 5 | ✅ Complete |
-| 12 | Grammar: parts of speech | 25 min | ✅ | 5 | ✅ Complete |
-| 13 | Adjectives and describing words | 20 min | ✅ | 5 | ✅ Complete |
-| 14 | Singular and plural | 20 min | ✅ | 5 | ✅ Complete |
-| 15 | Past and present tense | 20 min | ✅ | 5 | ✅ Complete |
-| 16 | Reading for information | 20 min | ✅ | 5 | ✅ Complete |
-| 17 | Comprehension | 25 min | ✅ | 5 | ✅ Complete |
-| 18 | Composition and letter writing | 25 min | ✅ | 5 | ✅ Complete |
-| 19 | Summary writing | 25 min | ✅ | 5 | ✅ Complete |
-| 20 | Direct and reported speech | 20 min | ✅ | 5 | ✅ Complete |
-| 21 | Figures of speech | 20 min | ✅ | 5 | ✅ Complete |
-| 22 | Narrative writing | 20 min | ✅ | 5 | ✅ Complete |
-| 23 | Active and passive voice | 20 min | ✅ | 5 | ✅ Complete |
-| 24 | Conjunctions and complex sentences | 20 min | ✅ | 5 | ✅ Complete |
+| # | Topic | Time | Lesson | Practice | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Phonics and reading | 20 min | ✅ | 5 | — | ✅ Complete |
+| 2 | Simple sentences | 15 min | ✅ | 5 | — | ✅ Complete |
+| 3 | Speaking and listening | 15 min | ✅ | 5 | — | ✅ Complete |
+| 4 | Capital letters and full stops | 15 min | ✅ | 5 | — | ✅ Complete |
+| 5 | Naming words (nouns) | 15 min | ✅ | 5 | — | ✅ Complete |
+| 6 | Action words (verbs) | 15 min | ✅ | 5 | — | ✅ Complete |
+| 7 | Reading short stories | 15 min | ✅ | 5 | — | ✅ Complete |
+| 8 | Handwriting and letter formation | 15 min | ✅ | 5 | — | ✅ Complete |
+| 9 | Spelling | 20 min | ✅ | 5 | — | ✅ Complete |
+| 10 | Punctuation | 20 min | ✅ | 5 | — | ✅ Complete |
+| 11 | Vocabulary | 20 min | ✅ | 5 | — | ✅ Complete |
+| 12 | Grammar: parts of speech | 25 min | ✅ | 5 | — | ✅ Complete |
+| 13 | Adjectives and describing words | 20 min | ✅ | 5 | — | ✅ Complete |
+| 14 | Singular and plural | 20 min | ✅ | 5 | — | ✅ Complete |
+| 15 | Past and present tense | 20 min | ✅ | 5 | — | ✅ Complete |
+| 16 | Reading for information | 20 min | ✅ | 5 | — | ✅ Complete |
+| 17 | Comprehension | 25 min | ✅ | 5 | — | ✅ Complete |
+| 18 | Composition and letter writing | 25 min | ✅ | 5 | — | ✅ Complete |
+| 19 | Summary writing | 25 min | ✅ | 5 | — | ✅ Complete |
+| 20 | Direct and reported speech | 20 min | ✅ | 5 | — | ✅ Complete |
+| 21 | Figures of speech | 20 min | ✅ | 5 | — | ✅ Complete |
+| 22 | Narrative writing | 20 min | ✅ | 5 | — | ✅ Complete |
+| 23 | Active and passive voice | 20 min | ✅ | 5 | — | ✅ Complete |
+| 24 | Conjunctions and complex sentences | 20 min | ✅ | 5 | — | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
@@ -143,65 +143,65 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 <details><summary><b>Mathematics</b> (Elementary) — ✅ Complete · 24 topics</summary>
 
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Counting and numbers to 100 | 15 min | ✅ | 5 | ✅ Complete |
-| 2 | Adding and taking away within 20 | 15 min | ✅ | 5 | ✅ Complete |
-| 3 | Shapes and measures around us | 15 min | ✅ | 5 | ✅ Complete |
-| 4 | Number bonds to 10 and 20 | 15 min | ✅ | 5 | ✅ Complete |
-| 5 | Odd and even numbers | 15 min | ✅ | 5 | ✅ Complete |
-| 6 | Halves and quarters | 15 min | ✅ | 5 | ✅ Complete |
-| 7 | Ordinal numbers and position | 15 min | ✅ | 5 | ✅ Complete |
-| 8 | Skip counting in 2s, 5s and 10s | 15 min | ✅ | 5 | ✅ Complete |
-| 9 | Addition and subtraction | 20 min | ✅ | 5 | ✅ Complete |
-| 10 | Multiplication and division | 25 min | ✅ | 5 | ✅ Complete |
-| 11 | Money (₦) and measurement | 20 min | ✅ | 5 | ✅ Complete |
-| 12 | Time | 20 min | ✅ | 5 | ✅ Complete |
-| 13 | Place value to 10 000 | 20 min | ✅ | 5 | ✅ Complete |
-| 14 | Rounding and estimating | 20 min | ✅ | 5 | ✅ Complete |
-| 15 | Simple fractions | 20 min | ✅ | 5 | ✅ Complete |
-| 16 | Perimeter of shapes | 20 min | ✅ | 5 | ✅ Complete |
-| 17 | Numbers and place value | 20 min | ✅ | 5 | ✅ Complete |
-| 18 | Fractions and decimals | 25 min | ✅ | 5 | ✅ Complete |
-| 19 | Shapes and geometry | 25 min | ✅ | 5 | ✅ Complete |
-| 20 | Data and graphs | 20 min | ✅ | 5 | ✅ Complete |
-| 21 | Word problems | 25 min | ✅ | 5 | ✅ Complete |
-| 22 | Percentages | 20 min | ✅ | 5 | ✅ Complete |
-| 23 | Area and volume | 20 min | ✅ | 5 | ✅ Complete |
-| 24 | Averages and probability | 20 min | ✅ | 5 | ✅ Complete |
+| # | Topic | Time | Lesson | Practice | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Counting and numbers to 100 | 15 min | ✅ | 15 | 8 | ✅ Complete |
+| 2 | Adding and taking away within 20 | 15 min | ✅ | 15 | 8 | ✅ Complete |
+| 3 | Shapes and measures around us | 15 min | ✅ | 15 | 8 | ✅ Complete |
+| 4 | Number bonds to 10 and 20 | 15 min | ✅ | 15 | 8 | ✅ Complete |
+| 5 | Odd and even numbers | 15 min | ✅ | 15 | 8 | ✅ Complete |
+| 6 | Halves and quarters | 15 min | ✅ | 15 | 8 | ✅ Complete |
+| 7 | Ordinal numbers and position | 15 min | ✅ | 15 | 8 | ✅ Complete |
+| 8 | Skip counting in 2s, 5s and 10s | 15 min | ✅ | 15 | 8 | ✅ Complete |
+| 9 | Addition and subtraction | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 10 | Multiplication and division | 25 min | ✅ | 15 | 8 | ✅ Complete |
+| 11 | Money (₦) and measurement | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 12 | Time | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 13 | Place value to 10 000 | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 14 | Rounding and estimating | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 15 | Simple fractions | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 16 | Perimeter of shapes | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 17 | Numbers and place value | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 18 | Fractions and decimals | 25 min | ✅ | 15 | 8 | ✅ Complete |
+| 19 | Shapes and geometry | 25 min | ✅ | 15 | 8 | ✅ Complete |
+| 20 | Data and graphs | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 21 | Word problems | 25 min | ✅ | 15 | 8 | ✅ Complete |
+| 22 | Percentages | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 23 | Area and volume | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 24 | Averages and probability | 20 min | ✅ | 15 | 8 | ✅ Complete |
 
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+_Coming later:_ Labs and simulations where useful · More practice items (40+ per topic) and spaced review
 
 </details>
 
 <details><summary><b>Quantitative Reasoning</b> (Elementary) — ✅ Complete · 24 topics</summary>
 
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Counting and comparing groups | 15 min | ✅ | 5 | ✅ Complete |
-| 2 | Shape patterns | 20 min | ✅ | 5 | ✅ Complete |
-| 3 | Sorting and matching | 15 min | ✅ | 5 | ✅ Complete |
-| 4 | Number lines | 15 min | ✅ | 5 | ✅ Complete |
-| 5 | Picture graphs and tallies | 15 min | ✅ | 5 | ✅ Complete |
-| 6 | Position and direction puzzles | 15 min | ✅ | 5 | ✅ Complete |
-| 7 | Before, after and between | 15 min | ✅ | 5 | ✅ Complete |
-| 8 | Adding and taking away stories | 15 min | ✅ | 5 | ✅ Complete |
-| 9 | Number patterns | 20 min | ✅ | 5 | ✅ Complete |
-| 10 | Missing numbers | 20 min | ✅ | 5 | ✅ Complete |
-| 11 | Measures and money reasoning | 20 min | ✅ | 5 | ✅ Complete |
-| 12 | Times tables puzzles | 20 min | ✅ | 5 | ✅ Complete |
-| 13 | Odd one out with numbers | 20 min | ✅ | 5 | ✅ Complete |
-| 14 | Shapes and symmetry | 20 min | ✅ | 5 | ✅ Complete |
-| 15 | Time and calendar puzzles | 20 min | ✅ | 5 | ✅ Complete |
-| 16 | Reading tables and charts | 20 min | ✅ | 5 | ✅ Complete |
-| 17 | Number analogies | 20 min | ✅ | 5 | ✅ Complete |
-| 18 | Simple operations puzzles | 20 min | ✅ | 5 | ✅ Complete |
-| 19 | Number machines and codes | 20 min | ✅ | 5 | ✅ Complete |
-| 20 | Fractions, decimals and percentages | 20 min | ✅ | 5 | ✅ Complete |
-| 21 | Ratio and proportion | 20 min | ✅ | 5 | ✅ Complete |
-| 22 | Symbols and unknowns | 20 min | ✅ | 5 | ✅ Complete |
-| 23 | Spatial reasoning | 20 min | ✅ | 5 | ✅ Complete |
-| 24 | Speed, distance and time | 20 min | ✅ | 5 | ✅ Complete |
+| # | Topic | Time | Lesson | Practice | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Counting and comparing groups | 15 min | ✅ | 5 | — | ✅ Complete |
+| 2 | Shape patterns | 20 min | ✅ | 5 | — | ✅ Complete |
+| 3 | Sorting and matching | 15 min | ✅ | 5 | — | ✅ Complete |
+| 4 | Number lines | 15 min | ✅ | 5 | — | ✅ Complete |
+| 5 | Picture graphs and tallies | 15 min | ✅ | 5 | — | ✅ Complete |
+| 6 | Position and direction puzzles | 15 min | ✅ | 5 | — | ✅ Complete |
+| 7 | Before, after and between | 15 min | ✅ | 5 | — | ✅ Complete |
+| 8 | Adding and taking away stories | 15 min | ✅ | 5 | — | ✅ Complete |
+| 9 | Number patterns | 20 min | ✅ | 5 | — | ✅ Complete |
+| 10 | Missing numbers | 20 min | ✅ | 5 | — | ✅ Complete |
+| 11 | Measures and money reasoning | 20 min | ✅ | 5 | — | ✅ Complete |
+| 12 | Times tables puzzles | 20 min | ✅ | 5 | — | ✅ Complete |
+| 13 | Odd one out with numbers | 20 min | ✅ | 5 | — | ✅ Complete |
+| 14 | Shapes and symmetry | 20 min | ✅ | 5 | — | ✅ Complete |
+| 15 | Time and calendar puzzles | 20 min | ✅ | 5 | — | ✅ Complete |
+| 16 | Reading tables and charts | 20 min | ✅ | 5 | — | ✅ Complete |
+| 17 | Number analogies | 20 min | ✅ | 5 | — | ✅ Complete |
+| 18 | Simple operations puzzles | 20 min | ✅ | 5 | — | ✅ Complete |
+| 19 | Number machines and codes | 20 min | ✅ | 5 | — | ✅ Complete |
+| 20 | Fractions, decimals and percentages | 20 min | ✅ | 5 | — | ✅ Complete |
+| 21 | Ratio and proportion | 20 min | ✅ | 5 | — | ✅ Complete |
+| 22 | Symbols and unknowns | 20 min | ✅ | 5 | — | ✅ Complete |
+| 23 | Spatial reasoning | 20 min | ✅ | 5 | — | ✅ Complete |
+| 24 | Speed, distance and time | 20 min | ✅ | 5 | — | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
@@ -209,32 +209,32 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 <details><summary><b>Social Studies</b> (Elementary) — ✅ Complete · 24 topics</summary>
 
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Family and community | 20 min | ✅ | 5 | ✅ Complete |
-| 2 | Safety at home and school | 20 min | ✅ | 5 | ✅ Complete |
-| 3 | Our school and neighbourhood | 15 min | ✅ | 5 | ✅ Complete |
-| 4 | Myself | 15 min | ✅ | 5 | ✅ Complete |
-| 5 | Good manners and greetings | 15 min | ✅ | 5 | ✅ Complete |
-| 6 | Our home | 15 min | ✅ | 5 | ✅ Complete |
-| 7 | Clothing | 15 min | ✅ | 5 | ✅ Complete |
-| 8 | Food we eat | 15 min | ✅ | 5 | ✅ Complete |
-| 9 | Culture and festivals | 20 min | ✅ | 5 | ✅ Complete |
-| 10 | Transport and communication | 20 min | ✅ | 5 | ✅ Complete |
-| 11 | Occupations and work | 20 min | ✅ | 5 | ✅ Complete |
-| 12 | Our physical environment | 20 min | ✅ | 5 | ✅ Complete |
-| 13 | Maps and directions | 20 min | ✅ | 5 | ✅ Complete |
-| 14 | Peoples and languages of Nigeria | 20 min | ✅ | 5 | ✅ Complete |
-| 15 | Values: honesty and respect | 20 min | ✅ | 5 | ✅ Complete |
-| 16 | Markets, money and trade | 20 min | ✅ | 5 | ✅ Complete |
-| 17 | Nigeria: states and symbols | 20 min | ✅ | 5 | ✅ Complete |
-| 18 | Rights and responsibilities | 20 min | ✅ | 5 | ✅ Complete |
-| 19 | Government and leadership | 20 min | ✅ | 5 | ✅ Complete |
-| 20 | History of Nigeria | 20 min | ✅ | 5 | ✅ Complete |
-| 21 | Population and census | 20 min | ✅ | 5 | ✅ Complete |
-| 22 | Natural resources and the economy | 20 min | ✅ | 5 | ✅ Complete |
-| 23 | Drug abuse and harmful practices | 20 min | ✅ | 5 | ✅ Complete |
-| 24 | Nigeria and the world | 20 min | ✅ | 5 | ✅ Complete |
+| # | Topic | Time | Lesson | Practice | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Family and community | 20 min | ✅ | 5 | — | ✅ Complete |
+| 2 | Safety at home and school | 20 min | ✅ | 5 | — | ✅ Complete |
+| 3 | Our school and neighbourhood | 15 min | ✅ | 5 | — | ✅ Complete |
+| 4 | Myself | 15 min | ✅ | 5 | — | ✅ Complete |
+| 5 | Good manners and greetings | 15 min | ✅ | 5 | — | ✅ Complete |
+| 6 | Our home | 15 min | ✅ | 5 | — | ✅ Complete |
+| 7 | Clothing | 15 min | ✅ | 5 | — | ✅ Complete |
+| 8 | Food we eat | 15 min | ✅ | 5 | — | ✅ Complete |
+| 9 | Culture and festivals | 20 min | ✅ | 5 | — | ✅ Complete |
+| 10 | Transport and communication | 20 min | ✅ | 5 | — | ✅ Complete |
+| 11 | Occupations and work | 20 min | ✅ | 5 | — | ✅ Complete |
+| 12 | Our physical environment | 20 min | ✅ | 5 | — | ✅ Complete |
+| 13 | Maps and directions | 20 min | ✅ | 5 | — | ✅ Complete |
+| 14 | Peoples and languages of Nigeria | 20 min | ✅ | 5 | — | ✅ Complete |
+| 15 | Values: honesty and respect | 20 min | ✅ | 5 | — | ✅ Complete |
+| 16 | Markets, money and trade | 20 min | ✅ | 5 | — | ✅ Complete |
+| 17 | Nigeria: states and symbols | 20 min | ✅ | 5 | — | ✅ Complete |
+| 18 | Rights and responsibilities | 20 min | ✅ | 5 | — | ✅ Complete |
+| 19 | Government and leadership | 20 min | ✅ | 5 | — | ✅ Complete |
+| 20 | History of Nigeria | 20 min | ✅ | 5 | — | ✅ Complete |
+| 21 | Population and census | 20 min | ✅ | 5 | — | ✅ Complete |
+| 22 | Natural resources and the economy | 20 min | ✅ | 5 | — | ✅ Complete |
+| 23 | Drug abuse and harmful practices | 20 min | ✅ | 5 | — | ✅ Complete |
+| 24 | Nigeria and the world | 20 min | ✅ | 5 | — | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
@@ -242,32 +242,32 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 <details><summary><b>Verbal Reasoning</b> (Elementary) — ✅ Complete · 24 topics</summary>
 
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Rhyming words and word families | 15 min | ✅ | 5 | ✅ Complete |
-| 2 | Odd one out | 20 min | ✅ | 5 | ✅ Complete |
-| 3 | Alphabetical order | 15 min | ✅ | 5 | ✅ Complete |
-| 4 | Opposites | 15 min | ✅ | 5 | ✅ Complete |
-| 5 | Word groups | 15 min | ✅ | 5 | ✅ Complete |
-| 6 | Missing letters | 15 min | ✅ | 5 | ✅ Complete |
-| 7 | Compound words | 15 min | ✅ | 5 | ✅ Complete |
-| 8 | Following instructions | 15 min | ✅ | 5 | ✅ Complete |
-| 9 | Analogies | 20 min | ✅ | 5 | ✅ Complete |
-| 10 | Synonyms and antonyms | 20 min | ✅ | 5 | ✅ Complete |
-| 11 | Sentence completion | 20 min | ✅ | 5 | ✅ Complete |
-| 12 | Homophones | 20 min | ✅ | 5 | ✅ Complete |
-| 13 | Jumbled words | 20 min | ✅ | 5 | ✅ Complete |
-| 14 | Prefixes and suffixes | 20 min | ✅ | 5 | ✅ Complete |
-| 15 | Words in context | 20 min | ✅ | 5 | ✅ Complete |
-| 16 | Spelling patterns and silent letters | 20 min | ✅ | 5 | ✅ Complete |
-| 17 | Word codes | 20 min | ✅ | 5 | ✅ Complete |
-| 18 | Sequences of letters | 20 min | ✅ | 5 | ✅ Complete |
-| 19 | Hidden words | 20 min | ✅ | 5 | ✅ Complete |
-| 20 | Logical deduction | 20 min | ✅ | 5 | ✅ Complete |
-| 21 | Idioms and proverbs | 20 min | ✅ | 5 | ✅ Complete |
-| 22 | Word classification | 20 min | ✅ | 5 | ✅ Complete |
-| 23 | Move a letter | 20 min | ✅ | 5 | ✅ Complete |
-| 24 | Statements and conclusions | 20 min | ✅ | 5 | ✅ Complete |
+| # | Topic | Time | Lesson | Practice | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Rhyming words and word families | 15 min | ✅ | 5 | — | ✅ Complete |
+| 2 | Odd one out | 20 min | ✅ | 5 | — | ✅ Complete |
+| 3 | Alphabetical order | 15 min | ✅ | 5 | — | ✅ Complete |
+| 4 | Opposites | 15 min | ✅ | 5 | — | ✅ Complete |
+| 5 | Word groups | 15 min | ✅ | 5 | — | ✅ Complete |
+| 6 | Missing letters | 15 min | ✅ | 5 | — | ✅ Complete |
+| 7 | Compound words | 15 min | ✅ | 5 | — | ✅ Complete |
+| 8 | Following instructions | 15 min | ✅ | 5 | — | ✅ Complete |
+| 9 | Analogies | 20 min | ✅ | 5 | — | ✅ Complete |
+| 10 | Synonyms and antonyms | 20 min | ✅ | 5 | — | ✅ Complete |
+| 11 | Sentence completion | 20 min | ✅ | 5 | — | ✅ Complete |
+| 12 | Homophones | 20 min | ✅ | 5 | — | ✅ Complete |
+| 13 | Jumbled words | 20 min | ✅ | 5 | — | ✅ Complete |
+| 14 | Prefixes and suffixes | 20 min | ✅ | 5 | — | ✅ Complete |
+| 15 | Words in context | 20 min | ✅ | 5 | — | ✅ Complete |
+| 16 | Spelling patterns and silent letters | 20 min | ✅ | 5 | — | ✅ Complete |
+| 17 | Word codes | 20 min | ✅ | 5 | — | ✅ Complete |
+| 18 | Sequences of letters | 20 min | ✅ | 5 | — | ✅ Complete |
+| 19 | Hidden words | 20 min | ✅ | 5 | — | ✅ Complete |
+| 20 | Logical deduction | 20 min | ✅ | 5 | — | ✅ Complete |
+| 21 | Idioms and proverbs | 20 min | ✅ | 5 | — | ✅ Complete |
+| 22 | Word classification | 20 min | ✅ | 5 | — | ✅ Complete |
+| 23 | Move a letter | 20 min | ✅ | 5 | — | ✅ Complete |
+| 24 | Statements and conclusions | 20 min | ✅ | 5 | — | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
@@ -275,46 +275,46 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 ### Middle School — 9 subjects, 216 of 216 topics complete
 
-| Subject | Status | Topics | ✅ | 📝 | Practice Qs | Progress |
-|---|---|---|---|---|---|---|
-| **Basic Science** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
-| **Basic Technology** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
-| **Business Studies** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
-| **Civic Education** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
-| **Computer Studies** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
-| **English Language** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
-| **French** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
-| **Mathematics** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
-| **Social Studies** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
+| Subject | Status | Topics | ✅ | 📝 | Practice Qs | Quiz Qs | Progress |
+|---|---|---|---|---|---|---|---|
+| **Basic Science** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **Basic Technology** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **Business Studies** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **Civic Education** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **Computer Studies** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **English Language** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **French** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **Mathematics** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **Social Studies** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
 
 <details><summary><b>Basic Science</b> (Middle School) — ✅ Complete · 24 topics</summary>
 
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Living things and cells | 25 min | ✅ | 5 | ✅ Complete |
-| 2 | Human body systems | 25 min | ✅ | 5 | ✅ Complete |
-| 3 | Health and nutrition | 20 min | ✅ | 5 | ✅ Complete |
-| 4 | Matter and its properties | 25 min | ✅ | 5 | ✅ Complete |
-| 5 | Energy and forces | 25 min | ✅ | 5 | ✅ Complete |
-| 6 | Earth and space | 20 min | ✅ | 5 | ✅ Complete |
-| 7 | Environment and conservation | 20 min | ✅ | 5 | ✅ Complete |
-| 8 | Classification of living things | 20 min | ✅ | 5 | ✅ Complete |
-| 9 | Reproduction in plants and animals | 20 min | ✅ | 5 | ✅ Complete |
-| 10 | Photosynthesis and plant nutrition | 20 min | ✅ | 5 | ✅ Complete |
-| 11 | Growth and development | 20 min | ✅ | 5 | ✅ Complete |
-| 12 | Diseases and their prevention | 20 min | ✅ | 5 | ✅ Complete |
-| 13 | First aid | 20 min | ✅ | 5 | ✅ Complete |
-| 14 | Elements, compounds and mixtures | 20 min | ✅ | 5 | ✅ Complete |
-| 15 | Separation of mixtures | 20 min | ✅ | 5 | ✅ Complete |
-| 16 | Acids, bases and salts | 20 min | ✅ | 5 | ✅ Complete |
-| 17 | Physical and chemical changes | 20 min | ✅ | 5 | ✅ Complete |
-| 18 | Work, energy and power | 20 min | ✅ | 5 | ✅ Complete |
-| 19 | Heat and temperature | 20 min | ✅ | 5 | ✅ Complete |
-| 20 | Light and mirrors | 20 min | ✅ | 5 | ✅ Complete |
-| 21 | Sound and waves | 20 min | ✅ | 5 | ✅ Complete |
-| 22 | Magnetism | 20 min | ✅ | 5 | ✅ Complete |
-| 23 | Weather and climate | 20 min | ✅ | 5 | ✅ Complete |
-| 24 | Habitats and adaptation | 20 min | ✅ | 5 | ✅ Complete |
+| # | Topic | Time | Lesson | Practice | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Living things and cells | 25 min | ✅ | 5 | — | ✅ Complete |
+| 2 | Human body systems | 25 min | ✅ | 5 | — | ✅ Complete |
+| 3 | Health and nutrition | 20 min | ✅ | 5 | — | ✅ Complete |
+| 4 | Matter and its properties | 25 min | ✅ | 5 | — | ✅ Complete |
+| 5 | Energy and forces | 25 min | ✅ | 5 | — | ✅ Complete |
+| 6 | Earth and space | 20 min | ✅ | 5 | — | ✅ Complete |
+| 7 | Environment and conservation | 20 min | ✅ | 5 | — | ✅ Complete |
+| 8 | Classification of living things | 20 min | ✅ | 5 | — | ✅ Complete |
+| 9 | Reproduction in plants and animals | 20 min | ✅ | 5 | — | ✅ Complete |
+| 10 | Photosynthesis and plant nutrition | 20 min | ✅ | 5 | — | ✅ Complete |
+| 11 | Growth and development | 20 min | ✅ | 5 | — | ✅ Complete |
+| 12 | Diseases and their prevention | 20 min | ✅ | 5 | — | ✅ Complete |
+| 13 | First aid | 20 min | ✅ | 5 | — | ✅ Complete |
+| 14 | Elements, compounds and mixtures | 20 min | ✅ | 5 | — | ✅ Complete |
+| 15 | Separation of mixtures | 20 min | ✅ | 5 | — | ✅ Complete |
+| 16 | Acids, bases and salts | 20 min | ✅ | 5 | — | ✅ Complete |
+| 17 | Physical and chemical changes | 20 min | ✅ | 5 | — | ✅ Complete |
+| 18 | Work, energy and power | 20 min | ✅ | 5 | — | ✅ Complete |
+| 19 | Heat and temperature | 20 min | ✅ | 5 | — | ✅ Complete |
+| 20 | Light and mirrors | 20 min | ✅ | 5 | — | ✅ Complete |
+| 21 | Sound and waves | 20 min | ✅ | 5 | — | ✅ Complete |
+| 22 | Magnetism | 20 min | ✅ | 5 | — | ✅ Complete |
+| 23 | Weather and climate | 20 min | ✅ | 5 | — | ✅ Complete |
+| 24 | Habitats and adaptation | 20 min | ✅ | 5 | — | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
@@ -322,32 +322,32 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 <details><summary><b>Basic Technology</b> (Middle School) — ✅ Complete · 24 topics</summary>
 
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Safety in workshops | 25 min | ✅ | 5 | ✅ Complete |
-| 2 | Materials and their uses | 25 min | ✅ | 5 | ✅ Complete |
-| 3 | Technical drawing basics | 25 min | ✅ | 5 | ✅ Complete |
-| 4 | Simple tools and machines | 25 min | ✅ | 5 | ✅ Complete |
-| 5 | Electricity basics | 25 min | ✅ | 5 | ✅ Complete |
-| 6 | Maintenance | 25 min | ✅ | 5 | ✅ Complete |
-| 7 | Wood and woodwork | 20 min | ✅ | 5 | ✅ Complete |
-| 8 | Metals and metalwork | 20 min | ✅ | 5 | ✅ Complete |
-| 9 | Plastics, ceramics and rubber | 20 min | ✅ | 5 | ✅ Complete |
-| 10 | Measuring and marking out | 20 min | ✅ | 5 | ✅ Complete |
-| 11 | Orthographic projection | 20 min | ✅ | 5 | ✅ Complete |
-| 12 | Isometric and oblique drawing | 20 min | ✅ | 5 | ✅ Complete |
-| 13 | Lettering, lines and dimensioning | 20 min | ✅ | 5 | ✅ Complete |
-| 14 | Plane geometry constructions | 20 min | ✅ | 5 | ✅ Complete |
-| 15 | Simple machines: levers and pulleys | 20 min | ✅ | 5 | ✅ Complete |
-| 16 | Gears, belts and mechanisms | 20 min | ✅ | 5 | ✅ Complete |
-| 17 | Electronics components | 20 min | ✅ | 5 | ✅ Complete |
-| 18 | Series and parallel circuits | 20 min | ✅ | 5 | ✅ Complete |
-| 19 | Household electrical wiring and safety | 20 min | ✅ | 5 | ✅ Complete |
-| 20 | Energy sources and technology | 20 min | ✅ | 5 | ✅ Complete |
-| 21 | Building construction basics | 20 min | ✅ | 5 | ✅ Complete |
-| 22 | Design process | 20 min | ✅ | 5 | ✅ Complete |
-| 23 | Finishing and surface treatment | 20 min | ✅ | 5 | ✅ Complete |
-| 24 | Technology and society | 20 min | ✅ | 5 | ✅ Complete |
+| # | Topic | Time | Lesson | Practice | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Safety in workshops | 25 min | ✅ | 5 | — | ✅ Complete |
+| 2 | Materials and their uses | 25 min | ✅ | 5 | — | ✅ Complete |
+| 3 | Technical drawing basics | 25 min | ✅ | 5 | — | ✅ Complete |
+| 4 | Simple tools and machines | 25 min | ✅ | 5 | — | ✅ Complete |
+| 5 | Electricity basics | 25 min | ✅ | 5 | — | ✅ Complete |
+| 6 | Maintenance | 25 min | ✅ | 5 | — | ✅ Complete |
+| 7 | Wood and woodwork | 20 min | ✅ | 5 | — | ✅ Complete |
+| 8 | Metals and metalwork | 20 min | ✅ | 5 | — | ✅ Complete |
+| 9 | Plastics, ceramics and rubber | 20 min | ✅ | 5 | — | ✅ Complete |
+| 10 | Measuring and marking out | 20 min | ✅ | 5 | — | ✅ Complete |
+| 11 | Orthographic projection | 20 min | ✅ | 5 | — | ✅ Complete |
+| 12 | Isometric and oblique drawing | 20 min | ✅ | 5 | — | ✅ Complete |
+| 13 | Lettering, lines and dimensioning | 20 min | ✅ | 5 | — | ✅ Complete |
+| 14 | Plane geometry constructions | 20 min | ✅ | 5 | — | ✅ Complete |
+| 15 | Simple machines: levers and pulleys | 20 min | ✅ | 5 | — | ✅ Complete |
+| 16 | Gears, belts and mechanisms | 20 min | ✅ | 5 | — | ✅ Complete |
+| 17 | Electronics components | 20 min | ✅ | 5 | — | ✅ Complete |
+| 18 | Series and parallel circuits | 20 min | ✅ | 5 | — | ✅ Complete |
+| 19 | Household electrical wiring and safety | 20 min | ✅ | 5 | — | ✅ Complete |
+| 20 | Energy sources and technology | 20 min | ✅ | 5 | — | ✅ Complete |
+| 21 | Building construction basics | 20 min | ✅ | 5 | — | ✅ Complete |
+| 22 | Design process | 20 min | ✅ | 5 | — | ✅ Complete |
+| 23 | Finishing and surface treatment | 20 min | ✅ | 5 | — | ✅ Complete |
+| 24 | Technology and society | 20 min | ✅ | 5 | — | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
@@ -355,32 +355,32 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 <details><summary><b>Business Studies</b> (Middle School) — ✅ Complete · 24 topics</summary>
 
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Commerce basics | 25 min | ✅ | 5 | ✅ Complete |
-| 2 | Office practice | 25 min | ✅ | 5 | ✅ Complete |
-| 3 | Book-keeping | 25 min | ✅ | 5 | ✅ Complete |
-| 4 | Keyboarding | 25 min | ✅ | 5 | ✅ Complete |
-| 5 | Consumer education | 25 min | ✅ | 5 | ✅ Complete |
-| 6 | Entrepreneurship | 25 min | ✅ | 5 | ✅ Complete |
-| 7 | Production and its factors | 20 min | ✅ | 5 | ✅ Complete |
-| 8 | Trade: home and foreign | 20 min | ✅ | 5 | ✅ Complete |
-| 9 | Aids to trade | 20 min | ✅ | 5 | ✅ Complete |
-| 10 | Money and banking | 20 min | ✅ | 5 | ✅ Complete |
-| 11 | Insurance | 20 min | ✅ | 5 | ✅ Complete |
-| 12 | Transport | 20 min | ✅ | 5 | ✅ Complete |
-| 13 | Communication in business | 20 min | ✅ | 5 | ✅ Complete |
-| 14 | Advertising and sales promotion | 20 min | ✅ | 5 | ✅ Complete |
-| 15 | Business documents | 20 min | ✅ | 5 | ✅ Complete |
-| 16 | Forms of business ownership | 20 min | ✅ | 5 | ✅ Complete |
-| 17 | Co-operative societies | 20 min | ✅ | 5 | ✅ Complete |
-| 18 | Office equipment and records management | 20 min | ✅ | 5 | ✅ Complete |
-| 19 | Office ethics and reception | 20 min | ✅ | 5 | ✅ Complete |
-| 20 | The ledger and trial balance | 20 min | ✅ | 5 | ✅ Complete |
-| 21 | Trading, profit and loss account | 20 min | ✅ | 5 | ✅ Complete |
-| 22 | Petty cash book | 20 min | ✅ | 5 | ✅ Complete |
-| 23 | Consumer rights and protection | 20 min | ✅ | 5 | ✅ Complete |
-| 24 | Business plans and small business management | 20 min | ✅ | 5 | ✅ Complete |
+| # | Topic | Time | Lesson | Practice | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Commerce basics | 25 min | ✅ | 5 | — | ✅ Complete |
+| 2 | Office practice | 25 min | ✅ | 5 | — | ✅ Complete |
+| 3 | Book-keeping | 25 min | ✅ | 5 | — | ✅ Complete |
+| 4 | Keyboarding | 25 min | ✅ | 5 | — | ✅ Complete |
+| 5 | Consumer education | 25 min | ✅ | 5 | — | ✅ Complete |
+| 6 | Entrepreneurship | 25 min | ✅ | 5 | — | ✅ Complete |
+| 7 | Production and its factors | 20 min | ✅ | 5 | — | ✅ Complete |
+| 8 | Trade: home and foreign | 20 min | ✅ | 5 | — | ✅ Complete |
+| 9 | Aids to trade | 20 min | ✅ | 5 | — | ✅ Complete |
+| 10 | Money and banking | 20 min | ✅ | 5 | — | ✅ Complete |
+| 11 | Insurance | 20 min | ✅ | 5 | — | ✅ Complete |
+| 12 | Transport | 20 min | ✅ | 5 | — | ✅ Complete |
+| 13 | Communication in business | 20 min | ✅ | 5 | — | ✅ Complete |
+| 14 | Advertising and sales promotion | 20 min | ✅ | 5 | — | ✅ Complete |
+| 15 | Business documents | 20 min | ✅ | 5 | — | ✅ Complete |
+| 16 | Forms of business ownership | 20 min | ✅ | 5 | — | ✅ Complete |
+| 17 | Co-operative societies | 20 min | ✅ | 5 | — | ✅ Complete |
+| 18 | Office equipment and records management | 20 min | ✅ | 5 | — | ✅ Complete |
+| 19 | Office ethics and reception | 20 min | ✅ | 5 | — | ✅ Complete |
+| 20 | The ledger and trial balance | 20 min | ✅ | 5 | — | ✅ Complete |
+| 21 | Trading, profit and loss account | 20 min | ✅ | 5 | — | ✅ Complete |
+| 22 | Petty cash book | 20 min | ✅ | 5 | — | ✅ Complete |
+| 23 | Consumer rights and protection | 20 min | ✅ | 5 | — | ✅ Complete |
+| 24 | Business plans and small business management | 20 min | ✅ | 5 | — | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
@@ -388,32 +388,32 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 <details><summary><b>Civic Education</b> (Middle School) — ✅ Complete · 24 topics</summary>
 
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | National values | 25 min | ✅ | 5 | ✅ Complete |
-| 2 | Citizenship | 25 min | ✅ | 5 | ✅ Complete |
-| 3 | Government and democracy | 25 min | ✅ | 5 | ✅ Complete |
-| 4 | Rule of law and human rights | 25 min | ✅ | 5 | ✅ Complete |
-| 5 | Drug abuse and social problems | 25 min | ✅ | 5 | ✅ Complete |
-| 6 | Honesty and integrity | 20 min | ✅ | 5 | ✅ Complete |
-| 7 | Cooperation and self-reliance | 20 min | ✅ | 5 | ✅ Complete |
-| 8 | Discipline and obedience | 20 min | ✅ | 5 | ✅ Complete |
-| 9 | The family and its roles | 20 min | ✅ | 5 | ✅ Complete |
-| 10 | Community service and volunteering | 20 min | ✅ | 5 | ✅ Complete |
-| 11 | The Nigerian Constitution | 20 min | ✅ | 5 | ✅ Complete |
-| 12 | Arms of government | 20 min | ✅ | 5 | ✅ Complete |
-| 13 | Levels of government | 20 min | ✅ | 5 | ✅ Complete |
-| 14 | Elections and voting | 20 min | ✅ | 5 | ✅ Complete |
-| 15 | Political parties and pressure groups | 20 min | ✅ | 5 | ✅ Complete |
-| 16 | Human trafficking and child labour | 20 min | ✅ | 5 | ✅ Complete |
-| 17 | Cultism and violence | 20 min | ✅ | 5 | ✅ Complete |
-| 18 | Corruption and anti-corruption agencies | 20 min | ✅ | 5 | ✅ Complete |
-| 19 | Traffic rules and road safety | 20 min | ✅ | 5 | ✅ Complete |
-| 20 | Inter-personal and inter-communal relationships | 20 min | ✅ | 5 | ✅ Complete |
-| 21 | Emotional intelligence and self-esteem | 20 min | ✅ | 5 | ✅ Complete |
-| 22 | Nigerian national symbols | 20 min | ✅ | 5 | ✅ Complete |
-| 23 | Rights and duties of children | 20 min | ✅ | 5 | ✅ Complete |
-| 24 | Environmental responsibility | 20 min | ✅ | 5 | ✅ Complete |
+| # | Topic | Time | Lesson | Practice | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | National values | 25 min | ✅ | 5 | — | ✅ Complete |
+| 2 | Citizenship | 25 min | ✅ | 5 | — | ✅ Complete |
+| 3 | Government and democracy | 25 min | ✅ | 5 | — | ✅ Complete |
+| 4 | Rule of law and human rights | 25 min | ✅ | 5 | — | ✅ Complete |
+| 5 | Drug abuse and social problems | 25 min | ✅ | 5 | — | ✅ Complete |
+| 6 | Honesty and integrity | 20 min | ✅ | 5 | — | ✅ Complete |
+| 7 | Cooperation and self-reliance | 20 min | ✅ | 5 | — | ✅ Complete |
+| 8 | Discipline and obedience | 20 min | ✅ | 5 | — | ✅ Complete |
+| 9 | The family and its roles | 20 min | ✅ | 5 | — | ✅ Complete |
+| 10 | Community service and volunteering | 20 min | ✅ | 5 | — | ✅ Complete |
+| 11 | The Nigerian Constitution | 20 min | ✅ | 5 | — | ✅ Complete |
+| 12 | Arms of government | 20 min | ✅ | 5 | — | ✅ Complete |
+| 13 | Levels of government | 20 min | ✅ | 5 | — | ✅ Complete |
+| 14 | Elections and voting | 20 min | ✅ | 5 | — | ✅ Complete |
+| 15 | Political parties and pressure groups | 20 min | ✅ | 5 | — | ✅ Complete |
+| 16 | Human trafficking and child labour | 20 min | ✅ | 5 | — | ✅ Complete |
+| 17 | Cultism and violence | 20 min | ✅ | 5 | — | ✅ Complete |
+| 18 | Corruption and anti-corruption agencies | 20 min | ✅ | 5 | — | ✅ Complete |
+| 19 | Traffic rules and road safety | 20 min | ✅ | 5 | — | ✅ Complete |
+| 20 | Inter-personal and inter-communal relationships | 20 min | ✅ | 5 | — | ✅ Complete |
+| 21 | Emotional intelligence and self-esteem | 20 min | ✅ | 5 | — | ✅ Complete |
+| 22 | Nigerian national symbols | 20 min | ✅ | 5 | — | ✅ Complete |
+| 23 | Rights and duties of children | 20 min | ✅ | 5 | — | ✅ Complete |
+| 24 | Environmental responsibility | 20 min | ✅ | 5 | — | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
@@ -421,32 +421,32 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 <details><summary><b>Computer Studies</b> (Middle School) — ✅ Complete · 24 topics</summary>
 
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Computer parts | 25 min | ✅ | 5 | ✅ Complete |
-| 2 | Operating systems | 25 min | ✅ | 5 | ✅ Complete |
-| 3 | Word processing | 25 min | ✅ | 5 | ✅ Complete |
-| 4 | Spreadsheets | 25 min | ✅ | 5 | ✅ Complete |
-| 5 | Internet and safety | 25 min | ✅ | 5 | ✅ Complete |
-| 6 | Introduction to programming | 25 min | ✅ | 5 | ✅ Complete |
-| 7 | History of computing | 20 min | ✅ | 5 | ✅ Complete |
-| 8 | Classification of computers | 20 min | ✅ | 5 | ✅ Complete |
-| 9 | Input and output devices | 20 min | ✅ | 5 | ✅ Complete |
-| 10 | Storage devices and memory | 20 min | ✅ | 5 | ✅ Complete |
-| 11 | The CPU and how computers process data | 20 min | ✅ | 5 | ✅ Complete |
-| 12 | Number systems: binary | 20 min | ✅ | 5 | ✅ Complete |
-| 13 | Computer software | 20 min | ✅ | 5 | ✅ Complete |
-| 14 | File management | 20 min | ✅ | 5 | ✅ Complete |
-| 15 | Presentation software | 20 min | ✅ | 5 | ✅ Complete |
-| 16 | Databases | 20 min | ✅ | 5 | ✅ Complete |
-| 17 | Graphics and multimedia | 20 min | ✅ | 5 | ✅ Complete |
-| 18 | Computer networks | 20 min | ✅ | 5 | ✅ Complete |
-| 19 | Email and online communication | 20 min | ✅ | 5 | ✅ Complete |
-| 20 | Computer viruses and security | 20 min | ✅ | 5 | ✅ Complete |
-| 21 | Algorithms and flowcharts | 20 min | ✅ | 5 | ✅ Complete |
-| 22 | Programming with Python | 20 min | ✅ | 5 | ✅ Complete |
-| 23 | Selection and loops in programming | 20 min | ✅ | 5 | ✅ Complete |
-| 24 | ICT careers and computer ethics | 20 min | ✅ | 5 | ✅ Complete |
+| # | Topic | Time | Lesson | Practice | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Computer parts | 25 min | ✅ | 5 | — | ✅ Complete |
+| 2 | Operating systems | 25 min | ✅ | 5 | — | ✅ Complete |
+| 3 | Word processing | 25 min | ✅ | 5 | — | ✅ Complete |
+| 4 | Spreadsheets | 25 min | ✅ | 5 | — | ✅ Complete |
+| 5 | Internet and safety | 25 min | ✅ | 5 | — | ✅ Complete |
+| 6 | Introduction to programming | 25 min | ✅ | 5 | — | ✅ Complete |
+| 7 | History of computing | 20 min | ✅ | 5 | — | ✅ Complete |
+| 8 | Classification of computers | 20 min | ✅ | 5 | — | ✅ Complete |
+| 9 | Input and output devices | 20 min | ✅ | 5 | — | ✅ Complete |
+| 10 | Storage devices and memory | 20 min | ✅ | 5 | — | ✅ Complete |
+| 11 | The CPU and how computers process data | 20 min | ✅ | 5 | — | ✅ Complete |
+| 12 | Number systems: binary | 20 min | ✅ | 5 | — | ✅ Complete |
+| 13 | Computer software | 20 min | ✅ | 5 | — | ✅ Complete |
+| 14 | File management | 20 min | ✅ | 5 | — | ✅ Complete |
+| 15 | Presentation software | 20 min | ✅ | 5 | — | ✅ Complete |
+| 16 | Databases | 20 min | ✅ | 5 | — | ✅ Complete |
+| 17 | Graphics and multimedia | 20 min | ✅ | 5 | — | ✅ Complete |
+| 18 | Computer networks | 20 min | ✅ | 5 | — | ✅ Complete |
+| 19 | Email and online communication | 20 min | ✅ | 5 | — | ✅ Complete |
+| 20 | Computer viruses and security | 20 min | ✅ | 5 | — | ✅ Complete |
+| 21 | Algorithms and flowcharts | 20 min | ✅ | 5 | — | ✅ Complete |
+| 22 | Programming with Python | 20 min | ✅ | 5 | — | ✅ Complete |
+| 23 | Selection and loops in programming | 20 min | ✅ | 5 | — | ✅ Complete |
+| 24 | ICT careers and computer ethics | 20 min | ✅ | 5 | — | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
@@ -454,32 +454,32 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 <details><summary><b>English Language</b> (Middle School) — ✅ Complete · 24 topics</summary>
 
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Comprehension and summary | 25 min | ✅ | 5 | ✅ Complete |
-| 2 | Grammar and usage | 25 min | ✅ | 5 | ✅ Complete |
-| 3 | Vocabulary development | 25 min | ✅ | 5 | ✅ Complete |
-| 4 | Essay and letter writing | 25 min | ✅ | 5 | ✅ Complete |
-| 5 | Oral English: sounds and stress | 25 min | ✅ | 5 | ✅ Complete |
-| 6 | Literature: prose, poetry, drama | 25 min | ✅ | 5 | ✅ Complete |
-| 7 | Parts of speech | 20 min | ✅ | 5 | ✅ Complete |
-| 8 | Tenses | 20 min | ✅ | 5 | ✅ Complete |
-| 9 | Subject–verb agreement | 20 min | ✅ | 5 | ✅ Complete |
-| 10 | Punctuation | 20 min | ✅ | 5 | ✅ Complete |
-| 11 | Synonyms and antonyms | 20 min | ✅ | 5 | ✅ Complete |
-| 12 | Idioms and figurative expressions | 20 min | ✅ | 5 | ✅ Complete |
-| 13 | Figures of speech | 20 min | ✅ | 5 | ✅ Complete |
-| 14 | Active and passive voice | 20 min | ✅ | 5 | ✅ Complete |
-| 15 | Direct and reported speech | 20 min | ✅ | 5 | ✅ Complete |
-| 16 | Clauses and sentence types | 20 min | ✅ | 5 | ✅ Complete |
-| 17 | Paragraph writing | 20 min | ✅ | 5 | ✅ Complete |
-| 18 | Narrative and descriptive essays | 20 min | ✅ | 5 | ✅ Complete |
-| 19 | Argumentative and expository essays | 20 min | ✅ | 5 | ✅ Complete |
-| 20 | Formal and informal letters | 20 min | ✅ | 5 | ✅ Complete |
-| 21 | Speech writing and articles | 20 min | ✅ | 5 | ✅ Complete |
-| 22 | Vowels and consonants | 20 min | ✅ | 5 | ✅ Complete |
-| 23 | Word stress and intonation | 20 min | ✅ | 5 | ✅ Complete |
-| 24 | Listening and note-making | 20 min | ✅ | 5 | ✅ Complete |
+| # | Topic | Time | Lesson | Practice | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Comprehension and summary | 25 min | ✅ | 5 | — | ✅ Complete |
+| 2 | Grammar and usage | 25 min | ✅ | 5 | — | ✅ Complete |
+| 3 | Vocabulary development | 25 min | ✅ | 5 | — | ✅ Complete |
+| 4 | Essay and letter writing | 25 min | ✅ | 5 | — | ✅ Complete |
+| 5 | Oral English: sounds and stress | 25 min | ✅ | 5 | — | ✅ Complete |
+| 6 | Literature: prose, poetry, drama | 25 min | ✅ | 5 | — | ✅ Complete |
+| 7 | Parts of speech | 20 min | ✅ | 5 | — | ✅ Complete |
+| 8 | Tenses | 20 min | ✅ | 5 | — | ✅ Complete |
+| 9 | Subject–verb agreement | 20 min | ✅ | 5 | — | ✅ Complete |
+| 10 | Punctuation | 20 min | ✅ | 5 | — | ✅ Complete |
+| 11 | Synonyms and antonyms | 20 min | ✅ | 5 | — | ✅ Complete |
+| 12 | Idioms and figurative expressions | 20 min | ✅ | 5 | — | ✅ Complete |
+| 13 | Figures of speech | 20 min | ✅ | 5 | — | ✅ Complete |
+| 14 | Active and passive voice | 20 min | ✅ | 5 | — | ✅ Complete |
+| 15 | Direct and reported speech | 20 min | ✅ | 5 | — | ✅ Complete |
+| 16 | Clauses and sentence types | 20 min | ✅ | 5 | — | ✅ Complete |
+| 17 | Paragraph writing | 20 min | ✅ | 5 | — | ✅ Complete |
+| 18 | Narrative and descriptive essays | 20 min | ✅ | 5 | — | ✅ Complete |
+| 19 | Argumentative and expository essays | 20 min | ✅ | 5 | — | ✅ Complete |
+| 20 | Formal and informal letters | 20 min | ✅ | 5 | — | ✅ Complete |
+| 21 | Speech writing and articles | 20 min | ✅ | 5 | — | ✅ Complete |
+| 22 | Vowels and consonants | 20 min | ✅ | 5 | — | ✅ Complete |
+| 23 | Word stress and intonation | 20 min | ✅ | 5 | — | ✅ Complete |
+| 24 | Listening and note-making | 20 min | ✅ | 5 | — | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
@@ -487,32 +487,32 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 <details><summary><b>French</b> (Middle School) — ✅ Complete · 24 topics</summary>
 
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Greetings and introductions | 25 min | ✅ | 5 | ✅ Complete |
-| 2 | Numbers and time | 25 min | ✅ | 5 | ✅ Complete |
-| 3 | Family and school | 25 min | ✅ | 5 | ✅ Complete |
-| 4 | Daily routines | 25 min | ✅ | 5 | ✅ Complete |
-| 5 | Food and shopping | 25 min | ✅ | 5 | ✅ Complete |
-| 6 | Simple writing | 25 min | ✅ | 5 | ✅ Complete |
-| 7 | The French alphabet and pronunciation | 20 min | ✅ | 5 | ✅ Complete |
-| 8 | Articles and gender of nouns | 20 min | ✅ | 5 | ✅ Complete |
-| 9 | Être and avoir | 20 min | ✅ | 5 | ✅ Complete |
-| 10 | Regular -er verbs | 20 min | ✅ | 5 | ✅ Complete |
-| 11 | Adjectives and agreement | 20 min | ✅ | 5 | ✅ Complete |
-| 12 | Colours and clothes | 20 min | ✅ | 5 | ✅ Complete |
-| 13 | Weather and seasons | 20 min | ✅ | 5 | ✅ Complete |
-| 14 | The house and home | 20 min | ✅ | 5 | ✅ Complete |
-| 15 | Places in town and directions | 20 min | ✅ | 5 | ✅ Complete |
-| 16 | Transport and travel | 20 min | ✅ | 5 | ✅ Complete |
-| 17 | Hobbies and leisure | 20 min | ✅ | 5 | ✅ Complete |
-| 18 | Parts of the body and health | 20 min | ✅ | 5 | ✅ Complete |
-| 19 | Asking questions | 20 min | ✅ | 5 | ✅ Complete |
-| 20 | Negation | 20 min | ✅ | 5 | ✅ Complete |
-| 21 | The near future | 20 min | ✅ | 5 | ✅ Complete |
-| 22 | The passé composé | 20 min | ✅ | 5 | ✅ Complete |
-| 23 | Francophone Africa and culture | 20 min | ✅ | 5 | ✅ Complete |
-| 24 | Reading and writing short texts | 20 min | ✅ | 5 | ✅ Complete |
+| # | Topic | Time | Lesson | Practice | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Greetings and introductions | 25 min | ✅ | 5 | — | ✅ Complete |
+| 2 | Numbers and time | 25 min | ✅ | 5 | — | ✅ Complete |
+| 3 | Family and school | 25 min | ✅ | 5 | — | ✅ Complete |
+| 4 | Daily routines | 25 min | ✅ | 5 | — | ✅ Complete |
+| 5 | Food and shopping | 25 min | ✅ | 5 | — | ✅ Complete |
+| 6 | Simple writing | 25 min | ✅ | 5 | — | ✅ Complete |
+| 7 | The French alphabet and pronunciation | 20 min | ✅ | 5 | — | ✅ Complete |
+| 8 | Articles and gender of nouns | 20 min | ✅ | 5 | — | ✅ Complete |
+| 9 | Être and avoir | 20 min | ✅ | 5 | — | ✅ Complete |
+| 10 | Regular -er verbs | 20 min | ✅ | 5 | — | ✅ Complete |
+| 11 | Adjectives and agreement | 20 min | ✅ | 5 | — | ✅ Complete |
+| 12 | Colours and clothes | 20 min | ✅ | 5 | — | ✅ Complete |
+| 13 | Weather and seasons | 20 min | ✅ | 5 | — | ✅ Complete |
+| 14 | The house and home | 20 min | ✅ | 5 | — | ✅ Complete |
+| 15 | Places in town and directions | 20 min | ✅ | 5 | — | ✅ Complete |
+| 16 | Transport and travel | 20 min | ✅ | 5 | — | ✅ Complete |
+| 17 | Hobbies and leisure | 20 min | ✅ | 5 | — | ✅ Complete |
+| 18 | Parts of the body and health | 20 min | ✅ | 5 | — | ✅ Complete |
+| 19 | Asking questions | 20 min | ✅ | 5 | — | ✅ Complete |
+| 20 | Negation | 20 min | ✅ | 5 | — | ✅ Complete |
+| 21 | The near future | 20 min | ✅ | 5 | — | ✅ Complete |
+| 22 | The passé composé | 20 min | ✅ | 5 | — | ✅ Complete |
+| 23 | Francophone Africa and culture | 20 min | ✅ | 5 | — | ✅ Complete |
+| 24 | Reading and writing short texts | 20 min | ✅ | 5 | — | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
@@ -520,32 +520,32 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 <details><summary><b>Mathematics</b> (Middle School) — ✅ Complete · 24 topics</summary>
 
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Whole numbers and number bases | 25 min | ✅ | 5 | ✅ Complete |
-| 2 | Fractions, decimals and percentages | 25 min | ✅ | 5 | ✅ Complete |
-| 3 | Ratio, proportion and rates | 25 min | ✅ | 5 | ✅ Complete |
-| 4 | Algebraic expressions | 25 min | ✅ | 5 | ✅ Complete |
-| 5 | Linear equations and inequalities | 25 min | ✅ | 5 | ✅ Complete |
-| 6 | Geometry and constructions | 25 min | ✅ | 5 | ✅ Complete |
-| 7 | Mensuration | 25 min | ✅ | 5 | ✅ Complete |
-| 8 | Statistics and probability | 25 min | ✅ | 5 | ✅ Complete |
-| 9 | Everyday arithmetic | 25 min | ✅ | 5 | ✅ Complete |
-| 10 | Directed numbers | 20 min | ✅ | 5 | ✅ Complete |
-| 11 | Indices and standard form | 20 min | ✅ | 5 | ✅ Complete |
-| 12 | Approximation and significant figures | 20 min | ✅ | 5 | ✅ Complete |
-| 13 | Factors, multiples, LCM and HCF | 20 min | ✅ | 5 | ✅ Complete |
-| 14 | Simplifying and factorising expressions | 20 min | ✅ | 5 | ✅ Complete |
-| 15 | Simultaneous linear equations | 20 min | ✅ | 5 | ✅ Complete |
-| 16 | Formulae and change of subject | 20 min | ✅ | 5 | ✅ Complete |
-| 17 | Graphs of linear equations | 20 min | ✅ | 5 | ✅ Complete |
-| 18 | Angles and parallel lines | 20 min | ✅ | 5 | ✅ Complete |
-| 19 | Triangles and polygons | 20 min | ✅ | 5 | ✅ Complete |
-| 20 | Pythagoras' theorem | 20 min | ✅ | 5 | ✅ Complete |
-| 21 | Trigonometric ratios | 20 min | ✅ | 5 | ✅ Complete |
-| 22 | Similarity and scale drawing | 20 min | ✅ | 5 | ✅ Complete |
-| 23 | Sets | 20 min | ✅ | 5 | ✅ Complete |
-| 24 | Number patterns and sequences | 20 min | ✅ | 5 | ✅ Complete |
+| # | Topic | Time | Lesson | Practice | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Whole numbers and number bases | 25 min | ✅ | 5 | — | ✅ Complete |
+| 2 | Fractions, decimals and percentages | 25 min | ✅ | 5 | — | ✅ Complete |
+| 3 | Ratio, proportion and rates | 25 min | ✅ | 5 | — | ✅ Complete |
+| 4 | Algebraic expressions | 25 min | ✅ | 5 | — | ✅ Complete |
+| 5 | Linear equations and inequalities | 25 min | ✅ | 5 | — | ✅ Complete |
+| 6 | Geometry and constructions | 25 min | ✅ | 5 | — | ✅ Complete |
+| 7 | Mensuration | 25 min | ✅ | 5 | — | ✅ Complete |
+| 8 | Statistics and probability | 25 min | ✅ | 5 | — | ✅ Complete |
+| 9 | Everyday arithmetic | 25 min | ✅ | 5 | — | ✅ Complete |
+| 10 | Directed numbers | 20 min | ✅ | 5 | — | ✅ Complete |
+| 11 | Indices and standard form | 20 min | ✅ | 5 | — | ✅ Complete |
+| 12 | Approximation and significant figures | 20 min | ✅ | 5 | — | ✅ Complete |
+| 13 | Factors, multiples, LCM and HCF | 20 min | ✅ | 5 | — | ✅ Complete |
+| 14 | Simplifying and factorising expressions | 20 min | ✅ | 5 | — | ✅ Complete |
+| 15 | Simultaneous linear equations | 20 min | ✅ | 5 | — | ✅ Complete |
+| 16 | Formulae and change of subject | 20 min | ✅ | 5 | — | ✅ Complete |
+| 17 | Graphs of linear equations | 20 min | ✅ | 5 | — | ✅ Complete |
+| 18 | Angles and parallel lines | 20 min | ✅ | 5 | — | ✅ Complete |
+| 19 | Triangles and polygons | 20 min | ✅ | 5 | — | ✅ Complete |
+| 20 | Pythagoras' theorem | 20 min | ✅ | 5 | — | ✅ Complete |
+| 21 | Trigonometric ratios | 20 min | ✅ | 5 | — | ✅ Complete |
+| 22 | Similarity and scale drawing | 20 min | ✅ | 5 | — | ✅ Complete |
+| 23 | Sets | 20 min | ✅ | 5 | — | ✅ Complete |
+| 24 | Number patterns and sequences | 20 min | ✅ | 5 | — | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
@@ -553,32 +553,32 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 <details><summary><b>Social Studies</b> (Middle School) — ✅ Complete · 24 topics</summary>
 
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Social environment | 25 min | ✅ | 5 | ✅ Complete |
-| 2 | Culture and socialisation | 25 min | ✅ | 5 | ✅ Complete |
-| 3 | Citizenship and government | 25 min | ✅ | 5 | ✅ Complete |
-| 4 | Social issues | 25 min | ✅ | 5 | ✅ Complete |
-| 5 | Economic activities | 25 min | ✅ | 5 | ✅ Complete |
-| 6 | National unity | 25 min | ✅ | 5 | ✅ Complete |
-| 7 | Physical environment | 20 min | ✅ | 5 | ✅ Complete |
-| 8 | Population and census | 20 min | ✅ | 5 | ✅ Complete |
-| 9 | Social groups | 20 min | ✅ | 5 | ✅ Complete |
-| 10 | Marriage | 20 min | ✅ | 5 | ✅ Complete |
-| 11 | Nigerian cultural heritage | 20 min | ✅ | 5 | ✅ Complete |
-| 12 | Religion and society | 20 min | ✅ | 5 | ✅ Complete |
-| 13 | Transport and communication | 20 min | ✅ | 5 | ✅ Complete |
-| 14 | Social problems: drug abuse | 20 min | ✅ | 5 | ✅ Complete |
-| 15 | Social problems: crime and poverty | 20 min | ✅ | 5 | ✅ Complete |
-| 16 | Leadership and followership | 20 min | ✅ | 5 | ✅ Complete |
-| 17 | Science, technology and society | 20 min | ✅ | 5 | ✅ Complete |
-| 18 | Resources and their conservation | 20 min | ✅ | 5 | ✅ Complete |
-| 19 | Agriculture and food security | 20 min | ✅ | 5 | ✅ Complete |
-| 20 | Trade and money in society | 20 min | ✅ | 5 | ✅ Complete |
-| 21 | Nigeria's colonial history and independence | 20 min | ✅ | 5 | ✅ Complete |
-| 22 | Regional and international organisations | 20 min | ✅ | 5 | ✅ Complete |
-| 23 | Map reading basics | 20 min | ✅ | 5 | ✅ Complete |
-| 24 | Human rights and gender equality | 20 min | ✅ | 5 | ✅ Complete |
+| # | Topic | Time | Lesson | Practice | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Social environment | 25 min | ✅ | 5 | — | ✅ Complete |
+| 2 | Culture and socialisation | 25 min | ✅ | 5 | — | ✅ Complete |
+| 3 | Citizenship and government | 25 min | ✅ | 5 | — | ✅ Complete |
+| 4 | Social issues | 25 min | ✅ | 5 | — | ✅ Complete |
+| 5 | Economic activities | 25 min | ✅ | 5 | — | ✅ Complete |
+| 6 | National unity | 25 min | ✅ | 5 | — | ✅ Complete |
+| 7 | Physical environment | 20 min | ✅ | 5 | — | ✅ Complete |
+| 8 | Population and census | 20 min | ✅ | 5 | — | ✅ Complete |
+| 9 | Social groups | 20 min | ✅ | 5 | — | ✅ Complete |
+| 10 | Marriage | 20 min | ✅ | 5 | — | ✅ Complete |
+| 11 | Nigerian cultural heritage | 20 min | ✅ | 5 | — | ✅ Complete |
+| 12 | Religion and society | 20 min | ✅ | 5 | — | ✅ Complete |
+| 13 | Transport and communication | 20 min | ✅ | 5 | — | ✅ Complete |
+| 14 | Social problems: drug abuse | 20 min | ✅ | 5 | — | ✅ Complete |
+| 15 | Social problems: crime and poverty | 20 min | ✅ | 5 | — | ✅ Complete |
+| 16 | Leadership and followership | 20 min | ✅ | 5 | — | ✅ Complete |
+| 17 | Science, technology and society | 20 min | ✅ | 5 | — | ✅ Complete |
+| 18 | Resources and their conservation | 20 min | ✅ | 5 | — | ✅ Complete |
+| 19 | Agriculture and food security | 20 min | ✅ | 5 | — | ✅ Complete |
+| 20 | Trade and money in society | 20 min | ✅ | 5 | — | ✅ Complete |
+| 21 | Nigeria's colonial history and independence | 20 min | ✅ | 5 | — | ✅ Complete |
+| 22 | Regional and international organisations | 20 min | ✅ | 5 | — | ✅ Complete |
+| 23 | Map reading basics | 20 min | ✅ | 5 | — | ✅ Complete |
+| 24 | Human rights and gender equality | 20 min | ✅ | 5 | — | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
@@ -586,53 +586,53 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 ### High School — 14 subjects, 340 of 340 topics complete
 
-| Subject | Status | Topics | ✅ | 📝 | Practice Qs | Progress |
-|---|---|---|---|---|---|---|
-| **Physics** | ✅ Complete | 26 | 26 | 0 | 130 | `██████████` 100% |
-| **Agricultural Science** | ✅ Complete | 25 | 25 | 0 | 125 | `██████████` 100% |
-| **Economics** | ✅ Complete | 25 | 25 | 0 | 125 | `██████████` 100% |
-| **Biology** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
-| **Chemistry** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
-| **Civic Education** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
-| **Computer Science** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
-| **English Language** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
-| **Financial Accounting** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
-| **Further Mathematics** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
-| **Geography** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
-| **Government** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
-| **Literature in English** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
-| **Mathematics** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
+| Subject | Status | Topics | ✅ | 📝 | Practice Qs | Quiz Qs | Progress |
+|---|---|---|---|---|---|---|---|
+| **Physics** | ✅ Complete | 26 | 26 | 0 | 130 | — | `██████████` 100% |
+| **Agricultural Science** | ✅ Complete | 25 | 25 | 0 | 125 | — | `██████████` 100% |
+| **Economics** | ✅ Complete | 25 | 25 | 0 | 125 | — | `██████████` 100% |
+| **Biology** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **Chemistry** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **Civic Education** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **Computer Science** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **English Language** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **Financial Accounting** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **Further Mathematics** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **Geography** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **Government** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **Literature in English** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **Mathematics** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
 
 <details><summary><b>Physics</b> (High School) — ✅ Complete · 26 topics</summary>
 
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Measurement and units | 30 min | ✅ | 5 | ✅ Complete |
-| 2 | Motion and forces | 30 min | ✅ | 5 | ✅ Complete |
-| 3 | Work, energy and power | 30 min | ✅ | 5 | ✅ Complete |
-| 4 | Heat | 30 min | ✅ | 5 | ✅ Complete |
-| 5 | Waves, light and sound | 30 min | ✅ | 5 | ✅ Complete |
-| 6 | Electricity and magnetism | 30 min | ✅ | 5 | ✅ Complete |
-| 7 | Modern physics | 30 min | ✅ | 5 | ✅ Complete |
-| 8 | Scalars, vectors and resolution | 20 min | ✅ | 5 | ✅ Complete |
-| 9 | Equations of motion | 20 min | ✅ | 5 | ✅ Complete |
-| 10 | Projectile motion | 20 min | ✅ | 5 | ✅ Complete |
-| 11 | Newton's laws and momentum | 20 min | ✅ | 5 | ✅ Complete |
-| 12 | Circular motion and gravitation | 20 min | ✅ | 5 | ✅ Complete |
-| 13 | Simple harmonic motion | 20 min | ✅ | 5 | ✅ Complete |
-| 14 | Machines and efficiency | 20 min | ✅ | 5 | ✅ Complete |
-| 15 | Elasticity and Hooke's law | 20 min | ✅ | 5 | ✅ Complete |
-| 16 | Fluids: pressure and Archimedes' principle | 20 min | ✅ | 5 | ✅ Complete |
-| 17 | Gas laws and kinetic theory | 20 min | ✅ | 5 | ✅ Complete |
-| 18 | Thermal expansion and heat capacity | 20 min | ✅ | 5 | ✅ Complete |
-| 19 | Wave properties | 20 min | ✅ | 5 | ✅ Complete |
-| 20 | Electromagnetic spectrum | 20 min | ✅ | 5 | ✅ Complete |
-| 21 | Lenses and optical instruments | 20 min | ✅ | 5 | ✅ Complete |
-| 22 | Capacitors and electric fields | 20 min | ✅ | 5 | ✅ Complete |
-| 23 | Electromagnetic induction and AC | 20 min | ✅ | 5 | ✅ Complete |
-| 24 | Radioactivity and nuclear energy | 20 min | ✅ | 5 | ✅ Complete |
-| 25 | Photoelectric effect and the atom | 20 min | ✅ | 5 | ✅ Complete |
-| 26 | Semiconductors and electronics | 20 min | ✅ | 5 | ✅ Complete |
+| # | Topic | Time | Lesson | Practice | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Measurement and units | 30 min | ✅ | 5 | — | ✅ Complete |
+| 2 | Motion and forces | 30 min | ✅ | 5 | — | ✅ Complete |
+| 3 | Work, energy and power | 30 min | ✅ | 5 | — | ✅ Complete |
+| 4 | Heat | 30 min | ✅ | 5 | — | ✅ Complete |
+| 5 | Waves, light and sound | 30 min | ✅ | 5 | — | ✅ Complete |
+| 6 | Electricity and magnetism | 30 min | ✅ | 5 | — | ✅ Complete |
+| 7 | Modern physics | 30 min | ✅ | 5 | — | ✅ Complete |
+| 8 | Scalars, vectors and resolution | 20 min | ✅ | 5 | — | ✅ Complete |
+| 9 | Equations of motion | 20 min | ✅ | 5 | — | ✅ Complete |
+| 10 | Projectile motion | 20 min | ✅ | 5 | — | ✅ Complete |
+| 11 | Newton's laws and momentum | 20 min | ✅ | 5 | — | ✅ Complete |
+| 12 | Circular motion and gravitation | 20 min | ✅ | 5 | — | ✅ Complete |
+| 13 | Simple harmonic motion | 20 min | ✅ | 5 | — | ✅ Complete |
+| 14 | Machines and efficiency | 20 min | ✅ | 5 | — | ✅ Complete |
+| 15 | Elasticity and Hooke's law | 20 min | ✅ | 5 | — | ✅ Complete |
+| 16 | Fluids: pressure and Archimedes' principle | 20 min | ✅ | 5 | — | ✅ Complete |
+| 17 | Gas laws and kinetic theory | 20 min | ✅ | 5 | — | ✅ Complete |
+| 18 | Thermal expansion and heat capacity | 20 min | ✅ | 5 | — | ✅ Complete |
+| 19 | Wave properties | 20 min | ✅ | 5 | — | ✅ Complete |
+| 20 | Electromagnetic spectrum | 20 min | ✅ | 5 | — | ✅ Complete |
+| 21 | Lenses and optical instruments | 20 min | ✅ | 5 | — | ✅ Complete |
+| 22 | Capacitors and electric fields | 20 min | ✅ | 5 | — | ✅ Complete |
+| 23 | Electromagnetic induction and AC | 20 min | ✅ | 5 | — | ✅ Complete |
+| 24 | Radioactivity and nuclear energy | 20 min | ✅ | 5 | — | ✅ Complete |
+| 25 | Photoelectric effect and the atom | 20 min | ✅ | 5 | — | ✅ Complete |
+| 26 | Semiconductors and electronics | 20 min | ✅ | 5 | — | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
@@ -640,33 +640,33 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 <details><summary><b>Agricultural Science</b> (High School) — ✅ Complete · 25 topics</summary>
 
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Agricultural ecology | 30 min | ✅ | 5 | ✅ Complete |
-| 2 | Soil science | 30 min | ✅ | 5 | ✅ Complete |
-| 3 | Crop production | 30 min | ✅ | 5 | ✅ Complete |
-| 4 | Animal production | 30 min | ✅ | 5 | ✅ Complete |
-| 5 | Farm mechanisation | 30 min | ✅ | 5 | ✅ Complete |
-| 6 | Agricultural economics | 30 min | ✅ | 5 | ✅ Complete |
-| 7 | Meaning and importance of agriculture | 20 min | ✅ | 5 | ✅ Complete |
-| 8 | Land and its uses | 20 min | ✅ | 5 | ✅ Complete |
-| 9 | Farm tools and machinery | 20 min | ✅ | 5 | ✅ Complete |
-| 10 | Soil fertility and fertilisers | 20 min | ✅ | 5 | ✅ Complete |
-| 11 | Soil conservation and erosion control | 20 min | ✅ | 5 | ✅ Complete |
-| 12 | Irrigation and drainage | 20 min | ✅ | 5 | ✅ Complete |
-| 13 | Crop propagation and planting | 20 min | ✅ | 5 | ✅ Complete |
-| 14 | Cereal and legume crops | 20 min | ✅ | 5 | ✅ Complete |
-| 15 | Root, tuber and tree crops | 20 min | ✅ | 5 | ✅ Complete |
-| 16 | Pests and diseases of crops | 20 min | ✅ | 5 | ✅ Complete |
-| 17 | Weeds and weed control | 20 min | ✅ | 5 | ✅ Complete |
-| 18 | Forestry and agro-forestry | 20 min | ✅ | 5 | ✅ Complete |
-| 19 | Farm animals: classification and breeds | 20 min | ✅ | 5 | ✅ Complete |
-| 20 | Animal nutrition and feeds | 20 min | ✅ | 5 | ✅ Complete |
-| 21 | Animal health and diseases | 20 min | ✅ | 5 | ✅ Complete |
-| 22 | Animal reproduction and breeding | 20 min | ✅ | 5 | ✅ Complete |
-| 23 | Fisheries and aquaculture | 20 min | ✅ | 5 | ✅ Complete |
-| 24 | Agricultural extension and marketing | 20 min | ✅ | 5 | ✅ Complete |
-| 25 | Farm records and farm management | 20 min | ✅ | 5 | ✅ Complete |
+| # | Topic | Time | Lesson | Practice | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Agricultural ecology | 30 min | ✅ | 5 | — | ✅ Complete |
+| 2 | Soil science | 30 min | ✅ | 5 | — | ✅ Complete |
+| 3 | Crop production | 30 min | ✅ | 5 | — | ✅ Complete |
+| 4 | Animal production | 30 min | ✅ | 5 | — | ✅ Complete |
+| 5 | Farm mechanisation | 30 min | ✅ | 5 | — | ✅ Complete |
+| 6 | Agricultural economics | 30 min | ✅ | 5 | — | ✅ Complete |
+| 7 | Meaning and importance of agriculture | 20 min | ✅ | 5 | — | ✅ Complete |
+| 8 | Land and its uses | 20 min | ✅ | 5 | — | ✅ Complete |
+| 9 | Farm tools and machinery | 20 min | ✅ | 5 | — | ✅ Complete |
+| 10 | Soil fertility and fertilisers | 20 min | ✅ | 5 | — | ✅ Complete |
+| 11 | Soil conservation and erosion control | 20 min | ✅ | 5 | — | ✅ Complete |
+| 12 | Irrigation and drainage | 20 min | ✅ | 5 | — | ✅ Complete |
+| 13 | Crop propagation and planting | 20 min | ✅ | 5 | — | ✅ Complete |
+| 14 | Cereal and legume crops | 20 min | ✅ | 5 | — | ✅ Complete |
+| 15 | Root, tuber and tree crops | 20 min | ✅ | 5 | — | ✅ Complete |
+| 16 | Pests and diseases of crops | 20 min | ✅ | 5 | — | ✅ Complete |
+| 17 | Weeds and weed control | 20 min | ✅ | 5 | — | ✅ Complete |
+| 18 | Forestry and agro-forestry | 20 min | ✅ | 5 | — | ✅ Complete |
+| 19 | Farm animals: classification and breeds | 20 min | ✅ | 5 | — | ✅ Complete |
+| 20 | Animal nutrition and feeds | 20 min | ✅ | 5 | — | ✅ Complete |
+| 21 | Animal health and diseases | 20 min | ✅ | 5 | — | ✅ Complete |
+| 22 | Animal reproduction and breeding | 20 min | ✅ | 5 | — | ✅ Complete |
+| 23 | Fisheries and aquaculture | 20 min | ✅ | 5 | — | ✅ Complete |
+| 24 | Agricultural extension and marketing | 20 min | ✅ | 5 | — | ✅ Complete |
+| 25 | Farm records and farm management | 20 min | ✅ | 5 | — | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
@@ -674,33 +674,33 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 <details><summary><b>Economics</b> (High School) — ✅ Complete · 25 topics</summary>
 
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Basic concepts | 30 min | ✅ | 5 | ✅ Complete |
-| 2 | Demand and supply | 30 min | ✅ | 5 | ✅ Complete |
-| 3 | Production and costs | 30 min | ✅ | 5 | ✅ Complete |
-| 4 | Market structures | 30 min | ✅ | 5 | ✅ Complete |
-| 5 | Money and banking | 30 min | ✅ | 5 | ✅ Complete |
-| 6 | National income | 30 min | ✅ | 5 | ✅ Complete |
-| 7 | Public finance | 30 min | ✅ | 5 | ✅ Complete |
-| 8 | International trade | 30 min | ✅ | 5 | ✅ Complete |
-| 9 | Economic systems | 20 min | ✅ | 5 | ✅ Complete |
-| 10 | Elasticity of demand and supply | 20 min | ✅ | 5 | ✅ Complete |
-| 11 | Price control and government intervention | 20 min | ✅ | 5 | ✅ Complete |
-| 12 | Theory of consumer behaviour | 20 min | ✅ | 5 | ✅ Complete |
-| 13 | Labour market and wages | 20 min | ✅ | 5 | ✅ Complete |
-| 14 | Business organisations | 20 min | ✅ | 5 | ✅ Complete |
-| 15 | Location and localisation of industries | 20 min | ✅ | 5 | ✅ Complete |
-| 16 | Agriculture in the Nigerian economy | 20 min | ✅ | 5 | ✅ Complete |
-| 17 | Industrialisation and the petroleum sector | 20 min | ✅ | 5 | ✅ Complete |
-| 18 | Population and the economy | 20 min | ✅ | 5 | ✅ Complete |
-| 19 | Inflation and deflation | 20 min | ✅ | 5 | ✅ Complete |
-| 20 | Unemployment | 20 min | ✅ | 5 | ✅ Complete |
-| 21 | Economic development and planning | 20 min | ✅ | 5 | ✅ Complete |
-| 22 | Balance of payments and exchange rates | 20 min | ✅ | 5 | ✅ Complete |
-| 23 | Financial institutions and the capital market | 20 min | ✅ | 5 | ✅ Complete |
-| 24 | Economic integration: ECOWAS and international bodies | 20 min | ✅ | 5 | ✅ Complete |
-| 25 | Tools of economic analysis | 20 min | ✅ | 5 | ✅ Complete |
+| # | Topic | Time | Lesson | Practice | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Basic concepts | 30 min | ✅ | 5 | — | ✅ Complete |
+| 2 | Demand and supply | 30 min | ✅ | 5 | — | ✅ Complete |
+| 3 | Production and costs | 30 min | ✅ | 5 | — | ✅ Complete |
+| 4 | Market structures | 30 min | ✅ | 5 | — | ✅ Complete |
+| 5 | Money and banking | 30 min | ✅ | 5 | — | ✅ Complete |
+| 6 | National income | 30 min | ✅ | 5 | — | ✅ Complete |
+| 7 | Public finance | 30 min | ✅ | 5 | — | ✅ Complete |
+| 8 | International trade | 30 min | ✅ | 5 | — | ✅ Complete |
+| 9 | Economic systems | 20 min | ✅ | 5 | — | ✅ Complete |
+| 10 | Elasticity of demand and supply | 20 min | ✅ | 5 | — | ✅ Complete |
+| 11 | Price control and government intervention | 20 min | ✅ | 5 | — | ✅ Complete |
+| 12 | Theory of consumer behaviour | 20 min | ✅ | 5 | — | ✅ Complete |
+| 13 | Labour market and wages | 20 min | ✅ | 5 | — | ✅ Complete |
+| 14 | Business organisations | 20 min | ✅ | 5 | — | ✅ Complete |
+| 15 | Location and localisation of industries | 20 min | ✅ | 5 | — | ✅ Complete |
+| 16 | Agriculture in the Nigerian economy | 20 min | ✅ | 5 | — | ✅ Complete |
+| 17 | Industrialisation and the petroleum sector | 20 min | ✅ | 5 | — | ✅ Complete |
+| 18 | Population and the economy | 20 min | ✅ | 5 | — | ✅ Complete |
+| 19 | Inflation and deflation | 20 min | ✅ | 5 | — | ✅ Complete |
+| 20 | Unemployment | 20 min | ✅ | 5 | — | ✅ Complete |
+| 21 | Economic development and planning | 20 min | ✅ | 5 | — | ✅ Complete |
+| 22 | Balance of payments and exchange rates | 20 min | ✅ | 5 | — | ✅ Complete |
+| 23 | Financial institutions and the capital market | 20 min | ✅ | 5 | — | ✅ Complete |
+| 24 | Economic integration: ECOWAS and international bodies | 20 min | ✅ | 5 | — | ✅ Complete |
+| 25 | Tools of economic analysis | 20 min | ✅ | 5 | — | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
@@ -708,32 +708,32 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 <details><summary><b>Biology</b> (High School) — ✅ Complete · 24 topics</summary>
 
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Cell biology | 30 min | ✅ | 5 | ✅ Complete |
-| 2 | Classification | 30 min | ✅ | 5 | ✅ Complete |
-| 3 | Nutrition | 30 min | ✅ | 5 | ✅ Complete |
-| 4 | Transport and respiration | 30 min | ✅ | 5 | ✅ Complete |
-| 5 | Reproduction | 30 min | ✅ | 5 | ✅ Complete |
-| 6 | Genetics and evolution | 30 min | ✅ | 5 | ✅ Complete |
-| 7 | Ecology | 30 min | ✅ | 5 | ✅ Complete |
-| 8 | Practical biology | 30 min | ✅ | 5 | ✅ Complete |
-| 9 | Cell division: mitosis and meiosis | 20 min | ✅ | 5 | ✅ Complete |
-| 10 | Enzymes | 20 min | ✅ | 5 | ✅ Complete |
-| 11 | Photosynthesis in depth | 20 min | ✅ | 5 | ✅ Complete |
-| 12 | Human digestive system | 20 min | ✅ | 5 | ✅ Complete |
-| 13 | Circulatory system | 20 min | ✅ | 5 | ✅ Complete |
-| 14 | Respiratory system and gaseous exchange | 20 min | ✅ | 5 | ✅ Complete |
-| 15 | Cellular respiration | 20 min | ✅ | 5 | ✅ Complete |
-| 16 | Excretion and the kidney | 20 min | ✅ | 5 | ✅ Complete |
-| 17 | Nervous coordination | 20 min | ✅ | 5 | ✅ Complete |
-| 18 | Hormones and homeostasis | 20 min | ✅ | 5 | ✅ Complete |
-| 19 | Sense organs | 20 min | ✅ | 5 | ✅ Complete |
-| 20 | Support and movement | 20 min | ✅ | 5 | ✅ Complete |
-| 21 | Variation and heredity | 20 min | ✅ | 5 | ✅ Complete |
-| 22 | Evolution and natural selection | 20 min | ✅ | 5 | ✅ Complete |
-| 23 | Ecology: populations and succession | 20 min | ✅ | 5 | ✅ Complete |
-| 24 | Microorganisms and disease | 20 min | ✅ | 5 | ✅ Complete |
+| # | Topic | Time | Lesson | Practice | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Cell biology | 30 min | ✅ | 5 | — | ✅ Complete |
+| 2 | Classification | 30 min | ✅ | 5 | — | ✅ Complete |
+| 3 | Nutrition | 30 min | ✅ | 5 | — | ✅ Complete |
+| 4 | Transport and respiration | 30 min | ✅ | 5 | — | ✅ Complete |
+| 5 | Reproduction | 30 min | ✅ | 5 | — | ✅ Complete |
+| 6 | Genetics and evolution | 30 min | ✅ | 5 | — | ✅ Complete |
+| 7 | Ecology | 30 min | ✅ | 5 | — | ✅ Complete |
+| 8 | Practical biology | 30 min | ✅ | 5 | — | ✅ Complete |
+| 9 | Cell division: mitosis and meiosis | 20 min | ✅ | 5 | — | ✅ Complete |
+| 10 | Enzymes | 20 min | ✅ | 5 | — | ✅ Complete |
+| 11 | Photosynthesis in depth | 20 min | ✅ | 5 | — | ✅ Complete |
+| 12 | Human digestive system | 20 min | ✅ | 5 | — | ✅ Complete |
+| 13 | Circulatory system | 20 min | ✅ | 5 | — | ✅ Complete |
+| 14 | Respiratory system and gaseous exchange | 20 min | ✅ | 5 | — | ✅ Complete |
+| 15 | Cellular respiration | 20 min | ✅ | 5 | — | ✅ Complete |
+| 16 | Excretion and the kidney | 20 min | ✅ | 5 | — | ✅ Complete |
+| 17 | Nervous coordination | 20 min | ✅ | 5 | — | ✅ Complete |
+| 18 | Hormones and homeostasis | 20 min | ✅ | 5 | — | ✅ Complete |
+| 19 | Sense organs | 20 min | ✅ | 5 | — | ✅ Complete |
+| 20 | Support and movement | 20 min | ✅ | 5 | — | ✅ Complete |
+| 21 | Variation and heredity | 20 min | ✅ | 5 | — | ✅ Complete |
+| 22 | Evolution and natural selection | 20 min | ✅ | 5 | — | ✅ Complete |
+| 23 | Ecology: populations and succession | 20 min | ✅ | 5 | — | ✅ Complete |
+| 24 | Microorganisms and disease | 20 min | ✅ | 5 | — | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
@@ -741,32 +741,32 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 <details><summary><b>Chemistry</b> (High School) — ✅ Complete · 24 topics</summary>
 
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Particulate nature of matter | 30 min | ✅ | 5 | ✅ Complete |
-| 2 | Atomic structure and bonding | 30 min | ✅ | 5 | ✅ Complete |
-| 3 | Stoichiometry | 30 min | ✅ | 5 | ✅ Complete |
-| 4 | Acids, bases and salts | 30 min | ✅ | 5 | ✅ Complete |
-| 5 | Redox and electrochemistry | 30 min | ✅ | 5 | ✅ Complete |
-| 6 | Rates and equilibrium | 30 min | ✅ | 5 | ✅ Complete |
-| 7 | Organic chemistry | 30 min | ✅ | 5 | ✅ Complete |
-| 8 | Practical chemistry | 30 min | ✅ | 5 | ✅ Complete |
-| 9 | Periodic table and periodicity | 20 min | ✅ | 5 | ✅ Complete |
-| 10 | Chemical bonding in depth | 20 min | ✅ | 5 | ✅ Complete |
-| 11 | The mole and chemical calculations | 20 min | ✅ | 5 | ✅ Complete |
-| 12 | Volumetric analysis (titration) | 20 min | ✅ | 5 | ✅ Complete |
-| 13 | Gas laws in chemistry | 20 min | ✅ | 5 | ✅ Complete |
-| 14 | Energy changes in reactions | 20 min | ✅ | 5 | ✅ Complete |
-| 15 | Electrolysis | 20 min | ✅ | 5 | ✅ Complete |
-| 16 | Chemical equilibrium and Le Chatelier's principle | 20 min | ✅ | 5 | ✅ Complete |
-| 17 | Hydrocarbons: alkanes, alkenes and alkynes | 20 min | ✅ | 5 | ✅ Complete |
-| 18 | Alkanols, alkanoic acids and esters | 20 min | ✅ | 5 | ✅ Complete |
-| 19 | Polymers and petrochemicals | 20 min | ✅ | 5 | ✅ Complete |
-| 20 | Metals and extraction | 20 min | ✅ | 5 | ✅ Complete |
-| 21 | Non-metals: nitrogen, sulphur and chlorine | 20 min | ✅ | 5 | ✅ Complete |
-| 22 | Water, hardness and solubility | 20 min | ✅ | 5 | ✅ Complete |
-| 23 | Qualitative analysis | 20 min | ✅ | 5 | ✅ Complete |
-| 24 | Environmental chemistry | 20 min | ✅ | 5 | ✅ Complete |
+| # | Topic | Time | Lesson | Practice | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Particulate nature of matter | 30 min | ✅ | 5 | — | ✅ Complete |
+| 2 | Atomic structure and bonding | 30 min | ✅ | 5 | — | ✅ Complete |
+| 3 | Stoichiometry | 30 min | ✅ | 5 | — | ✅ Complete |
+| 4 | Acids, bases and salts | 30 min | ✅ | 5 | — | ✅ Complete |
+| 5 | Redox and electrochemistry | 30 min | ✅ | 5 | — | ✅ Complete |
+| 6 | Rates and equilibrium | 30 min | ✅ | 5 | — | ✅ Complete |
+| 7 | Organic chemistry | 30 min | ✅ | 5 | — | ✅ Complete |
+| 8 | Practical chemistry | 30 min | ✅ | 5 | — | ✅ Complete |
+| 9 | Periodic table and periodicity | 20 min | ✅ | 5 | — | ✅ Complete |
+| 10 | Chemical bonding in depth | 20 min | ✅ | 5 | — | ✅ Complete |
+| 11 | The mole and chemical calculations | 20 min | ✅ | 5 | — | ✅ Complete |
+| 12 | Volumetric analysis (titration) | 20 min | ✅ | 5 | — | ✅ Complete |
+| 13 | Gas laws in chemistry | 20 min | ✅ | 5 | — | ✅ Complete |
+| 14 | Energy changes in reactions | 20 min | ✅ | 5 | — | ✅ Complete |
+| 15 | Electrolysis | 20 min | ✅ | 5 | — | ✅ Complete |
+| 16 | Chemical equilibrium and Le Chatelier's principle | 20 min | ✅ | 5 | — | ✅ Complete |
+| 17 | Hydrocarbons: alkanes, alkenes and alkynes | 20 min | ✅ | 5 | — | ✅ Complete |
+| 18 | Alkanols, alkanoic acids and esters | 20 min | ✅ | 5 | — | ✅ Complete |
+| 19 | Polymers and petrochemicals | 20 min | ✅ | 5 | — | ✅ Complete |
+| 20 | Metals and extraction | 20 min | ✅ | 5 | — | ✅ Complete |
+| 21 | Non-metals: nitrogen, sulphur and chlorine | 20 min | ✅ | 5 | — | ✅ Complete |
+| 22 | Water, hardness and solubility | 20 min | ✅ | 5 | — | ✅ Complete |
+| 23 | Qualitative analysis | 20 min | ✅ | 5 | — | ✅ Complete |
+| 24 | Environmental chemistry | 20 min | ✅ | 5 | — | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
@@ -774,32 +774,32 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 <details><summary><b>Civic Education</b> (High School) — ✅ Complete · 24 topics</summary>
 
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Values and citizenship | 30 min | ✅ | 5 | ✅ Complete |
-| 2 | Human rights | 30 min | ✅ | 5 | ✅ Complete |
-| 3 | Rule of law | 30 min | ✅ | 5 | ✅ Complete |
-| 4 | Democracy | 30 min | ✅ | 5 | ✅ Complete |
-| 5 | National consciousness | 30 min | ✅ | 5 | ✅ Complete |
-| 6 | Drug abuse and social issues | 30 min | ✅ | 5 | ✅ Complete |
-| 7 | Civic education: meaning and objectives | 20 min | ✅ | 5 | ✅ Complete |
-| 8 | Citizenship: acquisition and duties | 20 min | ✅ | 5 | ✅ Complete |
-| 9 | Popular participation | 20 min | ✅ | 5 | ✅ Complete |
-| 10 | Political apathy | 20 min | ✅ | 5 | ✅ Complete |
-| 11 | Public service and civil service | 20 min | ✅ | 5 | ✅ Complete |
-| 12 | Responsible parenthood | 20 min | ✅ | 5 | ✅ Complete |
-| 13 | HIV/AIDS and public health | 20 min | ✅ | 5 | ✅ Complete |
-| 14 | Youth empowerment and skills acquisition | 20 min | ✅ | 5 | ✅ Complete |
-| 15 | Freedom of information and the press | 20 min | ✅ | 5 | ✅ Complete |
-| 16 | Traffic regulations and road safety | 20 min | ✅ | 5 | ✅ Complete |
-| 17 | Inter-group relations and national integration | 20 min | ✅ | 5 | ✅ Complete |
-| 18 | Cultism, kidnapping and insecurity | 20 min | ✅ | 5 | ✅ Complete |
-| 19 | Public property and its protection | 20 min | ✅ | 5 | ✅ Complete |
-| 20 | Constitutional democracy | 20 min | ✅ | 5 | ✅ Complete |
-| 21 | Taxation and the citizen | 20 min | ✅ | 5 | ✅ Complete |
-| 22 | Leadership and accountability | 20 min | ✅ | 5 | ✅ Complete |
-| 23 | Human trafficking and migration | 20 min | ✅ | 5 | ✅ Complete |
-| 24 | Environmental citizenship and climate change | 20 min | ✅ | 5 | ✅ Complete |
+| # | Topic | Time | Lesson | Practice | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Values and citizenship | 30 min | ✅ | 5 | — | ✅ Complete |
+| 2 | Human rights | 30 min | ✅ | 5 | — | ✅ Complete |
+| 3 | Rule of law | 30 min | ✅ | 5 | — | ✅ Complete |
+| 4 | Democracy | 30 min | ✅ | 5 | — | ✅ Complete |
+| 5 | National consciousness | 30 min | ✅ | 5 | — | ✅ Complete |
+| 6 | Drug abuse and social issues | 30 min | ✅ | 5 | — | ✅ Complete |
+| 7 | Civic education: meaning and objectives | 20 min | ✅ | 5 | — | ✅ Complete |
+| 8 | Citizenship: acquisition and duties | 20 min | ✅ | 5 | — | ✅ Complete |
+| 9 | Popular participation | 20 min | ✅ | 5 | — | ✅ Complete |
+| 10 | Political apathy | 20 min | ✅ | 5 | — | ✅ Complete |
+| 11 | Public service and civil service | 20 min | ✅ | 5 | — | ✅ Complete |
+| 12 | Responsible parenthood | 20 min | ✅ | 5 | — | ✅ Complete |
+| 13 | HIV/AIDS and public health | 20 min | ✅ | 5 | — | ✅ Complete |
+| 14 | Youth empowerment and skills acquisition | 20 min | ✅ | 5 | — | ✅ Complete |
+| 15 | Freedom of information and the press | 20 min | ✅ | 5 | — | ✅ Complete |
+| 16 | Traffic regulations and road safety | 20 min | ✅ | 5 | — | ✅ Complete |
+| 17 | Inter-group relations and national integration | 20 min | ✅ | 5 | — | ✅ Complete |
+| 18 | Cultism, kidnapping and insecurity | 20 min | ✅ | 5 | — | ✅ Complete |
+| 19 | Public property and its protection | 20 min | ✅ | 5 | — | ✅ Complete |
+| 20 | Constitutional democracy | 20 min | ✅ | 5 | — | ✅ Complete |
+| 21 | Taxation and the citizen | 20 min | ✅ | 5 | — | ✅ Complete |
+| 22 | Leadership and accountability | 20 min | ✅ | 5 | — | ✅ Complete |
+| 23 | Human trafficking and migration | 20 min | ✅ | 5 | — | ✅ Complete |
+| 24 | Environmental citizenship and climate change | 20 min | ✅ | 5 | — | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
@@ -807,32 +807,32 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 <details><summary><b>Computer Science</b> (High School) — ✅ Complete · 24 topics</summary>
 
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Computer systems | 30 min | ✅ | 5 | ✅ Complete |
-| 2 | Data representation | 30 min | ✅ | 5 | ✅ Complete |
-| 3 | Algorithms and flowcharts | 30 min | ✅ | 5 | ✅ Complete |
-| 4 | Programming (Python) | 30 min | ✅ | 5 | ✅ Complete |
-| 5 | Databases | 30 min | ✅ | 5 | ✅ Complete |
-| 6 | Networks and the internet | 30 min | ✅ | 5 | ✅ Complete |
-| 7 | Computer ethics | 30 min | ✅ | 5 | ✅ Complete |
-| 8 | Computer architecture and the fetch–execute cycle | 20 min | ✅ | 5 | ✅ Complete |
-| 9 | Number systems: octal, hexadecimal and two's complement | 20 min | ✅ | 5 | ✅ Complete |
-| 10 | Representing text, images and sound | 20 min | ✅ | 5 | ✅ Complete |
-| 11 | Boolean logic and logic circuits | 20 min | ✅ | 5 | ✅ Complete |
-| 12 | Operating systems | 20 min | ✅ | 5 | ✅ Complete |
-| 13 | Programming languages and translators | 20 min | ✅ | 5 | ✅ Complete |
-| 14 | Data structures | 20 min | ✅ | 5 | ✅ Complete |
-| 15 | Searching and sorting algorithms | 20 min | ✅ | 5 | ✅ Complete |
-| 16 | Functions, procedures and modular programming | 20 min | ✅ | 5 | ✅ Complete |
-| 17 | Object-oriented programming | 20 min | ✅ | 5 | ✅ Complete |
-| 18 | Testing, debugging and errors | 20 min | ✅ | 5 | ✅ Complete |
-| 19 | SQL and relational databases | 20 min | ✅ | 5 | ✅ Complete |
-| 20 | Web development: HTML and CSS | 20 min | ✅ | 5 | ✅ Complete |
-| 21 | Network protocols and the internet | 20 min | ✅ | 5 | ✅ Complete |
-| 22 | Cybersecurity | 20 min | ✅ | 5 | ✅ Complete |
-| 23 | Systems development life cycle | 20 min | ✅ | 5 | ✅ Complete |
-| 24 | Artificial intelligence and emerging technologies | 20 min | ✅ | 5 | ✅ Complete |
+| # | Topic | Time | Lesson | Practice | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Computer systems | 30 min | ✅ | 5 | — | ✅ Complete |
+| 2 | Data representation | 30 min | ✅ | 5 | — | ✅ Complete |
+| 3 | Algorithms and flowcharts | 30 min | ✅ | 5 | — | ✅ Complete |
+| 4 | Programming (Python) | 30 min | ✅ | 5 | — | ✅ Complete |
+| 5 | Databases | 30 min | ✅ | 5 | — | ✅ Complete |
+| 6 | Networks and the internet | 30 min | ✅ | 5 | — | ✅ Complete |
+| 7 | Computer ethics | 30 min | ✅ | 5 | — | ✅ Complete |
+| 8 | Computer architecture and the fetch–execute cycle | 20 min | ✅ | 5 | — | ✅ Complete |
+| 9 | Number systems: octal, hexadecimal and two's complement | 20 min | ✅ | 5 | — | ✅ Complete |
+| 10 | Representing text, images and sound | 20 min | ✅ | 5 | — | ✅ Complete |
+| 11 | Boolean logic and logic circuits | 20 min | ✅ | 5 | — | ✅ Complete |
+| 12 | Operating systems | 20 min | ✅ | 5 | — | ✅ Complete |
+| 13 | Programming languages and translators | 20 min | ✅ | 5 | — | ✅ Complete |
+| 14 | Data structures | 20 min | ✅ | 5 | — | ✅ Complete |
+| 15 | Searching and sorting algorithms | 20 min | ✅ | 5 | — | ✅ Complete |
+| 16 | Functions, procedures and modular programming | 20 min | ✅ | 5 | — | ✅ Complete |
+| 17 | Object-oriented programming | 20 min | ✅ | 5 | — | ✅ Complete |
+| 18 | Testing, debugging and errors | 20 min | ✅ | 5 | — | ✅ Complete |
+| 19 | SQL and relational databases | 20 min | ✅ | 5 | — | ✅ Complete |
+| 20 | Web development: HTML and CSS | 20 min | ✅ | 5 | — | ✅ Complete |
+| 21 | Network protocols and the internet | 20 min | ✅ | 5 | — | ✅ Complete |
+| 22 | Cybersecurity | 20 min | ✅ | 5 | — | ✅ Complete |
+| 23 | Systems development life cycle | 20 min | ✅ | 5 | — | ✅ Complete |
+| 24 | Artificial intelligence and emerging technologies | 20 min | ✅ | 5 | — | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
@@ -840,32 +840,32 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 <details><summary><b>English Language</b> (High School) — ✅ Complete · 24 topics</summary>
 
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Comprehension | 30 min | ✅ | 5 | ✅ Complete |
-| 2 | Summary | 30 min | ✅ | 5 | ✅ Complete |
-| 3 | Essay writing (argumentative, narrative, letters, articles) | 30 min | ✅ | 5 | ✅ Complete |
-| 4 | Lexis and structure | 30 min | ✅ | 5 | ✅ Complete |
-| 5 | Oral English | 30 min | ✅ | 5 | ✅ Complete |
-| 6 | Register | 30 min | ✅ | 5 | ✅ Complete |
-| 7 | Vowel contrasts | 20 min | ✅ | 5 | ✅ Complete |
-| 8 | Diphthongs and triphthongs | 20 min | ✅ | 5 | ✅ Complete |
-| 9 | Consonant sounds and clusters | 20 min | ✅ | 5 | ✅ Complete |
-| 10 | Stress patterns in WAEC | 20 min | ✅ | 5 | ✅ Complete |
-| 11 | Emphatic stress and intonation | 20 min | ✅ | 5 | ✅ Complete |
-| 12 | Rhymes and homophones | 20 min | ✅ | 5 | ✅ Complete |
-| 13 | Concord: advanced rules | 20 min | ✅ | 5 | ✅ Complete |
-| 14 | Question tags | 20 min | ✅ | 5 | ✅ Complete |
-| 15 | Conditional sentences | 20 min | ✅ | 5 | ✅ Complete |
-| 16 | Modal verbs | 20 min | ✅ | 5 | ✅ Complete |
-| 17 | Gerunds, infinitives and participles | 20 min | ✅ | 5 | ✅ Complete |
-| 18 | Phrasal verbs and prepositions | 20 min | ✅ | 5 | ✅ Complete |
-| 19 | Idioms and proverbs in context | 20 min | ✅ | 5 | ✅ Complete |
-| 20 | Word formation: prefixes and suffixes | 20 min | ✅ | 5 | ✅ Complete |
-| 21 | Letters of application and complaint | 20 min | ✅ | 5 | ✅ Complete |
-| 22 | Reports, minutes and memos | 20 min | ✅ | 5 | ✅ Complete |
-| 23 | Creative writing: short stories | 20 min | ✅ | 5 | ✅ Complete |
-| 24 | Answering inferential comprehension questions | 20 min | ✅ | 5 | ✅ Complete |
+| # | Topic | Time | Lesson | Practice | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Comprehension | 30 min | ✅ | 5 | — | ✅ Complete |
+| 2 | Summary | 30 min | ✅ | 5 | — | ✅ Complete |
+| 3 | Essay writing (argumentative, narrative, letters, articles) | 30 min | ✅ | 5 | — | ✅ Complete |
+| 4 | Lexis and structure | 30 min | ✅ | 5 | — | ✅ Complete |
+| 5 | Oral English | 30 min | ✅ | 5 | — | ✅ Complete |
+| 6 | Register | 30 min | ✅ | 5 | — | ✅ Complete |
+| 7 | Vowel contrasts | 20 min | ✅ | 5 | — | ✅ Complete |
+| 8 | Diphthongs and triphthongs | 20 min | ✅ | 5 | — | ✅ Complete |
+| 9 | Consonant sounds and clusters | 20 min | ✅ | 5 | — | ✅ Complete |
+| 10 | Stress patterns in WAEC | 20 min | ✅ | 5 | — | ✅ Complete |
+| 11 | Emphatic stress and intonation | 20 min | ✅ | 5 | — | ✅ Complete |
+| 12 | Rhymes and homophones | 20 min | ✅ | 5 | — | ✅ Complete |
+| 13 | Concord: advanced rules | 20 min | ✅ | 5 | — | ✅ Complete |
+| 14 | Question tags | 20 min | ✅ | 5 | — | ✅ Complete |
+| 15 | Conditional sentences | 20 min | ✅ | 5 | — | ✅ Complete |
+| 16 | Modal verbs | 20 min | ✅ | 5 | — | ✅ Complete |
+| 17 | Gerunds, infinitives and participles | 20 min | ✅ | 5 | — | ✅ Complete |
+| 18 | Phrasal verbs and prepositions | 20 min | ✅ | 5 | — | ✅ Complete |
+| 19 | Idioms and proverbs in context | 20 min | ✅ | 5 | — | ✅ Complete |
+| 20 | Word formation: prefixes and suffixes | 20 min | ✅ | 5 | — | ✅ Complete |
+| 21 | Letters of application and complaint | 20 min | ✅ | 5 | — | ✅ Complete |
+| 22 | Reports, minutes and memos | 20 min | ✅ | 5 | — | ✅ Complete |
+| 23 | Creative writing: short stories | 20 min | ✅ | 5 | — | ✅ Complete |
+| 24 | Answering inferential comprehension questions | 20 min | ✅ | 5 | — | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
@@ -873,32 +873,32 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 <details><summary><b>Financial Accounting</b> (High School) — ✅ Complete · 24 topics</summary>
 
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Principles of book-keeping | 30 min | ✅ | 5 | ✅ Complete |
-| 2 | Ledgers and trial balance | 30 min | ✅ | 5 | ✅ Complete |
-| 3 | Final accounts | 30 min | ✅ | 5 | ✅ Complete |
-| 4 | Control accounts | 30 min | ✅ | 5 | ✅ Complete |
-| 5 | Partnership accounts | 30 min | ✅ | 5 | ✅ Complete |
-| 6 | Public sector accounting basics | 30 min | ✅ | 5 | ✅ Complete |
-| 7 | Accounting concepts and conventions | 20 min | ✅ | 5 | ✅ Complete |
-| 8 | Source documents and books of original entry | 20 min | ✅ | 5 | ✅ Complete |
-| 9 | Three-column cash book and discounts | 20 min | ✅ | 5 | ✅ Complete |
-| 10 | Bank reconciliation statement | 20 min | ✅ | 5 | ✅ Complete |
-| 11 | Errors and suspense accounts | 20 min | ✅ | 5 | ✅ Complete |
-| 12 | Depreciation of fixed assets | 20 min | ✅ | 5 | ✅ Complete |
-| 13 | Accruals and prepayments | 20 min | ✅ | 5 | ✅ Complete |
-| 14 | Bad debts and provision for doubtful debts | 20 min | ✅ | 5 | ✅ Complete |
-| 15 | Incomplete records and single entry | 20 min | ✅ | 5 | ✅ Complete |
-| 16 | Manufacturing accounts | 20 min | ✅ | 5 | ✅ Complete |
-| 17 | Departmental and branch accounts | 20 min | ✅ | 5 | ✅ Complete |
-| 18 | Non-profit organisations | 20 min | ✅ | 5 | ✅ Complete |
-| 19 | Company accounts and share capital | 20 min | ✅ | 5 | ✅ Complete |
-| 20 | Interpretation of accounts: ratios | 20 min | ✅ | 5 | ✅ Complete |
-| 21 | Cash flow statements | 20 min | ✅ | 5 | ✅ Complete |
-| 22 | Joint ventures and consignment | 20 min | ✅ | 5 | ✅ Complete |
-| 23 | Stock valuation | 20 min | ✅ | 5 | ✅ Complete |
-| 24 | Public sector budgeting and audit | 20 min | ✅ | 5 | ✅ Complete |
+| # | Topic | Time | Lesson | Practice | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Principles of book-keeping | 30 min | ✅ | 5 | — | ✅ Complete |
+| 2 | Ledgers and trial balance | 30 min | ✅ | 5 | — | ✅ Complete |
+| 3 | Final accounts | 30 min | ✅ | 5 | — | ✅ Complete |
+| 4 | Control accounts | 30 min | ✅ | 5 | — | ✅ Complete |
+| 5 | Partnership accounts | 30 min | ✅ | 5 | — | ✅ Complete |
+| 6 | Public sector accounting basics | 30 min | ✅ | 5 | — | ✅ Complete |
+| 7 | Accounting concepts and conventions | 20 min | ✅ | 5 | — | ✅ Complete |
+| 8 | Source documents and books of original entry | 20 min | ✅ | 5 | — | ✅ Complete |
+| 9 | Three-column cash book and discounts | 20 min | ✅ | 5 | — | ✅ Complete |
+| 10 | Bank reconciliation statement | 20 min | ✅ | 5 | — | ✅ Complete |
+| 11 | Errors and suspense accounts | 20 min | ✅ | 5 | — | ✅ Complete |
+| 12 | Depreciation of fixed assets | 20 min | ✅ | 5 | — | ✅ Complete |
+| 13 | Accruals and prepayments | 20 min | ✅ | 5 | — | ✅ Complete |
+| 14 | Bad debts and provision for doubtful debts | 20 min | ✅ | 5 | — | ✅ Complete |
+| 15 | Incomplete records and single entry | 20 min | ✅ | 5 | — | ✅ Complete |
+| 16 | Manufacturing accounts | 20 min | ✅ | 5 | — | ✅ Complete |
+| 17 | Departmental and branch accounts | 20 min | ✅ | 5 | — | ✅ Complete |
+| 18 | Non-profit organisations | 20 min | ✅ | 5 | — | ✅ Complete |
+| 19 | Company accounts and share capital | 20 min | ✅ | 5 | — | ✅ Complete |
+| 20 | Interpretation of accounts: ratios | 20 min | ✅ | 5 | — | ✅ Complete |
+| 21 | Cash flow statements | 20 min | ✅ | 5 | — | ✅ Complete |
+| 22 | Joint ventures and consignment | 20 min | ✅ | 5 | — | ✅ Complete |
+| 23 | Stock valuation | 20 min | ✅ | 5 | — | ✅ Complete |
+| 24 | Public sector budgeting and audit | 20 min | ✅ | 5 | — | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
@@ -906,32 +906,32 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 <details><summary><b>Further Mathematics</b> (High School) — ✅ Complete · 24 topics</summary>
 
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Sets and logic | 30 min | ✅ | 5 | ✅ Complete |
-| 2 | Functions | 30 min | ✅ | 5 | ✅ Complete |
-| 3 | Polynomials | 30 min | ✅ | 5 | ✅ Complete |
-| 4 | Matrices and determinants | 30 min | ✅ | 5 | ✅ Complete |
-| 5 | Vectors | 30 min | ✅ | 5 | ✅ Complete |
-| 6 | Calculus | 30 min | ✅ | 5 | ✅ Complete |
-| 7 | Statics and dynamics | 30 min | ✅ | 5 | ✅ Complete |
-| 8 | Probability distributions | 30 min | ✅ | 5 | ✅ Complete |
-| 9 | Binary operations | 20 min | ✅ | 5 | ✅ Complete |
-| 10 | Indices, logarithms and surds (advanced) | 20 min | ✅ | 5 | ✅ Complete |
-| 11 | Remainder and factor theorems | 20 min | ✅ | 5 | ✅ Complete |
-| 12 | Partial fractions | 20 min | ✅ | 5 | ✅ Complete |
-| 13 | Binomial expansion | 20 min | ✅ | 5 | ✅ Complete |
-| 14 | Sequences and series (advanced) | 20 min | ✅ | 5 | ✅ Complete |
-| 15 | Differentiation techniques | 20 min | ✅ | 5 | ✅ Complete |
-| 16 | Applications of differentiation | 20 min | ✅ | 5 | ✅ Complete |
-| 17 | Integration techniques | 20 min | ✅ | 5 | ✅ Complete |
-| 18 | Definite integrals: areas and volumes | 20 min | ✅ | 5 | ✅ Complete |
-| 19 | Trigonometric identities and equations | 20 min | ✅ | 5 | ✅ Complete |
-| 20 | Coordinate geometry of circles and conics | 20 min | ✅ | 5 | ✅ Complete |
-| 21 | Matrices: transformations and systems | 20 min | ✅ | 5 | ✅ Complete |
-| 22 | Statistics: correlation and regression | 20 min | ✅ | 5 | ✅ Complete |
-| 23 | Probability distributions: binomial and normal | 20 min | ✅ | 5 | ✅ Complete |
-| 24 | Kinematics with calculus | 20 min | ✅ | 5 | ✅ Complete |
+| # | Topic | Time | Lesson | Practice | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Sets and logic | 30 min | ✅ | 5 | — | ✅ Complete |
+| 2 | Functions | 30 min | ✅ | 5 | — | ✅ Complete |
+| 3 | Polynomials | 30 min | ✅ | 5 | — | ✅ Complete |
+| 4 | Matrices and determinants | 30 min | ✅ | 5 | — | ✅ Complete |
+| 5 | Vectors | 30 min | ✅ | 5 | — | ✅ Complete |
+| 6 | Calculus | 30 min | ✅ | 5 | — | ✅ Complete |
+| 7 | Statics and dynamics | 30 min | ✅ | 5 | — | ✅ Complete |
+| 8 | Probability distributions | 30 min | ✅ | 5 | — | ✅ Complete |
+| 9 | Binary operations | 20 min | ✅ | 5 | — | ✅ Complete |
+| 10 | Indices, logarithms and surds (advanced) | 20 min | ✅ | 5 | — | ✅ Complete |
+| 11 | Remainder and factor theorems | 20 min | ✅ | 5 | — | ✅ Complete |
+| 12 | Partial fractions | 20 min | ✅ | 5 | — | ✅ Complete |
+| 13 | Binomial expansion | 20 min | ✅ | 5 | — | ✅ Complete |
+| 14 | Sequences and series (advanced) | 20 min | ✅ | 5 | — | ✅ Complete |
+| 15 | Differentiation techniques | 20 min | ✅ | 5 | — | ✅ Complete |
+| 16 | Applications of differentiation | 20 min | ✅ | 5 | — | ✅ Complete |
+| 17 | Integration techniques | 20 min | ✅ | 5 | — | ✅ Complete |
+| 18 | Definite integrals: areas and volumes | 20 min | ✅ | 5 | — | ✅ Complete |
+| 19 | Trigonometric identities and equations | 20 min | ✅ | 5 | — | ✅ Complete |
+| 20 | Coordinate geometry of circles and conics | 20 min | ✅ | 5 | — | ✅ Complete |
+| 21 | Matrices: transformations and systems | 20 min | ✅ | 5 | — | ✅ Complete |
+| 22 | Statistics: correlation and regression | 20 min | ✅ | 5 | — | ✅ Complete |
+| 23 | Probability distributions: binomial and normal | 20 min | ✅ | 5 | — | ✅ Complete |
+| 24 | Kinematics with calculus | 20 min | ✅ | 5 | — | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
@@ -939,32 +939,32 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 <details><summary><b>Geography</b> (High School) — ✅ Complete · 24 topics</summary>
 
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Map reading | 30 min | ✅ | 5 | ✅ Complete |
-| 2 | Physical geography | 30 min | ✅ | 5 | ✅ Complete |
-| 3 | Climate and vegetation | 30 min | ✅ | 5 | ✅ Complete |
-| 4 | Population | 30 min | ✅ | 5 | ✅ Complete |
-| 5 | Economic geography | 30 min | ✅ | 5 | ✅ Complete |
-| 6 | Geography of Nigeria and Africa | 30 min | ✅ | 5 | ✅ Complete |
-| 7 | The Earth and the solar system | 20 min | ✅ | 5 | ✅ Complete |
-| 8 | Structure of the Earth and rocks | 20 min | ✅ | 5 | ✅ Complete |
-| 9 | Earth movements: folding, faulting and vulcanicity | 20 min | ✅ | 5 | ✅ Complete |
-| 10 | Weathering and mass wasting | 20 min | ✅ | 5 | ✅ Complete |
-| 11 | Rivers and their landforms | 20 min | ✅ | 5 | ✅ Complete |
-| 12 | Arid landforms and coastal landforms | 20 min | ✅ | 5 | ✅ Complete |
-| 13 | Weather and climate elements | 20 min | ✅ | 5 | ✅ Complete |
-| 14 | Climate types and climate change | 20 min | ✅ | 5 | ✅ Complete |
-| 15 | Vegetation and soils of the world | 20 min | ✅ | 5 | ✅ Complete |
-| 16 | Settlement and urbanisation | 20 min | ✅ | 5 | ✅ Complete |
-| 17 | Transport and trade in Nigeria | 20 min | ✅ | 5 | ✅ Complete |
-| 18 | Manufacturing and power in Nigeria | 20 min | ✅ | 5 | ✅ Complete |
-| 19 | Mining and minerals in Nigeria | 20 min | ✅ | 5 | ✅ Complete |
-| 20 | Regional geography of Africa | 20 min | ✅ | 5 | ✅ Complete |
-| 21 | Environmental hazards and resources management | 20 min | ✅ | 5 | ✅ Complete |
-| 22 | Map reading: relief and gradient | 20 min | ✅ | 5 | ✅ Complete |
-| 23 | Geographic information systems and remote sensing | 20 min | ✅ | 5 | ✅ Complete |
-| 24 | Field work and statistical maps | 20 min | ✅ | 5 | ✅ Complete |
+| # | Topic | Time | Lesson | Practice | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Map reading | 30 min | ✅ | 5 | — | ✅ Complete |
+| 2 | Physical geography | 30 min | ✅ | 5 | — | ✅ Complete |
+| 3 | Climate and vegetation | 30 min | ✅ | 5 | — | ✅ Complete |
+| 4 | Population | 30 min | ✅ | 5 | — | ✅ Complete |
+| 5 | Economic geography | 30 min | ✅ | 5 | — | ✅ Complete |
+| 6 | Geography of Nigeria and Africa | 30 min | ✅ | 5 | — | ✅ Complete |
+| 7 | The Earth and the solar system | 20 min | ✅ | 5 | — | ✅ Complete |
+| 8 | Structure of the Earth and rocks | 20 min | ✅ | 5 | — | ✅ Complete |
+| 9 | Earth movements: folding, faulting and vulcanicity | 20 min | ✅ | 5 | — | ✅ Complete |
+| 10 | Weathering and mass wasting | 20 min | ✅ | 5 | — | ✅ Complete |
+| 11 | Rivers and their landforms | 20 min | ✅ | 5 | — | ✅ Complete |
+| 12 | Arid landforms and coastal landforms | 20 min | ✅ | 5 | — | ✅ Complete |
+| 13 | Weather and climate elements | 20 min | ✅ | 5 | — | ✅ Complete |
+| 14 | Climate types and climate change | 20 min | ✅ | 5 | — | ✅ Complete |
+| 15 | Vegetation and soils of the world | 20 min | ✅ | 5 | — | ✅ Complete |
+| 16 | Settlement and urbanisation | 20 min | ✅ | 5 | — | ✅ Complete |
+| 17 | Transport and trade in Nigeria | 20 min | ✅ | 5 | — | ✅ Complete |
+| 18 | Manufacturing and power in Nigeria | 20 min | ✅ | 5 | — | ✅ Complete |
+| 19 | Mining and minerals in Nigeria | 20 min | ✅ | 5 | — | ✅ Complete |
+| 20 | Regional geography of Africa | 20 min | ✅ | 5 | — | ✅ Complete |
+| 21 | Environmental hazards and resources management | 20 min | ✅ | 5 | — | ✅ Complete |
+| 22 | Map reading: relief and gradient | 20 min | ✅ | 5 | — | ✅ Complete |
+| 23 | Geographic information systems and remote sensing | 20 min | ✅ | 5 | — | ✅ Complete |
+| 24 | Field work and statistical maps | 20 min | ✅ | 5 | — | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
@@ -972,32 +972,32 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 <details><summary><b>Government</b> (High School) — ✅ Complete · 24 topics</summary>
 
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Basic concepts of government | 30 min | ✅ | 5 | ✅ Complete |
-| 2 | Constitutions | 30 min | ✅ | 5 | ✅ Complete |
-| 3 | Arms of government | 30 min | ✅ | 5 | ✅ Complete |
-| 4 | Political parties and elections | 30 min | ✅ | 5 | ✅ Complete |
-| 5 | Nigerian political history | 30 min | ✅ | 5 | ✅ Complete |
-| 6 | International organisations | 30 min | ✅ | 5 | ✅ Complete |
-| 7 | Power, authority and legitimacy | 20 min | ✅ | 5 | ✅ Complete |
-| 8 | Forms of government | 20 min | ✅ | 5 | ✅ Complete |
-| 9 | Federalism in Nigeria | 20 min | ✅ | 5 | ✅ Complete |
-| 10 | Separation of powers and checks and balances | 20 min | ✅ | 5 | ✅ Complete |
-| 11 | Rule of law and judicial independence | 20 min | ✅ | 5 | ✅ Complete |
-| 12 | Citizenship, rights and duties | 20 min | ✅ | 5 | ✅ Complete |
-| 13 | Electoral systems and electoral bodies | 20 min | ✅ | 5 | ✅ Complete |
-| 14 | Public opinion, pressure groups and the media | 20 min | ✅ | 5 | ✅ Complete |
-| 15 | Public administration and public corporations | 20 min | ✅ | 5 | ✅ Complete |
-| 16 | Local government | 20 min | ✅ | 5 | ✅ Complete |
-| 17 | Pre-colonial political systems | 20 min | ✅ | 5 | ✅ Complete |
-| 18 | Colonial administration and constitutional development | 20 min | ✅ | 5 | ✅ Complete |
-| 19 | Nationalism in Nigeria | 20 min | ✅ | 5 | ✅ Complete |
-| 20 | Military rule in Nigeria | 20 min | ✅ | 5 | ✅ Complete |
-| 21 | Nigerian republics and constitutions since 1979 | 20 min | ✅ | 5 | ✅ Complete |
-| 22 | Nigeria's foreign policy | 20 min | ✅ | 5 | ✅ Complete |
-| 23 | Political ideologies | 20 min | ✅ | 5 | ✅ Complete |
-| 24 | Political socialisation and political culture | 20 min | ✅ | 5 | ✅ Complete |
+| # | Topic | Time | Lesson | Practice | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Basic concepts of government | 30 min | ✅ | 5 | — | ✅ Complete |
+| 2 | Constitutions | 30 min | ✅ | 5 | — | ✅ Complete |
+| 3 | Arms of government | 30 min | ✅ | 5 | — | ✅ Complete |
+| 4 | Political parties and elections | 30 min | ✅ | 5 | — | ✅ Complete |
+| 5 | Nigerian political history | 30 min | ✅ | 5 | — | ✅ Complete |
+| 6 | International organisations | 30 min | ✅ | 5 | — | ✅ Complete |
+| 7 | Power, authority and legitimacy | 20 min | ✅ | 5 | — | ✅ Complete |
+| 8 | Forms of government | 20 min | ✅ | 5 | — | ✅ Complete |
+| 9 | Federalism in Nigeria | 20 min | ✅ | 5 | — | ✅ Complete |
+| 10 | Separation of powers and checks and balances | 20 min | ✅ | 5 | — | ✅ Complete |
+| 11 | Rule of law and judicial independence | 20 min | ✅ | 5 | — | ✅ Complete |
+| 12 | Citizenship, rights and duties | 20 min | ✅ | 5 | — | ✅ Complete |
+| 13 | Electoral systems and electoral bodies | 20 min | ✅ | 5 | — | ✅ Complete |
+| 14 | Public opinion, pressure groups and the media | 20 min | ✅ | 5 | — | ✅ Complete |
+| 15 | Public administration and public corporations | 20 min | ✅ | 5 | — | ✅ Complete |
+| 16 | Local government | 20 min | ✅ | 5 | — | ✅ Complete |
+| 17 | Pre-colonial political systems | 20 min | ✅ | 5 | — | ✅ Complete |
+| 18 | Colonial administration and constitutional development | 20 min | ✅ | 5 | — | ✅ Complete |
+| 19 | Nationalism in Nigeria | 20 min | ✅ | 5 | — | ✅ Complete |
+| 20 | Military rule in Nigeria | 20 min | ✅ | 5 | — | ✅ Complete |
+| 21 | Nigerian republics and constitutions since 1979 | 20 min | ✅ | 5 | — | ✅ Complete |
+| 22 | Nigeria's foreign policy | 20 min | ✅ | 5 | — | ✅ Complete |
+| 23 | Political ideologies | 20 min | ✅ | 5 | — | ✅ Complete |
+| 24 | Political socialisation and political culture | 20 min | ✅ | 5 | — | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
@@ -1005,32 +1005,32 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 <details><summary><b>Literature in English</b> (High School) — ✅ Complete · 24 topics</summary>
 
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Prose | 30 min | ✅ | 5 | ✅ Complete |
-| 2 | Drama | 30 min | ✅ | 5 | ✅ Complete |
-| 3 | Poetry (African and non-African) | 30 min | ✅ | 5 | ✅ Complete |
-| 4 | Literary terms | 30 min | ✅ | 5 | ✅ Complete |
-| 5 | Set texts (current syllabus) | 30 min | ✅ | 5 | ✅ Complete |
-| 6 | Essay technique | 30 min | ✅ | 5 | ✅ Complete |
-| 7 | Elements of prose fiction | 20 min | ✅ | 5 | ✅ Complete |
-| 8 | Characterisation | 20 min | ✅ | 5 | ✅ Complete |
-| 9 | Narrative techniques | 20 min | ✅ | 5 | ✅ Complete |
-| 10 | Types of prose and the African novel | 20 min | ✅ | 5 | ✅ Complete |
-| 11 | Elements of drama | 20 min | ✅ | 5 | ✅ Complete |
-| 12 | Types of drama | 20 min | ✅ | 5 | ✅ Complete |
-| 13 | Dramatic techniques | 20 min | ✅ | 5 | ✅ Complete |
-| 14 | African drama | 20 min | ✅ | 5 | ✅ Complete |
-| 15 | Shakespearean drama | 20 min | ✅ | 5 | ✅ Complete |
-| 16 | Poetic forms | 20 min | ✅ | 5 | ✅ Complete |
-| 17 | Sound devices in poetry | 20 min | ✅ | 5 | ✅ Complete |
-| 18 | Imagery and symbolism | 20 min | ✅ | 5 | ✅ Complete |
-| 19 | Tone, mood and theme | 20 min | ✅ | 5 | ✅ Complete |
-| 20 | Oral literature | 20 min | ✅ | 5 | ✅ Complete |
-| 21 | Literary movements and periods | 20 min | ✅ | 5 | ✅ Complete |
-| 22 | Satire and irony | 20 min | ✅ | 5 | ✅ Complete |
-| 23 | Appreciating unseen prose and poetry | 20 min | ✅ | 5 | ✅ Complete |
-| 24 | Context questions and literary criticism | 20 min | ✅ | 5 | ✅ Complete |
+| # | Topic | Time | Lesson | Practice | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Prose | 30 min | ✅ | 5 | — | ✅ Complete |
+| 2 | Drama | 30 min | ✅ | 5 | — | ✅ Complete |
+| 3 | Poetry (African and non-African) | 30 min | ✅ | 5 | — | ✅ Complete |
+| 4 | Literary terms | 30 min | ✅ | 5 | — | ✅ Complete |
+| 5 | Set texts (current syllabus) | 30 min | ✅ | 5 | — | ✅ Complete |
+| 6 | Essay technique | 30 min | ✅ | 5 | — | ✅ Complete |
+| 7 | Elements of prose fiction | 20 min | ✅ | 5 | — | ✅ Complete |
+| 8 | Characterisation | 20 min | ✅ | 5 | — | ✅ Complete |
+| 9 | Narrative techniques | 20 min | ✅ | 5 | — | ✅ Complete |
+| 10 | Types of prose and the African novel | 20 min | ✅ | 5 | — | ✅ Complete |
+| 11 | Elements of drama | 20 min | ✅ | 5 | — | ✅ Complete |
+| 12 | Types of drama | 20 min | ✅ | 5 | — | ✅ Complete |
+| 13 | Dramatic techniques | 20 min | ✅ | 5 | — | ✅ Complete |
+| 14 | African drama | 20 min | ✅ | 5 | — | ✅ Complete |
+| 15 | Shakespearean drama | 20 min | ✅ | 5 | — | ✅ Complete |
+| 16 | Poetic forms | 20 min | ✅ | 5 | — | ✅ Complete |
+| 17 | Sound devices in poetry | 20 min | ✅ | 5 | — | ✅ Complete |
+| 18 | Imagery and symbolism | 20 min | ✅ | 5 | — | ✅ Complete |
+| 19 | Tone, mood and theme | 20 min | ✅ | 5 | — | ✅ Complete |
+| 20 | Oral literature | 20 min | ✅ | 5 | — | ✅ Complete |
+| 21 | Literary movements and periods | 20 min | ✅ | 5 | — | ✅ Complete |
+| 22 | Satire and irony | 20 min | ✅ | 5 | — | ✅ Complete |
+| 23 | Appreciating unseen prose and poetry | 20 min | ✅ | 5 | — | ✅ Complete |
+| 24 | Context questions and literary criticism | 20 min | ✅ | 5 | — | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
@@ -1038,32 +1038,32 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 <details><summary><b>Mathematics</b> (High School) — ✅ Complete · 24 topics</summary>
 
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Number and numeration | 30 min | ✅ | 5 | ✅ Complete |
-| 2 | Indices and logarithms | 30 min | ✅ | 5 | ✅ Complete |
-| 3 | Algebra: equations, quadratics, inequalities | 30 min | ✅ | 5 | ✅ Complete |
-| 4 | Sequences and series | 30 min | ✅ | 5 | ✅ Complete |
-| 5 | Coordinate geometry | 30 min | ✅ | 5 | ✅ Complete |
-| 6 | Trigonometry | 30 min | ✅ | 5 | ✅ Complete |
-| 7 | Mensuration | 30 min | ✅ | 5 | ✅ Complete |
-| 8 | Statistics and probability | 30 min | ✅ | 5 | ✅ Complete |
-| 9 | Vectors and matrices (intro) | 30 min | ✅ | 5 | ✅ Complete |
-| 10 | Calculus (intro) | 30 min | ✅ | 5 | ✅ Complete |
-| 11 | Number bases | 20 min | ✅ | 5 | ✅ Complete |
-| 12 | Modular arithmetic | 20 min | ✅ | 5 | ✅ Complete |
-| 13 | Surds | 20 min | ✅ | 5 | ✅ Complete |
-| 14 | Variation | 20 min | ✅ | 5 | ✅ Complete |
-| 15 | Logarithms in depth | 20 min | ✅ | 5 | ✅ Complete |
-| 16 | Quadratic equations and graphs | 20 min | ✅ | 5 | ✅ Complete |
-| 17 | Linear inequalities and linear programming | 20 min | ✅ | 5 | ✅ Complete |
-| 18 | Circle geometry | 20 min | ✅ | 5 | ✅ Complete |
-| 19 | Construction and loci | 20 min | ✅ | 5 | ✅ Complete |
-| 20 | Bearings and distances | 20 min | ✅ | 5 | ✅ Complete |
-| 21 | Longitude and latitude | 20 min | ✅ | 5 | ✅ Complete |
-| 22 | Statistics: grouped data | 20 min | ✅ | 5 | ✅ Complete |
-| 23 | Probability rules | 20 min | ✅ | 5 | ✅ Complete |
-| 24 | Permutations and combinations | 20 min | ✅ | 5 | ✅ Complete |
+| # | Topic | Time | Lesson | Practice | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Number and numeration | 30 min | ✅ | 5 | — | ✅ Complete |
+| 2 | Indices and logarithms | 30 min | ✅ | 5 | — | ✅ Complete |
+| 3 | Algebra: equations, quadratics, inequalities | 30 min | ✅ | 5 | — | ✅ Complete |
+| 4 | Sequences and series | 30 min | ✅ | 5 | — | ✅ Complete |
+| 5 | Coordinate geometry | 30 min | ✅ | 5 | — | ✅ Complete |
+| 6 | Trigonometry | 30 min | ✅ | 5 | — | ✅ Complete |
+| 7 | Mensuration | 30 min | ✅ | 5 | — | ✅ Complete |
+| 8 | Statistics and probability | 30 min | ✅ | 5 | — | ✅ Complete |
+| 9 | Vectors and matrices (intro) | 30 min | ✅ | 5 | — | ✅ Complete |
+| 10 | Calculus (intro) | 30 min | ✅ | 5 | — | ✅ Complete |
+| 11 | Number bases | 20 min | ✅ | 5 | — | ✅ Complete |
+| 12 | Modular arithmetic | 20 min | ✅ | 5 | — | ✅ Complete |
+| 13 | Surds | 20 min | ✅ | 5 | — | ✅ Complete |
+| 14 | Variation | 20 min | ✅ | 5 | — | ✅ Complete |
+| 15 | Logarithms in depth | 20 min | ✅ | 5 | — | ✅ Complete |
+| 16 | Quadratic equations and graphs | 20 min | ✅ | 5 | — | ✅ Complete |
+| 17 | Linear inequalities and linear programming | 20 min | ✅ | 5 | — | ✅ Complete |
+| 18 | Circle geometry | 20 min | ✅ | 5 | — | ✅ Complete |
+| 19 | Construction and loci | 20 min | ✅ | 5 | — | ✅ Complete |
+| 20 | Bearings and distances | 20 min | ✅ | 5 | — | ✅ Complete |
+| 21 | Longitude and latitude | 20 min | ✅ | 5 | — | ✅ Complete |
+| 22 | Statistics: grouped data | 20 min | ✅ | 5 | — | ✅ Complete |
+| 23 | Probability rules | 20 min | ✅ | 5 | — | ✅ Complete |
+| 24 | Permutations and combinations | 20 min | ✅ | 5 | — | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
@@ -1071,45 +1071,45 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 ### A-Level — 8 subjects, 192 of 192 topics complete
 
-| Subject | Status | Topics | ✅ | 📝 | Practice Qs | Progress |
-|---|---|---|---|---|---|---|
-| **Biology** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
-| **Chemistry** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
-| **Computer Science** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
-| **Economics** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
-| **English Literature** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
-| **Further Mathematics** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
-| **Mathematics** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
-| **Physics** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
+| Subject | Status | Topics | ✅ | 📝 | Practice Qs | Quiz Qs | Progress |
+|---|---|---|---|---|---|---|---|
+| **Biology** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **Chemistry** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **Computer Science** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **Economics** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **English Literature** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **Further Mathematics** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **Mathematics** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **Physics** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
 
 <details><summary><b>Biology</b> (A-Level) — ✅ Complete · 24 topics</summary>
 
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Biological molecules | 40 min | ✅ | 5 | ✅ Complete |
-| 2 | Cells | 40 min | ✅ | 5 | ✅ Complete |
-| 3 | Exchange and transport | 40 min | ✅ | 5 | ✅ Complete |
-| 4 | Genetics and evolution | 40 min | ✅ | 5 | ✅ Complete |
-| 5 | Energy transfers | 40 min | ✅ | 5 | ✅ Complete |
-| 6 | Ecology | 40 min | ✅ | 5 | ✅ Complete |
-| 7 | Practical skills | 40 min | ✅ | 5 | ✅ Complete |
-| 8 | Proteins and enzymes | 40 min | ✅ | 5 | ✅ Complete |
-| 9 | Nucleic acids and DNA replication | 40 min | ✅ | 5 | ✅ Complete |
-| 10 | Cell membranes and transport | 40 min | ✅ | 5 | ✅ Complete |
-| 11 | Cell division: mitosis and meiosis | 40 min | ✅ | 5 | ✅ Complete |
-| 12 | The immune system | 40 min | ✅ | 5 | ✅ Complete |
-| 13 | Gas exchange systems | 40 min | ✅ | 5 | ✅ Complete |
-| 14 | Mammalian circulation and the heart | 40 min | ✅ | 5 | ✅ Complete |
-| 15 | Transport in plants | 40 min | ✅ | 5 | ✅ Complete |
-| 16 | Photosynthesis | 40 min | ✅ | 5 | ✅ Complete |
-| 17 | Respiration | 40 min | ✅ | 5 | ✅ Complete |
-| 18 | Nervous coordination and muscles | 40 min | ✅ | 5 | ✅ Complete |
-| 19 | Homeostasis and hormones | 40 min | ✅ | 5 | ✅ Complete |
-| 20 | Protein synthesis and gene expression | 40 min | ✅ | 5 | ✅ Complete |
-| 21 | Inheritance and genetic crosses | 40 min | ✅ | 5 | ✅ Complete |
-| 22 | Population genetics and speciation | 40 min | ✅ | 5 | ✅ Complete |
-| 23 | Gene technology | 40 min | ✅ | 5 | ✅ Complete |
-| 24 | Biodiversity and classification | 40 min | ✅ | 5 | ✅ Complete |
+| # | Topic | Time | Lesson | Practice | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Biological molecules | 40 min | ✅ | 5 | — | ✅ Complete |
+| 2 | Cells | 40 min | ✅ | 5 | — | ✅ Complete |
+| 3 | Exchange and transport | 40 min | ✅ | 5 | — | ✅ Complete |
+| 4 | Genetics and evolution | 40 min | ✅ | 5 | — | ✅ Complete |
+| 5 | Energy transfers | 40 min | ✅ | 5 | — | ✅ Complete |
+| 6 | Ecology | 40 min | ✅ | 5 | — | ✅ Complete |
+| 7 | Practical skills | 40 min | ✅ | 5 | — | ✅ Complete |
+| 8 | Proteins and enzymes | 40 min | ✅ | 5 | — | ✅ Complete |
+| 9 | Nucleic acids and DNA replication | 40 min | ✅ | 5 | — | ✅ Complete |
+| 10 | Cell membranes and transport | 40 min | ✅ | 5 | — | ✅ Complete |
+| 11 | Cell division: mitosis and meiosis | 40 min | ✅ | 5 | — | ✅ Complete |
+| 12 | The immune system | 40 min | ✅ | 5 | — | ✅ Complete |
+| 13 | Gas exchange systems | 40 min | ✅ | 5 | — | ✅ Complete |
+| 14 | Mammalian circulation and the heart | 40 min | ✅ | 5 | — | ✅ Complete |
+| 15 | Transport in plants | 40 min | ✅ | 5 | — | ✅ Complete |
+| 16 | Photosynthesis | 40 min | ✅ | 5 | — | ✅ Complete |
+| 17 | Respiration | 40 min | ✅ | 5 | — | ✅ Complete |
+| 18 | Nervous coordination and muscles | 40 min | ✅ | 5 | — | ✅ Complete |
+| 19 | Homeostasis and hormones | 40 min | ✅ | 5 | — | ✅ Complete |
+| 20 | Protein synthesis and gene expression | 40 min | ✅ | 5 | — | ✅ Complete |
+| 21 | Inheritance and genetic crosses | 40 min | ✅ | 5 | — | ✅ Complete |
+| 22 | Population genetics and speciation | 40 min | ✅ | 5 | — | ✅ Complete |
+| 23 | Gene technology | 40 min | ✅ | 5 | — | ✅ Complete |
+| 24 | Biodiversity and classification | 40 min | ✅ | 5 | — | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
@@ -1117,32 +1117,32 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 <details><summary><b>Chemistry</b> (A-Level) — ✅ Complete · 24 topics</summary>
 
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Physical chemistry | 40 min | ✅ | 5 | ✅ Complete |
-| 2 | Inorganic chemistry | 40 min | ✅ | 5 | ✅ Complete |
-| 3 | Organic chemistry | 40 min | ✅ | 5 | ✅ Complete |
-| 4 | Analysis and spectroscopy | 40 min | ✅ | 5 | ✅ Complete |
-| 5 | Practical skills | 40 min | ✅ | 5 | ✅ Complete |
-| 6 | Atomic structure and electron configuration | 40 min | ✅ | 5 | ✅ Complete |
-| 7 | Amount of substance and calculations | 40 min | ✅ | 5 | ✅ Complete |
-| 8 | Chemical bonding and shapes of molecules | 40 min | ✅ | 5 | ✅ Complete |
-| 9 | Energetics and Hess's law | 40 min | ✅ | 5 | ✅ Complete |
-| 10 | Reaction kinetics | 40 min | ✅ | 5 | ✅ Complete |
-| 11 | Chemical equilibria and Kc | 40 min | ✅ | 5 | ✅ Complete |
-| 12 | Acids, bases and pH | 40 min | ✅ | 5 | ✅ Complete |
-| 13 | Redox and electrochemistry | 40 min | ✅ | 5 | ✅ Complete |
-| 14 | Periodicity and Group 2 | 40 min | ✅ | 5 | ✅ Complete |
-| 15 | Group 7 halogens | 40 min | ✅ | 5 | ✅ Complete |
-| 16 | Transition metals | 40 min | ✅ | 5 | ✅ Complete |
-| 17 | Alkanes and halogenoalkanes | 40 min | ✅ | 5 | ✅ Complete |
-| 18 | Alkenes and polymers | 40 min | ✅ | 5 | ✅ Complete |
-| 19 | Alcohols, aldehydes and ketones | 40 min | ✅ | 5 | ✅ Complete |
-| 20 | Carboxylic acids, esters and amides | 40 min | ✅ | 5 | ✅ Complete |
-| 21 | Aromatic chemistry, amines and amino acids | 40 min | ✅ | 5 | ✅ Complete |
-| 22 | Organic synthesis and chromatography | 40 min | ✅ | 5 | ✅ Complete |
-| 23 | NMR and infrared spectroscopy | 40 min | ✅ | 5 | ✅ Complete |
-| 24 | Thermodynamics: entropy and free energy | 40 min | ✅ | 5 | ✅ Complete |
+| # | Topic | Time | Lesson | Practice | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Physical chemistry | 40 min | ✅ | 5 | — | ✅ Complete |
+| 2 | Inorganic chemistry | 40 min | ✅ | 5 | — | ✅ Complete |
+| 3 | Organic chemistry | 40 min | ✅ | 5 | — | ✅ Complete |
+| 4 | Analysis and spectroscopy | 40 min | ✅ | 5 | — | ✅ Complete |
+| 5 | Practical skills | 40 min | ✅ | 5 | — | ✅ Complete |
+| 6 | Atomic structure and electron configuration | 40 min | ✅ | 5 | — | ✅ Complete |
+| 7 | Amount of substance and calculations | 40 min | ✅ | 5 | — | ✅ Complete |
+| 8 | Chemical bonding and shapes of molecules | 40 min | ✅ | 5 | — | ✅ Complete |
+| 9 | Energetics and Hess's law | 40 min | ✅ | 5 | — | ✅ Complete |
+| 10 | Reaction kinetics | 40 min | ✅ | 5 | — | ✅ Complete |
+| 11 | Chemical equilibria and Kc | 40 min | ✅ | 5 | — | ✅ Complete |
+| 12 | Acids, bases and pH | 40 min | ✅ | 5 | — | ✅ Complete |
+| 13 | Redox and electrochemistry | 40 min | ✅ | 5 | — | ✅ Complete |
+| 14 | Periodicity and Group 2 | 40 min | ✅ | 5 | — | ✅ Complete |
+| 15 | Group 7 halogens | 40 min | ✅ | 5 | — | ✅ Complete |
+| 16 | Transition metals | 40 min | ✅ | 5 | — | ✅ Complete |
+| 17 | Alkanes and halogenoalkanes | 40 min | ✅ | 5 | — | ✅ Complete |
+| 18 | Alkenes and polymers | 40 min | ✅ | 5 | — | ✅ Complete |
+| 19 | Alcohols, aldehydes and ketones | 40 min | ✅ | 5 | — | ✅ Complete |
+| 20 | Carboxylic acids, esters and amides | 40 min | ✅ | 5 | — | ✅ Complete |
+| 21 | Aromatic chemistry, amines and amino acids | 40 min | ✅ | 5 | — | ✅ Complete |
+| 22 | Organic synthesis and chromatography | 40 min | ✅ | 5 | — | ✅ Complete |
+| 23 | NMR and infrared spectroscopy | 40 min | ✅ | 5 | — | ✅ Complete |
+| 24 | Thermodynamics: entropy and free energy | 40 min | ✅ | 5 | — | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
@@ -1150,32 +1150,32 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 <details><summary><b>Computer Science</b> (A-Level) — ✅ Complete · 24 topics</summary>
 
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Programming | 40 min | ✅ | 5 | ✅ Complete |
-| 2 | Data structures and algorithms | 40 min | ✅ | 5 | ✅ Complete |
-| 3 | Computer systems | 40 min | ✅ | 5 | ✅ Complete |
-| 4 | Networks | 40 min | ✅ | 5 | ✅ Complete |
-| 5 | Databases | 40 min | ✅ | 5 | ✅ Complete |
-| 6 | Theory of computation | 40 min | ✅ | 5 | ✅ Complete |
-| 7 | Project | 40 min | ✅ | 5 | ✅ Complete |
-| 8 | Processor architecture and assembly language | 40 min | ✅ | 5 | ✅ Complete |
-| 9 | Floating point and binary arithmetic | 40 min | ✅ | 5 | ✅ Complete |
-| 10 | Boolean algebra and Karnaugh maps | 40 min | ✅ | 5 | ✅ Complete |
-| 11 | Operating systems and memory management | 40 min | ✅ | 5 | ✅ Complete |
-| 12 | Compilers, interpreters and the stages of compilation | 40 min | ✅ | 5 | ✅ Complete |
-| 13 | Programming paradigms | 40 min | ✅ | 5 | ✅ Complete |
-| 14 | Recursion | 40 min | ✅ | 5 | ✅ Complete |
-| 15 | Abstract data types: linked lists, stacks and queues | 40 min | ✅ | 5 | ✅ Complete |
-| 16 | Trees and graphs | 40 min | ✅ | 5 | ✅ Complete |
-| 17 | Hash tables and dictionaries | 40 min | ✅ | 5 | ✅ Complete |
-| 18 | Algorithm complexity and Big O | 40 min | ✅ | 5 | ✅ Complete |
-| 19 | Graph algorithms: shortest paths | 40 min | ✅ | 5 | ✅ Complete |
-| 20 | Finite state machines and regular expressions | 40 min | ✅ | 5 | ✅ Complete |
-| 21 | Turing machines and computability | 40 min | ✅ | 5 | ✅ Complete |
-| 22 | Encryption and network security | 40 min | ✅ | 5 | ✅ Complete |
-| 23 | Web technologies and search engines | 40 min | ✅ | 5 | ✅ Complete |
-| 24 | Legal, moral and ethical issues in computing | 40 min | ✅ | 5 | ✅ Complete |
+| # | Topic | Time | Lesson | Practice | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Programming | 40 min | ✅ | 5 | — | ✅ Complete |
+| 2 | Data structures and algorithms | 40 min | ✅ | 5 | — | ✅ Complete |
+| 3 | Computer systems | 40 min | ✅ | 5 | — | ✅ Complete |
+| 4 | Networks | 40 min | ✅ | 5 | — | ✅ Complete |
+| 5 | Databases | 40 min | ✅ | 5 | — | ✅ Complete |
+| 6 | Theory of computation | 40 min | ✅ | 5 | — | ✅ Complete |
+| 7 | Project | 40 min | ✅ | 5 | — | ✅ Complete |
+| 8 | Processor architecture and assembly language | 40 min | ✅ | 5 | — | ✅ Complete |
+| 9 | Floating point and binary arithmetic | 40 min | ✅ | 5 | — | ✅ Complete |
+| 10 | Boolean algebra and Karnaugh maps | 40 min | ✅ | 5 | — | ✅ Complete |
+| 11 | Operating systems and memory management | 40 min | ✅ | 5 | — | ✅ Complete |
+| 12 | Compilers, interpreters and the stages of compilation | 40 min | ✅ | 5 | — | ✅ Complete |
+| 13 | Programming paradigms | 40 min | ✅ | 5 | — | ✅ Complete |
+| 14 | Recursion | 40 min | ✅ | 5 | — | ✅ Complete |
+| 15 | Abstract data types: linked lists, stacks and queues | 40 min | ✅ | 5 | — | ✅ Complete |
+| 16 | Trees and graphs | 40 min | ✅ | 5 | — | ✅ Complete |
+| 17 | Hash tables and dictionaries | 40 min | ✅ | 5 | — | ✅ Complete |
+| 18 | Algorithm complexity and Big O | 40 min | ✅ | 5 | — | ✅ Complete |
+| 19 | Graph algorithms: shortest paths | 40 min | ✅ | 5 | — | ✅ Complete |
+| 20 | Finite state machines and regular expressions | 40 min | ✅ | 5 | — | ✅ Complete |
+| 21 | Turing machines and computability | 40 min | ✅ | 5 | — | ✅ Complete |
+| 22 | Encryption and network security | 40 min | ✅ | 5 | — | ✅ Complete |
+| 23 | Web technologies and search engines | 40 min | ✅ | 5 | — | ✅ Complete |
+| 24 | Legal, moral and ethical issues in computing | 40 min | ✅ | 5 | — | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
@@ -1183,32 +1183,32 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 <details><summary><b>Economics</b> (A-Level) — ✅ Complete · 24 topics</summary>
 
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Microeconomics | 40 min | ✅ | 5 | ✅ Complete |
-| 2 | Market failure | 40 min | ✅ | 5 | ✅ Complete |
-| 3 | Macroeconomics | 40 min | ✅ | 5 | ✅ Complete |
-| 4 | International economics | 40 min | ✅ | 5 | ✅ Complete |
-| 5 | Development economics | 40 min | ✅ | 5 | ✅ Complete |
-| 6 | The economic problem and methodology | 40 min | ✅ | 5 | ✅ Complete |
-| 7 | Demand, supply and price determination | 40 min | ✅ | 5 | ✅ Complete |
-| 8 | Elasticities | 40 min | ✅ | 5 | ✅ Complete |
-| 9 | Costs, revenue and profit | 40 min | ✅ | 5 | ✅ Complete |
-| 10 | Market structures | 40 min | ✅ | 5 | ✅ Complete |
-| 11 | Labour markets | 40 min | ✅ | 5 | ✅ Complete |
-| 12 | Externalities and public goods | 40 min | ✅ | 5 | ✅ Complete |
-| 13 | Government intervention and failure | 40 min | ✅ | 5 | ✅ Complete |
-| 14 | National income and economic growth | 40 min | ✅ | 5 | ✅ Complete |
-| 15 | Aggregate demand and aggregate supply | 40 min | ✅ | 5 | ✅ Complete |
-| 16 | Inflation and unemployment | 40 min | ✅ | 5 | ✅ Complete |
-| 17 | Monetary policy and the financial sector | 40 min | ✅ | 5 | ✅ Complete |
-| 18 | Fiscal policy and supply-side policies | 40 min | ✅ | 5 | ✅ Complete |
-| 19 | International trade and protectionism | 40 min | ✅ | 5 | ✅ Complete |
-| 20 | Balance of payments and exchange rates | 40 min | ✅ | 5 | ✅ Complete |
-| 21 | Development economics in Nigeria and Africa | 40 min | ✅ | 5 | ✅ Complete |
-| 22 | Poverty and inequality | 40 min | ✅ | 5 | ✅ Complete |
-| 23 | Behavioural economics | 40 min | ✅ | 5 | ✅ Complete |
-| 24 | Globalisation and multinational corporations | 40 min | ✅ | 5 | ✅ Complete |
+| # | Topic | Time | Lesson | Practice | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Microeconomics | 40 min | ✅ | 5 | — | ✅ Complete |
+| 2 | Market failure | 40 min | ✅ | 5 | — | ✅ Complete |
+| 3 | Macroeconomics | 40 min | ✅ | 5 | — | ✅ Complete |
+| 4 | International economics | 40 min | ✅ | 5 | — | ✅ Complete |
+| 5 | Development economics | 40 min | ✅ | 5 | — | ✅ Complete |
+| 6 | The economic problem and methodology | 40 min | ✅ | 5 | — | ✅ Complete |
+| 7 | Demand, supply and price determination | 40 min | ✅ | 5 | — | ✅ Complete |
+| 8 | Elasticities | 40 min | ✅ | 5 | — | ✅ Complete |
+| 9 | Costs, revenue and profit | 40 min | ✅ | 5 | — | ✅ Complete |
+| 10 | Market structures | 40 min | ✅ | 5 | — | ✅ Complete |
+| 11 | Labour markets | 40 min | ✅ | 5 | — | ✅ Complete |
+| 12 | Externalities and public goods | 40 min | ✅ | 5 | — | ✅ Complete |
+| 13 | Government intervention and failure | 40 min | ✅ | 5 | — | ✅ Complete |
+| 14 | National income and economic growth | 40 min | ✅ | 5 | — | ✅ Complete |
+| 15 | Aggregate demand and aggregate supply | 40 min | ✅ | 5 | — | ✅ Complete |
+| 16 | Inflation and unemployment | 40 min | ✅ | 5 | — | ✅ Complete |
+| 17 | Monetary policy and the financial sector | 40 min | ✅ | 5 | — | ✅ Complete |
+| 18 | Fiscal policy and supply-side policies | 40 min | ✅ | 5 | — | ✅ Complete |
+| 19 | International trade and protectionism | 40 min | ✅ | 5 | — | ✅ Complete |
+| 20 | Balance of payments and exchange rates | 40 min | ✅ | 5 | — | ✅ Complete |
+| 21 | Development economics in Nigeria and Africa | 40 min | ✅ | 5 | — | ✅ Complete |
+| 22 | Poverty and inequality | 40 min | ✅ | 5 | — | ✅ Complete |
+| 23 | Behavioural economics | 40 min | ✅ | 5 | — | ✅ Complete |
+| 24 | Globalisation and multinational corporations | 40 min | ✅ | 5 | — | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
@@ -1216,32 +1216,32 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 <details><summary><b>English Literature</b> (A-Level) — ✅ Complete · 24 topics</summary>
 
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Drama | 40 min | ✅ | 5 | ✅ Complete |
-| 2 | Poetry | 40 min | ✅ | 5 | ✅ Complete |
-| 3 | Prose | 40 min | ✅ | 5 | ✅ Complete |
-| 4 | Unseen texts | 40 min | ✅ | 5 | ✅ Complete |
-| 5 | Literary criticism | 40 min | ✅ | 5 | ✅ Complete |
-| 6 | Coursework | 40 min | ✅ | 5 | ✅ Complete |
-| 7 | Tragedy as a genre | 40 min | ✅ | 5 | ✅ Complete |
-| 8 | Comedy and satire | 40 min | ✅ | 5 | ✅ Complete |
-| 9 | Shakespeare in context | 40 min | ✅ | 5 | ✅ Complete |
-| 10 | African drama | 40 min | ✅ | 5 | ✅ Complete |
-| 11 | Poetic form and metre | 40 min | ✅ | 5 | ✅ Complete |
-| 12 | Imagery, symbolism and figurative language | 40 min | ✅ | 5 | ✅ Complete |
-| 13 | African poetry | 40 min | ✅ | 5 | ✅ Complete |
-| 14 | Romantic and Victorian poetry | 40 min | ✅ | 5 | ✅ Complete |
-| 15 | Narrative voice and structure | 40 min | ✅ | 5 | ✅ Complete |
-| 16 | Characterisation | 40 min | ✅ | 5 | ✅ Complete |
-| 17 | The African novel | 40 min | ✅ | 5 | ✅ Complete |
-| 18 | Postcolonial literature and theory | 40 min | ✅ | 5 | ✅ Complete |
-| 19 | Gothic literature | 40 min | ✅ | 5 | ✅ Complete |
-| 20 | Feminist and gender readings | 40 min | ✅ | 5 | ✅ Complete |
-| 21 | Marxist and historicist readings | 40 min | ✅ | 5 | ✅ Complete |
-| 22 | Literary periods and movements | 40 min | ✅ | 5 | ✅ Complete |
-| 23 | Close reading and extract analysis | 40 min | ✅ | 5 | ✅ Complete |
-| 24 | Comparative essay writing | 40 min | ✅ | 5 | ✅ Complete |
+| # | Topic | Time | Lesson | Practice | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Drama | 40 min | ✅ | 5 | — | ✅ Complete |
+| 2 | Poetry | 40 min | ✅ | 5 | — | ✅ Complete |
+| 3 | Prose | 40 min | ✅ | 5 | — | ✅ Complete |
+| 4 | Unseen texts | 40 min | ✅ | 5 | — | ✅ Complete |
+| 5 | Literary criticism | 40 min | ✅ | 5 | — | ✅ Complete |
+| 6 | Coursework | 40 min | ✅ | 5 | — | ✅ Complete |
+| 7 | Tragedy as a genre | 40 min | ✅ | 5 | — | ✅ Complete |
+| 8 | Comedy and satire | 40 min | ✅ | 5 | — | ✅ Complete |
+| 9 | Shakespeare in context | 40 min | ✅ | 5 | — | ✅ Complete |
+| 10 | African drama | 40 min | ✅ | 5 | — | ✅ Complete |
+| 11 | Poetic form and metre | 40 min | ✅ | 5 | — | ✅ Complete |
+| 12 | Imagery, symbolism and figurative language | 40 min | ✅ | 5 | — | ✅ Complete |
+| 13 | African poetry | 40 min | ✅ | 5 | — | ✅ Complete |
+| 14 | Romantic and Victorian poetry | 40 min | ✅ | 5 | — | ✅ Complete |
+| 15 | Narrative voice and structure | 40 min | ✅ | 5 | — | ✅ Complete |
+| 16 | Characterisation | 40 min | ✅ | 5 | — | ✅ Complete |
+| 17 | The African novel | 40 min | ✅ | 5 | — | ✅ Complete |
+| 18 | Postcolonial literature and theory | 40 min | ✅ | 5 | — | ✅ Complete |
+| 19 | Gothic literature | 40 min | ✅ | 5 | — | ✅ Complete |
+| 20 | Feminist and gender readings | 40 min | ✅ | 5 | — | ✅ Complete |
+| 21 | Marxist and historicist readings | 40 min | ✅ | 5 | — | ✅ Complete |
+| 22 | Literary periods and movements | 40 min | ✅ | 5 | — | ✅ Complete |
+| 23 | Close reading and extract analysis | 40 min | ✅ | 5 | — | ✅ Complete |
+| 24 | Comparative essay writing | 40 min | ✅ | 5 | — | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
@@ -1249,32 +1249,32 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 <details><summary><b>Further Mathematics</b> (A-Level) — ✅ Complete · 24 topics</summary>
 
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Complex numbers | 40 min | ✅ | 5 | ✅ Complete |
-| 2 | Matrices | 40 min | ✅ | 5 | ✅ Complete |
-| 3 | Further calculus | 40 min | ✅ | 5 | ✅ Complete |
-| 4 | Differential equations | 40 min | ✅ | 5 | ✅ Complete |
-| 5 | Further statistics and mechanics | 40 min | ✅ | 5 | ✅ Complete |
-| 6 | Proof by induction | 40 min | ✅ | 5 | ✅ Complete |
-| 7 | Roots of polynomials | 40 min | ✅ | 5 | ✅ Complete |
-| 8 | Argand diagrams and loci | 40 min | ✅ | 5 | ✅ Complete |
-| 9 | De Moivre's theorem | 40 min | ✅ | 5 | ✅ Complete |
-| 10 | Matrix transformations | 40 min | ✅ | 5 | ✅ Complete |
-| 11 | Determinants, inverses and linear systems | 40 min | ✅ | 5 | ✅ Complete |
-| 12 | Series and the method of differences | 40 min | ✅ | 5 | ✅ Complete |
-| 13 | Maclaurin series | 40 min | ✅ | 5 | ✅ Complete |
-| 14 | Volumes of revolution and mean values | 40 min | ✅ | 5 | ✅ Complete |
-| 15 | Polar coordinates | 40 min | ✅ | 5 | ✅ Complete |
-| 16 | Hyperbolic functions | 40 min | ✅ | 5 | ✅ Complete |
-| 17 | Improper integrals | 40 min | ✅ | 5 | ✅ Complete |
-| 18 | Second-order differential equations | 40 min | ✅ | 5 | ✅ Complete |
-| 19 | Modelling oscillations and damping | 40 min | ✅ | 5 | ✅ Complete |
-| 20 | Vectors: lines and planes | 40 min | ✅ | 5 | ✅ Complete |
-| 21 | Discrete random variables and the Poisson distribution | 40 min | ✅ | 5 | ✅ Complete |
-| 22 | Chi-squared tests | 40 min | ✅ | 5 | ✅ Complete |
-| 23 | Momentum, impulse and collisions | 40 min | ✅ | 5 | ✅ Complete |
-| 24 | Work, energy and power in mechanics | 40 min | ✅ | 5 | ✅ Complete |
+| # | Topic | Time | Lesson | Practice | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Complex numbers | 40 min | ✅ | 5 | — | ✅ Complete |
+| 2 | Matrices | 40 min | ✅ | 5 | — | ✅ Complete |
+| 3 | Further calculus | 40 min | ✅ | 5 | — | ✅ Complete |
+| 4 | Differential equations | 40 min | ✅ | 5 | — | ✅ Complete |
+| 5 | Further statistics and mechanics | 40 min | ✅ | 5 | — | ✅ Complete |
+| 6 | Proof by induction | 40 min | ✅ | 5 | — | ✅ Complete |
+| 7 | Roots of polynomials | 40 min | ✅ | 5 | — | ✅ Complete |
+| 8 | Argand diagrams and loci | 40 min | ✅ | 5 | — | ✅ Complete |
+| 9 | De Moivre's theorem | 40 min | ✅ | 5 | — | ✅ Complete |
+| 10 | Matrix transformations | 40 min | ✅ | 5 | — | ✅ Complete |
+| 11 | Determinants, inverses and linear systems | 40 min | ✅ | 5 | — | ✅ Complete |
+| 12 | Series and the method of differences | 40 min | ✅ | 5 | — | ✅ Complete |
+| 13 | Maclaurin series | 40 min | ✅ | 5 | — | ✅ Complete |
+| 14 | Volumes of revolution and mean values | 40 min | ✅ | 5 | — | ✅ Complete |
+| 15 | Polar coordinates | 40 min | ✅ | 5 | — | ✅ Complete |
+| 16 | Hyperbolic functions | 40 min | ✅ | 5 | — | ✅ Complete |
+| 17 | Improper integrals | 40 min | ✅ | 5 | — | ✅ Complete |
+| 18 | Second-order differential equations | 40 min | ✅ | 5 | — | ✅ Complete |
+| 19 | Modelling oscillations and damping | 40 min | ✅ | 5 | — | ✅ Complete |
+| 20 | Vectors: lines and planes | 40 min | ✅ | 5 | — | ✅ Complete |
+| 21 | Discrete random variables and the Poisson distribution | 40 min | ✅ | 5 | — | ✅ Complete |
+| 22 | Chi-squared tests | 40 min | ✅ | 5 | — | ✅ Complete |
+| 23 | Momentum, impulse and collisions | 40 min | ✅ | 5 | — | ✅ Complete |
+| 24 | Work, energy and power in mechanics | 40 min | ✅ | 5 | — | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
@@ -1282,32 +1282,32 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 <details><summary><b>Mathematics</b> (A-Level) — ✅ Complete · 24 topics</summary>
 
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Pure: algebra and functions | 40 min | ✅ | 5 | ✅ Complete |
-| 2 | Pure: calculus | 40 min | ✅ | 5 | ✅ Complete |
-| 3 | Pure: trigonometry and series | 40 min | ✅ | 5 | ✅ Complete |
-| 4 | Statistics | 40 min | ✅ | 5 | ✅ Complete |
-| 5 | Mechanics | 40 min | ✅ | 5 | ✅ Complete |
-| 6 | Proof | 40 min | ✅ | 5 | ✅ Complete |
-| 7 | Surds, indices and quadratics | 40 min | ✅ | 5 | ✅ Complete |
-| 8 | Coordinate geometry: lines and circles | 40 min | ✅ | 5 | ✅ Complete |
-| 9 | Polynomials and the factor theorem | 40 min | ✅ | 5 | ✅ Complete |
-| 10 | Functions and graph transformations | 40 min | ✅ | 5 | ✅ Complete |
-| 11 | Binomial expansion | 40 min | ✅ | 5 | ✅ Complete |
-| 12 | Sequences and series | 40 min | ✅ | 5 | ✅ Complete |
-| 13 | Exponentials and logarithms | 40 min | ✅ | 5 | ✅ Complete |
-| 14 | Differentiation techniques | 40 min | ✅ | 5 | ✅ Complete |
-| 15 | Applications of differentiation | 40 min | ✅ | 5 | ✅ Complete |
-| 16 | Integration techniques | 40 min | ✅ | 5 | ✅ Complete |
-| 17 | Trigonometric identities and equations | 40 min | ✅ | 5 | ✅ Complete |
-| 18 | Parametric equations | 40 min | ✅ | 5 | ✅ Complete |
-| 19 | Numerical methods | 40 min | ✅ | 5 | ✅ Complete |
-| 20 | Vectors | 40 min | ✅ | 5 | ✅ Complete |
-| 21 | Probability and the binomial distribution | 40 min | ✅ | 5 | ✅ Complete |
-| 22 | The normal distribution | 40 min | ✅ | 5 | ✅ Complete |
-| 23 | Statistical hypothesis testing | 40 min | ✅ | 5 | ✅ Complete |
-| 24 | Moments and friction | 40 min | ✅ | 5 | ✅ Complete |
+| # | Topic | Time | Lesson | Practice | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Pure: algebra and functions | 40 min | ✅ | 5 | — | ✅ Complete |
+| 2 | Pure: calculus | 40 min | ✅ | 5 | — | ✅ Complete |
+| 3 | Pure: trigonometry and series | 40 min | ✅ | 5 | — | ✅ Complete |
+| 4 | Statistics | 40 min | ✅ | 5 | — | ✅ Complete |
+| 5 | Mechanics | 40 min | ✅ | 5 | — | ✅ Complete |
+| 6 | Proof | 40 min | ✅ | 5 | — | ✅ Complete |
+| 7 | Surds, indices and quadratics | 40 min | ✅ | 5 | — | ✅ Complete |
+| 8 | Coordinate geometry: lines and circles | 40 min | ✅ | 5 | — | ✅ Complete |
+| 9 | Polynomials and the factor theorem | 40 min | ✅ | 5 | — | ✅ Complete |
+| 10 | Functions and graph transformations | 40 min | ✅ | 5 | — | ✅ Complete |
+| 11 | Binomial expansion | 40 min | ✅ | 5 | — | ✅ Complete |
+| 12 | Sequences and series | 40 min | ✅ | 5 | — | ✅ Complete |
+| 13 | Exponentials and logarithms | 40 min | ✅ | 5 | — | ✅ Complete |
+| 14 | Differentiation techniques | 40 min | ✅ | 5 | — | ✅ Complete |
+| 15 | Applications of differentiation | 40 min | ✅ | 5 | — | ✅ Complete |
+| 16 | Integration techniques | 40 min | ✅ | 5 | — | ✅ Complete |
+| 17 | Trigonometric identities and equations | 40 min | ✅ | 5 | — | ✅ Complete |
+| 18 | Parametric equations | 40 min | ✅ | 5 | — | ✅ Complete |
+| 19 | Numerical methods | 40 min | ✅ | 5 | — | ✅ Complete |
+| 20 | Vectors | 40 min | ✅ | 5 | — | ✅ Complete |
+| 21 | Probability and the binomial distribution | 40 min | ✅ | 5 | — | ✅ Complete |
+| 22 | The normal distribution | 40 min | ✅ | 5 | — | ✅ Complete |
+| 23 | Statistical hypothesis testing | 40 min | ✅ | 5 | — | ✅ Complete |
+| 24 | Moments and friction | 40 min | ✅ | 5 | — | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
@@ -1315,32 +1315,32 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 <details><summary><b>Physics</b> (A-Level) — ✅ Complete · 24 topics</summary>
 
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Mechanics | 40 min | ✅ | 5 | ✅ Complete |
-| 2 | Materials | 40 min | ✅ | 5 | ✅ Complete |
-| 3 | Waves | 40 min | ✅ | 5 | ✅ Complete |
-| 4 | Electricity | 40 min | ✅ | 5 | ✅ Complete |
-| 5 | Fields | 40 min | ✅ | 5 | ✅ Complete |
-| 6 | Nuclear and particle physics | 40 min | ✅ | 5 | ✅ Complete |
-| 7 | Practical skills | 40 min | ✅ | 5 | ✅ Complete |
-| 8 | Projectile motion | 40 min | ✅ | 5 | ✅ Complete |
-| 9 | Circular motion | 40 min | ✅ | 5 | ✅ Complete |
-| 10 | Simple harmonic motion | 40 min | ✅ | 5 | ✅ Complete |
-| 11 | Thermal physics | 40 min | ✅ | 5 | ✅ Complete |
-| 12 | Ideal gases and kinetic theory | 40 min | ✅ | 5 | ✅ Complete |
-| 13 | Gravitational fields and orbits | 40 min | ✅ | 5 | ✅ Complete |
-| 14 | Electric fields | 40 min | ✅ | 5 | ✅ Complete |
-| 15 | Capacitors | 40 min | ✅ | 5 | ✅ Complete |
-| 16 | Magnetic fields and forces | 40 min | ✅ | 5 | ✅ Complete |
-| 17 | Electromagnetic induction | 40 min | ✅ | 5 | ✅ Complete |
-| 18 | Alternating current | 40 min | ✅ | 5 | ✅ Complete |
-| 19 | The photoelectric effect and photons | 40 min | ✅ | 5 | ✅ Complete |
-| 20 | Energy levels and wave–particle duality | 40 min | ✅ | 5 | ✅ Complete |
-| 21 | Radioactive decay | 40 min | ✅ | 5 | ✅ Complete |
-| 22 | Nuclear energy: fission and fusion | 40 min | ✅ | 5 | ✅ Complete |
-| 23 | Astrophysics and cosmology | 40 min | ✅ | 5 | ✅ Complete |
-| 24 | Medical physics | 40 min | ✅ | 5 | ✅ Complete |
+| # | Topic | Time | Lesson | Practice | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Mechanics | 40 min | ✅ | 5 | — | ✅ Complete |
+| 2 | Materials | 40 min | ✅ | 5 | — | ✅ Complete |
+| 3 | Waves | 40 min | ✅ | 5 | — | ✅ Complete |
+| 4 | Electricity | 40 min | ✅ | 5 | — | ✅ Complete |
+| 5 | Fields | 40 min | ✅ | 5 | — | ✅ Complete |
+| 6 | Nuclear and particle physics | 40 min | ✅ | 5 | — | ✅ Complete |
+| 7 | Practical skills | 40 min | ✅ | 5 | — | ✅ Complete |
+| 8 | Projectile motion | 40 min | ✅ | 5 | — | ✅ Complete |
+| 9 | Circular motion | 40 min | ✅ | 5 | — | ✅ Complete |
+| 10 | Simple harmonic motion | 40 min | ✅ | 5 | — | ✅ Complete |
+| 11 | Thermal physics | 40 min | ✅ | 5 | — | ✅ Complete |
+| 12 | Ideal gases and kinetic theory | 40 min | ✅ | 5 | — | ✅ Complete |
+| 13 | Gravitational fields and orbits | 40 min | ✅ | 5 | — | ✅ Complete |
+| 14 | Electric fields | 40 min | ✅ | 5 | — | ✅ Complete |
+| 15 | Capacitors | 40 min | ✅ | 5 | — | ✅ Complete |
+| 16 | Magnetic fields and forces | 40 min | ✅ | 5 | — | ✅ Complete |
+| 17 | Electromagnetic induction | 40 min | ✅ | 5 | — | ✅ Complete |
+| 18 | Alternating current | 40 min | ✅ | 5 | — | ✅ Complete |
+| 19 | The photoelectric effect and photons | 40 min | ✅ | 5 | — | ✅ Complete |
+| 20 | Energy levels and wave–particle duality | 40 min | ✅ | 5 | — | ✅ Complete |
+| 21 | Radioactive decay | 40 min | ✅ | 5 | — | ✅ Complete |
+| 22 | Nuclear energy: fission and fusion | 40 min | ✅ | 5 | — | ✅ Complete |
+| 23 | Astrophysics and cosmology | 40 min | ✅ | 5 | — | ✅ Complete |
+| 24 | Medical physics | 40 min | ✅ | 5 | — | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 

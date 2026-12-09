@@ -3561,6 +3561,23 @@ CREATE TABLE IF NOT EXISTS sys_job_heartbeats (
   PRIMARY KEY (job)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+-- 238_create_sm_quiz_results
+CREATE TABLE IF NOT EXISTS sm_quiz_results (
+  learner_id CHAR(36) NOT NULL,
+  level_code VARCHAR(20) NOT NULL,
+  subject_code VARCHAR(40) NOT NULL,
+  topic_code VARCHAR(60) NOT NULL,
+  org_id CHAR(36) NOT NULL,
+  attempts SMALLINT UNSIGNED NOT NULL DEFAULT 0,
+  best_pct TINYINT UNSIGNED NOT NULL DEFAULT 0,
+  last_pct TINYINT UNSIGNED NOT NULL DEFAULT 0,
+  passed_at DATETIME(3) NULL,
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (learner_id, level_code, subject_code, topic_code),
+  KEY ix_sqr_org (org_id),
+  CONSTRAINT fk_sqr_learner FOREIGN KEY (learner_id) REFERENCES prf_learner_profiles(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 -- Mark these migrations as applied
 INSERT INTO sys_migrations (version, name, checksum) VALUES
   ('001', '001_create_sys_migrations', '5abb5fc363557394c78e7a0c7678f5b588d6bd4ff8998f158affb8f20e6258f4'),
@@ -3799,4 +3816,5 @@ INSERT INTO sys_migrations (version, name, checksum) VALUES
   ('234', '234_alter_en_payouts_bonus', '77841e299cf2e2c0b081c47506f6e1a7eb892a7185ec162104d3fe71b3374bd8'),
   ('235', '235_create_en_payout_kyc', '860e03f1cafd0229dfd8b022c4ac728f59e3e1c9615d5b00630ab4a811f26632'),
   ('236', '236_create_sys_rate_limits', '059fb85440a051aac797472cef8443da18db221e3fd2ed85ce6ce079a9070285'),
-  ('237', '237_create_sys_job_heartbeats', '1f41fa5ed186847331d8faadd491248e6ca4352a73e6951f43139114bb4a4b51');
+  ('237', '237_create_sys_job_heartbeats', '1f41fa5ed186847331d8faadd491248e6ca4352a73e6951f43139114bb4a4b51'),
+  ('238', '238_create_sm_quiz_results', '504fcbf6a5bb3f6948b05eb8b5f55ba2f12ae6c65992fc82296f7e52d74ec284');

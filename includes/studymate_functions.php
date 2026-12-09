@@ -21,6 +21,8 @@ const SM_REVIEW_SET = 10;
 const SM_BAND_LEVEL = ['little' => 'elementary', 'junior' => 'elementary', 'teen' => 'middle-school', 'senior' => 'high-school'];
 const SM_STAGES = ['elementary' => ['p1-2', 'p3-4', 'p5-6']];   // class groups, youngest first
 const SM_GAP_EARLIER = 3;                                        // gap check: questions from each earlier class group
+const SM_ROUND = 5;                                              // practice is answered in rounds of this many questions
+const SM_QUIZ_SIZE = [8, 10];                                    // end-of-topic quiz: at least 8, at most 10 questions
 
 /** The class groups of a level (Elementary: Primary 1–2, 3–4, 5–6), or [] for levels taught as one block. */
 function sm_stages(string $level): array
@@ -130,6 +132,25 @@ function sm_topic(array $subject, string $code): array
 function sm_topic_has_content(array $topic): bool
 {
     return isset($topic['lesson'], $topic['practice']) && $topic['practice'] !== [];
+}
+
+/** Does the topic have an end-of-topic quiz (its own questions, never the practice ones)? */
+function sm_topic_has_quiz(array $topic): bool
+{
+    return sm_topic_has_content($topic) && count((array) ($topic['quiz'] ?? [])) >= SM_QUIZ_SIZE[0];
+}
+
+/** How many practice rounds (of SM_ROUND questions) a topic has. */
+function sm_practice_rounds(array $topic): int
+{
+    return max(1, (int) ceil(count((array) ($topic['practice'] ?? [])) / SM_ROUND));
+}
+
+/** The practice questions of one round (1-based), keyed by their index in the topic's practice list. */
+function sm_round_items(array $topic, int $round): array
+{
+    $round = max(1, min($round, sm_practice_rounds($topic)));
+    return array_slice((array) $topic['practice'], ($round - 1) * SM_ROUND, SM_ROUND, true);
 }
 
 /** Can this learner open the topic at this index? Free = the first topic (and the first of each class group); Pro+ = all. */
@@ -252,15 +273,20 @@ function sm_complete_lesson(?array $profile, string $level, string $subject, str
  * Mark a practice set. Every answer is logged (for accuracy in reports); ≥ 80% masters the topic.
  * @return array{ok:bool, error?:string, correct?:int, total?:int, pct?:int, mastered?:bool, newly_mastered?:bool, results?:array}
  */
-function sm_submit_practice(?array $profile, string $level, string $subject, string $topic, array $answers, ?string $clientId = null): array
+function sm_submit_practice(?array $profile, string $level, string $subject, string $topic, array $answers, ?string $clientId = null, ?int $round = null): array
 {
     $r = sm_resolve($profile, $level, $subject, $topic);
     if (!$r['ok']) {
         return $r;
     }
-    $items = $r['topic']['practice'];
     $answered = array_filter($answers, fn ($a) => $a !== '' && $a !== null);
-    if (count($answered) < count($items)) {
+    if ($round === null && count($answered) >= count($r['topic']['practice'])) {
+        $items = $r['topic']['practice'];   // the whole set (offline sync and older forms)
+    } else {
+        $round ??= $answered === [] ? 1 : intdiv((int) min(array_keys($answered)), SM_ROUND) + 1;
+        $items = sm_round_items($r['topic'], $round);
+    }
+    if (count(array_intersect_key($answered, $items)) < count($items)) {
         return ['ok' => false, 'error' => t('learner.answer_all')];
     }
     $results = [];
@@ -292,7 +318,57 @@ function sm_submit_practice(?array $profile, string $level, string $subject, str
         }
     });
     class_assignment_record($profile, 'studymate', "$level/$subject/$topic", $pct, $mastered);
-    return ['ok' => true, 'correct' => $correct, 'total' => count($items), 'pct' => $pct, 'mastered' => $mastered, 'newly_mastered' => $newly, 'results' => $results];
+    return ['ok' => true, 'correct' => $correct, 'total' => count($items), 'pct' => $pct, 'mastered' => $mastered, 'newly_mastered' => $newly, 'results' => $results,
+        'round' => $round];
+}
+
+/**
+ * Mark an end-of-topic quiz: its own questions, no hints, every question answered. 80% or more passes; the best and last
+ * score are kept per learner and topic (sm_quiz_results) and each answer is a learning event.
+ */
+function sm_submit_quiz(?array $profile, string $level, string $subject, string $topic, array $answers): array
+{
+    $r = sm_resolve($profile, $level, $subject, $topic);
+    if (!$r['ok']) {
+        return $r;
+    }
+    if (!sm_topic_has_quiz($r['topic'])) {
+        return ['ok' => false, 'error' => t('learner.quiz_none')];
+    }
+    $items = $r['topic']['quiz'];
+    $answered = array_filter($answers, fn ($a) => $a !== '' && $a !== null);
+    if (count(array_intersect_key($answered, $items)) < count($items)) {
+        return ['ok' => false, 'error' => t('learner.answer_all')];
+    }
+    $results = [];
+    $correct = 0;
+    foreach ($items as $i => $q) {
+        $given = (int) $answers[$i];
+        $ok = $given === (int) $q['answer'];
+        $correct += $ok ? 1 : 0;
+        $results[$i] = ['given' => $given, 'correct' => $ok];
+    }
+    $pct = (int) round(100 * $correct / count($items));
+    $passed = $pct >= SM_MASTERY_PCT;
+    db_tx(function () use ($profile, $level, $subject, $topic, $pct, $passed, $items, $results, $r): void {
+        db_exec('INSERT INTO sm_quiz_results (learner_id, level_code, subject_code, topic_code, org_id, attempts, best_pct, last_pct, passed_at)
+                 VALUES (?, ?, ?, ?, ?, 1, ?, ?, ' . ($passed ? 'CURRENT_TIMESTAMP(3)' : 'NULL') . ')
+                 ON DUPLICATE KEY UPDATE attempts = attempts + 1, best_pct = GREATEST(best_pct, VALUES(best_pct)), last_pct = VALUES(last_pct),
+                                         passed_at = COALESCE(passed_at, VALUES(passed_at))',
+            [$profile['id'], $level, $subject, $topic, $profile['org_id'], $pct, $pct]);
+        foreach ($items as $i => $q) {
+            learning_event($profile, 'studymate', 'attempted', 'quiz_item', "$subject:$topic:quiz:$i", $results[$i]['correct'], null, 45000, ['subject' => $subject, 'level' => $level]);
+        }
+        learning_event($profile, 'studymate', 'completed', 'quiz', "$subject:$topic", $passed, (float) $pct, 0, ['subject' => $subject, 'level' => $level, 'title' => $r['topic']['title']]);
+    });
+    return ['ok' => true, 'correct' => $correct, 'total' => count($items), 'pct' => $pct, 'passed' => $passed, 'results' => $results];
+}
+
+/** A learner's quiz results in one subject, keyed by topic code. */
+function sm_quiz_results(string $learnerId, string $level, string $subject): array
+{
+    return array_column(db_all('SELECT topic_code, attempts, best_pct, last_pct, passed_at FROM sm_quiz_results WHERE learner_id = ? AND level_code = ? AND subject_code = ?',
+        [$learnerId, $level, $subject]), null, 'topic_code');
 }
 
 /** Check every subject.json: structure, answer indexes, at least 5 practice items per full topic. Returns problems. */
@@ -336,13 +412,24 @@ function sm_validate_content(): array
             if ($d['status'] === 'full' && !sm_topic_has_content($t)) {
                 $problems[] = "$name/{$t['code']}: full subject topic without lesson and practice";
             }
-            foreach ($t['practice'] ?? [] as $i => $q) {
-                if (!isset($q['q'], $q['options'], $q['answer'], $q['hint'], $q['explain']) || !isset($q['options'][$q['answer']])) {
-                    $problems[] = "$name/{$t['code']}#$i: practice item incomplete or answer out of range";
+            foreach (['practice', 'quiz'] as $set) {
+                foreach ($t[$set] ?? [] as $i => $q) {
+                    if (!isset($q['q'], $q['options'], $q['answer'], $q['hint'], $q['explain']) || !isset($q['options'][$q['answer']])
+                        || count($q['options']) !== count(array_unique($q['options']))) {
+                        $problems[] = "$name/{$t['code']}#$set$i: $set item incomplete, answer out of range or options repeated";
+                    }
                 }
             }
             if (sm_topic_has_content($t) && count($t['practice']) < 5) {
                 $problems[] = "$name/{$t['code']}: fewer than 5 practice items";
+            }
+            $quiz = count((array) ($t['quiz'] ?? []));
+            if ($quiz > 0 && ($quiz < SM_QUIZ_SIZE[0] || $quiz > SM_QUIZ_SIZE[1])) {
+                $problems[] = "$name/{$t['code']}: an end-of-topic quiz has " . SM_QUIZ_SIZE[0] . '–' . SM_QUIZ_SIZE[1] . ' questions';
+            }
+            $stems = array_map(fn ($q) => mb_strtolower(trim((string) ($q['q'] ?? ''))), array_merge((array) ($t['practice'] ?? []), (array) ($t['quiz'] ?? [])));
+            if (count($stems) !== count(array_unique($stems))) {
+                $problems[] = "$name/{$t['code']}: the same question appears twice (practice and quiz must all differ)";
             }
         }
     }

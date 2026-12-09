@@ -337,6 +337,45 @@ composer test
 | `composer user:create -- --email=… --name=… --role=staff --staff=admin` | `php scripts/create-user.php …` | Create an invited account (staff, judge, sponsor, author) |
 
 Arguments after `--` are passed to the script.
+
+### Load the demo data with Composer
+
+Run these from the project folder (where `composer.json` is). They use the `DB_*` values in `.env`, so the database server must be running and the database must exist.
+
+**First time on a new machine:** one command creates `.env` with a random `APP_KEY`, applies the migrations and loads the demo data.
+
+```bash
+composer setup
+```
+
+**An empty or new database:** create the tables first, then load the demo data.
+
+```bash
+composer migrate
+```
+
+```bash
+composer seed-demo
+```
+
+**Start the site** and open http://localhost:8080:
+
+```bash
+composer serve
+```
+
+**Check which migrations are applied:**
+
+```bash
+composer migrate:status
+```
+
+Good to know:
+
+- `composer seed-demo` runs `php scripts/db-seed.php --demo`: the reference data (prices, levels, courses, exams) plus the demo accounts and sample data. Run it again at any time to reset the demo passwords and unlock the demo accounts.
+- With `APP_ENV=production` it refuses to load demo data. On a live site use `composer seed`, which loads the reference data only.
+- A database made before the switch to `CHAR(36)` IDs: run `composer migrate` first. It converts the old ID columns in place, then the seed works.
+- Demo accounts sign in with one click at `/dev/login` (on by default when `APP_ENV=local`).
 ## 4. Test it by hand (10 minutes)
 
 | # | Do | Expect |

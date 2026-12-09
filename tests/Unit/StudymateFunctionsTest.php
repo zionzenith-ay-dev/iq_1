@@ -183,4 +183,36 @@ final class StudymateFunctionsTest extends TestCase
             $this->assertSame('full', json_decode((string) file_get_contents($f), true)['status'], "$f has lessons and practice");
         }
     }
+
+    public function test_practice_is_split_into_rounds_of_five(): void
+    {
+        $q = fn (int $i): array => ['q' => "Q$i", 'options' => ['a', 'b'], 'answer' => 0, 'hint' => '', 'explain' => ''];
+        $topic = ['lesson' => [], 'practice' => array_map($q, range(0, 14))];
+        $this->assertSame(3, sm_practice_rounds($topic));
+        $this->assertSame([5, 6, 7, 8, 9], array_keys(sm_round_items($topic, 2)), 'a round keeps the item indexes (spaced review uses them)');
+        $this->assertSame([10, 11, 12, 13, 14], array_keys(sm_round_items($topic, 9)), 'a round past the end is the last round');
+        $this->assertSame(1, sm_practice_rounds(['practice' => array_map($q, range(0, 4))]));
+    }
+
+    public function test_quiz_needs_eight_to_ten_questions(): void
+    {
+        $q = fn (int $i): array => ['q' => "Q$i", 'options' => ['a', 'b'], 'answer' => 0, 'hint' => '', 'explain' => ''];
+        $topic = ['lesson' => [], 'practice' => array_map($q, range(0, 4))];
+        $this->assertFalse(sm_topic_has_quiz($topic));
+        $this->assertFalse(sm_topic_has_quiz($topic + ['quiz' => array_map($q, range(20, 26))]));
+        $this->assertTrue(sm_topic_has_quiz($topic + ['quiz' => array_map($q, range(20, 27))]));
+    }
+
+    public function test_quiz_questions_never_repeat_practice_questions(): void
+    {
+        foreach (glob(IQS_ROOT . '/content/studymate/*/*/subject.json') ?: [] as $f) {
+            foreach (json_decode((string) file_get_contents($f), true)['topics'] as $t) {
+                if (!isset($t['quiz'])) {
+                    continue;
+                }
+                $this->assertGreaterThanOrEqual(8, count($t['quiz']), "$f {$t['code']}");
+                $this->assertSame([], array_intersect(array_column($t['quiz'], 'q'), array_column($t['practice'], 'q')), "$f {$t['code']}");
+            }
+        }
+    }
 }

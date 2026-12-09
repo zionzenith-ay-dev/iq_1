@@ -1,7 +1,8 @@
 <?php
 /**
- * IQSkool — StudyMate practice (/learn/studymate/practice?level=&subject=&topic=): a topic's question set with hints,
- * marked with explanations; ≥ 80% masters the topic. Without a topic: topics to practise next. Roles: learner · Step 1.2
+ * IQSkool — StudyMate practice (/learn/studymate/practice?level=&subject=&topic=&round=): a topic's questions with hints,
+ * answered in rounds of 5 and marked with explanations; ≥ 80% in a round masters the topic. Without a topic: topics to
+ * practise next. Roles: learner · Step 1.2
  */
 declare(strict_types=1);
 
@@ -34,7 +35,11 @@ dashboard_page('/learn/studymate/practice', function (array $user): void {
     $key = "$level/$subject/$topic";
     $result = $_SESSION['sm_result'][$key] ?? null;
     unset($_SESSION['sm_result'][$key]);
-    $nextTopic = $s['topics'][$r['index'] + 1] ?? null; ?>
+    $nextTopic = $s['topics'][$r['index'] + 1] ?? null;
+    $rounds = sm_practice_rounds($tp);
+    $round = max(1, min($rounds, (int) ($result['round'] ?? ($_GET['round'] ?? 1))));
+    $items = sm_round_items($tp, $round);
+    $roundUrl = fn (int $n): string => sm_url('practice', $level, $subject, $topic) . '&round=' . $n . '#practice'; ?>
   <section class="panel" id="practice">
     <?php view('partials/band-theme', ['target' => '#practice form']); ?>
     <p class="eyebrow"><a href="<?= e($back) ?>"><?= e($s['title']) ?></a> · <a href="<?= e(sm_url('lesson', $level, $subject, $topic)) ?>"><?= e(t('learner.open_lesson')) ?></a></p>
@@ -42,10 +47,12 @@ dashboard_page('/learn/studymate/practice', function (array $user): void {
     <?php if ($result): ?>
       <div class="alert alert--<?= $result['mastered'] ? 'success' : 'warning' ?>" role="status"><strong><?= e(t('learner.result', ['correct' => $result['correct'], 'total' => $result['total'], 'pct' => $result['pct']])) ?></strong>
         <?= e($result['mastered'] ? t('learner.result_mastered') : t('learner.result_keep')) ?></div>
-    <?php else: ?><p class="muted"><?= e(t('learner.practice_lead', ['n' => count($tp['practice'])])) ?></p><?php endif; ?>
+    <?php else: ?><p class="muted"><?= e(t($rounds > 1 ? 'learner.round_lead' : 'learner.practice_lead', ['n' => count($items)])) ?></p><?php endif; ?>
+    <?php if ($rounds > 1): ?><nav class="chips" aria-label="<?= e(t('learner.rounds_label')) ?>"><?php for ($n = 1; $n <= $rounds; $n++): ?>
+      <a class="chip<?= $n === $round ? ' chip--win' : '' ?>" href="<?= e($roundUrl($n)) ?>"<?= $n === $round ? ' aria-current="page"' : '' ?>><?= e(t('learner.round_n', ['n' => $n, 'total' => $rounds])) ?></a><?php endfor; ?></nav><?php endif; ?>
     <form class="form" method="post" action="/handlers/studymate-practice-submit"><?= csrf_field() ?>
-      <input type="hidden" name="level" value="<?= e($level) ?>"><input type="hidden" name="subject" value="<?= e($subject) ?>"><input type="hidden" name="topic" value="<?= e($topic) ?>">
-      <?php foreach ($tp['practice'] as $qi => $q): $res = $result['results'][$qi] ?? null; ?>
+      <input type="hidden" name="level" value="<?= e($level) ?>"><input type="hidden" name="subject" value="<?= e($subject) ?>"><input type="hidden" name="topic" value="<?= e($topic) ?>"><input type="hidden" name="round" value="<?= e($round) ?>">
+      <?php foreach ($items as $qi => $q): $res = $result['results'][$qi] ?? null; ?>
         <fieldset class="quiz-q<?= $res ? ($res['correct'] ? ' is-correct' : ' is-wrong') : '' ?>">
           <legend><?= e(($qi + 1) . '. ' . $q['q']) ?></legend>
           <?php foreach ($q['options'] as $oi => $opt): ?>
@@ -55,7 +62,9 @@ dashboard_page('/learn/studymate/practice', function (array $user): void {
           <?php else: ?><details><summary><?= e(t('learner.hint')) ?></summary><p class="quiz-q__why"><?= e($q['hint']) ?></p></details><?php endif; ?>
         </fieldset>
       <?php endforeach; ?>
+      <?php if ($result && sm_topic_has_quiz($tp)): ?><p class="callout"><?= e(t('learner.quiz_after_practice')) ?> <a href="<?= e(sm_url('quiz', $level, $subject, $topic)) ?>"><?= e(t('learner.open_quiz')) ?></a></p><?php endif; ?>
       <div class="form-actions"><button class="btn btn--primary" type="submit"><?= e(t($result ? 'learner.try_again' : 'learner.check')) ?></button>
+        <?php if ($result && $round < $rounds): ?><a class="btn btn--secondary" href="<?= e($roundUrl($round + 1)) ?>"><?= e(t('learner.round_next')) ?></a><?php endif; ?>
         <?php if ($result && $result['mastered'] && $nextTopic && sm_topic_has_content($nextTopic) && sm_can_open($profile, $r['index'] + 1, $s)): ?>
           <a class="btn btn--secondary" href="<?= e(sm_url('lesson', $level, $subject, $nextTopic['code'])) ?>"><?= e(t('learner.next_topic')) ?>: <?= e($nextTopic['title']) ?></a><?php endif; ?>
         <a class="btn btn--ghost" href="<?= e($back) ?>"><?= e(t('learner.back_subject', ['subject' => $s['title']])) ?></a></div>
