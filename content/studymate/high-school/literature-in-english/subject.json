@@ -16,7 +16,6 @@
   ],
   "coming_later": [
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)",
     "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
@@ -117,6 +116,224 @@
           "answer": 1,
           "hint": "Nigerian novelist, 1958.",
           "explain": "Chinua Achebe."
+        },
+        {
+          "q": "A novel is…",
+          "options": [
+            "a long work of prose fiction",
+            "a short poem",
+            "a stage play",
+            "a biography only"
+          ],
+          "answer": 0,
+          "hint": "Forms.",
+          "explain": "Long fiction."
+        },
+        {
+          "q": "The exposition of a plot…",
+          "options": [
+            "resolves the conflict",
+            "introduces characters and setting",
+            "ends the story",
+            "is the climax"
+          ],
+          "answer": 1,
+          "hint": "Plot.",
+          "explain": "Opening."
+        },
+        {
+          "q": "The falling action comes…",
+          "options": [
+            "before the exposition",
+            "at the very start",
+            "instead of the climax",
+            "after the climax"
+          ],
+          "answer": 3,
+          "hint": "Plot.",
+          "explain": "After peak."
+        },
+        {
+          "q": "Conflict between a character and society is…",
+          "options": [
+            "external conflict",
+            "internal conflict",
+            "no conflict",
+            "a resolution"
+          ],
+          "answer": 0,
+          "hint": "Conflict.",
+          "explain": "Outside forces."
+        },
+        {
+          "q": "A struggle within a character's mind is…",
+          "options": [
+            "internal conflict",
+            "external conflict",
+            "setting",
+            "exposition"
+          ],
+          "answer": 0,
+          "hint": "Conflict.",
+          "explain": "Inner."
+        },
+        {
+          "q": "A limited third-person narrator knows the thoughts of…",
+          "options": [
+            "all characters",
+            "one character",
+            "no characters",
+            "only the reader"
+          ],
+          "answer": 1,
+          "hint": "Point of view.",
+          "explain": "One."
+        },
+        {
+          "q": "Things Fall Apart is set mainly in…",
+          "options": [
+            "Lagos",
+            "Ibadan",
+            "Umuofia",
+            "Kano"
+          ],
+          "answer": 2,
+          "hint": "Setting.",
+          "explain": "Igbo village."
+        },
+        {
+          "q": "The protagonist of Things Fall Apart is…",
+          "options": [
+            "Obierika",
+            "Unoka",
+            "Ikemefuna",
+            "Okonkwo"
+          ],
+          "answer": 3,
+          "hint": "Characters.",
+          "explain": "Okonkwo."
+        },
+        {
+          "q": "A short story usually has…",
+          "options": [
+            "few characters and a single main incident",
+            "many sub-plots",
+            "hundreds of chapters",
+            "acts and scenes"
+          ],
+          "answer": 0,
+          "hint": "Forms.",
+          "explain": "Compact."
+        },
+        {
+          "q": "Theme differs from subject because theme is…",
+          "options": [
+            "the title",
+            "the setting",
+            "the message about the subject",
+            "the plot summary"
+          ],
+          "answer": 2,
+          "hint": "Theme.",
+          "explain": "Message."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The denouement is the…",
+          "options": [
+            "final resolution of the plot",
+            "opening scene",
+            "rising action",
+            "title"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Unravelling."
+        },
+        {
+          "q": "Rising action is the part of the plot where…",
+          "options": [
+            "the story ends",
+            "characters are listed",
+            "the author is named",
+            "tension builds towards the climax"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Build-up."
+        },
+        {
+          "q": "A first-person narrator uses…",
+          "options": [
+            "\"he\" only",
+            "\"they\" only",
+            "\"I\"",
+            "no pronouns"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Narrator inside the story."
+        },
+        {
+          "q": "Okonkwo's father in Things Fall Apart is…",
+          "options": [
+            "Nwoye",
+            "Unoka",
+            "Obierika",
+            "Ezeudu"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Debtor and flute player."
+        },
+        {
+          "q": "A sub-plot is…",
+          "options": [
+            "the main plot",
+            "a secondary story line",
+            "the climax",
+            "the title"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Minor story."
+        },
+        {
+          "q": "Man against nature is a type of…",
+          "options": [
+            "internal conflict",
+            "exposition",
+            "denouement",
+            "external conflict"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Struggle with environment."
+        },
+        {
+          "q": "The atmosphere of a novel is created mainly by…",
+          "options": [
+            "page numbers",
+            "the publisher",
+            "setting and description",
+            "chapter titles only"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Mood-building."
+        },
+        {
+          "q": "An unreliable narrator…",
+          "options": [
+            "always tells the truth",
+            "knows everything",
+            "is the author",
+            "cannot be fully trusted"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Biased or limited."
         }
       ]
     },
@@ -217,6 +434,224 @@
           "answer": 1,
           "hint": "Slapstick.",
           "explain": "A farce."
+        },
+        {
+          "q": "Drama is written mainly to be…",
+          "options": [
+            "performed on stage",
+            "read silently only",
+            "sung",
+            "painted"
+          ],
+          "answer": 0,
+          "hint": "Nature.",
+          "explain": "Performance."
+        },
+        {
+          "q": "Acts in a play are divided into…",
+          "options": [
+            "chapters",
+            "stanzas",
+            "scenes",
+            "verses"
+          ],
+          "answer": 2,
+          "hint": "Structure.",
+          "explain": "Scenes."
+        },
+        {
+          "q": "A tragedy usually ends with…",
+          "options": [
+            "the downfall or death of the hero",
+            "a wedding",
+            "a joke",
+            "a celebration"
+          ],
+          "answer": 0,
+          "hint": "Types.",
+          "explain": "Downfall."
+        },
+        {
+          "q": "A comedy usually ends…",
+          "options": [
+            "in death",
+            "in war",
+            "unresolved always",
+            "happily"
+          ],
+          "answer": 3,
+          "hint": "Types.",
+          "explain": "Happy."
+        },
+        {
+          "q": "The audience is important in drama because…",
+          "options": [
+            "they write the script",
+            "plays are performed for them",
+            "they direct",
+            "they are actors"
+          ],
+          "answer": 1,
+          "hint": "Elements.",
+          "explain": "Viewers."
+        },
+        {
+          "q": "Dialogue in drama is…",
+          "options": [
+            "stage instructions",
+            "conversation between characters",
+            "narration",
+            "footnotes"
+          ],
+          "answer": 1,
+          "hint": "Elements.",
+          "explain": "Speech."
+        },
+        {
+          "q": "In The Lion and the Jewel, Sidi is…",
+          "options": [
+            "the village belle",
+            "the Bale",
+            "the schoolteacher",
+            "a wrestler"
+          ],
+          "answer": 0,
+          "hint": "Characters.",
+          "explain": "Jewel."
+        },
+        {
+          "q": "In The Lion and the Jewel, Baroka is…",
+          "options": [
+            "the schoolteacher",
+            "the Bale of Ilujinle",
+            "Sidi's father",
+            "a priest"
+          ],
+          "answer": 1,
+          "hint": "Characters.",
+          "explain": "Lion."
+        },
+        {
+          "q": "Lakunle in The Lion and the Jewel represents…",
+          "options": [
+            "traditional wisdom",
+            "religious authority",
+            "military power",
+            "shallow imitation of Western ways"
+          ],
+          "answer": 3,
+          "hint": "Characters.",
+          "explain": "Westernisation."
+        },
+        {
+          "q": "A dramatist is…",
+          "options": [
+            "a writer of plays",
+            "a novelist only",
+            "a poet only",
+            "a critic only"
+          ],
+          "answer": 0,
+          "hint": "Terms.",
+          "explain": "Playwright."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The Lion and the Jewel ends with Sidi choosing…",
+          "options": [
+            "Lakunle",
+            "Sadiku",
+            "the surveyor",
+            "Baroka"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "She marries the Bale."
+        },
+        {
+          "q": "A tragicomedy combines…",
+          "options": [
+            "tragic and comic elements",
+            "only songs",
+            "only dance",
+            "only mime"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Mixed genre."
+        },
+        {
+          "q": "Stage directions are usually written in…",
+          "options": [
+            "italics or brackets",
+            "capital letters only",
+            "footnotes",
+            "the title"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Instructions."
+        },
+        {
+          "q": "A one-act play has…",
+          "options": [
+            "five acts",
+            "a single act",
+            "no scenes ever",
+            "only a prologue"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Short play."
+        },
+        {
+          "q": "Melodrama features…",
+          "options": [
+            "realistic subtle acting",
+            "no conflict",
+            "only poetry",
+            "exaggerated emotions and stock characters"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Sensational plot."
+        },
+        {
+          "q": "The person who interprets and stages a play is the…",
+          "options": [
+            "playwright",
+            "director",
+            "critic",
+            "prompter"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Directs performance."
+        },
+        {
+          "q": "The chorus in Greek tragedy often…",
+          "options": [
+            "builds the set",
+            "sells tickets",
+            "comments on the action",
+            "plays the hero"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Commentary."
+        },
+        {
+          "q": "A play's conflict drives…",
+          "options": [
+            "the costumes only",
+            "the plot",
+            "the lighting only",
+            "the interval"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Conflict moves the story."
         }
       ]
     },
@@ -317,6 +752,224 @@
           "answer": 2,
           "hint": "Attitude.",
           "explain": "Tone."
+        },
+        {
+          "q": "A stanza is…",
+          "options": [
+            "a single word",
+            "a group of lines in a poem",
+            "a chapter",
+            "a scene"
+          ],
+          "answer": 1,
+          "hint": "Structure.",
+          "explain": "Verse paragraph."
+        },
+        {
+          "q": "A couplet is…",
+          "options": [
+            "four lines",
+            "fourteen lines",
+            "a single line",
+            "two lines that usually rhyme"
+          ],
+          "answer": 3,
+          "hint": "Structure.",
+          "explain": "Two lines."
+        },
+        {
+          "q": "A quatrain is…",
+          "options": [
+            "two lines",
+            "a stanza of four lines",
+            "six lines",
+            "eight lines"
+          ],
+          "answer": 1,
+          "hint": "Structure.",
+          "explain": "Four."
+        },
+        {
+          "q": "The speaker of a poem is the…",
+          "options": [
+            "persona",
+            "author always",
+            "reader",
+            "publisher"
+          ],
+          "answer": 0,
+          "hint": "Voice.",
+          "explain": "Persona."
+        },
+        {
+          "q": "\"Telephone Conversation\" by Wole Soyinka deals with…",
+          "options": [
+            "racial prejudice",
+            "love of nature",
+            "war heroes",
+            "childhood games"
+          ],
+          "answer": 0,
+          "hint": "Themes.",
+          "explain": "Racism."
+        },
+        {
+          "q": "A ballad is…",
+          "options": [
+            "a 14-line poem",
+            "a narrative poem often sung",
+            "a lament",
+            "a three-line poem"
+          ],
+          "answer": 1,
+          "hint": "Forms.",
+          "explain": "Story song."
+        },
+        {
+          "q": "The rhyme scheme of a poem is shown with…",
+          "options": [
+            "letters such as ABAB",
+            "numbers only",
+            "colours",
+            "symbols like #"
+          ],
+          "answer": 0,
+          "hint": "Rhyme.",
+          "explain": "Letters."
+        },
+        {
+          "q": "Imagery appeals to…",
+          "options": [
+            "only logic",
+            "the budget",
+            "grammar",
+            "the senses"
+          ],
+          "answer": 3,
+          "hint": "Devices.",
+          "explain": "Senses."
+        },
+        {
+          "q": "A refrain is…",
+          "options": [
+            "the last word",
+            "a line repeated at intervals",
+            "the title",
+            "a rhyme scheme"
+          ],
+          "answer": 1,
+          "hint": "Devices.",
+          "explain": "Repetition."
+        },
+        {
+          "q": "Negritude poetry celebrates…",
+          "options": [
+            "European empires",
+            "winter landscapes",
+            "African identity and culture",
+            "space travel"
+          ],
+          "answer": 2,
+          "hint": "African poetry.",
+          "explain": "Blackness."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "An ode is…",
+          "options": [
+            "a poem of mourning",
+            "a humorous five-line poem",
+            "a poem of praise",
+            "a 3-line poem"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Praise."
+        },
+        {
+          "q": "A limerick is…",
+          "options": [
+            "a long epic",
+            "a lament",
+            "a humorous five-line poem",
+            "a sonnet"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "AABBA."
+        },
+        {
+          "q": "A haiku has…",
+          "options": [
+            "five lines",
+            "fourteen lines",
+            "two lines",
+            "three lines"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "5-7-5 syllables."
+        },
+        {
+          "q": "Enjambment means…",
+          "options": [
+            "a pause mid-line",
+            "end rhyme",
+            "a sentence continuing into the next line",
+            "a refrain"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Run-on line."
+        },
+        {
+          "q": "A cinquain is a…",
+          "options": [
+            "two-line stanza",
+            "four-line stanza",
+            "five-line stanza",
+            "six-line stanza"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Five lines."
+        },
+        {
+          "q": "Mood in a poem is…",
+          "options": [
+            "the feeling it creates in the reader",
+            "the rhyme scheme",
+            "the poet's age",
+            "the number of stanzas"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Atmosphere."
+        },
+        {
+          "q": "An epic is…",
+          "options": [
+            "a short lyric",
+            "a long narrative poem about heroic deeds",
+            "a limerick",
+            "an advert"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Heroic poem."
+        },
+        {
+          "q": "A lyric poem mainly expresses…",
+          "options": [
+            "personal feelings",
+            "historical facts",
+            "instructions",
+            "news reports"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Emotion."
         }
       ]
     },
@@ -417,6 +1070,224 @@
           "answer": 2,
           "hint": "Softened.",
           "explain": "A euphemism."
+        },
+        {
+          "q": "\"The wind howled\" is…",
+          "options": [
+            "personification",
+            "simile",
+            "hyperbole",
+            "oxymoron"
+          ],
+          "answer": 0,
+          "hint": "Figures.",
+          "explain": "Human action."
+        },
+        {
+          "q": "\"Life is a journey\" is a…",
+          "options": [
+            "metaphor",
+            "simile",
+            "pun",
+            "onomatopoeia"
+          ],
+          "answer": 0,
+          "hint": "Figures.",
+          "explain": "Direct comparison."
+        },
+        {
+          "q": "\"Not bad at all\" meaning \"very good\" is…",
+          "options": [
+            "hyperbole",
+            "simile",
+            "euphemism",
+            "litotes"
+          ],
+          "answer": 3,
+          "hint": "Figures.",
+          "explain": "Understatement."
+        },
+        {
+          "q": "Addressing an absent person or object is…",
+          "options": [
+            "apostrophe",
+            "alliteration",
+            "irony",
+            "assonance"
+          ],
+          "answer": 0,
+          "hint": "Figures.",
+          "explain": "Address."
+        },
+        {
+          "q": "\"Peter Piper picked a peck\" shows…",
+          "options": [
+            "assonance",
+            "simile",
+            "alliteration",
+            "metaphor"
+          ],
+          "answer": 2,
+          "hint": "Sound.",
+          "explain": "Initial consonants."
+        },
+        {
+          "q": "Using part for the whole (\"all hands on deck\") is…",
+          "options": [
+            "metonymy",
+            "oxymoron",
+            "synecdoche",
+            "irony"
+          ],
+          "answer": 2,
+          "hint": "Figures.",
+          "explain": "Part–whole."
+        },
+        {
+          "q": "\"The pen is mightier than the sword\" uses…",
+          "options": [
+            "simile",
+            "alliteration",
+            "metonymy",
+            "litotes"
+          ],
+          "answer": 2,
+          "hint": "Figures.",
+          "explain": "Associated word."
+        },
+        {
+          "q": "A paradox is…",
+          "options": [
+            "a joke",
+            "a rhyme",
+            "a statement that seems contradictory but holds truth",
+            "a list"
+          ],
+          "answer": 2,
+          "hint": "Figures.",
+          "explain": "Apparent contradiction."
+        },
+        {
+          "q": "An allusion is…",
+          "options": [
+            "an exaggeration",
+            "a reference to a known person, event or text",
+            "a pun",
+            "a rhyme"
+          ],
+          "answer": 1,
+          "hint": "Figures.",
+          "explain": "Reference."
+        },
+        {
+          "q": "Anticlimax is…",
+          "options": [
+            "a build-up",
+            "a rhyme",
+            "a sudden drop from the serious to the trivial",
+            "a personification"
+          ],
+          "answer": 2,
+          "hint": "Figures.",
+          "explain": "Let-down."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "\"Her smile was as bright as the sun\" is a…",
+          "options": [
+            "metaphor",
+            "hyperbole",
+            "simile",
+            "apostrophe"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Uses \"as\"."
+        },
+        {
+          "q": "\"Deafening silence\" is an…",
+          "options": [
+            "alliteration",
+            "litotes",
+            "simile",
+            "oxymoron"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Contradictory pair."
+        },
+        {
+          "q": "\"I'm so hungry I could eat a horse\" is…",
+          "options": [
+            "litotes",
+            "euphemism",
+            "hyperbole",
+            "metonymy"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Exaggeration."
+        },
+        {
+          "q": "A pun is…",
+          "options": [
+            "a play on words with double meaning",
+            "an exaggeration",
+            "a comparison with \"like\"",
+            "a contradiction"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Wordplay."
+        },
+        {
+          "q": "\"Crown\" for the monarchy is…",
+          "options": [
+            "synecdoche",
+            "simile",
+            "alliteration",
+            "metonymy"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Associated object."
+        },
+        {
+          "q": "Climax as a figure of speech arranges ideas…",
+          "options": [
+            "randomly",
+            "in decreasing order",
+            "in increasing importance",
+            "alphabetically"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Gradation."
+        },
+        {
+          "q": "Antithesis places…",
+          "options": [
+            "similar sounds together",
+            "contrasting ideas side by side",
+            "two similes",
+            "a rhyme at the end"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "\"To err is human, to forgive divine.\""
+        },
+        {
+          "q": "Rhetorical questions are asked…",
+          "options": [
+            "to get information",
+            "in court only",
+            "to rhyme",
+            "for effect, not for answers"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Persuasion."
         }
       ]
     },
@@ -517,6 +1388,224 @@
           "answer": 2,
           "hint": "Evidence.",
           "explain": "Summaries miss detail and language."
+        },
+        {
+          "q": "Studying a set text closely means knowing its…",
+          "options": [
+            "price",
+            "printer",
+            "cover colour only",
+            "plot, characters, themes and style"
+          ],
+          "answer": 3,
+          "hint": "Approach.",
+          "explain": "Full knowledge."
+        },
+        {
+          "q": "A useful revision tool for set texts is a…",
+          "options": [
+            "crossword",
+            "blank sheet",
+            "dictionary only",
+            "chapter-by-chapter summary with quotes"
+          ],
+          "answer": 3,
+          "hint": "Revision.",
+          "explain": "Notes."
+        },
+        {
+          "q": "When answering on a set text, you should support points with…",
+          "options": [
+            "evidence from the text",
+            "opinions only",
+            "film versions",
+            "rumours"
+          ],
+          "answer": 0,
+          "hint": "Answers.",
+          "explain": "Evidence."
+        },
+        {
+          "q": "Knowing the author's background helps you understand…",
+          "options": [
+            "page numbers",
+            "printing errors",
+            "book prices",
+            "context and concerns of the text"
+          ],
+          "answer": 3,
+          "hint": "Context.",
+          "explain": "Background."
+        },
+        {
+          "q": "Set-text questions often ask you to discuss…",
+          "options": [
+            "the publisher's address",
+            "the font",
+            "themes and characterisation",
+            "the ISBN"
+          ],
+          "answer": 2,
+          "hint": "Questions.",
+          "explain": "Analysis."
+        },
+        {
+          "q": "Timelines of events in a set novel help with…",
+          "options": [
+            "spelling",
+            "rhyme",
+            "grammar only",
+            "remembering sequence"
+          ],
+          "answer": 3,
+          "hint": "Revision.",
+          "explain": "Order."
+        },
+        {
+          "q": "Comparing two characters means…",
+          "options": [
+            "describing one only",
+            "listing names",
+            "showing similarities and differences",
+            "copying passages"
+          ],
+          "answer": 2,
+          "hint": "Skills.",
+          "explain": "Compare."
+        },
+        {
+          "q": "A theme statement should be supported by…",
+          "options": [
+            "at least one specific episode from the text",
+            "the title alone",
+            "a dictionary",
+            "no evidence"
+          ],
+          "answer": 0,
+          "hint": "Answers.",
+          "explain": "Example."
+        },
+        {
+          "q": "Revising with past questions helps you…",
+          "options": [
+            "avoid the text",
+            "understand exam patterns",
+            "memorise the cover",
+            "skip themes"
+          ],
+          "answer": 1,
+          "hint": "Revision.",
+          "explain": "Practice."
+        },
+        {
+          "q": "Discussing a writer's style includes…",
+          "options": [
+            "price and size",
+            "font only",
+            "number of pages",
+            "language, imagery and narrative technique"
+          ],
+          "answer": 3,
+          "hint": "Style.",
+          "explain": "Craft."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The best way to learn a set text is to…",
+          "options": [
+            "read only the blurb",
+            "watch a trailer",
+            "skip chapters",
+            "read it fully and make notes"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Close reading."
+        },
+        {
+          "q": "When asked about a character's role, explain…",
+          "options": [
+            "their favourite food only",
+            "their height",
+            "their age only",
+            "what they contribute to plot and theme"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Function."
+        },
+        {
+          "q": "Short, accurate quotations are better because they…",
+          "options": [
+            "fill space",
+            "replace analysis",
+            "support points precisely",
+            "impress with length"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Concise evidence."
+        },
+        {
+          "q": "A character map helps you see…",
+          "options": [
+            "relationships between characters",
+            "rhyme schemes",
+            "chapter lengths",
+            "publication dates"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Connections."
+        },
+        {
+          "q": "A set-text answer that only retells the story…",
+          "options": [
+            "gets full marks",
+            "is always correct",
+            "is required",
+            "lacks analysis"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Narration isn't analysis."
+        },
+        {
+          "q": "Linking a theme to the writer's context shows…",
+          "options": [
+            "lack of knowledge",
+            "deeper understanding",
+            "irrelevance",
+            "copying"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Context adds depth."
+        },
+        {
+          "q": "Group discussion of a set text helps by…",
+          "options": [
+            "replacing reading",
+            "exposing you to different interpretations",
+            "shortening the text",
+            "ending revision"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Shared views."
+        },
+        {
+          "q": "Key episodes in a set text should be known…",
+          "options": [
+            "in detail with their significance",
+            "only by page number",
+            "only by title",
+            "vaguely"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Know events well."
         }
       ]
     },
@@ -617,6 +1706,224 @@
           "answer": 3,
           "hint": "Understand the task.",
           "explain": "Identify exactly what is asked."
+        },
+        {
+          "q": "An essay plan helps you…",
+          "options": [
+            "avoid writing",
+            "organise points logically",
+            "copy the question",
+            "skip the conclusion"
+          ],
+          "answer": 1,
+          "hint": "Planning.",
+          "explain": "Order."
+        },
+        {
+          "q": "The introduction of a literature essay should…",
+          "options": [
+            "retell the whole plot",
+            "address the question directly",
+            "list quotations only",
+            "discuss another book"
+          ],
+          "answer": 1,
+          "hint": "Structure.",
+          "explain": "Focus."
+        },
+        {
+          "q": "A topic sentence…",
+          "options": [
+            "ends the essay",
+            "states the paragraph's main point",
+            "is a quotation only",
+            "is the title"
+          ],
+          "answer": 1,
+          "hint": "Paragraphs.",
+          "explain": "Main point."
+        },
+        {
+          "q": "Analysis means explaining…",
+          "options": [
+            "how and why the writer achieves an effect",
+            "what happens only",
+            "the price of the book",
+            "the publisher"
+          ],
+          "answer": 0,
+          "hint": "Skills.",
+          "explain": "How and why."
+        },
+        {
+          "q": "The conclusion should…",
+          "options": [
+            "introduce new evidence",
+            "copy the introduction word for word",
+            "sum up the argument",
+            "be skipped"
+          ],
+          "answer": 2,
+          "hint": "Structure.",
+          "explain": "Wrap up."
+        },
+        {
+          "q": "Linking words such as \"furthermore\" help…",
+          "options": [
+            "connect ideas smoothly",
+            "confuse readers",
+            "fill space",
+            "replace evidence"
+          ],
+          "answer": 0,
+          "hint": "Style.",
+          "explain": "Cohesion."
+        },
+        {
+          "q": "Answering a different question from the one set leads to…",
+          "options": [
+            "loss of marks for relevance",
+            "higher marks",
+            "no effect",
+            "bonus points"
+          ],
+          "answer": 0,
+          "hint": "Relevance.",
+          "explain": "Irrelevance."
+        },
+        {
+          "q": "Embedding quotations means…",
+          "options": [
+            "writing quotes in a separate list",
+            "avoiding quotes",
+            "quoting whole pages",
+            "weaving short quotes into your sentences"
+          ],
+          "answer": 3,
+          "hint": "Quotations.",
+          "explain": "Integration."
+        },
+        {
+          "q": "Time management in exams means…",
+          "options": [
+            "spending all time on one answer",
+            "skipping planning",
+            "allocating time to each question",
+            "writing slowly"
+          ],
+          "answer": 2,
+          "hint": "Exams.",
+          "explain": "Allocation."
+        },
+        {
+          "q": "A balanced essay considers…",
+          "options": [
+            "only one sentence",
+            "different viewpoints where relevant",
+            "no evidence",
+            "only the plot"
+          ],
+          "answer": 1,
+          "hint": "Argument.",
+          "explain": "Balance."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The thesis of an essay is its…",
+          "options": [
+            "central argument",
+            "title",
+            "conclusion only",
+            "bibliography"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Main claim."
+        },
+        {
+          "q": "Retelling the story instead of analysing is called…",
+          "options": [
+            "criticism",
+            "narration (summary)",
+            "argument",
+            "thesis"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Common weakness."
+        },
+        {
+          "q": "Using the present tense when discussing a text is called the…",
+          "options": [
+            "past perfect",
+            "literary present",
+            "future tense",
+            "conditional"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "\"Okonkwo is proud.\""
+        },
+        {
+          "q": "A good body paragraph follows a pattern such as…",
+          "options": [
+            "Quote, Quote, Quote",
+            "Title, Name, Date",
+            "Summary only",
+            "Point, Evidence, Explanation"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "PEE structure."
+        },
+        {
+          "q": "Rereading your essay at the end helps to…",
+          "options": [
+            "add new chapters",
+            "change the question",
+            "correct errors",
+            "waste time"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Proofreading."
+        },
+        {
+          "q": "Keywords in the question should be…",
+          "options": [
+            "ignored",
+            "copied only",
+            "identified and answered",
+            "replaced"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Focus on the task."
+        },
+        {
+          "q": "Over-long quotations…",
+          "options": [
+            "guarantee marks",
+            "replace argument",
+            "waste time and reduce analysis",
+            "are required"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Keep quotes short."
+        },
+        {
+          "q": "An effective conclusion links back to…",
+          "options": [
+            "a new topic",
+            "another book",
+            "nothing",
+            "the thesis"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Close the argument."
         }
       ]
     },
@@ -715,6 +2022,224 @@
           "answer": 1,
           "hint": "Introduction.",
           "explain": "Exposition."
+        },
+        {
+          "q": "Characterisation is…",
+          "options": [
+            "the order of events",
+            "how a writer presents characters",
+            "the setting",
+            "the title"
+          ],
+          "answer": 1,
+          "hint": "Elements.",
+          "explain": "Creating characters."
+        },
+        {
+          "q": "Point of view refers to…",
+          "options": [
+            "the plot",
+            "the theme",
+            "the setting",
+            "the perspective from which a story is told"
+          ],
+          "answer": 3,
+          "hint": "Elements.",
+          "explain": "Perspective."
+        },
+        {
+          "q": "An omniscient narrator…",
+          "options": [
+            "knows all characters' thoughts",
+            "knows only one character",
+            "is a character",
+            "knows nothing"
+          ],
+          "answer": 0,
+          "hint": "Narrators.",
+          "explain": "All-knowing."
+        },
+        {
+          "q": "Plot is…",
+          "options": [
+            "the main character",
+            "the setting",
+            "the sequence of events in a story",
+            "the theme"
+          ],
+          "answer": 2,
+          "hint": "Elements.",
+          "explain": "Events."
+        },
+        {
+          "q": "Style refers to…",
+          "options": [
+            "the writer's way of using language",
+            "the story's length",
+            "the cover design",
+            "the price"
+          ],
+          "answer": 0,
+          "hint": "Elements.",
+          "explain": "Manner."
+        },
+        {
+          "q": "Suspense is…",
+          "options": [
+            "the ending",
+            "uncertainty that keeps readers eager",
+            "the setting",
+            "the narrator"
+          ],
+          "answer": 1,
+          "hint": "Elements.",
+          "explain": "Tension."
+        },
+        {
+          "q": "The resolution of a story is when…",
+          "options": [
+            "the conflict begins",
+            "the conflict is settled",
+            "characters are introduced",
+            "the climax begins"
+          ],
+          "answer": 1,
+          "hint": "Plot.",
+          "explain": "Settling."
+        },
+        {
+          "q": "The setting can affect…",
+          "options": [
+            "only the title",
+            "the mood and characters' actions",
+            "only the page count",
+            "nothing"
+          ],
+          "answer": 1,
+          "hint": "Setting.",
+          "explain": "Influence."
+        },
+        {
+          "q": "A second-person narrative uses…",
+          "options": [
+            "\"I\"",
+            "\"you\"",
+            "\"he\"",
+            "\"they\""
+          ],
+          "answer": 1,
+          "hint": "Point of view.",
+          "explain": "You."
+        },
+        {
+          "q": "A motif is…",
+          "options": [
+            "a recurring element that develops a theme",
+            "the main character",
+            "a chapter title",
+            "the narrator"
+          ],
+          "answer": 0,
+          "hint": "Elements.",
+          "explain": "Recurring image."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The climax of a plot is followed by the…",
+          "options": [
+            "exposition",
+            "falling action",
+            "rising action",
+            "prologue"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "After the peak."
+        },
+        {
+          "q": "A third-person objective narrator…",
+          "options": [
+            "reports only what can be seen and heard",
+            "reads all minds",
+            "is the hero",
+            "uses \"I\""
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Camera view."
+        },
+        {
+          "q": "The tone of a story is the…",
+          "options": [
+            "author's attitude",
+            "number of chapters",
+            "hero's age",
+            "price"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Attitude."
+        },
+        {
+          "q": "A flat character…",
+          "options": [
+            "changes greatly",
+            "has one or two traits",
+            "is complex",
+            "is the narrator always"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Simple character."
+        },
+        {
+          "q": "In medias res means starting…",
+          "options": [
+            "in the middle of the action",
+            "at the beginning of time",
+            "at the end",
+            "with the title"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Mid-action opening."
+        },
+        {
+          "q": "Diction refers to…",
+          "options": [
+            "sentence length",
+            "chapter order",
+            "plot twists",
+            "the writer's choice of words"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Word choice."
+        },
+        {
+          "q": "A story's plot structure is often shown as…",
+          "options": [
+            "a pie chart",
+            "Freytag's pyramid",
+            "a Venn diagram",
+            "a map"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Exposition to denouement."
+        },
+        {
+          "q": "Verisimilitude means…",
+          "options": [
+            "fantasy",
+            "rhyme",
+            "the appearance of being true or real",
+            "satire"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Realism."
         }
       ]
     },
@@ -813,6 +2338,224 @@
           "answer": 0,
           "hint": "Change.",
           "explain": "Dynamic."
+        },
+        {
+          "q": "Direct characterisation is when…",
+          "options": [
+            "we infer from actions",
+            "we guess",
+            "nothing is said",
+            "the writer tells us what a character is like"
+          ],
+          "answer": 3,
+          "hint": "Methods.",
+          "explain": "Telling."
+        },
+        {
+          "q": "Indirect characterisation reveals a character through…",
+          "options": [
+            "actions, speech and others' reactions",
+            "the narrator stating traits",
+            "the title",
+            "the cover"
+          ],
+          "answer": 0,
+          "hint": "Methods.",
+          "explain": "Showing."
+        },
+        {
+          "q": "A round character is…",
+          "options": [
+            "complex and developed",
+            "simple and unchanging",
+            "unnamed",
+            "the narrator always"
+          ],
+          "answer": 0,
+          "hint": "Types.",
+          "explain": "Complex."
+        },
+        {
+          "q": "A static character…",
+          "options": [
+            "changes greatly",
+            "is always the hero",
+            "is always the villain",
+            "does not change"
+          ],
+          "answer": 3,
+          "hint": "Types.",
+          "explain": "Unchanging."
+        },
+        {
+          "q": "A stock character is…",
+          "options": [
+            "a stereotyped character type",
+            "a unique character",
+            "the narrator",
+            "the author"
+          ],
+          "answer": 0,
+          "hint": "Types.",
+          "explain": "Stereotype."
+        },
+        {
+          "q": "The protagonist is…",
+          "options": [
+            "the villain always",
+            "a minor character",
+            "the main character",
+            "the setting"
+          ],
+          "answer": 2,
+          "hint": "Roles.",
+          "explain": "Main."
+        },
+        {
+          "q": "A character's motivation is…",
+          "options": [
+            "their appearance",
+            "their name",
+            "the reason for their actions",
+            "their age"
+          ],
+          "answer": 2,
+          "hint": "Analysis.",
+          "explain": "Why."
+        },
+        {
+          "q": "A confidant is a character who…",
+          "options": [
+            "the protagonist confides in",
+            "opposes the hero",
+            "narrates",
+            "dies first"
+          ],
+          "answer": 0,
+          "hint": "Roles.",
+          "explain": "Trusted friend."
+        },
+        {
+          "q": "An anti-hero is a protagonist who…",
+          "options": [
+            "is perfect",
+            "is the villain only",
+            "never appears",
+            "lacks conventional heroic qualities"
+          ],
+          "answer": 3,
+          "hint": "Types.",
+          "explain": "Unheroic hero."
+        },
+        {
+          "q": "Characters' names can suggest…",
+          "options": [
+            "the setting only",
+            "their traits or roles",
+            "the plot ending",
+            "nothing ever"
+          ],
+          "answer": 1,
+          "hint": "Methods.",
+          "explain": "Telling names."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A dynamic character…",
+          "options": [
+            "never changes",
+            "is always flat",
+            "changes during the story",
+            "has no role"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Growth."
+        },
+        {
+          "q": "Speech reveals character through…",
+          "options": [
+            "what and how they speak",
+            "their height",
+            "the book's price",
+            "the publisher"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Dialogue as evidence."
+        },
+        {
+          "q": "Ikemefuna in Things Fall Apart is…",
+          "options": [
+            "a boy given to Umuofia as compensation",
+            "Okonkwo's father",
+            "a missionary",
+            "a District Commissioner"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Hostage from Mbaino."
+        },
+        {
+          "q": "A tragic hero usually has…",
+          "options": [
+            "no flaws",
+            "no conflict",
+            "a happy ending",
+            "a fatal flaw"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Hamartia."
+        },
+        {
+          "q": "A minor character mainly…",
+          "options": [
+            "supports the main action",
+            "drives the whole plot alone",
+            "is the narrator always",
+            "has no purpose"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Supporting role."
+        },
+        {
+          "q": "Comparing what a character says and does can reveal…",
+          "options": [
+            "the setting",
+            "the publisher",
+            "the rhyme scheme",
+            "hypocrisy or sincerity"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Contradictions."
+        },
+        {
+          "q": "Characterisation through appearance describes…",
+          "options": [
+            "what others think only",
+            "the theme",
+            "how a character looks",
+            "the setting"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Physical details."
+        },
+        {
+          "q": "Nwoye in Things Fall Apart eventually…",
+          "options": [
+            "becomes a warrior chief",
+            "kills Okonkwo",
+            "converts to Christianity",
+            "leaves for Lagos"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Breaks with his father."
         }
       ]
     },
@@ -911,6 +2654,224 @@
           "answer": 0,
           "hint": "Letters.",
           "explain": "An epistolary novel."
+        },
+        {
+          "q": "Flashback is…",
+          "options": [
+            "a return to earlier events",
+            "a hint of future events",
+            "a story within a story",
+            "a letter"
+          ],
+          "answer": 0,
+          "hint": "Techniques.",
+          "explain": "Past."
+        },
+        {
+          "q": "Foreshadowing helps to…",
+          "options": [
+            "end the story",
+            "introduce rhyme",
+            "prepare readers for later events",
+            "name characters"
+          ],
+          "answer": 2,
+          "hint": "Techniques.",
+          "explain": "Hints."
+        },
+        {
+          "q": "An epistolary novel is told through…",
+          "options": [
+            "dialogue only",
+            "poems",
+            "letters",
+            "songs"
+          ],
+          "answer": 2,
+          "hint": "Techniques.",
+          "explain": "Letters."
+        },
+        {
+          "q": "A frame narrative is…",
+          "options": [
+            "a poem within a play",
+            "a story within a story",
+            "a chapter title",
+            "a single flashback"
+          ],
+          "answer": 1,
+          "hint": "Techniques.",
+          "explain": "Frame."
+        },
+        {
+          "q": "Stream of consciousness presents…",
+          "options": [
+            "only dialogue",
+            "only description",
+            "a character's flow of thoughts",
+            "the author's biography"
+          ],
+          "answer": 2,
+          "hint": "Techniques.",
+          "explain": "Thoughts."
+        },
+        {
+          "q": "Multiple narrators allow…",
+          "options": [
+            "only one view",
+            "different perspectives on events",
+            "no conflict",
+            "shorter books only"
+          ],
+          "answer": 1,
+          "hint": "Techniques.",
+          "explain": "Perspectives."
+        },
+        {
+          "q": "Linear narration presents events…",
+          "options": [
+            "in chronological order",
+            "backwards",
+            "randomly",
+            "through letters only"
+          ],
+          "answer": 0,
+          "hint": "Techniques.",
+          "explain": "Order."
+        },
+        {
+          "q": "A cliffhanger ends a chapter…",
+          "options": [
+            "at a moment of suspense",
+            "with a resolution",
+            "with a summary",
+            "with an index"
+          ],
+          "answer": 0,
+          "hint": "Techniques.",
+          "explain": "Suspense."
+        },
+        {
+          "q": "Dramatic irony in a novel occurs when…",
+          "options": [
+            "characters know more than readers",
+            "nobody knows",
+            "the author is unknown",
+            "readers know more than characters"
+          ],
+          "answer": 3,
+          "hint": "Techniques.",
+          "explain": "Reader knows."
+        },
+        {
+          "q": "Mariama Bâ wrote…",
+          "options": [
+            "So Long a Letter",
+            "Things Fall Apart",
+            "The Lion and the Jewel",
+            "Purple Hibiscus"
+          ],
+          "answer": 0,
+          "hint": "Authors.",
+          "explain": "Bâ."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A flash-forward shows…",
+          "options": [
+            "past events",
+            "a letter",
+            "a dream only",
+            "events that will happen later"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Future scene."
+        },
+        {
+          "q": "Interior monologue presents…",
+          "options": [
+            "stage directions",
+            "letters",
+            "a character's inner thoughts directly",
+            "footnotes"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Inner voice."
+        },
+        {
+          "q": "Non-linear narration…",
+          "options": [
+            "is always chronological",
+            "presents events out of order",
+            "uses only letters",
+            "has no plot"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Shuffled time."
+        },
+        {
+          "q": "A narrative hook is…",
+          "options": [
+            "an opening that grabs interest",
+            "the ending",
+            "the index",
+            "the publisher's note"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Attention grabber."
+        },
+        {
+          "q": "Purple Hibiscus is narrated by…",
+          "options": [
+            "Jaja",
+            "Aunty Ifeoma",
+            "Papa Eugene",
+            "Kambili"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "First-person narrator."
+        },
+        {
+          "q": "Juxtaposition places…",
+          "options": [
+            "contrasting scenes or ideas side by side",
+            "similar sounds together",
+            "all events in order",
+            "letters in a novel"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Contrast by placement."
+        },
+        {
+          "q": "Using a child narrator often creates…",
+          "options": [
+            "expert analysis",
+            "no emotion",
+            "innocence and irony",
+            "legal reports"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Limited understanding."
+        },
+        {
+          "q": "The narrative voice is…",
+          "options": [
+            "the plot",
+            "the setting",
+            "the title",
+            "the personality of the narrator"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Who tells it and how."
         }
       ]
     },
@@ -1009,6 +2970,224 @@
           "answer": 0,
           "hint": "Rogue.",
           "explain": "Picaresque."
+        },
+        {
+          "q": "A biography is…",
+          "options": [
+            "an autobiography",
+            "a novel",
+            "an account of someone's life written by another person",
+            "a poem"
+          ],
+          "answer": 2,
+          "hint": "Forms.",
+          "explain": "About others."
+        },
+        {
+          "q": "A fable is a short story that…",
+          "options": [
+            "records history",
+            "describes travel",
+            "teaches a moral, often with animals",
+            "is a long novel"
+          ],
+          "answer": 2,
+          "hint": "Forms.",
+          "explain": "Moral."
+        },
+        {
+          "q": "Science fiction deals with…",
+          "options": [
+            "historical facts only",
+            "religious rituals",
+            "cooking",
+            "imagined future science and technology"
+          ],
+          "answer": 3,
+          "hint": "Genres.",
+          "explain": "Future."
+        },
+        {
+          "q": "Historical fiction is set…",
+          "options": [
+            "only in the future",
+            "in a real past period",
+            "nowhere",
+            "only in dreams"
+          ],
+          "answer": 1,
+          "hint": "Genres.",
+          "explain": "Past."
+        },
+        {
+          "q": "A common concern of African novels is…",
+          "options": [
+            "culture conflict and colonialism",
+            "life on Mars",
+            "medieval Europe",
+            "Arctic exploration"
+          ],
+          "answer": 0,
+          "hint": "African novel.",
+          "explain": "Culture clash."
+        },
+        {
+          "q": "Chinua Achebe also wrote…",
+          "options": [
+            "Purple Hibiscus",
+            "The Lion and the Jewel",
+            "Arrow of God",
+            "So Long a Letter"
+          ],
+          "answer": 2,
+          "hint": "Authors.",
+          "explain": "Achebe."
+        },
+        {
+          "q": "Chimamanda Ngozi Adichie wrote…",
+          "options": [
+            "Arrow of God",
+            "Weep Not, Child",
+            "The Beautiful Ones Are Not Yet Born",
+            "Half of a Yellow Sun"
+          ],
+          "answer": 3,
+          "hint": "Authors.",
+          "explain": "Adichie."
+        },
+        {
+          "q": "Ngũgĩ wa Thiong'o is from…",
+          "options": [
+            "Kenya",
+            "Nigeria",
+            "Ghana",
+            "Senegal"
+          ],
+          "answer": 0,
+          "hint": "Authors.",
+          "explain": "Kenya."
+        },
+        {
+          "q": "The Beautiful Ones Are Not Yet Born was written by…",
+          "options": [
+            "Ngũgĩ wa Thiong'o",
+            "Ayi Kwei Armah",
+            "Chinua Achebe",
+            "Buchi Emecheta"
+          ],
+          "answer": 1,
+          "hint": "Authors.",
+          "explain": "Armah."
+        },
+        {
+          "q": "A memoir focuses on…",
+          "options": [
+            "particular experiences in the writer's life",
+            "an entire nation's history",
+            "fictional heroes",
+            "science"
+          ],
+          "answer": 0,
+          "hint": "Forms.",
+          "explain": "Recollections."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A picaresque novel follows…",
+          "options": [
+            "a detective case",
+            "a roguish hero through adventures",
+            "letters only",
+            "a royal family"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Rogue's journey."
+        },
+        {
+          "q": "Weep Not, Child was written by…",
+          "options": [
+            "Chinua Achebe",
+            "Wole Soyinka",
+            "Ngũgĩ wa Thiong'o",
+            "Ayi Kwei Armah"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Kenyan novel."
+        },
+        {
+          "q": "Buchi Emecheta wrote…",
+          "options": [
+            "Things Fall Apart",
+            "The Joys of Motherhood",
+            "Arrow of God",
+            "Weep Not, Child"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Nigerian novelist."
+        },
+        {
+          "q": "The post-independence African novel often criticises…",
+          "options": [
+            "corruption and disillusionment",
+            "space exploration",
+            "medieval kings",
+            "polar bears"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Disappointment after independence."
+        },
+        {
+          "q": "A novella is longer than a…",
+          "options": [
+            "novel",
+            "short story",
+            "epic",
+            "trilogy"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Between the two."
+        },
+        {
+          "q": "Half of a Yellow Sun is set during…",
+          "options": [
+            "the First World War",
+            "colonial conquest of 1900",
+            "the 2010s",
+            "the Nigerian Civil War"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Biafra."
+        },
+        {
+          "q": "A trilogy is…",
+          "options": [
+            "a single short story",
+            "a five-act play",
+            "a sonnet",
+            "a group of three related works"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Three books."
+        },
+        {
+          "q": "An autobiography is written…",
+          "options": [
+            "by a biographer",
+            "by a critic",
+            "by the subject about their own life",
+            "by a publisher"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Self-written life."
         }
       ]
     },
@@ -1107,6 +3286,224 @@
           "answer": 1,
           "hint": "Before.",
           "explain": "Prologue."
+        },
+        {
+          "q": "A playwright's script includes dialogue and…",
+          "options": [
+            "chapters",
+            "footnotes only",
+            "stanzas",
+            "stage directions"
+          ],
+          "answer": 3,
+          "hint": "Elements.",
+          "explain": "Directions."
+        },
+        {
+          "q": "The setting of a play is shown through…",
+          "options": [
+            "scenery and stage directions",
+            "chapters",
+            "footnotes",
+            "the index"
+          ],
+          "answer": 0,
+          "hint": "Elements.",
+          "explain": "Stage design."
+        },
+        {
+          "q": "An exit means a character…",
+          "options": [
+            "enters the stage",
+            "sings",
+            "dies always",
+            "leaves the stage"
+          ],
+          "answer": 3,
+          "hint": "Elements.",
+          "explain": "Leaves."
+        },
+        {
+          "q": "The epilogue comes…",
+          "options": [
+            "at the start",
+            "at the end of a play",
+            "in the middle",
+            "before the title"
+          ],
+          "answer": 1,
+          "hint": "Structure.",
+          "explain": "End speech."
+        },
+        {
+          "q": "Conflict in drama creates…",
+          "options": [
+            "boredom",
+            "tension and interest",
+            "the cast list",
+            "costumes only"
+          ],
+          "answer": 1,
+          "hint": "Elements.",
+          "explain": "Tension."
+        },
+        {
+          "q": "Costumes help to show…",
+          "options": [
+            "the price of tickets",
+            "the director's name",
+            "character, period and status",
+            "the plot summary"
+          ],
+          "answer": 2,
+          "hint": "Elements.",
+          "explain": "Clothing."
+        },
+        {
+          "q": "An interval is…",
+          "options": [
+            "the final scene",
+            "a break between parts of a performance",
+            "the opening speech",
+            "the climax"
+          ],
+          "answer": 1,
+          "hint": "Performance.",
+          "explain": "Break."
+        },
+        {
+          "q": "Lighting in a play can create…",
+          "options": [
+            "mood and focus",
+            "dialogue",
+            "rhyme",
+            "plot"
+          ],
+          "answer": 0,
+          "hint": "Elements.",
+          "explain": "Atmosphere."
+        },
+        {
+          "q": "A scene change usually signals…",
+          "options": [
+            "the end of the play always",
+            "a new author",
+            "a change of time or place",
+            "an interval only"
+          ],
+          "answer": 2,
+          "hint": "Structure.",
+          "explain": "Shift."
+        },
+        {
+          "q": "Exeunt means…",
+          "options": [
+            "one character enters",
+            "several characters leave the stage",
+            "the play begins",
+            "a song starts"
+          ],
+          "answer": 1,
+          "hint": "Terms.",
+          "explain": "All leave."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Dramatis personae is the…",
+          "options": [
+            "stage directions",
+            "final act",
+            "list of characters",
+            "curtain call"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Cast of characters."
+        },
+        {
+          "q": "Props are…",
+          "options": [
+            "actors",
+            "lights",
+            "objects used by actors on stage",
+            "the script"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Stage objects."
+        },
+        {
+          "q": "The prologue comes…",
+          "options": [
+            "at the end",
+            "in the interval",
+            "after the curtain call",
+            "before the main action"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Opening speech."
+        },
+        {
+          "q": "The climax in a play is…",
+          "options": [
+            "the cast list",
+            "the first line",
+            "the point of highest tension",
+            "the curtain call"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Peak."
+        },
+        {
+          "q": "An entrance in drama is when…",
+          "options": [
+            "a character leaves",
+            "a character comes on stage",
+            "the lights go off",
+            "the play ends"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Enters."
+        },
+        {
+          "q": "The set is…",
+          "options": [
+            "the cast",
+            "the script",
+            "the scenery and stage arrangement",
+            "the audience"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Stage scenery."
+        },
+        {
+          "q": "Action in drama is shown mainly through…",
+          "options": [
+            "narration",
+            "dialogue and movement",
+            "footnotes",
+            "chapters"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Show, not tell."
+        },
+        {
+          "q": "The curtain call happens…",
+          "options": [
+            "at the start",
+            "during the climax",
+            "after the performance ends",
+            "in the prologue"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Actors take a bow."
         }
       ]
     },
@@ -1205,6 +3602,224 @@
           "answer": 2,
           "hint": "Pride.",
           "explain": "Hubris."
+        },
+        {
+          "q": "A tragedy arouses…",
+          "options": [
+            "only laughter",
+            "boredom",
+            "pity and fear",
+            "anger only"
+          ],
+          "answer": 2,
+          "hint": "Tragedy.",
+          "explain": "Aristotle."
+        },
+        {
+          "q": "Hamartia means…",
+          "options": [
+            "the happy ending",
+            "the chorus",
+            "the tragic flaw",
+            "the setting"
+          ],
+          "answer": 2,
+          "hint": "Tragedy.",
+          "explain": "Flaw."
+        },
+        {
+          "q": "Comedy aims mainly to…",
+          "options": [
+            "terrify",
+            "amuse",
+            "mourn",
+            "preach only"
+          ],
+          "answer": 1,
+          "hint": "Comedy.",
+          "explain": "Laughter."
+        },
+        {
+          "q": "Satirical comedy…",
+          "options": [
+            "celebrates heroes only",
+            "ridicules vices and follies",
+            "mourns the dead",
+            "avoids humour"
+          ],
+          "answer": 1,
+          "hint": "Comedy.",
+          "explain": "Ridicule."
+        },
+        {
+          "q": "A morality play teaches…",
+          "options": [
+            "moral lessons through allegorical characters",
+            "science",
+            "history only",
+            "geography"
+          ],
+          "answer": 0,
+          "hint": "Types.",
+          "explain": "Morals."
+        },
+        {
+          "q": "Domestic tragedy focuses on…",
+          "options": [
+            "kings only",
+            "gods only",
+            "ordinary people and family life",
+            "wars only"
+          ],
+          "answer": 2,
+          "hint": "Tragedy.",
+          "explain": "Ordinary people."
+        },
+        {
+          "q": "A pantomime is a…",
+          "options": [
+            "radio drama",
+            "poem",
+            "performance using gesture without words",
+            "novel"
+          ],
+          "answer": 2,
+          "hint": "Types.",
+          "explain": "Gesture."
+        },
+        {
+          "q": "Absurdist drama presents…",
+          "options": [
+            "strict realism",
+            "a world without clear meaning or logic",
+            "happy endings only",
+            "history lessons"
+          ],
+          "answer": 1,
+          "hint": "Types.",
+          "explain": "Absurd."
+        },
+        {
+          "q": "Classical tragedy observes the unities of…",
+          "options": [
+            "rhyme, metre and stanza",
+            "acts, scenes and lines",
+            "time, place and action",
+            "plot, theme and tone"
+          ],
+          "answer": 2,
+          "hint": "Classical.",
+          "explain": "Three unities."
+        },
+        {
+          "q": "Romantic comedy centres on…",
+          "options": [
+            "war",
+            "love and courtship",
+            "religion",
+            "politics only"
+          ],
+          "answer": 1,
+          "hint": "Comedy.",
+          "explain": "Love."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Catharsis is…",
+          "options": [
+            "the hero's flaw",
+            "the emotional release felt by a tragedy's audience",
+            "a comic scene",
+            "a stage direction"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Purging emotions."
+        },
+        {
+          "q": "Hubris means…",
+          "options": [
+            "humility",
+            "comic relief",
+            "excessive pride",
+            "a song"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Arrogance."
+        },
+        {
+          "q": "A farce relies on…",
+          "options": [
+            "deep philosophy",
+            "tragic endings",
+            "absurd situations and physical humour",
+            "realism"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Slapstick."
+        },
+        {
+          "q": "Anagnorisis is the moment when the hero…",
+          "options": [
+            "dies",
+            "marries",
+            "sings",
+            "recognises the truth"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Discovery."
+        },
+        {
+          "q": "Peripeteia is…",
+          "options": [
+            "the opening scene",
+            "a sudden reversal of fortune",
+            "the chorus",
+            "a pun"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Reversal."
+        },
+        {
+          "q": "A comedy of manners satirises…",
+          "options": [
+            "gods",
+            "the behaviour of high society",
+            "animals",
+            "nature"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Social customs."
+        },
+        {
+          "q": "Docudrama blends…",
+          "options": [
+            "poetry with song",
+            "drama with real events",
+            "only dance",
+            "cartoons"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Dramatised fact."
+        },
+        {
+          "q": "Radio drama relies mainly on…",
+          "options": [
+            "costumes",
+            "sound and voice",
+            "scenery",
+            "lighting"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Heard, not seen."
         }
       ]
     },
@@ -1303,6 +3918,224 @@
           "answer": 3,
           "hint": "Knowledge gap.",
           "explain": "Dramatic irony."
+        },
+        {
+          "q": "A monologue is…",
+          "options": [
+            "a long speech by one character to others",
+            "a remark aside",
+            "silent action",
+            "a song by the chorus"
+          ],
+          "answer": 0,
+          "hint": "Techniques.",
+          "explain": "Long speech."
+        },
+        {
+          "q": "Comic relief serves to…",
+          "options": [
+            "end the play",
+            "introduce characters",
+            "explain the plot",
+            "ease tension in a serious play"
+          ],
+          "answer": 3,
+          "hint": "Techniques.",
+          "explain": "Relief."
+        },
+        {
+          "q": "A play-within-a-play appears in…",
+          "options": [
+            "The Lion and the Jewel only",
+            "So Long a Letter",
+            "Hamlet",
+            "Things Fall Apart"
+          ],
+          "answer": 2,
+          "hint": "Examples.",
+          "explain": "The Mousetrap."
+        },
+        {
+          "q": "Dramatic irony creates…",
+          "options": [
+            "suspense and tension for the audience",
+            "confusion for actors",
+            "boredom",
+            "rhyme"
+          ],
+          "answer": 0,
+          "hint": "Techniques.",
+          "explain": "Suspense."
+        },
+        {
+          "q": "Flashbacks on stage can be shown through…",
+          "options": [
+            "chapters",
+            "footnotes",
+            "lighting changes and re-enacted scenes",
+            "stanzas"
+          ],
+          "answer": 2,
+          "hint": "Techniques.",
+          "explain": "Staging."
+        },
+        {
+          "q": "Symbolism on stage uses…",
+          "options": [
+            "only words",
+            "only music",
+            "ticket prices",
+            "objects or actions that stand for ideas"
+          ],
+          "answer": 3,
+          "hint": "Techniques.",
+          "explain": "Symbols."
+        },
+        {
+          "q": "Mime is acting using…",
+          "options": [
+            "songs only",
+            "gestures without words",
+            "written letters",
+            "voices only"
+          ],
+          "answer": 1,
+          "hint": "Techniques.",
+          "explain": "Gesture."
+        },
+        {
+          "q": "Music in African drama is used to…",
+          "options": [
+            "heighten mood and mark transitions",
+            "sell tickets",
+            "replace dialogue entirely",
+            "list characters"
+          ],
+          "answer": 0,
+          "hint": "Techniques.",
+          "explain": "Mood."
+        },
+        {
+          "q": "Situational irony occurs when…",
+          "options": [
+            "a character lies",
+            "the outcome is the opposite of what is expected",
+            "the audience laughs",
+            "a song is sung"
+          ],
+          "answer": 1,
+          "hint": "Irony.",
+          "explain": "Unexpected outcome."
+        },
+        {
+          "q": "Foreshadowing in drama is often done through…",
+          "options": [
+            "the cast list",
+            "intervals",
+            "costume changes only",
+            "prophecies, dreams or omens"
+          ],
+          "answer": 3,
+          "hint": "Techniques.",
+          "explain": "Signs."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A soliloquy differs from an aside because a soliloquy is…",
+          "options": [
+            "a brief remark to the audience",
+            "a song",
+            "a dance",
+            "a longer speech when alone on stage"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Alone and extended."
+        },
+        {
+          "q": "The Mousetrap in Hamlet is used to…",
+          "options": [
+            "entertain the guards",
+            "crown Hamlet",
+            "test Claudius's guilt",
+            "end the play"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Play-within-a-play."
+        },
+        {
+          "q": "Tableau is when actors…",
+          "options": [
+            "sing loudly",
+            "freeze in position to form a picture",
+            "leave the stage",
+            "speak to the audience"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Frozen picture."
+        },
+        {
+          "q": "Dramatic irony in Oedipus Rex arises because…",
+          "options": [
+            "the audience knows Oedipus's true parents",
+            "Oedipus knows everything",
+            "there is no plot",
+            "the chorus is silent"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Audience ahead."
+        },
+        {
+          "q": "A narrator on stage…",
+          "options": [
+            "stays silent",
+            "only dances",
+            "tells the audience about the action",
+            "builds the set"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Storyteller figure."
+        },
+        {
+          "q": "Stichomythia is…",
+          "options": [
+            "a long speech",
+            "a song",
+            "a silent scene",
+            "rapid exchange of single lines between characters"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Quick-fire dialogue."
+        },
+        {
+          "q": "A deus ex machina is…",
+          "options": [
+            "an unexpected device that resolves the plot",
+            "the hero's flaw",
+            "a comic servant",
+            "the opening scene"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "God from the machine."
+        },
+        {
+          "q": "Breaking the fourth wall means…",
+          "options": [
+            "characters address the audience directly",
+            "the set collapses",
+            "the interval begins",
+            "the play ends"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Direct address."
         }
       ]
     },
@@ -1401,6 +4234,224 @@
           "answer": 1,
           "hint": "Greek.",
           "explain": "Oedipus Rex."
+        },
+        {
+          "q": "Ola Rotimi wrote…",
+          "options": [
+            "The Gods Are Not to Blame",
+            "The Lion and the Jewel",
+            "Song of a Goat",
+            "Death and the King's Horseman"
+          ],
+          "answer": 0,
+          "hint": "Dramatists.",
+          "explain": "Rotimi."
+        },
+        {
+          "q": "Death and the King's Horseman was written by…",
+          "options": [
+            "Ola Rotimi",
+            "J.P. Clark",
+            "Femi Osofisan",
+            "Wole Soyinka"
+          ],
+          "answer": 3,
+          "hint": "Dramatists.",
+          "explain": "Soyinka."
+        },
+        {
+          "q": "J.P. Clark wrote…",
+          "options": [
+            "Kurunmi",
+            "Song of a Goat",
+            "The Trials of Brother Jero",
+            "Morountodun"
+          ],
+          "answer": 1,
+          "hint": "Dramatists.",
+          "explain": "Clark."
+        },
+        {
+          "q": "Femi Osofisan wrote…",
+          "options": [
+            "Things Fall Apart",
+            "The Lion and the Jewel",
+            "Morountodun",
+            "Song of a Goat"
+          ],
+          "answer": 2,
+          "hint": "Dramatists.",
+          "explain": "Osofisan."
+        },
+        {
+          "q": "African drama often draws on…",
+          "options": [
+            "myth, ritual and folklore",
+            "Arctic legends",
+            "Viking sagas",
+            "space fiction"
+          ],
+          "answer": 0,
+          "hint": "Features.",
+          "explain": "Tradition."
+        },
+        {
+          "q": "Odewale is the protagonist of…",
+          "options": [
+            "The Gods Are Not to Blame",
+            "The Lion and the Jewel",
+            "Death and the King's Horseman",
+            "Kurunmi"
+          ],
+          "answer": 0,
+          "hint": "Characters.",
+          "explain": "Odewale."
+        },
+        {
+          "q": "Elesin Oba is a character in…",
+          "options": [
+            "The Gods Are Not to Blame",
+            "The Trials of Brother Jero",
+            "Death and the King's Horseman",
+            "Song of a Goat"
+          ],
+          "answer": 2,
+          "hint": "Characters.",
+          "explain": "Elesin."
+        },
+        {
+          "q": "Brother Jero is a…",
+          "options": [
+            "false prophet",
+            "king",
+            "wrestler",
+            "schoolteacher"
+          ],
+          "answer": 0,
+          "hint": "Characters.",
+          "explain": "Hypocrite."
+        },
+        {
+          "q": "Ritual in African drama often…",
+          "options": [
+            "removes all meaning",
+            "replaces dialogue with silence",
+            "is avoided",
+            "connects the human and spiritual worlds"
+          ],
+          "answer": 3,
+          "hint": "Features.",
+          "explain": "Spiritual."
+        },
+        {
+          "q": "Wole Soyinka is a…",
+          "options": [
+            "Ghanaian novelist",
+            "Nigerian playwright, poet and Nobel laureate",
+            "Kenyan journalist",
+            "Senegalese president"
+          ],
+          "answer": 1,
+          "hint": "Dramatists.",
+          "explain": "Nobel 1986."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Kurunmi was written by…",
+          "options": [
+            "Wole Soyinka",
+            "Ola Rotimi",
+            "J.P. Clark",
+            "Ama Ata Aidoo"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Historical tragedy."
+        },
+        {
+          "q": "The Trials of Brother Jero was written by…",
+          "options": [
+            "Ola Rotimi",
+            "Femi Osofisan",
+            "Wole Soyinka",
+            "Zulu Sofola"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Satirical comedy."
+        },
+        {
+          "q": "Ama Ata Aidoo wrote…",
+          "options": [
+            "Kurunmi",
+            "Morountodun",
+            "The Dilemma of a Ghost",
+            "Song of a Goat"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Ghanaian dramatist."
+        },
+        {
+          "q": "Total theatre in Africa combines…",
+          "options": [
+            "only spoken lines",
+            "only songs",
+            "music, dance, mime and dialogue",
+            "only silence"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Integrated performance."
+        },
+        {
+          "q": "Zulu Sofola wrote…",
+          "options": [
+            "The Lion and the Jewel",
+            "Kurunmi",
+            "The Gods Are Not to Blame",
+            "Wedlock of the Gods"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Nigerian woman dramatist."
+        },
+        {
+          "q": "The Gods Are Not to Blame is set in…",
+          "options": [
+            "Ilujinle",
+            "Umuofia",
+            "Kutuje",
+            "Oyo only"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Fictional Yoruba kingdom."
+        },
+        {
+          "q": "A common theme in Nigerian drama is…",
+          "options": [
+            "Arctic survival",
+            "space travel",
+            "medieval chivalry",
+            "the clash of tradition and modernity"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Culture conflict."
+        },
+        {
+          "q": "Storytelling sessions influenced African drama by providing…",
+          "options": [
+            "stage lighting",
+            "ticket systems",
+            "printed scripts",
+            "audience participation and narrator figures"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Oral roots."
         }
       ]
     },
@@ -1499,6 +4550,224 @@
           "answer": 3,
           "hint": "Wordplay.",
           "explain": "Pun."
+        },
+        {
+          "q": "Shakespeare's plays are divided into…",
+          "options": [
+            "novels and poems",
+            "tragedies, comedies and histories",
+            "ballads only",
+            "short stories"
+          ],
+          "answer": 1,
+          "hint": "Types.",
+          "explain": "Three groups."
+        },
+        {
+          "q": "Iambic pentameter has…",
+          "options": [
+            "three feet",
+            "seven feet",
+            "five iambs per line",
+            "no stresses"
+          ],
+          "answer": 2,
+          "hint": "Metre.",
+          "explain": "Ten syllables."
+        },
+        {
+          "q": "Prose in Shakespeare is often spoken by…",
+          "options": [
+            "kings only",
+            "ghosts only",
+            "lower-class or comic characters",
+            "the chorus only"
+          ],
+          "answer": 2,
+          "hint": "Language.",
+          "explain": "Prose."
+        },
+        {
+          "q": "A rhyming couplet often ends…",
+          "options": [
+            "every line",
+            "a chapter",
+            "a stanza in a novel",
+            "a scene"
+          ],
+          "answer": 3,
+          "hint": "Language.",
+          "explain": "Closure."
+        },
+        {
+          "q": "Romeo and Juliet is a…",
+          "options": [
+            "comedy",
+            "tragedy",
+            "history",
+            "farce"
+          ],
+          "answer": 1,
+          "hint": "Plays.",
+          "explain": "Tragedy."
+        },
+        {
+          "q": "A Midsummer Night's Dream is a…",
+          "options": [
+            "tragedy",
+            "history",
+            "comedy",
+            "epic"
+          ],
+          "answer": 2,
+          "hint": "Plays.",
+          "explain": "Comedy."
+        },
+        {
+          "q": "Lady Macbeth persuades Macbeth to…",
+          "options": [
+            "flee Scotland",
+            "marry Banquo",
+            "murder Duncan",
+            "join the witches"
+          ],
+          "answer": 2,
+          "hint": "Characters.",
+          "explain": "Murder."
+        },
+        {
+          "q": "Othello is deceived by…",
+          "options": [
+            "Cassio",
+            "Desdemona",
+            "Brabantio",
+            "Iago"
+          ],
+          "answer": 3,
+          "hint": "Characters.",
+          "explain": "Iago."
+        },
+        {
+          "q": "\"To be, or not to be\" is spoken by…",
+          "options": [
+            "Macbeth",
+            "Othello",
+            "Hamlet",
+            "Romeo"
+          ],
+          "answer": 2,
+          "hint": "Quotations.",
+          "explain": "Hamlet."
+        },
+        {
+          "q": "Shakespeare's plays were performed at the…",
+          "options": [
+            "National Theatre Lagos",
+            "Globe Theatre",
+            "Abbey Theatre",
+            "Broadway"
+          ],
+          "answer": 1,
+          "hint": "Context.",
+          "explain": "Globe."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Julius Caesar is classified as a…",
+          "options": [
+            "tragedy (Roman play)",
+            "comedy",
+            "farce",
+            "melodrama"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Tragedy."
+        },
+        {
+          "q": "The witches in Macbeth predict that Macbeth will…",
+          "options": [
+            "become king",
+            "become a priest",
+            "marry Lady Macduff",
+            "leave Scotland"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Prophecy."
+        },
+        {
+          "q": "Desdemona is the wife of…",
+          "options": [
+            "Iago",
+            "Macbeth",
+            "Hamlet",
+            "Othello"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Othello's wife."
+        },
+        {
+          "q": "Shylock is a character in…",
+          "options": [
+            "Hamlet",
+            "The Merchant of Venice",
+            "Macbeth",
+            "Julius Caesar"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Moneylender."
+        },
+        {
+          "q": "Hamlet's father appears as…",
+          "options": [
+            "a witch",
+            "a jester",
+            "a ghost",
+            "a king alive"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Ghost."
+        },
+        {
+          "q": "Shakespeare wrote in the period called…",
+          "options": [
+            "Romantic",
+            "Victorian",
+            "Elizabethan (and Jacobean)",
+            "Modernist"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Late 16th–early 17th century."
+        },
+        {
+          "q": "A Shakespearean fool often…",
+          "options": [
+            "speaks wise truths through humour",
+            "rules the kingdom",
+            "is the villain",
+            "never speaks"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Wise fool."
+        },
+        {
+          "q": "\"Out, damned spot!\" is spoken by…",
+          "options": [
+            "Ophelia",
+            "Juliet",
+            "Lady Macbeth",
+            "Desdemona"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Sleepwalking scene."
         }
       ]
     },
@@ -1597,6 +4866,224 @@
           "answer": 0,
           "hint": "Praise.",
           "explain": "Oriki."
+        },
+        {
+          "q": "A Petrarchan sonnet is divided into…",
+          "options": [
+            "three quatrains and a couplet",
+            "two tercets",
+            "five lines",
+            "an octave and a sestet"
+          ],
+          "answer": 3,
+          "hint": "Sonnets.",
+          "explain": "8 + 6."
+        },
+        {
+          "q": "A Shakespearean sonnet has…",
+          "options": [
+            "an octave and a sestet",
+            "three quatrains and a couplet",
+            "five lines",
+            "three lines"
+          ],
+          "answer": 1,
+          "hint": "Sonnets.",
+          "explain": "4+4+4+2."
+        },
+        {
+          "q": "A dirge is…",
+          "options": [
+            "a praise poem",
+            "a comic poem",
+            "a song of lament",
+            "a riddle"
+          ],
+          "answer": 2,
+          "hint": "Forms.",
+          "explain": "Lament."
+        },
+        {
+          "q": "Free verse has…",
+          "options": [
+            "no regular rhyme or metre",
+            "strict rhyme",
+            "14 lines always",
+            "3 lines always"
+          ],
+          "answer": 0,
+          "hint": "Forms.",
+          "explain": "Free."
+        },
+        {
+          "q": "A dramatic monologue presents…",
+          "options": [
+            "a chorus",
+            "a single speaker addressing a silent listener",
+            "two narrators",
+            "stage directions"
+          ],
+          "answer": 1,
+          "hint": "Forms.",
+          "explain": "Speaker."
+        },
+        {
+          "q": "A villanelle has…",
+          "options": [
+            "19 lines with two refrains",
+            "14 lines",
+            "3 lines",
+            "5 lines"
+          ],
+          "answer": 0,
+          "hint": "Forms.",
+          "explain": "19 lines."
+        },
+        {
+          "q": "A pastoral poem idealises…",
+          "options": [
+            "city life",
+            "rural life",
+            "war",
+            "machines"
+          ],
+          "answer": 1,
+          "hint": "Forms.",
+          "explain": "Country."
+        },
+        {
+          "q": "Blank verse is…",
+          "options": [
+            "unrhymed iambic pentameter",
+            "rhymed couplets",
+            "free verse",
+            "a haiku"
+          ],
+          "answer": 0,
+          "hint": "Forms.",
+          "explain": "Unrhymed."
+        },
+        {
+          "q": "Concrete poetry uses…",
+          "options": [
+            "only sound",
+            "only rhyme",
+            "only metre",
+            "the shape of the text on the page"
+          ],
+          "answer": 3,
+          "hint": "Forms.",
+          "explain": "Shape."
+        },
+        {
+          "q": "Oriki is a form of…",
+          "options": [
+            "Igbo masquerade song",
+            "Hausa epic",
+            "English ballad",
+            "Yoruba praise poetry"
+          ],
+          "answer": 3,
+          "hint": "African forms.",
+          "explain": "Praise."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A sonnet has…",
+          "options": [
+            "12 lines",
+            "16 lines",
+            "19 lines",
+            "14 lines"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Fourteen."
+        },
+        {
+          "q": "An elegy is written to…",
+          "options": [
+            "praise a hero alive",
+            "tell jokes",
+            "describe a festival",
+            "mourn someone who has died"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Lament."
+        },
+        {
+          "q": "The volta in a sonnet is the…",
+          "options": [
+            "final line only",
+            "turn in thought",
+            "title",
+            "rhyme scheme"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Turning point."
+        },
+        {
+          "q": "A tercet is a…",
+          "options": [
+            "two-line stanza",
+            "four-line stanza",
+            "three-line stanza",
+            "six-line stanza"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Three lines."
+        },
+        {
+          "q": "A sestet has…",
+          "options": [
+            "eight lines",
+            "four lines",
+            "six lines",
+            "three lines"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Six."
+        },
+        {
+          "q": "An octave has…",
+          "options": [
+            "six lines",
+            "four lines",
+            "fourteen lines",
+            "eight lines"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Eight."
+        },
+        {
+          "q": "Ijala is Yoruba poetry associated with…",
+          "options": [
+            "farmers",
+            "hunters",
+            "fishermen",
+            "kings only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Hunters' chants."
+        },
+        {
+          "q": "A narrative poem…",
+          "options": [
+            "only describes feelings",
+            "has no events",
+            "is always three lines",
+            "tells a story"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Story in verse."
         }
       ]
     },
@@ -1695,6 +5182,224 @@
           "answer": 3,
           "hint": "Repeat.",
           "explain": "Refrain."
+        },
+        {
+          "q": "Consonance is…",
+          "options": [
+            "repetition of vowel sounds",
+            "repetition of consonant sounds, often within or at ends of words",
+            "rhyme at line ends only",
+            "a pause"
+          ],
+          "answer": 1,
+          "hint": "Sound.",
+          "explain": "Consonants."
+        },
+        {
+          "q": "Rhythm in poetry is…",
+          "options": [
+            "the pattern of stressed and unstressed syllables",
+            "the number of stanzas",
+            "the title",
+            "the theme"
+          ],
+          "answer": 0,
+          "hint": "Sound.",
+          "explain": "Beat."
+        },
+        {
+          "q": "Internal rhyme occurs…",
+          "options": [
+            "only at line ends",
+            "in the title",
+            "never",
+            "within a line"
+          ],
+          "answer": 3,
+          "hint": "Rhyme.",
+          "explain": "Inside."
+        },
+        {
+          "q": "End rhyme occurs…",
+          "options": [
+            "in the middle of lines",
+            "in titles only",
+            "at the ends of lines",
+            "nowhere"
+          ],
+          "answer": 2,
+          "hint": "Rhyme.",
+          "explain": "Ends."
+        },
+        {
+          "q": "Half rhyme (slant rhyme) is…",
+          "options": [
+            "an exact rhyme",
+            "an imperfect rhyme",
+            "no sound at all",
+            "a refrain"
+          ],
+          "answer": 1,
+          "hint": "Rhyme.",
+          "explain": "Near rhyme."
+        },
+        {
+          "q": "A trochee is…",
+          "options": [
+            "unstressed then stressed",
+            "two stressed",
+            "a stressed then unstressed syllable",
+            "three unstressed"
+          ],
+          "answer": 2,
+          "hint": "Metre.",
+          "explain": "DUM-da."
+        },
+        {
+          "q": "A spondee has…",
+          "options": [
+            "two unstressed",
+            "one stressed then two unstressed",
+            "unstressed then stressed",
+            "two stressed syllables"
+          ],
+          "answer": 3,
+          "hint": "Metre.",
+          "explain": "DUM-DUM."
+        },
+        {
+          "q": "An anapaest is…",
+          "options": [
+            "one stressed then two unstressed",
+            "two stressed",
+            "stressed then unstressed",
+            "two unstressed then one stressed syllable"
+          ],
+          "answer": 3,
+          "hint": "Metre.",
+          "explain": "da-da-DUM."
+        },
+        {
+          "q": "Euphony means…",
+          "options": [
+            "harsh sounds",
+            "silence",
+            "rhyme only",
+            "pleasant, harmonious sounds"
+          ],
+          "answer": 3,
+          "hint": "Sound.",
+          "explain": "Pleasant."
+        },
+        {
+          "q": "Cacophony means…",
+          "options": [
+            "sweet sounds",
+            "harsh, discordant sounds",
+            "rhyme",
+            "silence"
+          ],
+          "answer": 1,
+          "hint": "Sound.",
+          "explain": "Harsh."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A dactyl is…",
+          "options": [
+            "one stressed then two unstressed syllables",
+            "two unstressed then one stressed",
+            "two stressed",
+            "unstressed then stressed"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "DUM-da-da."
+        },
+        {
+          "q": "\"Hear the mellow wedding bells\" uses…",
+          "options": [
+            "onomatopoeia only",
+            "litotes",
+            "assonance of /e/ sounds",
+            "apostrophe"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Repeated vowels."
+        },
+        {
+          "q": "\"Crash\", \"sizzle\" and \"murmur\" are examples of…",
+          "options": [
+            "metaphor",
+            "simile",
+            "litotes",
+            "onomatopoeia"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Sound words."
+        },
+        {
+          "q": "Metre is measured in units called…",
+          "options": [
+            "stanzas",
+            "chapters",
+            "acts",
+            "feet"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Metrical feet."
+        },
+        {
+          "q": "A line with four feet is in…",
+          "options": [
+            "pentameter",
+            "trimeter",
+            "hexameter",
+            "tetrameter"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Four feet."
+        },
+        {
+          "q": "End-stopped lines…",
+          "options": [
+            "finish with a pause or punctuation",
+            "run on to the next line",
+            "have no words",
+            "rhyme internally"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Complete at line end."
+        },
+        {
+          "q": "Repetition in poetry is used for…",
+          "options": [
+            "confusion",
+            "emphasis and rhythm",
+            "length only",
+            "hiding meaning"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Effect."
+        },
+        {
+          "q": "\"The fair breeze blew, the white foam flew\" contains…",
+          "options": [
+            "half rhyme only",
+            "internal rhyme",
+            "no rhyme",
+            "free verse only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Blew/flew within line."
         }
       ]
     },
@@ -1793,6 +5498,224 @@
           "answer": 1,
           "hint": "Stands for.",
           "explain": "Symbol."
+        },
+        {
+          "q": "Visual imagery appeals to…",
+          "options": [
+            "sight",
+            "sound",
+            "taste",
+            "smell"
+          ],
+          "answer": 0,
+          "hint": "Imagery.",
+          "explain": "Sight."
+        },
+        {
+          "q": "Gustatory imagery appeals to…",
+          "options": [
+            "touch",
+            "smell",
+            "sight",
+            "taste"
+          ],
+          "answer": 3,
+          "hint": "Imagery.",
+          "explain": "Taste."
+        },
+        {
+          "q": "Kinaesthetic imagery suggests…",
+          "options": [
+            "colour",
+            "taste",
+            "movement",
+            "temperature"
+          ],
+          "answer": 2,
+          "hint": "Imagery.",
+          "explain": "Motion."
+        },
+        {
+          "q": "A conventional symbol has…",
+          "options": [
+            "a widely understood meaning",
+            "a private meaning only",
+            "no meaning",
+            "a meaning only the author knows"
+          ],
+          "answer": 0,
+          "hint": "Symbols.",
+          "explain": "Shared."
+        },
+        {
+          "q": "The colour red often symbolises…",
+          "options": [
+            "peace only",
+            "love, danger or blood",
+            "purity only",
+            "calm"
+          ],
+          "answer": 1,
+          "hint": "Symbols.",
+          "explain": "Red."
+        },
+        {
+          "q": "A private symbol has meaning…",
+          "options": [
+            "everywhere",
+            "specific to a particular work",
+            "in law only",
+            "in maths"
+          ],
+          "answer": 1,
+          "hint": "Symbols.",
+          "explain": "Contextual."
+        },
+        {
+          "q": "Darkness often symbolises…",
+          "options": [
+            "joy",
+            "wisdom always",
+            "purity",
+            "evil, ignorance or death"
+          ],
+          "answer": 3,
+          "hint": "Symbols.",
+          "explain": "Dark."
+        },
+        {
+          "q": "Extended imagery that runs through a work is a…",
+          "options": [
+            "controlling image",
+            "single simile",
+            "title",
+            "footnote"
+          ],
+          "answer": 0,
+          "hint": "Imagery.",
+          "explain": "Sustained."
+        },
+        {
+          "q": "An allegory is…",
+          "options": [
+            "a short rhyme",
+            "a pun",
+            "a story where characters and events stand for ideas",
+            "a list"
+          ],
+          "answer": 2,
+          "hint": "Symbolism.",
+          "explain": "Extended symbol."
+        },
+        {
+          "q": "In Things Fall Apart, the locusts can symbolise…",
+          "options": [
+            "a good harvest only",
+            "the rainy season",
+            "the coming of the colonisers",
+            "Okonkwo's farm"
+          ],
+          "answer": 2,
+          "hint": "Symbols.",
+          "explain": "Invaders."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Olfactory imagery appeals to…",
+          "options": [
+            "sight",
+            "taste",
+            "hearing",
+            "smell"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Smell."
+        },
+        {
+          "q": "Tactile imagery appeals to…",
+          "options": [
+            "touch",
+            "sight",
+            "smell",
+            "hearing"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Touch."
+        },
+        {
+          "q": "Auditory imagery appeals to…",
+          "options": [
+            "taste",
+            "hearing",
+            "touch",
+            "sight"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Sound."
+        },
+        {
+          "q": "A skull in a painting or poem commonly symbolises…",
+          "options": [
+            "wealth",
+            "death and mortality",
+            "peace",
+            "friendship"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Memento mori."
+        },
+        {
+          "q": "Light often symbolises…",
+          "options": [
+            "evil",
+            "knowledge, hope or goodness",
+            "death",
+            "ignorance"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Light."
+        },
+        {
+          "q": "Seasons in literature often symbolise…",
+          "options": [
+            "prices",
+            "politics only",
+            "geography",
+            "stages of life"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Spring = youth, winter = age."
+        },
+        {
+          "q": "Imagery helps readers to…",
+          "options": [
+            "skip lines",
+            "experience the scene vividly",
+            "count syllables",
+            "ignore theme"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Vividness."
+        },
+        {
+          "q": "A journey in literature often symbolises…",
+          "options": [
+            "personal growth or life itself",
+            "a holiday only",
+            "geography lessons",
+            "transport policy"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Life's path."
         }
       ]
     },
@@ -1891,6 +5814,224 @@
           "answer": 3,
           "hint": "Idea.",
           "explain": "A complete statement."
+        },
+        {
+          "q": "Tone is identified through…",
+          "options": [
+            "page numbers",
+            "word choice and attitude",
+            "chapter length",
+            "the font"
+          ],
+          "answer": 1,
+          "hint": "Tone.",
+          "explain": "Diction."
+        },
+        {
+          "q": "A sarcastic tone is…",
+          "options": [
+            "warm and loving",
+            "neutral",
+            "fearful",
+            "mocking and bitter"
+          ],
+          "answer": 3,
+          "hint": "Tone.",
+          "explain": "Mocking."
+        },
+        {
+          "q": "A sombre mood is…",
+          "options": [
+            "cheerful",
+            "playful",
+            "dark and serious",
+            "excited"
+          ],
+          "answer": 2,
+          "hint": "Mood.",
+          "explain": "Serious."
+        },
+        {
+          "q": "A theme is…",
+          "options": [
+            "the plot summary",
+            "a central idea or message",
+            "the title only",
+            "a character"
+          ],
+          "answer": 1,
+          "hint": "Theme.",
+          "explain": "Idea."
+        },
+        {
+          "q": "Love, betrayal and power are examples of…",
+          "options": [
+            "settings",
+            "characters",
+            "rhyme schemes",
+            "thematic subjects"
+          ],
+          "answer": 3,
+          "hint": "Theme.",
+          "explain": "Subjects."
+        },
+        {
+          "q": "A writer's tone towards corruption in a satire is usually…",
+          "options": [
+            "admiring",
+            "critical",
+            "indifferent",
+            "joyful"
+          ],
+          "answer": 1,
+          "hint": "Tone.",
+          "explain": "Critical."
+        },
+        {
+          "q": "A nostalgic tone…",
+          "options": [
+            "longs for the past",
+            "mocks the past",
+            "fears the future only",
+            "is angry"
+          ],
+          "answer": 0,
+          "hint": "Tone.",
+          "explain": "Longing."
+        },
+        {
+          "q": "Mood differs from tone because mood is…",
+          "options": [
+            "the writer's attitude",
+            "what the reader feels",
+            "the plot",
+            "the setting"
+          ],
+          "answer": 1,
+          "hint": "Mood.",
+          "explain": "Reader's feeling."
+        },
+        {
+          "q": "A celebratory tone is…",
+          "options": [
+            "joyful and praising",
+            "sad",
+            "angry",
+            "ironic"
+          ],
+          "answer": 0,
+          "hint": "Tone.",
+          "explain": "Joy."
+        },
+        {
+          "q": "A universal theme is one that…",
+          "options": [
+            "only one village",
+            "only one year",
+            "nobody",
+            "applies to people everywhere"
+          ],
+          "answer": 3,
+          "hint": "Theme.",
+          "explain": "Universal."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A melancholic tone is…",
+          "options": [
+            "sad and reflective",
+            "humorous",
+            "angry",
+            "excited"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Sorrowful."
+        },
+        {
+          "q": "An ominous mood suggests…",
+          "options": [
+            "a happy ending",
+            "something bad will happen",
+            "comedy",
+            "calmness"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Foreboding."
+        },
+        {
+          "q": "A didactic tone aims to…",
+          "options": [
+            "entertain only",
+            "teach or instruct",
+            "confuse",
+            "frighten only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Teaching."
+        },
+        {
+          "q": "A theme of Things Fall Apart is…",
+          "options": [
+            "space travel",
+            "city nightlife",
+            "winter sports",
+            "the clash of cultures"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Tradition vs colonialism."
+        },
+        {
+          "q": "An ironic tone says one thing but…",
+          "options": [
+            "means exactly that",
+            "has no meaning",
+            "is always literal",
+            "means another"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Double meaning."
+        },
+        {
+          "q": "A theme should be supported with…",
+          "options": [
+            "the cover design",
+            "the author's age only",
+            "evidence from the text",
+            "guesses"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Textual support."
+        },
+        {
+          "q": "A light-hearted tone is…",
+          "options": [
+            "solemn",
+            "cheerful and casual",
+            "bitter",
+            "tragic"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Playful."
+        },
+        {
+          "q": "A tense mood is created by…",
+          "options": [
+            "long descriptions of flowers only",
+            "jokes",
+            "songs",
+            "suspense and short, sharp sentences"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Tension techniques."
         }
       ]
     },
@@ -1989,6 +6130,224 @@
           "answer": 3,
           "hint": "Guess.",
           "explain": "Riddle."
+        },
+        {
+          "q": "Oral literature is passed on…",
+          "options": [
+            "only in books",
+            "by word of mouth",
+            "only on TV",
+            "only in letters"
+          ],
+          "answer": 1,
+          "hint": "Nature.",
+          "explain": "Spoken."
+        },
+        {
+          "q": "A legend is a story about…",
+          "options": [
+            "a historical figure with exaggerated deeds",
+            "the creation of the world",
+            "talking animals only",
+            "a riddle"
+          ],
+          "answer": 0,
+          "hint": "Forms.",
+          "explain": "Hero."
+        },
+        {
+          "q": "A myth explains…",
+          "options": [
+            "modern science",
+            "origins and beliefs, often with gods",
+            "recipes",
+            "maths"
+          ],
+          "answer": 1,
+          "hint": "Forms.",
+          "explain": "Origins."
+        },
+        {
+          "q": "Folktales often feature…",
+          "options": [
+            "astronauts",
+            "robots",
+            "tricksters like the tortoise",
+            "cars"
+          ],
+          "answer": 2,
+          "hint": "Forms.",
+          "explain": "Trickster."
+        },
+        {
+          "q": "Incantations are…",
+          "options": [
+            "chants used in rituals",
+            "jokes",
+            "letters",
+            "riddles"
+          ],
+          "answer": 0,
+          "hint": "Forms.",
+          "explain": "Ritual chants."
+        },
+        {
+          "q": "The audience in oral performance often…",
+          "options": [
+            "stays silent always",
+            "leaves",
+            "reads scripts",
+            "participates by responding"
+          ],
+          "answer": 3,
+          "hint": "Features.",
+          "explain": "Participation."
+        },
+        {
+          "q": "Tongue twisters test…",
+          "options": [
+            "pronunciation and speed",
+            "maths skills",
+            "memory of dates",
+            "handwriting"
+          ],
+          "answer": 0,
+          "hint": "Forms.",
+          "explain": "Speech."
+        },
+        {
+          "q": "A griot is…",
+          "options": [
+            "a West African oral historian and storyteller",
+            "a king",
+            "a farmer",
+            "a blacksmith only"
+          ],
+          "answer": 0,
+          "hint": "Performers.",
+          "explain": "Griot."
+        },
+        {
+          "q": "Oral literature preserves…",
+          "options": [
+            "only modern news",
+            "foreign laws",
+            "culture and history",
+            "maths formulae"
+          ],
+          "answer": 2,
+          "hint": "Functions.",
+          "explain": "Heritage."
+        },
+        {
+          "q": "Call-and-response is a feature of…",
+          "options": [
+            "silent reading",
+            "oral performance",
+            "legal documents",
+            "dictionaries"
+          ],
+          "answer": 1,
+          "hint": "Features.",
+          "explain": "Interaction."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A proverb is…",
+          "options": [
+            "a short saying expressing wisdom",
+            "a long novel",
+            "a song of praise",
+            "a stage play"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Wise saying."
+        },
+        {
+          "q": "A riddle is…",
+          "options": [
+            "a historical record",
+            "a lament",
+            "a myth",
+            "a puzzle question to be solved"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Guessing game."
+        },
+        {
+          "q": "The tortoise in many Nigerian folktales is…",
+          "options": [
+            "a cunning trickster",
+            "a wise king",
+            "a brave warrior",
+            "a villain always punished first"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Trickster figure."
+        },
+        {
+          "q": "Oral literature is often performed with…",
+          "options": [
+            "slides",
+            "printed scripts",
+            "computers",
+            "music and gestures"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Performance elements."
+        },
+        {
+          "q": "A lullaby is a…",
+          "options": [
+            "war chant",
+            "praise poem for kings",
+            "funeral dirge",
+            "song to soothe a child to sleep"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Cradle song."
+        },
+        {
+          "q": "Folktales are mainly used to…",
+          "options": [
+            "collect taxes",
+            "make laws",
+            "record prices",
+            "teach morals and entertain"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Purpose."
+        },
+        {
+          "q": "A feature of oral literature is…",
+          "options": [
+            "footnotes",
+            "chapters",
+            "repetition",
+            "indexes"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Aid to memory."
+        },
+        {
+          "q": "Moonlight tales were traditionally told…",
+          "options": [
+            "in the evening by elders",
+            "in schools by computers",
+            "at markets by traders only",
+            "never"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Evening storytelling."
         }
       ]
     },
@@ -2087,6 +6446,224 @@
           "answer": 2,
           "hint": "Eliot.",
           "explain": "Modernism."
+        },
+        {
+          "q": "Romanticism emphasised…",
+          "options": [
+            "strict reason only",
+            "emotion, nature and imagination",
+            "city machines",
+            "war reports"
+          ],
+          "answer": 1,
+          "hint": "Movements.",
+          "explain": "Feeling."
+        },
+        {
+          "q": "Realism aimed to…",
+          "options": [
+            "fantasy",
+            "depict everyday life truthfully",
+            "myths only",
+            "exaggeration"
+          ],
+          "answer": 1,
+          "hint": "Movements.",
+          "explain": "Truth."
+        },
+        {
+          "q": "Modernism was marked by…",
+          "options": [
+            "strict tradition",
+            "only sonnets",
+            "happy endings",
+            "experimentation and fragmentation"
+          ],
+          "answer": 3,
+          "hint": "Movements.",
+          "explain": "Experiment."
+        },
+        {
+          "q": "Negritude was founded by…",
+          "options": [
+            "Senghor, Césaire and Damas",
+            "Achebe and Soyinka",
+            "Wordsworth and Coleridge",
+            "Shakespeare and Marlowe"
+          ],
+          "answer": 0,
+          "hint": "Negritude.",
+          "explain": "Founders."
+        },
+        {
+          "q": "Postcolonial literature addresses…",
+          "options": [
+            "medieval chivalry",
+            "the effects of colonialism",
+            "space travel",
+            "Roman law"
+          ],
+          "answer": 1,
+          "hint": "Movements.",
+          "explain": "Colonial legacy."
+        },
+        {
+          "q": "The Harlem Renaissance was a movement of…",
+          "options": [
+            "Nigerian traders",
+            "French kings",
+            "African-American writers and artists",
+            "Russian scientists"
+          ],
+          "answer": 2,
+          "hint": "Movements.",
+          "explain": "Harlem."
+        },
+        {
+          "q": "Naturalism suggests that characters are shaped by…",
+          "options": [
+            "luck only",
+            "heredity and environment",
+            "the gods only",
+            "nothing"
+          ],
+          "answer": 1,
+          "hint": "Movements.",
+          "explain": "Determinism."
+        },
+        {
+          "q": "The Victorian period is named after…",
+          "options": [
+            "Victor Hugo",
+            "Queen Victoria",
+            "Victoria Island",
+            "Lake Victoria"
+          ],
+          "answer": 1,
+          "hint": "Periods.",
+          "explain": "Queen."
+        },
+        {
+          "q": "Samuel Taylor Coleridge was a…",
+          "options": [
+            "Romantic poet",
+            "Modernist novelist",
+            "Victorian playwright",
+            "Negritude poet"
+          ],
+          "answer": 0,
+          "hint": "Writers.",
+          "explain": "Romantic."
+        },
+        {
+          "q": "T.S. Eliot was a…",
+          "options": [
+            "Romantic poet",
+            "Negritude poet",
+            "Renaissance playwright",
+            "Modernist poet"
+          ],
+          "answer": 3,
+          "hint": "Writers.",
+          "explain": "The Waste Land."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Léopold Sédar Senghor was from…",
+          "options": [
+            "Nigeria",
+            "Ghana",
+            "Kenya",
+            "Senegal"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Poet and president."
+        },
+        {
+          "q": "Wordsworth and Coleridge published…",
+          "options": [
+            "The Waste Land",
+            "Paradise Lost",
+            "Lyrical Ballads",
+            "Things Fall Apart"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "1798."
+        },
+        {
+          "q": "The Renaissance in England is associated with…",
+          "options": [
+            "Achebe",
+            "Senghor",
+            "Eliot",
+            "Shakespeare and Marlowe"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "16th century."
+        },
+        {
+          "q": "Charles Dickens belongs to the…",
+          "options": [
+            "Romantic period",
+            "Modernist period",
+            "Victorian period",
+            "Renaissance"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "19th-century novelist."
+        },
+        {
+          "q": "Négritude responded to…",
+          "options": [
+            "space exploration",
+            "the printing press",
+            "colonial racism and assimilation",
+            "medieval wars"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Affirming blackness."
+        },
+        {
+          "q": "Modernist writers often used…",
+          "options": [
+            "stream of consciousness",
+            "only rhyming couplets",
+            "only epic poetry",
+            "only morality plays"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Experimental technique."
+        },
+        {
+          "q": "John Keats was a…",
+          "options": [
+            "Romantic poet",
+            "Victorian novelist",
+            "Modernist poet",
+            "Negritude poet"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "\"Ode to a Nightingale\"."
+        },
+        {
+          "q": "The Metaphysical poets, such as John Donne, were known for…",
+          "options": [
+            "elaborate conceits",
+            "free verse",
+            "realism",
+            "Negritude themes"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Witty comparisons."
         }
       ]
     },
@@ -2185,6 +6762,224 @@
           "answer": 0,
           "hint": "Cartoon.",
           "explain": "Caricature."
+        },
+        {
+          "q": "Satire aims to…",
+          "options": [
+            "praise sincerely",
+            "record history",
+            "teach maths",
+            "criticise through humour"
+          ],
+          "answer": 3,
+          "hint": "Satire.",
+          "explain": "Ridicule."
+        },
+        {
+          "q": "Horatian satire is…",
+          "options": [
+            "bitter and harsh",
+            "tragic",
+            "silent",
+            "gentle and amused"
+          ],
+          "answer": 3,
+          "hint": "Satire.",
+          "explain": "Gentle."
+        },
+        {
+          "q": "Juvenalian satire is…",
+          "options": [
+            "gentle and playful",
+            "bitter and angry",
+            "neutral",
+            "comic only"
+          ],
+          "answer": 1,
+          "hint": "Satire.",
+          "explain": "Harsh."
+        },
+        {
+          "q": "Parody imitates a work to…",
+          "options": [
+            "praise it seriously",
+            "copy it exactly",
+            "translate it",
+            "mock or comment on it"
+          ],
+          "answer": 3,
+          "hint": "Satire.",
+          "explain": "Imitation."
+        },
+        {
+          "q": "Caricature exaggerates…",
+          "options": [
+            "features of a person for comic effect",
+            "the setting",
+            "the plot",
+            "the rhyme"
+          ],
+          "answer": 0,
+          "hint": "Satire.",
+          "explain": "Exaggeration."
+        },
+        {
+          "q": "Verbal irony is…",
+          "options": [
+            "an unexpected outcome",
+            "the audience knowing more",
+            "a rhyme",
+            "saying the opposite of what is meant"
+          ],
+          "answer": 3,
+          "hint": "Irony.",
+          "explain": "Words."
+        },
+        {
+          "q": "Sarcasm is…",
+          "options": [
+            "gentle praise",
+            "a rhyme",
+            "a plot device",
+            "bitter, mocking verbal irony"
+          ],
+          "answer": 3,
+          "hint": "Irony.",
+          "explain": "Cutting."
+        },
+        {
+          "q": "Burlesque treats…",
+          "options": [
+            "comic subjects seriously only",
+            "history as fact",
+            "poetry as prose",
+            "serious subjects in a ridiculous way"
+          ],
+          "answer": 3,
+          "hint": "Satire.",
+          "explain": "Mockery."
+        },
+        {
+          "q": "The Trials of Brother Jero satirises…",
+          "options": [
+            "religious hypocrisy",
+            "the military",
+            "the courts",
+            "farmers"
+          ],
+          "answer": 0,
+          "hint": "Examples.",
+          "explain": "False prophets."
+        },
+        {
+          "q": "Lampoon is…",
+          "options": [
+            "a harsh satirical attack on a person",
+            "a love poem",
+            "a lament",
+            "a children's story"
+          ],
+          "answer": 0,
+          "hint": "Satire.",
+          "explain": "Attack."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A fire station burning down is an example of…",
+          "options": [
+            "situational irony",
+            "verbal irony",
+            "dramatic irony",
+            "sarcasm"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Unexpected outcome."
+        },
+        {
+          "q": "Saying \"Great job!\" when someone fails is…",
+          "options": [
+            "litotes",
+            "simile",
+            "sarcasm",
+            "dramatic irony"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Mocking remark."
+        },
+        {
+          "q": "Satire targets…",
+          "options": [
+            "only good deeds",
+            "nature",
+            "vices, follies and abuses",
+            "religion only"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Wrongdoing."
+        },
+        {
+          "q": "Mock-epic treats…",
+          "options": [
+            "an epic subject plainly",
+            "tragedy seriously",
+            "a trivial subject in grand epic style",
+            "news events"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The Rape of the Lock."
+        },
+        {
+          "q": "Cosmic irony suggests…",
+          "options": [
+            "characters lie",
+            "the audience is wrong",
+            "nothing happens",
+            "fate or the universe toys with humans"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Irony of fate."
+        },
+        {
+          "q": "Irony helps a writer to…",
+          "options": [
+            "avoid meaning",
+            "add rhymes",
+            "expose contradictions and criticise",
+            "list facts"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Effect of irony."
+        },
+        {
+          "q": "Animal Farm by George Orwell is a…",
+          "options": [
+            "romance",
+            "tragedy about kings",
+            "epic poem",
+            "political satire (allegory)"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Satire on totalitarianism."
+        },
+        {
+          "q": "Understatement for ironic effect is…",
+          "options": [
+            "hyperbole",
+            "litotes",
+            "simile",
+            "onomatopoeia"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Saying less."
         }
       ]
     },
@@ -2283,6 +7078,224 @@
           "answer": 0,
           "hint": "Precise.",
           "explain": "Short and relevant."
+        },
+        {
+          "q": "The first step with an unseen poem is to…",
+          "options": [
+            "count every word",
+            "guess the poet",
+            "skip the title",
+            "read it several times for overall meaning"
+          ],
+          "answer": 3,
+          "hint": "Method.",
+          "explain": "Reread."
+        },
+        {
+          "q": "The title of an unseen poem often gives…",
+          "options": [
+            "clues to the subject or theme",
+            "the rhyme scheme",
+            "the date",
+            "the publisher"
+          ],
+          "answer": 0,
+          "hint": "Method.",
+          "explain": "Clues."
+        },
+        {
+          "q": "When identifying a device, you should also…",
+          "options": [
+            "only name it",
+            "skip it",
+            "count it",
+            "explain its effect"
+          ],
+          "answer": 3,
+          "hint": "Method.",
+          "explain": "Effect."
+        },
+        {
+          "q": "Analysing structure means looking at…",
+          "options": [
+            "only vocabulary",
+            "only the title",
+            "the printer",
+            "stanza form, line length and organisation"
+          ],
+          "answer": 3,
+          "hint": "Method.",
+          "explain": "Form."
+        },
+        {
+          "q": "In unseen prose, look for…",
+          "options": [
+            "narrative voice, imagery and tone",
+            "the page number",
+            "the price",
+            "the font"
+          ],
+          "answer": 0,
+          "hint": "Method.",
+          "explain": "Techniques."
+        },
+        {
+          "q": "A summary of an unseen poem should be…",
+          "options": [
+            "the whole answer",
+            "longer than the poem",
+            "brief, before analysis",
+            "skipped"
+          ],
+          "answer": 2,
+          "hint": "Method.",
+          "explain": "Brief."
+        },
+        {
+          "q": "Personal response should be…",
+          "options": [
+            "random",
+            "unsupported",
+            "supported by the text",
+            "about another poem"
+          ],
+          "answer": 2,
+          "hint": "Method.",
+          "explain": "Supported."
+        },
+        {
+          "q": "Questions on diction ask about…",
+          "options": [
+            "word choice",
+            "rhyme scheme only",
+            "stanza count",
+            "the poet's age"
+          ],
+          "answer": 0,
+          "hint": "Method.",
+          "explain": "Words."
+        },
+        {
+          "q": "Shifts in tone in a poem often signal…",
+          "options": [
+            "a typing error",
+            "the end of the book",
+            "a change in attitude or idea",
+            "nothing"
+          ],
+          "answer": 2,
+          "hint": "Method.",
+          "explain": "Turn."
+        },
+        {
+          "q": "Punctuation in poetry can affect…",
+          "options": [
+            "the title",
+            "the author's name",
+            "pace and emphasis",
+            "printing cost"
+          ],
+          "answer": 2,
+          "hint": "Method.",
+          "explain": "Pace."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "An effective answer on an unseen poem combines…",
+          "options": [
+            "only plot summary",
+            "only biography",
+            "only rhyme labels",
+            "meaning, technique and effect"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Full analysis."
+        },
+        {
+          "q": "The persona of a poem is the…",
+          "options": [
+            "poet always",
+            "reader",
+            "editor",
+            "speaker"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Voice in the poem."
+        },
+        {
+          "q": "Identifying the poem's audience helps explain…",
+          "options": [
+            "its page number",
+            "its printer",
+            "its tone and purpose",
+            "its price"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Who it addresses."
+        },
+        {
+          "q": "Short lines in a poem can create…",
+          "options": [
+            "a slow pace always",
+            "a fast or abrupt pace",
+            "no effect",
+            "a rhyme"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Pace."
+        },
+        {
+          "q": "The final stanza often contains…",
+          "options": [
+            "the title",
+            "the poet's name",
+            "a footnote",
+            "a conclusion or twist"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Endings matter."
+        },
+        {
+          "q": "Analysing an unseen prose extract should include its…",
+          "options": [
+            "ISBN",
+            "cover price",
+            "length only",
+            "setting, characters and language"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Elements."
+        },
+        {
+          "q": "Commenting on sound devices means explaining…",
+          "options": [
+            "their spelling",
+            "their dictionary page",
+            "nothing",
+            "how they reinforce meaning"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Sound and sense."
+        },
+        {
+          "q": "Contrast in a poem can highlight…",
+          "options": [
+            "rhyme only",
+            "the title",
+            "conflict or change",
+            "page layout only"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Opposition."
         }
       ]
     },
@@ -2381,6 +7394,224 @@
           "answer": 0,
           "hint": "Reader.",
           "explain": "Reader's experience."
+        },
+        {
+          "q": "A context question gives…",
+          "options": [
+            "a full essay prompt only",
+            "a multiple-choice grid only",
+            "an extract to discuss",
+            "a summary passage"
+          ],
+          "answer": 2,
+          "hint": "Context.",
+          "explain": "Extract."
+        },
+        {
+          "q": "In a context question, you should explain what happened…",
+          "options": [
+            "just before and after the extract",
+            "in a different book",
+            "in the author's childhood",
+            "nowhere"
+          ],
+          "answer": 0,
+          "hint": "Context.",
+          "explain": "Surrounding events."
+        },
+        {
+          "q": "Feminist criticism examines…",
+          "options": [
+            "only class",
+            "the representation of women and gender",
+            "only rhyme",
+            "only the publisher"
+          ],
+          "answer": 1,
+          "hint": "Criticism.",
+          "explain": "Gender."
+        },
+        {
+          "q": "Marxist criticism examines…",
+          "options": [
+            "only gender",
+            "class, power and economics",
+            "only rhyme",
+            "only biography"
+          ],
+          "answer": 1,
+          "hint": "Criticism.",
+          "explain": "Class."
+        },
+        {
+          "q": "Formalist criticism focuses on…",
+          "options": [
+            "the author's life only",
+            "readers' feelings only",
+            "history only",
+            "form and language of the text"
+          ],
+          "answer": 3,
+          "hint": "Criticism.",
+          "explain": "Form."
+        },
+        {
+          "q": "Postcolonial criticism examines…",
+          "options": [
+            "only rhyme",
+            "only nature",
+            "colonialism, identity and power",
+            "only gender"
+          ],
+          "answer": 2,
+          "hint": "Criticism.",
+          "explain": "Colonialism."
+        },
+        {
+          "q": "Biographical criticism uses…",
+          "options": [
+            "only the reader's feelings",
+            "only the form",
+            "economics only",
+            "the author's life to interpret the text"
+          ],
+          "answer": 3,
+          "hint": "Criticism.",
+          "explain": "Author's life."
+        },
+        {
+          "q": "Historical criticism considers…",
+          "options": [
+            "only rhyme",
+            "only the reader",
+            "only the cover",
+            "the period in which the text was written"
+          ],
+          "answer": 3,
+          "hint": "Criticism.",
+          "explain": "Context."
+        },
+        {
+          "q": "The speaker of an extract in a context question should be…",
+          "options": [
+            "ignored",
+            "identified",
+            "guessed randomly",
+            "renamed"
+          ],
+          "answer": 1,
+          "hint": "Context.",
+          "explain": "Who speaks."
+        },
+        {
+          "q": "Explaining the significance of an extract means showing…",
+          "options": [
+            "its importance to plot or theme",
+            "its page number",
+            "its word count",
+            "its font"
+          ],
+          "answer": 0,
+          "hint": "Context.",
+          "explain": "Importance."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Reader-response criticism emphasises…",
+          "options": [
+            "the author's biography",
+            "economic class",
+            "the printer",
+            "the reader's interpretation"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Readers make meaning."
+        },
+        {
+          "q": "New Criticism is a form of…",
+          "options": [
+            "Marxist criticism",
+            "formalist criticism",
+            "feminist criticism",
+            "biographical criticism"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Close reading."
+        },
+        {
+          "q": "Psychoanalytic criticism draws on…",
+          "options": [
+            "Marx's theories of class",
+            "Freud's theories of the mind",
+            "Darwin's theory",
+            "Newton's laws"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Unconscious motives."
+        },
+        {
+          "q": "Eco-criticism studies…",
+          "options": [
+            "money",
+            "literature and the environment",
+            "gender only",
+            "class only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Nature in texts."
+        },
+        {
+          "q": "Context answers should be…",
+          "options": [
+            "concise and specific",
+            "very long and general",
+            "about another text",
+            "unsupported"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Precise."
+        },
+        {
+          "q": "In a context question, the \"addressee\" is…",
+          "options": [
+            "the person being spoken to",
+            "the speaker",
+            "the author",
+            "the publisher"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Listener."
+        },
+        {
+          "q": "Archetypal criticism looks for…",
+          "options": [
+            "price trends",
+            "grammar errors",
+            "universal patterns and symbols",
+            "printing methods"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Myths and archetypes."
+        },
+        {
+          "q": "Identifying the dramatic situation of an extract means explaining…",
+          "options": [
+            "the author's age",
+            "what is happening at that moment",
+            "the book's cost",
+            "the theatre's address"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Situation."
         }
       ]
     }

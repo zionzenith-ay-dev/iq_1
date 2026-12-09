@@ -1,0 +1,456 @@
+# prose
+P A novel is… | a long work of prose fiction | a short poem ~ a stage play ~ a biography only | Forms. | Long fiction.
+P The exposition of a plot… | introduces characters and setting | resolves the conflict ~ ends the story ~ is the climax | Plot. | Opening.
+P The falling action comes… | after the climax | before the exposition ~ at the very start ~ instead of the climax | Plot. | After peak.
+P Conflict between a character and society is… | external conflict | internal conflict ~ no conflict ~ a resolution | Conflict. | Outside forces.
+P A struggle within a character's mind is… | internal conflict | external conflict ~ setting ~ exposition | Conflict. | Inner.
+P A limited third-person narrator knows the thoughts of… | one character | all characters ~ no characters ~ only the reader | Point of view. | One.
+P Things Fall Apart is set mainly in… | Umuofia | Lagos ~ Ibadan ~ Kano | Setting. | Igbo village.
+P The protagonist of Things Fall Apart is… | Okonkwo | Obierika ~ Unoka ~ Ikemefuna | Characters. | Okonkwo.
+P A short story usually has… | few characters and a single main incident | many sub-plots ~ hundreds of chapters ~ acts and scenes | Forms. | Compact.
+P Theme differs from subject because theme is… | the message about the subject | the title ~ the setting ~ the plot summary | Theme. | Message.
+Q The denouement is the… | final resolution of the plot | opening scene ~ rising action ~ title | Unravelling.
+Q Rising action is the part of the plot where… | tension builds towards the climax | the story ends ~ characters are listed ~ the author is named | Build-up.
+Q A first-person narrator uses… | "I" | "he" only ~ "they" only ~ no pronouns | Narrator inside the story.
+Q Okonkwo's father in Things Fall Apart is… | Unoka | Nwoye ~ Obierika ~ Ezeudu | Debtor and flute player.
+Q A sub-plot is… | a secondary story line | the main plot ~ the climax ~ the title | Minor story.
+Q Man against nature is a type of… | external conflict | internal conflict ~ exposition ~ denouement | Struggle with environment.
+Q The atmosphere of a novel is created mainly by… | setting and description | page numbers ~ the publisher ~ chapter titles only | Mood-building.
+Q An unreliable narrator… | cannot be fully trusted | always tells the truth ~ knows everything ~ is the author | Biased or limited.
+# drama
+P Drama is written mainly to be… | performed on stage | read silently only ~ sung ~ painted | Nature. | Performance.
+P Acts in a play are divided into… | scenes | chapters ~ stanzas ~ verses | Structure. | Scenes.
+P A tragedy usually ends with… | the downfall or death of the hero | a wedding ~ a joke ~ a celebration | Types. | Downfall.
+P A comedy usually ends… | happily | in death ~ in war ~ unresolved always | Types. | Happy.
+P The audience is important in drama because… | plays are performed for them | they write the script ~ they direct ~ they are actors | Elements. | Viewers.
+P Dialogue in drama is… | conversation between characters | stage instructions ~ narration ~ footnotes | Elements. | Speech.
+P In The Lion and the Jewel, Sidi is… | the village belle | the Bale ~ the schoolteacher ~ a wrestler | Characters. | Jewel.
+P In The Lion and the Jewel, Baroka is… | the Bale of Ilujinle | the schoolteacher ~ Sidi's father ~ a priest | Characters. | Lion.
+P Lakunle in The Lion and the Jewel represents… | shallow imitation of Western ways | traditional wisdom ~ religious authority ~ military power | Characters. | Westernisation.
+P A dramatist is… | a writer of plays | a novelist only ~ a poet only ~ a critic only | Terms. | Playwright.
+Q The Lion and the Jewel ends with Sidi choosing… | Baroka | Lakunle ~ Sadiku ~ the surveyor | She marries the Bale.
+Q A tragicomedy combines… | tragic and comic elements | only songs ~ only dance ~ only mime | Mixed genre.
+Q Stage directions are usually written in… | italics or brackets | capital letters only ~ footnotes ~ the title | Instructions.
+Q A one-act play has… | a single act | five acts ~ no scenes ever ~ only a prologue | Short play.
+Q Melodrama features… | exaggerated emotions and stock characters | realistic subtle acting ~ no conflict ~ only poetry | Sensational plot.
+Q The person who interprets and stages a play is the… | director | playwright ~ critic ~ prompter | Directs performance.
+Q The chorus in Greek tragedy often… | comments on the action | builds the set ~ sells tickets ~ plays the hero | Commentary.
+Q A play's conflict drives… | the plot | the costumes only ~ the lighting only ~ the interval | Conflict moves the story.
+# poetry-african-and-non-african
+P A stanza is… | a group of lines in a poem | a single word ~ a chapter ~ a scene | Structure. | Verse paragraph.
+P A couplet is… | two lines that usually rhyme | four lines ~ fourteen lines ~ a single line | Structure. | Two lines.
+P A quatrain is… | a stanza of four lines | two lines ~ six lines ~ eight lines | Structure. | Four.
+P The speaker of a poem is the… | persona | author always ~ reader ~ publisher | Voice. | Persona.
+P "Telephone Conversation" by Wole Soyinka deals with… | racial prejudice | love of nature ~ war heroes ~ childhood games | Themes. | Racism.
+P A ballad is… | a narrative poem often sung | a 14-line poem ~ a lament ~ a three-line poem | Forms. | Story song.
+P The rhyme scheme of a poem is shown with… | letters such as ABAB | numbers only ~ colours ~ symbols like # | Rhyme. | Letters.
+P Imagery appeals to… | the senses | only logic ~ the budget ~ grammar | Devices. | Senses.
+P A refrain is… | a line repeated at intervals | the last word ~ the title ~ a rhyme scheme | Devices. | Repetition.
+P Negritude poetry celebrates… | African identity and culture | European empires ~ winter landscapes ~ space travel | African poetry. | Blackness.
+Q An ode is… | a poem of praise | a poem of mourning ~ a humorous five-line poem ~ a 3-line poem | Praise.
+Q A limerick is… | a humorous five-line poem | a long epic ~ a lament ~ a sonnet | AABBA.
+Q A haiku has… | three lines | five lines ~ fourteen lines ~ two lines | 5-7-5 syllables.
+Q Enjambment means… | a sentence continuing into the next line | a pause mid-line ~ end rhyme ~ a refrain | Run-on line.
+Q A cinquain is a… | five-line stanza | two-line stanza ~ four-line stanza ~ six-line stanza | Five lines.
+Q Mood in a poem is… | the feeling it creates in the reader | the rhyme scheme ~ the poet's age ~ the number of stanzas | Atmosphere.
+Q An epic is… | a long narrative poem about heroic deeds | a short lyric ~ a limerick ~ an advert | Heroic poem.
+Q A lyric poem mainly expresses… | personal feelings | historical facts ~ instructions ~ news reports | Emotion.
+# literary-terms
+P "The wind howled" is… | personification | simile ~ hyperbole ~ oxymoron | Figures. | Human action.
+P "Life is a journey" is a… | metaphor | simile ~ pun ~ onomatopoeia | Figures. | Direct comparison.
+P "Not bad at all" meaning "very good" is… | litotes | hyperbole ~ simile ~ euphemism | Figures. | Understatement.
+P Addressing an absent person or object is… | apostrophe | alliteration ~ irony ~ assonance | Figures. | Address.
+P "Peter Piper picked a peck" shows… | alliteration | assonance ~ simile ~ metaphor | Sound. | Initial consonants.
+P Using part for the whole ("all hands on deck") is… | synecdoche | metonymy ~ oxymoron ~ irony | Figures. | Part–whole.
+P "The pen is mightier than the sword" uses… | metonymy | simile ~ alliteration ~ litotes | Figures. | Associated word.
+P A paradox is… | a statement that seems contradictory but holds truth | a joke ~ a rhyme ~ a list | Figures. | Apparent contradiction.
+P An allusion is… | a reference to a known person, event or text | an exaggeration ~ a pun ~ a rhyme | Figures. | Reference.
+P Anticlimax is… | a sudden drop from the serious to the trivial | a build-up ~ a rhyme ~ a personification | Figures. | Let-down.
+Q "Her smile was as bright as the sun" is a… | simile | metaphor ~ hyperbole ~ apostrophe | Uses "as".
+Q "Deafening silence" is an… | oxymoron | alliteration ~ litotes ~ simile | Contradictory pair.
+Q "I'm so hungry I could eat a horse" is… | hyperbole | litotes ~ euphemism ~ metonymy | Exaggeration.
+Q A pun is… | a play on words with double meaning | an exaggeration ~ a comparison with "like" ~ a contradiction | Wordplay.
+Q "Crown" for the monarchy is… | metonymy | synecdoche ~ simile ~ alliteration | Associated object.
+Q Climax as a figure of speech arranges ideas… | in increasing importance | randomly ~ in decreasing order ~ alphabetically | Gradation.
+Q Antithesis places… | contrasting ideas side by side | similar sounds together ~ two similes ~ a rhyme at the end | "To err is human, to forgive divine."
+Q Rhetorical questions are asked… | for effect, not for answers | to get information ~ in court only ~ to rhyme | Persuasion.
+# set-texts-current-syllabus
+P Studying a set text closely means knowing its… | plot, characters, themes and style | price ~ printer ~ cover colour only | Approach. | Full knowledge.
+P A useful revision tool for set texts is a… | chapter-by-chapter summary with quotes | crossword ~ blank sheet ~ dictionary only | Revision. | Notes.
+P When answering on a set text, you should support points with… | evidence from the text | opinions only ~ film versions ~ rumours | Answers. | Evidence.
+P Knowing the author's background helps you understand… | context and concerns of the text | page numbers ~ printing errors ~ book prices | Context. | Background.
+P Set-text questions often ask you to discuss… | themes and characterisation | the publisher's address ~ the font ~ the ISBN | Questions. | Analysis.
+P Timelines of events in a set novel help with… | remembering sequence | spelling ~ rhyme ~ grammar only | Revision. | Order.
+P Comparing two characters means… | showing similarities and differences | describing one only ~ listing names ~ copying passages | Skills. | Compare.
+P A theme statement should be supported by… | at least one specific episode from the text | the title alone ~ a dictionary ~ no evidence | Answers. | Example.
+P Revising with past questions helps you… | understand exam patterns | avoid the text ~ memorise the cover ~ skip themes | Revision. | Practice.
+P Discussing a writer's style includes… | language, imagery and narrative technique | price and size ~ font only ~ number of pages | Style. | Craft.
+Q The best way to learn a set text is to… | read it fully and make notes | read only the blurb ~ watch a trailer ~ skip chapters | Close reading.
+Q When asked about a character's role, explain… | what they contribute to plot and theme | their favourite food only ~ their height ~ their age only | Function.
+Q Short, accurate quotations are better because they… | support points precisely | fill space ~ replace analysis ~ impress with length | Concise evidence.
+Q A character map helps you see… | relationships between characters | rhyme schemes ~ chapter lengths ~ publication dates | Connections.
+Q A set-text answer that only retells the story… | lacks analysis | gets full marks ~ is always correct ~ is required | Narration isn't analysis.
+Q Linking a theme to the writer's context shows… | deeper understanding | lack of knowledge ~ irrelevance ~ copying | Context adds depth.
+Q Group discussion of a set text helps by… | exposing you to different interpretations | replacing reading ~ shortening the text ~ ending revision | Shared views.
+Q Key episodes in a set text should be known… | in detail with their significance | only by page number ~ only by title ~ vaguely | Know events well.
+# essay-technique
+P An essay plan helps you… | organise points logically | avoid writing ~ copy the question ~ skip the conclusion | Planning. | Order.
+P The introduction of a literature essay should… | address the question directly | retell the whole plot ~ list quotations only ~ discuss another book | Structure. | Focus.
+P A topic sentence… | states the paragraph's main point | ends the essay ~ is a quotation only ~ is the title | Paragraphs. | Main point.
+P Analysis means explaining… | how and why the writer achieves an effect | what happens only ~ the price of the book ~ the publisher | Skills. | How and why.
+P The conclusion should… | sum up the argument | introduce new evidence ~ copy the introduction word for word ~ be skipped | Structure. | Wrap up.
+P Linking words such as "furthermore" help… | connect ideas smoothly | confuse readers ~ fill space ~ replace evidence | Style. | Cohesion.
+P Answering a different question from the one set leads to… | loss of marks for relevance | higher marks ~ no effect ~ bonus points | Relevance. | Irrelevance.
+P Embedding quotations means… | weaving short quotes into your sentences | writing quotes in a separate list ~ avoiding quotes ~ quoting whole pages | Quotations. | Integration.
+P Time management in exams means… | allocating time to each question | spending all time on one answer ~ skipping planning ~ writing slowly | Exams. | Allocation.
+P A balanced essay considers… | different viewpoints where relevant | only one sentence ~ no evidence ~ only the plot | Argument. | Balance.
+Q The thesis of an essay is its… | central argument | title ~ conclusion only ~ bibliography | Main claim.
+Q Retelling the story instead of analysing is called… | narration (summary) | criticism ~ argument ~ thesis | Common weakness.
+Q Using the present tense when discussing a text is called the… | literary present | past perfect ~ future tense ~ conditional | "Okonkwo is proud."
+Q A good body paragraph follows a pattern such as… | Point, Evidence, Explanation | Quote, Quote, Quote ~ Title, Name, Date ~ Summary only | PEE structure.
+Q Rereading your essay at the end helps to… | correct errors | add new chapters ~ change the question ~ waste time | Proofreading.
+Q Keywords in the question should be… | identified and answered | ignored ~ copied only ~ replaced | Focus on the task.
+Q Over-long quotations… | waste time and reduce analysis | guarantee marks ~ replace argument ~ are required | Keep quotes short.
+Q An effective conclusion links back to… | the thesis | a new topic ~ another book ~ nothing | Close the argument.
+# elements-of-prose-fiction
+P Characterisation is… | how a writer presents characters | the order of events ~ the setting ~ the title | Elements. | Creating characters.
+P Point of view refers to… | the perspective from which a story is told | the plot ~ the theme ~ the setting | Elements. | Perspective.
+P An omniscient narrator… | knows all characters' thoughts | knows only one character ~ is a character ~ knows nothing | Narrators. | All-knowing.
+P Plot is… | the sequence of events in a story | the main character ~ the setting ~ the theme | Elements. | Events.
+P Style refers to… | the writer's way of using language | the story's length ~ the cover design ~ the price | Elements. | Manner.
+P Suspense is… | uncertainty that keeps readers eager | the ending ~ the setting ~ the narrator | Elements. | Tension.
+P The resolution of a story is when… | the conflict is settled | the conflict begins ~ characters are introduced ~ the climax begins | Plot. | Settling.
+P The setting can affect… | the mood and characters' actions | only the title ~ only the page count ~ nothing | Setting. | Influence.
+P A second-person narrative uses… | "you" | "I" ~ "he" ~ "they" | Point of view. | You.
+P A motif is… | a recurring element that develops a theme | the main character ~ a chapter title ~ the narrator | Elements. | Recurring image.
+Q The climax of a plot is followed by the… | falling action | exposition ~ rising action ~ prologue | After the peak.
+Q A third-person objective narrator… | reports only what can be seen and heard | reads all minds ~ is the hero ~ uses "I" | Camera view.
+Q The tone of a story is the… | author's attitude | number of chapters ~ hero's age ~ price | Attitude.
+Q A flat character… | has one or two traits | changes greatly ~ is complex ~ is the narrator always | Simple character.
+Q In medias res means starting… | in the middle of the action | at the beginning of time ~ at the end ~ with the title | Mid-action opening.
+Q Diction refers to… | the writer's choice of words | sentence length ~ chapter order ~ plot twists | Word choice.
+Q A story's plot structure is often shown as… | Freytag's pyramid | a pie chart ~ a Venn diagram ~ a map | Exposition to denouement.
+Q Verisimilitude means… | the appearance of being true or real | fantasy ~ rhyme ~ satire | Realism.
+# characterisation
+P Direct characterisation is when… | the writer tells us what a character is like | we infer from actions ~ we guess ~ nothing is said | Methods. | Telling.
+P Indirect characterisation reveals a character through… | actions, speech and others' reactions | the narrator stating traits ~ the title ~ the cover | Methods. | Showing.
+P A round character is… | complex and developed | simple and unchanging ~ unnamed ~ the narrator always | Types. | Complex.
+P A static character… | does not change | changes greatly ~ is always the hero ~ is always the villain | Types. | Unchanging.
+P A stock character is… | a stereotyped character type | a unique character ~ the narrator ~ the author | Types. | Stereotype.
+P The protagonist is… | the main character | the villain always ~ a minor character ~ the setting | Roles. | Main.
+P A character's motivation is… | the reason for their actions | their appearance ~ their name ~ their age | Analysis. | Why.
+P A confidant is a character who… | the protagonist confides in | opposes the hero ~ narrates ~ dies first | Roles. | Trusted friend.
+P An anti-hero is a protagonist who… | lacks conventional heroic qualities | is perfect ~ is the villain only ~ never appears | Types. | Unheroic hero.
+P Characters' names can suggest… | their traits or roles | the setting only ~ the plot ending ~ nothing ever | Methods. | Telling names.
+Q A dynamic character… | changes during the story | never changes ~ is always flat ~ has no role | Growth.
+Q Speech reveals character through… | what and how they speak | their height ~ the book's price ~ the publisher | Dialogue as evidence.
+Q Ikemefuna in Things Fall Apart is… | a boy given to Umuofia as compensation | Okonkwo's father ~ a missionary ~ a District Commissioner | Hostage from Mbaino.
+Q A tragic hero usually has… | a fatal flaw | no flaws ~ no conflict ~ a happy ending | Hamartia.
+Q A minor character mainly… | supports the main action | drives the whole plot alone ~ is the narrator always ~ has no purpose | Supporting role.
+Q Comparing what a character says and does can reveal… | hypocrisy or sincerity | the setting ~ the publisher ~ the rhyme scheme | Contradictions.
+Q Characterisation through appearance describes… | how a character looks | what others think only ~ the theme ~ the setting | Physical details.
+Q Nwoye in Things Fall Apart eventually… | converts to Christianity | becomes a warrior chief ~ kills Okonkwo ~ leaves for Lagos | Breaks with his father.
+# narrative-techniques
+P Flashback is… | a return to earlier events | a hint of future events ~ a story within a story ~ a letter | Techniques. | Past.
+P Foreshadowing helps to… | prepare readers for later events | end the story ~ introduce rhyme ~ name characters | Techniques. | Hints.
+P An epistolary novel is told through… | letters | dialogue only ~ poems ~ songs | Techniques. | Letters.
+P A frame narrative is… | a story within a story | a poem within a play ~ a chapter title ~ a single flashback | Techniques. | Frame.
+P Stream of consciousness presents… | a character's flow of thoughts | only dialogue ~ only description ~ the author's biography | Techniques. | Thoughts.
+P Multiple narrators allow… | different perspectives on events | only one view ~ no conflict ~ shorter books only | Techniques. | Perspectives.
+P Linear narration presents events… | in chronological order | backwards ~ randomly ~ through letters only | Techniques. | Order.
+P A cliffhanger ends a chapter… | at a moment of suspense | with a resolution ~ with a summary ~ with an index | Techniques. | Suspense.
+P Dramatic irony in a novel occurs when… | readers know more than characters | characters know more than readers ~ nobody knows ~ the author is unknown | Techniques. | Reader knows.
+P Mariama Bâ wrote… | So Long a Letter | Things Fall Apart ~ The Lion and the Jewel ~ Purple Hibiscus | Authors. | Bâ.
+Q A flash-forward shows… | events that will happen later | past events ~ a letter ~ a dream only | Future scene.
+Q Interior monologue presents… | a character's inner thoughts directly | stage directions ~ letters ~ footnotes | Inner voice.
+Q Non-linear narration… | presents events out of order | is always chronological ~ uses only letters ~ has no plot | Shuffled time.
+Q A narrative hook is… | an opening that grabs interest | the ending ~ the index ~ the publisher's note | Attention grabber.
+Q Purple Hibiscus is narrated by… | Kambili | Jaja ~ Aunty Ifeoma ~ Papa Eugene | First-person narrator.
+Q Juxtaposition places… | contrasting scenes or ideas side by side | similar sounds together ~ all events in order ~ letters in a novel | Contrast by placement.
+Q Using a child narrator often creates… | innocence and irony | expert analysis ~ no emotion ~ legal reports | Limited understanding.
+Q The narrative voice is… | the personality of the narrator | the plot ~ the setting ~ the title | Who tells it and how.
+# types-of-prose-and-the-african-novel
+P A biography is… | an account of someone's life written by another person | an autobiography ~ a novel ~ a poem | Forms. | About others.
+P A fable is a short story that… | teaches a moral, often with animals | records history ~ describes travel ~ is a long novel | Forms. | Moral.
+P Science fiction deals with… | imagined future science and technology | historical facts only ~ religious rituals ~ cooking | Genres. | Future.
+P Historical fiction is set… | in a real past period | only in the future ~ nowhere ~ only in dreams | Genres. | Past.
+P A common concern of African novels is… | culture conflict and colonialism | life on Mars ~ medieval Europe ~ Arctic exploration | African novel. | Culture clash.
+P Chinua Achebe also wrote… | Arrow of God | Purple Hibiscus ~ The Lion and the Jewel ~ So Long a Letter | Authors. | Achebe.
+P Chimamanda Ngozi Adichie wrote… | Half of a Yellow Sun | Arrow of God ~ Weep Not, Child ~ The Beautiful Ones Are Not Yet Born | Authors. | Adichie.
+P Ngũgĩ wa Thiong'o is from… | Kenya | Nigeria ~ Ghana ~ Senegal | Authors. | Kenya.
+P The Beautiful Ones Are Not Yet Born was written by… | Ayi Kwei Armah | Ngũgĩ wa Thiong'o ~ Chinua Achebe ~ Buchi Emecheta | Authors. | Armah.
+P A memoir focuses on… | particular experiences in the writer's life | an entire nation's history ~ fictional heroes ~ science | Forms. | Recollections.
+Q A picaresque novel follows… | a roguish hero through adventures | a detective case ~ letters only ~ a royal family | Rogue's journey.
+Q Weep Not, Child was written by… | Ngũgĩ wa Thiong'o | Chinua Achebe ~ Wole Soyinka ~ Ayi Kwei Armah | Kenyan novel.
+Q Buchi Emecheta wrote… | The Joys of Motherhood | Things Fall Apart ~ Arrow of God ~ Weep Not, Child | Nigerian novelist.
+Q The post-independence African novel often criticises… | corruption and disillusionment | space exploration ~ medieval kings ~ polar bears | Disappointment after independence.
+Q A novella is longer than a… | short story | novel ~ epic ~ trilogy | Between the two.
+Q Half of a Yellow Sun is set during… | the Nigerian Civil War | the First World War ~ colonial conquest of 1900 ~ the 2010s | Biafra.
+Q A trilogy is… | a group of three related works | a single short story ~ a five-act play ~ a sonnet | Three books.
+Q An autobiography is written… | by the subject about their own life | by a biographer ~ by a critic ~ by a publisher | Self-written life.
+# elements-of-drama
+P A playwright's script includes dialogue and… | stage directions | chapters ~ footnotes only ~ stanzas | Elements. | Directions.
+P The setting of a play is shown through… | scenery and stage directions | chapters ~ footnotes ~ the index | Elements. | Stage design.
+P An exit means a character… | leaves the stage | enters the stage ~ sings ~ dies always | Elements. | Leaves.
+P The epilogue comes… | at the end of a play | at the start ~ in the middle ~ before the title | Structure. | End speech.
+P Conflict in drama creates… | tension and interest | boredom ~ the cast list ~ costumes only | Elements. | Tension.
+P Costumes help to show… | character, period and status | the price of tickets ~ the director's name ~ the plot summary | Elements. | Clothing.
+P An interval is… | a break between parts of a performance | the final scene ~ the opening speech ~ the climax | Performance. | Break.
+P Lighting in a play can create… | mood and focus | dialogue ~ rhyme ~ plot | Elements. | Atmosphere.
+P A scene change usually signals… | a change of time or place | the end of the play always ~ a new author ~ an interval only | Structure. | Shift.
+P Exeunt means… | several characters leave the stage | one character enters ~ the play begins ~ a song starts | Terms. | All leave.
+Q Dramatis personae is the… | list of characters | stage directions ~ final act ~ curtain call | Cast of characters.
+Q Props are… | objects used by actors on stage | actors ~ lights ~ the script | Stage objects.
+Q The prologue comes… | before the main action | at the end ~ in the interval ~ after the curtain call | Opening speech.
+Q The climax in a play is… | the point of highest tension | the cast list ~ the first line ~ the curtain call | Peak.
+Q An entrance in drama is when… | a character comes on stage | a character leaves ~ the lights go off ~ the play ends | Enters.
+Q The set is… | the scenery and stage arrangement | the cast ~ the script ~ the audience | Stage scenery.
+Q Action in drama is shown mainly through… | dialogue and movement | narration ~ footnotes ~ chapters | Show, not tell.
+Q The curtain call happens… | after the performance ends | at the start ~ during the climax ~ in the prologue | Actors take a bow.
+# types-of-drama
+P A tragedy arouses… | pity and fear | only laughter ~ boredom ~ anger only | Tragedy. | Aristotle.
+P Hamartia means… | the tragic flaw | the happy ending ~ the chorus ~ the setting | Tragedy. | Flaw.
+P Comedy aims mainly to… | amuse | terrify ~ mourn ~ preach only | Comedy. | Laughter.
+P Satirical comedy… | ridicules vices and follies | celebrates heroes only ~ mourns the dead ~ avoids humour | Comedy. | Ridicule.
+P A morality play teaches… | moral lessons through allegorical characters | science ~ history only ~ geography | Types. | Morals.
+P Domestic tragedy focuses on… | ordinary people and family life | kings only ~ gods only ~ wars only | Tragedy. | Ordinary people.
+P A pantomime is a… | performance using gesture without words | radio drama ~ poem ~ novel | Types. | Gesture.
+P Absurdist drama presents… | a world without clear meaning or logic | strict realism ~ happy endings only ~ history lessons | Types. | Absurd.
+P Classical tragedy observes the unities of… | time, place and action | rhyme, metre and stanza ~ acts, scenes and lines ~ plot, theme and tone | Classical. | Three unities.
+P Romantic comedy centres on… | love and courtship | war ~ religion ~ politics only | Comedy. | Love.
+Q Catharsis is… | the emotional release felt by a tragedy's audience | the hero's flaw ~ a comic scene ~ a stage direction | Purging emotions.
+Q Hubris means… | excessive pride | humility ~ comic relief ~ a song | Arrogance.
+Q A farce relies on… | absurd situations and physical humour | deep philosophy ~ tragic endings ~ realism | Slapstick.
+Q Anagnorisis is the moment when the hero… | recognises the truth | dies ~ marries ~ sings | Discovery.
+Q Peripeteia is… | a sudden reversal of fortune | the opening scene ~ the chorus ~ a pun | Reversal.
+Q A comedy of manners satirises… | the behaviour of high society | gods ~ animals ~ nature | Social customs.
+Q Docudrama blends… | drama with real events | poetry with song ~ only dance ~ cartoons | Dramatised fact.
+Q Radio drama relies mainly on… | sound and voice | costumes ~ scenery ~ lighting | Heard, not seen.
+# dramatic-techniques
+P A monologue is… | a long speech by one character to others | a remark aside ~ silent action ~ a song by the chorus | Techniques. | Long speech.
+P Comic relief serves to… | ease tension in a serious play | end the play ~ introduce characters ~ explain the plot | Techniques. | Relief.
+P A play-within-a-play appears in… | Hamlet | The Lion and the Jewel only ~ So Long a Letter ~ Things Fall Apart | Examples. | The Mousetrap.
+P Dramatic irony creates… | suspense and tension for the audience | confusion for actors ~ boredom ~ rhyme | Techniques. | Suspense.
+P Flashbacks on stage can be shown through… | lighting changes and re-enacted scenes | chapters ~ footnotes ~ stanzas | Techniques. | Staging.
+P Symbolism on stage uses… | objects or actions that stand for ideas | only words ~ only music ~ ticket prices | Techniques. | Symbols.
+P Mime is acting using… | gestures without words | songs only ~ written letters ~ voices only | Techniques. | Gesture.
+P Music in African drama is used to… | heighten mood and mark transitions | sell tickets ~ replace dialogue entirely ~ list characters | Techniques. | Mood.
+P Situational irony occurs when… | the outcome is the opposite of what is expected | a character lies ~ the audience laughs ~ a song is sung | Irony. | Unexpected outcome.
+P Foreshadowing in drama is often done through… | prophecies, dreams or omens | the cast list ~ intervals ~ costume changes only | Techniques. | Signs.
+Q A soliloquy differs from an aside because a soliloquy is… | a longer speech when alone on stage | a brief remark to the audience ~ a song ~ a dance | Alone and extended.
+Q The Mousetrap in Hamlet is used to… | test Claudius's guilt | entertain the guards ~ crown Hamlet ~ end the play | Play-within-a-play.
+Q Tableau is when actors… | freeze in position to form a picture | sing loudly ~ leave the stage ~ speak to the audience | Frozen picture.
+Q Dramatic irony in Oedipus Rex arises because… | the audience knows Oedipus's true parents | Oedipus knows everything ~ there is no plot ~ the chorus is silent | Audience ahead.
+Q A narrator on stage… | tells the audience about the action | stays silent ~ only dances ~ builds the set | Storyteller figure.
+Q Stichomythia is… | rapid exchange of single lines between characters | a long speech ~ a song ~ a silent scene | Quick-fire dialogue.
+Q A deus ex machina is… | an unexpected device that resolves the plot | the hero's flaw ~ a comic servant ~ the opening scene | God from the machine.
+Q Breaking the fourth wall means… | characters address the audience directly | the set collapses ~ the interval begins ~ the play ends | Direct address.
+# african-drama
+P Ola Rotimi wrote… | The Gods Are Not to Blame | The Lion and the Jewel ~ Song of a Goat ~ Death and the King's Horseman | Dramatists. | Rotimi.
+P Death and the King's Horseman was written by… | Wole Soyinka | Ola Rotimi ~ J.P. Clark ~ Femi Osofisan | Dramatists. | Soyinka.
+P J.P. Clark wrote… | Song of a Goat | Kurunmi ~ The Trials of Brother Jero ~ Morountodun | Dramatists. | Clark.
+P Femi Osofisan wrote… | Morountodun | Things Fall Apart ~ The Lion and the Jewel ~ Song of a Goat | Dramatists. | Osofisan.
+P African drama often draws on… | myth, ritual and folklore | Arctic legends ~ Viking sagas ~ space fiction | Features. | Tradition.
+P Odewale is the protagonist of… | The Gods Are Not to Blame | The Lion and the Jewel ~ Death and the King's Horseman ~ Kurunmi | Characters. | Odewale.
+P Elesin Oba is a character in… | Death and the King's Horseman | The Gods Are Not to Blame ~ The Trials of Brother Jero ~ Song of a Goat | Characters. | Elesin.
+P Brother Jero is a… | false prophet | king ~ wrestler ~ schoolteacher | Characters. | Hypocrite.
+P Ritual in African drama often… | connects the human and spiritual worlds | removes all meaning ~ replaces dialogue with silence ~ is avoided | Features. | Spiritual.
+P Wole Soyinka is a… | Nigerian playwright, poet and Nobel laureate | Ghanaian novelist ~ Kenyan journalist ~ Senegalese president | Dramatists. | Nobel 1986.
+Q Kurunmi was written by… | Ola Rotimi | Wole Soyinka ~ J.P. Clark ~ Ama Ata Aidoo | Historical tragedy.
+Q The Trials of Brother Jero was written by… | Wole Soyinka | Ola Rotimi ~ Femi Osofisan ~ Zulu Sofola | Satirical comedy.
+Q Ama Ata Aidoo wrote… | The Dilemma of a Ghost | Kurunmi ~ Morountodun ~ Song of a Goat | Ghanaian dramatist.
+Q Total theatre in Africa combines… | music, dance, mime and dialogue | only spoken lines ~ only songs ~ only silence | Integrated performance.
+Q Zulu Sofola wrote… | Wedlock of the Gods | The Lion and the Jewel ~ Kurunmi ~ The Gods Are Not to Blame | Nigerian woman dramatist.
+Q The Gods Are Not to Blame is set in… | Kutuje | Ilujinle ~ Umuofia ~ Oyo only | Fictional Yoruba kingdom.
+Q A common theme in Nigerian drama is… | the clash of tradition and modernity | Arctic survival ~ space travel ~ medieval chivalry | Culture conflict.
+Q Storytelling sessions influenced African drama by providing… | audience participation and narrator figures | stage lighting ~ ticket systems ~ printed scripts | Oral roots.
+# shakespearean-drama
+P Shakespeare's plays are divided into… | tragedies, comedies and histories | novels and poems ~ ballads only ~ short stories | Types. | Three groups.
+P Iambic pentameter has… | five iambs per line | three feet ~ seven feet ~ no stresses | Metre. | Ten syllables.
+P Prose in Shakespeare is often spoken by… | lower-class or comic characters | kings only ~ ghosts only ~ the chorus only | Language. | Prose.
+P A rhyming couplet often ends… | a scene | every line ~ a chapter ~ a stanza in a novel | Language. | Closure.
+P Romeo and Juliet is a… | tragedy | comedy ~ history ~ farce | Plays. | Tragedy.
+P A Midsummer Night's Dream is a… | comedy | tragedy ~ history ~ epic | Plays. | Comedy.
+P Lady Macbeth persuades Macbeth to… | murder Duncan | flee Scotland ~ marry Banquo ~ join the witches | Characters. | Murder.
+P Othello is deceived by… | Iago | Cassio ~ Desdemona ~ Brabantio | Characters. | Iago.
+P "To be, or not to be" is spoken by… | Hamlet | Macbeth ~ Othello ~ Romeo | Quotations. | Hamlet.
+P Shakespeare's plays were performed at the… | Globe Theatre | National Theatre Lagos ~ Abbey Theatre ~ Broadway | Context. | Globe.
+Q Julius Caesar is classified as a… | tragedy (Roman play) | comedy ~ farce ~ melodrama | Tragedy.
+Q The witches in Macbeth predict that Macbeth will… | become king | become a priest ~ marry Lady Macduff ~ leave Scotland | Prophecy.
+Q Desdemona is the wife of… | Othello | Iago ~ Macbeth ~ Hamlet | Othello's wife.
+Q Shylock is a character in… | The Merchant of Venice | Hamlet ~ Macbeth ~ Julius Caesar | Moneylender.
+Q Hamlet's father appears as… | a ghost | a witch ~ a jester ~ a king alive | Ghost.
+Q Shakespeare wrote in the period called… | Elizabethan (and Jacobean) | Romantic ~ Victorian ~ Modernist | Late 16th–early 17th century.
+Q A Shakespearean fool often… | speaks wise truths through humour | rules the kingdom ~ is the villain ~ never speaks | Wise fool.
+Q "Out, damned spot!" is spoken by… | Lady Macbeth | Ophelia ~ Juliet ~ Desdemona | Sleepwalking scene.
+# poetic-forms
+P A Petrarchan sonnet is divided into… | an octave and a sestet | three quatrains and a couplet ~ two tercets ~ five lines | Sonnets. | 8 + 6.
+P A Shakespearean sonnet has… | three quatrains and a couplet | an octave and a sestet ~ five lines ~ three lines | Sonnets. | 4+4+4+2.
+P A dirge is… | a song of lament | a praise poem ~ a comic poem ~ a riddle | Forms. | Lament.
+P Free verse has… | no regular rhyme or metre | strict rhyme ~ 14 lines always ~ 3 lines always | Forms. | Free.
+P A dramatic monologue presents… | a single speaker addressing a silent listener | a chorus ~ two narrators ~ stage directions | Forms. | Speaker.
+P A villanelle has… | 19 lines with two refrains | 14 lines ~ 3 lines ~ 5 lines | Forms. | 19 lines.
+P A pastoral poem idealises… | rural life | city life ~ war ~ machines | Forms. | Country.
+P Blank verse is… | unrhymed iambic pentameter | rhymed couplets ~ free verse ~ a haiku | Forms. | Unrhymed.
+P Concrete poetry uses… | the shape of the text on the page | only sound ~ only rhyme ~ only metre | Forms. | Shape.
+P Oriki is a form of… | Yoruba praise poetry | Igbo masquerade song ~ Hausa epic ~ English ballad | African forms. | Praise.
+Q A sonnet has… | 14 lines | 12 lines ~ 16 lines ~ 19 lines | Fourteen.
+Q An elegy is written to… | mourn someone who has died | praise a hero alive ~ tell jokes ~ describe a festival | Lament.
+Q The volta in a sonnet is the… | turn in thought | final line only ~ title ~ rhyme scheme | Turning point.
+Q A tercet is a… | three-line stanza | two-line stanza ~ four-line stanza ~ six-line stanza | Three lines.
+Q A sestet has… | six lines | eight lines ~ four lines ~ three lines | Six.
+Q An octave has… | eight lines | six lines ~ four lines ~ fourteen lines | Eight.
+Q Ijala is Yoruba poetry associated with… | hunters | farmers ~ fishermen ~ kings only | Hunters' chants.
+Q A narrative poem… | tells a story | only describes feelings ~ has no events ~ is always three lines | Story in verse.
+# sound-devices-in-poetry
+P Consonance is… | repetition of consonant sounds, often within or at ends of words | repetition of vowel sounds ~ rhyme at line ends only ~ a pause | Sound. | Consonants.
+P Rhythm in poetry is… | the pattern of stressed and unstressed syllables | the number of stanzas ~ the title ~ the theme | Sound. | Beat.
+P Internal rhyme occurs… | within a line | only at line ends ~ in the title ~ never | Rhyme. | Inside.
+P End rhyme occurs… | at the ends of lines | in the middle of lines ~ in titles only ~ nowhere | Rhyme. | Ends.
+P Half rhyme (slant rhyme) is… | an imperfect rhyme | an exact rhyme ~ no sound at all ~ a refrain | Rhyme. | Near rhyme.
+P A trochee is… | a stressed then unstressed syllable | unstressed then stressed ~ two stressed ~ three unstressed | Metre. | DUM-da.
+P A spondee has… | two stressed syllables | two unstressed ~ one stressed then two unstressed ~ unstressed then stressed | Metre. | DUM-DUM.
+P An anapaest is… | two unstressed then one stressed syllable | one stressed then two unstressed ~ two stressed ~ stressed then unstressed | Metre. | da-da-DUM.
+P Euphony means… | pleasant, harmonious sounds | harsh sounds ~ silence ~ rhyme only | Sound. | Pleasant.
+P Cacophony means… | harsh, discordant sounds | sweet sounds ~ rhyme ~ silence | Sound. | Harsh.
+Q A dactyl is… | one stressed then two unstressed syllables | two unstressed then one stressed ~ two stressed ~ unstressed then stressed | DUM-da-da.
+Q "Hear the mellow wedding bells" uses… | assonance of /e/ sounds | onomatopoeia only ~ litotes ~ apostrophe | Repeated vowels.
+Q "Crash", "sizzle" and "murmur" are examples of… | onomatopoeia | metaphor ~ simile ~ litotes | Sound words.
+Q Metre is measured in units called… | feet | stanzas ~ chapters ~ acts | Metrical feet.
+Q A line with four feet is in… | tetrameter | pentameter ~ trimeter ~ hexameter | Four feet.
+Q End-stopped lines… | finish with a pause or punctuation | run on to the next line ~ have no words ~ rhyme internally | Complete at line end.
+Q Repetition in poetry is used for… | emphasis and rhythm | confusion ~ length only ~ hiding meaning | Effect.
+Q "The fair breeze blew, the white foam flew" contains… | internal rhyme | half rhyme only ~ no rhyme ~ free verse only | Blew/flew within line.
+# imagery-and-symbolism
+P Visual imagery appeals to… | sight | sound ~ taste ~ smell | Imagery. | Sight.
+P Gustatory imagery appeals to… | taste | touch ~ smell ~ sight | Imagery. | Taste.
+P Kinaesthetic imagery suggests… | movement | colour ~ taste ~ temperature | Imagery. | Motion.
+P A conventional symbol has… | a widely understood meaning | a private meaning only ~ no meaning ~ a meaning only the author knows | Symbols. | Shared.
+P The colour red often symbolises… | love, danger or blood | peace only ~ purity only ~ calm | Symbols. | Red.
+P A private symbol has meaning… | specific to a particular work | everywhere ~ in law only ~ in maths | Symbols. | Contextual.
+P Darkness often symbolises… | evil, ignorance or death | joy ~ wisdom always ~ purity | Symbols. | Dark.
+P Extended imagery that runs through a work is a… | controlling image | single simile ~ title ~ footnote | Imagery. | Sustained.
+P An allegory is… | a story where characters and events stand for ideas | a short rhyme ~ a pun ~ a list | Symbolism. | Extended symbol.
+P In Things Fall Apart, the locusts can symbolise… | the coming of the colonisers | a good harvest only ~ the rainy season ~ Okonkwo's farm | Symbols. | Invaders.
+Q Olfactory imagery appeals to… | smell | sight ~ taste ~ hearing | Smell.
+Q Tactile imagery appeals to… | touch | sight ~ smell ~ hearing | Touch.
+Q Auditory imagery appeals to… | hearing | taste ~ touch ~ sight | Sound.
+Q A skull in a painting or poem commonly symbolises… | death and mortality | wealth ~ peace ~ friendship | Memento mori.
+Q Light often symbolises… | knowledge, hope or goodness | evil ~ death ~ ignorance | Light.
+Q Seasons in literature often symbolise… | stages of life | prices ~ politics only ~ geography | Spring = youth, winter = age.
+Q Imagery helps readers to… | experience the scene vividly | skip lines ~ count syllables ~ ignore theme | Vividness.
+Q A journey in literature often symbolises… | personal growth or life itself | a holiday only ~ geography lessons ~ transport policy | Life's path.
+# tone-mood-and-theme
+P Tone is identified through… | word choice and attitude | page numbers ~ chapter length ~ the font | Tone. | Diction.
+P A sarcastic tone is… | mocking and bitter | warm and loving ~ neutral ~ fearful | Tone. | Mocking.
+P A sombre mood is… | dark and serious | cheerful ~ playful ~ excited | Mood. | Serious.
+P A theme is… | a central idea or message | the plot summary ~ the title only ~ a character | Theme. | Idea.
+P Love, betrayal and power are examples of… | thematic subjects | settings ~ characters ~ rhyme schemes | Theme. | Subjects.
+P A writer's tone towards corruption in a satire is usually… | critical | admiring ~ indifferent ~ joyful | Tone. | Critical.
+P A nostalgic tone… | longs for the past | mocks the past ~ fears the future only ~ is angry | Tone. | Longing.
+P Mood differs from tone because mood is… | what the reader feels | the writer's attitude ~ the plot ~ the setting | Mood. | Reader's feeling.
+P A celebratory tone is… | joyful and praising | sad ~ angry ~ ironic | Tone. | Joy.
+P A universal theme is one that… | applies to people everywhere | only one village ~ only one year ~ nobody | Theme. | Universal.
+Q A melancholic tone is… | sad and reflective | humorous ~ angry ~ excited | Sorrowful.
+Q An ominous mood suggests… | something bad will happen | a happy ending ~ comedy ~ calmness | Foreboding.
+Q A didactic tone aims to… | teach or instruct | entertain only ~ confuse ~ frighten only | Teaching.
+Q A theme of Things Fall Apart is… | the clash of cultures | space travel ~ city nightlife ~ winter sports | Tradition vs colonialism.
+Q An ironic tone says one thing but… | means another | means exactly that ~ has no meaning ~ is always literal | Double meaning.
+Q A theme should be supported with… | evidence from the text | the cover design ~ the author's age only ~ guesses | Textual support.
+Q A light-hearted tone is… | cheerful and casual | solemn ~ bitter ~ tragic | Playful.
+Q A tense mood is created by… | suspense and short, sharp sentences | long descriptions of flowers only ~ jokes ~ songs | Tension techniques.
+# oral-literature
+P Oral literature is passed on… | by word of mouth | only in books ~ only on TV ~ only in letters | Nature. | Spoken.
+P A legend is a story about… | a historical figure with exaggerated deeds | the creation of the world ~ talking animals only ~ a riddle | Forms. | Hero.
+P A myth explains… | origins and beliefs, often with gods | modern science ~ recipes ~ maths | Forms. | Origins.
+P Folktales often feature… | tricksters like the tortoise | astronauts ~ robots ~ cars | Forms. | Trickster.
+P Incantations are… | chants used in rituals | jokes ~ letters ~ riddles | Forms. | Ritual chants.
+P The audience in oral performance often… | participates by responding | stays silent always ~ leaves ~ reads scripts | Features. | Participation.
+P Tongue twisters test… | pronunciation and speed | maths skills ~ memory of dates ~ handwriting | Forms. | Speech.
+P A griot is… | a West African oral historian and storyteller | a king ~ a farmer ~ a blacksmith only | Performers. | Griot.
+P Oral literature preserves… | culture and history | only modern news ~ foreign laws ~ maths formulae | Functions. | Heritage.
+P Call-and-response is a feature of… | oral performance | silent reading ~ legal documents ~ dictionaries | Features. | Interaction.
+Q A proverb is… | a short saying expressing wisdom | a long novel ~ a song of praise ~ a stage play | Wise saying.
+Q A riddle is… | a puzzle question to be solved | a historical record ~ a lament ~ a myth | Guessing game.
+Q The tortoise in many Nigerian folktales is… | a cunning trickster | a wise king ~ a brave warrior ~ a villain always punished first | Trickster figure.
+Q Oral literature is often performed with… | music and gestures | slides ~ printed scripts ~ computers | Performance elements.
+Q A lullaby is a… | song to soothe a child to sleep | war chant ~ praise poem for kings ~ funeral dirge | Cradle song.
+Q Folktales are mainly used to… | teach morals and entertain | collect taxes ~ make laws ~ record prices | Purpose.
+Q A feature of oral literature is… | repetition | footnotes ~ chapters ~ indexes | Aid to memory.
+Q Moonlight tales were traditionally told… | in the evening by elders | in schools by computers ~ at markets by traders only ~ never | Evening storytelling.
+# literary-movements-and-periods
+P Romanticism emphasised… | emotion, nature and imagination | strict reason only ~ city machines ~ war reports | Movements. | Feeling.
+P Realism aimed to… | depict everyday life truthfully | fantasy ~ myths only ~ exaggeration | Movements. | Truth.
+P Modernism was marked by… | experimentation and fragmentation | strict tradition ~ only sonnets ~ happy endings | Movements. | Experiment.
+P Negritude was founded by… | Senghor, Césaire and Damas | Achebe and Soyinka ~ Wordsworth and Coleridge ~ Shakespeare and Marlowe | Negritude. | Founders.
+P Postcolonial literature addresses… | the effects of colonialism | medieval chivalry ~ space travel ~ Roman law | Movements. | Colonial legacy.
+P The Harlem Renaissance was a movement of… | African-American writers and artists | Nigerian traders ~ French kings ~ Russian scientists | Movements. | Harlem.
+P Naturalism suggests that characters are shaped by… | heredity and environment | luck only ~ the gods only ~ nothing | Movements. | Determinism.
+P The Victorian period is named after… | Queen Victoria | Victor Hugo ~ Victoria Island ~ Lake Victoria | Periods. | Queen.
+P Samuel Taylor Coleridge was a… | Romantic poet | Modernist novelist ~ Victorian playwright ~ Negritude poet | Writers. | Romantic.
+P T.S. Eliot was a… | Modernist poet | Romantic poet ~ Negritude poet ~ Renaissance playwright | Writers. | The Waste Land.
+Q Léopold Sédar Senghor was from… | Senegal | Nigeria ~ Ghana ~ Kenya | Poet and president.
+Q Wordsworth and Coleridge published… | Lyrical Ballads | The Waste Land ~ Paradise Lost ~ Things Fall Apart | 1798.
+Q The Renaissance in England is associated with… | Shakespeare and Marlowe | Achebe ~ Senghor ~ Eliot | 16th century.
+Q Charles Dickens belongs to the… | Victorian period | Romantic period ~ Modernist period ~ Renaissance | 19th-century novelist.
+Q Négritude responded to… | colonial racism and assimilation | space exploration ~ the printing press ~ medieval wars | Affirming blackness.
+Q Modernist writers often used… | stream of consciousness | only rhyming couplets ~ only epic poetry ~ only morality plays | Experimental technique.
+Q John Keats was a… | Romantic poet | Victorian novelist ~ Modernist poet ~ Negritude poet | "Ode to a Nightingale".
+Q The Metaphysical poets, such as John Donne, were known for… | elaborate conceits | free verse ~ realism ~ Negritude themes | Witty comparisons.
+# satire-and-irony
+P Satire aims to… | criticise through humour | praise sincerely ~ record history ~ teach maths | Satire. | Ridicule.
+P Horatian satire is… | gentle and amused | bitter and harsh ~ tragic ~ silent | Satire. | Gentle.
+P Juvenalian satire is… | bitter and angry | gentle and playful ~ neutral ~ comic only | Satire. | Harsh.
+P Parody imitates a work to… | mock or comment on it | praise it seriously ~ copy it exactly ~ translate it | Satire. | Imitation.
+P Caricature exaggerates… | features of a person for comic effect | the setting ~ the plot ~ the rhyme | Satire. | Exaggeration.
+P Verbal irony is… | saying the opposite of what is meant | an unexpected outcome ~ the audience knowing more ~ a rhyme | Irony. | Words.
+P Sarcasm is… | bitter, mocking verbal irony | gentle praise ~ a rhyme ~ a plot device | Irony. | Cutting.
+P Burlesque treats… | serious subjects in a ridiculous way | comic subjects seriously only ~ history as fact ~ poetry as prose | Satire. | Mockery.
+P The Trials of Brother Jero satirises… | religious hypocrisy | the military ~ the courts ~ farmers | Examples. | False prophets.
+P Lampoon is… | a harsh satirical attack on a person | a love poem ~ a lament ~ a children's story | Satire. | Attack.
+Q A fire station burning down is an example of… | situational irony | verbal irony ~ dramatic irony ~ sarcasm | Unexpected outcome.
+Q Saying "Great job!" when someone fails is… | sarcasm | litotes ~ simile ~ dramatic irony | Mocking remark.
+Q Satire targets… | vices, follies and abuses | only good deeds ~ nature ~ religion only | Wrongdoing.
+Q Mock-epic treats… | a trivial subject in grand epic style | an epic subject plainly ~ tragedy seriously ~ news events | The Rape of the Lock.
+Q Cosmic irony suggests… | fate or the universe toys with humans | characters lie ~ the audience is wrong ~ nothing happens | Irony of fate.
+Q Irony helps a writer to… | expose contradictions and criticise | avoid meaning ~ add rhymes ~ list facts | Effect of irony.
+Q Animal Farm by George Orwell is a… | political satire (allegory) | romance ~ tragedy about kings ~ epic poem | Satire on totalitarianism.
+Q Understatement for ironic effect is… | litotes | hyperbole ~ simile ~ onomatopoeia | Saying less.
+# appreciating-unseen-prose-and-poetry
+P The first step with an unseen poem is to… | read it several times for overall meaning | count every word ~ guess the poet ~ skip the title | Method. | Reread.
+P The title of an unseen poem often gives… | clues to the subject or theme | the rhyme scheme ~ the date ~ the publisher | Method. | Clues.
+P When identifying a device, you should also… | explain its effect | only name it ~ skip it ~ count it | Method. | Effect.
+P Analysing structure means looking at… | stanza form, line length and organisation | only vocabulary ~ only the title ~ the printer | Method. | Form.
+P In unseen prose, look for… | narrative voice, imagery and tone | the page number ~ the price ~ the font | Method. | Techniques.
+P A summary of an unseen poem should be… | brief, before analysis | the whole answer ~ longer than the poem ~ skipped | Method. | Brief.
+P Personal response should be… | supported by the text | random ~ unsupported ~ about another poem | Method. | Supported.
+P Questions on diction ask about… | word choice | rhyme scheme only ~ stanza count ~ the poet's age | Method. | Words.
+P Shifts in tone in a poem often signal… | a change in attitude or idea | a typing error ~ the end of the book ~ nothing | Method. | Turn.
+P Punctuation in poetry can affect… | pace and emphasis | the title ~ the author's name ~ printing cost | Method. | Pace.
+Q An effective answer on an unseen poem combines… | meaning, technique and effect | only plot summary ~ only biography ~ only rhyme labels | Full analysis.
+Q The persona of a poem is the… | speaker | poet always ~ reader ~ editor | Voice in the poem.
+Q Identifying the poem's audience helps explain… | its tone and purpose | its page number ~ its printer ~ its price | Who it addresses.
+Q Short lines in a poem can create… | a fast or abrupt pace | a slow pace always ~ no effect ~ a rhyme | Pace.
+Q The final stanza often contains… | a conclusion or twist | the title ~ the poet's name ~ a footnote | Endings matter.
+Q Analysing an unseen prose extract should include its… | setting, characters and language | ISBN ~ cover price ~ length only | Elements.
+Q Commenting on sound devices means explaining… | how they reinforce meaning | their spelling ~ their dictionary page ~ nothing | Sound and sense.
+Q Contrast in a poem can highlight… | conflict or change | rhyme only ~ the title ~ page layout only | Opposition.
+# context-questions-and-literary-criticism
+P A context question gives… | an extract to discuss | a full essay prompt only ~ a multiple-choice grid only ~ a summary passage | Context. | Extract.
+P In a context question, you should explain what happened… | just before and after the extract | in a different book ~ in the author's childhood ~ nowhere | Context. | Surrounding events.
+P Feminist criticism examines… | the representation of women and gender | only class ~ only rhyme ~ only the publisher | Criticism. | Gender.
+P Marxist criticism examines… | class, power and economics | only gender ~ only rhyme ~ only biography | Criticism. | Class.
+P Formalist criticism focuses on… | form and language of the text | the author's life only ~ readers' feelings only ~ history only | Criticism. | Form.
+P Postcolonial criticism examines… | colonialism, identity and power | only rhyme ~ only nature ~ only gender | Criticism. | Colonialism.
+P Biographical criticism uses… | the author's life to interpret the text | only the reader's feelings ~ only the form ~ economics only | Criticism. | Author's life.
+P Historical criticism considers… | the period in which the text was written | only rhyme ~ only the reader ~ only the cover | Criticism. | Context.
+P The speaker of an extract in a context question should be… | identified | ignored ~ guessed randomly ~ renamed | Context. | Who speaks.
+P Explaining the significance of an extract means showing… | its importance to plot or theme | its page number ~ its word count ~ its font | Context. | Importance.
+Q Reader-response criticism emphasises… | the reader's interpretation | the author's biography ~ economic class ~ the printer | Readers make meaning.
+Q New Criticism is a form of… | formalist criticism | Marxist criticism ~ feminist criticism ~ biographical criticism | Close reading.
+Q Psychoanalytic criticism draws on… | Freud's theories of the mind | Marx's theories of class ~ Darwin's theory ~ Newton's laws | Unconscious motives.
+Q Eco-criticism studies… | literature and the environment | money ~ gender only ~ class only | Nature in texts.
+Q Context answers should be… | concise and specific | very long and general ~ about another text ~ unsupported | Precise.
+Q In a context question, the "addressee" is… | the person being spoken to | the speaker ~ the author ~ the publisher | Listener.
+Q Archetypal criticism looks for… | universal patterns and symbols | price trends ~ grammar errors ~ printing methods | Myths and archetypes.
+Q Identifying the dramatic situation of an extract means explaining… | what is happening at that moment | the author's age ~ the book's cost ~ the theatre's address | Situation.
