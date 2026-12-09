@@ -88,7 +88,7 @@ P Which word names a fruit? | banana | sweet ~ peel ~ yellow | Fruits are things
 Q Which word is a noun: fast, pencil, sharp or write? | pencil | write ~ sharp ~ fast | “Pencil” names a thing.
 Q Which word names a person: farm, farmer, green or grow? | farmer | farm ~ grow ~ green | A farmer is a person.
 Q In “The cat drank milk”, which words are nouns? | cat and milk | drank and milk ~ The and cat ~ drank only | “Cat” and “milk” are naming words.
-Q Which word names a place: clever, learn, read or school? | school | learn ~ clever ~ read | A school is a place.
+Q Which is a proper noun? | Abuja | city ~ river ~ town | Names of particular places start with a capital.
 Q Which is NOT a noun: dog, house, mother or sing? | sing | mother ~ house ~ dog | “Sing” is a doing word.
 Q How many nouns are in “Tolu has a ball and a bat”? | 3 | 2 ~ 4 ~ 1 | Tolu, ball and bat are nouns.
 Q Which word names an animal: big, lion, roar or run? | lion | roar ~ big ~ run | A lion is an animal.
@@ -106,7 +106,7 @@ P Which word is an action you do with your eyes? | look | ear ~ nose ~ blue | Ve
 P The birds ___ in the sky. | fly | flies ~ flying ~ to fly | Many birds: no -s. | “The birds fly.”
 Q Which word is a verb: jump, park, red or rope? | jump | rope ~ red ~ park | “Jump” is an action.
 Q In “Ada sings well”, the verb is… | sings | Ada ~ well ~ none | Ada sings: “sings” is the action.
-Q Yesterday we ___ football. | played | play ~ playing ~ plays | Past action: play + ed = played.
+Q Yesterday Ada ___ to the market. | went | go ~ goes ~ going | Past tense of go.
 Q Which is NOT a verb: chair, sit, sleep or stand? | chair | sit ~ stand ~ sleep | A chair is a thing, not an action.
 Q The cat ___ milk. | drinks | drink ~ drinking ~ drinked | One cat, now: “drinks”.
 Q Which verb do you do with your ears? | listen | see ~ smell ~ taste | You listen with your ears.
@@ -125,11 +125,11 @@ P “Tunde the tortoise was slow but clever.” Who is the character? | Tunde th
 P A story set in a forest has its setting in… | the forest | the author ~ the title ~ the ending | Setting is where. | The setting is the forest.
 Q “Bola planted a seed. She watered it. A flower grew.” What did Bola plant? | A seed | A flower ~ A tree ~ Water | The story says she planted a seed.
 Q In the story above, what happened last? | A flower grew | Bola planted a seed ~ She watered it ~ It rained | The last sentence tells the end.
-Q Where a story happens is called the… | setting | title ~ character ~ author | The setting is the place and time.
+Q The person who tells a story is the… | narrator | setting ~ title ~ ending | Storyteller.
 Q The person who draws the pictures in a book is the… | illustrator | author ~ reader ~ character | An illustrator draws the pictures.
 Q How a story finishes is its… | ending | title ~ setting ~ beginning | The ending is the last part.
 Q “The hen was hungry, so she looked for corn.” Why did the hen look for corn? | She was hungry | She was tired ~ She was cold ~ She was lost | The word “so” shows the reason: she was hungry.
-Q The main animals or people in a story are the… | characters | pages ~ settings ~ titles | Characters are who the story is about.
+Q A made-up story that did not really happen is… | fiction | non-fiction ~ a diary ~ a report | Imaginary.
 Q What helps most when you meet a hard word in a story? | Sound it out and read the sentence again | Skip the whole page ~ Stop reading ~ Close the book | Sounding out and re-reading help you work it out.
 # handwriting-and-letter-formation
 P Which letter goes below the line? | g | a ~ c ~ e | Look for tails. | “g” has a tail below the line.
@@ -143,13 +143,13 @@ P Where does the letter “c” start? | At the top, going round anticlockwise |
 P Why do we leave finger spaces? | So words are easy to read | To fill the page ~ To use less ink ~ To write faster | Spaces separate words. | Spaces show where each word ends.
 P Which letter has a tail AND a dot? | j | i ~ g ~ y | Two features. | “j” has a dot and a tail.
 Q Which letter has a tail below the line? | y | v ~ u ~ w | “y” goes below the line.
-Q Which letter is tall? | l | e ~ r ~ s | “l” reaches up to the top line.
-Q What do we leave between words? | A finger space | A comma ~ A line ~ Nothing | A finger space keeps words apart.
+Q Capital letters should be… | taller than small letters | smaller than small letters ~ written below the line ~ joined to every word | Size of capitals.
+Q Your handwriting should sit… | on the line | above the page ~ off the page ~ in the margin only | Neat writing.
 Q How should you sit to write? | Back straight, feet flat on the floor | Lying down ~ Standing on the chair ~ Slouching sideways | Good posture helps neat writing.
 Q Which letter has a dot? | i | l ~ t ~ f | Small “i” has a dot.
 Q Which pair face opposite ways? | b and d | a and o ~ h and n ~ m and w | b and d are mirror images.
 Q Where do the letters sit when you write? | On the line | Above the line ~ Anywhere on the page ~ In the margin | Letters sit on the line.
-Q Which is a small (short) letter? | a | b ~ h ~ k | “a” fits between the lines.
+Q Which letter is written with one tall stick and a short arch? | h | o ~ s ~ c | Tall letter with a hump.
 # spelling
 P Plural of “box”? | boxes | boxs ~ boxies ~ boxen | Words ending in x add -es. | box + es = boxes.
 P Plural of “baby”? | babies | babys ~ babyes ~ babeys | Consonant + y: change y to i, add -es. | baby → babies.
@@ -204,7 +204,7 @@ Q What is the antonym of “heavy”? | light | strong ~ big ~ thick | Light is 
 Q What does “unhappy” mean? | not happy | very happy ~ happy again ~ before happy | un- means not: unhappy = not happy.
 Q Add a suffix to “hope” to mean “without hope”. | hopeless | hopeful ~ hoping ~ hoped | -less means without: hopeless.
 Q “The thirsty goat drank all the water.” “Thirsty” means… | needing a drink | needing sleep ~ very cold ~ very fast | The goat drank because it was thirsty.
-Q Which word is a synonym of “begin”: end, finish, start or stop? | start | finish ~ stop ~ end | Begin and start mean the same.
+Q Which word is a synonym of “happy”? | glad | sad ~ angry ~ tired | Same meaning.
 Q What is the antonym of “early”? | late | soon ~ first ~ quick | Late is the opposite of early.
 Q What does “replay” mean? | play again | not play ~ play first ~ play badly | re- means again: replay = play again.
 # grammar-parts-of-speech
@@ -294,7 +294,7 @@ P A food label says “Best before 10 June”. What does it tell you? | The date
 P Which text gives facts, not a story? | A book about the human body | A fairy tale ~ A funny poem ~ A made-up adventure | Non-fiction gives facts. | Books about the body are non-fiction.
 P In a table, the top row usually shows… | the headings of each column | the answers only ~ the page number ~ nothing | Tables have headings. | The top row names each column.
 P A poster says “Football match, Saturday, 3pm, school field”. Where is the match? | The school field | The stadium ~ The classroom ~ The market | Scan for a place. | It is on the school field.
-Q Reading quickly to get the main idea is called… | skimming | scanning ~ spelling ~ copying | Skimming gives the general idea.
+Q A list of hard words and their meanings at the back of a book is the… | glossary | contents page ~ cover ~ title | Word list.
 Q A caption is… | words under a picture that explain it | the title of a book ~ a list of chapters ~ a page number | A caption explains a picture.
 Q A notice says “Parents’ meeting: Tuesday 4pm.” What day is the meeting? | Tuesday | Thursday ~ Monday ~ 4pm | The notice says Tuesday.
 Q Which part of a book lists topics in A–Z order with page numbers? | index | contents ~ cover ~ caption | The index is at the back in A–Z order.
@@ -351,7 +351,7 @@ P A good summary is… | short and to the point | longer than the passage ~ full
 P If the question asks for three points, you write… | three points | one point ~ all the passage ~ five points | Answer what is asked. | Give exactly three.
 P Which words can you cut from “The very, very big dog ran very fast”? | the repeated “very” | dog ~ ran ~ fast | Remove repeats. | “The big dog ran fast” keeps the meaning.
 P Underlining key ideas helps you… | find the main points | make the page pretty ~ count words ~ skip reading | Mark what matters. | Underlining picks out main points.
-Q Compared with the passage, a summary is… | shorter than the passage | longer than the passage ~ the same as the passage ~ all examples | A summary shortens the passage.
+Q Joining two short points into one sentence in a summary helps to… | save words | add opinions ~ repeat ideas ~ make it longer | Concise.
 Q Which do you leave out of a summary? | repeated ideas | main points ~ key facts ~ the answer | Repeats add nothing and are left out.
 Q “Milk gives us calcium for strong bones and teeth.” The main point is… | Milk helps bones and teeth | Milk is white ~ Teeth are small ~ Cows eat grass | The sentence is about milk helping bones and teeth.
 Q When summarising, you should… | use your own words | add your opinion ~ copy everything ~ add new facts | Own words show you understood.
@@ -408,10 +408,10 @@ P The resolution of a story… | solves the problem | introduces the characters 
 P Which detail best describes the setting? | The dark, silent forest smelled of rain. | Ada was nine. ~ “Help!” she cried. ~ They ran fast. | Setting = where and when. | It describes the place with senses.
 P A story is usually told in the… | past tense | future tense ~ no tense ~ command form | “Once upon a time…” | Stories are usually told in the past.
 P Which shows a character’s feeling without naming it? | Her hands shook as she opened the door. | She was scared. ~ She was a girl. ~ She opened the door. | Show, don’t tell. | Shaking hands show fear.
-Q The most exciting moment of a story is the… | climax | opening ~ setting ~ title | The climax is the high point.
+Q A story told using “I” is written in the… | first person | third person ~ future tense ~ question form | I and me.
 Q Which verb is strongest for “The thunder ___”? | roared | was ~ went ~ did | “Roared” shows the sound strongly.
-Q How a story ends after the problem is solved is the… | resolution | build-up ~ opening ~ setting | The resolution ties up the story.
-Q Which sentence opening shows a sudden event? | All of a sudden, | In conclusion, ~ Firstly, ~ To summarise, | “All of a sudden” shows something unexpected.
+Q A story written about the writer's own life is… | an autobiography | a fable ~ a poem ~ an advert | Self-written life story.
+Q Which is a good ending for a story? | “At last, Ada was safe at home with her family.” | “Once upon a time…” ~ “Chapter one” ~ “In the beginning” | Endings close the story.
 Q What does dialogue add to a story? | It shows how characters speak and feel | It gives the page number ~ It names the author ~ It lists facts | Dialogue brings characters to life.
 Q Which is a good story opening? | The drums stopped, and the whole village held its breath. | This story is about a boy. ~ I will now write a story. ~ The end. | It hooks the reader with action.
 Q The order of a story is… | opening, build-up, problem, climax, resolution | climax, opening, resolution ~ title, end, start ~ problem only | The five stages run in this order.

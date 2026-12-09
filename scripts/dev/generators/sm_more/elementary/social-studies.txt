@@ -9,12 +9,12 @@ P A group of people living and working together in one area is a… | community 
 P Your brother’s son is your… | nephew | cousin ~ uncle ~ niece | Sibling’s son. | A sibling’s son is a nephew.
 P Why should family members help one another? | To live happily together | To start fights ~ To waste time ~ To be lazy | Cooperation. | Helping builds a happy home.
 P Who usually provides for a family’s needs? | parents or guardians | young children ~ strangers ~ pets | Roles. | Parents and guardians provide.
-Q A family made up of only parents and their children is a… | nuclear family | extended family ~ community ~ clan | The nuclear family is parents and children only.
+Q A town hall meeting helps a community to… | discuss and solve problems | sell goods only ~ play football ~ sleep | Community decisions.
 Q Your father’s brother is your… | uncle | nephew ~ cousin ~ grandfather | A parent’s brother is an uncle.
 Q Who puts out fires in the community? | firefighters | farmers ~ teachers ~ traders | Firefighters fight fires.
 Q Your aunt’s daughter is your… | cousin | sister ~ niece ~ aunt | Your aunt’s children are your cousins.
 Q Which shows helping your community? | Joining a clean-up of the street | Throwing rubbish on the road ~ Breaking street lights ~ Fighting neighbours | Clean-ups help everyone.
-Q A family that includes grandparents, aunts and uncles is… | an extended family | a nuclear family ~ a school ~ a market | Extended families include relatives.
+Q Community members settling a quarrel peacefully shows… | co-operation | fighting ~ laziness ~ greed | Working together.
 Q Your sister’s daughter is your… | niece | nephew ~ cousin ~ aunt | A sibling’s daughter is a niece.
 Q Who treats sick people in the community? | doctors and nurses | bakers ~ drivers ~ carpenters | Doctors and nurses care for the sick.
 # safety-at-home-and-school
@@ -29,12 +29,12 @@ P In the school laboratory, you should… | follow the teacher’s instructions 
 P Who should you tell if someone at school bullies you? | a teacher or trusted adult | nobody ~ only the bully ~ a stranger | Get help. | Tell a trusted adult.
 P Which is safe when walking along a road with no pavement? | walk facing oncoming traffic | walk in the middle of the road ~ play on the road ~ walk with your back to cars | See the traffic. | Facing traffic lets you see cars.
 Q The safest place to cross a busy road is at a… | zebra crossing or with a traffic warden | bend in the road ~ spot between parked cars ~ middle of a roundabout | Crossings and wardens keep you safe.
-Q If you see a bare electric wire, you should… | keep away and tell an adult | touch it ~ pull it ~ pour water on it | Bare wires can kill.
+Q You should never play with… | matches and lighters | books ~ toys ~ crayons | Fire danger.
 Q Which of these is a secret you should NOT keep? | an adult asking you to hide unsafe touching | a surprise birthday party ~ a gift for Mum ~ a game’s hiding place | Unsafe secrets must be told to a trusted adult.
 Q If smoke fills a room, you should… | crawl low to the exit | stand up tall ~ hide in a cupboard ~ open the oven | Clean air is near the floor.
 Q Why should children not play near a railway line? | Trains are fast and dangerous | Trains are boring ~ Rails are soft ~ It is too quiet | Railways are dangerous places to play.
 Q Traffic lights: green means… | go (when safe) | stop ~ wait forever ~ reverse | Green means go when safe.
-Q Nigeria’s emergency phone number is… | 112 | 999 only ~ 100 ~ 555 | 112 reaches emergency services.
+Q Before crossing a road, you should look… | left, right and left again | only up ~ only behind you ~ at your phone | Road safety.
 Q If a stranger online asks to meet you, you should… | tell a trusted adult | go alone ~ keep it secret ~ send your address | Always tell a trusted adult.
 # our-school-and-neighbourhood
 P The head of a school is the… | head teacher (principal) | cleaner ~ gateman ~ pupil | Leader. | The head teacher leads the school.
@@ -47,7 +47,7 @@ P Where do Christians worship? | church | mosque ~ bank ~ stadium | Place of wor
 P Who prepares meals at a boarding school? | cook | gateman ~ driver ~ teacher only | Food. | Cooks prepare meals.
 P A neighbourhood is… | the area around your home | only your bedroom ~ another country ~ the sky | Local area. | It is the area near your home.
 P Who keeps the school environment clean? | everyone in the school | only the head teacher ~ nobody ~ visitors | Shared duty. | Everyone keeps it clean.
-Q Who is in charge of a school? | the head teacher | the gateman ~ a pupil ~ a visitor | The head teacher leads the school.
+Q The person who keeps the school compound clean is the… | cleaner | head teacher ~ bursar ~ pupil leader only | Helpers at school.
 Q Where do people go to buy food in a neighbourhood? | the market | the bank ~ the clinic ~ the police station | Markets sell food.
 Q Who helps people when a house is on fire? | firefighters | cooks ~ tailors ~ librarians | Firefighters put out fires.
 Q Where can pupils borrow books? | the library | the canteen ~ the field ~ the gate | Libraries lend books.
@@ -70,7 +70,7 @@ Q Which word names a feeling: happy, table, run or blue? | happy | table ~ run ~
 Q Two pupils look different. This means… | each person is special in their own way | one of them is wrong ~ one is better ~ they cannot be friends | Differences make each person special.
 Q Your friend looks sad. A kind thing to do is… | ask if they are okay | laugh at them ~ ignore them ~ take their bag | Asking shows you care.
 Q When you meet a new classmate, a good first thing to say is… | your name | your password ~ your home address ~ nothing | Sharing your name is a polite introduction.
-Q Taking slow, deep breaths helps you… | calm down | run faster ~ grow taller ~ fall asleep at once | Deep breaths help calm feelings.
+Q When you feel sad, it helps to… | talk to an adult you trust | hide it forever ~ shout at friends ~ stop eating | Share feelings.
 Q Which is a good way to look after myself? | Brushing my teeth every day | Sleeping very late every night ~ Skipping meals ~ Never bathing | Daily care keeps you healthy.
 Q How old you are is your… | age | name ~ hobby ~ address | Age tells how old you are.
 Q Feeling scared in the dark is… | a normal feeling | a crime ~ a mistake ~ silly | Many people feel scared sometimes.
@@ -85,8 +85,8 @@ P In Yoruba culture, girls often greet elders by… | kneeling | prostrating fla
 P Receiving something from an elder with both hands shows… | respect | rudeness ~ anger ~ laziness | Courtesy. | Both hands show respect.
 P Interrupting people while they speak is… | rude | polite ~ kind ~ helpful | Manners. | Wait your turn to speak.
 P When you leave a friend’s house, you say… | goodbye and thank you | nothing ~ go away ~ hurry up | Polite farewell. | Say goodbye and thanks.
-Q When you ask for something, you should say… | please | now ~ give me ~ hurry | “Please” makes a request polite.
-Q When you hurt someone by mistake, you say… | sorry | thank you ~ well done ~ goodbye | “Sorry” shows you regret it.
+Q When you want to pass someone, you say… | “Excuse me” | “Move!” ~ nothing ~ “Go away” | Polite words.
+Q In many Nigerian homes, children greet elders in the morning by… | kneeling or bowing | ignoring them ~ shouting ~ turning away | Respectful greeting.
 Q What do we say to greet someone at night before bed? | good night | good morning ~ good afternoon ~ welcome | We say good night before bed.
 Q A child who greets neighbours every morning shows… | good manners | rudeness ~ laziness ~ pride | Greeting others is good manners.
 Q What should you do if you want to speak in class? | raise your hand and wait | shout out ~ talk over the teacher ~ bang the desk | Raising your hand is polite.
@@ -110,7 +110,7 @@ Q Which is NOT a type of house? | a canoe | a bungalow ~ a hut ~ a duplex | A ca
 Q How can we keep flies away from our home? | cover food and empty the bin often | leave food open ~ keep rubbish inside ~ never sweep | Covered food and clean bins keep flies away.
 Q Which chore can a child do at home? | making their bed | driving the car ~ fixing the roof ~ paying bills | Children can make their beds.
 Q A house with two floors joined by stairs is a… | duplex (storey building) | bungalow ~ hut ~ tent | A duplex has two levels.
-Q We cook our meals in the… | kitchen | bedroom ~ toilet ~ garage | Cooking happens in the kitchen.
+Q We keep our clothes in a… | wardrobe | fridge ~ cooking pot ~ bathtub | Storage at home.
 Q Why should we open windows during the day? | To let in fresh air and light | To let in thieves ~ To let in floods ~ To make noise | Ventilation keeps homes healthy.
 # clothing
 P In the rainy season, we often wear… | raincoats and boots | swimsuits only ~ thick wool scarves only ~ nothing | Weather. | Raincoats keep us dry.
@@ -123,7 +123,7 @@ P Dirty clothes should be… | washed | thrown on the floor ~ worn again ~ hidde
 P During harmattan we wear… | warm clothes | swimsuits ~ nothing ~ very thin clothes only | Cool dry season. | Warm clothes keep us warm.
 P Which is worn on the feet? | sandals | cap ~ wrapper ~ shirt | Body part. | Sandals go on feet.
 P The red cap worn by some Igbo chiefs is the… | red cap (okpu mmuo/ozo cap) | gele ~ turban only ~ helmet | Igbo title. | Chiefs wear red caps.
-Q The babban riga is traditional dress of the… | Hausa | Yoruba ~ Igbo ~ Efik | Babban riga is Hausa men’s robe.
+Q Clothes made from cotton are good for… | hot weather | snow ~ swimming ~ fire fighting | Cool fabric.
 Q Why do farmers wear wide hats? | to shade themselves from the sun | to look tall ~ to carry water ~ to scare birds only | Hats protect from the sun.
 Q School uniforms help to… | make pupils look neat and equal | make pupils hungry ~ stop learning ~ hide pupils | Uniforms make pupils look smart and alike.
 Q Which is traditional dress of the Igbo? | isiagu | babban riga ~ agbada ~ gele only | Isiagu is an Igbo top.
@@ -180,12 +180,12 @@ P Why should drivers obey traffic rules? | To prevent accidents | To go faster ~
 P Radio and television are forms of… | mass communication | land transport ~ farming ~ trading | Many people at once. | They reach many people.
 P In the past, chiefs sent messages through the… | town crier | internet ~ email ~ satellite | Traditional. | Town criers spread news.
 P Which is a modern form of communication? | email | talking drum ~ town crier ~ smoke signal | New. | Email is modern.
-Q Which is water transport: canoe, bus, train or lorry? | canoe | bus ~ train ~ lorry | Canoes move on water.
+Q A ferry is used to cross… | rivers and lagoons | deserts ~ mountains ~ the sky | Water transport.
 Q In the past, who walked round a village announcing news? | the town crier | the postman with email ~ the TV ~ the radio | Town criers announced news.
 Q Which transport is best for carrying heavy goods across the sea? | ship | bicycle ~ motorbike ~ aeroplane only | Ships carry heavy goods by sea.
-Q Which animal was used for transport across the desert? | camel | goat ~ cat ~ dog | Camels cross deserts.
+Q At traffic lights, red means… | stop | go ~ speed up ~ turn around | Road rules.
 Q A message asks for your parents’ bank details. You should… | not reply and tell an adult | send them ~ guess them ~ post them | Never share bank details.
-Q Which is air transport: helicopter, ship, train or bus? | helicopter | ship ~ train ~ bus | Helicopters fly.
+Q The main international airport in Lagos is… | Murtala Muhammed International Airport | Nnamdi Azikiwe International Airport ~ Port Harcourt International Airport ~ Mallam Aminu Kano Airport | In Ikeja.
 Q Newspapers are a form of… | communication | transport ~ farming ~ mining | Newspapers spread information.
 Q Which travels on rails? | train | bus ~ canoe ~ aeroplane | Trains run on rails.
 # occupations-and-work
@@ -220,12 +220,12 @@ P Which body of water is in the south of Nigeria? | Atlantic Ocean | Lake Chad ~
 P A raised landform lower than a mountain is a… | hill | valley ~ plain ~ lake | Landform. | Hills are lower than mountains.
 Q Which city is on a plateau? | Jos | Lagos ~ Port Harcourt ~ Warri | Jos sits on the Jos Plateau.
 Q Harmattan blows from the… | Sahara Desert | Atlantic Ocean ~ Niger Delta ~ Lake Chad only | Harmattan comes from the Sahara.
-Q The River Benue joins the River Niger at… | Lokoja | Lagos ~ Kano ~ Ibadan | They meet at Lokoja.
+Q Mangrove forests grow in… | swampy coastal areas | deserts ~ mountain tops ~ city centres | Salty swamps.
 Q Lake Chad is shared by Nigeria and… | Chad, Niger and Cameroon | Ghana and Togo ~ Benin only ~ Senegal | Four countries share Lake Chad.
-Q Nigeria’s rainy season is roughly… | April to October | November to February ~ all year ~ only in December | Rains fall about April to October.
+Q The Mandara Mountains lie along Nigeria’s border with… | Cameroon | Niger ~ Benin ~ Chad only | Eastern highlands.
 Q Where the Niger and Benue meet is called a… | confluence | delta ~ plateau ~ island | A confluence is where rivers join.
 Q The Niger Delta is in the… | south of Nigeria | far north ~ north-west ~ Sahara | The delta is in the south.
-Q Flat, low land is called a… | plain | plateau ~ hill ~ mountain | A plain is flat land.
+Q The vegetation of far northern Nigeria is mostly… | Sahel savanna | rainforest ~ mangrove swamp ~ ice | Dry grassland.
 # maps-and-directions
 P The sun sets in the… | west | east ~ north ~ south | Direction. | The sun sets in the west.
 P The direction opposite east is… | west | north ~ south ~ up | Compass. | West is opposite east.
@@ -238,9 +238,9 @@ P A blue line on a map usually shows a… | river | road ~ railway ~ border | Ma
 P If you face north, east is on your… | right | left ~ behind ~ in front | Orientation. | East is to the right.
 P A plan of a classroom drawn from above is a… | map (plan) | photo of the side ~ song ~ story | Bird’s-eye view. | Plans are drawn from above.
 Q The direction opposite south is… | north | east ~ west ~ down | North is opposite south.
-Q The part of a map that explains the symbols is the… | key | title ~ scale ~ compass | The key (legend) explains symbols.
+Q The arrow on a map shows… | north | the legend ~ the scale ~ east only | North arrow.
 Q Between north and west is… | north-west | south-east ~ north-east ~ south-west | North-west lies between north and west.
-Q A map scale of 1 cm = 1 km: 7 cm on the map is… | 7 km | 1 km ~ 8 km ~ 70 km | 7 × 1 = 7 km.
+Q A map scale of 1 cm = 2 km: 4 cm on the map is… | 8 km | 4 km ~ 2 km ~ 6 km | 4 × 2.
 Q A small arrow marked “N” on a map shows… | which way is north | the nearest school ~ a river ~ the scale | It is the north arrow.
 Q Between south and west is… | south-west | north-east ~ north-west ~ south-east | South-west lies between south and west.
 Q The map scale is used to… | work out real distances | name the map ~ explain colours ~ show the time | The scale converts map distance.
@@ -263,7 +263,7 @@ Q Pupils from different ethnic groups working together shows… | unity in diver
 Q Nigeria is called a multi-ethnic country because it has… | many ethnic groups | one ethnic group ~ no languages ~ only one state | It has over 250 ethnic groups.
 Q The Hausa language is mostly spoken in the… | north | south-east ~ south-west ~ Niger Delta | Hausa is widely spoken in the north.
 Q The Igbo language is mostly spoken in the… | south-east | north-west ~ north-east ~ far north | Igbo is spoken in the south-east.
-Q The Tiv people mainly live in… | Benue State | Kano State ~ Lagos State ~ Ogun State | Tiv are mainly in Benue.
+Q The Fulani are traditionally known as… | cattle herders | fishermen ~ miners ~ sailors | Pastoralists.
 # values-honesty-and-respect
 P Returning a lost wallet to its owner shows… | honesty | greed ~ laziness ~ pride | Values. | Returning it is honest.
 P Telling lies to escape punishment is… | dishonest | brave ~ wise ~ kind | Values. | Lying is dishonest.
@@ -295,12 +295,12 @@ P The coins and notes of the naira are called… | currency | barter ~ goods ~ s
 P Selling goods to other countries is… | exporting | importing ~ bartering ~ borrowing | Trade. | Exports go abroad.
 P Buying goods from other countries is… | importing | exporting ~ bartering ~ saving | Trade. | Imports come in.
 Q Swapping a goat for bags of rice is an example of… | barter | saving ~ banking ~ tax | Goods for goods is barter.
-Q Nigeria’s currency is the… | naira | cedi ~ dollar ~ pound | The naira is Nigeria’s money.
+Q ₦1 is made up of 100… | kobo | cents ~ pence ~ naira | Kobo.
 Q A person who sells goods in the market is a… | trader (seller) | buyer ~ judge ~ pilot | Traders sell goods.
 Q Kano’s famous old market is… | Kurmi Market | Onitsha Main Market ~ Balogun Market ~ Oja Oba | Kurmi Market is in Kano.
 Q ₦2 is the same as… | 200 kobo | 20 kobo ~ 2 kobo ~ 2,000 kobo | 2 × 100 = 200 kobo.
 Q A market that opens every day is a… | daily market | periodic market ~ night market only ~ online shop only | Daily markets open every day.
-Q Lowering a price by agreement with the seller is… | bargaining | barter ~ saving ~ exporting | Bargaining agrees on a price.
+Q A trader who sells goods in large amounts to other traders is a… | wholesaler | retailer ~ consumer ~ customer | Bulk selling.
 Q Balogun Market is in… | Lagos | Kano ~ Onitsha ~ Jos | Balogun Market is in Lagos.
 # nigeria-states-and-symbols
 P The white on the Nigerian flag stands for… | peace and unity | farming ~ oil ~ rivers | Flag colours. | White stands for peace and unity.
@@ -313,10 +313,10 @@ P Lagos is in the… | south-west | north-east ~ south-east ~ north-west | Regio
 P Kano is in the… | north-west | south-east ~ south-west ~ Niger Delta | Region. | Kano is in the north-west.
 P The national pledge begins with… | “I pledge to Nigeria my country” | “Arise, O compatriots” ~ “God bless Nigeria” ~ “Good morning” | Pledge. | That is how it begins.
 P How many colours does the Nigerian flag have? | 2 | 3 ~ 1 ~ 4 | Green and white. | Two colours.
-Q How many states does Nigeria have: 19, 30, 36 or 37? | 36 | 30 ~ 19 ~ 37 | Nigeria has 36 states and the FCT.
-Q What is the capital of Nigeria: Abuja, Ibadan, Kano or Lagos? | Abuja | Lagos ~ Kano ~ Ibadan | Abuja is the capital.
-Q The Nigerian flag colours are… | green, white, green | red, white, blue ~ green, yellow, red ~ black, gold | The flag is green-white-green.
-Q Nigeria’s Independence Day is celebrated on… | 1 October | 12 June ~ 27 May ~ 25 December | Independence Day is 1 October.
+Q The colours of the Nigerian flag are… | green, white, green | red, white, blue ~ green, yellow, red ~ black and white | Green-white-green.
+Q Nigeria’s Independence Day is… | 1 October | 12 June ~ 1 January ~ 25 December | 1 October 1960.
+Q The black shield on Nigeria’s coat of arms stands for… | the country’s fertile soil | the night ~ the sea ~ oil only | Fertile land.
+Q The yellow flowers at the base of the coat of arms are… | Costus spectabilis, the national flower | roses ~ sunflowers ~ tulips | National flower.
 Q Nigeria’s national pledge is said… | to show loyalty to the country | to start a game ~ to buy things ~ to greet friends only | The pledge shows loyalty.
 Q The national anthem begins with… | “Arise, O compatriots” | “I pledge to Nigeria” ~ “Nigeria we hail thee” only ~ “Good morning Nigeria” | The current anthem starts “Arise, O compatriots”.
 Q The horses on the coat of arms stand for… | dignity | farming ~ oil ~ rivers | The horses represent dignity.
@@ -332,7 +332,7 @@ P Which right is about being safe from harm? | protection | play ~ name ~ educat
 P Which body can help children whose rights are abused? | the police and social welfare | a stranger online ~ nobody ~ a shopkeeper | Help. | Police and welfare officers help.
 P Paying taxes is a responsibility of… | adult citizens | babies ~ animals ~ visitors only | Civic duty. | Adults pay taxes.
 P Obeying school rules is a… | responsibility | right ~ hobby ~ punishment | Duty. | Pupils should obey rules.
-Q Which is a child’s right: education, voting, driving or marrying? | education | voting ~ driving ~ marrying | Every child has a right to education.
+Q Which is a child’s responsibility? | obeying school rules | voting ~ paying taxes ~ driving | Duties.
 Q Which is a pupil’s responsibility at school? | respecting teachers and classmates | bullying others ~ damaging books ~ skipping class | Respecting others is a duty.
 Q The Child Rights Act was passed in… | 2003 | 1960 ~ 1914 ~ 1999 | It became law in 2003.
 Q Which is a trusted adult a child can report abuse to? | a teacher | a stranger ~ the abuser ~ nobody | Teachers can help.
@@ -353,11 +353,11 @@ P The highest court in Nigeria is the… | Supreme Court | Magistrate Court ~ Cu
 P Government provides roads, schools and hospitals using… | taxes | gifts only ~ games ~ festivals | Revenue. | Taxes pay for services.
 Q The Senate belongs to the… | legislature | executive ~ judiciary ~ army | The Senate makes laws.
 Q The second-in-command of a state is the… | Deputy Governor | Senator ~ Chairman ~ Speaker | The Deputy Governor assists the Governor.
-Q How many local government areas does Nigeria have: 1,000, 36, 500 or 774? | 774 | 36 ~ 500 ~ 1,000 | Nigeria has 774 LGAs.
+Q Members of the House of Representatives are elected for… | 4 years | 1 year ~ 10 years ~ life | Four-year term.
 Q A card that allows a Nigerian to vote is the… | voter’s card (PVC) | library card ~ ATM card ~ school ID only | The Permanent Voter’s Card allows voting.
 Q Which is a quality of a bad leader? | dishonesty | fairness ~ honesty ~ hard work | Dishonesty makes a bad leader.
-Q Courts belong to which arm of government? | judiciary | legislature ~ executive ~ media | The judiciary runs the courts.
-Q The head of a local government area is the… | Chairman | President ~ Governor ~ Senator | LGAs are led by a Chairman.
+Q Each state elects how many senators? | 3 | 1 ~ 10 ~ 36 | Three senatorial districts per state.
+Q The Presidential Villa, Aso Rock, is in… | Abuja | Lagos ~ Kano ~ Enugu | Seat of government.
 Q The body that conducts elections in Nigeria is… | INEC | NPC ~ NDLEA ~ CBN | INEC is the Independent National Electoral Commission.
 # history-of-nigeria
 P The name “Nigeria” was suggested by… | Flora Shaw | Lord Lugard ~ Nnamdi Azikiwe ~ Mungo Park | Naming. | Flora Shaw (later Lady Lugard) suggested it.
@@ -374,9 +374,9 @@ Q Who announced Nigeria’s independence as Prime Minister in 1960? | Tafawa Bal
 Q In 1914, the Northern and Southern Protectorates were… | joined into one Nigeria | split into 36 states ~ sold ~ made independent | The amalgamation joined them.
 Q When Nigeria became a republic, the head of state became… | a Nigerian President | the British Queen ~ a Prime Minister only ~ a Governor | In 1963 Nigeria got its own President.
 Q Nnamdi Azikiwe was popularly called… | Zik | Baba ~ Sardauna ~ Awo | Azikiwe was known as “Zik”.
-Q Which was an early northern empire: Benin, Calabar, Kanem-Bornu or Oyo? | Kanem-Bornu | Benin ~ Oyo ~ Calabar | Kanem-Bornu was in the north-east.
-Q The traditional ruler of Benin is the… | Oba | Alaafin ~ Emir ~ Obi | The Oba rules Benin.
-Q Which country colonised Nigeria? | Britain | Spain ~ Germany ~ Belgium | Nigeria was a British colony.
+Q The Oyo Empire was in the… | south-west | far north ~ Niger Delta ~ east | Yoruba land.
+Q The famous Benin bronzes were made by… | guilds of bronze casters | farmers ~ fishermen ~ foreign traders | Royal craftsmen.
+Q Nigeria’s capital moved from Lagos to Abuja in… | 1991 | 1960 ~ 1914 ~ 2010 | December 1991.
 Q Ahmadu Bello was also known as the… | Sardauna of Sokoto | Oba of Benin ~ Alaafin of Oyo ~ Zik of Africa | Ahmadu Bello was the Sardauna.
 # population-and-census
 P The number of people living in a place is its… | population | census ~ map ~ climate | Definition. | Population is the number of people.
@@ -389,13 +389,13 @@ P The number of babies born each year per 1,000 people is the… | birth rate | 
 P Overcrowding in cities can cause… | traffic jams and slums | more forests ~ fewer people ~ less noise | Problems. | Overcrowding strains cities.
 P People who come into a country to live are… | immigrants | emigrants ~ farmers ~ tourists only | Migration. | Immigrants arrive to live.
 P The population of Nigeria is estimated at over… | 200 million | 2 million ~ 20 million ~ 2 billion | Size. | Nigeria has over 200 million people.
-Q A census counts… | the people in a country | the trees ~ the cars only ~ the rivers | A census counts people.
-Q The body that conducts Nigeria’s census is the… | National Population Commission | INEC ~ NDLEA ~ CBN | The NPC conducts the census.
-Q Africa’s most populous country is… | Nigeria | Ghana ~ Kenya ~ Egypt | Nigeria has the most people in Africa.
+Q Nigeria’s last full national census was held in… | 2006 | 1960 ~ 1999 ~ 2020 | 2006 census.
+Q Children under 15 make up a ___ share of Nigeria’s population. | large | tiny ~ zero ~ unknown | Young population.
+Q Many people move to Lagos mainly to find… | jobs | snow ~ deserts ~ quiet farms | Pull factors.
 Q Why does a government need to know how many children there are? | to plan enough schools | to close schools ~ to stop births ~ to sell land | Numbers help plan schools.
 Q Which place is densely populated? | Lagos | the Sahara ~ an empty forest ~ a desert | Lagos has many people in a small area.
 Q People leaving their country to live abroad are… | emigrants | immigrants ~ tourists ~ farmers | Emigrants leave their country.
-Q Moving from villages to towns is called… | rural–urban migration | census ~ birth rate ~ trade | It is rural–urban migration.
+Q A population grows when… | births are more than deaths | deaths are more than births ~ nobody is born ~ schools close | Natural increase.
 Q The number of people who die per 1,000 each year is the… | death rate | birth rate ~ census ~ population | It is the death rate.
 # natural-resources-and-the-economy
 P Things in nature that people use are… | natural resources | man-made goods ~ machines ~ factories | Definition. | They are natural resources.
@@ -427,12 +427,12 @@ P Where can a person addicted to drugs get help? | a rehabilitation centre or ho
 P Sniffing glue or fuel is… | harmful to the brain | healthy ~ fun and safe ~ good for breathing | Danger. | Inhalants damage the brain.
 P Drug abuse can cause young people to… | drop out of school | get better grades ~ become healthier ~ sleep well | Effects. | Abuse ruins studies.
 P Choosing friends who avoid drugs helps you… | stay safe | get into trouble ~ fail ~ fall sick | Peer influence. | Good friends protect you.
-Q Taking medicine without a doctor’s prescription is… | drug misuse | healthy ~ wise ~ safe always | Medicine should be prescribed.
-Q The agency that fights illegal drugs in Nigeria is the… | NDLEA | INEC ~ NPC ~ FRSC | NDLEA is the National Drug Law Enforcement Agency.
+Q Medicines should be kept… | out of children’s reach | on the floor ~ in the sun ~ in food tins | Safe storage.
+Q Drinking alcohol before driving causes… | road accidents | better driving ~ faster healing ~ good sleep | Drunk driving.
 Q Your friends dare you to smoke. This is… | peer pressure | good advice ~ homework ~ a rule | Pressure from friends is peer pressure.
 Q Which is an effect of drug abuse? | damage to the brain and body | better health ~ stronger bones ~ more money | Drugs harm the body.
-Q If you are worried about drugs, you should… | talk to a trusted adult | try them secretly ~ hide it ~ ignore it | Trusted adults can help.
-Q Smoking mostly damages the… | lungs | teeth only ~ hair ~ ears | Smoke harms the lungs.
+Q Saying “No” firmly to drugs is… | the right choice | rude ~ dangerous ~ unfriendly | Refuse.
+Q Drug abuse can make a pupil’s schoolwork… | get worse | improve greatly ~ stay perfect ~ finish faster | Poor concentration.
 Q Which is a good way to resist peer pressure? | say no firmly and walk away | do whatever friends say ~ keep secrets ~ lie to parents | Firm refusal protects you.
 Q Which substance is harmful when abused? | alcohol | water ~ milk ~ orange juice | Alcohol abuse is harmful.
 # nigeria-and-the-world
@@ -451,6 +451,6 @@ Q Addis Ababa is the capital of… | Ethiopia | Nigeria ~ Ghana ~ Kenya | Addis 
 Q The United Nations was formed after the… | Second World War | First World War ~ Nigerian Civil War ~ Gulf War | It began in 1945, after WWII.
 Q The ECOWAS peacekeeping force was called… | ECOMOG | NDLEA ~ INEC ~ NPC | ECOMOG kept peace in West Africa.
 Q The ECOWAS treaty was signed in… | Lagos | Accra ~ Addis Ababa ~ London | ECOWAS was founded in Lagos in 1975.
-Q The Commonwealth is mostly made up of countries once ruled by… | Britain | France ~ Germany ~ Portugal | Most were British colonies.
+Q The UN agency that helps children is… | UNICEF | FIFA ~ OPEC ~ NATO | United Nations Children’s Fund.
 Q Which organisation works for world peace? | the United Nations | ECOWAS only ~ NDLEA ~ INEC | The UN promotes world peace.
 Q Which of these is an ECOWAS member? | Senegal | Kenya ~ Egypt ~ Zambia | Senegal is in West Africa.

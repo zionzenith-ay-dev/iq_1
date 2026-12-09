@@ -7246,28 +7246,28 @@
           "explain": "q flips to p."
         },
         {
-          "q": "A cube has how many vertices?",
+          "q": "A triangular-based pyramid has how many faces?",
           "options": [
-            "6",
-            "12",
+            "3",
+            "5",
             "4",
-            "8"
+            "6"
           ],
-          "answer": 3,
+          "answer": 2,
           "hint": "",
-          "explain": "A cube has 8 corners."
+          "explain": "Four triangles."
         },
         {
-          "q": "How many degrees is a half turn?",
+          "q": "How many degrees is three-quarters of a turn?",
           "options": [
             "90°",
             "270°",
             "180°",
             "360°"
           ],
-          "answer": 2,
+          "answer": 1,
           "hint": "",
-          "explain": "A half turn is 180°."
+          "explain": "3 × 90°."
         },
         {
           "q": "A square-based pyramid has how many faces?",

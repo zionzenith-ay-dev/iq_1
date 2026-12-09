@@ -125,7 +125,7 @@ P The top consumer in a food chain is often a… | carnivore | producer ~ plant 
 P Protecting wildlife in game reserves is… | conservation | pollution ~ erosion ~ hunting | Saving nature. | Conservation protects wildlife.
 Q Every food chain starts with a… | producer | carnivore ~ decomposer ~ top predator | Producers make their own food.
 Q Fungi and bacteria that break down dead matter are… | decomposers | producers ~ herbivores ~ predators | Decomposers recycle nutrients.
-Q Which helps reduce soil erosion? | planting cover crops | bush burning ~ overgrazing ~ removing all trees | Roots hold the soil.
+Q Gas flaring in the Niger Delta mainly causes… | air pollution | soil erosion only ~ deforestation ~ flooding | Burning gas.
 Q Dumping waste in rivers causes… | water pollution | air pollution ~ noise pollution ~ afforestation | Waste pollutes water.
 Q Using a plastic bottle again to store water is… | reusing | recycling ~ reducing ~ burning | Using again is reusing.
 Q In grass → grasshopper → frog → snake, the frog is a… | secondary consumer | producer ~ primary consumer ~ decomposer | The frog eats the grasshopper.
@@ -161,11 +161,11 @@ P Coconut fruits are dispersed by… | water | wind ~ explosion ~ insects only |
 P The stage of a frog between egg and adult is the… | tadpole | pupa ~ larva only ~ nymph | Frog life cycle. | Tadpoles become frogs.
 P Joining of male and female gametes is… | fertilisation | pollination ~ germination ~ dispersal | Union. | Fertilisation.
 P A seed starting to grow is… | germination | pollination ~ fertilisation ~ dispersal | Sprouting. | Germination.
-Q The male part of a flower is the… | stamen | carpel ~ sepal ~ stigma | The stamen (anther + filament) is male.
-Q Moving pollen from the anther to the stigma is… | pollination | fertilisation ~ germination ~ dispersal | Pollination moves pollen.
-Q Yam is planted using… | tubers (setts) | seeds ~ spores ~ leaves | Yam setts grow new plants.
-Q The butterfly stage between larva and adult is the… | pupa | egg ~ nymph ~ tadpole | Caterpillars become pupae, then butterflies.
-Q Seeds with wings or hairs are dispersed by… | wind | water ~ explosion ~ digging | Light seeds blow in the wind.
+Q The coloured parts of a flower that attract insects are the… | petals | sepals ~ roots ~ stamens | Petals.
+Q Wind-pollinated flowers usually produce pollen that is… | light and dry | sticky and heavy ~ brightly coloured ~ sweet-smelling | Carried by air.
+Q A young plant growing from a seed is a… | seedling | spore ~ tuber ~ pollen grain | Seedling.
+Q The four stages in a butterfly’s life are egg, larva, pupa and… | adult | tadpole ~ nymph ~ seed | Complete metamorphosis.
+Q Frogs lay their eggs in… | water | trees ~ sand ~ dry leaves | Frogspawn.
 Q Fruits with hooks that stick to fur are dispersed by… | animals | wind ~ water ~ explosion | Hooks catch on animals.
 Q Complete change in body form during growth is… | metamorphosis | pollination ~ germination ~ fertilisation | Metamorphosis changes the body form.
 Q After fertilisation, the ovule becomes the… | seed | fruit ~ petal ~ stem | Ovules become seeds.
@@ -180,10 +180,10 @@ P A plant kept in the dark for two days will have leaves with… | no starch | m
 P Which mineral is needed for healthy roots? | phosphorus | iron only ~ iodine ~ sodium | NPK. | Phosphorus helps roots.
 P Plants are called autotrophs because they… | make their own food | eat other animals ~ eat dead matter ~ live in water | Self-feeding. | Autotrophs make food.
 P A fertiliser labelled NPK contains nitrogen, phosphorus and… | potassium | sodium ~ iron ~ calcium | K. | K is potassium.
-Q The green pigment that traps light is… | chlorophyll | starch ~ cellulose ~ haemoglobin | Chlorophyll absorbs light.
-Q Which gas is given out during photosynthesis? | oxygen | carbon dioxide ~ nitrogen ~ hydrogen | Photosynthesis releases oxygen.
+Q Variegated leaves show that photosynthesis needs… | chlorophyll | wind ~ soil ~ darkness | Only green parts make starch.
+Q The starch test on a leaf uses… | iodine solution | litmus ~ limewater ~ salt water | Turns blue-black.
 Q Tiny pores on leaves that let gases in and out are… | stomata | roots ~ veins ~ petals | Stomata allow gas exchange.
-Q Iodine solution turns ___ when starch is present. | blue-black | red ~ yellow ~ white | Starch turns iodine blue-black.
+Q Leaves are thin and flat so that… | light and gases reach their cells easily | they float ~ they store water ~ insects cannot eat them | Large area, short distance.
 Q Yellowing leaves often show a lack of… | nitrogen | water vapour ~ oxygen ~ carbon | Nitrogen is needed for chlorophyll and leaf growth.
 Q The sugar made in photosynthesis is… | glucose | salt ~ protein ~ fat | Glucose is the product.
 Q Which word equation shows photosynthesis? | carbon dioxide + water → glucose + oxygen | glucose + oxygen → carbon dioxide + water ~ oxygen + water → glucose ~ starch → glucose | Light energy turns CO₂ and water into glucose and oxygen.
@@ -280,9 +280,9 @@ Q Which method uses a magnet? | separating iron nails from sawdust | getting sal
 Q Which mixture can be separated by filtration? | chalk and water | salt and water ~ sugar and water ~ alcohol and water | Chalk does not dissolve.
 Q In distillation, the vapour is turned back to liquid in the… | condenser | filter paper ~ sieve ~ magnet | The condenser cools the vapour.
 Q In chromatography, the dye that moves furthest is the most… | soluble | magnetic ~ heavy ~ dense | More soluble dyes travel further.
-Q The liquid that passes through filter paper is the… | filtrate | residue ~ precipitate ~ sediment | The filtrate passes through.
-Q Two liquids that do not mix, such as oil and water, are separated with a… | separating funnel | sieve ~ magnet ~ filter paper only | The funnel drains the lower layer.
-Q Which method gets salt from salt water? | evaporation | filtration ~ magnetism ~ winnowing | Evaporating the water leaves salt.
+Q Fractional distillation separates crude oil into… | fractions such as petrol and kerosene | salt and water ~ sand and gravel ~ iron and copper | Different boiling points.
+Q Water collected after distillation is called… | distilled water | sea water ~ tap water ~ salt water | Pure water.
+Q Muddy water left to stand lets the mud settle. This is… | sedimentation | evaporation ~ distillation ~ magnetism | Settling.
 # acids-bases-and-salts
 P Vinegar is… | an acid | a base ~ neutral ~ a salt only | Sour. | Vinegar contains acid.
 P Soap solution is usually… | basic (alkaline) | acidic ~ neutral always ~ a strong acid | Slippery. | Soap is alkaline.
@@ -295,12 +295,12 @@ P Common salt (sodium chloride) is a… | salt | acid ~ base ~ indicator | Produ
 P Universal indicator shows… | the pH by colour | only acid or base ~ temperature ~ mass | Range of colours. | It shows a range of pH colours.
 P Farmers add lime to acidic soil to… | neutralise the acid | make it more acidic ~ kill crops ~ add water | Neutralisation. | Lime raises soil pH.
 Q Which is a basic (alkaline) household substance? | soap | vinegar ~ lemon juice ~ orange juice | Soap is alkaline.
-Q A pH of 7 is… | neutral | acidic ~ basic ~ strongly acidic | pH 7 is neutral.
-Q Which colour does an acid turn blue litmus? | red | blue ~ green ~ purple | Acids turn blue litmus red.
-Q Acid + base → salt + … | water | oxygen ~ carbon ~ hydrogen only | Neutralisation makes a salt and water.
-Q Antacid tablets for indigestion are… | bases | acids ~ salts only ~ neutral | Antacids neutralise stomach acid.
+Q Citric acid is found in… | oranges and lemons | soap ~ chalk ~ baking soda | Citrus fruits.
+Q Toothpaste is slightly alkaline so that it… | neutralises acids in the mouth | makes teeth acidic ~ colours teeth ~ dissolves sugar | Fights decay.
+Q Wasp stings are alkaline and can be treated with… | vinegar | baking soda ~ soap ~ ammonia | Neutralise with a weak acid.
+Q Acids usually taste… | sour | sweet ~ soapy ~ salty | Sour.
 Q Which has the lowest pH? | car battery acid | pure water ~ soap ~ milk of magnesia | Battery acid is strongly acidic.
-Q Pure water has a pH of… | 7 | 0 ~ 14 ~ 3 | Pure water is neutral.
+Q Bases that dissolve in water are called… | alkalis | salts ~ indicators ~ acids | Alkali.
 Q Which substance is a base? | sodium hydroxide | hydrochloric acid ~ vinegar ~ lemon juice | Sodium hydroxide is an alkali.
 # physical-and-chemical-changes
 P Breaking a glass is a… | physical change | chemical change ~ neutralisation ~ combustion | No new substance. | Still glass.
@@ -317,7 +317,7 @@ Q Which is a physical change? | folding a cloth | burning paper ~ rusting a nail
 Q Which is a chemical change? | digesting food | tearing paper ~ melting ice ~ dissolving salt | Digestion makes new substances.
 Q Which keeps an iron gate from rusting? | painting it | wetting it daily ~ leaving it in rain ~ scratching it | Paint keeps out air and water.
 Q Which shows a chemical change has happened? | a new substance is formed | the shape changes ~ the size changes ~ it gets wet | New substances mean a chemical change.
-Q Dissolving sugar in tea is a… | physical change | chemical change ~ combustion ~ rusting | The sugar can be recovered by evaporation.
+Q Rusting of iron is a… | chemical change | physical change ~ reversible change ~ change of state | New substance forms.
 Q Which change is irreversible? | baking bread | melting ice ~ dissolving salt ~ boiling water | Baked bread cannot become dough again.
 Q Galvanising (zinc coating) iron prevents… | rusting | melting ~ boiling ~ dissolving | Zinc protects iron from rust.
 Q Souring of milk is a… | chemical change | physical change ~ melting ~ freezing | New substances form as milk sours.
@@ -336,7 +336,7 @@ Q One joule is the work done when a force of 1 N moves… | 1 metre | 1 kilometr
 Q A 25 N force moves a crate 8 m. Work done = | 200 J | 33 J ~ 3.1 J ~ 17 J | 25 × 8 = 200 J.
 Q A machine does 500 J of work in 5 s. Its power is… | 100 W | 2,500 W ~ 505 W ~ 495 W | 500 ÷ 5 = 100 W.
 Q A stone held high above the ground has… | potential energy | kinetic energy only ~ no energy ~ sound energy | Height gives potential energy.
-Q A generator burning fuel changes chemical energy mainly into… | electrical energy | nuclear energy ~ sound only ~ light only | Generators produce electricity.
+Q A solar panel changes light energy into… | electrical energy | sound energy ~ chemical energy only ~ nuclear energy | Photovoltaic.
 Q 600 J of work done in 20 s gives power of… | 30 W | 12,000 W ~ 580 W ~ 620 W | 600 ÷ 20 = 30 W.
 Q Which formula gives power? | work ÷ time | force × time ~ work × time ~ distance ÷ force | Power = work done ÷ time taken.
 Q Energy is never lost, it only changes form. This is the law of… | conservation of energy | gravity ~ motion ~ reflection | Energy is conserved.
@@ -351,11 +351,11 @@ P The unit of temperature in the SI system is the… | kelvin | joule ~ watt ~ n
 P Sea breezes blow during the day from… | sea to land | land to sea ~ up to space ~ east to west always | Land heats faster. | Cool sea air moves to land.
 P Most substances ___ when heated. | expand | shrink ~ disappear ~ freeze | Particles move more. | They expand.
 P Clinical thermometers measure… | body temperature | air pressure ~ rainfall ~ wind speed | Medical. | They measure body temperature.
-Q Heat crossing empty space travels by… | radiation | conduction ~ convection ~ evaporation | Only radiation crosses a vacuum.
-Q Pure water boils at sea level at… | 100 °C | 0 °C ~ 37 °C ~ 212 °C | Water boils at 100 °C.
-Q Which is a good conductor of heat? | copper | wood ~ plastic ~ cloth | Metals conduct heat well.
+Q Shiny silver surfaces are poor at… | absorbing radiant heat | reflecting light ~ looking bright ~ staying cool | They reflect heat.
+Q Ice melts at… | 0 °C | 100 °C ~ 37 °C ~ −10 °C | Melting point.
+Q The liquid in many thermometers is… | mercury or coloured alcohol | water ~ cooking oil ~ milk | Expands evenly.
 Q A room heater warms the whole room mainly by… | convection currents | conduction only ~ reflection ~ magnetism | Warm air rises and circulates.
-Q Normal human body temperature is about… | 37 °C | 100 °C ~ 25 °C ~ 0 °C | Normal body temperature is about 37 °C.
+Q At night, land breezes blow from… | land to sea | sea to land ~ mountain to city ~ east to west | Land cools faster.
 Q Why do cooking pots have wooden or plastic handles? | They are poor conductors of heat | They are good conductors ~ They are magnetic ~ They are shiny | Insulating handles stay cool.
 Q White clothes keep you cooler in the sun because white… | reflects heat | absorbs heat ~ conducts heat ~ produces heat | White reflects radiation.
 Q Gaps are left between railway lines to allow for… | expansion in heat | rain to drain ~ trains to turn ~ noise | Rails expand when hot.
@@ -396,7 +396,7 @@ Q A whistle has a high pitch because it has a high… | frequency | amplitude ~ 
 Q Astronauts on the Moon talk by radio because… | sound cannot travel in a vacuum | the Moon is too hot ~ they are far apart ~ air is too thick | There is no air to carry sound.
 Q Doctors use ___ to see babies in the womb. | ultrasound | X-rays only ~ infrared ~ microwaves | Ultrasound scans are safe imaging.
 Q A bigger amplitude makes a sound… | louder | higher pitched ~ quieter ~ slower | Amplitude controls loudness.
-Q The unit of frequency is… | hertz (Hz) | decibel (dB) ~ newton (N) ~ joule (J) | Frequency is measured in hertz.
+Q Tightening a guitar string gives a… | higher pitch | lower pitch ~ quieter sound ~ no sound | Higher frequency.
 # magnetism
 P The ends of a magnet where the force is strongest are the… | poles | middle ~ edges only ~ sides | N and S. | The poles.
 P A north pole and a south pole will… | attract | repel ~ do nothing ~ melt | Unlike poles. | Unlike poles attract.
@@ -408,13 +408,13 @@ P Iron filings sprinkled near a magnet show the… | field lines | electric curr
 P The strength of an electromagnet increases with more… | turns of wire | plastic ~ wood ~ glue | Coil. | More turns = stronger.
 P Magnets are used in… | loudspeakers | glass windows ~ wooden chairs ~ paper | Uses. | Speakers contain magnets.
 P The only sure test that an object is a magnet is… | repulsion | attraction ~ colour ~ weight | Only magnets repel. | Repulsion proves it.
-Q Two north poles placed together will… | repel | attract ~ stick ~ join | Like poles repel.
+Q Iron, nickel and ___ are magnetic metals. | cobalt | copper ~ aluminium ~ brass | Magnetic elements.
 Q Which coin metal is attracted to a magnet? | steel | copper ~ brass ~ aluminium | Steel contains iron.
 Q A compass needle points… | north–south | east–west ~ up–down ~ randomly | It lines up with Earth’s magnetic field.
-Q An electromagnet is made with a coil of wire and… | an iron core | a wooden core ~ a glass core ~ a rubber core | Iron strengthens the magnetism.
-Q What happens to an electromagnet when the current is switched off? | it loses its magnetism | it gets stronger ~ it melts ~ it becomes a battery | No current, no magnetism.
+Q An electromagnet can be switched off by… | stopping the current | adding more coils ~ heating it ~ painting it | No current, no magnetism.
+Q Electric bells work using… | an electromagnet | a permanent magnet only ~ a compass ~ a fuse | Pulls the striker.
 Q The Earth behaves like a giant… | magnet | battery ~ lens ~ mirror | Earth has a magnetic field.
-Q Which test proves a bar is a magnet? | it repels a known magnet | it attracts iron ~ it is shiny ~ it is heavy | Only magnets can repel magnets.
+Q Keepers are placed on bar magnets to… | help them keep their magnetism | make them heavier ~ make them colder ~ reverse their poles | Safe storage.
 Q How can you make an electromagnet stronger? | increase the current | use a plastic core ~ remove turns ~ cool the wire to −50 °C only | More current strengthens it.
 # weather-and-climate
 P Rainfall is measured with a… | rain gauge | barometer ~ thermometer ~ anemometer | Collects rain. | Rain gauge.
@@ -448,9 +448,9 @@ P Chameleons change colour to… | camouflage | breathe ~ swim ~ fly | Hide. | C
 P Monkeys have long tails and grasping hands to… | live in trees | swim deep ~ burrow ~ live in deserts | Arboreal. | They help climbing.
 Q Why do cacti have spines instead of broad leaves? | to reduce water loss | to make more food ~ to attract bees ~ to swim | Spines lose little water.
 Q Gills take in oxygen that is dissolved in… | water | soil ~ sand ~ oil | Gills extract dissolved oxygen.
-Q Mangrove swamps in Nigeria are found mainly in the… | Niger Delta | Sahel ~ Jos Plateau ~ Sokoto | Mangroves grow in coastal swamps.
+Q Earthworms live in… | moist soil | dry sand ~ tree tops ~ the sea | Damp habitat.
 Q A river is an example of a(n)… | aquatic habitat | terrestrial habitat ~ desert habitat ~ arboreal habitat | Rivers are aquatic.
-Q A camel’s wide feet help it to… | walk on sand without sinking | swim ~ climb trees ~ dig burrows | Wide feet spread its weight.
+Q Some animals sleep through the cold season. This is… | hibernation | migration ~ camouflage ~ pollination | Winter sleep.
 Q Owls have large eyes to… | see at night | swim ~ dig ~ smell | Big eyes gather light at night.
 Q A frog’s colour that matches its surroundings is… | camouflage | migration ~ hibernation ~ pollination | Camouflage helps it hide.
 Q Water lilies have air spaces in their stems to… | float | sink ~ climb ~ store sand | Air spaces keep them afloat.

@@ -239,16 +239,16 @@
       ],
       "quiz": [
         {
-          "q": "A family made up of only parents and their children is a…",
+          "q": "A town hall meeting helps a community to…",
           "options": [
-            "nuclear family",
-            "extended family",
-            "community",
-            "clan"
+            "sell goods only",
+            "play football",
+            "sleep",
+            "discuss and solve problems"
           ],
-          "answer": 0,
+          "answer": 3,
           "hint": "",
-          "explain": "The nuclear family is parents and children only."
+          "explain": "Community decisions."
         },
         {
           "q": "Your father’s brother is your…",
@@ -299,16 +299,16 @@
           "explain": "Clean-ups help everyone."
         },
         {
-          "q": "A family that includes grandparents, aunts and uncles is…",
+          "q": "Community members settling a quarrel peacefully shows…",
           "options": [
-            "an extended family",
-            "a nuclear family",
-            "a school",
-            "a market"
+            "fighting",
+            "co-operation",
+            "laziness",
+            "greed"
           ],
-          "answer": 0,
+          "answer": 1,
           "hint": "",
-          "explain": "Extended families include relatives."
+          "explain": "Working together."
         },
         {
           "q": "Your sister’s daughter is your…",
@@ -570,16 +570,16 @@
           "explain": "Crossings and wardens keep you safe."
         },
         {
-          "q": "If you see a bare electric wire, you should…",
+          "q": "You should never play with…",
           "options": [
-            "touch it",
-            "pull it",
-            "pour water on it",
-            "keep away and tell an adult"
+            "books",
+            "matches and lighters",
+            "toys",
+            "crayons"
           ],
-          "answer": 3,
+          "answer": 1,
           "hint": "",
-          "explain": "Bare wires can kill."
+          "explain": "Fire danger."
         },
         {
           "q": "Which of these is a secret you should NOT keep?",
@@ -630,16 +630,16 @@
           "explain": "Green means go when safe."
         },
         {
-          "q": "Nigeria’s emergency phone number is…",
+          "q": "Before crossing a road, you should look…",
           "options": [
-            "999 only",
-            "112",
-            "100",
-            "555"
+            "only up",
+            "only behind you",
+            "at your phone",
+            "left, right and left again"
           ],
-          "answer": 1,
+          "answer": 3,
           "hint": "",
-          "explain": "112 reaches emergency services."
+          "explain": "Road safety."
         },
         {
           "q": "If a stranger online asks to meet you, you should…",
@@ -877,16 +877,16 @@
       ],
       "quiz": [
         {
-          "q": "Who is in charge of a school?",
+          "q": "The person who keeps the school compound clean is the…",
           "options": [
-            "the head teacher",
-            "the gateman",
-            "a pupil",
-            "a visitor"
+            "cleaner",
+            "head teacher",
+            "bursar",
+            "pupil leader only"
           ],
           "answer": 0,
           "hint": "",
-          "explain": "The head teacher leads the school."
+          "explain": "Helpers at school."
         },
         {
           "q": "Where do people go to buy food in a neighbourhood?",
@@ -1242,16 +1242,16 @@
           "explain": "Sharing your name is a polite introduction."
         },
         {
-          "q": "Taking slow, deep breaths helps you…",
+          "q": "When you feel sad, it helps to…",
           "options": [
-            "run faster",
-            "grow taller",
-            "calm down",
-            "fall asleep at once"
+            "hide it forever",
+            "shout at friends",
+            "talk to an adult you trust",
+            "stop eating"
           ],
           "answer": 2,
           "hint": "",
-          "explain": "Deep breaths help calm feelings."
+          "explain": "Share feelings."
         },
         {
           "q": "Which is a good way to look after myself?",
@@ -1511,28 +1511,28 @@
       ],
       "quiz": [
         {
-          "q": "When you ask for something, you should say…",
+          "q": "When you want to pass someone, you say…",
           "options": [
-            "please",
-            "now",
-            "give me",
-            "hurry"
+            "“Excuse me”",
+            "“Move!”",
+            "nothing",
+            "“Go away”"
           ],
           "answer": 0,
           "hint": "",
-          "explain": "“Please” makes a request polite."
+          "explain": "Polite words."
         },
         {
-          "q": "When you hurt someone by mistake, you say…",
+          "q": "In many Nigerian homes, children greet elders in the morning by…",
           "options": [
-            "thank you",
-            "well done",
-            "sorry",
-            "goodbye"
+            "ignoring them",
+            "shouting",
+            "kneeling or bowing",
+            "turning away"
           ],
           "answer": 2,
           "hint": "",
-          "explain": "“Sorry” shows you regret it."
+          "explain": "Respectful greeting."
         },
         {
           "q": "What do we say to greet someone at night before bed?",
@@ -1900,16 +1900,16 @@
           "explain": "A duplex has two levels."
         },
         {
-          "q": "We cook our meals in the…",
+          "q": "We keep our clothes in a…",
           "options": [
-            "kitchen",
-            "bedroom",
-            "toilet",
-            "garage"
+            "fridge",
+            "cooking pot",
+            "wardrobe",
+            "bathtub"
           ],
-          "answer": 0,
+          "answer": 2,
           "hint": "",
-          "explain": "Cooking happens in the kitchen."
+          "explain": "Storage at home."
         },
         {
           "q": "Why should we open windows during the day?",
@@ -2145,16 +2145,16 @@
       ],
       "quiz": [
         {
-          "q": "The babban riga is traditional dress of the…",
+          "q": "Clothes made from cotton are good for…",
           "options": [
-            "Yoruba",
-            "Igbo",
-            "Hausa",
-            "Efik"
+            "snow",
+            "swimming",
+            "hot weather",
+            "fire fighting"
           ],
           "answer": 2,
           "hint": "",
-          "explain": "Babban riga is Hausa men’s robe."
+          "explain": "Cool fabric."
         },
         {
           "q": "Why do farmers wear wide hats?",
@@ -3100,16 +3100,16 @@
       ],
       "quiz": [
         {
-          "q": "Which is water transport: canoe, bus, train or lorry?",
+          "q": "A ferry is used to cross…",
           "options": [
-            "bus",
-            "train",
-            "lorry",
-            "canoe"
+            "rivers and lagoons",
+            "deserts",
+            "mountains",
+            "the sky"
           ],
-          "answer": 3,
+          "answer": 0,
           "hint": "",
-          "explain": "Canoes move on water."
+          "explain": "Water transport."
         },
         {
           "q": "In the past, who walked round a village announcing news?",
@@ -3136,16 +3136,16 @@
           "explain": "Ships carry heavy goods by sea."
         },
         {
-          "q": "Which animal was used for transport across the desert?",
+          "q": "At traffic lights, red means…",
           "options": [
-            "goat",
-            "cat",
-            "camel",
-            "dog"
+            "go",
+            "stop",
+            "speed up",
+            "turn around"
           ],
-          "answer": 2,
+          "answer": 1,
           "hint": "",
-          "explain": "Camels cross deserts."
+          "explain": "Road rules."
         },
         {
           "q": "A message asks for your parents’ bank details. You should…",
@@ -3160,16 +3160,16 @@
           "explain": "Never share bank details."
         },
         {
-          "q": "Which is air transport: helicopter, ship, train or bus?",
+          "q": "The main international airport in Lagos is…",
           "options": [
-            "helicopter",
-            "ship",
-            "train",
-            "bus"
+            "Nnamdi Azikiwe International Airport",
+            "Port Harcourt International Airport",
+            "Murtala Muhammed International Airport",
+            "Mallam Aminu Kano Airport"
           ],
-          "answer": 0,
+          "answer": 2,
           "hint": "",
-          "explain": "Helicopters fly."
+          "explain": "In Ikeja."
         },
         {
           "q": "Newspapers are a form of…",
@@ -3760,16 +3760,16 @@
           "explain": "Harmattan comes from the Sahara."
         },
         {
-          "q": "The River Benue joins the River Niger at…",
+          "q": "Mangrove forests grow in…",
           "options": [
-            "Lagos",
-            "Lokoja",
-            "Kano",
-            "Ibadan"
+            "swampy coastal areas",
+            "deserts",
+            "mountain tops",
+            "city centres"
           ],
-          "answer": 1,
+          "answer": 0,
           "hint": "",
-          "explain": "They meet at Lokoja."
+          "explain": "Salty swamps."
         },
         {
           "q": "Lake Chad is shared by Nigeria and…",
@@ -3784,16 +3784,16 @@
           "explain": "Four countries share Lake Chad."
         },
         {
-          "q": "Nigeria’s rainy season is roughly…",
+          "q": "The Mandara Mountains lie along Nigeria’s border with…",
           "options": [
-            "November to February",
-            "all year",
-            "April to October",
-            "only in December"
+            "Niger",
+            "Benin",
+            "Cameroon",
+            "Chad only"
           ],
           "answer": 2,
           "hint": "",
-          "explain": "Rains fall about April to October."
+          "explain": "Eastern highlands."
         },
         {
           "q": "Where the Niger and Benue meet is called a…",
@@ -3820,16 +3820,16 @@
           "explain": "The delta is in the south."
         },
         {
-          "q": "Flat, low land is called a…",
+          "q": "The vegetation of far northern Nigeria is mostly…",
           "options": [
-            "plateau",
-            "plain",
-            "hill",
-            "mountain"
+            "rainforest",
+            "Sahel savanna",
+            "mangrove swamp",
+            "ice"
           ],
           "answer": 1,
           "hint": "",
-          "explain": "A plain is flat land."
+          "explain": "Dry grassland."
         }
       ]
     },
@@ -4065,16 +4065,16 @@
           "explain": "North is opposite south."
         },
         {
-          "q": "The part of a map that explains the symbols is the…",
+          "q": "The arrow on a map shows…",
           "options": [
-            "title",
-            "key",
-            "scale",
-            "compass"
+            "the legend",
+            "the scale",
+            "north",
+            "east only"
           ],
-          "answer": 1,
+          "answer": 2,
           "hint": "",
-          "explain": "The key (legend) explains symbols."
+          "explain": "North arrow."
         },
         {
           "q": "Between north and west is…",
@@ -4089,16 +4089,16 @@
           "explain": "North-west lies between north and west."
         },
         {
-          "q": "A map scale of 1 cm = 1 km: 7 cm on the map is…",
+          "q": "A map scale of 1 cm = 2 km: 4 cm on the map is…",
           "options": [
-            "1 km",
+            "4 km",
+            "2 km",
             "8 km",
-            "70 km",
-            "7 km"
+            "6 km"
           ],
-          "answer": 3,
+          "answer": 2,
           "hint": "",
-          "explain": "7 × 1 = 7 km."
+          "explain": "4 × 2."
         },
         {
           "q": "A small arrow marked “N” on a map shows…",
@@ -4454,16 +4454,16 @@
           "explain": "Igbo is spoken in the south-east."
         },
         {
-          "q": "The Tiv people mainly live in…",
+          "q": "The Fulani are traditionally known as…",
           "options": [
-            "Benue State",
-            "Kano State",
-            "Lagos State",
-            "Ogun State"
+            "fishermen",
+            "cattle herders",
+            "miners",
+            "sailors"
           ],
-          "answer": 0,
+          "answer": 1,
           "hint": "",
-          "explain": "Tiv are mainly in Benue."
+          "explain": "Pastoralists."
         }
       ]
     },
@@ -5016,16 +5016,16 @@
           "explain": "Goods for goods is barter."
         },
         {
-          "q": "Nigeria’s currency is the…",
+          "q": "₦1 is made up of 100…",
           "options": [
-            "cedi",
-            "dollar",
-            "naira",
-            "pound"
+            "kobo",
+            "cents",
+            "pence",
+            "naira"
           ],
-          "answer": 2,
+          "answer": 0,
           "hint": "",
-          "explain": "The naira is Nigeria’s money."
+          "explain": "Kobo."
         },
         {
           "q": "A person who sells goods in the market is a…",
@@ -5076,16 +5076,16 @@
           "explain": "Daily markets open every day."
         },
         {
-          "q": "Lowering a price by agreement with the seller is…",
+          "q": "A trader who sells goods in large amounts to other traders is a…",
           "options": [
-            "barter",
-            "saving",
-            "bargaining",
-            "exporting"
+            "wholesaler",
+            "retailer",
+            "consumer",
+            "customer"
           ],
-          "answer": 2,
+          "answer": 0,
           "hint": "",
-          "explain": "Bargaining agrees on a price."
+          "explain": "Bulk selling."
         },
         {
           "q": "Balogun Market is in…",
@@ -5323,52 +5323,52 @@
       ],
       "quiz": [
         {
-          "q": "How many states does Nigeria have: 19, 30, 36 or 37?",
-          "options": [
-            "30",
-            "19",
-            "37",
-            "36"
-          ],
-          "answer": 3,
-          "hint": "",
-          "explain": "Nigeria has 36 states and the FCT."
-        },
-        {
-          "q": "What is the capital of Nigeria: Abuja, Ibadan, Kano or Lagos?",
-          "options": [
-            "Lagos",
-            "Kano",
-            "Abuja",
-            "Ibadan"
-          ],
-          "answer": 2,
-          "hint": "",
-          "explain": "Abuja is the capital."
-        },
-        {
-          "q": "The Nigerian flag colours are…",
+          "q": "The colours of the Nigerian flag are…",
           "options": [
             "green, white, green",
             "red, white, blue",
             "green, yellow, red",
-            "black, gold"
+            "black and white"
           ],
           "answer": 0,
           "hint": "",
-          "explain": "The flag is green-white-green."
+          "explain": "Green-white-green."
         },
         {
-          "q": "Nigeria’s Independence Day is celebrated on…",
+          "q": "Nigeria’s Independence Day is…",
           "options": [
             "12 June",
-            "27 May",
+            "1 January",
             "1 October",
             "25 December"
           ],
           "answer": 2,
           "hint": "",
-          "explain": "Independence Day is 1 October."
+          "explain": "1 October 1960."
+        },
+        {
+          "q": "The black shield on Nigeria’s coat of arms stands for…",
+          "options": [
+            "the night",
+            "the sea",
+            "oil only",
+            "the country’s fertile soil"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Fertile land."
+        },
+        {
+          "q": "The yellow flowers at the base of the coat of arms are…",
+          "options": [
+            "roses",
+            "Costus spectabilis, the national flower",
+            "sunflowers",
+            "tulips"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "National flower."
         },
         {
           "q": "Nigeria’s national pledge is said…",
@@ -5642,16 +5642,16 @@
       ],
       "quiz": [
         {
-          "q": "Which is a child’s right: education, voting, driving or marrying?",
+          "q": "Which is a child’s responsibility?",
           "options": [
             "voting",
+            "paying taxes",
             "driving",
-            "education",
-            "marrying"
+            "obeying school rules"
           ],
-          "answer": 2,
+          "answer": 3,
           "hint": "",
-          "explain": "Every child has a right to education."
+          "explain": "Duties."
         },
         {
           "q": "Which is a pupil’s responsibility at school?",
@@ -5984,16 +5984,16 @@
           "explain": "The Deputy Governor assists the Governor."
         },
         {
-          "q": "How many local government areas does Nigeria have: 1,000, 36, 500 or 774?",
+          "q": "Members of the House of Representatives are elected for…",
           "options": [
-            "36",
-            "500",
-            "774",
-            "1,000"
+            "1 year",
+            "10 years",
+            "life",
+            "4 years"
           ],
-          "answer": 2,
+          "answer": 3,
           "hint": "",
-          "explain": "Nigeria has 774 LGAs."
+          "explain": "Four-year term."
         },
         {
           "q": "A card that allows a Nigerian to vote is the…",
@@ -6020,28 +6020,28 @@
           "explain": "Dishonesty makes a bad leader."
         },
         {
-          "q": "Courts belong to which arm of government?",
+          "q": "Each state elects how many senators?",
           "options": [
-            "legislature",
-            "executive",
-            "judiciary",
-            "media"
-          ],
-          "answer": 2,
-          "hint": "",
-          "explain": "The judiciary runs the courts."
-        },
-        {
-          "q": "The head of a local government area is the…",
-          "options": [
-            "President",
-            "Chairman",
-            "Governor",
-            "Senator"
+            "1",
+            "3",
+            "10",
+            "36"
           ],
           "answer": 1,
           "hint": "",
-          "explain": "LGAs are led by a Chairman."
+          "explain": "Three senatorial districts per state."
+        },
+        {
+          "q": "The Presidential Villa, Aso Rock, is in…",
+          "options": [
+            "Abuja",
+            "Lagos",
+            "Kano",
+            "Enugu"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Seat of government."
         },
         {
           "q": "The body that conducts elections in Nigeria is…",
@@ -6325,40 +6325,40 @@
           "explain": "Azikiwe was known as “Zik”."
         },
         {
-          "q": "Which was an early northern empire: Benin, Calabar, Kanem-Bornu or Oyo?",
+          "q": "The Oyo Empire was in the…",
           "options": [
-            "Benin",
-            "Kanem-Bornu",
-            "Oyo",
-            "Calabar"
+            "far north",
+            "Niger Delta",
+            "south-west",
+            "east"
           ],
-          "answer": 1,
+          "answer": 2,
           "hint": "",
-          "explain": "Kanem-Bornu was in the north-east."
+          "explain": "Yoruba land."
         },
         {
-          "q": "The traditional ruler of Benin is the…",
+          "q": "The famous Benin bronzes were made by…",
           "options": [
-            "Alaafin",
-            "Emir",
-            "Obi",
-            "Oba"
+            "farmers",
+            "fishermen",
+            "foreign traders",
+            "guilds of bronze casters"
           ],
           "answer": 3,
           "hint": "",
-          "explain": "The Oba rules Benin."
+          "explain": "Royal craftsmen."
         },
         {
-          "q": "Which country colonised Nigeria?",
+          "q": "Nigeria’s capital moved from Lagos to Abuja in…",
           "options": [
-            "Britain",
-            "Spain",
-            "Germany",
-            "Belgium"
+            "1960",
+            "1914",
+            "2010",
+            "1991"
           ],
-          "answer": 0,
+          "answer": 3,
           "hint": "",
-          "explain": "Nigeria was a British colony."
+          "explain": "December 1991."
         },
         {
           "q": "Ahmadu Bello was also known as the…",
@@ -6594,40 +6594,40 @@
       ],
       "quiz": [
         {
-          "q": "A census counts…",
+          "q": "Nigeria’s last full national census was held in…",
           "options": [
-            "the trees",
-            "the cars only",
-            "the rivers",
-            "the people in a country"
+            "2006",
+            "1960",
+            "1999",
+            "2020"
           ],
-          "answer": 3,
+          "answer": 0,
           "hint": "",
-          "explain": "A census counts people."
+          "explain": "2006 census."
         },
         {
-          "q": "The body that conducts Nigeria’s census is the…",
+          "q": "Children under 15 make up a ___ share of Nigeria’s population.",
           "options": [
-            "INEC",
-            "National Population Commission",
-            "NDLEA",
-            "CBN"
-          ],
-          "answer": 1,
-          "hint": "",
-          "explain": "The NPC conducts the census."
-        },
-        {
-          "q": "Africa’s most populous country is…",
-          "options": [
-            "Ghana",
-            "Kenya",
-            "Nigeria",
-            "Egypt"
+            "tiny",
+            "zero",
+            "large",
+            "unknown"
           ],
           "answer": 2,
           "hint": "",
-          "explain": "Nigeria has the most people in Africa."
+          "explain": "Young population."
+        },
+        {
+          "q": "Many people move to Lagos mainly to find…",
+          "options": [
+            "snow",
+            "deserts",
+            "quiet farms",
+            "jobs"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Pull factors."
         },
         {
           "q": "Why does a government need to know how many children there are?",
@@ -6666,16 +6666,16 @@
           "explain": "Emigrants leave their country."
         },
         {
-          "q": "Moving from villages to towns is called…",
+          "q": "A population grows when…",
           "options": [
-            "rural–urban migration",
-            "census",
-            "birth rate",
-            "trade"
+            "deaths are more than births",
+            "nobody is born",
+            "schools close",
+            "births are more than deaths"
           ],
-          "answer": 0,
+          "answer": 3,
           "hint": "",
-          "explain": "It is rural–urban migration."
+          "explain": "Natural increase."
         },
         {
           "q": "The number of people who die per 1,000 each year is the…",
@@ -7228,28 +7228,28 @@
       ],
       "quiz": [
         {
-          "q": "Taking medicine without a doctor’s prescription is…",
+          "q": "Medicines should be kept…",
           "options": [
-            "healthy",
-            "wise",
-            "drug misuse",
-            "safe always"
+            "on the floor",
+            "out of children’s reach",
+            "in the sun",
+            "in food tins"
           ],
-          "answer": 2,
+          "answer": 1,
           "hint": "",
-          "explain": "Medicine should be prescribed."
+          "explain": "Safe storage."
         },
         {
-          "q": "The agency that fights illegal drugs in Nigeria is the…",
+          "q": "Drinking alcohol before driving causes…",
           "options": [
-            "NDLEA",
-            "INEC",
-            "NPC",
-            "FRSC"
+            "better driving",
+            "faster healing",
+            "good sleep",
+            "road accidents"
           ],
-          "answer": 0,
+          "answer": 3,
           "hint": "",
-          "explain": "NDLEA is the National Drug Law Enforcement Agency."
+          "explain": "Drunk driving."
         },
         {
           "q": "Your friends dare you to smoke. This is…",
@@ -7276,28 +7276,28 @@
           "explain": "Drugs harm the body."
         },
         {
-          "q": "If you are worried about drugs, you should…",
+          "q": "Saying “No” firmly to drugs is…",
           "options": [
-            "try them secretly",
-            "hide it",
-            "ignore it",
-            "talk to a trusted adult"
+            "rude",
+            "the right choice",
+            "dangerous",
+            "unfriendly"
           ],
-          "answer": 3,
+          "answer": 1,
           "hint": "",
-          "explain": "Trusted adults can help."
+          "explain": "Refuse."
         },
         {
-          "q": "Smoking mostly damages the…",
+          "q": "Drug abuse can make a pupil’s schoolwork…",
           "options": [
-            "teeth only",
-            "hair",
-            "lungs",
-            "ears"
+            "get worse",
+            "improve greatly",
+            "stay perfect",
+            "finish faster"
           ],
-          "answer": 2,
+          "answer": 0,
           "hint": "",
-          "explain": "Smoke harms the lungs."
+          "explain": "Poor concentration."
         },
         {
           "q": "Which is a good way to resist peer pressure?",
@@ -7605,16 +7605,16 @@
           "explain": "ECOWAS was founded in Lagos in 1975."
         },
         {
-          "q": "The Commonwealth is mostly made up of countries once ruled by…",
+          "q": "The UN agency that helps children is…",
           "options": [
-            "Britain",
-            "France",
-            "Germany",
-            "Portugal"
+            "UNICEF",
+            "FIFA",
+            "OPEC",
+            "NATO"
           ],
           "answer": 0,
           "hint": "",
-          "explain": "Most were British colonies."
+          "explain": "United Nations Children’s Fund."
         },
         {
           "q": "Which organisation works for world peace?",

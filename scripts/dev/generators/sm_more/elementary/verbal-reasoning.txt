@@ -143,10 +143,10 @@ P “Write your name, then underline it.” What comes second? | underline it | 
 P If you do not understand an instruction, you should… | ask for help | guess ~ skip the work ~ copy a friend | Get it right. | Ask your teacher.
 P “Tick the biggest number: 12, 21, 18.” You tick… | 21 | 12 ~ 18 ~ none | Compare. | 21 is the biggest.
 Q “Underline the adjective in: a red ball.” You underline… | red | a ~ ball ~ nothing | Red describes the ball.
-Q Which word tells you the last step? | finally | first ~ next ~ then | “Finally” marks the last step.
+Q “Add 2 to 5, then double it.” What is the answer? | 14 | 12 ~ 9 ~ 7 | (5 + 2) × 2.
 Q “Circle the even number: 5, 8, 11.” You circle… | 8 | 5 ~ 11 ~ none | 8 is even.
-Q Before starting a task, you should… | read all the instructions | start at once ~ guess ~ ask a friend to do it | Reading first avoids mistakes.
-Q “Fold the paper, then write your name.” What comes first? | fold the paper | write your name ~ draw a picture ~ hand it in | “Then” shows the second step.
+Q “Write the third letter of CAT.” You write… | T | C ~ A ~ CAT | Third letter.
+Q “Draw a circle inside a square.” Which shape is on the outside? | the square | the circle ~ both ~ neither | The circle is inside.
 Q “Cross out the fruit: spoon, orange, shoe.” You cross out… | orange | spoon ~ shoe ~ nothing | An orange is a fruit.
 Q “Write the number after 19.” You write… | 20 | 18 ~ 19 ~ 21 | After means one more: 20.
 Q “Tick the smallest number: 7, 3, 5.” You tick… | 3 | 7 ~ 5 ~ none | 3 is the smallest.
@@ -218,9 +218,9 @@ P We ___ the match! | won | one ~ win ~ wan | Past of win. | “Won” is past o
 P That is ___ house. | their | there ~ they’re ~ thier | Belonging to them. | “Their” shows ownership.
 P I want ___ apples. | two | to ~ too ~ tow | Number. | Two = 2.
 P The ___ of the dress is torn. | hem | him ~ hum ~ ham | Edge of cloth. | A hem is the folded edge.
-Q I will ___ a letter to Grandma. | write | right ~ rite ~ wright | Write means to put words on paper.
-Q The ___ was very blue today. | sky | ski ~ skye ~ sky’s | The sky is above us.
-Q I have ___ sisters. | two | to ~ too ~ tow | Two is the number 2.
+Q Turn ___ at the next junction. | right | write ~ rite ~ wright | Direction.
+Q Please ___ the door gently. | close | clothes ~ cloze ~ clause | Shut it.
+Q The baby fell asleep in an ___. | hour | our ~ ower ~ are | A time period.
 Q The children put on ___ coats. | their | there ~ they’re ~ thier | “Their” shows the coats belong to them.
 Q We bought ___ at the butcher’s shop. | meat | meet ~ mete ~ met | Meat is food from animals.
 Q She has long black ___. | hair | hare ~ here ~ hear | Hair grows on the head.
@@ -294,10 +294,10 @@ P Which is spelt correctly: believe, beleive, belive or beleeve? | believe | bel
 P Which word has a silent “g”? | gnat | goat ~ girl ~ gate | Say it aloud. | The g in “gnat” is silent.
 P hop + ed = | hopped | hoped ~ hopd ~ hopt | Short vowel: double. | hop → hopped.
 P Which word has a silent “t”? | listen | tap ~ table ~ tent | Say it aloud. | The t in “listen” is silent.
-Q Which word has a silent “k”? | knee | kite ~ kick ~ key | The k in “knee” is silent.
+Q Which word has a silent “c”: scissors, cat, cup or clock? | scissors | cat ~ cup ~ clock | The c in “sc” is silent.
 Q Which is spelt correctly: field, feild, feeld or fild? | field | feild ~ feeld ~ fild | i before e: field.
 Q bake + ing = | baking | bakeing ~ bakking ~ bakng | Drop the e: baking.
-Q Which word has a silent “b”? | comb | ball ~ bed ~ bag | The b in “comb” is silent.
+Q Which word has a silent “n”: autumn, nose, net or nine? | autumn | nose ~ net ~ nine | “mn” at the end.
 Q swim + ing = | swimming | swiming ~ swimeing ~ swimmng | Short vowel: double the m.
 Q Which word has a silent “w”: wall, west, wind or wrong? | wrong | wind ~ west ~ wall | The w in “wrong” is silent.
 Q Which is spelt correctly: ceiling, cieling, celing or seiling? | ceiling | cieling ~ celing ~ seiling | After c, e before i: ceiling.
@@ -356,9 +356,9 @@ Q Find the hidden four-letter word for something that shines at night: “We mus
 Q Find the hidden four-letter word for a day on the calendar: “Ada tells lies.” | date | late ~ tell ~ data | A(DA TE)lls: date.
 Q Find the hidden four-letter word meaning “warmth”: “Is he a tall boy?” | heat | hate ~ tall ~ hall | (HE A T)all: heat.
 Q Find the hidden three-letter word for something on the floor: “Tell Emma to come.” | mat | rug ~ met ~ tom | Em(MA T)o: mat.
-Q Find the hidden four-letter farm animal: “Big oats grow here.” | goat | boat ~ oats ~ sows | Bi(G OAT)s: goat.
+Q Find the hidden three-letter young dog: “Hop up, Pip!” | pup | hop ~ pip ~ pop | ho(p up).
 Q When finding a hidden word, its letters must… | stay in the same order | be rearranged ~ be read backwards ~ come from one word only | The letters keep their order.
-Q Find the hidden three-letter animal: “Grab a tray.” | bat | cat ~ rat ~ dog | Gra(B A T)ray: bat.
+Q Find the hidden three-letter body part: “Come to Eden.” | toe | come ~ den ~ ode | (to E)den.
 # logical-deduction
 P Ada is taller than Bimpe. Bimpe is taller than Chika. Who is shortest? | Chika | Ada ~ Bimpe ~ cannot tell | Put them in a line. | Ada > Bimpe > Chika.
 P All birds have feathers. A parrot is a bird. So a parrot… | has feathers | cannot fly ~ has fur ~ has no feathers | Apply the rule. | All birds have feathers.
@@ -389,10 +389,10 @@ P “Two heads are better than one” teaches that… | working together helps |
 P “Actions speak louder than words” means… | what you do matters more than what you say | shout loudly ~ never speak ~ words are noisy | Proverb. | Deeds show true intentions.
 P “Over the moon” means… | very happy | in space ~ very sad ~ very tired | Not literal. | It means delighted.
 P “Rome was not built in a day” teaches… | big things take time | Rome is new ~ work fast always ~ never build | Proverb. | Be patient.
-Q “It is raining cats and dogs” means… | it is raining very heavily | animals are falling ~ it is sunny ~ pets are outside | The idiom means heavy rain.
-Q “A piece of cake” means… | something very easy | a slice of cake ~ something hard ~ a birthday party | It means very easy.
-Q “Let the cat out of the bag” means… | reveal a secret by mistake | free a pet ~ go shopping ~ buy a bag | It means a secret slipped out.
-Q “Feeling under the weather” means… | feeling unwell | standing in the rain ~ feeling happy ~ being outside | It means slightly ill.
+Q “Don’t cry over spilt milk” means… | don’t be upset about what cannot be changed | always clean up milk ~ milk is precious ~ never drink milk | Move on.
+Q “Hold your horses” means… | wait and be patient | ride quickly ~ feed the horses ~ hold on tight | Slow down.
+Q “In hot water” means… | in trouble | having a bath ~ cooking ~ very warm | Trouble.
+Q “The early bird catches the worm” teaches that… | starting early brings success | birds eat worms ~ never wake early ~ worms are slow | Be early.
 Q “When the music changes, so does the dance” teaches that… | we should adapt when things change | music is bad ~ never dance ~ always dance the same way | Adapt to new situations.
 Q “Bite off more than you can chew” means… | take on too much | eat too fast ~ have bad teeth ~ be very hungry | It means attempting too much.
 Q “Where there is a will, there is a way” teaches that… | determination finds a way | wills are legal papers ~ roads are long ~ give up early | Determination helps you succeed.
@@ -408,11 +408,11 @@ P Which word does not belong: angry, cross, furious, calm? | calm | angry ~ cros
 P Which word belongs with “river, stream, lake”? | pond | hill ~ road ~ desert | Bodies of water. | A pond holds water.
 P Which does not belong: square, circle, triangle, cube? | cube | square ~ circle ~ triangle | Three are flat shapes. | A cube is solid.
 P Which word belongs with “walk, stroll, march”? | stride | sleep ~ sit ~ swim | Ways of walking. | Stride is a way of walking.
-Q Which word does not belong: shout, yell, scream, whisper? | whisper | shout ~ yell ~ scream | Three are loud; whisper is quiet.
-Q Which word does not belong: Kano, Enugu, Ibadan, Togo? | Togo | Kano ~ Enugu ~ Ibadan | Three are Nigerian cities; Togo is a country.
-Q Which word belongs with “huge, enormous, gigantic”? | massive | tiny ~ narrow ~ short | Massive also means very big.
-Q Which does not belong: guitar, violin, harp, trumpet? | trumpet | guitar ~ violin ~ harp | Three have strings; a trumpet is blown.
-Q Which word belongs with “old, aged, elderly”? | ancient | new ~ young ~ fresh | Ancient also means very old.
+Q Which word does not belong: apple, mango, carrot, banana? | carrot | apple ~ mango ~ banana | Carrot is a vegetable.
+Q Which word does not belong: Niger, Benue, Kaduna, Zuma? | Zuma | Niger ~ Benue ~ Kaduna | Zuma is a rock; the others are rivers.
+Q Which word belongs with “cold, chilly, freezing”? | icy | warm ~ hot ~ sunny | All mean cold.
+Q Which does not belong: hammer, saw, spanner, pillow? | pillow | hammer ~ saw ~ spanner | Not a tool.
+Q Which word belongs with “begin, start, commence”? | initiate | finish ~ stop ~ end | Means to begin.
 Q Which does not belong: rice, maize, millet, cassava? | cassava | rice ~ maize ~ millet | Three are grains; cassava is a root crop.
 Q Which word does not belong: brave, bold, fearless, timid? | timid | brave ~ bold ~ fearless | Timid means shy and fearful.
 Q Which word belongs with “quick, rapid, swift”? | speedy | slow ~ lazy ~ calm | Speedy also means fast.

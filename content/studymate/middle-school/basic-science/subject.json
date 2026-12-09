@@ -2182,16 +2182,16 @@
           "explain": "Decomposers recycle nutrients."
         },
         {
-          "q": "Which helps reduce soil erosion?",
+          "q": "Gas flaring in the Niger Delta mainly causes…",
           "options": [
-            "bush burning",
-            "overgrazing",
-            "removing all trees",
-            "planting cover crops"
+            "air pollution",
+            "soil erosion only",
+            "deforestation",
+            "flooding"
           ],
-          "answer": 3,
+          "answer": 0,
           "hint": "",
-          "explain": "Roots hold the soil."
+          "explain": "Burning gas."
         },
         {
           "q": "Dumping waste in rivers causes…",
@@ -2790,64 +2790,64 @@
       ],
       "quiz": [
         {
-          "q": "The male part of a flower is the…",
+          "q": "The coloured parts of a flower that attract insects are the…",
           "options": [
-            "carpel",
-            "sepal",
-            "stigma",
-            "stamen"
+            "sepals",
+            "petals",
+            "roots",
+            "stamens"
           ],
-          "answer": 3,
+          "answer": 1,
           "hint": "",
-          "explain": "The stamen (anther + filament) is male."
+          "explain": "Petals."
         },
         {
-          "q": "Moving pollen from the anther to the stigma is…",
+          "q": "Wind-pollinated flowers usually produce pollen that is…",
           "options": [
-            "fertilisation",
-            "germination",
-            "dispersal",
-            "pollination"
+            "sticky and heavy",
+            "brightly coloured",
+            "light and dry",
+            "sweet-smelling"
           ],
-          "answer": 3,
+          "answer": 2,
           "hint": "",
-          "explain": "Pollination moves pollen."
+          "explain": "Carried by air."
         },
         {
-          "q": "Yam is planted using…",
+          "q": "A young plant growing from a seed is a…",
           "options": [
-            "tubers (setts)",
-            "seeds",
-            "spores",
-            "leaves"
+            "spore",
+            "tuber",
+            "seedling",
+            "pollen grain"
           ],
-          "answer": 0,
+          "answer": 2,
           "hint": "",
-          "explain": "Yam setts grow new plants."
+          "explain": "Seedling."
         },
         {
-          "q": "The butterfly stage between larva and adult is the…",
+          "q": "The four stages in a butterfly’s life are egg, larva, pupa and…",
           "options": [
-            "egg",
-            "nymph",
+            "adult",
             "tadpole",
-            "pupa"
-          ],
-          "answer": 3,
-          "hint": "",
-          "explain": "Caterpillars become pupae, then butterflies."
-        },
-        {
-          "q": "Seeds with wings or hairs are dispersed by…",
-          "options": [
-            "wind",
-            "water",
-            "explosion",
-            "digging"
+            "nymph",
+            "seed"
           ],
           "answer": 0,
           "hint": "",
-          "explain": "Light seeds blow in the wind."
+          "explain": "Complete metamorphosis."
+        },
+        {
+          "q": "Frogs lay their eggs in…",
+          "options": [
+            "water",
+            "trees",
+            "sand",
+            "dry leaves"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Frogspawn."
         },
         {
           "q": "Fruits with hooks that stick to fur are dispersed by…",
@@ -3106,28 +3106,28 @@
       ],
       "quiz": [
         {
-          "q": "The green pigment that traps light is…",
+          "q": "Variegated leaves show that photosynthesis needs…",
           "options": [
-            "chlorophyll",
-            "starch",
-            "cellulose",
-            "haemoglobin"
-          ],
-          "answer": 0,
-          "hint": "",
-          "explain": "Chlorophyll absorbs light."
-        },
-        {
-          "q": "Which gas is given out during photosynthesis?",
-          "options": [
-            "carbon dioxide",
-            "nitrogen",
-            "hydrogen",
-            "oxygen"
+            "wind",
+            "soil",
+            "darkness",
+            "chlorophyll"
           ],
           "answer": 3,
           "hint": "",
-          "explain": "Photosynthesis releases oxygen."
+          "explain": "Only green parts make starch."
+        },
+        {
+          "q": "The starch test on a leaf uses…",
+          "options": [
+            "iodine solution",
+            "litmus",
+            "limewater",
+            "salt water"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Turns blue-black."
         },
         {
           "q": "Tiny pores on leaves that let gases in and out are…",
@@ -3142,16 +3142,16 @@
           "explain": "Stomata allow gas exchange."
         },
         {
-          "q": "Iodine solution turns ___ when starch is present.",
+          "q": "Leaves are thin and flat so that…",
           "options": [
-            "red",
-            "yellow",
-            "white",
-            "blue-black"
+            "light and gases reach their cells easily",
+            "they float",
+            "they store water",
+            "insects cannot eat them"
           ],
-          "answer": 3,
+          "answer": 0,
           "hint": "",
-          "explain": "Starch turns iodine blue-black."
+          "explain": "Large area, short distance."
         },
         {
           "q": "Yellowing leaves often show a lack of…",
@@ -4746,40 +4746,40 @@
           "explain": "More soluble dyes travel further."
         },
         {
-          "q": "The liquid that passes through filter paper is the…",
+          "q": "Fractional distillation separates crude oil into…",
           "options": [
-            "residue",
-            "precipitate",
-            "sediment",
-            "filtrate"
+            "fractions such as petrol and kerosene",
+            "salt and water",
+            "sand and gravel",
+            "iron and copper"
           ],
-          "answer": 3,
+          "answer": 0,
           "hint": "",
-          "explain": "The filtrate passes through."
+          "explain": "Different boiling points."
         },
         {
-          "q": "Two liquids that do not mix, such as oil and water, are separated with a…",
+          "q": "Water collected after distillation is called…",
           "options": [
-            "sieve",
-            "magnet",
-            "filter paper only",
-            "separating funnel"
-          ],
-          "answer": 3,
-          "hint": "",
-          "explain": "The funnel drains the lower layer."
-        },
-        {
-          "q": "Which method gets salt from salt water?",
-          "options": [
-            "filtration",
-            "evaporation",
-            "magnetism",
-            "winnowing"
+            "sea water",
+            "distilled water",
+            "tap water",
+            "salt water"
           ],
           "answer": 1,
           "hint": "",
-          "explain": "Evaporating the water leaves salt."
+          "explain": "Pure water."
+        },
+        {
+          "q": "Muddy water left to stand lets the mud settle. This is…",
+          "options": [
+            "evaporation",
+            "distillation",
+            "sedimentation",
+            "magnetism"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Settling."
         }
       ]
     },
@@ -5014,52 +5014,52 @@
           "explain": "Soap is alkaline."
         },
         {
-          "q": "A pH of 7 is…",
+          "q": "Citric acid is found in…",
           "options": [
-            "acidic",
-            "basic",
-            "strongly acidic",
-            "neutral"
-          ],
-          "answer": 3,
-          "hint": "",
-          "explain": "pH 7 is neutral."
-        },
-        {
-          "q": "Which colour does an acid turn blue litmus?",
-          "options": [
-            "red",
-            "blue",
-            "green",
-            "purple"
+            "oranges and lemons",
+            "soap",
+            "chalk",
+            "baking soda"
           ],
           "answer": 0,
           "hint": "",
-          "explain": "Acids turn blue litmus red."
+          "explain": "Citrus fruits."
         },
         {
-          "q": "Acid + base → salt + …",
+          "q": "Toothpaste is slightly alkaline so that it…",
           "options": [
-            "oxygen",
-            "water",
-            "carbon",
-            "hydrogen only"
+            "neutralises acids in the mouth",
+            "makes teeth acidic",
+            "colours teeth",
+            "dissolves sugar"
           ],
-          "answer": 1,
+          "answer": 0,
           "hint": "",
-          "explain": "Neutralisation makes a salt and water."
+          "explain": "Fights decay."
         },
         {
-          "q": "Antacid tablets for indigestion are…",
+          "q": "Wasp stings are alkaline and can be treated with…",
           "options": [
-            "acids",
-            "salts only",
-            "neutral",
-            "bases"
+            "vinegar",
+            "baking soda",
+            "soap",
+            "ammonia"
           ],
-          "answer": 3,
+          "answer": 0,
           "hint": "",
-          "explain": "Antacids neutralise stomach acid."
+          "explain": "Neutralise with a weak acid."
+        },
+        {
+          "q": "Acids usually taste…",
+          "options": [
+            "sour",
+            "sweet",
+            "soapy",
+            "salty"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Sour."
         },
         {
           "q": "Which has the lowest pH?",
@@ -5074,16 +5074,16 @@
           "explain": "Battery acid is strongly acidic."
         },
         {
-          "q": "Pure water has a pH of…",
+          "q": "Bases that dissolve in water are called…",
           "options": [
-            "7",
-            "0",
-            "14",
-            "3"
+            "alkalis",
+            "salts",
+            "indicators",
+            "acids"
           ],
           "answer": 0,
           "hint": "",
-          "explain": "Pure water is neutral."
+          "explain": "Alkali."
         },
         {
           "q": "Which substance is a base?",
@@ -5366,16 +5366,16 @@
           "explain": "New substances mean a chemical change."
         },
         {
-          "q": "Dissolving sugar in tea is a…",
+          "q": "Rusting of iron is a…",
           "options": [
-            "chemical change",
-            "combustion",
             "physical change",
-            "rusting"
+            "reversible change",
+            "change of state",
+            "chemical change"
           ],
-          "answer": 2,
+          "answer": 3,
           "hint": "",
-          "explain": "The sugar can be recovered by evaporation."
+          "explain": "New substance forms."
         },
         {
           "q": "Which change is irreversible?",
@@ -5682,16 +5682,16 @@
           "explain": "Height gives potential energy."
         },
         {
-          "q": "A generator burning fuel changes chemical energy mainly into…",
+          "q": "A solar panel changes light energy into…",
           "options": [
             "electrical energy",
-            "nuclear energy",
-            "sound only",
-            "light only"
+            "sound energy",
+            "chemical energy only",
+            "nuclear energy"
           ],
           "answer": 0,
           "hint": "",
-          "explain": "Generators produce electricity."
+          "explain": "Photovoltaic."
         },
         {
           "q": "600 J of work done in 20 s gives power of…",
@@ -5950,40 +5950,40 @@
       ],
       "quiz": [
         {
-          "q": "Heat crossing empty space travels by…",
+          "q": "Shiny silver surfaces are poor at…",
           "options": [
-            "conduction",
-            "convection",
-            "radiation",
-            "evaporation"
+            "reflecting light",
+            "looking bright",
+            "absorbing radiant heat",
+            "staying cool"
           ],
           "answer": 2,
           "hint": "",
-          "explain": "Only radiation crosses a vacuum."
+          "explain": "They reflect heat."
         },
         {
-          "q": "Pure water boils at sea level at…",
+          "q": "Ice melts at…",
           "options": [
             "0 °C",
             "100 °C",
             "37 °C",
-            "212 °C"
+            "−10 °C"
           ],
-          "answer": 1,
+          "answer": 0,
           "hint": "",
-          "explain": "Water boils at 100 °C."
+          "explain": "Melting point."
         },
         {
-          "q": "Which is a good conductor of heat?",
+          "q": "The liquid in many thermometers is…",
           "options": [
-            "wood",
-            "plastic",
-            "copper",
-            "cloth"
+            "mercury or coloured alcohol",
+            "water",
+            "cooking oil",
+            "milk"
           ],
-          "answer": 2,
+          "answer": 0,
           "hint": "",
-          "explain": "Metals conduct heat well."
+          "explain": "Expands evenly."
         },
         {
           "q": "A room heater warms the whole room mainly by…",
@@ -5998,16 +5998,16 @@
           "explain": "Warm air rises and circulates."
         },
         {
-          "q": "Normal human body temperature is about…",
+          "q": "At night, land breezes blow from…",
           "options": [
-            "100 °C",
-            "25 °C",
-            "37 °C",
-            "0 °C"
+            "sea to land",
+            "land to sea",
+            "mountain to city",
+            "east to west"
           ],
-          "answer": 2,
+          "answer": 1,
           "hint": "",
-          "explain": "Normal body temperature is about 37 °C."
+          "explain": "Land cools faster."
         },
         {
           "q": "Why do cooking pots have wooden or plastic handles?",
@@ -6666,16 +6666,16 @@
           "explain": "Amplitude controls loudness."
         },
         {
-          "q": "The unit of frequency is…",
+          "q": "Tightening a guitar string gives a…",
           "options": [
-            "decibel (dB)",
-            "newton (N)",
-            "hertz (Hz)",
-            "joule (J)"
+            "lower pitch",
+            "quieter sound",
+            "no sound",
+            "higher pitch"
           ],
-          "answer": 2,
+          "answer": 3,
           "hint": "",
-          "explain": "Frequency is measured in hertz."
+          "explain": "Higher frequency."
         }
       ]
     },
@@ -6898,16 +6898,16 @@
       ],
       "quiz": [
         {
-          "q": "Two north poles placed together will…",
+          "q": "Iron, nickel and ___ are magnetic metals.",
           "options": [
-            "attract",
-            "repel",
-            "stick",
-            "join"
+            "cobalt",
+            "copper",
+            "aluminium",
+            "brass"
           ],
-          "answer": 1,
+          "answer": 0,
           "hint": "",
-          "explain": "Like poles repel."
+          "explain": "Magnetic elements."
         },
         {
           "q": "Which coin metal is attracted to a magnet?",
@@ -6934,28 +6934,28 @@
           "explain": "It lines up with Earth’s magnetic field."
         },
         {
-          "q": "An electromagnet is made with a coil of wire and…",
+          "q": "An electromagnet can be switched off by…",
           "options": [
-            "a wooden core",
-            "an iron core",
-            "a glass core",
-            "a rubber core"
+            "adding more coils",
+            "stopping the current",
+            "heating it",
+            "painting it"
           ],
           "answer": 1,
           "hint": "",
-          "explain": "Iron strengthens the magnetism."
+          "explain": "No current, no magnetism."
         },
         {
-          "q": "What happens to an electromagnet when the current is switched off?",
+          "q": "Electric bells work using…",
           "options": [
-            "it loses its magnetism",
-            "it gets stronger",
-            "it melts",
-            "it becomes a battery"
+            "a permanent magnet only",
+            "an electromagnet",
+            "a compass",
+            "a fuse"
           ],
-          "answer": 0,
+          "answer": 1,
           "hint": "",
-          "explain": "No current, no magnetism."
+          "explain": "Pulls the striker."
         },
         {
           "q": "The Earth behaves like a giant…",
@@ -6970,16 +6970,16 @@
           "explain": "Earth has a magnetic field."
         },
         {
-          "q": "Which test proves a bar is a magnet?",
+          "q": "Keepers are placed on bar magnets to…",
           "options": [
-            "it attracts iron",
-            "it repels a known magnet",
-            "it is shiny",
-            "it is heavy"
+            "make them heavier",
+            "make them colder",
+            "help them keep their magnetism",
+            "reverse their poles"
           ],
-          "answer": 1,
+          "answer": 2,
           "hint": "",
-          "explain": "Only magnets can repel magnets."
+          "explain": "Safe storage."
         },
         {
           "q": "How can you make an electromagnet stronger?",
@@ -7554,16 +7554,16 @@
           "explain": "Gills extract dissolved oxygen."
         },
         {
-          "q": "Mangrove swamps in Nigeria are found mainly in the…",
+          "q": "Earthworms live in…",
           "options": [
-            "Niger Delta",
-            "Sahel",
-            "Jos Plateau",
-            "Sokoto"
+            "dry sand",
+            "moist soil",
+            "tree tops",
+            "the sea"
           ],
-          "answer": 0,
+          "answer": 1,
           "hint": "",
-          "explain": "Mangroves grow in coastal swamps."
+          "explain": "Damp habitat."
         },
         {
           "q": "A river is an example of a(n)…",
@@ -7578,16 +7578,16 @@
           "explain": "Rivers are aquatic."
         },
         {
-          "q": "A camel’s wide feet help it to…",
+          "q": "Some animals sleep through the cold season. This is…",
           "options": [
-            "swim",
-            "climb trees",
-            "dig burrows",
-            "walk on sand without sinking"
+            "migration",
+            "hibernation",
+            "camouflage",
+            "pollination"
           ],
-          "answer": 3,
+          "answer": 1,
           "hint": "",
-          "explain": "Wide feet spread its weight."
+          "explain": "Winter sleep."
         },
         {
           "q": "Owls have large eyes to…",

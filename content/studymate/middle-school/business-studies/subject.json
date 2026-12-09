@@ -567,40 +567,40 @@
           "explain": "Sales sells products."
         },
         {
-          "q": "Which department keeps the company’s money records?",
+          "q": "The department that stores goods and materials is the…",
           "options": [
-            "accounts",
-            "sales",
-            "personnel",
-            "purchasing"
-          ],
-          "answer": 0,
-          "hint": "",
-          "explain": "Accounts handles money."
-        },
-        {
-          "q": "Filing by number order is…",
-          "options": [
-            "alphabetical filing",
-            "numerical filing",
-            "subject filing",
-            "geographical filing"
+            "sales department",
+            "stores department",
+            "accounts department",
+            "legal department"
           ],
           "answer": 1,
           "hint": "",
-          "explain": "Numbers in order."
+          "explain": "Stock."
         },
         {
-          "q": "Which filing method arranges files by topic?",
+          "q": "A card put in place of a file taken out of a cabinet is an…",
           "options": [
-            "alphabetical",
-            "subject",
-            "numerical",
-            "chronological"
+            "invoice",
+            "receipt",
+            "out guide",
+            "envelope"
           ],
-          "answer": 1,
+          "answer": 2,
           "hint": "",
-          "explain": "Subject filing groups by topic."
+          "explain": "Shows who has the file."
+        },
+        {
+          "q": "A pigeon-hole rack is used to…",
+          "options": [
+            "cut paper",
+            "copy documents",
+            "count money",
+            "sort letters and papers"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Sorting."
         },
         {
           "q": "Incoming letters are recorded in the…",
@@ -873,16 +873,16 @@
       ],
       "quiz": [
         {
-          "q": "Which side of the cash book records cash paid out?",
+          "q": "Customers who owe a business money are its…",
           "options": [
-            "debit",
-            "credit",
-            "middle",
-            "top"
+            "creditors",
+            "owners",
+            "suppliers",
+            "debtors"
           ],
-          "answer": 1,
+          "answer": 3,
           "hint": "",
-          "explain": "Payments go on the credit side."
+          "explain": "Receivables."
         },
         {
           "q": "Opening cash ₦1,500; received ₦3,500; paid ₦2,000. Balance?",
@@ -897,16 +897,16 @@
           "explain": "1,500 + 3,500 − 2,000 = 3,000."
         },
         {
-          "q": "A bill sent to a customer asking for payment is an…",
+          "q": "A cheque counterfoil is the…",
           "options": [
-            "receipt",
-            "credit note",
+            "bank statement",
             "invoice",
-            "voucher"
+            "receipt",
+            "part of the cheque kept by the drawer"
           ],
-          "answer": 2,
+          "answer": 3,
           "hint": "",
-          "explain": "Invoices request payment."
+          "explain": "Record of payment."
         },
         {
           "q": "In double entry, every debit has an equal…",
@@ -921,16 +921,16 @@
           "explain": "Debit and credit always match."
         },
         {
-          "q": "Which book contains all the accounts of a business?",
+          "q": "The first book where a transaction is recorded is a…",
           "options": [
             "ledger",
-            "cash book only",
-            "visitors’ book",
-            "dispatch book"
+            "book of original entry",
+            "trial balance",
+            "balance sheet"
           ],
-          "answer": 0,
+          "answer": 1,
           "hint": "",
-          "explain": "The ledger holds all accounts."
+          "explain": "Prime entry."
         },
         {
           "q": "A shop’s building is an example of an…",
@@ -1215,16 +1215,16 @@
           "explain": "400 ÷ 5 ÷ 2 = 40 wpm."
         },
         {
-          "q": "The key that moves the cursor to the next line is…",
+          "q": "Ctrl + S is a shortcut to…",
           "options": [
-            "Shift",
-            "Tab",
-            "Enter",
-            "Ctrl"
+            "print",
+            "delete",
+            "save a document",
+            "shut down"
           ],
           "answer": 2,
           "hint": "",
-          "explain": "Enter starts a new line."
+          "explain": "Save."
         },
         {
           "q": "Touch typists keep their eyes on…",
@@ -1239,28 +1239,28 @@
           "explain": "Eyes stay on the text being copied."
         },
         {
-          "q": "Which key gives a capital letter when held down?",
+          "q": "When Caps Lock is on, letters are typed…",
           "options": [
-            "Shift",
-            "Enter",
-            "Delete",
-            "Space bar"
+            "in small letters",
+            "in bold",
+            "as capitals",
+            "underlined"
           ],
-          "answer": 0,
+          "answer": 2,
           "hint": "",
-          "explain": "Shift capitalises."
+          "explain": "Lock."
         },
         {
-          "q": "The keys F and J have small bumps to help…",
+          "q": "Typing accuracy is shown by…",
           "options": [
-            "find the space bar",
-            "place the index fingers",
-            "type numbers",
-            "print"
+            "speed only",
+            "paper size",
+            "the number of errors",
+            "font colour"
           ],
-          "answer": 1,
+          "answer": 2,
           "hint": "",
-          "explain": "Bumps guide the index fingers."
+          "explain": "Fewer errors."
         },
         {
           "q": "Words per minute measures typing…",
@@ -1275,16 +1275,16 @@
           "explain": "wpm measures speed."
         },
         {
-          "q": "Which key deletes the letter just typed?",
+          "q": "The Tab key is used to…",
           "options": [
-            "Enter",
-            "Backspace",
-            "Shift",
-            "Caps Lock"
+            "delete text",
+            "move the cursor to the next tab stop",
+            "print",
+            "save"
           ],
           "answer": 1,
           "hint": "",
-          "explain": "Backspace removes the previous character."
+          "explain": "Indent."
         }
       ]
     },
@@ -1863,28 +1863,28 @@
           "explain": "Entrepreneurs bear the risk."
         },
         {
-          "q": "Money used to start a business is called…",
+          "q": "A business plan helps an entrepreneur to…",
           "options": [
-            "profit",
-            "wages",
-            "interest",
-            "capital"
+            "avoid customers",
+            "skip records",
+            "avoid profit",
+            "set goals and plan money"
           ],
           "answer": 3,
           "hint": "",
-          "explain": "Capital starts the business."
+          "explain": "Planning."
         },
         {
-          "q": "Which is a quality of a successful entrepreneur?",
+          "q": "Selling the same goods as many others in one market leads to…",
           "options": [
-            "determination",
-            "laziness",
-            "dishonesty",
-            "wastefulness"
+            "guaranteed profit",
+            "no risk",
+            "strong competition",
+            "no customers ever"
           ],
-          "answer": 0,
+          "answer": 2,
           "hint": "",
-          "explain": "Determination helps overcome problems."
+          "explain": "Competition."
         },
         {
           "q": "Sales ₦4,000; costs ₦5,000. The business made…",
@@ -2167,40 +2167,40 @@
           "explain": "Construction is secondary production."
         },
         {
-          "q": "Farming is an example of…",
+          "q": "Specialisation helps workers to…",
           "options": [
-            "secondary production",
-            "primary production",
-            "tertiary production",
-            "consumption"
+            "do every job",
+            "work less well",
+            "stop producing",
+            "become more skilled and faster"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Practice."
+        },
+        {
+          "q": "Getting goods from producers to consumers is…",
+          "options": [
+            "extraction",
+            "commerce",
+            "manufacturing",
+            "farming"
           ],
           "answer": 1,
           "hint": "",
-          "explain": "Farming takes from nature."
+          "explain": "Commercial occupations."
         },
         {
-          "q": "Banking services are…",
+          "q": "Which is an example of indirect production?",
           "options": [
-            "tertiary production",
-            "primary production",
-            "secondary production",
-            "extraction"
+            "a teacher earning a salary",
+            "a hunter eating his own catch",
+            "growing food for your family",
+            "fetching your own water"
           ],
           "answer": 0,
           "hint": "",
-          "explain": "Services are tertiary."
-        },
-        {
-          "q": "Which is a factor of production?",
-          "options": [
-            "money only",
-            "labour",
-            "profit",
-            "consumers"
-          ],
-          "answer": 1,
-          "hint": "",
-          "explain": "Land, labour, capital, entrepreneur."
+          "explain": "Producing for others."
         },
         {
           "q": "Factory machines are an example of…",
@@ -2459,28 +2459,28 @@
       ],
       "quiz": [
         {
-          "q": "Selling goods to another country is…",
+          "q": "The balance of trade compares…",
           "options": [
-            "importing",
-            "retailing",
-            "exporting",
-            "entrepôt"
+            "wages and prices",
+            "banks and markets",
+            "shops and stalls",
+            "the value of exports and imports"
           ],
-          "answer": 2,
+          "answer": 3,
           "hint": "",
-          "explain": "Exports go out."
+          "explain": "Visible trade."
         },
         {
-          "q": "Trade between Nigeria and many other countries is…",
+          "q": "ECOWAS helps member countries to…",
           "options": [
-            "home trade",
-            "bilateral trade only",
-            "multilateral trade",
-            "retail trade"
+            "stop trading",
+            "ban all imports",
+            "trade more easily with each other",
+            "close borders"
           ],
           "answer": 2,
           "hint": "",
-          "explain": "Multilateral involves many countries."
+          "explain": "Regional trade."
         },
         {
           "q": "A person who sells goods by moving around the streets is a…",
@@ -2495,28 +2495,28 @@
           "explain": "Hawkers are mobile retailers."
         },
         {
-          "q": "A wholesaler sells mainly to…",
+          "q": "A retailer usually buys goods from…",
           "options": [
-            "consumers only",
-            "producers",
-            "retailers",
-            "foreign banks"
+            "wholesalers",
+            "consumers",
+            "customers",
+            "banks"
           ],
-          "answer": 2,
+          "answer": 0,
           "hint": "",
-          "explain": "Wholesalers supply retailers."
+          "explain": "Chain of distribution."
         },
         {
-          "q": "Taxes charged on imported goods are…",
+          "q": "A trader who moves from town to town on market days is a…",
           "options": [
-            "wages",
-            "rent",
-            "profit",
-            "import duties"
+            "travelling trader",
+            "supermarket",
+            "department store",
+            "warehouse"
           ],
-          "answer": 3,
+          "answer": 0,
           "hint": "",
-          "explain": "Customs collect import duties."
+          "explain": "Itinerant."
         },
         {
           "q": "Which is an example of home trade?",
@@ -2787,16 +2787,16 @@
           "explain": "Banks provide finance."
         },
         {
-          "q": "Which aid to trade keeps goods safe until they are needed?",
+          "q": "Warehousing helps keep prices steady by…",
           "options": [
-            "advertising",
-            "banking",
-            "transport",
-            "warehousing"
+            "destroying goods",
+            "releasing goods when they are scarce",
+            "hiding goods forever",
+            "raising taxes"
           ],
-          "answer": 3,
+          "answer": 1,
           "hint": "",
-          "explain": "Warehouses store goods."
+          "explain": "Storage."
         },
         {
           "q": "Which aid to trade compensates a trader whose shop burns down?",
@@ -2811,16 +2811,16 @@
           "explain": "Insurance pays for losses."
         },
         {
-          "q": "Which aid to trade informs buyers about new products?",
+          "q": "Billboards, radio and newspapers are media for…",
           "options": [
-            "advertising",
             "warehousing",
             "insurance",
-            "banking"
+            "banking",
+            "advertising"
           ],
-          "answer": 0,
+          "answer": 3,
           "hint": "",
-          "explain": "Advertising informs."
+          "explain": "Adverts."
         },
         {
           "q": "Which aid to trade uses telephones, letters and the internet?",
@@ -2847,16 +2847,16 @@
           "explain": "Bonded warehouses hold goods under customs."
         },
         {
-          "q": "Perishable goods such as fish are best stored in…",
+          "q": "Which aid to trade helps a trader pay a supplier in another city safely?",
           "options": [
-            "open sheds",
-            "bonded warehouses only",
-            "cold rooms",
-            "offices"
+            "warehousing",
+            "advertising",
+            "tourism",
+            "banking"
           ],
-          "answer": 2,
+          "answer": 3,
           "hint": "",
-          "explain": "Cold rooms keep perishables fresh."
+          "explain": "Transfers."
         },
         {
           "q": "Moving goods from farms to markets is the work of…",
@@ -3091,16 +3091,16 @@
       ],
       "quiz": [
         {
-          "q": "Exchanging goods directly for goods without money is…",
+          "q": "Before coins and notes, many Nigerian communities used ___ as money.",
           "options": [
-            "banking",
-            "barter",
-            "insurance",
-            "lending"
+            "glass bottles",
+            "plastic cups",
+            "cowries",
+            "newspapers"
           ],
-          "answer": 1,
+          "answer": 2,
           "hint": "",
-          "explain": "Barter is direct exchange."
+          "explain": "Cowrie shells."
         },
         {
           "q": "Which bank issues the naira?",
@@ -3115,40 +3115,40 @@
           "explain": "The CBN issues currency."
         },
         {
-          "q": "Money used to buy and sell goods is a…",
+          "q": "Money that everyone accepts in payment has…",
           "options": [
-            "store of value",
-            "standard of deferred payment",
-            "medium of exchange",
-            "unit of weight"
+            "great weight",
+            "low value",
+            "general acceptability",
+            "no supply"
           ],
           "answer": 2,
           "hint": "",
-          "explain": "Money is a medium of exchange."
+          "explain": "Acceptance."
         },
         {
-          "q": "The main problem of barter is…",
+          "q": "Under barter, it is hard to pay a small amount with…",
           "options": [
-            "double coincidence of wants",
-            "too many banks",
-            "too much money",
-            "inflation only"
+            "a cow",
+            "coins",
+            "notes",
+            "a bank transfer"
           ],
           "answer": 0,
           "hint": "",
-          "explain": "Both parties must want each other’s goods."
+          "explain": "Indivisibility."
         },
         {
-          "q": "A savings account is used mainly to…",
+          "q": "Interest on savings rewards customers for…",
           "options": [
-            "write many cheques",
-            "borrow from the CBN",
-            "print notes",
-            "keep money safely and earn interest"
+            "spending everything",
+            "borrowing",
+            "closing accounts",
+            "keeping money in the bank"
           ],
           "answer": 3,
           "hint": "",
-          "explain": "Savings accounts earn interest."
+          "explain": "Saving."
         },
         {
           "q": "Which machine lets customers withdraw cash without entering the bank?",
@@ -3419,16 +3419,16 @@
           "explain": "Premiums buy cover."
         },
         {
-          "q": "The company that pays out when a loss occurs is the…",
+          "q": "An insurer may refuse a claim if the insured…",
           "options": [
-            "insured",
-            "broker",
-            "customer",
-            "insurer"
+            "paid premiums on time",
+            "lied about important facts",
+            "had a real loss",
+            "reported quickly"
           ],
-          "answer": 3,
+          "answer": 1,
           "hint": "",
-          "explain": "The insurer pays claims."
+          "explain": "Good faith broken."
         },
         {
           "q": "A request to the insurer for payment after a loss is a…",
@@ -3443,52 +3443,52 @@
           "explain": "Claims seek compensation."
         },
         {
-          "q": "Telling the insurer the full truth is the principle of…",
+          "q": "Insurance that covers your own car as well as other people’s property is…",
           "options": [
-            "indemnity",
-            "subrogation",
-            "contribution",
-            "utmost good faith"
-          ],
-          "answer": 3,
-          "hint": "",
-          "explain": "Utmost good faith requires honesty."
-        },
-        {
-          "q": "Insurance on a person’s life is called…",
-          "options": [
-            "marine insurance",
-            "fire insurance",
-            "motor insurance",
-            "life assurance"
-          ],
-          "answer": 3,
-          "hint": "",
-          "explain": "Life assurance covers life."
-        },
-        {
-          "q": "Insurance for goods carried by ship is…",
-          "options": [
-            "fire insurance",
+            "third-party only",
             "life assurance",
-            "marine insurance",
-            "motor insurance"
+            "comprehensive insurance",
+            "fire insurance"
           ],
           "answer": 2,
           "hint": "",
-          "explain": "Marine covers sea risks."
+          "explain": "Full cover."
         },
         {
-          "q": "The principle that you can only insure what you would lose from is…",
+          "q": "The person named to receive life assurance money is the…",
           "options": [
-            "indemnity",
-            "premium",
-            "insurable interest",
-            "proximate cause"
+            "beneficiary",
+            "insurer",
+            "broker",
+            "assessor"
           ],
-          "answer": 2,
+          "answer": 0,
           "hint": "",
-          "explain": "You need a financial interest."
+          "explain": "Receives the payout."
+        },
+        {
+          "q": "Goods carried by lorry can be covered by…",
+          "options": [
+            "life assurance",
+            "health insurance",
+            "marine insurance only",
+            "goods-in-transit insurance"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Road cargo."
+        },
+        {
+          "q": "Many people paying small premiums to cover the losses of a few is…",
+          "options": [
+            "gambling",
+            "pooling of risk",
+            "saving",
+            "borrowing"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Sharing risk."
         },
         {
           "q": "Insurance helps traders because it…",
@@ -3723,64 +3723,64 @@
       ],
       "quiz": [
         {
-          "q": "The cheapest way to carry heavy goods across the sea is by…",
+          "q": "Lorries that carry goods for anyone who pays are…",
           "options": [
-            "air",
-            "ship",
-            "road",
-            "pipeline"
-          ],
-          "answer": 1,
-          "hint": "",
-          "explain": "Ships carry bulk cheaply."
-        },
-        {
-          "q": "Which transport carries crude oil from oil fields to refineries?",
-          "options": [
-            "air",
-            "pipeline",
-            "bicycle",
-            "canoe"
-          ],
-          "answer": 1,
-          "hint": "",
-          "explain": "Pipelines move oil."
-        },
-        {
-          "q": "Which transport is fastest over long distances?",
-          "options": [
-            "rail",
-            "air",
-            "water",
-            "road"
-          ],
-          "answer": 1,
-          "hint": "",
-          "explain": "Aircraft are fastest."
-        },
-        {
-          "q": "A major seaport in Nigeria is…",
-          "options": [
-            "Kainji Dam",
-            "Zuma Rock",
-            "Yankari",
-            "Apapa Port"
+            "private cars",
+            "pipelines",
+            "ferries only",
+            "haulage firms (common carriers)"
           ],
           "answer": 3,
           "hint": "",
-          "explain": "Apapa is Lagos’ main port."
+          "explain": "Haulage."
         },
         {
-          "q": "Which transport gives door-to-door delivery?",
+          "q": "A disadvantage of pipelines is that they…",
           "options": [
-            "rail",
-            "air",
-            "road",
-            "pipeline"
+            "carry passengers",
+            "need drivers",
+            "can be damaged or vandalised",
+            "are noisy"
           ],
           "answer": 2,
           "hint": "",
-          "explain": "Road reaches every doorstep."
+          "explain": "Vandalism."
+        },
+        {
+          "q": "Okadas and kekes are forms of…",
+          "options": [
+            "water transport",
+            "air transport",
+            "road transport",
+            "pipeline transport"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Road."
+        },
+        {
+          "q": "Air transport is usually best for goods that are…",
+          "options": [
+            "very heavy and cheap",
+            "light, valuable or urgent",
+            "liquid only",
+            "not needed"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "High value."
+        },
+        {
+          "q": "Containers make shipping easier because they…",
+          "options": [
+            "protect goods and are quick to load",
+            "float alone",
+            "are free",
+            "steer themselves"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Containerisation."
         },
         {
           "q": "A disadvantage of rail transport is that it…",
@@ -3795,16 +3795,16 @@
           "explain": "Trains need tracks."
         },
         {
-          "q": "Fresh flowers sent abroad are best sent by…",
+          "q": "Nigerian rail routes include Lagos–Ibadan and…",
           "options": [
-            "pipeline",
-            "rail",
-            "air",
-            "sea"
+            "Lagos–London",
+            "Kano–Cairo",
+            "Abuja–Kaduna",
+            "Enugu–Accra"
           ],
           "answer": 2,
           "hint": "",
-          "explain": "Air is fast for perishables."
+          "explain": "Rail lines."
         },
         {
           "q": "A disadvantage of water transport is that it is…",
@@ -4039,40 +4039,40 @@
       ],
       "quiz": [
         {
-          "q": "A short written message within an office is a…",
+          "q": "The address of the person a letter is going to is the…",
           "options": [
-            "invoice",
-            "memo",
+            "inside address",
+            "signature",
+            "subject line",
+            "postscript"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Recipient."
+        },
+        {
+          "q": "An advantage of email is that it is…",
+          "options": [
+            "always slow",
+            "paper only",
+            "fast and cheap",
+            "very expensive"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Speed."
+        },
+        {
+          "q": "A letter sent with the same message to many people is a…",
+          "options": [
             "receipt",
+            "circular",
+            "invoice",
             "cheque"
           ],
           "answer": 1,
           "hint": "",
-          "explain": "Memos are internal messages."
-        },
-        {
-          "q": "Email is an example of…",
-          "options": [
-            "oral communication",
-            "sign language",
-            "face-to-face talk",
-            "electronic communication"
-          ],
-          "answer": 3,
-          "hint": "",
-          "explain": "Email is electronic."
-        },
-        {
-          "q": "The reply or reaction to a message is…",
-          "options": [
-            "feedback",
-            "noise",
-            "channel",
-            "sender"
-          ],
-          "answer": 0,
-          "hint": "",
-          "explain": "Feedback completes communication."
+          "explain": "Circular."
         },
         {
           "q": "Which is a barrier to communication?",
@@ -4123,16 +4123,16 @@
           "explain": "Couriers deliver parcels fast."
         },
         {
-          "q": "Graphs and pictures are forms of…",
+          "q": "Written communication is useful because it…",
           "options": [
-            "oral communication",
-            "written letters only",
-            "visual communication",
-            "telephone"
+            "gives a permanent record",
+            "cannot be stored",
+            "needs no reading",
+            "is always secret"
           ],
-          "answer": 2,
+          "answer": 0,
           "hint": "",
-          "explain": "Visual uses images."
+          "explain": "Records."
         }
       ]
     },
@@ -4355,16 +4355,16 @@
       ],
       "quiz": [
         {
-          "q": "Adverts that persuade people to buy are…",
+          "q": "A famous person paid to promote a product is a…",
           "options": [
-            "informative only",
-            "persuasive",
-            "competitive only",
-            "illegal"
+            "brand ambassador",
+            "wholesaler",
+            "broker",
+            "cashier"
           ],
-          "answer": 1,
+          "answer": 0,
           "hint": "",
-          "explain": "Persuasive adverts create desire."
+          "explain": "Endorsement."
         },
         {
           "q": "Which advertising medium reaches people who cannot read?",
@@ -4391,16 +4391,16 @@
           "explain": "Slogans are memorable phrases."
         },
         {
-          "q": "Which is a sales promotion method?",
+          "q": "“Buy one, get one free” is a…",
           "options": [
-            "closing the shop",
-            "hiding prices",
-            "refusing credit",
-            "free samples"
+            "sales promotion",
+            "slogan",
+            "trade fair",
+            "billboard"
           ],
-          "answer": 3,
+          "answer": 0,
           "hint": "",
-          "explain": "Samples promote sales."
+          "explain": "Offer."
         },
         {
           "q": "Advertising on billboards is an example of…",
@@ -4427,16 +4427,16 @@
           "explain": "Some adverts exaggerate."
         },
         {
-          "q": "The agency that regulates advertising in Nigeria is…",
+          "q": "ARCON stands for…",
           "options": [
-            "SON",
-            "CBN",
-            "ARCON",
-            "NDLEA"
+            "Association of Radio Companies of Nigeria",
+            "Advertising Regulatory Council of Nigeria",
+            "Advertising Rights Commission of Nations",
+            "African Retail Council"
           ],
-          "answer": 2,
+          "answer": 1,
           "hint": "",
-          "explain": "ARCON regulates adverts."
+          "explain": "The regulator."
         },
         {
           "q": "A large exhibition where firms display products is a…",
@@ -4671,52 +4671,52 @@
       ],
       "quiz": [
         {
-          "q": "The first document sent by a buyer asking about goods is an…",
+          "q": "“Carriage paid” on an invoice means…",
           "options": [
-            "invoice",
-            "enquiry",
-            "receipt",
-            "credit note"
+            "the buyer pays delivery",
+            "the seller pays the delivery cost",
+            "the goods are free",
+            "there is no delivery"
           ],
           "answer": 1,
           "hint": "",
-          "explain": "Enquiries ask about goods."
+          "explain": "Transport cost."
         },
         {
-          "q": "A document that reduces the amount a buyer owes is a…",
+          "q": "VAT on an invoice is…",
           "options": [
-            "debit note",
-            "credit note",
-            "invoice",
-            "order"
+            "a discount",
+            "a delivery charge",
+            "a refund",
+            "a tax added to the price"
           ],
-          "answer": 1,
+          "answer": 3,
           "hint": "",
-          "explain": "Credit notes reduce debts."
+          "explain": "Value Added Tax."
         },
         {
-          "q": "A document that lists the goods delivered is a…",
+          "q": "The buyer signs the delivery note to show that…",
           "options": [
-            "quotation",
-            "delivery note",
-            "receipt",
-            "enquiry"
+            "the goods were paid for",
+            "the goods arrived",
+            "the order was cancelled",
+            "the price changed"
           ],
           "answer": 1,
           "hint": "",
-          "explain": "Delivery notes accompany goods."
+          "explain": "Receipt of goods."
         },
         {
-          "q": "A document showing how much a customer still owes is a…",
+          "q": "“C.O.D.” means…",
           "options": [
-            "catalogue",
-            "statement of account",
-            "enquiry",
-            "order"
+            "cash on delivery",
+            "cost of discount",
+            "credit on demand",
+            "cheque on dispatch"
           ],
-          "answer": 1,
+          "answer": 0,
           "hint": "",
-          "explain": "Statements show balances."
+          "explain": "Pay when delivered."
         },
         {
           "q": "Which document comes after the order?",
@@ -4731,16 +4731,16 @@
           "explain": "Order → invoice."
         },
         {
-          "q": "A discount given to traders who buy to resell is…",
+          "q": "An invoice is sent by the…",
           "options": [
-            "cash discount",
-            "tax",
-            "premium",
-            "trade discount"
+            "buyer",
+            "bank",
+            "insurer",
+            "seller"
           ],
           "answer": 3,
           "hint": "",
-          "explain": "Trade discount is for traders."
+          "explain": "Seller bills buyer."
         },
         {
           "q": "A debit note is sent when the buyer was…",
@@ -4755,16 +4755,16 @@
           "explain": "Debit notes increase the amount owed."
         },
         {
-          "q": "A book showing a seller’s goods and prices is a…",
+          "q": "A price list shows…",
           "options": [
-            "ledger",
-            "catalogue",
-            "receipt",
-            "memo"
+            "the buyer’s debts",
+            "staff salaries",
+            "the prices of a seller’s goods",
+            "delivery dates"
           ],
-          "answer": 1,
+          "answer": 2,
           "hint": "",
-          "explain": "Catalogues list goods."
+          "explain": "Prices."
         }
       ]
     },
@@ -4999,16 +4999,16 @@
           "explain": "Partnerships have several owners."
         },
         {
-          "q": "The owners of a limited company are…",
+          "q": "Profit paid to shareholders is a…",
           "options": [
-            "partners",
-            "shareholders",
-            "customers",
-            "suppliers"
+            "dividend",
+            "wage",
+            "rent",
+            "premium"
           ],
-          "answer": 1,
+          "answer": 0,
           "hint": "",
-          "explain": "Shareholders own companies."
+          "explain": "Shareholder reward."
         },
         {
           "q": "Which business form has unlimited liability?",
@@ -5023,16 +5023,16 @@
           "explain": "Sole traders are personally liable."
         },
         {
-          "q": "A company that sells shares to the public is a…",
+          "q": "Shares of public companies are traded on the…",
           "options": [
-            "sole proprietorship",
-            "partnership",
-            "private company only",
-            "public limited company"
+            "central bank",
+            "stock exchange",
+            "market square",
+            "post office"
           ],
-          "answer": 3,
+          "answer": 1,
           "hint": "",
-          "explain": "Plcs sell shares publicly."
+          "explain": "Nigerian Exchange."
         },
         {
           "q": "A government-owned business is a…",
@@ -5059,28 +5059,28 @@
           "explain": "Ordinary partners are personally liable."
         },
         {
-          "q": "A company is run by a…",
+          "q": "A sleeping partner…",
           "options": [
-            "single shopkeeper",
-            "group of customers",
-            "board of directors",
-            "union"
+            "does all the work",
+            "invests money but does not help run the business",
+            "owns nothing",
+            "is an employee"
           ],
-          "answer": 2,
+          "answer": 1,
           "hint": "",
-          "explain": "Directors manage companies."
+          "explain": "Silent partner."
         },
         {
-          "q": "Which agency registers businesses in Nigeria?",
+          "q": "An advantage of a partnership over a sole trader is…",
           "options": [
-            "NAFDAC",
-            "SON",
-            "Corporate Affairs Commission",
-            "NPC"
+            "no partners to consult",
+            "more capital and shared skills",
+            "no profit sharing",
+            "guaranteed success"
           ],
-          "answer": 2,
+          "answer": 1,
           "hint": "",
-          "explain": "The CAC registers businesses."
+          "explain": "Pooling."
         }
       ]
     },
@@ -5303,16 +5303,16 @@
       ],
       "quiz": [
         {
-          "q": "A co-operative society is owned and controlled by…",
+          "q": "Co-operative members elect a…",
           "options": [
-            "the government",
-            "one rich person",
-            "its members",
-            "a bank"
+            "state governor",
+            "management committee",
+            "board of customers",
+            "bank manager"
           ],
-          "answer": 2,
+          "answer": 1,
           "hint": "",
-          "explain": "Members own co-operatives."
+          "explain": "Leaders."
         },
         {
           "q": "In a co-operative, each member has…",
@@ -5327,28 +5327,28 @@
           "explain": "One member, one vote."
         },
         {
-          "q": "Farmers who join together to buy fertiliser and sell crops form a…",
+          "q": "Consumer co-operatives buy in bulk so that members…",
           "options": [
-            "consumer co-operative",
-            "producer co-operative",
-            "public company",
-            "partnership"
+            "pay higher prices",
+            "get no goods",
+            "pay lower prices",
+            "cannot shop"
           ],
-          "answer": 1,
+          "answer": 2,
           "hint": "",
-          "explain": "Producers co-operate."
+          "explain": "Bulk buying."
         },
         {
-          "q": "A society where members save regularly and borrow cheaply is a…",
+          "q": "A credit union is a type of…",
           "options": [
-            "public company",
-            "thrift and credit society",
-            "bank",
-            "insurance firm"
+            "insurance company",
+            "public corporation",
+            "thrift and credit co-operative",
+            "partnership"
           ],
-          "answer": 1,
+          "answer": 2,
           "hint": "",
-          "explain": "Thrift societies encourage saving."
+          "explain": "Savings and loans."
         },
         {
           "q": "A benefit of co-operatives is…",
@@ -5363,16 +5363,16 @@
           "explain": "Members buy cheaply."
         },
         {
-          "q": "A problem of co-operatives is…",
+          "q": "Co-operatives often lack capital because…",
           "options": [
-            "limited capital",
-            "too many profits",
-            "no members",
-            "government ownership"
+            "members are very rich",
+            "banks give free money",
+            "members can contribute only small amounts",
+            "there are too many shares"
           ],
-          "answer": 0,
+          "answer": 2,
           "hint": "",
-          "explain": "Members’ savings are small."
+          "explain": "Small contributions."
         },
         {
           "q": "A rotating savings group in Yoruba communities is called…",
@@ -5387,16 +5387,16 @@
           "explain": "Ajo rotates savings."
         },
         {
-          "q": "Profits in a co-operative are shared according to…",
+          "q": "Major decisions in a co-operative are made at the…",
           "options": [
-            "members’ ages",
-            "members’ heights",
-            "equally to strangers",
-            "members’ purchases or contributions"
+            "manager’s house only",
+            "general meeting of members",
+            "bank",
+            "market"
           ],
-          "answer": 3,
+          "answer": 1,
           "hint": "",
-          "explain": "Patronage dividends."
+          "explain": "Democratic control."
         }
       ]
     },
@@ -5619,16 +5619,16 @@
       ],
       "quiz": [
         {
-          "q": "A machine that makes copies of documents is a…",
+          "q": "A laminator is used to…",
           "options": [
-            "photocopier",
-            "shredder",
-            "perforator",
-            "stapler"
+            "shred paper",
+            "cover documents with protective plastic",
+            "copy pages",
+            "frank mail"
           ],
-          "answer": 0,
+          "answer": 1,
           "hint": "",
-          "explain": "Photocopiers copy papers."
+          "explain": "Protection."
         },
         {
           "q": "Which machine turns paper documents into computer files?",
@@ -5935,16 +5935,16 @@
       ],
       "quiz": [
         {
-          "q": "Not telling outsiders about office matters is…",
+          "q": "Treating all visitors equally, whatever their tribe or religion, is…",
           "options": [
-            "confidentiality",
-            "lateness",
-            "rudeness",
-            "dishonesty"
+            "favouritism",
+            "gossip",
+            "fairness",
+            "disloyalty"
           ],
-          "answer": 0,
+          "answer": 2,
           "hint": "",
-          "explain": "Confidentiality keeps secrets."
+          "explain": "Fair treatment."
         },
         {
           "q": "The book where visitors sign in is the…",
@@ -5959,16 +5959,16 @@
           "explain": "Visitors sign the visitors’ book."
         },
         {
-          "q": "Being on time for work is…",
+          "q": "Reporting a colleague who steals office cash shows…",
           "options": [
-            "punctuality",
-            "courtesy",
-            "honesty",
-            "loyalty"
+            "gossip",
+            "laziness",
+            "disloyalty",
+            "integrity"
           ],
-          "answer": 0,
+          "answer": 3,
           "hint": "",
-          "explain": "Punctuality means being on time."
+          "explain": "Honesty."
         },
         {
           "q": "A receptionist should greet visitors…",
@@ -6311,16 +6311,16 @@
           "explain": "Musa gives the goods."
         },
         {
-          "q": "Expenses such as rent normally have…",
+          "q": "Selling goods on credit to Tunde: credit…",
           "options": [
-            "credit balances",
-            "no balance",
-            "debit balances",
-            "two balances"
+            "Tunde’s account",
+            "cash account",
+            "purchases account",
+            "sales account"
           ],
-          "answer": 2,
+          "answer": 3,
           "hint": "",
-          "explain": "Expenses are debits."
+          "explain": "Debit Tunde, credit sales."
         },
         {
           "q": "Paying wages in cash: debit…",
@@ -6919,16 +6919,16 @@
           "explain": "7,000 − 5,200 = 1,800."
         },
         {
-          "q": "The person who keeps petty cash is the…",
+          "q": "Petty cash vouchers are numbered so that…",
           "options": [
-            "sales manager",
-            "receptionist only",
-            "customer",
-            "petty cashier"
+            "every payment can be checked",
+            "cash can be spent freely",
+            "vouchers get lost",
+            "no records are kept"
           ],
-          "answer": 3,
+          "answer": 0,
           "hint": "",
-          "explain": "The petty cashier keeps it."
+          "explain": "Control."
         },
         {
           "q": "Which item is paid from petty cash?",
@@ -7199,16 +7199,16 @@
       ],
       "quiz": [
         {
-          "q": "The agency that controls food and drugs in Nigeria is…",
+          "q": "A NAFDAC number on a product shows it…",
           "options": [
-            "INEC",
-            "NAFDAC",
-            "CBN",
-            "FRSC"
+            "is imported",
+            "is cheap",
+            "has been approved for sale",
+            "has expired"
           ],
-          "answer": 1,
+          "answer": 2,
           "hint": "",
-          "explain": "NAFDAC regulates food and drugs."
+          "explain": "Registration."
         },
         {
           "q": "Which agency handles complaints about unfair business practices?",
@@ -7283,16 +7283,16 @@
           "explain": "Hoarding exploits buyers."
         },
         {
-          "q": "Which agency fights unfair business practices against consumers?",
+          "q": "A consumer with a faulty product should first complain to the…",
           "options": [
-            "SON only",
-            "FCCPC",
-            "NDLEA",
-            "WAEC"
+            "seller",
+            "police",
+            "school",
+            "newspaper"
           ],
-          "answer": 1,
+          "answer": 0,
           "hint": "",
-          "explain": "FCCPC protects consumers."
+          "explain": "Seller first."
         }
       ]
     },

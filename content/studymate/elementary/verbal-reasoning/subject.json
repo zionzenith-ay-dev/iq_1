@@ -2467,16 +2467,16 @@
           "explain": "Red describes the ball."
         },
         {
-          "q": "Which word tells you the last step?",
+          "q": "“Add 2 to 5, then double it.” What is the answer?",
           "options": [
-            "first",
-            "next",
-            "finally",
-            "then"
+            "12",
+            "14",
+            "9",
+            "7"
           ],
-          "answer": 2,
+          "answer": 1,
           "hint": "",
-          "explain": "“Finally” marks the last step."
+          "explain": "(5 + 2) × 2."
         },
         {
           "q": "“Circle the even number: 5, 8, 11.” You circle…",
@@ -2491,28 +2491,28 @@
           "explain": "8 is even."
         },
         {
-          "q": "Before starting a task, you should…",
+          "q": "“Write the third letter of CAT.” You write…",
           "options": [
-            "start at once",
-            "guess",
-            "read all the instructions",
-            "ask a friend to do it"
+            "C",
+            "A",
+            "CAT",
+            "T"
           ],
-          "answer": 2,
+          "answer": 3,
           "hint": "",
-          "explain": "Reading first avoids mistakes."
+          "explain": "Third letter."
         },
         {
-          "q": "“Fold the paper, then write your name.” What comes first?",
+          "q": "“Draw a circle inside a square.” Which shape is on the outside?",
           "options": [
-            "write your name",
-            "fold the paper",
-            "draw a picture",
-            "hand it in"
+            "the circle",
+            "the square",
+            "both",
+            "neither"
           ],
           "answer": 1,
           "hint": "",
-          "explain": "“Then” shows the second step."
+          "explain": "The circle is inside."
         },
         {
           "q": "“Cross out the fruit: spoon, orange, shoe.” You cross out…",
@@ -3719,40 +3719,40 @@
       ],
       "quiz": [
         {
-          "q": "I will ___ a letter to Grandma.",
+          "q": "Turn ___ at the next junction.",
           "options": [
+            "write",
             "right",
             "rite",
-            "write",
             "wright"
           ],
-          "answer": 2,
+          "answer": 1,
           "hint": "",
-          "explain": "Write means to put words on paper."
+          "explain": "Direction."
         },
         {
-          "q": "The ___ was very blue today.",
+          "q": "Please ___ the door gently.",
           "options": [
-            "ski",
-            "skye",
-            "sky’s",
-            "sky"
+            "clothes",
+            "cloze",
+            "clause",
+            "close"
           ],
           "answer": 3,
           "hint": "",
-          "explain": "The sky is above us."
+          "explain": "Shut it."
         },
         {
-          "q": "I have ___ sisters.",
+          "q": "The baby fell asleep in an ___.",
           "options": [
-            "to",
-            "too",
-            "two",
-            "tow"
+            "hour",
+            "our",
+            "ower",
+            "are"
           ],
-          "answer": 2,
+          "answer": 0,
           "hint": "",
-          "explain": "Two is the number 2."
+          "explain": "A time period."
         },
         {
           "q": "The children put on ___ coats.",
@@ -4987,16 +4987,16 @@
       ],
       "quiz": [
         {
-          "q": "Which word has a silent “k”?",
+          "q": "Which word has a silent “c”: scissors, cat, cup or clock?",
           "options": [
-            "knee",
-            "kite",
-            "kick",
-            "key"
+            "cat",
+            "scissors",
+            "cup",
+            "clock"
           ],
-          "answer": 0,
+          "answer": 1,
           "hint": "",
-          "explain": "The k in “knee” is silent."
+          "explain": "The c in “sc” is silent."
         },
         {
           "q": "Which is spelt correctly: field, feild, feeld or fild?",
@@ -5023,16 +5023,16 @@
           "explain": "Drop the e: baking."
         },
         {
-          "q": "Which word has a silent “b”?",
+          "q": "Which word has a silent “n”: autumn, nose, net or nine?",
           "options": [
-            "comb",
-            "ball",
-            "bed",
-            "bag"
+            "nose",
+            "net",
+            "nine",
+            "autumn"
           ],
-          "answer": 0,
+          "answer": 3,
           "hint": "",
-          "explain": "The b in “comb” is silent."
+          "explain": "“mn” at the end."
         },
         {
           "q": "swim + ing =",
@@ -6003,16 +6003,16 @@
           "explain": "Em(MA T)o: mat."
         },
         {
-          "q": "Find the hidden four-letter farm animal: “Big oats grow here.”",
+          "q": "Find the hidden three-letter young dog: “Hop up, Pip!”",
           "options": [
-            "boat",
-            "goat",
-            "oats",
-            "sows"
+            "hop",
+            "pip",
+            "pup",
+            "pop"
           ],
-          "answer": 1,
+          "answer": 2,
           "hint": "",
-          "explain": "Bi(G OAT)s: goat."
+          "explain": "ho(p up)."
         },
         {
           "q": "When finding a hidden word, its letters must…",
@@ -6027,16 +6027,16 @@
           "explain": "The letters keep their order."
         },
         {
-          "q": "Find the hidden three-letter animal: “Grab a tray.”",
+          "q": "Find the hidden three-letter body part: “Come to Eden.”",
           "options": [
-            "cat",
-            "bat",
-            "rat",
-            "dog"
+            "come",
+            "den",
+            "toe",
+            "ode"
           ],
-          "answer": 1,
+          "answer": 2,
           "hint": "",
-          "explain": "Gra(B A T)ray: bat."
+          "explain": "(to E)den."
         }
       ]
     },
@@ -6577,52 +6577,52 @@
       ],
       "quiz": [
         {
-          "q": "“It is raining cats and dogs” means…",
+          "q": "“Don’t cry over spilt milk” means…",
           "options": [
-            "animals are falling",
-            "it is raining very heavily",
-            "it is sunny",
-            "pets are outside"
-          ],
-          "answer": 1,
-          "hint": "",
-          "explain": "The idiom means heavy rain."
-        },
-        {
-          "q": "“A piece of cake” means…",
-          "options": [
-            "a slice of cake",
-            "something hard",
-            "something very easy",
-            "a birthday party"
+            "always clean up milk",
+            "milk is precious",
+            "don’t be upset about what cannot be changed",
+            "never drink milk"
           ],
           "answer": 2,
           "hint": "",
-          "explain": "It means very easy."
+          "explain": "Move on."
         },
         {
-          "q": "“Let the cat out of the bag” means…",
+          "q": "“Hold your horses” means…",
           "options": [
-            "free a pet",
-            "go shopping",
-            "reveal a secret by mistake",
-            "buy a bag"
-          ],
-          "answer": 2,
-          "hint": "",
-          "explain": "It means a secret slipped out."
-        },
-        {
-          "q": "“Feeling under the weather” means…",
-          "options": [
-            "standing in the rain",
-            "feeling unwell",
-            "feeling happy",
-            "being outside"
+            "ride quickly",
+            "wait and be patient",
+            "feed the horses",
+            "hold on tight"
           ],
           "answer": 1,
           "hint": "",
-          "explain": "It means slightly ill."
+          "explain": "Slow down."
+        },
+        {
+          "q": "“In hot water” means…",
+          "options": [
+            "having a bath",
+            "cooking",
+            "very warm",
+            "in trouble"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Trouble."
+        },
+        {
+          "q": "“The early bird catches the worm” teaches that…",
+          "options": [
+            "starting early brings success",
+            "birds eat worms",
+            "never wake early",
+            "worms are slow"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Be early."
         },
         {
           "q": "“When the music changes, so does the dance” teaches that…",
@@ -6894,64 +6894,64 @@
       ],
       "quiz": [
         {
-          "q": "Which word does not belong: shout, yell, scream, whisper?",
+          "q": "Which word does not belong: apple, mango, carrot, banana?",
           "options": [
-            "shout",
-            "whisper",
-            "yell",
-            "scream"
-          ],
-          "answer": 1,
-          "hint": "",
-          "explain": "Three are loud; whisper is quiet."
-        },
-        {
-          "q": "Which word does not belong: Kano, Enugu, Ibadan, Togo?",
-          "options": [
-            "Kano",
-            "Enugu",
-            "Togo",
-            "Ibadan"
+            "apple",
+            "mango",
+            "carrot",
+            "banana"
           ],
           "answer": 2,
           "hint": "",
-          "explain": "Three are Nigerian cities; Togo is a country."
+          "explain": "Carrot is a vegetable."
         },
         {
-          "q": "Which word belongs with “huge, enormous, gigantic”?",
+          "q": "Which word does not belong: Niger, Benue, Kaduna, Zuma?",
           "options": [
-            "tiny",
-            "narrow",
-            "short",
-            "massive"
-          ],
-          "answer": 3,
-          "hint": "",
-          "explain": "Massive also means very big."
-        },
-        {
-          "q": "Which does not belong: guitar, violin, harp, trumpet?",
-          "options": [
-            "guitar",
-            "violin",
-            "trumpet",
-            "harp"
-          ],
-          "answer": 2,
-          "hint": "",
-          "explain": "Three have strings; a trumpet is blown."
-        },
-        {
-          "q": "Which word belongs with “old, aged, elderly”?",
-          "options": [
-            "ancient",
-            "new",
-            "young",
-            "fresh"
+            "Zuma",
+            "Niger",
+            "Benue",
+            "Kaduna"
           ],
           "answer": 0,
           "hint": "",
-          "explain": "Ancient also means very old."
+          "explain": "Zuma is a rock; the others are rivers."
+        },
+        {
+          "q": "Which word belongs with “cold, chilly, freezing”?",
+          "options": [
+            "warm",
+            "icy",
+            "hot",
+            "sunny"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "All mean cold."
+        },
+        {
+          "q": "Which does not belong: hammer, saw, spanner, pillow?",
+          "options": [
+            "hammer",
+            "saw",
+            "spanner",
+            "pillow"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Not a tool."
+        },
+        {
+          "q": "Which word belongs with “begin, start, commence”?",
+          "options": [
+            "initiate",
+            "finish",
+            "stop",
+            "end"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Means to begin."
         },
         {
           "q": "Which does not belong: rice, maize, millet, cassava?",

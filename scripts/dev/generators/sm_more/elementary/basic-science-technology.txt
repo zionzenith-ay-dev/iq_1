@@ -29,8 +29,8 @@ P What should you do before eating? | Wash your hands with soap | Play in sand ~
 P Which part of the body helps us hear? | ears | eyes ~ hands ~ feet | Hearing uses the ears. | We hear with our ears.
 P Which habit keeps your body healthy? | Exercising regularly | Sleeping very late every night ~ Eating only sweets ~ Never bathing | Healthy habits. | Exercise keeps the body fit.
 Q Which organ do we use to hear? | ears | eyes ~ nose ~ tongue | Hearing uses the ears.
-Q Which food helps build the body? | beans | sugar ~ water ~ salt | Beans are rich in protein, a body-building food.
-Q When should you wash your hands with soap? | after using the toilet | only on Sundays ~ never ~ only after sleeping | After the toilet and before eating.
+Q Which food gives us vitamins to stay healthy? | oranges | sugar ~ oil ~ salt | Fruits are full of vitamins.
+Q How long should you scrub your hands with soap? | about 20 seconds | 1 second ~ 1 hour ~ no time at all | Long enough to remove germs.
 Q Which organ do we use to feel hot and cold? | skin | eyes ~ ears ~ nose | The skin senses touch, heat and cold.
 Q Sleeping under a treated net helps prevent… | malaria | toothache ~ broken bones ~ hunger | The net keeps mosquitoes away.
 Q A balanced diet has… | all the food classes in the right amounts | only rice ~ only meat ~ only sweets | Balanced means all food classes.
@@ -47,14 +47,14 @@ P How should you sit when using a computer? | Upright, with the screen at eye le
 P What should you do after using a computer for a long time? | Rest your eyes | Stare harder ~ Hit the screen ~ Pour water on it | Eyes get tired. | Take short breaks.
 P Clicking the left mouse button is used to… | select something | turn off the light ~ print paper ~ charge the battery | Point and click. | A left click selects.
 P To switch off a computer properly, you should… | use Shut down from the menu | pull out the plug ~ hit the screen ~ pour water on it | Close it safely. | Shutting down protects your work.
-Q Which device is used to point and click? | mouse | keyboard ~ printer ~ speaker | The mouse moves the pointer.
-Q Which device prints on paper? | printer | monitor ~ mouse ~ keyboard | A printer produces paper copies.
+Q What should you do if a stranger online asks for your home address? | not share it and tell an adult | share it ~ send a photo of your house ~ keep it secret from adults | Stay safe online.
+Q Which device takes pictures of paper pages into a computer? | scanner | speaker ~ mouse ~ headphones | It copies pages in.
 Q The keyboard is an… | input device | output device ~ storage device ~ eraser | It puts information into the computer.
-Q Which part is known as the brain of the computer? | CPU | monitor ~ mouse ~ speaker | The CPU processes information.
+Q Where can you save your work so it stays after switching off? | a storage device such as a flash drive | the screen ~ the mouse ~ the speaker | Storage keeps files.
 Q Who should know your password? | only you (and a parent or guardian) | everyone in class ~ strangers online ~ anyone who asks | Keep passwords secret.
-Q Which device shows pictures on a screen? | monitor | printer ~ keyboard ~ mouse | The monitor displays output.
+Q Which device lets you talk to a computer? | microphone | printer ~ monitor ~ speaker | It takes in sound.
 Q Why should you take breaks from the screen? | To rest your eyes | To break the computer ~ To lose your work ~ To make it hot | Breaks protect your eyesight.
-Q Which device lets you hear music from a computer? | speaker | scanner ~ keyboard ~ mouse | Speakers are output devices for sound.
+Q Which device lets you hear sound without disturbing others? | headphones | loudspeaker ~ printer ~ keyboard | Sound goes only to your ears.
 # our-five-senses
 P We taste food with our… | tongue | ears ~ eyes ~ hands | Taste sense. | The tongue tastes.
 P Which sense tells you a stove is hot without touching it from far away? | sight (seeing the flame) | taste ~ smell of soap ~ hearing a bird | Sight warns us. | Seeing the fire warns you.
@@ -104,9 +104,9 @@ P The sun is really a… | star | planet ~ moon ~ cloud | Stars make their own l
 P Which is the brightest object in the night sky most nights? | the moon | the sun ~ a cloud ~ a kite | The sun is not up. | The moon is the brightest at night.
 P During the day, stars are… | still there but hidden by sunlight | gone forever ~ asleep ~ under the sea | Sunlight is very bright. | Bright sunlight hides them.
 P Why do we wear hats in hot sun? | To protect us from too much sun | To look tall ~ To keep rain out only ~ To catch stars | Too much sun harms us. | Hats protect from sunburn and heat.
-Q We have day and night because the Earth… | spins | stops ~ melts ~ shrinks | The Earth spins, so each side takes turns facing the sun.
+Q When it is day in Nigeria, the side of the Earth facing away from the sun has… | night | day ~ morning ~ noon | It is in shadow.
 Q The moon gives light because it… | reflects light from the sun | makes its own light ~ is on fire ~ is a star | The moon reflects sunlight.
-Q The sun rises in the east and sets in the… | west | east ~ north ~ south | Sunset is in the west.
+Q At noon the sun is… | high in the sky | below the ground ~ in the north only ~ not there | Highest at midday.
 Q Which is a star? | the sun | the moon ~ the Earth ~ a cloud | The sun is a star.
 Q One full spin of the Earth takes about… | one day | one week ~ one month ~ one year | One spin = one day (24 hours).
 Q Stars are best seen… | on a clear night | at noon ~ in heavy rain ~ under a roof | Clear night skies show the stars.
@@ -123,7 +123,7 @@ P Why should you cut your fingernails? | Dirt and germs hide under long nails | 
 P Which is dangerous to drink? | kerosene | clean water ~ milk ~ orange juice | Chemicals are poisonous. | Kerosene is poisonous.
 P If you see a bare electric wire, you should… | stay away and tell an adult | touch it ~ play with it ~ pour water on it | Electricity danger. | Tell an adult and keep away.
 P Washing clothes regularly helps to… | keep the body clean and healthy | make clothes smaller ~ change their colour ~ waste water only | Clean clothes, clean body. | Clean clothes prevent germs.
-Q How often should you brush your teeth? | twice a day | once a week ~ never ~ once a month | Brush in the morning and at night.
+Q What should you use to brush your teeth? | a toothbrush and toothpaste | a comb ~ soap and sand ~ a pencil | Proper tools.
 Q What should you use with water to wash your hands? | soap | sand ~ oil ~ mud | Soap removes germs.
 Q Which of these could give you an electric shock? | a broken electric wire | a pillow ~ a pencil ~ a book | Broken wires carry electricity.
 Q Medicine should only be taken… | as a doctor or parent tells you | whenever you like ~ like sweets ~ from strangers | Take medicine only as directed.
@@ -142,12 +142,12 @@ P A rabbit lives in a… | burrow | hive ~ web ~ stable | Underground home. | Ra
 P Why do animals need homes? | For safety and shelter | To go to school ~ To watch TV ~ To read | Protection. | Homes keep animals safe.
 P Chickens live in a… | coop | den ~ hive ~ kennel | Chicken home. | Hens live in a coop (pen).
 P Which animal lives in a den? | lion | cow ~ goat ~ hen | A den is a wild animal’s home. | Lions rest in a den.
-Q A spider lives in a… | web | nest ~ hive ~ stable | Spiders spin webs.
+Q A bat rests in a… | cave or tree hollow | stable ~ sty ~ kennel | Bats roost in dark places.
 Q Which is a domestic animal: cow, crocodile, elephant or leopard? | cow | leopard ~ elephant ~ crocodile | Cows are kept by farmers.
-Q Honey is made by bees in their… | hive | nest ~ kennel ~ stable | Bees make honey in the hive.
+Q A sheep is kept in a… | pen | hive ~ web ~ burrow | Sheep pens.
 Q Which animal lives in a stable? | horse | dog ~ bee ~ spider | Horses are kept in stables.
 Q Which is a wild animal: dog, elephant, goat or hen? | elephant | dog ~ goat ~ hen | Elephants live in the wild.
-Q A bird lays its eggs in a… | nest | kennel ~ sty ~ web | Birds build nests.
+Q Ants live in an… | anthill | stable ~ kennel ~ sty | They build mounds.
 Q Which animal lives in water? | crocodile | goat ~ dog ~ cat | Crocodiles live in rivers and swamps.
 Q Animals that live with people are called… | domestic animals | wild animals ~ extinct animals ~ insects only | Domestic animals live with people.
 # plants-and-animals
@@ -161,8 +161,8 @@ P How do some animals help plants? | By spreading their seeds | By eating all th
 P Which is a wild animal? | monkey | goat ~ dog ~ sheep | Lives in the forest. | Monkeys live in the wild.
 P A cow is a… | herbivore | carnivore ~ omnivore ~ decomposer | It eats grass. | Cows eat only plants.
 P Which animal has feathers? | parrot | goat ~ fish ~ snake | A bird. | Birds have feathers.
-Q Which part of a plant holds it in the soil and takes in water? | roots | flowers ~ fruits ~ leaves | Roots anchor the plant and absorb water.
-Q Which part of the plant is usually green and makes food? | leaf | root ~ seed ~ bark | Leaves make food using sunlight.
+Q Leaves are usually green because they contain… | chlorophyll | salt ~ sand ~ milk | Chlorophyll traps sunlight.
+Q Which part of a plant becomes a fruit? | flower | root ~ stem ~ leaf | Flowers form fruits and seeds.
 Q A hawk eats only other animals. It is a… | carnivore | herbivore ~ omnivore ~ producer | Meat eaters are carnivores.
 Q Which is a domestic animal: crocodile, goat, leopard or lion? | goat | lion ~ leopard ~ crocodile | Goats are kept by people.
 Q The part of a plant that grows into a new plant is the… | seed | leaf ~ bark ~ thorn | Seeds grow into new plants.
@@ -180,13 +180,13 @@ P Which material comes from animals? | wool | glass ~ plastic ~ iron | From shee
 P Which material is attracted to a magnet? | iron | wood ~ plastic ~ glass | A metal. | Iron is magnetic.
 P A material that light cannot pass through is… | opaque | transparent ~ clear ~ see-through | Opposite of transparent. | Opaque blocks light.
 P Why is cotton used for clothes in hot weather? | It is soft and lets air through | It is shiny ~ It is heavy ~ It is waterproof | Comfort. | Cotton is light and breathable.
-Q Which material is best for making a window? | glass | wood ~ iron ~ cloth | Glass is clear so light passes through.
+Q Which material is made from sand? | glass | wool ~ wood ~ leather | Sand is melted to make glass.
 Q Which material is soft and used to make clothes: cotton, glass, iron or stone? | cotton | iron ~ glass ~ stone | Cotton is soft fabric.
 Q Why do pot handles often have plastic covers? | Plastic does not get hot quickly | Plastic conducts heat well ~ Plastic is see-through ~ Plastic is heavy | Plastic is a poor conductor of heat.
-Q Which material is waterproof and good for a raincoat? | plastic | paper ~ cotton ~ wool | Plastic keeps water out.
+Q Which material is best for making a window? | glass | wood ~ cloth ~ paper | You can see through it.
 Q Which material can be bent and stretched? | rubber | glass ~ stone ~ brick | Rubber is flexible and elastic.
 Q Which material is made from trees? | paper | glass ~ iron ~ plastic | Paper is made from wood pulp.
-Q A glass chair would be a bad idea because glass… | breaks easily | is too heavy to see ~ is waterproof ~ is soft | Glass is brittle.
+Q Paper is a bad material for a roof because it… | gets soaked and tears in rain | is too heavy ~ is waterproof ~ is too strong | Paper absorbs water.
 Q Which material is attracted to a magnet: cloth, paper, rubber or steel? | steel | paper ~ rubber ~ cloth | Steel contains iron, so it is magnetic.
 # weather-and-the-environment
 P Which instrument measures rainfall? | rain gauge | thermometer ~ wind vane ~ ruler | Collects rain. | A rain gauge measures rain.
@@ -199,12 +199,12 @@ P Blocked drains cause… | flooding | rainbows ~ harmattan ~ sunshine | Water c
 P During harmattan the air is… | dry and dusty | wet and rainy ~ always hot and humid ~ snowy | Dry season. | Harmattan air is dry and dusty.
 P A thermometer measures… | temperature | rainfall ~ wind speed ~ height | Hot or cold. | Thermometers measure temperature.
 P Which is an example of recycling? | Turning old paper into new paper | Burning rubbish ~ Throwing bottles in the gutter ~ Buying more bags | Making new things from old. | Recycling remakes materials.
-Q Which instrument measures how much rain falls? | rain gauge | thermometer ~ wind vane ~ clock | A rain gauge collects and measures rain.
+Q Which instrument measures air pressure? | barometer | thermometer ~ rain gauge ~ wind vane | Pressure helps forecast weather.
 Q Harmattan brings… | cold, dry, dusty air | heavy rain ~ snow ~ floods | Harmattan is a dry, dusty wind.
-Q Which instrument measures temperature? | thermometer | rain gauge ~ wind vane ~ scale | A thermometer measures hot and cold.
+Q Which instrument measures wind speed? | anemometer | barometer ~ rain gauge ~ thermometer | Spinning cups.
 Q Which action helps prevent floods? | Keeping drains clear of rubbish | Dumping rubbish in drains ~ Cutting all trees ~ Building on waterways | Clear drains let rainwater flow away.
-Q Using an old tin as a pencil holder is an example of… | reusing | polluting ~ wasting ~ burning | Using something again is reusing.
-Q Which instrument would tell you the wind is blowing from the east? | wind vane | rain gauge ~ thermometer ~ ruler | A wind vane shows wind direction.
+Q Putting empty cans in a special bin so they can be made into new cans is… | recycling | littering ~ burning ~ wasting | Made into new things.
+Q Dark heavy clouds usually mean… | rain may come | it will be very sunny ~ it will snow in Lagos ~ nothing | Rain clouds.
 Q Which helps care for the environment? | Putting rubbish in bins | Burning tyres ~ Dumping waste in streams ~ Cutting all trees | Bins keep places clean.
 Q The two main seasons in Nigeria are… | rainy and dry | summer and winter ~ spring and autumn ~ snowy and icy | Nigeria has a rainy season and a dry season.
 # food-and-nutrition
@@ -218,7 +218,7 @@ P Which food class protects the body from illness? | vitamins and minerals | car
 P Why should we drink water every day? | The body needs it to work well | It makes us fat ~ It gives protein ~ It replaces food | Water is essential. | Water helps every part of the body.
 P Which meal is balanced? | rice, fish and vegetables | only rice ~ only sweets ~ only oil | All food classes. | It has energy, protein and vitamins.
 P Eating too much sugar can cause… | tooth decay | strong teeth ~ good eyesight ~ tall height | Bad for teeth. | Sugar feeds tooth decay.
-Q Beans and meat are rich in… | protein | carbohydrates ~ vitamins ~ fats only | They are body-building foods.
+Q Yam and rice are rich in… | carbohydrates | proteins ~ vitamins ~ water only | Energy foods.
 Q Which food is mainly carbohydrate? | cassava | fish ~ eggs ~ beans | Cassava is an energy food.
 Q Kwashiorkor is caused by too little… | protein | water ~ sugar ~ salt | Kwashiorkor is a protein-deficiency disease.
 Q Which fruit is rich in vitamin C? | lemon | bread ~ rice ~ yam | Citrus fruits like lemons are rich in vitamin C.
@@ -243,7 +243,7 @@ Q Humus makes soil… | fertile | sandy ~ dry ~ rocky | Humus adds nutrients.
 Q Which causes soil erosion? | heavy rain on bare land | planting grass ~ planting trees ~ mulching | Bare land washes away in heavy rain.
 Q Which soil dries out fastest after rain? | sandy soil | clay soil ~ loamy soil ~ humus | Water drains quickly through sand.
 Q Which helps prevent soil erosion? | Planting trees | Bush burning ~ Overgrazing ~ Cutting all grass | Roots hold the soil together.
-Q Which soil is sticky and used to make bricks and pots? | clay soil | sandy soil ~ loamy soil ~ gravel | Clay can be moulded.
+Q Farmers add manure to soil to… | make it more fertile | make it sandy ~ dry it out ~ wash it away | Manure adds nutrients.
 Q Earthworms help soil by… | making tunnels for air and water | eating all the plants ~ making it dry ~ turning it to rock | Their burrows let in air and water.
 # air-and-its-properties
 P Air has weight. Which shows this? | A blown-up balloon weighs more than a flat one | A balloon floats away ~ Air is invisible ~ Wind is cool | Compare the two. | The air inside adds weight.
@@ -256,11 +256,11 @@ P Which uses moving air? | a windmill | a candle ~ a stone ~ a book | Wind energ
 P Air that is polluted contains… | smoke and harmful gases | only clean oxygen ~ fresh flowers ~ pure water | Pollution. | Smoke and fumes pollute air.
 P We cannot see air because it is… | colourless | heavy ~ solid ~ hot | It has no colour. | Air is invisible.
 P A gentle wind is called a… | breeze | storm ~ hurricane ~ tornado | Mild movement. | A breeze is a gentle wind.
-Q We breathe in air to get… | oxygen | carbon dioxide ~ nitrogen ~ smoke | Our bodies need oxygen.
+Q Which of these needs air to work? | a bicycle pump | a pencil ~ a book ~ a stone | Pumps push air.
 Q A kite flies because of… | wind | rain ~ sunlight only ~ soil | Moving air (wind) lifts the kite.
-Q Most of the air is made of… | nitrogen | oxygen ~ carbon dioxide ~ water vapour | Nitrogen is about four-fifths of air.
+Q Air you cannot see can be felt when… | the wind blows | it is dark ~ you sleep ~ you close your eyes | Moving air.
 Q A flat tyre gets firm when you pump it because air… | takes up space | is coloured ~ is liquid ~ disappears | Air fills the space in the tyre.
-Q Plants give out which gas that we need? | oxygen | carbon dioxide ~ smoke ~ nitrogen | Plants release oxygen when they make food.
+Q A fan cools us by… | moving air over our skin | making ice ~ removing all the air ~ heating the room | Moving air helps sweat dry.
 Q A candle in a closed jar goes out because… | the oxygen gets used up | the jar is cold ~ the air gets heavier ~ the wax is wet | Burning needs oxygen.
 Q Which shows that air is moving? | Leaves swaying on a tree | A stone on the ground ~ A closed book ~ Still water in a cup | Moving leaves show wind.
 Q Which can cause air pollution? | Smoke from burning tyres | Planting trees ~ Watering flowers ~ Riding a bicycle | Burning tyres releases harmful smoke.
@@ -296,7 +296,7 @@ P The parts of a computer you can touch are… | hardware | software ~ programs 
 P Saving your work means… | storing it so you can open it later | deleting it ~ printing it ~ shouting at it | Storage. | Saving keeps it for later.
 Q The mouse is an… | input device | output device ~ storage device ~ processor | It sends information into the computer.
 Q Which part processes information? | CPU | monitor ~ speaker ~ printer | The CPU is the brain that processes.
-Q Which device shows output on a screen? | monitor | keyboard ~ mouse ~ scanner | The monitor displays words and pictures.
+Q Which device is used to store files and carry them around? | a flash drive | a monitor ~ a mouse ~ a speaker | Portable storage.
 Q Which device can carry your files to another computer? | flash drive | speaker ~ monitor ~ mouse | Flash drives store and carry data.
 Q Which machine lets people take cash from their bank account? | ATM | printer ~ scanner ~ calculator | An ATM dispenses cash.
 Q Programs such as games and word processors are… | software | hardware ~ cables ~ monitors | Software is the set of programs.
@@ -313,10 +313,10 @@ P An echo is… | a reflected sound | a light ~ a shadow ~ a colour | Sound boun
 P Food gives our bodies… | energy | light ~ sound ~ magnetism | We burn food. | Food provides energy.
 P Which is a renewable source of energy? | wind | coal ~ petrol ~ kerosene | It does not run out. | Wind energy is renewable.
 P We hear sound when vibrations reach our… | ears | eyes ~ nose ~ tongue | Hearing. | Ears detect sound.
-Q What is our main source of light during the day? | the sun | the moon ~ a torch ~ a candle | The sun gives daylight.
+Q Which of these is NOT a source of light? | the moon | the sun ~ a candle flame ~ a torch | The moon reflects sunlight.
 Q When you strike a bell, it makes sound because it… | vibrates | melts ~ glows ~ freezes | Vibrations make sound.
 Q Your shadow is shortest at… | midday | early morning ~ late evening ~ night | The sun is highest at midday.
-Q Which is a renewable energy source? | solar energy | coal ~ petrol ~ diesel | Sunlight will not run out.
+Q Which energy source will run out one day? | petrol | sunlight ~ wind ~ flowing water | Non-renewable.
 Q Which object reflects light well? | a mirror | a brick ~ a blanket ~ a wooden spoon | Smooth, shiny mirrors reflect light.
 Q Sound cannot travel through… | empty space (a vacuum) | air ~ water ~ wood | Sound needs particles to travel.
 Q A solar panel uses sunlight to make… | electricity | sound ~ water ~ rain | Solar panels change sunlight into electricity.
@@ -333,7 +333,7 @@ P A ramp makes it easier to… | move a heavy load up | cut wood ~ tell time ~ b
 P The wheel and axle is found in a… | bicycle | knife ~ ramp ~ see-saw | Turning wheel. | Bicycles use wheels and axles.
 P Simple machines make work… | easier | harder ~ impossible ~ slower always | Purpose. | They reduce effort.
 Q A crowbar used to lift a stone is a… | lever | pulley ~ wedge ~ screw | A crowbar turns on a pivot.
-Q Which simple machine is used to draw water from a well: pulley, ramp, screw or wedge? | pulley | wedge ~ screw ~ ramp | A rope over a wheel lifts the bucket.
+Q An axe blade is which simple machine? | wedge | pulley ~ lever ~ wheel and axle | It splits wood.
 Q A sloping road up a hill is an example of an… | inclined plane | pulley ~ lever ~ wheel | Slopes are inclined planes.
 Q A nail’s pointed tip is a… | wedge | pulley ~ lever ~ wheel | Its point pushes material apart.
 Q On a see-saw, the middle point it turns on is the… | fulcrum | load ~ effort ~ handle | The fulcrum is the pivot.
@@ -353,12 +353,12 @@ P Which is a conductor? | a steel spoon | a wooden spoon ~ a rubber band ~ a pla
 P Overloading a socket with many plugs can cause… | a fire | more light ~ cooler air ~ nothing ever | Electrical danger. | Overloading can start fires.
 Q Which is a good conductor of electricity: copper, plastic, rubber or wood? | copper | rubber ~ plastic ~ wood | Metals such as copper conduct electricity.
 Q A bulb lights when the circuit is… | complete (closed) | broken ~ open ~ cut | Current flows only in a closed circuit.
-Q Two south poles of magnets will… | repel | attract ~ stick together ~ melt | Like poles repel.
+Q A magnet attracts… | iron nails | plastic spoons ~ wooden sticks ~ paper | Magnetic materials.
 Q Which of these will a magnet attract? | a steel pin | a rubber band ~ a paper cup ~ a wooden pencil | Steel is magnetic.
 Q Why should you not fly kites near power lines? | You could get an electric shock | It makes the kite slow ~ Birds live there ~ It is too windy | Power lines carry dangerous electricity.
 Q Which material is an insulator? | plastic | copper ~ iron ~ steel | Plastic does not let electricity pass.
 Q A torch, a battery and a bulb joined in a loop make a… | circuit | magnet ~ compass ~ pole | A complete loop is a circuit.
-Q A south pole and a north pole will… | attract | repel ~ spin ~ melt | Unlike poles attract.
+Q A switch in a circuit is used to… | turn the current on and off | make the battery bigger ~ store water ~ make magnets | Opens or closes the circuit.
 # the-solar-system
 P How many planets are in our solar system? | 8 | 9 ~ 7 ~ 12 | Count them. | There are eight planets.
 P The planet we live on is… | Earth | Mars ~ Venus ~ Jupiter | Home. | We live on Earth.
@@ -376,7 +376,7 @@ Q About how many days does it take the Earth to orbit the sun? | 365 | 30 ~ 7 ~ 
 Q Mars is often called the… | red planet | ringed planet ~ blue planet ~ hottest planet | Mars looks red.
 Q During a solar eclipse, the sun is blocked by the… | moon | Earth ~ clouds only ~ Mars | The moon passes in front of the sun.
 Q The Earth spins once every… | day (24 hours) | year ~ month ~ hour | One spin = one day.
-Q Which planet has the famous rings? | Saturn | Mars ~ Earth ~ Mercury | Saturn’s rings are the best known.
+Q Stars shine at night because they… | give out their own light | reflect moonlight ~ are very cold ~ are planets | Stars are like our sun.
 Q The moon goes round… | the Earth | the sun only ~ Mars ~ Jupiter | The moon orbits the Earth.
 # human-body-systems
 P Which system breaks down food? | digestive system | skeletal system ~ nervous system ~ respiratory system | Food. | Digestion breaks food down.
@@ -389,7 +389,7 @@ P Blood is carried back to the heart in… | veins | arteries ~ nerves ~ muscles
 P Digestion starts in the… | mouth | stomach ~ lungs ~ heart | Chewing. | Teeth and saliva start digestion.
 P The heart, blood and blood vessels form the… | circulatory system | respiratory system ~ digestive system ~ nervous system | Circulation. | They form the circulatory system.
 P Muscles work with bones to help us… | move | digest ~ breathe only ~ see | Movement. | Muscles pull on bones.
-Q Which organ pumps blood around the body? | heart | lungs ~ liver ~ stomach | The heart pumps blood.
+Q Which organ helps us breathe? | lungs | heart ~ stomach ~ kidneys | Takes in oxygen.
 Q Food is digested in the stomach and the… | small intestine | lungs ~ heart ~ skull | Digestion continues in the small intestine.
 Q Which bones protect the heart and lungs? | ribs | skull ~ leg bones ~ toes | The rib cage protects the heart and lungs.
 Q We take in oxygen through the… | lungs | stomach ~ kidneys ~ bones | Lungs take in air.
@@ -414,7 +414,7 @@ Q Which animal is a herbivore? | rabbit | lion ~ hawk ~ crocodile | Rabbits eat 
 Q In “grass → grasshopper”, the arrow means… | the grasshopper eats the grass | the grass eats the grasshopper ~ they are friends ~ they are the same size | Arrows point to the eater.
 Q Which animal is a predator? | leopard | goat ~ rabbit ~ cow | Leopards hunt other animals.
 Q In “leaf → caterpillar → bird”, what eats the caterpillar? | bird | leaf ~ sun ~ soil | The arrow points from caterpillar to bird.
-Q Where a frog lives (a pond) is its… | habitat | prey ~ food chain ~ predator | A habitat is an animal’s home area.
+Q If there were no decomposers, dead leaves would… | pile up and not rot | turn into rocks ~ fly away ~ become animals | Decomposers break them down.
 Q Decomposers return ___ to the soil. | nutrients | plastic ~ stones ~ metal | They recycle nutrients.
 # pollution-and-conservation
 P Dumping rubbish in rivers causes… | water pollution | air pollution only ~ noise pollution ~ no harm | Rivers get dirty. | It pollutes water.

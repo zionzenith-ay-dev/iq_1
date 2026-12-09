@@ -1550,16 +1550,16 @@
           "explain": "“Cat” and “milk” are naming words."
         },
         {
-          "q": "Which word names a place: clever, learn, read or school?",
+          "q": "Which is a proper noun?",
           "options": [
-            "learn",
-            "clever",
-            "school",
-            "read"
+            "Abuja",
+            "city",
+            "river",
+            "town"
           ],
-          "answer": 2,
+          "answer": 0,
           "hint": "",
-          "explain": "A school is a place."
+          "explain": "Names of particular places start with a capital."
         },
         {
           "q": "Which is NOT a noun: dog, house, mother or sing?",
@@ -1855,16 +1855,16 @@
           "explain": "Ada sings: “sings” is the action."
         },
         {
-          "q": "Yesterday we ___ football.",
+          "q": "Yesterday Ada ___ to the market.",
           "options": [
-            "played",
-            "play",
-            "playing",
-            "plays"
+            "go",
+            "goes",
+            "going",
+            "went"
           ],
-          "answer": 0,
+          "answer": 3,
           "hint": "",
-          "explain": "Past action: play + ed = played."
+          "explain": "Past tense of go."
         },
         {
           "q": "Which is NOT a verb: chair, sit, sleep or stand?",
@@ -2172,16 +2172,16 @@
           "explain": "The last sentence tells the end."
         },
         {
-          "q": "Where a story happens is called the…",
+          "q": "The person who tells a story is the…",
           "options": [
             "setting",
             "title",
-            "character",
-            "author"
+            "ending",
+            "narrator"
           ],
-          "answer": 0,
+          "answer": 3,
           "hint": "",
-          "explain": "The setting is the place and time."
+          "explain": "Storyteller."
         },
         {
           "q": "The person who draws the pictures in a book is the…",
@@ -2220,16 +2220,16 @@
           "explain": "The word “so” shows the reason: she was hungry."
         },
         {
-          "q": "The main animals or people in a story are the…",
+          "q": "A made-up story that did not really happen is…",
           "options": [
-            "pages",
-            "settings",
-            "characters",
-            "titles"
+            "non-fiction",
+            "a diary",
+            "fiction",
+            "a report"
           ],
           "answer": 2,
           "hint": "",
-          "explain": "Characters are who the story is about."
+          "explain": "Imaginary."
         },
         {
           "q": "What helps most when you meet a hard word in a story?",
@@ -2477,28 +2477,28 @@
           "explain": "“y” goes below the line."
         },
         {
-          "q": "Which letter is tall?",
+          "q": "Capital letters should be…",
           "options": [
-            "e",
-            "l",
-            "r",
-            "s"
-          ],
-          "answer": 1,
-          "hint": "",
-          "explain": "“l” reaches up to the top line."
-        },
-        {
-          "q": "What do we leave between words?",
-          "options": [
-            "A comma",
-            "A line",
-            "Nothing",
-            "A finger space"
+            "smaller than small letters",
+            "written below the line",
+            "joined to every word",
+            "taller than small letters"
           ],
           "answer": 3,
           "hint": "",
-          "explain": "A finger space keeps words apart."
+          "explain": "Size of capitals."
+        },
+        {
+          "q": "Your handwriting should sit…",
+          "options": [
+            "on the line",
+            "above the page",
+            "off the page",
+            "in the margin only"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Neat writing."
         },
         {
           "q": "How should you sit to write?",
@@ -2549,16 +2549,16 @@
           "explain": "Letters sit on the line."
         },
         {
-          "q": "Which is a small (short) letter?",
+          "q": "Which letter is written with one tall stick and a short arch?",
           "options": [
-            "b",
+            "o",
             "h",
-            "a",
-            "k"
+            "s",
+            "c"
           ],
-          "answer": 2,
+          "answer": 1,
           "hint": "",
-          "explain": "“a” fits between the lines."
+          "explain": "Tall letter with a hump."
         }
       ]
     },
@@ -3485,16 +3485,16 @@
           "explain": "The goat drank because it was thirsty."
         },
         {
-          "q": "Which word is a synonym of “begin”: end, finish, start or stop?",
+          "q": "Which word is a synonym of “happy”?",
           "options": [
-            "finish",
-            "stop",
-            "start",
-            "end"
+            "sad",
+            "angry",
+            "tired",
+            "glad"
           ],
-          "answer": 2,
+          "answer": 3,
           "hint": "",
-          "explain": "Begin and start mean the same."
+          "explain": "Same meaning."
         },
         {
           "q": "What is the antonym of “early”?",
@@ -5017,16 +5017,16 @@
       ],
       "quiz": [
         {
-          "q": "Reading quickly to get the main idea is called…",
+          "q": "A list of hard words and their meanings at the back of a book is the…",
           "options": [
-            "scanning",
-            "spelling",
-            "copying",
-            "skimming"
+            "glossary",
+            "contents page",
+            "cover",
+            "title"
           ],
-          "answer": 3,
+          "answer": 0,
           "hint": "",
-          "explain": "Skimming gives the general idea."
+          "explain": "Word list."
         },
         {
           "q": "A caption is…",
@@ -5979,16 +5979,16 @@
       ],
       "quiz": [
         {
-          "q": "Compared with the passage, a summary is…",
+          "q": "Joining two short points into one sentence in a summary helps to…",
           "options": [
-            "longer than the passage",
-            "the same as the passage",
-            "shorter than the passage",
-            "all examples"
+            "save words",
+            "add opinions",
+            "repeat ideas",
+            "make it longer"
           ],
-          "answer": 2,
+          "answer": 0,
           "hint": "",
-          "explain": "A summary shortens the passage."
+          "explain": "Concise."
         },
         {
           "q": "Which do you leave out of a summary?",
@@ -6930,16 +6930,16 @@
       ],
       "quiz": [
         {
-          "q": "The most exciting moment of a story is the…",
+          "q": "A story told using “I” is written in the…",
           "options": [
-            "opening",
-            "climax",
-            "setting",
-            "title"
+            "third person",
+            "future tense",
+            "question form",
+            "first person"
           ],
-          "answer": 1,
+          "answer": 3,
           "hint": "",
-          "explain": "The climax is the high point."
+          "explain": "I and me."
         },
         {
           "q": "Which verb is strongest for “The thunder ___”?",
@@ -6954,28 +6954,28 @@
           "explain": "“Roared” shows the sound strongly."
         },
         {
-          "q": "How a story ends after the problem is solved is the…",
+          "q": "A story written about the writer's own life is…",
           "options": [
-            "build-up",
-            "opening",
-            "setting",
-            "resolution"
+            "a fable",
+            "a poem",
+            "an autobiography",
+            "an advert"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Self-written life story."
+        },
+        {
+          "q": "Which is a good ending for a story?",
+          "options": [
+            "“Once upon a time…”",
+            "“Chapter one”",
+            "“In the beginning”",
+            "“At last, Ada was safe at home with her family.”"
           ],
           "answer": 3,
           "hint": "",
-          "explain": "The resolution ties up the story."
-        },
-        {
-          "q": "Which sentence opening shows a sudden event?",
-          "options": [
-            "All of a sudden,",
-            "In conclusion,",
-            "Firstly,",
-            "To summarise,"
-          ],
-          "answer": 0,
-          "hint": "",
-          "explain": "“All of a sudden” shows something unexpected."
+          "explain": "Endings close the story."
         },
         {
           "q": "What does dialogue add to a story?",

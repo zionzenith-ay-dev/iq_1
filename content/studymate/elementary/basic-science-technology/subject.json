@@ -570,28 +570,28 @@
           "explain": "Hearing uses the ears."
         },
         {
-          "q": "Which food helps build the body?",
+          "q": "Which food gives us vitamins to stay healthy?",
           "options": [
-            "beans",
             "sugar",
-            "water",
+            "oil",
+            "oranges",
             "salt"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Fruits are full of vitamins."
+        },
+        {
+          "q": "How long should you scrub your hands with soap?",
+          "options": [
+            "about 20 seconds",
+            "1 second",
+            "1 hour",
+            "no time at all"
           ],
           "answer": 0,
           "hint": "",
-          "explain": "Beans are rich in protein, a body-building food."
-        },
-        {
-          "q": "When should you wash your hands with soap?",
-          "options": [
-            "only on Sundays",
-            "after using the toilet",
-            "never",
-            "only after sleeping"
-          ],
-          "answer": 1,
-          "hint": "",
-          "explain": "After the toilet and before eating."
+          "explain": "Long enough to remove germs."
         },
         {
           "q": "Which organ do we use to feel hot and cold?",
@@ -877,28 +877,28 @@
       ],
       "quiz": [
         {
-          "q": "Which device is used to point and click?",
+          "q": "What should you do if a stranger online asks for your home address?",
           "options": [
-            "keyboard",
-            "printer",
-            "speaker",
-            "mouse"
-          ],
-          "answer": 3,
-          "hint": "",
-          "explain": "The mouse moves the pointer."
-        },
-        {
-          "q": "Which device prints on paper?",
-          "options": [
-            "monitor",
-            "mouse",
-            "printer",
-            "keyboard"
+            "share it",
+            "send a photo of your house",
+            "not share it and tell an adult",
+            "keep it secret from adults"
           ],
           "answer": 2,
           "hint": "",
-          "explain": "A printer produces paper copies."
+          "explain": "Stay safe online."
+        },
+        {
+          "q": "Which device takes pictures of paper pages into a computer?",
+          "options": [
+            "speaker",
+            "mouse",
+            "scanner",
+            "headphones"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It copies pages in."
         },
         {
           "q": "The keyboard is an…",
@@ -913,16 +913,16 @@
           "explain": "It puts information into the computer."
         },
         {
-          "q": "Which part is known as the brain of the computer?",
+          "q": "Where can you save your work so it stays after switching off?",
           "options": [
-            "monitor",
-            "CPU",
-            "mouse",
-            "speaker"
+            "the screen",
+            "the mouse",
+            "a storage device such as a flash drive",
+            "the speaker"
           ],
-          "answer": 1,
+          "answer": 2,
           "hint": "",
-          "explain": "The CPU processes information."
+          "explain": "Storage keeps files."
         },
         {
           "q": "Who should know your password?",
@@ -937,16 +937,16 @@
           "explain": "Keep passwords secret."
         },
         {
-          "q": "Which device shows pictures on a screen?",
+          "q": "Which device lets you talk to a computer?",
           "options": [
-            "monitor",
             "printer",
-            "keyboard",
-            "mouse"
+            "monitor",
+            "speaker",
+            "microphone"
           ],
-          "answer": 0,
+          "answer": 3,
           "hint": "",
-          "explain": "The monitor displays output."
+          "explain": "It takes in sound."
         },
         {
           "q": "Why should you take breaks from the screen?",
@@ -961,16 +961,16 @@
           "explain": "Breaks protect your eyesight."
         },
         {
-          "q": "Which device lets you hear music from a computer?",
+          "q": "Which device lets you hear sound without disturbing others?",
           "options": [
-            "scanner",
-            "speaker",
-            "keyboard",
-            "mouse"
+            "headphones",
+            "loudspeaker",
+            "printer",
+            "keyboard"
           ],
-          "answer": 1,
+          "answer": 0,
           "hint": "",
-          "explain": "Speakers are output devices for sound."
+          "explain": "Sound goes only to your ears."
         }
       ]
     },
@@ -1828,16 +1828,16 @@
       ],
       "quiz": [
         {
-          "q": "We have day and night because the Earth…",
+          "q": "When it is day in Nigeria, the side of the Earth facing away from the sun has…",
           "options": [
-            "stops",
-            "melts",
-            "spins",
-            "shrinks"
+            "day",
+            "morning",
+            "noon",
+            "night"
           ],
-          "answer": 2,
+          "answer": 3,
           "hint": "",
-          "explain": "The Earth spins, so each side takes turns facing the sun."
+          "explain": "It is in shadow."
         },
         {
           "q": "The moon gives light because it…",
@@ -1852,16 +1852,16 @@
           "explain": "The moon reflects sunlight."
         },
         {
-          "q": "The sun rises in the east and sets in the…",
+          "q": "At noon the sun is…",
           "options": [
-            "west",
-            "east",
-            "north",
-            "south"
+            "below the ground",
+            "in the north only",
+            "not there",
+            "high in the sky"
           ],
-          "answer": 0,
+          "answer": 3,
           "hint": "",
-          "explain": "Sunset is in the west."
+          "explain": "Highest at midday."
         },
         {
           "q": "Which is a star?",
@@ -2145,16 +2145,16 @@
       ],
       "quiz": [
         {
-          "q": "How often should you brush your teeth?",
+          "q": "What should you use to brush your teeth?",
           "options": [
-            "once a week",
-            "twice a day",
-            "never",
-            "once a month"
+            "a comb",
+            "a toothbrush and toothpaste",
+            "soap and sand",
+            "a pencil"
           ],
           "answer": 1,
           "hint": "",
-          "explain": "Brush in the morning and at night."
+          "explain": "Proper tools."
         },
         {
           "q": "What should you use with water to wash your hands?",
@@ -2462,16 +2462,16 @@
       ],
       "quiz": [
         {
-          "q": "A spider lives in a…",
+          "q": "A bat rests in a…",
           "options": [
-            "nest",
-            "web",
-            "hive",
-            "stable"
+            "stable",
+            "cave or tree hollow",
+            "sty",
+            "kennel"
           ],
           "answer": 1,
           "hint": "",
-          "explain": "Spiders spin webs."
+          "explain": "Bats roost in dark places."
         },
         {
           "q": "Which is a domestic animal: cow, crocodile, elephant or leopard?",
@@ -2486,16 +2486,16 @@
           "explain": "Cows are kept by farmers."
         },
         {
-          "q": "Honey is made by bees in their…",
+          "q": "A sheep is kept in a…",
           "options": [
-            "nest",
             "hive",
-            "kennel",
-            "stable"
+            "web",
+            "pen",
+            "burrow"
           ],
-          "answer": 1,
+          "answer": 2,
           "hint": "",
-          "explain": "Bees make honey in the hive."
+          "explain": "Sheep pens."
         },
         {
           "q": "Which animal lives in a stable?",
@@ -2522,16 +2522,16 @@
           "explain": "Elephants live in the wild."
         },
         {
-          "q": "A bird lays its eggs in a…",
+          "q": "Ants live in an…",
           "options": [
+            "stable",
+            "anthill",
             "kennel",
-            "sty",
-            "web",
-            "nest"
+            "sty"
           ],
-          "answer": 3,
+          "answer": 1,
           "hint": "",
-          "explain": "Birds build nests."
+          "explain": "They build mounds."
         },
         {
           "q": "Which animal lives in water?",
@@ -2781,28 +2781,28 @@
       ],
       "quiz": [
         {
-          "q": "Which part of a plant holds it in the soil and takes in water?",
+          "q": "Leaves are usually green because they contain…",
           "options": [
-            "flowers",
-            "roots",
-            "fruits",
-            "leaves"
+            "salt",
+            "chlorophyll",
+            "sand",
+            "milk"
           ],
           "answer": 1,
           "hint": "",
-          "explain": "Roots anchor the plant and absorb water."
+          "explain": "Chlorophyll traps sunlight."
         },
         {
-          "q": "Which part of the plant is usually green and makes food?",
+          "q": "Which part of a plant becomes a fruit?",
           "options": [
+            "flower",
             "root",
-            "seed",
-            "leaf",
-            "bark"
+            "stem",
+            "leaf"
           ],
-          "answer": 2,
+          "answer": 0,
           "hint": "",
-          "explain": "Leaves make food using sunlight."
+          "explain": "Flowers form fruits and seeds."
         },
         {
           "q": "A hawk eats only other animals. It is a…",
@@ -3100,16 +3100,16 @@
       ],
       "quiz": [
         {
-          "q": "Which material is best for making a window?",
+          "q": "Which material is made from sand?",
           "options": [
+            "wool",
             "wood",
-            "iron",
-            "glass",
-            "cloth"
+            "leather",
+            "glass"
           ],
-          "answer": 2,
+          "answer": 3,
           "hint": "",
-          "explain": "Glass is clear so light passes through."
+          "explain": "Sand is melted to make glass."
         },
         {
           "q": "Which material is soft and used to make clothes: cotton, glass, iron or stone?",
@@ -3136,16 +3136,16 @@
           "explain": "Plastic is a poor conductor of heat."
         },
         {
-          "q": "Which material is waterproof and good for a raincoat?",
+          "q": "Which material is best for making a window?",
           "options": [
-            "plastic",
-            "paper",
-            "cotton",
-            "wool"
+            "wood",
+            "cloth",
+            "glass",
+            "paper"
           ],
-          "answer": 0,
+          "answer": 2,
           "hint": "",
-          "explain": "Plastic keeps water out."
+          "explain": "You can see through it."
         },
         {
           "q": "Which material can be bent and stretched?",
@@ -3172,16 +3172,16 @@
           "explain": "Paper is made from wood pulp."
         },
         {
-          "q": "A glass chair would be a bad idea because glass…",
+          "q": "Paper is a bad material for a roof because it…",
           "options": [
-            "is too heavy to see",
+            "gets soaked and tears in rain",
+            "is too heavy",
             "is waterproof",
-            "breaks easily",
-            "is soft"
+            "is too strong"
           ],
-          "answer": 2,
+          "answer": 0,
           "hint": "",
-          "explain": "Glass is brittle."
+          "explain": "Paper absorbs water."
         },
         {
           "q": "Which material is attracted to a magnet: cloth, paper, rubber or steel?",
@@ -3419,16 +3419,16 @@
       ],
       "quiz": [
         {
-          "q": "Which instrument measures how much rain falls?",
+          "q": "Which instrument measures air pressure?",
           "options": [
+            "barometer",
             "thermometer",
             "rain gauge",
-            "wind vane",
-            "clock"
+            "wind vane"
           ],
-          "answer": 1,
+          "answer": 0,
           "hint": "",
-          "explain": "A rain gauge collects and measures rain."
+          "explain": "Pressure helps forecast weather."
         },
         {
           "q": "Harmattan brings…",
@@ -3443,16 +3443,16 @@
           "explain": "Harmattan is a dry, dusty wind."
         },
         {
-          "q": "Which instrument measures temperature?",
+          "q": "Which instrument measures wind speed?",
           "options": [
+            "anemometer",
+            "barometer",
             "rain gauge",
-            "wind vane",
-            "thermometer",
-            "scale"
+            "thermometer"
           ],
-          "answer": 2,
+          "answer": 0,
           "hint": "",
-          "explain": "A thermometer measures hot and cold."
+          "explain": "Spinning cups."
         },
         {
           "q": "Which action helps prevent floods?",
@@ -3467,28 +3467,28 @@
           "explain": "Clear drains let rainwater flow away."
         },
         {
-          "q": "Using an old tin as a pencil holder is an example of…",
+          "q": "Putting empty cans in a special bin so they can be made into new cans is…",
           "options": [
-            "polluting",
-            "wasting",
-            "reusing",
-            "burning"
+            "littering",
+            "recycling",
+            "burning",
+            "wasting"
           ],
-          "answer": 2,
+          "answer": 1,
           "hint": "",
-          "explain": "Using something again is reusing."
+          "explain": "Made into new things."
         },
         {
-          "q": "Which instrument would tell you the wind is blowing from the east?",
+          "q": "Dark heavy clouds usually mean…",
           "options": [
-            "wind vane",
-            "rain gauge",
-            "thermometer",
-            "ruler"
+            "rain may come",
+            "it will be very sunny",
+            "it will snow in Lagos",
+            "nothing"
           ],
           "answer": 0,
           "hint": "",
-          "explain": "A wind vane shows wind direction."
+          "explain": "Rain clouds."
         },
         {
           "q": "Which helps care for the environment?",
@@ -3736,16 +3736,16 @@
       ],
       "quiz": [
         {
-          "q": "Beans and meat are rich in…",
+          "q": "Yam and rice are rich in…",
           "options": [
-            "protein",
             "carbohydrates",
+            "proteins",
             "vitamins",
-            "fats only"
+            "water only"
           ],
           "answer": 0,
           "hint": "",
-          "explain": "They are body-building foods."
+          "explain": "Energy foods."
         },
         {
           "q": "Which food is mainly carbohydrate?",
@@ -4125,16 +4125,16 @@
           "explain": "Roots hold the soil together."
         },
         {
-          "q": "Which soil is sticky and used to make bricks and pots?",
+          "q": "Farmers add manure to soil to…",
           "options": [
-            "sandy soil",
-            "clay soil",
-            "loamy soil",
-            "gravel"
+            "make it sandy",
+            "dry it out",
+            "wash it away",
+            "make it more fertile"
           ],
-          "answer": 1,
+          "answer": 3,
           "hint": "",
-          "explain": "Clay can be moulded."
+          "explain": "Manure adds nutrients."
         },
         {
           "q": "Earthworms help soil by…",
@@ -4370,16 +4370,16 @@
       ],
       "quiz": [
         {
-          "q": "We breathe in air to get…",
+          "q": "Which of these needs air to work?",
           "options": [
-            "carbon dioxide",
-            "nitrogen",
-            "smoke",
-            "oxygen"
+            "a pencil",
+            "a bicycle pump",
+            "a book",
+            "a stone"
           ],
-          "answer": 3,
+          "answer": 1,
           "hint": "",
-          "explain": "Our bodies need oxygen."
+          "explain": "Pumps push air."
         },
         {
           "q": "A kite flies because of…",
@@ -4394,16 +4394,16 @@
           "explain": "Moving air (wind) lifts the kite."
         },
         {
-          "q": "Most of the air is made of…",
+          "q": "Air you cannot see can be felt when…",
           "options": [
-            "oxygen",
-            "nitrogen",
-            "carbon dioxide",
-            "water vapour"
+            "it is dark",
+            "the wind blows",
+            "you sleep",
+            "you close your eyes"
           ],
           "answer": 1,
           "hint": "",
-          "explain": "Nitrogen is about four-fifths of air."
+          "explain": "Moving air."
         },
         {
           "q": "A flat tyre gets firm when you pump it because air…",
@@ -4418,16 +4418,16 @@
           "explain": "Air fills the space in the tyre."
         },
         {
-          "q": "Plants give out which gas that we need?",
+          "q": "A fan cools us by…",
           "options": [
-            "carbon dioxide",
-            "smoke",
-            "oxygen",
-            "nitrogen"
+            "making ice",
+            "moving air over our skin",
+            "removing all the air",
+            "heating the room"
           ],
-          "answer": 2,
+          "answer": 1,
           "hint": "",
-          "explain": "Plants release oxygen when they make food."
+          "explain": "Moving air helps sweat dry."
         },
         {
           "q": "A candle in a closed jar goes out because…",
@@ -5028,16 +5028,16 @@
           "explain": "The CPU is the brain that processes."
         },
         {
-          "q": "Which device shows output on a screen?",
+          "q": "Which device is used to store files and carry them around?",
           "options": [
-            "monitor",
-            "keyboard",
-            "mouse",
-            "scanner"
+            "a monitor",
+            "a mouse",
+            "a flash drive",
+            "a speaker"
           ],
-          "answer": 0,
+          "answer": 2,
           "hint": "",
-          "explain": "The monitor displays words and pictures."
+          "explain": "Portable storage."
         },
         {
           "q": "Which device can carry your files to another computer?",
@@ -5323,16 +5323,16 @@
       ],
       "quiz": [
         {
-          "q": "What is our main source of light during the day?",
+          "q": "Which of these is NOT a source of light?",
           "options": [
             "the moon",
             "the sun",
-            "a torch",
-            "a candle"
+            "a candle flame",
+            "a torch"
           ],
-          "answer": 1,
+          "answer": 0,
           "hint": "",
-          "explain": "The sun gives daylight."
+          "explain": "The moon reflects sunlight."
         },
         {
           "q": "When you strike a bell, it makes sound because it…",
@@ -5359,16 +5359,16 @@
           "explain": "The sun is highest at midday."
         },
         {
-          "q": "Which is a renewable energy source?",
+          "q": "Which energy source will run out one day?",
           "options": [
-            "solar energy",
-            "coal",
             "petrol",
-            "diesel"
+            "sunlight",
+            "wind",
+            "flowing water"
           ],
           "answer": 0,
           "hint": "",
-          "explain": "Sunlight will not run out."
+          "explain": "Non-renewable."
         },
         {
           "q": "Which object reflects light well?",
@@ -5653,16 +5653,16 @@
           "explain": "A crowbar turns on a pivot."
         },
         {
-          "q": "Which simple machine is used to draw water from a well: pulley, ramp, screw or wedge?",
+          "q": "An axe blade is which simple machine?",
           "options": [
-            "wedge",
-            "screw",
             "pulley",
-            "ramp"
+            "wedge",
+            "lever",
+            "wheel and axle"
           ],
-          "answer": 2,
+          "answer": 1,
           "hint": "",
-          "explain": "A rope over a wheel lifts the bucket."
+          "explain": "It splits wood."
         },
         {
           "q": "A sloping road up a hill is an example of an…",
@@ -5984,16 +5984,16 @@
           "explain": "Current flows only in a closed circuit."
         },
         {
-          "q": "Two south poles of magnets will…",
+          "q": "A magnet attracts…",
           "options": [
-            "attract",
-            "repel",
-            "stick together",
-            "melt"
+            "plastic spoons",
+            "wooden sticks",
+            "iron nails",
+            "paper"
           ],
-          "answer": 1,
+          "answer": 2,
           "hint": "",
-          "explain": "Like poles repel."
+          "explain": "Magnetic materials."
         },
         {
           "q": "Which of these will a magnet attract?",
@@ -6044,16 +6044,16 @@
           "explain": "A complete loop is a circuit."
         },
         {
-          "q": "A south pole and a north pole will…",
+          "q": "A switch in a circuit is used to…",
           "options": [
-            "attract",
-            "repel",
-            "spin",
-            "melt"
+            "turn the current on and off",
+            "make the battery bigger",
+            "store water",
+            "make magnets"
           ],
           "answer": 0,
           "hint": "",
-          "explain": "Unlike poles attract."
+          "explain": "Opens or closes the circuit."
         }
       ]
     },
@@ -6349,16 +6349,16 @@
           "explain": "One spin = one day."
         },
         {
-          "q": "Which planet has the famous rings?",
+          "q": "Stars shine at night because they…",
           "options": [
-            "Mars",
-            "Earth",
-            "Saturn",
-            "Mercury"
+            "reflect moonlight",
+            "give out their own light",
+            "are very cold",
+            "are planets"
           ],
-          "answer": 2,
+          "answer": 1,
           "hint": "",
-          "explain": "Saturn’s rings are the best known."
+          "explain": "Stars are like our sun."
         },
         {
           "q": "The moon goes round…",
@@ -6594,16 +6594,16 @@
       ],
       "quiz": [
         {
-          "q": "Which organ pumps blood around the body?",
+          "q": "Which organ helps us breathe?",
           "options": [
             "lungs",
             "heart",
-            "liver",
-            "stomach"
+            "stomach",
+            "kidneys"
           ],
-          "answer": 1,
+          "answer": 0,
           "hint": "",
-          "explain": "The heart pumps blood."
+          "explain": "Takes in oxygen."
         },
         {
           "q": "Food is digested in the stomach and the…",
@@ -6983,16 +6983,16 @@
           "explain": "The arrow points from caterpillar to bird."
         },
         {
-          "q": "Where a frog lives (a pond) is its…",
+          "q": "If there were no decomposers, dead leaves would…",
           "options": [
-            "prey",
-            "food chain",
-            "habitat",
-            "predator"
+            "turn into rocks",
+            "pile up and not rot",
+            "fly away",
+            "become animals"
           ],
-          "answer": 2,
+          "answer": 1,
           "hint": "",
-          "explain": "A habitat is an animal’s home area."
+          "explain": "Decomposers break them down."
         },
         {
           "q": "Decomposers return ___ to the soil.",

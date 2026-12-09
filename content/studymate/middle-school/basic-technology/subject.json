@@ -250,16 +250,16 @@
           "explain": "Goggles shield the eyes."
         },
         {
-          "q": "A blue circular sign tells you…",
+          "q": "Before using a workshop machine, you should…",
           "options": [
-            "something is forbidden",
-            "where first aid is",
-            "a danger",
-            "something you must do"
+            "start it quickly",
+            "remove its guard",
+            "get training and permission from the teacher",
+            "leave it running"
           ],
-          "answer": 3,
+          "answer": 2,
           "hint": "",
-          "explain": "Blue circles are mandatory signs."
+          "explain": "Supervision."
         },
         {
           "q": "A green square sign with a white cross shows…",
@@ -568,16 +568,16 @@
           "explain": "Ferrous metals such as steel are magnetic."
         },
         {
-          "q": "Which material stretches and returns to its shape?",
+          "q": "Which material conducts heat best?",
           "options": [
-            "glass",
-            "clay",
-            "cast iron",
+            "wood",
+            "copper",
+            "plastic",
             "rubber"
           ],
-          "answer": 3,
+          "answer": 1,
           "hint": "",
-          "explain": "Rubber is elastic."
+          "explain": "Metals conduct heat."
         },
         {
           "q": "Which is a hardwood used in Nigeria?",
@@ -874,16 +874,16 @@
       ],
       "quiz": [
         {
-          "q": "Which instrument guides horizontal lines across a drawing board?",
+          "q": "Which pencil grade is commonly used for general line work?",
           "options": [
-            "protractor",
-            "divider",
-            "eraser",
-            "T-square"
+            "9H",
+            "6B",
+            "HB",
+            "8B"
           ],
-          "answer": 3,
+          "answer": 2,
           "hint": "",
-          "explain": "The T-square slides along the board edge."
+          "explain": "Medium grade."
         },
         {
           "q": "Lines showing hidden edges are…",
@@ -1192,28 +1192,28 @@
       ],
       "quiz": [
         {
-          "q": "Which saw cuts metal?",
+          "q": "Which tool cuts thin sheet metal?",
           "options": [
             "tenon saw",
-            "coping saw",
-            "hacksaw",
-            "rip saw"
+            "mallet",
+            "plane",
+            "tin snips"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Shears."
+        },
+        {
+          "q": "Which tool bores holes in wood by hand?",
+          "options": [
+            "plane",
+            "mallet",
+            "brace and bit",
+            "try square"
           ],
           "answer": 2,
           "hint": "",
-          "explain": "A hacksaw cuts metal."
-        },
-        {
-          "q": "Which tool checks a 90° corner?",
-          "options": [
-            "try square",
-            "spirit level",
-            "scriber",
-            "mallet"
-          ],
-          "answer": 0,
-          "hint": "",
-          "explain": "A try square checks right angles."
+          "explain": "Boring."
         },
         {
           "q": "A load of 900 N is moved by an effort of 300 N. MA =",
@@ -1510,16 +1510,16 @@
       ],
       "quiz": [
         {
-          "q": "Which is a good conductor: rubber, wood, copper or glass?",
+          "q": "A short circuit happens when current…",
           "options": [
-            "rubber",
-            "copper",
-            "wood",
-            "glass"
+            "takes a path with very little resistance",
+            "stops completely",
+            "passes through a bulb",
+            "is measured"
           ],
-          "answer": 1,
+          "answer": 0,
           "hint": "",
-          "explain": "Copper conducts electricity."
+          "explain": "Bypass."
         },
         {
           "q": "A complete path for current is called a…",
@@ -1546,16 +1546,16 @@
           "explain": "Series has only one path."
         },
         {
-          "q": "A material that lets electricity flow through it easily is a…",
+          "q": "Electrical power is measured in…",
           "options": [
-            "insulator",
-            "resistor only",
-            "capacitor",
-            "conductor"
+            "volts",
+            "watts",
+            "amperes",
+            "ohms"
           ],
-          "answer": 3,
+          "answer": 1,
           "hint": "",
-          "explain": "Conductors carry current."
+          "explain": "Power unit."
         },
         {
           "q": "Why must you never touch switches with wet hands?",
@@ -1828,40 +1828,40 @@
       ],
       "quiz": [
         {
-          "q": "Oiling a bicycle chain every week is an example of…",
+          "q": "Which of these is NOT a lubricant?",
           "options": [
-            "corrective maintenance",
-            "breakdown",
-            "preventive maintenance",
-            "replacement"
+            "grease",
+            "engine oil",
+            "water",
+            "graphite"
           ],
           "answer": 2,
           "hint": "",
-          "explain": "Regular care prevents faults."
+          "explain": "Water causes rust."
         },
         {
-          "q": "Why do we oil metal tools before storage?",
+          "q": "Overhauling an engine means…",
           "options": [
-            "to make them heavier",
-            "to blunt them",
-            "to prevent rust",
-            "to change their colour"
+            "taking it apart, checking and repairing its parts",
+            "painting it",
+            "starting it",
+            "selling it"
           ],
-          "answer": 2,
+          "answer": 0,
           "hint": "",
-          "explain": "Oil keeps out moisture."
+          "explain": "Full service."
         },
         {
-          "q": "Repairing a machine after it breaks is…",
+          "q": "Ignoring maintenance can lead to…",
           "options": [
-            "preventive maintenance",
-            "corrective maintenance",
-            "painting",
-            "planning"
+            "longer tool life",
+            "lower costs",
+            "better safety",
+            "breakdowns and accidents"
           ],
-          "answer": 1,
+          "answer": 3,
           "hint": "",
-          "explain": "Corrective maintenance fixes faults."
+          "explain": "Neglect."
         },
         {
           "q": "Why are moving parts of machines oiled?",
@@ -2156,16 +2156,16 @@
           "explain": "Chisels cut mortises."
         },
         {
-          "q": "Drying timber to reduce moisture is called…",
+          "q": "Air seasoning of timber is slower than…",
           "options": [
-            "conversion",
-            "seasoning",
-            "veneering",
-            "planing"
+            "sawing",
+            "planing",
+            "kiln seasoning",
+            "painting"
           ],
-          "answer": 1,
+          "answer": 2,
           "hint": "",
-          "explain": "Seasoning dries timber."
+          "explain": "Kilns dry faster."
         },
         {
           "q": "Hardboard and blockboard are examples of…",
@@ -2180,16 +2180,16 @@
           "explain": "They are man-made boards."
         },
         {
-          "q": "A strong joint often used for table legs is the…",
+          "q": "A tool used to smooth curved wooden edges is a…",
           "options": [
-            "butt joint",
-            "dovetail only",
-            "glued edge",
-            "mortise and tenon joint"
+            "spokeshave",
+            "hacksaw",
+            "mallet",
+            "try square"
           ],
-          "answer": 3,
+          "answer": 0,
           "hint": "",
-          "explain": "Mortise and tenon is strong for frames."
+          "explain": "Curves."
         },
         {
           "q": "Which wood is a softwood?",
@@ -2460,16 +2460,16 @@
       ],
       "quiz": [
         {
-          "q": "Mild steel is a…",
+          "q": "Cast iron is…",
           "options": [
-            "non-ferrous metal",
-            "plastic",
-            "ceramic",
-            "ferrous metal"
+            "soft and stretchy",
+            "non-ferrous",
+            "hard but brittle",
+            "a plastic"
           ],
-          "answer": 3,
+          "answer": 2,
           "hint": "",
-          "explain": "Steel contains iron."
+          "explain": "Brittle."
         },
         {
           "q": "An alloy is…",
@@ -2496,16 +2496,16 @@
           "explain": "Files smooth metal edges."
         },
         {
-          "q": "Coating steel with zinc to stop rust is…",
+          "q": "An anvil is used for…",
           "options": [
-            "forging",
-            "annealing",
-            "galvanising",
-            "casting"
+            "cutting wood",
+            "measuring angles",
+            "supporting metal while it is hammered",
+            "painting"
           ],
           "answer": 2,
           "hint": "",
-          "explain": "Galvanising adds zinc."
+          "explain": "Forging."
         },
         {
           "q": "Aluminium is used for aircraft bodies because it is…",
@@ -2544,16 +2544,16 @@
           "explain": "A scriber scratches fine lines."
         },
         {
-          "q": "Which process uses a mould to shape molten metal?",
+          "q": "Food cans are made of steel coated with…",
           "options": [
-            "forging",
-            "filing",
-            "riveting",
-            "casting"
+            "lead",
+            "mercury",
+            "tin",
+            "rust"
           ],
-          "answer": 3,
+          "answer": 2,
           "hint": "",
-          "explain": "Casting fills a mould."
+          "explain": "Tin plate."
         }
       ]
     },
@@ -2776,16 +2776,16 @@
       ],
       "quiz": [
         {
-          "q": "PVC water pipes are made of…",
+          "q": "Rubber is a good electrical…",
           "options": [
-            "ceramic",
-            "rubber",
-            "thermoset",
-            "thermoplastic"
+            "insulator",
+            "conductor",
+            "magnet",
+            "fuse"
           ],
-          "answer": 3,
+          "answer": 0,
           "hint": "",
-          "explain": "PVC is a thermoplastic."
+          "explain": "Stops current."
         },
         {
           "q": "Which product is made from a thermoplastic?",
@@ -3116,40 +3116,40 @@
           "explain": "Wood is marked with a pencil or marking knife."
         },
         {
-          "q": "On wood, lines parallel to an edge are drawn with a…",
+          "q": "A micrometer measures to about…",
           "options": [
-            "scriber",
-            "centre punch",
-            "marking gauge",
-            "file"
-          ],
-          "answer": 2,
-          "hint": "",
-          "explain": "The marking gauge runs along the edge."
-        },
-        {
-          "q": "Technical drawings usually give sizes in…",
-          "options": [
-            "kilometres",
-            "millimetres",
-            "metres only",
-            "inches only"
+            "1 mm",
+            "0.01 mm",
+            "1 cm",
+            "0.5 mm"
           ],
           "answer": 1,
           "hint": "",
-          "explain": "Millimetres are standard."
+          "explain": "High precision."
         },
         {
-          "q": "“Measure twice, cut once” helps to…",
+          "q": "1 metre is how many millimetres?",
           "options": [
-            "cut faster",
-            "blunt the saw",
-            "use more wood",
-            "avoid wasting material"
+            "100",
+            "1,000",
+            "10",
+            "10,000"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Units."
+        },
+        {
+          "q": "Marking-out lines should be…",
+          "options": [
+            "thick and smudged",
+            "painted",
+            "in ink blots",
+            "sharp and fine"
           ],
           "answer": 3,
           "hint": "",
-          "explain": "Checking prevents mistakes."
+          "explain": "Accuracy."
         },
         {
           "q": "A try square is used to check…",
@@ -3420,28 +3420,28 @@
           "explain": "The plan is the top view."
         },
         {
-          "q": "Hidden edges in orthographic views are drawn as…",
+          "q": "Centre lines in orthographic views are drawn as…",
           "options": [
-            "thick lines",
-            "chain lines",
-            "wavy lines",
-            "dashed lines"
+            "thick continuous lines",
+            "zigzags",
+            "chain lines (long and short dashes)",
+            "wavy lines"
           ],
-          "answer": 3,
+          "answer": 2,
           "hint": "",
-          "explain": "Dashed lines show hidden detail."
+          "explain": "Symmetry."
         },
         {
-          "q": "In third angle projection, the plan is placed…",
+          "q": "In third angle projection, the left end view is placed…",
           "options": [
-            "below the front view",
-            "above the front view",
-            "to the right only",
-            "behind the front view"
+            "below the plan",
+            "on the left of the front view",
+            "on the right",
+            "above the front view"
           ],
           "answer": 1,
           "hint": "",
-          "explain": "Third angle puts the plan above."
+          "explain": "Drawn where you look from."
         },
         {
           "q": "How many views make up a standard orthographic drawing?",
@@ -3456,16 +3456,16 @@
           "explain": "Front, end and plan."
         },
         {
-          "q": "The view looking straight at the front is the…",
+          "q": "The end (side) view shows an object’s…",
           "options": [
-            "front elevation",
-            "plan",
-            "end elevation",
-            "section"
+            "height and depth",
+            "width only",
+            "colour",
+            "weight"
           ],
           "answer": 0,
           "hint": "",
-          "explain": "It is the front elevation."
+          "explain": "Side view."
         },
         {
           "q": "A cube in orthographic projection shows each view as a…",
@@ -3736,16 +3736,16 @@
           "explain": "Isometric axes rise at 30°."
         },
         {
-          "q": "How many faces of a cube can you see in an isometric drawing?",
+          "q": "In isometric drawing, true lengths are measured along…",
           "options": [
-            "3",
-            "1",
-            "2",
-            "6"
+            "any diagonal",
+            "curves only",
+            "the three axes",
+            "hidden lines"
           ],
-          "answer": 0,
+          "answer": 2,
           "hint": "",
-          "explain": "Three faces are visible."
+          "explain": "Axes."
         },
         {
           "q": "An oblique drawing is best when the front has…",
@@ -3772,16 +3772,16 @@
           "explain": "Cabinet uses half depth."
         },
         {
-          "q": "A circle drawn on an isometric face appears as an…",
+          "q": "Crating in pictorial drawing means…",
           "options": [
-            "ellipse",
-            "circle",
-            "square",
-            "triangle"
+            "adding colour",
+            "erasing lines",
+            "adding dimensions",
+            "drawing a box first and shaping inside it"
           ],
-          "answer": 0,
+          "answer": 3,
           "hint": "",
-          "explain": "Isometric circles become ellipses."
+          "explain": "Build from a box."
         },
         {
           "q": "Which tool helps draw 30° lines quickly?",
@@ -4392,16 +4392,16 @@
           "explain": "It halves the line at a right angle."
         },
         {
-          "q": "Arcs of equal radius drawn from each end of a line meet to make an angle of…",
+          "q": "An angle less than 90° is…",
           "options": [
-            "90°",
-            "45°",
-            "60°",
-            "30°"
+            "obtuse",
+            "reflex",
+            "acute",
+            "right"
           ],
           "answer": 2,
           "hint": "",
-          "explain": "They form an equilateral triangle."
+          "explain": "Acute."
         },
         {
           "q": "The main tools for geometric constructions are a compass and a…",
@@ -4684,28 +4684,28 @@
           "explain": "The load is between the fulcrum and effort."
         },
         {
-          "q": "The MA when 800 N is lifted by 200 N effort is…",
+          "q": "A load of 1,200 N is lifted with 300 N effort. MA =",
           "options": [
-            "600",
-            "0.25",
-            "1,000",
-            "4"
+            "4",
+            "3",
+            "900",
+            "1,500"
           ],
-          "answer": 3,
+          "answer": 0,
           "hint": "",
-          "explain": "800 ÷ 200 = 4."
+          "explain": "1,200 ÷ 300."
         },
         {
-          "q": "The pivot of a lever is called the…",
+          "q": "In a third-class lever, the effort is…",
           "options": [
-            "load",
-            "effort",
-            "axle",
-            "fulcrum"
+            "at the fulcrum",
+            "beyond the load",
+            "absent",
+            "between the fulcrum and the load"
           ],
           "answer": 3,
           "hint": "",
-          "explain": "The fulcrum is the pivot."
+          "explain": "e.g. a fishing rod."
         },
         {
           "q": "A sloping plank used to roll drums onto a lorry is an…",
@@ -5036,16 +5036,16 @@
           "explain": "It swings back and forth."
         },
         {
-          "q": "A rack and pinion changes rotary motion into…",
+          "q": "A ratchet lets a wheel turn…",
           "options": [
-            "oscillating motion",
-            "rotary motion",
-            "linear motion",
-            "no motion"
+            "in one direction only",
+            "in both directions",
+            "not at all",
+            "in a straight line"
           ],
-          "answer": 2,
+          "answer": 0,
           "hint": "",
-          "explain": "The rack moves in a straight line."
+          "explain": "One-way."
         },
         {
           "q": "Which mechanism changes rotary motion into up-and-down motion?",
@@ -5304,40 +5304,40 @@
       ],
       "quiz": [
         {
-          "q": "A component that lets current flow one way only is a…",
+          "q": "A diode’s arrow symbol points in the direction of…",
           "options": [
-            "resistor",
-            "capacitor",
-            "diode",
-            "buzzer"
+            "electron flow always",
+            "the battery’s negative",
+            "nowhere",
+            "conventional current"
           ],
-          "answer": 2,
+          "answer": 3,
           "hint": "",
-          "explain": "Diodes conduct in one direction."
+          "explain": "Allowed direction."
         },
         {
-          "q": "A component that stores electric charge is a…",
+          "q": "At the same voltage, a 100 µF capacitor stores ___ than a 10 µF capacitor.",
           "options": [
-            "capacitor",
-            "resistor",
-            "diode",
-            "switch"
-          ],
-          "answer": 0,
-          "hint": "",
-          "explain": "Capacitors store charge."
-        },
-        {
-          "q": "An LDR’s resistance falls when…",
-          "options": [
-            "it gets dark",
-            "light shines on it",
-            "it gets cold",
-            "it is switched off"
+            "less charge",
+            "more charge",
+            "no charge",
+            "the same charge"
           ],
           "answer": 1,
           "hint": "",
-          "explain": "More light, less resistance."
+          "explain": "Q = CV."
+        },
+        {
+          "q": "A common thermistor’s resistance falls when…",
+          "options": [
+            "light falls",
+            "it is cooled",
+            "temperature rises",
+            "current stops"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "NTC thermistor."
         },
         {
           "q": "Which component changes resistance with light?",
@@ -5644,16 +5644,16 @@
           "explain": "Series has one path."
         },
         {
-          "q": "V = 9 V and R = 3 Ω. I =",
+          "q": "V = 12 V and R = 4 Ω. I =",
           "options": [
-            "27 A",
-            "6 A",
+            "48 A",
+            "8 A",
             "3 A",
-            "12 A"
+            "16 A"
           ],
           "answer": 2,
           "hint": "",
-          "explain": "I = V ÷ R = 9 ÷ 3 = 3 A."
+          "explain": "12 ÷ 4."
         },
         {
           "q": "Resistors of 3 Ω and 9 Ω in series total…",
@@ -5680,16 +5680,16 @@
           "explain": "V = IR = 4 × 5 = 20 V."
         },
         {
-          "q": "V = 6 V and I = 2 A. R =",
+          "q": "V = 10 V and I = 5 A. R =",
           "options": [
-            "12 Ω",
-            "4 Ω",
-            "3 Ω",
-            "8 Ω"
+            "50 Ω",
+            "15 Ω",
+            "2 Ω",
+            "5 Ω"
           ],
           "answer": 2,
           "hint": "",
-          "explain": "R = V ÷ I = 6 ÷ 2 = 3 Ω."
+          "explain": "10 ÷ 5."
         },
         {
           "q": "Two 10 Ω resistors in parallel give…",
@@ -5972,16 +5972,16 @@
           "explain": "Too much current overheats wires."
         },
         {
-          "q": "Before repairing a socket, you should…",
+          "q": "A plug should be removed from a socket by…",
           "options": [
-            "switch off the mains supply",
-            "wet your hands",
-            "leave it on",
-            "use a metal spoon"
+            "pulling the cable",
+            "using wet hands",
+            "kicking it",
+            "holding the plug itself"
           ],
-          "answer": 0,
+          "answer": 3,
           "hint": "",
-          "explain": "Always isolate the supply."
+          "explain": "Safe handling."
         },
         {
           "q": "Which wire carries the current to the appliance?",
@@ -6264,16 +6264,16 @@
           "explain": "It heats water directly."
         },
         {
-          "q": "Which is a renewable energy source?",
+          "q": "Kainji, Jebba and ___ are hydroelectric dams in Nigeria.",
           "options": [
-            "wind",
-            "coal",
-            "crude oil",
-            "natural gas"
+            "Ajaokuta",
+            "Shiroro",
+            "Onitsha",
+            "Badagry"
           ],
-          "answer": 0,
+          "answer": 1,
           "hint": "",
-          "explain": "Wind does not run out."
+          "explain": "Niger River dams."
         },
         {
           "q": "Which of these is non-renewable?",
@@ -6568,16 +6568,16 @@
       ],
       "quiz": [
         {
-          "q": "The part of a building below ground that carries its load is the…",
+          "q": "Clay soil needs deeper foundations because it…",
           "options": [
-            "roof",
-            "lintel",
-            "window",
-            "foundation"
+            "is too hard",
+            "swells and shrinks with water",
+            "is magnetic",
+            "is waterproof"
           ],
-          "answer": 3,
+          "answer": 1,
           "hint": "",
-          "explain": "Foundations spread the load."
+          "explain": "Ground movement."
         },
         {
           "q": "Concrete is strong in…",
@@ -6640,16 +6640,16 @@
           "explain": "A plumb bob hangs straight down."
         },
         {
-          "q": "Mortar is made from…",
+          "q": "Laying blocks in an overlapping pattern is called…",
           "options": [
-            "gravel only",
-            "clay and oil",
-            "cement, sand and water",
-            "glass and water"
+            "plastering",
+            "bonding",
+            "curing",
+            "rendering"
           ],
-          "answer": 2,
+          "answer": 1,
           "hint": "",
-          "explain": "Mortar binds blocks."
+          "explain": "Stronger walls."
         },
         {
           "q": "The damp-proof course in a wall prevents…",
@@ -6944,16 +6944,16 @@
           "explain": "Designers generate many ideas."
         },
         {
-          "q": "A first working model used for testing is a…",
+          "q": "A product made cheaply in very large numbers uses…",
           "options": [
-            "brief",
-            "specification",
-            "invoice",
-            "prototype"
+            "one-off production",
+            "hand carving only",
+            "mass production",
+            "no production"
           ],
-          "answer": 3,
+          "answer": 2,
           "hint": "",
-          "explain": "Prototypes test ideas."
+          "explain": "Volume."
         },
         {
           "q": "Designing a chair to fit the body comfortably is about…",
@@ -7248,16 +7248,16 @@
           "explain": "Preservatives stop decay and termites."
         },
         {
-          "q": "Before painting metal, you should first…",
+          "q": "Paint is applied in thin coats so that it…",
           "options": [
-            "remove rust and grease",
-            "wet it",
-            "heat it red-hot",
-            "bend it"
+            "stays wet",
+            "dries evenly without runs",
+            "peels quickly",
+            "wastes paint"
           ],
-          "answer": 0,
+          "answer": 1,
           "hint": "",
-          "explain": "Clean surfaces hold paint."
+          "explain": "Even finish."
         },
         {
           "q": "Which finish protects steel by covering it with zinc?",
@@ -7516,28 +7516,28 @@
       ],
       "quiz": [
         {
-          "q": "Local pottery from clay is an example of…",
+          "q": "Mobile phones have made communication…",
           "options": [
-            "space technology",
-            "nuclear technology",
-            "robotics",
-            "indigenous technology"
+            "slower",
+            "impossible",
+            "faster",
+            "only by letter"
           ],
-          "answer": 3,
+          "answer": 2,
           "hint": "",
-          "explain": "Pottery is a traditional craft."
+          "explain": "Speed."
         },
         {
-          "q": "Old phones and computers that are thrown away are called…",
+          "q": "Solar street lights improve…",
           "options": [
-            "biogas",
-            "e-waste",
-            "compost",
-            "timber"
+            "fishing",
+            "soil fertility",
+            "lighting and safety at night",
+            "cooking"
           ],
-          "answer": 1,
+          "answer": 2,
           "hint": "",
-          "explain": "Electronic waste is e-waste."
+          "explain": "Public lighting."
         },
         {
           "q": "Which shows technology improving farming?",
@@ -7552,16 +7552,16 @@
           "explain": "Machines increase farm output."
         },
         {
-          "q": "Gas flaring in the Niger Delta causes…",
+          "q": "Computers in banks have made transactions…",
           "options": [
-            "air pollution",
-            "more forests",
-            "cleaner rivers",
-            "cooler weather"
+            "slower",
+            "impossible",
+            "illegal",
+            "faster and more accurate"
           ],
-          "answer": 0,
+          "answer": 3,
           "hint": "",
-          "explain": "Flaring releases smoke and gases."
+          "explain": "Efficiency."
         },
         {
           "q": "A negative effect of technology on the environment is…",
