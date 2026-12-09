@@ -26,7 +26,7 @@
 | **MindGames** (games) | 5 | 0 | 5 | 0 | 0 | 5 of 5 playable (steps 2.2 and 3.3) | `░░░░░░░░░░` |
 | **Olympiad, resources, skill graph** | 6 | 0 | 0 | 0 | 6 | see §6 | `░░░░░░░░░░` |
 
-Practice and quiz questions written: **11820** StudyMate practice · **5792** StudyMate end-of-topic quiz · **513** TechKids quiz · **246** EdNet quiz.
+Practice and quiz questions written: **12060** StudyMate practice · **5984** StudyMate end-of-topic quiz · **513** TechKids quiz · **246** EdNet quiz.
 
 ## 2. StudyMate
 
@@ -1073,7 +1073,7 @@ _Coming later:_ Labs and simulations where useful · More practice items (40+ pe
 
 | Subject | Status | Topics | ✅ | 📝 | Practice Qs | Quiz Qs | Progress |
 |---|---|---|---|---|---|---|---|
-| **Biology** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **Biology** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
 | **Chemistry** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
 | **Computer Science** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
 | **Economics** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
@@ -1086,32 +1086,32 @@ _Coming later:_ Labs and simulations where useful · More practice items (40+ pe
 
 | # | Topic | Time | Lesson | Practice | Quiz | Status |
 |---|---|---|---|---|---|---|
-| 1 | Biological molecules | 40 min | ✅ | 5 | — | ✅ Complete |
-| 2 | Cells | 40 min | ✅ | 5 | — | ✅ Complete |
-| 3 | Exchange and transport | 40 min | ✅ | 5 | — | ✅ Complete |
-| 4 | Genetics and evolution | 40 min | ✅ | 5 | — | ✅ Complete |
-| 5 | Energy transfers | 40 min | ✅ | 5 | — | ✅ Complete |
-| 6 | Ecology | 40 min | ✅ | 5 | — | ✅ Complete |
-| 7 | Practical skills | 40 min | ✅ | 5 | — | ✅ Complete |
-| 8 | Proteins and enzymes | 40 min | ✅ | 5 | — | ✅ Complete |
-| 9 | Nucleic acids and DNA replication | 40 min | ✅ | 5 | — | ✅ Complete |
-| 10 | Cell membranes and transport | 40 min | ✅ | 5 | — | ✅ Complete |
-| 11 | Cell division: mitosis and meiosis | 40 min | ✅ | 5 | — | ✅ Complete |
-| 12 | The immune system | 40 min | ✅ | 5 | — | ✅ Complete |
-| 13 | Gas exchange systems | 40 min | ✅ | 5 | — | ✅ Complete |
-| 14 | Mammalian circulation and the heart | 40 min | ✅ | 5 | — | ✅ Complete |
-| 15 | Transport in plants | 40 min | ✅ | 5 | — | ✅ Complete |
-| 16 | Photosynthesis | 40 min | ✅ | 5 | — | ✅ Complete |
-| 17 | Respiration | 40 min | ✅ | 5 | — | ✅ Complete |
-| 18 | Nervous coordination and muscles | 40 min | ✅ | 5 | — | ✅ Complete |
-| 19 | Homeostasis and hormones | 40 min | ✅ | 5 | — | ✅ Complete |
-| 20 | Protein synthesis and gene expression | 40 min | ✅ | 5 | — | ✅ Complete |
-| 21 | Inheritance and genetic crosses | 40 min | ✅ | 5 | — | ✅ Complete |
-| 22 | Population genetics and speciation | 40 min | ✅ | 5 | — | ✅ Complete |
-| 23 | Gene technology | 40 min | ✅ | 5 | — | ✅ Complete |
-| 24 | Biodiversity and classification | 40 min | ✅ | 5 | — | ✅ Complete |
+| 1 | Biological molecules | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 2 | Cells | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 3 | Exchange and transport | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 4 | Genetics and evolution | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 5 | Energy transfers | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 6 | Ecology | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 7 | Practical skills | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 8 | Proteins and enzymes | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 9 | Nucleic acids and DNA replication | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 10 | Cell membranes and transport | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 11 | Cell division: mitosis and meiosis | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 12 | The immune system | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 13 | Gas exchange systems | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 14 | Mammalian circulation and the heart | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 15 | Transport in plants | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 16 | Photosynthesis | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 17 | Respiration | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 18 | Nervous coordination and muscles | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 19 | Homeostasis and hormones | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 20 | Protein synthesis and gene expression | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 21 | Inheritance and genetic crosses | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 22 | Population genetics and speciation | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 23 | Gene technology | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 24 | Biodiversity and classification | 40 min | ✅ | 15 | 8 | ✅ Complete |
 
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+_Coming later:_ Labs and simulations where useful · More practice items (40+ per topic) and spaced review
 
 </details>
 

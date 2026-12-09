@@ -16,7 +16,6 @@
   ],
   "coming_later": [
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)",
     "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
@@ -117,6 +116,224 @@
           "answer": 0,
           "hint": "ATP → ADP + Pi.",
           "explain": "Energy."
+        },
+        {
+          "q": "Glucose is a…",
+          "options": [
+            "disaccharide",
+            "polysaccharide",
+            "monosaccharide",
+            "lipid"
+          ],
+          "answer": 2,
+          "hint": "Carbohydrates.",
+          "explain": "Single sugar."
+        },
+        {
+          "q": "Maltose is formed from two…",
+          "options": [
+            "fructose molecules",
+            "galactose molecules",
+            "amino acids",
+            "α-glucose molecules"
+          ],
+          "answer": 3,
+          "hint": "Disaccharides.",
+          "explain": "Glucose + glucose."
+        },
+        {
+          "q": "The bond joining monosaccharides is a…",
+          "options": [
+            "glycosidic bond",
+            "peptide bond",
+            "ester bond",
+            "hydrogen bond only"
+          ],
+          "answer": 0,
+          "hint": "Bonds.",
+          "explain": "Glycosidic."
+        },
+        {
+          "q": "A triglyceride is made of glycerol and…",
+          "options": [
+            "three fatty acids",
+            "three amino acids",
+            "three glucose molecules",
+            "phosphate only"
+          ],
+          "answer": 0,
+          "hint": "Lipids.",
+          "explain": "3 fatty acids."
+        },
+        {
+          "q": "The bond in triglycerides is an…",
+          "options": [
+            "glycosidic bond",
+            "peptide bond",
+            "ester bond",
+            "disulfide bond"
+          ],
+          "answer": 2,
+          "hint": "Lipids.",
+          "explain": "Ester."
+        },
+        {
+          "q": "Benedict's reagent turns brick-red with…",
+          "options": [
+            "starch",
+            "protein",
+            "reducing sugars",
+            "lipids"
+          ],
+          "answer": 2,
+          "hint": "Tests.",
+          "explain": "Reducing sugar."
+        },
+        {
+          "q": "The emulsion test detects…",
+          "options": [
+            "starch",
+            "protein",
+            "lipids",
+            "glucose"
+          ],
+          "answer": 2,
+          "hint": "Tests.",
+          "explain": "Cloudy white."
+        },
+        {
+          "q": "Cellulose is made of…",
+          "options": [
+            "β-glucose",
+            "α-glucose",
+            "fructose",
+            "amino acids"
+          ],
+          "answer": 0,
+          "hint": "Polysaccharides.",
+          "explain": "β-glucose."
+        },
+        {
+          "q": "Water is a good solvent because it is…",
+          "options": [
+            "non-polar",
+            "a lipid",
+            "polar",
+            "an enzyme"
+          ],
+          "answer": 2,
+          "hint": "Water.",
+          "explain": "Polar."
+        },
+        {
+          "q": "Phospholipids form bilayers because they have…",
+          "options": [
+            "only hydrophobic regions",
+            "hydrophilic heads and hydrophobic tails",
+            "only hydrophilic regions",
+            "no polarity"
+          ],
+          "answer": 1,
+          "hint": "Lipids.",
+          "explain": "Amphipathic."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Sucrose is formed from glucose and…",
+          "options": [
+            "galactose",
+            "another glucose",
+            "fructose",
+            "ribose"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Disaccharide."
+        },
+        {
+          "q": "Glycogen is the storage polysaccharide in…",
+          "options": [
+            "plants",
+            "bacteria only",
+            "animals",
+            "viruses"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Animal starch."
+        },
+        {
+          "q": "The bond formed between two amino acids releases…",
+          "options": [
+            "water (condensation)",
+            "oxygen",
+            "carbon dioxide",
+            "glucose"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Condensation reaction."
+        },
+        {
+          "q": "Lactose is made of glucose and…",
+          "options": [
+            "fructose",
+            "sucrose",
+            "maltose",
+            "galactose"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Milk sugar."
+        },
+        {
+          "q": "Starch is made of amylose and…",
+          "options": [
+            "cellulose",
+            "glycogen",
+            "amylopectin",
+            "chitin"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Two components."
+        },
+        {
+          "q": "Saturated fatty acids have…",
+          "options": [
+            "many double bonds",
+            "no C=C double bonds",
+            "one double bond",
+            "no carbon"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Saturated with H."
+        },
+        {
+          "q": "Water's high specific heat capacity helps organisms…",
+          "options": [
+            "dissolve lipids",
+            "resist temperature changes",
+            "store glucose",
+            "produce ATP"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Thermal stability."
+        },
+        {
+          "q": "A non-reducing sugar is detected after…",
+          "options": [
+            "adding iodine",
+            "boiling with acid then neutralising",
+            "adding biuret",
+            "shaking with ethanol"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Hydrolyse first."
         }
       ]
     },
@@ -217,6 +434,224 @@
           "answer": 1,
           "hint": "B lymphocytes.",
           "explain": "Plasma cells."
+        },
+        {
+          "q": "Ribosomes are the site of…",
+          "options": [
+            "protein synthesis",
+            "respiration",
+            "photosynthesis",
+            "lipid storage"
+          ],
+          "answer": 0,
+          "hint": "Organelles.",
+          "explain": "Translation."
+        },
+        {
+          "q": "The nucleus contains…",
+          "options": [
+            "chlorophyll",
+            "DNA",
+            "starch",
+            "cellulose only"
+          ],
+          "answer": 1,
+          "hint": "Organelles.",
+          "explain": "Genetic material."
+        },
+        {
+          "q": "Prokaryotes lack…",
+          "options": [
+            "ribosomes",
+            "a cell membrane",
+            "DNA",
+            "a membrane-bound nucleus"
+          ],
+          "answer": 3,
+          "hint": "Cell types.",
+          "explain": "No nucleus."
+        },
+        {
+          "q": "Chloroplasts carry out…",
+          "options": [
+            "respiration",
+            "protein synthesis",
+            "digestion",
+            "photosynthesis"
+          ],
+          "answer": 3,
+          "hint": "Organelles.",
+          "explain": "Light energy."
+        },
+        {
+          "q": "The Golgi apparatus…",
+          "options": [
+            "modifies and packages proteins",
+            "makes ATP",
+            "stores DNA",
+            "photosynthesises"
+          ],
+          "answer": 0,
+          "hint": "Organelles.",
+          "explain": "Packaging."
+        },
+        {
+          "q": "Lysosomes contain…",
+          "options": [
+            "chlorophyll",
+            "digestive enzymes",
+            "DNA",
+            "starch"
+          ],
+          "answer": 1,
+          "hint": "Organelles.",
+          "explain": "Hydrolytic enzymes."
+        },
+        {
+          "q": "Diffusion moves molecules…",
+          "options": [
+            "from low to high concentration",
+            "only with ATP",
+            "from high to low concentration",
+            "only in plants"
+          ],
+          "answer": 2,
+          "hint": "Transport.",
+          "explain": "Down gradient."
+        },
+        {
+          "q": "An electron microscope has higher resolution because electrons have…",
+          "options": [
+            "a longer wavelength",
+            "more colour",
+            "a shorter wavelength",
+            "less energy"
+          ],
+          "answer": 2,
+          "hint": "Microscopy.",
+          "explain": "Short λ."
+        },
+        {
+          "q": "Bacterial cell walls are made of…",
+          "options": [
+            "cellulose",
+            "peptidoglycan (murein)",
+            "chitin",
+            "lignin"
+          ],
+          "answer": 1,
+          "hint": "Prokaryotes.",
+          "explain": "Murein."
+        },
+        {
+          "q": "Rough endoplasmic reticulum is covered with…",
+          "options": [
+            "chloroplasts",
+            "ribosomes",
+            "lysosomes",
+            "vacuoles"
+          ],
+          "answer": 1,
+          "hint": "Organelles.",
+          "explain": "Ribosomes."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Smooth ER is involved in…",
+          "options": [
+            "protein synthesis",
+            "lipid synthesis",
+            "photosynthesis",
+            "cell division only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "No ribosomes."
+        },
+        {
+          "q": "Magnification =",
+          "options": [
+            "actual size ÷ image size",
+            "image size ÷ actual size",
+            "image × actual",
+            "resolution × size"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Formula."
+        },
+        {
+          "q": "Facilitated diffusion uses…",
+          "options": [
+            "ATP",
+            "carrier or channel proteins",
+            "vesicles",
+            "only lipids"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Passive, protein-assisted."
+        },
+        {
+          "q": "Plasmids are found in…",
+          "options": [
+            "bacteria",
+            "human red blood cells",
+            "plant xylem",
+            "viruses only"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Small DNA loops."
+        },
+        {
+          "q": "The cell wall of plants is made of…",
+          "options": [
+            "cellulose",
+            "peptidoglycan",
+            "chitin",
+            "glycogen"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Plant walls."
+        },
+        {
+          "q": "Prokaryotic ribosomes are…",
+          "options": [
+            "70S",
+            "80S",
+            "90S",
+            "60S"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Smaller ribosomes."
+        },
+        {
+          "q": "Endocytosis moves materials…",
+          "options": [
+            "out of the cell only",
+            "through channels only",
+            "into the cell in vesicles",
+            "by diffusion"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Bulk transport in."
+        },
+        {
+          "q": "The cell cycle stage when the cell grows and replicates DNA is…",
+          "options": [
+            "prophase",
+            "anaphase",
+            "cytokinesis",
+            "interphase"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Before mitosis."
         }
       ]
     },
@@ -317,6 +752,224 @@
           "answer": 2,
           "hint": "Transpiration pull.",
           "explain": "Cohesion–tension."
+        },
+        {
+          "q": "Alveoli are efficient for gas exchange because they have…",
+          "options": [
+            "thick walls",
+            "few capillaries",
+            "a small surface area",
+            "a large surface area and thin walls"
+          ],
+          "answer": 3,
+          "hint": "Lungs.",
+          "explain": "Adaptations."
+        },
+        {
+          "q": "Xylem transports…",
+          "options": [
+            "sugars only",
+            "hormones only",
+            "proteins",
+            "water and minerals"
+          ],
+          "answer": 3,
+          "hint": "Plants.",
+          "explain": "Water."
+        },
+        {
+          "q": "The right ventricle pumps blood to the…",
+          "options": [
+            "body",
+            "brain only",
+            "liver only",
+            "lungs"
+          ],
+          "answer": 3,
+          "hint": "Heart.",
+          "explain": "Pulmonary."
+        },
+        {
+          "q": "Arteries have…",
+          "options": [
+            "thick elastic walls",
+            "valves along their length",
+            "thin walls",
+            "no muscle"
+          ],
+          "answer": 0,
+          "hint": "Vessels.",
+          "explain": "High pressure."
+        },
+        {
+          "q": "Capillaries are adapted for exchange by being…",
+          "options": [
+            "thick-walled",
+            "wide",
+            "valved",
+            "one cell thick"
+          ],
+          "answer": 3,
+          "hint": "Vessels.",
+          "explain": "Thin."
+        },
+        {
+          "q": "Haemoglobin carries…",
+          "options": [
+            "glucose",
+            "urea",
+            "oxygen",
+            "antibodies"
+          ],
+          "answer": 2,
+          "hint": "Blood.",
+          "explain": "O₂."
+        },
+        {
+          "q": "Transpiration is…",
+          "options": [
+            "uptake of minerals",
+            "loss of water vapour from leaves",
+            "translocation of sugar",
+            "photosynthesis"
+          ],
+          "answer": 1,
+          "hint": "Plants.",
+          "explain": "Evaporation."
+        },
+        {
+          "q": "The left ventricle has a thicker wall because it…",
+          "options": [
+            "pumps to the lungs",
+            "pumps blood around the whole body",
+            "receives blood",
+            "stores blood"
+          ],
+          "answer": 1,
+          "hint": "Heart.",
+          "explain": "High pressure."
+        },
+        {
+          "q": "Lipases digest…",
+          "options": [
+            "proteins",
+            "starch",
+            "nucleic acids",
+            "lipids"
+          ],
+          "answer": 3,
+          "hint": "Digestion.",
+          "explain": "Fats."
+        },
+        {
+          "q": "Villi increase the…",
+          "options": [
+            "length of the stomach",
+            "acidity",
+            "number of teeth",
+            "surface area for absorption"
+          ],
+          "answer": 3,
+          "hint": "Digestion.",
+          "explain": "Absorption."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Phloem transports…",
+          "options": [
+            "sugars (sucrose)",
+            "water only",
+            "minerals only",
+            "oxygen"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Translocation."
+        },
+        {
+          "q": "Amylase digests…",
+          "options": [
+            "protein",
+            "lipids",
+            "starch",
+            "DNA"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Carbohydrase."
+        },
+        {
+          "q": "Veins carry blood…",
+          "options": [
+            "away from the heart",
+            "only to the lungs",
+            "towards the heart",
+            "only to the brain"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Return vessels."
+        },
+        {
+          "q": "The pulmonary artery carries…",
+          "options": [
+            "oxygenated blood to the body",
+            "blood to the brain",
+            "lymph",
+            "deoxygenated blood to the lungs"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Exception to arteries."
+        },
+        {
+          "q": "A smaller organism has a ___ surface area to volume ratio.",
+          "options": [
+            "smaller",
+            "equal",
+            "zero",
+            "larger"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "SA:V falls with size."
+        },
+        {
+          "q": "Root hair cells absorb water by…",
+          "options": [
+            "active transport only",
+            "osmosis",
+            "diffusion of sugar",
+            "phagocytosis"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Water potential gradient."
+        },
+        {
+          "q": "Bile emulsifies…",
+          "options": [
+            "proteins",
+            "starch",
+            "vitamins only",
+            "fats"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Increases surface area."
+        },
+        {
+          "q": "Stomata are opened and closed by…",
+          "options": [
+            "xylem vessels",
+            "phloem",
+            "root hairs",
+            "guard cells"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Turgor changes."
         }
       ]
     },
@@ -417,6 +1070,224 @@
           "answer": 2,
           "hint": "Homo sapiens.",
           "explain": "Binomial name."
+        },
+        {
+          "q": "DNA is made of…",
+          "options": [
+            "nucleotides",
+            "amino acids",
+            "fatty acids",
+            "monosaccharides only"
+          ],
+          "answer": 0,
+          "hint": "Structure.",
+          "explain": "Monomers."
+        },
+        {
+          "q": "Translation occurs at the…",
+          "options": [
+            "nucleus",
+            "Golgi",
+            "mitochondrion",
+            "ribosome"
+          ],
+          "answer": 3,
+          "hint": "Protein synthesis.",
+          "explain": "Ribosome."
+        },
+        {
+          "q": "A codon is…",
+          "options": [
+            "one base",
+            "three bases on mRNA",
+            "an amino acid",
+            "a gene"
+          ],
+          "answer": 1,
+          "hint": "Code.",
+          "explain": "Triplet."
+        },
+        {
+          "q": "An allele is…",
+          "options": [
+            "a whole chromosome",
+            "a cell",
+            "a version of a gene",
+            "a protein"
+          ],
+          "answer": 2,
+          "hint": "Genetics.",
+          "explain": "Variant."
+        },
+        {
+          "q": "A test cross uses…",
+          "options": [
+            "a heterozygote",
+            "a homozygous recessive individual",
+            "a dominant homozygote",
+            "any random organism"
+          ],
+          "answer": 1,
+          "hint": "Crosses.",
+          "explain": "aa."
+        },
+        {
+          "q": "A cross Aa × aa gives offspring…",
+          "options": [
+            "3 : 1",
+            "all dominant",
+            "1 dominant : 1 recessive",
+            "all recessive"
+          ],
+          "answer": 2,
+          "hint": "Crosses.",
+          "explain": "1:1."
+        },
+        {
+          "q": "Natural selection acts on…",
+          "options": [
+            "phenotypes",
+            "genotypes directly only",
+            "dead organisms",
+            "rocks"
+          ],
+          "answer": 0,
+          "hint": "Evolution.",
+          "explain": "Traits."
+        },
+        {
+          "q": "Mutation is…",
+          "options": [
+            "a change in the DNA base sequence",
+            "a change in diet",
+            "a type of cell",
+            "a hormone"
+          ],
+          "answer": 0,
+          "hint": "Variation.",
+          "explain": "DNA change."
+        },
+        {
+          "q": "Darwin's theory is called…",
+          "options": [
+            "natural selection",
+            "Lamarckism",
+            "spontaneous generation",
+            "creationism"
+          ],
+          "answer": 0,
+          "hint": "Evolution.",
+          "explain": "Survival of the fittest."
+        },
+        {
+          "q": "Homozygous means…",
+          "options": [
+            "two different alleles",
+            "one allele",
+            "two identical alleles",
+            "no alleles"
+          ],
+          "answer": 2,
+          "hint": "Genetics.",
+          "explain": "Same."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Heterozygous means…",
+          "options": [
+            "two identical alleles",
+            "two different alleles",
+            "no alleles",
+            "three alleles"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Aa."
+        },
+        {
+          "q": "A cross Aa × Aa gives genotypes in the ratio…",
+          "options": [
+            "3 AA : 1 aa",
+            "1 : 1",
+            "1 AA : 2 Aa : 1 aa",
+            "all Aa"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Punnett square."
+        },
+        {
+          "q": "The phenotype is…",
+          "options": [
+            "the alleles present",
+            "the DNA sequence",
+            "the observable characteristics",
+            "the chromosome number"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Appearance."
+        },
+        {
+          "q": "Antibiotic resistance in bacteria spreads by…",
+          "options": [
+            "inheritance of acquired characteristics",
+            "natural selection",
+            "vaccination",
+            "photosynthesis"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Survivors reproduce."
+        },
+        {
+          "q": "mRNA carries the genetic code from…",
+          "options": [
+            "the ribosome to the nucleus",
+            "the nucleus to the ribosome",
+            "the cell membrane to the Golgi",
+            "blood to cells"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Messenger."
+        },
+        {
+          "q": "The start codon AUG codes for…",
+          "options": [
+            "glycine",
+            "methionine",
+            "stop",
+            "alanine"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Initiator."
+        },
+        {
+          "q": "Speciation occurs when populations…",
+          "options": [
+            "grow larger",
+            "move to the same area",
+            "can no longer interbreed to produce fertile offspring",
+            "eat the same food"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Reproductive isolation."
+        },
+        {
+          "q": "Artificial selection is carried out by…",
+          "options": [
+            "humans",
+            "nature",
+            "predators",
+            "climate"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Selective breeding."
         }
       ]
     },
@@ -517,6 +1388,224 @@
           "answer": 0,
           "hint": "Most is lost.",
           "explain": "About 10%."
+        },
+        {
+          "q": "Photosynthesis takes place in the…",
+          "options": [
+            "mitochondrion",
+            "nucleus",
+            "chloroplast",
+            "ribosome"
+          ],
+          "answer": 2,
+          "hint": "Location.",
+          "explain": "Chloroplast."
+        },
+        {
+          "q": "The light-dependent reaction produces…",
+          "options": [
+            "glucose only",
+            "CO₂",
+            "lactate",
+            "ATP and reduced NADP"
+          ],
+          "answer": 3,
+          "hint": "Photosynthesis.",
+          "explain": "Products."
+        },
+        {
+          "q": "The Calvin cycle uses ATP and reduced NADP to…",
+          "options": [
+            "reduce GP to triose phosphate",
+            "split water",
+            "release O₂",
+            "make ADP from ATP only"
+          ],
+          "answer": 0,
+          "hint": "Photosynthesis.",
+          "explain": "Reduction."
+        },
+        {
+          "q": "Aerobic respiration produces…",
+          "options": [
+            "CO₂, water and ATP",
+            "lactate only",
+            "ethanol and CO₂",
+            "glucose"
+          ],
+          "answer": 0,
+          "hint": "Respiration.",
+          "explain": "Products."
+        },
+        {
+          "q": "Anaerobic respiration in yeast produces…",
+          "options": [
+            "lactate",
+            "oxygen",
+            "glucose",
+            "ethanol and CO₂"
+          ],
+          "answer": 3,
+          "hint": "Respiration.",
+          "explain": "Fermentation."
+        },
+        {
+          "q": "Gross primary production is…",
+          "options": [
+            "total energy fixed by producers",
+            "energy lost as heat",
+            "energy in consumers",
+            "energy in dead matter"
+          ],
+          "answer": 0,
+          "hint": "Ecology.",
+          "explain": "GPP."
+        },
+        {
+          "q": "Net primary production =",
+          "options": [
+            "GPP − respiration",
+            "GPP + respiration",
+            "respiration − GPP",
+            "GPP × respiration"
+          ],
+          "answer": 0,
+          "hint": "Ecology.",
+          "explain": "NPP."
+        },
+        {
+          "q": "Oxygen in photosynthesis comes from…",
+          "options": [
+            "carbon dioxide",
+            "water",
+            "glucose",
+            "chlorophyll"
+          ],
+          "answer": 1,
+          "hint": "Photosynthesis.",
+          "explain": "Photolysis."
+        },
+        {
+          "q": "ATP stands for…",
+          "options": [
+            "adenosine triphosphate",
+            "adenine triphosphate acid",
+            "amino triphosphate",
+            "adenosine trioxide"
+          ],
+          "answer": 0,
+          "hint": "Energy.",
+          "explain": "ATP."
+        },
+        {
+          "q": "Energy is lost between trophic levels mainly as…",
+          "options": [
+            "heat from respiration",
+            "light",
+            "sound",
+            "chemical bonds only"
+          ],
+          "answer": 0,
+          "hint": "Ecology.",
+          "explain": "Heat."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The link reaction converts pyruvate to…",
+          "options": [
+            "acetyl CoA",
+            "glucose",
+            "lactate",
+            "ethanol"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Before Krebs."
+        },
+        {
+          "q": "Chlorophyll absorbs mostly…",
+          "options": [
+            "red and blue light",
+            "green light",
+            "infrared only",
+            "ultraviolet only"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Reflects green."
+        },
+        {
+          "q": "The thylakoid membranes are the site of…",
+          "options": [
+            "the light-dependent reaction",
+            "the Calvin cycle",
+            "glycolysis",
+            "the Krebs cycle"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Grana."
+        },
+        {
+          "q": "The Krebs cycle produces…",
+          "options": [
+            "glucose",
+            "oxygen",
+            "lactate",
+            "CO₂, reduced NAD and FAD"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Decarboxylation."
+        },
+        {
+          "q": "Respiration efficiency drops without oxygen because…",
+          "options": [
+            "oxidative phosphorylation stops",
+            "glycolysis stops",
+            "ATP is not needed",
+            "enzymes are destroyed"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "No final electron acceptor."
+        },
+        {
+          "q": "Decomposers release energy by…",
+          "options": [
+            "photosynthesising",
+            "eating producers only",
+            "fixing nitrogen",
+            "respiring dead matter"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Break down detritus."
+        },
+        {
+          "q": "A pyramid of energy is never…",
+          "options": [
+            "upright",
+            "drawn",
+            "inverted",
+            "measured"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Energy always decreases."
+        },
+        {
+          "q": "Ecological efficiency of 10% means…",
+          "options": [
+            "90% is passed on",
+            "10% of energy passes to the next level",
+            "all energy is passed on",
+            "no energy is lost"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Typical transfer."
         }
       ]
     },
@@ -617,6 +1706,224 @@
           "answer": 3,
           "hint": "Different species.",
           "explain": "Interspecific."
+        },
+        {
+          "q": "A population is…",
+          "options": [
+            "all species in an area",
+            "a single organism",
+            "the abiotic factors",
+            "all individuals of one species in an area"
+          ],
+          "answer": 3,
+          "hint": "Terms.",
+          "explain": "One species."
+        },
+        {
+          "q": "A community is…",
+          "options": [
+            "one species",
+            "the climate",
+            "only plants",
+            "all populations in an area"
+          ],
+          "answer": 3,
+          "hint": "Terms.",
+          "explain": "All species."
+        },
+        {
+          "q": "An ecosystem includes…",
+          "options": [
+            "only animals",
+            "only plants",
+            "only weather",
+            "the community and its abiotic environment"
+          ],
+          "answer": 3,
+          "hint": "Terms.",
+          "explain": "Biotic + abiotic."
+        },
+        {
+          "q": "A niche is…",
+          "options": [
+            "an organism's role in its ecosystem",
+            "its home only",
+            "its predator",
+            "its food only"
+          ],
+          "answer": 0,
+          "hint": "Terms.",
+          "explain": "Role."
+        },
+        {
+          "q": "Abiotic factors include…",
+          "options": [
+            "predators",
+            "temperature and light",
+            "disease",
+            "competition"
+          ],
+          "answer": 1,
+          "hint": "Factors.",
+          "explain": "Non-living."
+        },
+        {
+          "q": "Mark–release–recapture estimates…",
+          "options": [
+            "species diversity",
+            "population size",
+            "biomass",
+            "temperature"
+          ],
+          "answer": 1,
+          "hint": "Methods.",
+          "explain": "Lincoln index."
+        },
+        {
+          "q": "The climax community is…",
+          "options": [
+            "the first colonisers",
+            "the final stable community in succession",
+            "bare rock",
+            "a desert only"
+          ],
+          "answer": 1,
+          "hint": "Succession.",
+          "explain": "Stable."
+        },
+        {
+          "q": "Nitrogen-fixing bacteria convert…",
+          "options": [
+            "ammonia to N₂",
+            "nitrates to N₂",
+            "N₂ to ammonia",
+            "CO₂ to sugar"
+          ],
+          "answer": 2,
+          "hint": "Nitrogen cycle.",
+          "explain": "Fixation."
+        },
+        {
+          "q": "Denitrifying bacteria convert…",
+          "options": [
+            "N₂ to ammonia",
+            "ammonia to nitrites",
+            "nitrates to N₂",
+            "nitrites to nitrates"
+          ],
+          "answer": 2,
+          "hint": "Nitrogen cycle.",
+          "explain": "Back to air."
+        },
+        {
+          "q": "Quadrats are used to sample…",
+          "options": [
+            "plants and slow-moving organisms",
+            "birds in flight",
+            "fish",
+            "bacteria"
+          ],
+          "answer": 0,
+          "hint": "Methods.",
+          "explain": "Squares."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Lincoln index: 40 marked, 50 caught, 10 marked recaptured. Population =",
+          "options": [
+            "100",
+            "90",
+            "200",
+            "2,000"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "(40 × 50)/10."
+        },
+        {
+          "q": "Intraspecific competition is between…",
+          "options": [
+            "members of the same species",
+            "different species",
+            "predators and prey",
+            "plants and soil"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Same species."
+        },
+        {
+          "q": "Nitrifying bacteria convert…",
+          "options": [
+            "ammonia to nitrates",
+            "N₂ to ammonia",
+            "nitrates to N₂",
+            "CO₂ to sugar"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Nitrification."
+        },
+        {
+          "q": "Secondary succession starts on…",
+          "options": [
+            "bare rock",
+            "new volcanic islands",
+            "open ocean",
+            "soil where a community was removed"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Soil already present."
+        },
+        {
+          "q": "Biotic factors include…",
+          "options": [
+            "light",
+            "pH",
+            "predation and disease",
+            "temperature"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Living factors."
+        },
+        {
+          "q": "Deforestation increases atmospheric CO₂ by…",
+          "options": [
+            "increasing photosynthesis",
+            "cooling the air",
+            "reducing photosynthesis and adding burning",
+            "adding oxygen"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Carbon cycle."
+        },
+        {
+          "q": "Eutrophication is caused by…",
+          "options": [
+            "excess nutrients in water",
+            "lack of light only",
+            "low temperature",
+            "too many fish"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Algal bloom."
+        },
+        {
+          "q": "A predator–prey graph shows predator peaks…",
+          "options": [
+            "before prey peaks",
+            "lagging behind prey peaks",
+            "at the same time always",
+            "never"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Delayed response."
         }
       ]
     },
@@ -717,6 +2024,224 @@
           "answer": 0,
           "hint": "Variability.",
           "explain": "Spread."
+        },
+        {
+          "q": "The dependent variable is the one…",
+          "options": [
+            "changed deliberately",
+            "kept constant",
+            "measured",
+            "ignored"
+          ],
+          "answer": 2,
+          "hint": "Variables.",
+          "explain": "Measured."
+        },
+        {
+          "q": "Control variables are kept…",
+          "options": [
+            "changing",
+            "measured",
+            "random",
+            "constant"
+          ],
+          "answer": 3,
+          "hint": "Variables.",
+          "explain": "Fair test."
+        },
+        {
+          "q": "A null hypothesis states…",
+          "options": [
+            "there is a difference",
+            "the experiment failed",
+            "results are biased",
+            "there is no significant difference or association"
+          ],
+          "answer": 3,
+          "hint": "Statistics.",
+          "explain": "No effect."
+        },
+        {
+          "q": "Repeating an experiment improves…",
+          "options": [
+            "accuracy only",
+            "precision of instruments only",
+            "reliability",
+            "the hypothesis"
+          ],
+          "answer": 2,
+          "hint": "Methods.",
+          "explain": "Repeatability."
+        },
+        {
+          "q": "A control experiment…",
+          "options": [
+            "tests extra factors",
+            "uses no equipment",
+            "is not needed",
+            "lacks the factor being tested"
+          ],
+          "answer": 3,
+          "hint": "Methods.",
+          "explain": "Comparison."
+        },
+        {
+          "q": "Chi-squared is used to test…",
+          "options": [
+            "the means of two groups",
+            "correlation",
+            "whether observed frequencies differ from expected",
+            "standard deviation"
+          ],
+          "answer": 2,
+          "hint": "Statistics.",
+          "explain": "Categories."
+        },
+        {
+          "q": "Spearman's rank tests for…",
+          "options": [
+            "difference in means",
+            "correlation",
+            "expected ratios",
+            "variance only"
+          ],
+          "answer": 1,
+          "hint": "Statistics.",
+          "explain": "Association."
+        },
+        {
+          "q": "A serial dilution makes…",
+          "options": [
+            "a series of known concentrations",
+            "one random solution",
+            "pure water",
+            "a buffer only"
+          ],
+          "answer": 0,
+          "hint": "Methods.",
+          "explain": "Concentrations."
+        },
+        {
+          "q": "The resolution of an instrument is…",
+          "options": [
+            "its maximum reading",
+            "the smallest change it can detect",
+            "its cost",
+            "its size"
+          ],
+          "answer": 1,
+          "hint": "Measurement.",
+          "explain": "Smallest division."
+        },
+        {
+          "q": "Random sampling avoids…",
+          "options": [
+            "accuracy",
+            "bias",
+            "replication",
+            "controls"
+          ],
+          "answer": 1,
+          "hint": "Sampling.",
+          "explain": "Bias."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The independent variable is the one…",
+          "options": [
+            "measured",
+            "kept constant",
+            "changed deliberately",
+            "ignored"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Manipulated."
+        },
+        {
+          "q": "If p < 0.05, you…",
+          "options": [
+            "accept the null hypothesis",
+            "repeat forever",
+            "ignore results",
+            "reject the null hypothesis"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Significant result."
+        },
+        {
+          "q": "A t-test compares…",
+          "options": [
+            "observed and expected frequencies",
+            "the means of two groups",
+            "ranks",
+            "proportions only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Two means."
+        },
+        {
+          "q": "Precision means results are…",
+          "options": [
+            "close to the true value",
+            "always correct",
+            "close to each other",
+            "unbiased"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Low spread."
+        },
+        {
+          "q": "Accuracy means results are…",
+          "options": [
+            "close to each other",
+            "repeated",
+            "random",
+            "close to the true value"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Correctness."
+        },
+        {
+          "q": "A colorimeter measures…",
+          "options": [
+            "temperature",
+            "absorbance or transmission of light",
+            "mass",
+            "pH directly"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Concentration by colour."
+        },
+        {
+          "q": "Error bars on a graph show…",
+          "options": [
+            "the line of best fit",
+            "the independent variable",
+            "the scale",
+            "variability in data"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Spread or SD."
+        },
+        {
+          "q": "Degrees of freedom for χ² with 2 categories is…",
+          "options": [
+            "2",
+            "0",
+            "3",
+            "1"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "n − 1."
         }
       ]
     },
@@ -815,6 +2340,224 @@
           "answer": 0,
           "hint": "Secondary.",
           "explain": "Hydrogen bonds."
+        },
+        {
+          "q": "The primary structure of a protein is its…",
+          "options": [
+            "3D shape",
+            "helices only",
+            "number of chains",
+            "sequence of amino acids"
+          ],
+          "answer": 3,
+          "hint": "Structure.",
+          "explain": "Sequence."
+        },
+        {
+          "q": "Secondary structure includes…",
+          "options": [
+            "α-helices and β-pleated sheets",
+            "the amino acid sequence",
+            "multiple chains",
+            "disulfide bridges only"
+          ],
+          "answer": 0,
+          "hint": "Structure.",
+          "explain": "Folding."
+        },
+        {
+          "q": "Tertiary structure is held by…",
+          "options": [
+            "peptide bonds only",
+            "glycosidic bonds",
+            "ester bonds",
+            "hydrogen, ionic and disulfide bonds"
+          ],
+          "answer": 3,
+          "hint": "Structure.",
+          "explain": "3D shape."
+        },
+        {
+          "q": "Enzymes lower the…",
+          "options": [
+            "temperature",
+            "pH",
+            "activation energy",
+            "product amount"
+          ],
+          "answer": 2,
+          "hint": "Enzymes.",
+          "explain": "Ea."
+        },
+        {
+          "q": "The induced-fit model says the active site…",
+          "options": [
+            "is rigid",
+            "has no shape",
+            "binds any molecule",
+            "changes shape slightly to fit the substrate"
+          ],
+          "answer": 3,
+          "hint": "Models.",
+          "explain": "Flexible."
+        },
+        {
+          "q": "Above the optimum temperature, enzymes…",
+          "options": [
+            "denature",
+            "work faster forever",
+            "multiply",
+            "freeze"
+          ],
+          "answer": 0,
+          "hint": "Factors.",
+          "explain": "Lose shape."
+        },
+        {
+          "q": "An enzyme's active site is complementary to…",
+          "options": [
+            "all molecules",
+            "its substrate",
+            "its product only",
+            "water"
+          ],
+          "answer": 1,
+          "hint": "Specificity.",
+          "explain": "Lock and key."
+        },
+        {
+          "q": "Increasing substrate concentration beyond saturation…",
+          "options": [
+            "does not increase the rate",
+            "doubles the rate",
+            "stops the reaction",
+            "denatures enzymes"
+          ],
+          "answer": 0,
+          "hint": "Factors.",
+          "explain": "All sites full."
+        },
+        {
+          "q": "Cofactors are…",
+          "options": [
+            "enzymes themselves",
+            "inhibitors",
+            "non-protein substances needed for enzyme activity",
+            "products"
+          ],
+          "answer": 2,
+          "hint": "Enzymes.",
+          "explain": "Helpers."
+        },
+        {
+          "q": "Collagen is a…",
+          "options": [
+            "fibrous protein",
+            "globular enzyme",
+            "lipid",
+            "carbohydrate"
+          ],
+          "answer": 0,
+          "hint": "Proteins.",
+          "explain": "Structural."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Quaternary structure involves…",
+          "options": [
+            "a single chain",
+            "only α-helices",
+            "only the sequence",
+            "more than one polypeptide chain"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Multiple subunits."
+        },
+        {
+          "q": "A competitive inhibitor's effect can be reduced by…",
+          "options": [
+            "increasing substrate concentration",
+            "increasing temperature greatly",
+            "adding more inhibitor",
+            "lowering pH drastically"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Outcompete it."
+        },
+        {
+          "q": "End-product inhibition is an example of…",
+          "options": [
+            "positive feedback",
+            "denaturation",
+            "negative feedback",
+            "competition between species"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Regulates pathways."
+        },
+        {
+          "q": "The R group of an amino acid…",
+          "options": [
+            "varies between amino acids",
+            "is the same for all",
+            "is always hydrogen",
+            "forms peptide bonds"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Side chain."
+        },
+        {
+          "q": "Globular proteins are usually…",
+          "options": [
+            "insoluble fibres",
+            "soluble",
+            "lipids",
+            "rigid crystals"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "E.g. enzymes."
+        },
+        {
+          "q": "Disulfide bridges form between…",
+          "options": [
+            "cysteine residues",
+            "glycine residues",
+            "fatty acids",
+            "glucose molecules"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "S–S bonds."
+        },
+        {
+          "q": "A coenzyme is…",
+          "options": [
+            "an inorganic ion",
+            "an organic cofactor",
+            "an inhibitor",
+            "a substrate"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "E.g. NAD."
+        },
+        {
+          "q": "Extreme pH denatures enzymes by…",
+          "options": [
+            "adding peptide bonds",
+            "increasing kinetic energy only",
+            "creating more active sites",
+            "disrupting ionic and hydrogen bonds"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Charge changes."
         }
       ]
     },
@@ -913,6 +2656,224 @@
           "answer": 1,
           "hint": "D in DNA.",
           "explain": "Deoxyribose."
+        },
+        {
+          "q": "A nucleotide contains a sugar, a phosphate and…",
+          "options": [
+            "a nitrogenous base",
+            "an amino acid",
+            "a fatty acid",
+            "glycerol"
+          ],
+          "answer": 0,
+          "hint": "Structure.",
+          "explain": "Base."
+        },
+        {
+          "q": "In DNA, adenine pairs with…",
+          "options": [
+            "cytosine",
+            "guanine",
+            "uracil",
+            "thymine"
+          ],
+          "answer": 3,
+          "hint": "Base pairing.",
+          "explain": "A–T."
+        },
+        {
+          "q": "DNA polymerase…",
+          "options": [
+            "unwinds DNA",
+            "cuts DNA",
+            "makes mRNA",
+            "joins nucleotides to form a new strand"
+          ],
+          "answer": 3,
+          "hint": "Enzymes.",
+          "explain": "Synthesis."
+        },
+        {
+          "q": "Semi-conservative replication means each new DNA molecule has…",
+          "options": [
+            "one old and one new strand",
+            "two new strands",
+            "two old strands",
+            "no old strands"
+          ],
+          "answer": 0,
+          "hint": "Replication.",
+          "explain": "Half old."
+        },
+        {
+          "q": "The sugar in RNA is…",
+          "options": [
+            "ribose",
+            "deoxyribose",
+            "glucose",
+            "fructose"
+          ],
+          "answer": 0,
+          "hint": "Structure.",
+          "explain": "Ribose."
+        },
+        {
+          "q": "DNA strands are…",
+          "options": [
+            "antiparallel",
+            "parallel",
+            "identical",
+            "single-stranded"
+          ],
+          "answer": 0,
+          "hint": "Structure.",
+          "explain": "5′–3′ opposite."
+        },
+        {
+          "q": "Purines include…",
+          "options": [
+            "cytosine and thymine",
+            "uracil only",
+            "thymine and uracil",
+            "adenine and guanine"
+          ],
+          "answer": 3,
+          "hint": "Bases.",
+          "explain": "Double-ring."
+        },
+        {
+          "q": "Pyrimidines include…",
+          "options": [
+            "adenine and guanine",
+            "only adenine",
+            "ribose",
+            "cytosine, thymine and uracil"
+          ],
+          "answer": 3,
+          "hint": "Bases.",
+          "explain": "Single-ring."
+        },
+        {
+          "q": "The backbone of DNA is made of…",
+          "options": [
+            "bases only",
+            "sugar and phosphate",
+            "amino acids",
+            "lipids"
+          ],
+          "answer": 1,
+          "hint": "Structure.",
+          "explain": "Sugar–phosphate."
+        },
+        {
+          "q": "ATP is a…",
+          "options": [
+            "protein",
+            "phosphorylated nucleotide",
+            "lipid",
+            "polysaccharide"
+          ],
+          "answer": 1,
+          "hint": "ATP.",
+          "explain": "Nucleotide."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Helicase breaks the…",
+          "options": [
+            "phosphodiester bonds",
+            "peptide bonds",
+            "hydrogen bonds between bases",
+            "glycosidic bonds in sugars"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Unzips the double helix."
+        },
+        {
+          "q": "The bond joining nucleotides in a strand is a…",
+          "options": [
+            "peptide bond",
+            "glycosidic bond only",
+            "phosphodiester bond",
+            "hydrogen bond"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Backbone bond."
+        },
+        {
+          "q": "If DNA is 30% adenine, the percentage of guanine is…",
+          "options": [
+            "20%",
+            "30%",
+            "40%",
+            "70%"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "A = T = 30%, so G + C = 40%."
+        },
+        {
+          "q": "DNA ligase…",
+          "options": [
+            "unwinds DNA",
+            "joins DNA fragments",
+            "reads mRNA",
+            "makes ATP"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Seals the backbone."
+        },
+        {
+          "q": "ATP is hydrolysed by…",
+          "options": [
+            "ATP synthase",
+            "ATP hydrolase (ATPase)",
+            "DNA polymerase",
+            "amylase"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Releases energy."
+        },
+        {
+          "q": "ATP is made from ADP and Pi by…",
+          "options": [
+            "ATP hydrolase",
+            "helicase",
+            "ligase",
+            "ATP synthase"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Phosphorylation."
+        },
+        {
+          "q": "Guanine forms how many hydrogen bonds with cytosine?",
+          "options": [
+            "2",
+            "3",
+            "1",
+            "4"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "G≡C."
+        },
+        {
+          "q": "Okazaki fragments form on the…",
+          "options": [
+            "leading strand",
+            "lagging strand",
+            "mRNA",
+            "tRNA"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Discontinuous synthesis."
         }
       ]
     },
@@ -1011,6 +2972,224 @@
           "answer": 0,
           "hint": "Receptors.",
           "explain": "Cell recognition."
+        },
+        {
+          "q": "The fluid mosaic model describes membranes as…",
+          "options": [
+            "a rigid protein layer",
+            "a single lipid layer",
+            "cellulose sheets",
+            "a phospholipid bilayer with scattered proteins"
+          ],
+          "answer": 3,
+          "hint": "Model.",
+          "explain": "Fluid mosaic."
+        },
+        {
+          "q": "Water potential is measured in…",
+          "options": [
+            "joules",
+            "kPa",
+            "mol",
+            "°C"
+          ],
+          "answer": 1,
+          "hint": "Units.",
+          "explain": "Pressure."
+        },
+        {
+          "q": "Water moves from…",
+          "options": [
+            "higher (less negative) to lower water potential",
+            "lower to higher water potential",
+            "only with ATP",
+            "randomly"
+          ],
+          "answer": 0,
+          "hint": "Osmosis.",
+          "explain": "Down gradient."
+        },
+        {
+          "q": "Adding solute to water makes its water potential…",
+          "options": [
+            "more positive",
+            "more negative",
+            "zero",
+            "unchanged"
+          ],
+          "answer": 1,
+          "hint": "Solute potential.",
+          "explain": "Lower."
+        },
+        {
+          "q": "A plant cell in a hypertonic solution becomes…",
+          "options": [
+            "plasmolysed",
+            "turgid",
+            "burst",
+            "unchanged"
+          ],
+          "answer": 0,
+          "hint": "Plant cells.",
+          "explain": "Shrinks."
+        },
+        {
+          "q": "An animal cell in pure water may…",
+          "options": [
+            "plasmolyse",
+            "shrink",
+            "burst (lyse)",
+            "stay the same"
+          ],
+          "answer": 2,
+          "hint": "Animal cells.",
+          "explain": "Haemolysis."
+        },
+        {
+          "q": "Channel proteins allow…",
+          "options": [
+            "active transport only",
+            "bulk transport",
+            "no movement",
+            "passive movement of specific ions or molecules"
+          ],
+          "answer": 3,
+          "hint": "Proteins.",
+          "explain": "Pores."
+        },
+        {
+          "q": "Exocytosis is used to…",
+          "options": [
+            "take in large particles",
+            "diffuse oxygen",
+            "pump ions",
+            "secrete substances out of the cell"
+          ],
+          "answer": 3,
+          "hint": "Bulk transport.",
+          "explain": "Out."
+        },
+        {
+          "q": "Temperature increases membrane permeability by…",
+          "options": [
+            "freezing lipids",
+            "adding proteins",
+            "removing water",
+            "increasing fluidity and kinetic energy"
+          ],
+          "answer": 3,
+          "hint": "Factors.",
+          "explain": "Fluidity."
+        },
+        {
+          "q": "Co-transport of glucose with sodium occurs in…",
+          "options": [
+            "red blood cells only",
+            "xylem",
+            "neurones only",
+            "ileum epithelial cells"
+          ],
+          "answer": 3,
+          "hint": "Absorption.",
+          "explain": "Na⁺ gradient."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A plant cell in pure water becomes…",
+          "options": [
+            "plasmolysed",
+            "turgid",
+            "flaccid",
+            "lysed"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Cell wall resists bursting."
+        },
+        {
+          "q": "The rate of diffusion increases with…",
+          "options": [
+            "thicker membranes",
+            "a smaller gradient",
+            "lower temperature",
+            "a larger surface area"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Fick's law."
+        },
+        {
+          "q": "Phagocytosis is a type of…",
+          "options": [
+            "exocytosis",
+            "endocytosis",
+            "osmosis",
+            "diffusion"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Engulfing."
+        },
+        {
+          "q": "Ethanol increases membrane permeability by…",
+          "options": [
+            "adding proteins",
+            "dissolving lipids",
+            "cooling",
+            "thickening the bilayer"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Disrupts the bilayer."
+        },
+        {
+          "q": "Carrier proteins in active transport…",
+          "options": [
+            "move molecules without energy",
+            "change shape using ATP",
+            "only move water",
+            "never bind substrates"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Pumps."
+        },
+        {
+          "q": "Glycolipids act as…",
+          "options": [
+            "energy stores",
+            "enzymes only",
+            "cell recognition markers",
+            "carriers of oxygen"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Cell surface markers."
+        },
+        {
+          "q": "Two solutions with equal water potential are…",
+          "options": [
+            "isotonic",
+            "hypertonic",
+            "hypotonic",
+            "plasmolysed"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "No net movement."
+        },
+        {
+          "q": "Cell signalling often involves…",
+          "options": [
+            "cellulose",
+            "receptor proteins on the membrane",
+            "DNA leaving the nucleus",
+            "ribosomes outside the cell"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Ligand binding."
         }
       ]
     },
@@ -1109,6 +3288,224 @@
           "answer": 1,
           "hint": "Extra chromosome.",
           "explain": "Non-disjunction."
+        },
+        {
+          "q": "Mitosis is used for…",
+          "options": [
+            "making gametes",
+            "genetic variation only",
+            "fertilisation",
+            "growth and repair"
+          ],
+          "answer": 3,
+          "hint": "Roles.",
+          "explain": "Identical cells."
+        },
+        {
+          "q": "Prophase involves…",
+          "options": [
+            "chromatids separating",
+            "chromosomes condensing",
+            "cytoplasm dividing",
+            "DNA replicating"
+          ],
+          "answer": 1,
+          "hint": "Stages.",
+          "explain": "Condensing."
+        },
+        {
+          "q": "In anaphase, chromatids…",
+          "options": [
+            "line up at the equator",
+            "are pulled to opposite poles",
+            "condense",
+            "replicate"
+          ],
+          "answer": 1,
+          "hint": "Stages.",
+          "explain": "Separation."
+        },
+        {
+          "q": "Telophase involves…",
+          "options": [
+            "DNA replication",
+            "chromosomes aligning",
+            "nuclear envelopes reforming",
+            "crossing over"
+          ],
+          "answer": 2,
+          "hint": "Stages.",
+          "explain": "New nuclei."
+        },
+        {
+          "q": "Meiosis produces cells that are…",
+          "options": [
+            "diploid",
+            "triploid",
+            "identical to the parent",
+            "haploid"
+          ],
+          "answer": 3,
+          "hint": "Meiosis.",
+          "explain": "n."
+        },
+        {
+          "q": "Independent assortment creates variation by…",
+          "options": [
+            "random orientation of homologous pairs",
+            "DNA replication",
+            "cytokinesis",
+            "mitosis"
+          ],
+          "answer": 0,
+          "hint": "Meiosis.",
+          "explain": "Random."
+        },
+        {
+          "q": "Homologous chromosomes separate in…",
+          "options": [
+            "meiosis I",
+            "meiosis II",
+            "mitosis",
+            "interphase"
+          ],
+          "answer": 0,
+          "hint": "Meiosis.",
+          "explain": "First division."
+        },
+        {
+          "q": "Sister chromatids separate in…",
+          "options": [
+            "meiosis II (and mitosis anaphase)",
+            "meiosis I",
+            "prophase",
+            "interphase"
+          ],
+          "answer": 0,
+          "hint": "Meiosis.",
+          "explain": "Second division."
+        },
+        {
+          "q": "Cancer results from…",
+          "options": [
+            "uncontrolled cell division",
+            "too few mutations",
+            "meiosis",
+            "cell death"
+          ],
+          "answer": 0,
+          "hint": "Cell cycle.",
+          "explain": "Unregulated."
+        },
+        {
+          "q": "The spindle is made of…",
+          "options": [
+            "microtubules",
+            "DNA",
+            "cellulose",
+            "lipids"
+          ],
+          "answer": 0,
+          "hint": "Mitosis.",
+          "explain": "Tubulin."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The number of cells produced by meiosis from one cell is…",
+          "options": [
+            "2",
+            "1",
+            "8",
+            "4"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Two divisions."
+        },
+        {
+          "q": "The number of cells produced by mitosis from one cell is…",
+          "options": [
+            "2",
+            "4",
+            "1",
+            "8"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "One division."
+        },
+        {
+          "q": "A human gamete has how many chromosomes?",
+          "options": [
+            "46",
+            "92",
+            "23",
+            "22"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Haploid."
+        },
+        {
+          "q": "Chiasmata are points where…",
+          "options": [
+            "crossing over occurs",
+            "spindles attach",
+            "DNA replicates",
+            "cytokinesis begins"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Exchange points."
+        },
+        {
+          "q": "Down's syndrome is caused by…",
+          "options": [
+            "non-disjunction of chromosome 21",
+            "crossing over",
+            "a point mutation in insulin",
+            "mitosis"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Trisomy 21."
+        },
+        {
+          "q": "Cytokinesis is…",
+          "options": [
+            "division of the nucleus",
+            "DNA replication",
+            "chromosome condensing",
+            "division of the cytoplasm"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Final step."
+        },
+        {
+          "q": "Centromeres hold…",
+          "options": [
+            "sister chromatids together",
+            "homologous pairs apart",
+            "ribosomes",
+            "the nuclear envelope"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Joining point."
+        },
+        {
+          "q": "The mitotic index is…",
+          "options": [
+            "the number of chromosomes",
+            "the rate of meiosis",
+            "cell size",
+            "the proportion of cells undergoing mitosis"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Cells dividing ÷ total."
         }
       ]
     },
@@ -1207,6 +3604,224 @@
           "answer": 1,
           "hint": "Non-self.",
           "explain": "Antigens."
+        },
+        {
+          "q": "Phagocytes…",
+          "options": [
+            "make antibodies",
+            "engulf and digest pathogens",
+            "carry oxygen",
+            "clot blood"
+          ],
+          "answer": 1,
+          "hint": "Non-specific.",
+          "explain": "Engulf."
+        },
+        {
+          "q": "T helper cells…",
+          "options": [
+            "make antibodies",
+            "engulf bacteria",
+            "carry CO₂",
+            "activate B cells and other immune cells"
+          ],
+          "answer": 3,
+          "hint": "Specific immunity.",
+          "explain": "Coordinators."
+        },
+        {
+          "q": "Cytotoxic T cells…",
+          "options": [
+            "make antibodies",
+            "produce histamine",
+            "form clots",
+            "kill infected body cells"
+          ],
+          "answer": 3,
+          "hint": "Specific immunity.",
+          "explain": "Killers."
+        },
+        {
+          "q": "Memory cells provide…",
+          "options": [
+            "no protection",
+            "only non-specific defence",
+            "faster secondary responses",
+            "allergies"
+          ],
+          "answer": 2,
+          "hint": "Immunity.",
+          "explain": "Memory."
+        },
+        {
+          "q": "Vaccines contain…",
+          "options": [
+            "antibodies only",
+            "antibiotics",
+            "white blood cells",
+            "antigens from a pathogen"
+          ],
+          "answer": 3,
+          "hint": "Vaccines.",
+          "explain": "Antigens."
+        },
+        {
+          "q": "Active immunity involves…",
+          "options": [
+            "receiving antibodies",
+            "no antibodies",
+            "the body making its own antibodies",
+            "antibiotics"
+          ],
+          "answer": 2,
+          "hint": "Types.",
+          "explain": "Self-made."
+        },
+        {
+          "q": "Passive immunity involves…",
+          "options": [
+            "making antibodies",
+            "memory cells forming",
+            "lifelong protection",
+            "receiving ready-made antibodies"
+          ],
+          "answer": 3,
+          "hint": "Types.",
+          "explain": "Given."
+        },
+        {
+          "q": "Antibodies are shaped like a…",
+          "options": [
+            "X",
+            "O",
+            "straight line",
+            "Y"
+          ],
+          "answer": 3,
+          "hint": "Structure.",
+          "explain": "Y-shaped."
+        },
+        {
+          "q": "Agglutination is when antibodies…",
+          "options": [
+            "dissolve pathogens",
+            "clump pathogens together",
+            "make pathogens grow",
+            "ignore pathogens"
+          ],
+          "answer": 1,
+          "hint": "Antibody action.",
+          "explain": "Clumping."
+        },
+        {
+          "q": "Skin and stomach acid are part of…",
+          "options": [
+            "the specific immune response",
+            "vaccines",
+            "memory cells",
+            "non-specific defences"
+          ],
+          "answer": 3,
+          "hint": "Defences.",
+          "explain": "First line."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Plasma cells are derived from…",
+          "options": [
+            "T cells",
+            "phagocytes",
+            "red blood cells",
+            "B cells"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "They secrete antibodies."
+        },
+        {
+          "q": "The secondary immune response is…",
+          "options": [
+            "faster and larger",
+            "slower and smaller",
+            "the same as the primary",
+            "absent"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Memory cells."
+        },
+        {
+          "q": "Monoclonal antibodies are…",
+          "options": [
+            "identical antibodies from one B-cell clone",
+            "mixed antibodies",
+            "antigens",
+            "vaccines"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Single clone."
+        },
+        {
+          "q": "Antibiotics are ineffective against…",
+          "options": [
+            "bacteria",
+            "viruses",
+            "fungi only",
+            "all pathogens"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "No bacterial targets."
+        },
+        {
+          "q": "Inflammation increases…",
+          "options": [
+            "antibody destruction",
+            "blood flow to the infected area",
+            "red cell production only",
+            "insulin release"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Swelling and heat."
+        },
+        {
+          "q": "Antigenic variation in influenza means…",
+          "options": [
+            "new vaccines are needed often",
+            "one vaccine lasts forever",
+            "no immunity ever forms",
+            "antibiotics work"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Changing antigens."
+        },
+        {
+          "q": "Clonal selection is when…",
+          "options": [
+            "all cells divide",
+            "a specific lymphocyte divides after binding its antigen",
+            "phagocytes clone",
+            "red cells multiply"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Expansion of matching cells."
+        },
+        {
+          "q": "The variable region of an antibody…",
+          "options": [
+            "is the same in all antibodies",
+            "attaches to phagocytes only",
+            "has no role",
+            "binds a specific antigen"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Antigen-binding site."
         }
       ]
     },
@@ -1305,6 +3920,224 @@
           "answer": 0,
           "hint": "Leaf pores.",
           "explain": "Stomata."
+        },
+        {
+          "q": "During expiration, the diaphragm…",
+          "options": [
+            "contracts and flattens",
+            "relaxes and domes upward",
+            "stays still",
+            "moves sideways"
+          ],
+          "answer": 1,
+          "hint": "Breathing.",
+          "explain": "Relaxes."
+        },
+        {
+          "q": "During inspiration, the external intercostal muscles…",
+          "options": [
+            "relax",
+            "do nothing",
+            "tear",
+            "contract"
+          ],
+          "answer": 3,
+          "hint": "Breathing.",
+          "explain": "Raise ribs."
+        },
+        {
+          "q": "Gas exchange in mammals occurs in the…",
+          "options": [
+            "trachea",
+            "bronchi only",
+            "alveoli",
+            "larynx"
+          ],
+          "answer": 2,
+          "hint": "Lungs.",
+          "explain": "Alveoli."
+        },
+        {
+          "q": "Tidal volume is…",
+          "options": [
+            "total lung capacity",
+            "the volume of air breathed in or out in a normal breath",
+            "residual volume",
+            "vital capacity"
+          ],
+          "answer": 1,
+          "hint": "Terms.",
+          "explain": "Normal breath."
+        },
+        {
+          "q": "Pulmonary ventilation rate =",
+          "options": [
+            "tidal volume ÷ rate",
+            "vital capacity × rate",
+            "tidal volume × breathing rate",
+            "residual volume + rate"
+          ],
+          "answer": 2,
+          "hint": "Formula.",
+          "explain": "PVR."
+        },
+        {
+          "q": "Fish gills have…",
+          "options": [
+            "filaments and lamellae",
+            "alveoli",
+            "tracheae",
+            "stomata"
+          ],
+          "answer": 0,
+          "hint": "Fish.",
+          "explain": "Lamellae."
+        },
+        {
+          "q": "Insect tracheoles deliver oxygen…",
+          "options": [
+            "directly to tissues",
+            "through blood",
+            "through the skin only",
+            "through lungs"
+          ],
+          "answer": 0,
+          "hint": "Insects.",
+          "explain": "Direct."
+        },
+        {
+          "q": "In plants, gas exchange occurs mainly through…",
+          "options": [
+            "xylem",
+            "phloem",
+            "root hairs only",
+            "stomata"
+          ],
+          "answer": 3,
+          "hint": "Plants.",
+          "explain": "Leaf pores."
+        },
+        {
+          "q": "Surfactant in alveoli…",
+          "options": [
+            "increases mucus",
+            "blocks oxygen",
+            "reduces surface tension",
+            "digests bacteria"
+          ],
+          "answer": 2,
+          "hint": "Lungs.",
+          "explain": "Prevents collapse."
+        },
+        {
+          "q": "Smoking damages…",
+          "options": [
+            "the heart valves only",
+            "cilia in the airways",
+            "kidneys only",
+            "bones"
+          ],
+          "answer": 1,
+          "hint": "Disease.",
+          "explain": "Cilia."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A spirometer measures…",
+          "options": [
+            "blood pressure",
+            "lung volumes",
+            "heart rate",
+            "glucose levels"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Breathing volumes."
+        },
+        {
+          "q": "Tidal volume 0.5 dm³ and 12 breaths per minute give PVR of…",
+          "options": [
+            "6 dm³/min",
+            "0.04 dm³/min",
+            "12.5 dm³/min",
+            "24 dm³/min"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "0.5 × 12."
+        },
+        {
+          "q": "Fibrosis reduces gas exchange by…",
+          "options": [
+            "thickening alveolar walls",
+            "widening alveoli",
+            "increasing surface area",
+            "improving elasticity"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Scar tissue."
+        },
+        {
+          "q": "Asthma narrows the…",
+          "options": [
+            "alveoli",
+            "bronchioles",
+            "trachea only",
+            "capillaries"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Airway constriction."
+        },
+        {
+          "q": "Spiracles in insects can close to…",
+          "options": [
+            "reduce water loss",
+            "increase oxygen uptake",
+            "release CO₂ only",
+            "digest food"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Water conservation."
+        },
+        {
+          "q": "Cartilage rings in the trachea…",
+          "options": [
+            "keep the airway open",
+            "exchange gases",
+            "produce mucus",
+            "filter blood"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Support."
+        },
+        {
+          "q": "The concentration gradient in alveoli is maintained by…",
+          "options": [
+            "thick walls",
+            "few capillaries",
+            "ventilation and blood flow",
+            "low oxygen intake"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Keeps diffusion going."
+        },
+        {
+          "q": "Vital capacity is the…",
+          "options": [
+            "normal breath volume",
+            "maximum volume of air that can be breathed out after a deep breath in",
+            "air left in lungs",
+            "air in the trachea"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Maximum exchange."
         }
       ]
     },
@@ -1403,6 +4236,224 @@
           "answer": 3,
           "hint": "Arterial end.",
           "explain": "Hydrostatic pressure."
+        },
+        {
+          "q": "The cardiac cycle includes systole and…",
+          "options": [
+            "diastole",
+            "ventilation",
+            "peristalsis",
+            "osmosis"
+          ],
+          "answer": 0,
+          "hint": "Cycle.",
+          "explain": "Relaxation."
+        },
+        {
+          "q": "Atrioventricular valves prevent backflow from…",
+          "options": [
+            "ventricles to atria",
+            "atria to veins",
+            "arteries to ventricles",
+            "capillaries to arteries"
+          ],
+          "answer": 0,
+          "hint": "Valves.",
+          "explain": "AV valves."
+        },
+        {
+          "q": "Semilunar valves are found in the…",
+          "options": [
+            "aorta and pulmonary artery",
+            "atria",
+            "veins only",
+            "capillaries"
+          ],
+          "answer": 0,
+          "hint": "Valves.",
+          "explain": "Arteries."
+        },
+        {
+          "q": "Cardiac output =",
+          "options": [
+            "stroke volume ÷ heart rate",
+            "heart rate − stroke volume",
+            "stroke volume × heart rate",
+            "blood pressure × rate"
+          ],
+          "answer": 2,
+          "hint": "Formula.",
+          "explain": "CO."
+        },
+        {
+          "q": "The Bohr effect means haemoglobin releases more oxygen where…",
+          "options": [
+            "CO₂ is low",
+            "oxygen is high",
+            "temperature is very low",
+            "CO₂ concentration is high"
+          ],
+          "answer": 3,
+          "hint": "Oxygen dissociation.",
+          "explain": "Right shift."
+        },
+        {
+          "q": "The AVN delays the impulse to allow…",
+          "options": [
+            "atria to empty before ventricles contract",
+            "ventricles to contract first",
+            "valves to open",
+            "blood to clot"
+          ],
+          "answer": 0,
+          "hint": "Conduction.",
+          "explain": "Delay."
+        },
+        {
+          "q": "The bundle of His carries impulses to the…",
+          "options": [
+            "atria",
+            "SAN",
+            "veins",
+            "ventricle apex via Purkyne fibres"
+          ],
+          "answer": 3,
+          "hint": "Conduction.",
+          "explain": "Down the septum."
+        },
+        {
+          "q": "Tissue fluid returns to the blood mainly at the…",
+          "options": [
+            "arterial end",
+            "heart directly",
+            "venous end of capillaries",
+            "lungs only"
+          ],
+          "answer": 2,
+          "hint": "Tissue fluid.",
+          "explain": "Oncotic pressure."
+        },
+        {
+          "q": "Excess tissue fluid is drained by the…",
+          "options": [
+            "arteries",
+            "kidneys only",
+            "lymphatic system",
+            "heart"
+          ],
+          "answer": 2,
+          "hint": "Lymph.",
+          "explain": "Lymph vessels."
+        },
+        {
+          "q": "An ECG records…",
+          "options": [
+            "blood glucose",
+            "lung volumes",
+            "brain waves",
+            "electrical activity of the heart"
+          ],
+          "answer": 3,
+          "hint": "Heart.",
+          "explain": "Electrical."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Stroke volume 70 cm³ and heart rate 72 bpm give cardiac output of…",
+          "options": [
+            "5,040 cm³/min",
+            "142 cm³/min",
+            "0.97 cm³/min",
+            "504 cm³/min"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "70 × 72."
+        },
+        {
+          "q": "Blood pressure is highest in the…",
+          "options": [
+            "aorta",
+            "veins",
+            "capillaries",
+            "vena cava"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Close to the left ventricle."
+        },
+        {
+          "q": "Haemoglobin with oxygen is called…",
+          "options": [
+            "carbaminohaemoglobin",
+            "oxyhaemoglobin",
+            "myoglobin",
+            "methaemoglobin"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "HbO₂."
+        },
+        {
+          "q": "The SAN is located in the…",
+          "options": [
+            "right atrium",
+            "left ventricle",
+            "aorta",
+            "septum base"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Pacemaker site."
+        },
+        {
+          "q": "Myoglobin has a higher affinity for oxygen than haemoglobin, so it…",
+          "options": [
+            "releases oxygen easily in lungs",
+            "carries CO₂",
+            "makes ATP",
+            "stores oxygen in muscles"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Oxygen reserve."
+        },
+        {
+          "q": "Atherosclerosis is…",
+          "options": [
+            "widening of veins",
+            "the build-up of fatty plaques in arteries",
+            "a valve infection",
+            "low blood pressure"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Artery disease."
+        },
+        {
+          "q": "Most CO₂ is carried in blood as…",
+          "options": [
+            "carbaminohaemoglobin only",
+            "dissolved gas only",
+            "hydrogencarbonate ions",
+            "carbon monoxide"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "HCO₃⁻."
+        },
+        {
+          "q": "Ventricular systole forces blood into the…",
+          "options": [
+            "atria",
+            "arteries",
+            "veins",
+            "lymph vessels"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Contraction."
         }
       ]
     },
@@ -1501,6 +4552,224 @@
           "answer": 3,
           "hint": "Dry.",
           "explain": "Xerophytes."
+        },
+        {
+          "q": "Cohesion between water molecules is due to…",
+          "options": [
+            "ionic bonds",
+            "hydrogen bonds",
+            "peptide bonds",
+            "covalent bonds between molecules"
+          ],
+          "answer": 1,
+          "hint": "Water.",
+          "explain": "H-bonds."
+        },
+        {
+          "q": "Transpiration pull depends on…",
+          "options": [
+            "photosynthesis only",
+            "root pressure only",
+            "evaporation from leaves",
+            "phloem pressure"
+          ],
+          "answer": 2,
+          "hint": "Mechanism.",
+          "explain": "Tension."
+        },
+        {
+          "q": "The apoplast pathway moves water through…",
+          "options": [
+            "cell walls",
+            "cytoplasm",
+            "vacuoles",
+            "plasmodesmata only"
+          ],
+          "answer": 0,
+          "hint": "Pathways.",
+          "explain": "Walls."
+        },
+        {
+          "q": "The symplast pathway moves water through…",
+          "options": [
+            "cell walls only",
+            "xylem only",
+            "air spaces",
+            "cytoplasm via plasmodesmata"
+          ],
+          "answer": 3,
+          "hint": "Pathways.",
+          "explain": "Cytoplasm."
+        },
+        {
+          "q": "Translocation is…",
+          "options": [
+            "movement of sucrose in phloem",
+            "water movement in xylem",
+            "gas exchange",
+            "transpiration"
+          ],
+          "answer": 0,
+          "hint": "Phloem.",
+          "explain": "Sugar transport."
+        },
+        {
+          "q": "The mass flow hypothesis explains…",
+          "options": [
+            "transpiration",
+            "photosynthesis",
+            "osmosis in roots only",
+            "translocation"
+          ],
+          "answer": 3,
+          "hint": "Phloem.",
+          "explain": "Pressure flow."
+        },
+        {
+          "q": "A source in translocation is a…",
+          "options": [
+            "region that produces sugars, e.g. leaves",
+            "region that uses sugars",
+            "root hair",
+            "xylem vessel"
+          ],
+          "answer": 0,
+          "hint": "Translocation.",
+          "explain": "Leaves."
+        },
+        {
+          "q": "Factors increasing transpiration include…",
+          "options": [
+            "high humidity",
+            "high temperature and wind",
+            "darkness",
+            "cold still air"
+          ],
+          "answer": 1,
+          "hint": "Factors.",
+          "explain": "Evaporation."
+        },
+        {
+          "q": "Xylem vessels are strengthened by…",
+          "options": [
+            "lignin",
+            "cellulose only",
+            "suberin only",
+            "chitin"
+          ],
+          "answer": 0,
+          "hint": "Structure.",
+          "explain": "Lignin."
+        },
+        {
+          "q": "Companion cells…",
+          "options": [
+            "carry water",
+            "make lignin",
+            "support sieve tube elements with ATP",
+            "form stomata"
+          ],
+          "answer": 2,
+          "hint": "Phloem.",
+          "explain": "Metabolic support."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Water travels up xylem as a continuous column due to…",
+          "options": [
+            "active transport",
+            "gravity",
+            "cohesion and adhesion",
+            "phloem pressure"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Cohesion–tension."
+        },
+        {
+          "q": "Root pressure is caused by…",
+          "options": [
+            "active transport of ions into xylem",
+            "evaporation from leaves",
+            "photosynthesis",
+            "transpiration"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Osmotic push."
+        },
+        {
+          "q": "Xerophytes are plants adapted to…",
+          "options": [
+            "wet conditions",
+            "salty water only",
+            "cold only",
+            "dry conditions"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Water conservation."
+        },
+        {
+          "q": "The endodermis forces water into the…",
+          "options": [
+            "symplast pathway",
+            "apoplast pathway",
+            "phloem",
+            "air spaces"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Casparian strip effect."
+        },
+        {
+          "q": "Sieve tube elements lack…",
+          "options": [
+            "cytoplasm",
+            "cell walls",
+            "a nucleus",
+            "sieve plates"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Hollow-ish tubes."
+        },
+        {
+          "q": "High humidity reduces transpiration because…",
+          "options": [
+            "stomata open wider",
+            "the water potential gradient is smaller",
+            "temperature rises",
+            "wind speed increases"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Less diffusion."
+        },
+        {
+          "q": "Ringing a tree (removing a ring of bark) blocks…",
+          "options": [
+            "xylem",
+            "stomata",
+            "roots",
+            "phloem"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Phloem lies in bark."
+        },
+        {
+          "q": "Hydrophytes are adapted to…",
+          "options": [
+            "dry deserts",
+            "salt marshes only",
+            "living in water",
+            "ice"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Water plants."
         }
       ]
     },
@@ -1599,6 +4868,224 @@
           "answer": 2,
           "hint": "Pathway.",
           "explain": "C4 plant."
+        },
+        {
+          "q": "The light-dependent reaction occurs in the…",
+          "options": [
+            "thylakoid membranes",
+            "stroma",
+            "cytoplasm",
+            "mitochondria"
+          ],
+          "answer": 0,
+          "hint": "Location.",
+          "explain": "Thylakoids."
+        },
+        {
+          "q": "RuBP combines with CO₂ to form…",
+          "options": [
+            "glucose directly",
+            "two molecules of GP",
+            "oxygen",
+            "ATP"
+          ],
+          "answer": 1,
+          "hint": "Calvin cycle.",
+          "explain": "GP."
+        },
+        {
+          "q": "GP is reduced to…",
+          "options": [
+            "RuBP directly",
+            "glucose directly",
+            "CO₂",
+            "triose phosphate (TP)"
+          ],
+          "answer": 3,
+          "hint": "Calvin cycle.",
+          "explain": "TP."
+        },
+        {
+          "q": "Cyclic photophosphorylation produces…",
+          "options": [
+            "ATP and NADPH",
+            "ATP only",
+            "oxygen",
+            "glucose"
+          ],
+          "answer": 1,
+          "hint": "Light reactions.",
+          "explain": "ATP only."
+        },
+        {
+          "q": "Photosystems contain…",
+          "options": [
+            "ribosomes",
+            "DNA",
+            "chlorophyll and accessory pigments",
+            "glucose"
+          ],
+          "answer": 2,
+          "hint": "Pigments.",
+          "explain": "Antenna complexes."
+        },
+        {
+          "q": "Electrons excited by light pass along…",
+          "options": [
+            "the phloem",
+            "an electron transport chain",
+            "the xylem",
+            "ribosomes"
+          ],
+          "answer": 1,
+          "hint": "Light reactions.",
+          "explain": "ETC."
+        },
+        {
+          "q": "ATP synthase in chloroplasts is driven by…",
+          "options": [
+            "glucose",
+            "a proton gradient",
+            "oxygen",
+            "DNA"
+          ],
+          "answer": 1,
+          "hint": "Chemiosmosis.",
+          "explain": "H⁺ flow."
+        },
+        {
+          "q": "Limiting factors of photosynthesis include…",
+          "options": [
+            "oxygen only",
+            "soil colour",
+            "wind direction only",
+            "light intensity, CO₂ and temperature"
+          ],
+          "answer": 3,
+          "hint": "Factors.",
+          "explain": "Three main."
+        },
+        {
+          "q": "Greenhouse growers add CO₂ to…",
+          "options": [
+            "reduce yield",
+            "increase photosynthesis",
+            "cool plants",
+            "kill pests only"
+          ],
+          "answer": 1,
+          "hint": "Applications.",
+          "explain": "Raise rate."
+        },
+        {
+          "q": "Chromatography of leaf pigments separates…",
+          "options": [
+            "proteins",
+            "DNA",
+            "chlorophylls and carotenoids",
+            "starch"
+          ],
+          "answer": 2,
+          "hint": "Practical.",
+          "explain": "Pigments."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The Calvin cycle needs ATP and…",
+          "options": [
+            "oxygen",
+            "glucose",
+            "lactate",
+            "reduced NADP"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Light-independent stage."
+        },
+        {
+          "q": "RuBP is regenerated using…",
+          "options": [
+            "NADPH only",
+            "oxygen",
+            "water",
+            "ATP"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Phosphorylation."
+        },
+        {
+          "q": "In low light, the limiting factor is…",
+          "options": [
+            "CO₂",
+            "light intensity",
+            "temperature",
+            "water only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Not enough light."
+        },
+        {
+          "q": "The stroma is the site of…",
+          "options": [
+            "the light-dependent reaction",
+            "the Calvin cycle",
+            "glycolysis",
+            "photolysis"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Fluid of the chloroplast."
+        },
+        {
+          "q": "Photorespiration occurs when rubisco binds…",
+          "options": [
+            "oxygen instead of CO₂",
+            "glucose",
+            "water",
+            "nitrogen"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Wasteful process."
+        },
+        {
+          "q": "The Rf value in chromatography =",
+          "options": [
+            "distance moved by pigment ÷ distance moved by solvent",
+            "solvent ÷ pigment",
+            "pigment × solvent",
+            "pigment − solvent"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Ratio."
+        },
+        {
+          "q": "Accessory pigments…",
+          "options": [
+            "block photosynthesis",
+            "store starch",
+            "absorb wavelengths chlorophyll a cannot",
+            "make glucose"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Broaden absorption."
+        },
+        {
+          "q": "Water's role in non-cyclic photophosphorylation is to…",
+          "options": [
+            "fix CO₂",
+            "replace electrons lost by photosystem II",
+            "make RuBP",
+            "carry ATP"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Photolysis supplies electrons."
         }
       ]
     },
@@ -1697,6 +5184,224 @@
           "answer": 3,
           "hint": "Inside.",
           "explain": "Matrix."
+        },
+        {
+          "q": "Glycolysis converts glucose to…",
+          "options": [
+            "two pyruvate",
+            "lactate directly",
+            "acetyl CoA",
+            "CO₂ only"
+          ],
+          "answer": 0,
+          "hint": "Glycolysis.",
+          "explain": "Pyruvate."
+        },
+        {
+          "q": "The net ATP gain from glycolysis is…",
+          "options": [
+            "38 ATP",
+            "4 ATP",
+            "0 ATP",
+            "2 ATP"
+          ],
+          "answer": 3,
+          "hint": "Glycolysis.",
+          "explain": "Net 2."
+        },
+        {
+          "q": "Oxidative phosphorylation occurs on the…",
+          "options": [
+            "outer membrane",
+            "inner mitochondrial membrane (cristae)",
+            "matrix",
+            "cytoplasm"
+          ],
+          "answer": 1,
+          "hint": "Location.",
+          "explain": "Cristae."
+        },
+        {
+          "q": "The final electron acceptor in aerobic respiration is…",
+          "options": [
+            "NAD",
+            "carbon dioxide",
+            "oxygen",
+            "glucose"
+          ],
+          "answer": 2,
+          "hint": "ETC.",
+          "explain": "O₂."
+        },
+        {
+          "q": "Lactate fermentation regenerates…",
+          "options": [
+            "NAD",
+            "ATP directly",
+            "glucose",
+            "oxygen"
+          ],
+          "answer": 0,
+          "hint": "Anaerobic.",
+          "explain": "NAD."
+        },
+        {
+          "q": "The link reaction occurs in the…",
+          "options": [
+            "mitochondrial matrix",
+            "cytoplasm",
+            "cristae",
+            "nucleus"
+          ],
+          "answer": 0,
+          "hint": "Location.",
+          "explain": "Matrix."
+        },
+        {
+          "q": "RQ =",
+          "options": [
+            "O₂ ÷ CO₂",
+            "CO₂ × O₂",
+            "ATP ÷ O₂",
+            "CO₂ produced ÷ O₂ consumed"
+          ],
+          "answer": 3,
+          "hint": "Formula.",
+          "explain": "RQ."
+        },
+        {
+          "q": "An RQ of 1.0 suggests the substrate is…",
+          "options": [
+            "lipid",
+            "protein",
+            "carbohydrate",
+            "nucleic acid"
+          ],
+          "answer": 2,
+          "hint": "RQ.",
+          "explain": "Glucose."
+        },
+        {
+          "q": "Respirometers measure…",
+          "options": [
+            "sugar levels",
+            "oxygen uptake",
+            "light intensity",
+            "blood pressure"
+          ],
+          "answer": 1,
+          "hint": "Practical.",
+          "explain": "O₂ use."
+        },
+        {
+          "q": "Decarboxylation releases…",
+          "options": [
+            "O₂",
+            "H₂O",
+            "glucose",
+            "CO₂"
+          ],
+          "answer": 3,
+          "hint": "Krebs.",
+          "explain": "CO₂."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "One turn of the Krebs cycle releases how many CO₂ molecules?",
+          "options": [
+            "1",
+            "3",
+            "2",
+            "6"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Two decarboxylations per acetyl group."
+        },
+        {
+          "q": "Anaerobic respiration in yeast produces ethanol and…",
+          "options": [
+            "CO₂",
+            "lactate",
+            "oxygen",
+            "water"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Alcoholic fermentation."
+        },
+        {
+          "q": "Cyanide stops respiration by…",
+          "options": [
+            "inhibiting the electron transport chain",
+            "speeding up glycolysis",
+            "adding oxygen",
+            "making ATP"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Blocks cytochrome oxidase."
+        },
+        {
+          "q": "An RQ of about 0.9 suggests the substrate is…",
+          "options": [
+            "protein",
+            "carbohydrate",
+            "lipid",
+            "pure glucose"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Typical protein value."
+        },
+        {
+          "q": "Glycolysis does not require…",
+          "options": [
+            "oxygen",
+            "ATP to start",
+            "enzymes",
+            "glucose"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Anaerobic stage."
+        },
+        {
+          "q": "Reduced NAD carries…",
+          "options": [
+            "oxygen",
+            "CO₂",
+            "hydrogen (electrons) to the ETC",
+            "glucose"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Electron carrier."
+        },
+        {
+          "q": "Oxygen debt is repaid by…",
+          "options": [
+            "storing more lactate",
+            "stopping breathing",
+            "making glucose in muscles",
+            "oxidising lactate after exercise"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Excess post-exercise O₂."
+        },
+        {
+          "q": "The approximate theoretical ATP yield per glucose in aerobic respiration is…",
+          "options": [
+            "2 ATP",
+            "4 ATP",
+            "100 ATP",
+            "about 32–38 ATP"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Mostly from oxidative phosphorylation."
         }
       ]
     },
@@ -1795,6 +5500,224 @@
           "answer": 0,
           "hint": "Myelin.",
           "explain": "Saltatory conduction."
+        },
+        {
+          "q": "A motor neurone carries impulses from the CNS to…",
+          "options": [
+            "effectors",
+            "receptors",
+            "the brain only",
+            "sensory neurones"
+          ],
+          "answer": 0,
+          "hint": "Neurones.",
+          "explain": "Muscles/glands."
+        },
+        {
+          "q": "Repolarisation is caused by…",
+          "options": [
+            "Na⁺ ions moving in",
+            "Ca²⁺ entering",
+            "Cl⁻ leaving",
+            "K⁺ ions moving out"
+          ],
+          "answer": 3,
+          "hint": "Action potential.",
+          "explain": "K⁺ out."
+        },
+        {
+          "q": "The refractory period ensures impulses…",
+          "options": [
+            "travel backwards",
+            "stop immediately",
+            "double in speed",
+            "travel in one direction"
+          ],
+          "answer": 3,
+          "hint": "Action potential.",
+          "explain": "One-way."
+        },
+        {
+          "q": "An action potential is…",
+          "options": [
+            "graded",
+            "all-or-nothing",
+            "always weak",
+            "random size"
+          ],
+          "answer": 1,
+          "hint": "Properties.",
+          "explain": "Threshold."
+        },
+        {
+          "q": "Myelin increases impulse speed by…",
+          "options": [
+            "slowing ions",
+            "adding synapses",
+            "saltatory conduction",
+            "blocking nodes"
+          ],
+          "answer": 2,
+          "hint": "Myelin.",
+          "explain": "Jumping."
+        },
+        {
+          "q": "At a synapse, neurotransmitters cross the…",
+          "options": [
+            "axon",
+            "myelin sheath",
+            "synaptic cleft",
+            "dendrite core"
+          ],
+          "answer": 2,
+          "hint": "Synapses.",
+          "explain": "Gap."
+        },
+        {
+          "q": "A sarcomere shortens when…",
+          "options": [
+            "myosin breaks down",
+            "actin lengthens",
+            "ATP is absent",
+            "actin slides over myosin"
+          ],
+          "answer": 3,
+          "hint": "Muscle.",
+          "explain": "Sliding filament."
+        },
+        {
+          "q": "ATP is needed in muscle contraction for…",
+          "options": [
+            "detaching myosin heads from actin",
+            "making calcium",
+            "building bones",
+            "storing glycogen only"
+          ],
+          "answer": 0,
+          "hint": "Muscle.",
+          "explain": "Cross-bridge cycling."
+        },
+        {
+          "q": "The neuromuscular junction is a synapse between…",
+          "options": [
+            "a motor neurone and a muscle fibre",
+            "two sensory neurones",
+            "a receptor and the brain",
+            "two muscle fibres"
+          ],
+          "answer": 0,
+          "hint": "Junctions.",
+          "explain": "Neurone–muscle."
+        },
+        {
+          "q": "The sodium–potassium pump moves…",
+          "options": [
+            "2 Na⁺ out and 3 K⁺ in",
+            "3 Na⁺ out and 2 K⁺ in",
+            "Na⁺ in only",
+            "K⁺ out only"
+          ],
+          "answer": 1,
+          "hint": "Resting potential.",
+          "explain": "3:2."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The threshold potential is about…",
+          "options": [
+            "+40 mV",
+            "−55 mV",
+            "−90 mV",
+            "0 mV"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Point of firing."
+        },
+        {
+          "q": "The peak of an action potential is about…",
+          "options": [
+            "−70 mV",
+            "+40 mV",
+            "−55 mV",
+            "0 mV"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Depolarised."
+        },
+        {
+          "q": "Calcium ions enter the presynaptic knob, causing…",
+          "options": [
+            "myelin to form",
+            "impulses to stop",
+            "potassium to enter",
+            "vesicles to release neurotransmitter"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Exocytosis trigger."
+        },
+        {
+          "q": "Tropomyosin blocks…",
+          "options": [
+            "ATP",
+            "sodium channels",
+            "myosin-binding sites on actin",
+            "calcium pumps"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Regulates contraction."
+        },
+        {
+          "q": "Wider axons conduct impulses…",
+          "options": [
+            "faster",
+            "slower",
+            "at the same speed",
+            "only backwards"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Less resistance."
+        },
+        {
+          "q": "Summation at synapses can be…",
+          "options": [
+            "spatial or temporal",
+            "only spatial",
+            "only random",
+            "impossible"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Combining inputs."
+        },
+        {
+          "q": "Inhibitory synapses cause…",
+          "options": [
+            "hyperpolarisation",
+            "depolarisation",
+            "muscle contraction",
+            "more Na⁺ entry"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Harder to fire."
+        },
+        {
+          "q": "Slow-twitch muscle fibres are adapted for…",
+          "options": [
+            "short bursts of power",
+            "no respiration",
+            "endurance",
+            "storing calcium only"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Aerobic, many mitochondria."
         }
       ]
     },
@@ -1893,6 +5816,224 @@
           "answer": 0,
           "hint": "Thermostat.",
           "explain": "Hypothalamus."
+        },
+        {
+          "q": "Homeostasis is…",
+          "options": [
+            "changing body temperature randomly",
+            "digestion",
+            "maintaining a constant internal environment",
+            "reproduction"
+          ],
+          "answer": 2,
+          "hint": "Definition.",
+          "explain": "Stability."
+        },
+        {
+          "q": "Negative feedback…",
+          "options": [
+            "amplifies a change",
+            "has no effect",
+            "reverses a change back towards normal",
+            "stops all hormones"
+          ],
+          "answer": 2,
+          "hint": "Control.",
+          "explain": "Corrective."
+        },
+        {
+          "q": "Glucagon is released when blood glucose is…",
+          "options": [
+            "low",
+            "high",
+            "normal",
+            "zero only"
+          ],
+          "answer": 0,
+          "hint": "Glucose control.",
+          "explain": "Low."
+        },
+        {
+          "q": "Insulin causes…",
+          "options": [
+            "glycogen breakdown",
+            "higher blood glucose",
+            "glucose uptake by cells and glycogenesis",
+            "fat breakdown only"
+          ],
+          "answer": 2,
+          "hint": "Glucose control.",
+          "explain": "Lowers glucose."
+        },
+        {
+          "q": "ADH increases the permeability of the…",
+          "options": [
+            "collecting ducts to water",
+            "glomerulus",
+            "Bowman's capsule",
+            "ureter"
+          ],
+          "answer": 0,
+          "hint": "Kidneys.",
+          "explain": "Aquaporins."
+        },
+        {
+          "q": "Selective reabsorption of glucose occurs in the…",
+          "options": [
+            "loop of Henle only",
+            "collecting duct",
+            "bladder",
+            "proximal convoluted tubule"
+          ],
+          "answer": 3,
+          "hint": "Kidneys.",
+          "explain": "PCT."
+        },
+        {
+          "q": "Type 1 diabetes is caused by…",
+          "options": [
+            "failure to produce insulin",
+            "too much insulin",
+            "resistance to glucagon",
+            "eating sugar only"
+          ],
+          "answer": 0,
+          "hint": "Diabetes.",
+          "explain": "No insulin."
+        },
+        {
+          "q": "Vasodilation in skin helps to…",
+          "options": [
+            "lose heat",
+            "gain heat",
+            "store water",
+            "make sweat stop"
+          ],
+          "answer": 0,
+          "hint": "Thermoregulation.",
+          "explain": "Heat loss."
+        },
+        {
+          "q": "The loop of Henle creates…",
+          "options": [
+            "a high solute concentration in the medulla",
+            "urine directly",
+            "glucose",
+            "red blood cells"
+          ],
+          "answer": 0,
+          "hint": "Kidneys.",
+          "explain": "Concentration gradient."
+        },
+        {
+          "q": "Adrenaline is secreted by the…",
+          "options": [
+            "pancreas",
+            "pituitary",
+            "thyroid",
+            "adrenal glands"
+          ],
+          "answer": 3,
+          "hint": "Hormones.",
+          "explain": "Adrenals."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Glycogenesis is the conversion of…",
+          "options": [
+            "glycogen to glucose",
+            "fats to glucose",
+            "glucose to glycogen",
+            "protein to fat"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Storage."
+        },
+        {
+          "q": "Gluconeogenesis makes glucose from…",
+          "options": [
+            "glycogen",
+            "starch",
+            "non-carbohydrate sources",
+            "cellulose"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "E.g. amino acids."
+        },
+        {
+          "q": "Type 2 diabetes is often linked to…",
+          "options": [
+            "lack of glucagon",
+            "excess ADH",
+            "low adrenaline",
+            "insulin resistance"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Cells don't respond."
+        },
+        {
+          "q": "Dehydration causes ADH release to…",
+          "options": [
+            "decrease",
+            "stop",
+            "stay the same",
+            "increase"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Conserve water."
+        },
+        {
+          "q": "Shivering helps to…",
+          "options": [
+            "lose heat",
+            "reduce metabolism",
+            "generate heat",
+            "sweat more"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Muscle contraction."
+        },
+        {
+          "q": "Insulin is produced by which cells of the islets of Langerhans?",
+          "options": [
+            "α cells",
+            "δ cells only",
+            "liver cells",
+            "β cells"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Pancreatic β cells."
+        },
+        {
+          "q": "The glomerular filtrate does not normally contain…",
+          "options": [
+            "glucose",
+            "water",
+            "blood cells and large proteins",
+            "urea"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Too big to filter."
+        },
+        {
+          "q": "Positive feedback is seen in…",
+          "options": [
+            "blood glucose control",
+            "oxytocin during childbirth",
+            "temperature control",
+            "water balance"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Amplifies change."
         }
       ]
     },
@@ -1991,6 +6132,224 @@
           "answer": 1,
           "hint": "Redundant.",
           "explain": "Several codons per amino acid."
+        },
+        {
+          "q": "RNA polymerase…",
+          "options": [
+            "makes mRNA from a DNA template",
+            "joins amino acids",
+            "unwinds proteins",
+            "cuts introns"
+          ],
+          "answer": 0,
+          "hint": "Transcription.",
+          "explain": "Enzyme."
+        },
+        {
+          "q": "Translation occurs on…",
+          "options": [
+            "the nucleus membrane only",
+            "mitochondria only",
+            "the Golgi",
+            "ribosomes in the cytoplasm"
+          ],
+          "answer": 3,
+          "hint": "Location.",
+          "explain": "Ribosomes."
+        },
+        {
+          "q": "An anticodon is found on…",
+          "options": [
+            "mRNA",
+            "tRNA",
+            "DNA",
+            "rRNA only"
+          ],
+          "answer": 1,
+          "hint": "tRNA.",
+          "explain": "Complementary to codon."
+        },
+        {
+          "q": "Exons are…",
+          "options": [
+            "coding regions of genes",
+            "removed during splicing",
+            "non-coding always",
+            "found only in bacteria"
+          ],
+          "answer": 0,
+          "hint": "Genes.",
+          "explain": "Expressed."
+        },
+        {
+          "q": "A substitution mutation may be silent because…",
+          "options": [
+            "all codons code for one amino acid",
+            "DNA has no code",
+            "proteins never change",
+            "the code is degenerate"
+          ],
+          "answer": 3,
+          "hint": "Mutations.",
+          "explain": "Same amino acid."
+        },
+        {
+          "q": "Stop codons…",
+          "options": [
+            "start transcription",
+            "code for methionine",
+            "bind ribosomes only",
+            "end translation"
+          ],
+          "answer": 3,
+          "hint": "Code.",
+          "explain": "Terminate."
+        },
+        {
+          "q": "Transcription factors…",
+          "options": [
+            "translate mRNA",
+            "control whether genes are transcribed",
+            "make ribosomes",
+            "digest proteins"
+          ],
+          "answer": 1,
+          "hint": "Gene regulation.",
+          "explain": "Switch genes."
+        },
+        {
+          "q": "The lac operon in bacteria is switched on by…",
+          "options": [
+            "glucose",
+            "lactose",
+            "ATP",
+            "oxygen"
+          ],
+          "answer": 1,
+          "hint": "Gene regulation.",
+          "explain": "Inducer."
+        },
+        {
+          "q": "Epigenetic changes include…",
+          "options": [
+            "DNA methylation",
+            "base substitution",
+            "chromosome deletion",
+            "new alleles"
+          ],
+          "answer": 0,
+          "hint": "Regulation.",
+          "explain": "Methylation."
+        },
+        {
+          "q": "Peptide bonds in translation are formed by…",
+          "options": [
+            "tRNA alone",
+            "DNA polymerase",
+            "the ribosome",
+            "RNA polymerase"
+          ],
+          "answer": 2,
+          "hint": "Translation.",
+          "explain": "Peptidyl transferase."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Introns are removed from…",
+          "options": [
+            "DNA permanently",
+            "proteins",
+            "pre-mRNA",
+            "tRNA only"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Splicing."
+        },
+        {
+          "q": "The universal code means…",
+          "options": [
+            "each species has a different code",
+            "the same codons code for the same amino acids in almost all organisms",
+            "codes change daily",
+            "only humans have DNA"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Shared code."
+        },
+        {
+          "q": "A frameshift mutation changes…",
+          "options": [
+            "every codon after it",
+            "only one codon",
+            "no codons",
+            "the start codon only"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Shifts the reading frame."
+        },
+        {
+          "q": "Stem cells are…",
+          "options": [
+            "fully specialised cells",
+            "dead cells",
+            "red blood cells",
+            "undifferentiated cells that can divide"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Potential to differentiate."
+        },
+        {
+          "q": "The non-overlapping code means…",
+          "options": [
+            "bases are shared between codons",
+            "each base is part of only one codon",
+            "codons overlap by two",
+            "there is no code"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Read in triplets."
+        },
+        {
+          "q": "Increased methylation of a gene usually…",
+          "options": [
+            "activates it",
+            "deletes it",
+            "silences it",
+            "duplicates it"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Methylation blocks transcription."
+        },
+        {
+          "q": "Oestrogen affects gene expression by…",
+          "options": [
+            "cutting DNA",
+            "making ribosomes",
+            "binding a receptor that acts as a transcription factor",
+            "blocking mitosis"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Steroid hormone action."
+        },
+        {
+          "q": "Totipotent cells can become…",
+          "options": [
+            "only blood cells",
+            "only nerve cells",
+            "any cell including placental cells",
+            "no cells"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Early embryo cells."
         }
       ]
     },
@@ -2089,6 +6448,224 @@
           "answer": 3,
           "hint": "Interaction.",
           "explain": "Epistasis."
+        },
+        {
+          "q": "Codominance means…",
+          "options": [
+            "one allele masks another",
+            "neither is expressed",
+            "alleles blend",
+            "both alleles are expressed in the heterozygote"
+          ],
+          "answer": 3,
+          "hint": "Inheritance.",
+          "explain": "Both shown."
+        },
+        {
+          "q": "Sex-linked genes are usually carried on the…",
+          "options": [
+            "X chromosome",
+            "Y chromosome only",
+            "autosomes",
+            "mitochondria"
+          ],
+          "answer": 0,
+          "hint": "Sex linkage.",
+          "explain": "X."
+        },
+        {
+          "q": "A carrier female for haemophilia has genotype…",
+          "options": [
+            "XʰXʰ",
+            "XᴴY",
+            "XʰY",
+            "XᴴXʰ"
+          ],
+          "answer": 3,
+          "hint": "Sex linkage.",
+          "explain": "Heterozygous."
+        },
+        {
+          "q": "A cross AaBb × aabb gives the ratio…",
+          "options": [
+            "9 : 3 : 3 : 1",
+            "1 : 1 : 1 : 1",
+            "3 : 1",
+            "all the same"
+          ],
+          "answer": 1,
+          "hint": "Dihybrid.",
+          "explain": "Test cross."
+        },
+        {
+          "q": "Multiple alleles exist for…",
+          "options": [
+            "sex determination",
+            "haemophilia only",
+            "eye number",
+            "ABO blood groups"
+          ],
+          "answer": 3,
+          "hint": "Inheritance.",
+          "explain": "Three alleles."
+        },
+        {
+          "q": "Linked genes are…",
+          "options": [
+            "on different chromosomes",
+            "on the same chromosome",
+            "in mitochondria",
+            "in plasmids only"
+          ],
+          "answer": 1,
+          "hint": "Linkage.",
+          "explain": "Same chromosome."
+        },
+        {
+          "q": "Linkage reduces…",
+          "options": [
+            "dominance",
+            "the number of recombinant offspring",
+            "mutation",
+            "the number of chromosomes"
+          ],
+          "answer": 1,
+          "hint": "Linkage.",
+          "explain": "Fewer recombinants."
+        },
+        {
+          "q": "Epistasis is when…",
+          "options": [
+            "one gene affects the expression of another",
+            "two alleles are codominant",
+            "genes are linked",
+            "a gene mutates"
+          ],
+          "answer": 0,
+          "hint": "Interaction.",
+          "explain": "Masking."
+        },
+        {
+          "q": "Expected χ² frequencies come from…",
+          "options": [
+            "the predicted ratio",
+            "the observed data only",
+            "random guesses",
+            "the mean"
+          ],
+          "answer": 0,
+          "hint": "Statistics.",
+          "explain": "Theory."
+        },
+        {
+          "q": "A child with blood group O has parents who could be…",
+          "options": [
+            "AB and AB",
+            "AB and O",
+            "AA and BB",
+            "A and B (both heterozygous)"
+          ],
+          "answer": 3,
+          "hint": "ABO.",
+          "explain": "IᴬIᴼ × IᴮIᴼ."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A cross between a carrier woman and a normal man for a sex-linked recessive gives affected…",
+          "options": [
+            "all daughters",
+            "no children",
+            "all sons",
+            "half of the sons"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "XᴴXʰ × XᴴY."
+        },
+        {
+          "q": "The genotype IᴬIᴮ gives blood group…",
+          "options": [
+            "A",
+            "B",
+            "O",
+            "AB"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Codominance."
+        },
+        {
+          "q": "A man can pass an X-linked allele to…",
+          "options": [
+            "his sons only",
+            "both sons and daughters",
+            "nobody",
+            "his daughters only"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Sons get his Y."
+        },
+        {
+          "q": "Recombinant offspring arise from…",
+          "options": [
+            "mitosis",
+            "independent assortment only",
+            "crossing over",
+            "mutation only"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Exchange between linked genes."
+        },
+        {
+          "q": "The χ² formula is…",
+          "options": [
+            "Σ(O − E)/E",
+            "Σ(O + E)²/O",
+            "(O − E)²",
+            "Σ(O − E)²/E"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Chi-squared."
+        },
+        {
+          "q": "Red × white snapdragons give pink offspring. This shows…",
+          "options": [
+            "complete dominance",
+            "epistasis",
+            "incomplete dominance (or codominance)",
+            "sex linkage"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Intermediate phenotype."
+        },
+        {
+          "q": "Degrees of freedom for 3 phenotype classes is…",
+          "options": [
+            "3",
+            "1",
+            "4",
+            "2"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "n − 1."
+        },
+        {
+          "q": "Autosomal genes are found on…",
+          "options": [
+            "the X chromosome",
+            "the Y chromosome",
+            "non-sex chromosomes",
+            "plasmids"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Autosomes."
         }
       ]
     },
@@ -2187,6 +6764,224 @@
           "answer": 2,
           "hint": "AS resists malaria.",
           "explain": "Heterozygote advantage."
+        },
+        {
+          "q": "The Hardy–Weinberg equation is…",
+          "options": [
+            "p² + 2pq + q² = 1",
+            "p + q = 2",
+            "p² + q² = 1",
+            "2p + 2q = 1"
+          ],
+          "answer": 0,
+          "hint": "Equation.",
+          "explain": "Genotypes."
+        },
+        {
+          "q": "p + q =",
+          "options": [
+            "2",
+            "1",
+            "0",
+            "p²"
+          ],
+          "answer": 1,
+          "hint": "Alleles.",
+          "explain": "Allele frequencies."
+        },
+        {
+          "q": "If q² = 0.09, q =",
+          "options": [
+            "0.09",
+            "0.3",
+            "0.81",
+            "0.03"
+          ],
+          "answer": 1,
+          "hint": "Square root.",
+          "explain": "√0.09."
+        },
+        {
+          "q": "Hardy–Weinberg assumes…",
+          "options": [
+            "strong selection",
+            "small populations",
+            "frequent migration",
+            "no mutation, migration or selection and random mating"
+          ],
+          "answer": 3,
+          "hint": "Assumptions.",
+          "explain": "Equilibrium."
+        },
+        {
+          "q": "Genetic drift has the greatest effect in…",
+          "options": [
+            "large populations",
+            "all populations equally",
+            "no populations",
+            "small populations"
+          ],
+          "answer": 3,
+          "hint": "Drift.",
+          "explain": "Small."
+        },
+        {
+          "q": "The founder effect occurs when…",
+          "options": [
+            "a population grows large",
+            "mutations stop",
+            "species merge",
+            "a few individuals start a new population"
+          ],
+          "answer": 3,
+          "hint": "Drift.",
+          "explain": "Founders."
+        },
+        {
+          "q": "Directional selection favours…",
+          "options": [
+            "the average",
+            "one extreme phenotype",
+            "both extremes",
+            "no phenotype"
+          ],
+          "answer": 1,
+          "hint": "Selection.",
+          "explain": "One extreme."
+        },
+        {
+          "q": "Disruptive selection favours…",
+          "options": [
+            "the average",
+            "one extreme",
+            "both extremes",
+            "no phenotype"
+          ],
+          "answer": 2,
+          "hint": "Selection.",
+          "explain": "Both ends."
+        },
+        {
+          "q": "Sympatric speciation occurs…",
+          "options": [
+            "without geographical separation",
+            "only with mountains between",
+            "only on islands",
+            "never"
+          ],
+          "answer": 0,
+          "hint": "Speciation.",
+          "explain": "Same area."
+        },
+        {
+          "q": "A gene pool is…",
+          "options": [
+            "one organism's genes",
+            "a single gene",
+            "a chromosome",
+            "all the alleles in a population"
+          ],
+          "answer": 3,
+          "hint": "Terms.",
+          "explain": "All alleles."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "If p = 0.6, q =",
+          "options": [
+            "0.6",
+            "0.4",
+            "0.36",
+            "1.6"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "1 − 0.6."
+        },
+        {
+          "q": "If p = 0.7 and q = 0.3, the frequency of heterozygotes is…",
+          "options": [
+            "0.21",
+            "0.49",
+            "0.09",
+            "0.42"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "2 × 0.7 × 0.3."
+        },
+        {
+          "q": "If q = 0.2, the frequency of homozygous recessive individuals is…",
+          "options": [
+            "0.2",
+            "0.4",
+            "0.64",
+            "0.04"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "q²."
+        },
+        {
+          "q": "Stabilising selection reduces…",
+          "options": [
+            "variation around the mean",
+            "the mean",
+            "population size only",
+            "mutation rate"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Narrows the range."
+        },
+        {
+          "q": "The bottleneck effect follows…",
+          "options": [
+            "rapid growth",
+            "a sharp reduction in population size",
+            "migration in",
+            "random mating"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Loss of diversity."
+        },
+        {
+          "q": "Reproductive isolation through different mating seasons is…",
+          "options": [
+            "geographical isolation",
+            "temporal isolation",
+            "mechanical isolation",
+            "behavioural isolation"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Timing."
+        },
+        {
+          "q": "Gene flow between populations…",
+          "options": [
+            "reduces differences between them",
+            "increases speciation always",
+            "stops evolution",
+            "only affects plants"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Mixing alleles."
+        },
+        {
+          "q": "Allopatric speciation requires…",
+          "options": [
+            "the same habitat",
+            "random mating",
+            "no mutation",
+            "geographical separation"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Physical barrier."
         }
       ]
     },
@@ -2285,6 +7080,224 @@
           "answer": 3,
           "hint": "Edit.",
           "explain": "CRISPR-Cas9."
+        },
+        {
+          "q": "PCR is used to…",
+          "options": [
+            "cut DNA",
+            "amplify DNA",
+            "translate proteins",
+            "sequence amino acids"
+          ],
+          "answer": 1,
+          "hint": "PCR.",
+          "explain": "Copies."
+        },
+        {
+          "q": "The PCR denaturation step is at about…",
+          "options": [
+            "95 °C",
+            "55 °C",
+            "72 °C",
+            "37 °C"
+          ],
+          "answer": 0,
+          "hint": "PCR.",
+          "explain": "Separate strands."
+        },
+        {
+          "q": "Primers in PCR…",
+          "options": [
+            "cut DNA",
+            "join fragments",
+            "stain DNA",
+            "bind to the start of the target sequence"
+          ],
+          "answer": 3,
+          "hint": "PCR.",
+          "explain": "Start points."
+        },
+        {
+          "q": "Sticky ends are produced by…",
+          "options": [
+            "DNA ligase",
+            "restriction enzymes",
+            "PCR primers",
+            "RNA polymerase"
+          ],
+          "answer": 1,
+          "hint": "Recombinant DNA.",
+          "explain": "Overhangs."
+        },
+        {
+          "q": "DNA ligase in genetic engineering…",
+          "options": [
+            "cuts DNA",
+            "amplifies DNA",
+            "separates fragments",
+            "joins the gene into the vector"
+          ],
+          "answer": 3,
+          "hint": "Recombinant DNA.",
+          "explain": "Joins."
+        },
+        {
+          "q": "A vector carries…",
+          "options": [
+            "a gene into a host cell",
+            "proteins into cells",
+            "viruses out of cells",
+            "antibodies"
+          ],
+          "answer": 0,
+          "hint": "Recombinant DNA.",
+          "explain": "Delivery."
+        },
+        {
+          "q": "Reverse transcriptase makes…",
+          "options": [
+            "DNA from mRNA",
+            "mRNA from DNA",
+            "proteins from DNA",
+            "RNA from protein"
+          ],
+          "answer": 0,
+          "hint": "Enzymes.",
+          "explain": "cDNA."
+        },
+        {
+          "q": "Genetic fingerprinting relies on…",
+          "options": [
+            "variable number tandem repeats (VNTRs)",
+            "identical DNA in all people",
+            "protein shapes",
+            "blood groups only"
+          ],
+          "answer": 0,
+          "hint": "Fingerprinting.",
+          "explain": "VNTRs."
+        },
+        {
+          "q": "DNA moves towards the…",
+          "options": [
+            "negative electrode",
+            "middle",
+            "positive electrode in electrophoresis",
+            "top only"
+          ],
+          "answer": 2,
+          "hint": "Electrophoresis.",
+          "explain": "Anode."
+        },
+        {
+          "q": "Gene therapy aims to…",
+          "options": [
+            "clone animals",
+            "make vaccines only",
+            "remove all genes",
+            "treat genetic disorders by adding functional genes"
+          ],
+          "answer": 3,
+          "hint": "Applications.",
+          "explain": "Treat disorders."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The PCR annealing step is at about…",
+          "options": [
+            "95 °C",
+            "55 °C",
+            "72 °C",
+            "100 °C"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Primers bind."
+        },
+        {
+          "q": "The PCR extension step is at about…",
+          "options": [
+            "55 °C",
+            "95 °C",
+            "37 °C",
+            "72 °C"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Taq builds strands."
+        },
+        {
+          "q": "DNA is negatively charged because of its…",
+          "options": [
+            "bases",
+            "sugars",
+            "phosphate groups",
+            "hydrogen bonds"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Phosphates."
+        },
+        {
+          "q": "Marker genes such as antibiotic resistance help to…",
+          "options": [
+            "cut DNA",
+            "identify transformed cells",
+            "make primers",
+            "kill hosts"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Selection."
+        },
+        {
+          "q": "CRISPR-Cas9 uses guide RNA to…",
+          "options": [
+            "make proteins",
+            "copy DNA",
+            "break down lipids",
+            "target a specific DNA sequence"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Precise editing."
+        },
+        {
+          "q": "Golden rice was engineered to produce…",
+          "options": [
+            "beta-carotene",
+            "insulin",
+            "insecticide",
+            "antibodies"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Vitamin A precursor."
+        },
+        {
+          "q": "Recombinant human insulin is produced by…",
+          "options": [
+            "pig pancreas only",
+            "plant leaves only",
+            "chemical synthesis only",
+            "genetically modified bacteria"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "GM bacteria."
+        },
+        {
+          "q": "DNA sequencing determines…",
+          "options": [
+            "the number of chromosomes",
+            "protein shape",
+            "cell size",
+            "the order of bases"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Base sequence."
         }
       ]
     },
@@ -2383,6 +7396,224 @@
           "answer": 3,
           "hint": "Bauchi.",
           "explain": "Game reserve."
+        },
+        {
+          "q": "The three domains are…",
+          "options": [
+            "Plants, Animals and Fungi",
+            "Prokaryotae and Protoctista only",
+            "Viruses, Bacteria and Fungi",
+            "Bacteria, Archaea and Eukarya"
+          ],
+          "answer": 3,
+          "hint": "Classification.",
+          "explain": "Domains."
+        },
+        {
+          "q": "Species richness is…",
+          "options": [
+            "the number of individuals",
+            "the area of habitat",
+            "the number of different species",
+            "the mass of organisms"
+          ],
+          "answer": 2,
+          "hint": "Biodiversity.",
+          "explain": "Count of species."
+        },
+        {
+          "q": "Species evenness describes…",
+          "options": [
+            "the number of species",
+            "how equal the population sizes are",
+            "the habitat size",
+            "genetic variation only"
+          ],
+          "answer": 1,
+          "hint": "Biodiversity.",
+          "explain": "Balance."
+        },
+        {
+          "q": "Genetic diversity is…",
+          "options": [
+            "the variety of alleles within a species",
+            "the number of habitats",
+            "the number of species",
+            "the climate"
+          ],
+          "answer": 0,
+          "hint": "Biodiversity.",
+          "explain": "Alleles."
+        },
+        {
+          "q": "In situ conservation protects species…",
+          "options": [
+            "in their natural habitat",
+            "in zoos",
+            "in seed banks",
+            "in labs"
+          ],
+          "answer": 0,
+          "hint": "Conservation.",
+          "explain": "On site."
+        },
+        {
+          "q": "Ex situ conservation includes…",
+          "options": [
+            "national parks",
+            "marine reserves",
+            "zoos and botanic gardens",
+            "wildlife corridors"
+          ],
+          "answer": 2,
+          "hint": "Conservation.",
+          "explain": "Off site."
+        },
+        {
+          "q": "The binomial name is written…",
+          "options": [
+            "all in capitals",
+            "species first",
+            "with genus capitalised and in italics",
+            "without italics always"
+          ],
+          "answer": 2,
+          "hint": "Naming.",
+          "explain": "Homo sapiens."
+        },
+        {
+          "q": "Phylogeny is the…",
+          "options": [
+            "classification by size",
+            "study of fossils only",
+            "evolutionary history of organisms",
+            "naming of plants"
+          ],
+          "answer": 2,
+          "hint": "Classification.",
+          "explain": "Relationships."
+        },
+        {
+          "q": "CITES regulates…",
+          "options": [
+            "fishing quotas only",
+            "international trade in endangered species",
+            "oil drilling",
+            "forest fires"
+          ],
+          "answer": 1,
+          "hint": "Agreements.",
+          "explain": "Trade."
+        },
+        {
+          "q": "A species is a group that can…",
+          "options": [
+            "interbreed to produce fertile offspring",
+            "live in the same place",
+            "look similar only",
+            "eat the same food"
+          ],
+          "answer": 0,
+          "hint": "Definition.",
+          "explain": "Fertile offspring."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which rank comes directly below phylum?",
+          "options": [
+            "order",
+            "family",
+            "kingdom",
+            "class"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Phylum, then class."
+        },
+        {
+          "q": "Simpson's index of 0.9 indicates…",
+          "options": [
+            "low diversity",
+            "no species",
+            "one dominant species only",
+            "high diversity"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Close to 1."
+        },
+        {
+          "q": "Sapiens in Homo sapiens is the…",
+          "options": [
+            "genus",
+            "species",
+            "family",
+            "order"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Second name."
+        },
+        {
+          "q": "Old Oyo National Park is an example of…",
+          "options": [
+            "in situ conservation",
+            "ex situ conservation",
+            "seed banking",
+            "captive breeding"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Natural habitat."
+        },
+        {
+          "q": "Deforestation reduces biodiversity by…",
+          "options": [
+            "creating habitats",
+            "destroying habitats",
+            "increasing species",
+            "adding nutrients"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Habitat loss."
+        },
+        {
+          "q": "Comparing DNA sequences helps to…",
+          "options": [
+            "measure population size",
+            "count species",
+            "find rainfall",
+            "determine evolutionary relationships"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Molecular phylogeny."
+        },
+        {
+          "q": "Captive breeding programmes aim to…",
+          "options": [
+            "increase numbers of endangered species",
+            "reduce species",
+            "make new species",
+            "remove animals from the wild permanently"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Boost populations."
+        },
+        {
+          "q": "Hotspots of biodiversity have…",
+          "options": [
+            "few species",
+            "no plants",
+            "only deserts",
+            "many endemic species under threat"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "High diversity, high threat."
         }
       ]
     }
