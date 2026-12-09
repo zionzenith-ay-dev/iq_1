@@ -1,0 +1,456 @@
+# rhyming-words-and-word-families
+P Which word rhymes with “cake”? | lake | cook ~ cat ~ kite | Listen to the ending. | Cake and lake both end in “-ake”.
+P Which word is in the “-op” family? | top | tap ~ tip ~ pot | Same ending, new first letter. | Top ends in “-op”.
+P Which word does NOT rhyme with “ring”? | rang | sing ~ king ~ wing | Check each ending. | Rang ends in “-ang”, not “-ing”.
+P Change “c” in “cap” to “m”. What word do you get? | map | mop ~ cat ~ nap | Swap the first letter only. | c → m gives map.
+P Which pair rhymes: boat and coat, or boat and bat? | boat and coat | boat and bat ~ neither ~ both | Same end sound. | Boat and coat both end “-oat”.
+P Which word rhymes with “night”? | light | nine ~ nest ~ knit | “-ight” sound. | Night and light rhyme.
+P Which word belongs to the “-an” family? | fan | fun ~ fin ~ fern | Ending “-an”. | Fan ends in “-an”.
+P Change “h” in “hen” to “p”. What word do you get? | pen | pin ~ hip ~ pan | Swap the first letter. | h → p gives pen.
+P Which word rhymes with “bee”? | tree | bed ~ bat ~ tray | Long “ee” sound. | Bee and tree rhyme.
+P Which word does NOT belong to the “-ell” family? | ball | bell ~ tell ~ well | Check the ending. | Ball ends in “-all”.
+Q Which word rhymes with “goat”? | coat | goal ~ gate ~ cot | Goat and coat both end in “-oat”.
+Q Which word is in the “-at” family? | rat | rot ~ rut ~ rate | Rat ends in “-at”.
+Q Which word does NOT rhyme with “cake”? | kick | bake ~ make ~ rake | Kick ends in “-ick”, not “-ake”.
+Q Change “b” in “bed” to “r”. What word do you get? | red | rod ~ bad ~ rid | b → r gives red.
+Q Which pair rhymes: fan and van, or fan and fun? | fan and van | fan and fun ~ neither ~ both | Fan and van both end in “-an”.
+Q Which word rhymes with “mouse”? | house | mouth ~ moose ~ mess | Mouse and house both end in “-ouse”.
+Q Which word is in the “-ug” family? | mug | mud ~ map ~ mig | Mug ends in “-ug”.
+Q Change “d” in “day” to “p”. What word do you get? | pay | pie ~ dad ~ pad | d → p gives pay.
+# odd-one-out
+P Odd one out: mango, orange, carrot, banana | carrot | mango ~ orange ~ banana | Three are fruits. | A carrot is a vegetable.
+P Odd one out: car, bus, lorry, canoe | canoe | car ~ bus ~ lorry | Three travel on roads. | A canoe travels on water.
+P Odd one out: red, green, blue, round | round | red ~ green ~ blue | Three are colours. | Round is a shape word.
+P Odd one out: January, March, Tuesday, June | Tuesday | January ~ March ~ June | Three are months. | Tuesday is a day.
+P Odd one out: hen, duck, parrot, goat | goat | hen ~ duck ~ parrot | Three are birds. | A goat is not a bird.
+P Odd one out: pen, pencil, crayon, plate | plate | pen ~ pencil ~ crayon | Three write or draw. | A plate does not write.
+P Odd one out: eye, ear, nose, shoe | shoe | eye ~ ear ~ nose | Three are body parts. | A shoe is clothing.
+P Odd one out: two, five, nine, blue | blue | two ~ five ~ nine | Three are numbers. | Blue is a colour.
+P Odd one out: chair, table, bed, spoon | spoon | chair ~ table ~ bed | Three are furniture. | A spoon is cutlery.
+P Odd one out: rain, snow, wind, rock | rock | rain ~ snow ~ wind | Three are weather. | Rock is not weather.
+Q Odd one out: cat, dog, rabbit, table | table | cat ~ dog ~ rabbit | Three are animals; a table is furniture.
+Q Odd one out: apple, pear, potato, grape | potato | apple ~ pear ~ grape | Three are fruits; a potato is a vegetable.
+Q Odd one out: Saturday, Sunday, Monday, July | July | Saturday ~ Sunday ~ Monday | Three are days; July is a month.
+Q Odd one out: sock, shoe, sandal, hat | hat | sock ~ shoe ~ sandal | Three go on feet; a hat goes on the head.
+Q Odd one out: piano, drum, guitar, hammer | hammer | piano ~ drum ~ guitar | Three are instruments; a hammer is a tool.
+Q Odd one out: aeroplane, helicopter, kite, train | train | aeroplane ~ helicopter ~ kite | Three fly; a train runs on rails.
+Q Odd one out: ten, six, three, red | red | ten ~ six ~ three | Three are numbers; red is a colour.
+Q Odd one out: milk, water, juice, bread | bread | milk ~ water ~ juice | Three are drinks; bread is food.
+# alphabetical-order
+P Which letter comes after R? | S | Q ~ T ~ P | R, S, T. | S comes after R.
+P Which letter comes before K? | J | L ~ I ~ M | I, J, K. | J comes before K.
+P Which word comes first in alphabetical order: pen, apple, mango or zebra? | apple | pen ~ mango ~ zebra | Look at the first letters. | A comes first.
+P Which word comes first: cat or cup? | cat | cup ~ they are equal ~ neither | Same first letter, check the second. | a comes before u.
+P Which letter is in the middle of the alphabet? | M | A ~ Z ~ T | 13th of 26. | M is the 13th letter.
+P Which word comes last in alphabetical order: dog, egg, ant or yam? | yam | dog ~ egg ~ ant | Look at first letters. | Y comes last.
+P Which letter comes two after D? | F | E ~ G ~ C | D, E, F. | F is two after D.
+P Which word comes first: sit or sat? | sat | sit ~ they are equal ~ neither | Compare second letters. | a comes before i.
+P What is the first letter of the alphabet? | A | Z ~ B ~ M | Start. | A is first.
+P Put in order: tea, rice, bean. Which is second? | rice | tea ~ bean ~ none | b, r, t. | bean, rice, tea.
+Q Which letter comes after G? | H | F ~ I ~ J | G, H, I.
+Q Which letter comes before T? | S | U ~ R ~ V | S, T, U.
+Q Which word comes first: fish, ball, sun or rice? | ball | fish ~ sun ~ rice | B comes before F, R and S.
+Q Which word comes first: hat or hit? | hat | hit ~ they are equal ~ neither | a comes before i.
+Q Which word comes last: lion, goat, zebra or ant? | zebra | lion ~ goat ~ ant | Z comes last.
+Q What is the last letter of the alphabet? | Z | Y ~ X ~ A | Z is the 26th letter.
+Q Which letter comes two before E? | C | D ~ B ~ F | C, D, E.
+Q Put in order: yam, egg, milk. Which is first? | egg | yam ~ milk ~ none | e, m, y: egg comes first.
+# opposites
+P The opposite of big is… | small | large ~ huge ~ tall | Size words. | Big ↔ small.
+P The opposite of full is… | empty | heavy ~ round ~ wet | Containers. | Full ↔ empty.
+P The opposite of fast is… | slow | quick ~ late ~ strong | Speed. | Fast ↔ slow.
+P The opposite of old is… | new | aged ~ ancient ~ big | Age of things. | Old ↔ new.
+P The opposite of wet is… | dry | damp ~ cold ~ soft | Water. | Wet ↔ dry.
+P The opposite of in is… | out | inside ~ under ~ on | Position. | In ↔ out.
+P The opposite of strong is… | weak | tough ~ big ~ loud | Strength. | Strong ↔ weak.
+P The opposite of laugh is… | cry | smile ~ giggle ~ talk | Feelings. | Laugh ↔ cry.
+P The opposite of heavy is… | light | big ~ thick ~ hard | Weight. | Heavy ↔ light.
+P The opposite of first is… | last | one ~ early ~ start | Order. | First ↔ last.
+Q The opposite of tall is… | short | long ~ big ~ high | Tall ↔ short.
+Q The opposite of clean is… | dirty | neat ~ tidy ~ new | Clean ↔ dirty.
+Q The opposite of push is… | pull | press ~ shove ~ hit | Push ↔ pull.
+Q The opposite of give is… | take | share ~ send ~ hand | Give ↔ take.
+Q The opposite of early is… | late | soon ~ first ~ now | Early ↔ late.
+Q The opposite of hard is… | soft | rough ~ heavy ~ strong | Hard ↔ soft.
+Q The opposite of win is… | lose | play ~ score ~ beat | Win ↔ lose.
+Q The opposite of loud is… | quiet | noisy ~ big ~ high | Loud ↔ quiet.
+# word-groups
+P “mango, pawpaw, orange” are all… | fruits | colours ~ animals ~ clothes | What are they? | They are fruits.
+P Which word belongs with “hen, duck, parrot”? | pigeon | goat ~ fish ~ cow | Birds. | A pigeon is a bird.
+P “bus, car, lorry” are… | vehicles | fruits ~ animals ~ colours | Group name. | They are vehicles.
+P Which word is a colour? | purple | pepper ~ pillow ~ puppy | Colours. | Purple is a colour.
+P “hand, leg, head” are… | body parts | fruits ~ tools ~ toys | Group name. | They are parts of the body.
+P Which word belongs with “Monday, Tuesday, Friday”? | Sunday | May ~ March ~ June | Days of the week. | Sunday is a day.
+P “hammer, saw, spanner” are… | tools | fruits ~ clothes ~ birds | Group name. | They are tools.
+P Which word is an animal? | camel | candle ~ cable ~ cabbage | Animals. | A camel is an animal.
+P “guitar, drum, flute” are… | musical instruments | foods ~ vehicles ~ trees | Group name. | They are instruments.
+P Which word belongs with “rice, beans, yam”? | plantain | spoon ~ table ~ bag | Foods. | Plantain is a food.
+Q “green, pink, brown” are all… | colours | fruits ~ animals ~ shapes | They are colours.
+Q Which word belongs with “lion, tiger, leopard”? | cheetah | cow ~ hen ~ goat | Cheetahs are wild big cats.
+Q “shoe, sock, sandal” are… | things worn on the feet | fruits ~ animals ~ tools | They are worn on the feet.
+Q Which word is a vegetable? | carrot | apple ~ banana ~ mango | Carrots are vegetables.
+Q “mouth, hand, knee” are… | body parts | colours ~ foods ~ toys | They are parts of the body.
+Q Which word belongs with “doctor, teacher, farmer”? | nurse | hospital ~ school ~ farm | They are all jobs; a nurse is a job.
+Q “circle, square, triangle” are… | shapes | numbers ~ colours ~ animals | They are shapes.
+Q Which word belongs with “January, April, July”? | October | Monday ~ Friday ~ Sunday | They are months; October is a month.
+# missing-letters
+P c _ t (a pet that says miaow) | a | o ~ u ~ i | Sound it out. | c-a-t: cat.
+P s _ n (it shines in the sky) | u | i ~ o ~ a | Shines by day. | s-u-n: sun.
+P b _ d (you sleep on it) | e | a ~ i ~ u | Bedroom. | b-e-d: bed.
+P c _ p (you drink from it) | u | a ~ o ~ i | Drink. | c-u-p: cup.
+P g _ a t (it says baa or meh) | o | e ~ a ~ i | Farm animal. | g-o-a-t: goat.
+P t r _ e (it has leaves) | e | i ~ a ~ o | Plant. | t-r-e-e: tree.
+P _ o g (a pet that barks) | d | l ~ f ~ b | Barks. | d-o-g: dog.
+P b _ l l (you kick it) | a | e ~ i ~ u | Football. | b-a-l-l: ball.
+P m _ l k (a white drink) | i | a ~ e ~ o | From cows. | m-i-l-k: milk.
+P h _ n (a bird that lays eggs) | e | a ~ i ~ u | Farm bird. | h-e-n: hen.
+Q b _ g (you carry books in it) | a | e ~ i ~ u | b-a-g: bag.
+Q f _ x (a clever wild animal) | o | i ~ a ~ e | f-o-x: fox.
+Q _ o o k (you read it) | b | c ~ l ~ h | b-o-o-k: book.
+Q r _ c e (we cook and eat it) | i | a ~ o ~ u | r-i-c-e: rice.
+Q d _ o r (you open it to enter a room) | o | e ~ a ~ i | d-o-o-r: door.
+Q s h _ e (you wear it on your foot) | o | a ~ i ~ e | s-h-o-e: shoe.
+Q m _ o n (it shines at night) | o | a ~ e ~ i | m-o-o-n: moon.
+Q c _ r (it has four wheels and drives on roads) | a | o ~ u ~ e | c-a-r: car.
+# compound-words
+P bed + room = | bedroom | bedtime ~ roomed ~ bathroom | Join the two words. | bed + room = bedroom.
+P Which is a compound word: butterfly, happy, table or running? | butterfly | happy ~ table ~ running | Two words joined. | butter + fly.
+P sun + ___ = sunshine | shine | light ~ set ~ flower | Missing part. | sun + shine.
+P “football” is made from… | foot + ball | foo + tball ~ fo + otball ~ footb + all | Split into words. | foot + ball.
+P tooth + ___ = toothbrush | brush | paste ~ ache ~ pick | Missing part. | tooth + brush.
+P Which is a compound word: rainbow, river, rabbit or rocket? | rainbow | river ~ rabbit ~ rocket | Two words. | rain + bow.
+P class + room = | classroom | classmate ~ roomclass ~ bedroom | Join words. | class + room.
+P ___ + ball = basketball | basket | base ~ foot ~ hand | Missing part. | basket + ball.
+P “pancake” is made from… | pan + cake | pa + ncake ~ panc + ake ~ pane + cake | Split. | pan + cake.
+P Which word is NOT a compound word? | garden | sunflower ~ cupboard ~ teapot | Can it split into two words? | Garden is one word.
+Q sun + flower = | sunflower | sunset ~ flowerpot ~ sunlight | sun + flower = sunflower.
+Q Which is a compound word: notebook, nothing new, noted or noting? | notebook | nothing new ~ noted ~ noting | note + book = notebook.
+Q rain + ___ = raincoat | coat | drop ~ bow ~ fall | rain + coat.
+Q “bedtime” is made from… | bed + time | be + dtime ~ bedt + ime ~ bee + time | bed + time.
+Q ___ + ball = handball | hand | foot ~ base ~ eye | hand + ball.
+Q Which is a compound word: teapot, teacher, table or tiger? | teapot | teacher ~ table ~ tiger | tea + pot.
+Q home + ___ = homework | work | made ~ town ~ sick | home + work.
+Q Which word is NOT a compound word: doorbell, seashell, sunrise or window? | window | sunrise ~ seashell ~ doorbell | Window cannot be split into two words.
+# following-instructions
+P “Circle the odd number: 4, 9, 6.” You circle… | 9 | 4 ~ 6 ~ all of them | Odd numbers end in 1, 3, 5, 7, 9. | 9 is odd.
+P Which word tells the first step? | first | finally ~ last ~ then | Order words. | “First” starts the steps.
+P “Draw a line under the verb in: Birds fly.” You underline… | fly | Birds ~ both words ~ the full stop | Verbs are actions. | Fly is the action.
+P “Write the number before 10.” You write… | 9 | 11 ~ 10 ~ 8 | Before means one less. | 9 comes before 10.
+P Instructions often begin with a… | bossy (command) verb | question ~ name ~ number | e.g. Write, Draw. | They start with commands.
+P “Colour the triangle red.” What should you do? | colour the triangle red | colour the circle red ~ colour the triangle blue ~ draw a triangle | Read carefully. | Do exactly what it says.
+P “Cross out the animal: chair, goat, cup.” You cross out… | goat | chair ~ cup ~ nothing | Find the animal. | A goat is an animal.
+P “Write your name, then underline it.” What comes second? | underline it | write your name ~ fold the paper ~ draw a picture | “Then” shows the next step. | Underlining is second.
+P If you do not understand an instruction, you should… | ask for help | guess ~ skip the work ~ copy a friend | Get it right. | Ask your teacher.
+P “Tick the biggest number: 12, 21, 18.” You tick… | 21 | 12 ~ 18 ~ none | Compare. | 21 is the biggest.
+Q “Underline the adjective in: a red ball.” You underline… | red | a ~ ball ~ nothing | Red describes the ball.
+Q Which word tells you the last step? | finally | first ~ next ~ then | “Finally” marks the last step.
+Q “Circle the even number: 5, 8, 11.” You circle… | 8 | 5 ~ 11 ~ none | 8 is even.
+Q Before starting a task, you should… | read all the instructions | start at once ~ guess ~ ask a friend to do it | Reading first avoids mistakes.
+Q “Fold the paper, then write your name.” What comes first? | fold the paper | write your name ~ draw a picture ~ hand it in | “Then” shows the second step.
+Q “Cross out the fruit: spoon, orange, shoe.” You cross out… | orange | spoon ~ shoe ~ nothing | An orange is a fruit.
+Q “Write the number after 19.” You write… | 20 | 18 ~ 19 ~ 21 | After means one more: 20.
+Q “Tick the smallest number: 7, 3, 5.” You tick… | 3 | 7 ~ 5 ~ none | 3 is the smallest.
+# analogies
+P Bird is to nest as bee is to … | hive | web ~ den ~ stable | Animal homes. | Bees live in a hive.
+P Cow is to calf as sheep is to … | lamb | kid ~ foal ~ cub | Young ones. | A young sheep is a lamb.
+P Pen is to write as knife is to … | cut | eat ~ cook ~ sharp | What it does. | A knife cuts.
+P Day is to night as up is to … | down | left ~ high ~ sky | Opposites. | Up ↔ down.
+P Fish is to water as bird is to … | air | nest ~ tree ~ feather | Where they move. | Birds fly in air.
+P Hand is to glove as foot is to … | sock | toe ~ leg ~ ankle | What covers it. | A sock covers a foot.
+P Pilot is to aeroplane as driver is to … | car | road ~ fuel ~ ticket | Who controls it. | A driver drives a car.
+P Big is to bigger as small is to … | smaller | smallest ~ tiny ~ short | Comparative form. | small → smaller.
+P Nose is to smell as tongue is to … | taste | talk ~ lick ~ teeth | Senses. | The tongue tastes.
+P Book is to read as song is to … | sing | write ~ dance ~ hear only | Action done with it. | We sing a song.
+Q Hen is to chick as goat is to … | kid | calf ~ lamb ~ puppy | A young goat is a kid.
+Q Chef is to kitchen as teacher is to … | classroom | hospital ~ farm ~ garage | A teacher works in a classroom.
+Q Happy is to sad as wet is to … | dry | cold ~ rain ~ water | Wet and dry are opposites.
+Q Carpenter is to saw as farmer is to … | hoe | nail ~ needle ~ brush | A farmer uses a hoe.
+Q Hand is to finger as foot is to … | toe | sock ~ leg ~ shoe | Feet have toes.
+Q Lion is to roar as dog is to … | bark | miaow ~ moo ~ hiss | Dogs bark.
+Q Cold is to colder as hot is to … | hotter | hottest ~ warm ~ heat | hot → hotter.
+Q Glove is to hand as hat is to … | head | foot ~ neck ~ arm | A hat is worn on the head.
+# synonyms-and-antonyms
+P A synonym of “big” is … | large | small ~ thin ~ short | Same meaning. | Big = large.
+P An antonym of “rich” is … | poor | wealthy ~ happy ~ strong | Opposite. | Rich ↔ poor.
+P A synonym of “quick” is … | fast | slow ~ late ~ lazy | Same meaning. | Quick = fast.
+P An antonym of “kind” is … | cruel | gentle ~ nice ~ friendly | Opposite. | Kind ↔ cruel.
+P A synonym of “shut” is … | close | open ~ break ~ lift | Same meaning. | Shut = close.
+P An antonym of “visible” is … | invisible | clear ~ seen ~ bright | Prefix in-. | visible ↔ invisible.
+P A synonym of “angry” is … | cross | calm ~ glad ~ tired | Same meaning. | Angry = cross.
+P An antonym of “like” is … | dislike | love ~ enjoy ~ admire | Prefix dis-. | like ↔ dislike.
+P A synonym of “glad” is … | happy | sad ~ angry ~ bored | Same meaning. | Glad = happy.
+P An antonym of “possible” is … | impossible | likely ~ able ~ certain | Prefix im-. | possible ↔ impossible.
+Q A synonym of “start” is … | begin | stop ~ end ~ finish | Start and begin mean the same.
+Q An antonym of “ancient” is … | modern | old ~ aged ~ antique | Ancient ↔ modern.
+Q A synonym of “huge” is … | enormous | tiny ~ small ~ short | Huge = enormous.
+Q An antonym of “polite” is … | rude | kind ~ nice ~ gentle | Polite ↔ rude.
+Q A synonym of “easy” is … | simple | hard ~ difficult ~ tough | Easy = simple.
+Q An antonym of “agree” is … | disagree | accept ~ allow ~ nod | Prefix dis- makes the opposite.
+Q A synonym of “silent” is … | quiet | noisy ~ loud ~ busy | Silent = quiet.
+Q An antonym of “lazy” is … | hardworking | idle ~ slow ~ tired | Lazy ↔ hardworking.
+# sentence-completion
+P “It was raining, ___ we took umbrellas.” | so | but ~ because ~ or | Result. | “so” shows the result.
+P “The girls ___ singing in the choir now.” | are | is ~ was ~ be | Plural, present. | “The girls are singing.”
+P “He was hungry ___ he had not eaten.” | because | but ~ so ~ or | Reason. | “because” gives the reason.
+P “The sun ___ in the east.” | rises | rise ~ rose ~ rising | General truth, singular. | The sun rises.
+P “Last week, she ___ a letter.” | wrote | writes ~ write ~ writing | Past tense. | write → wrote.
+P “I like tea ___ I don’t like coffee.” | but | so ~ because ~ and so | Contrast. | “but” shows contrast.
+P “There ___ three pens on the desk.” | are | is ~ was ~ be | Plural. | “There are three pens.”
+P “We will go out ___ it stops raining.” | when | but ~ because ~ or | Time. | “when” shows time.
+P “The baby ___ asleep an hour ago.” | fell | falls ~ fall ~ falling | Past. | fall → fell.
+P “Would you like rice ___ beans?” | or | but ~ so ~ because | Choice. | “or” offers a choice.
+Q “She studied hard, ___ she passed.” | so | but ~ or ~ although | “so” shows the result.
+Q “The cats ___ sleeping on the mat now.” | are | is ~ was ~ be | Plural, present: are.
+Q “He is small, ___ he is very strong.” | but | so ~ because ~ or | “but” shows contrast.
+Q “Ice ___ when it is heated.” | melts | melt ~ melted ~ melting | General truth, singular: melts.
+Q “Yesterday, they ___ football.” | played | play ~ plays ~ playing | Past tense: played.
+Q “I stayed indoors ___ I had a cold.” | because | so ~ but ~ or | “because” gives the reason.
+Q “There ___ a bird on the roof.” | is | are ~ were ~ be | One bird: is.
+Q “Do you want to walk ___ take a bus?” | or | but ~ so ~ because | “or” gives a choice.
+# homophones
+P The wind ___ hard last night. | blew | blue ~ blow ~ blown | Past of blow. | “Blew” is the past of blow.
+P I ate ___ oranges. | eight | ate ~ eat ~ ait | Number. | Eight is the number 8.
+P Can you ___ the bell? | hear | here ~ hair ~ heir | With your ears. | “Hear” is listening.
+P The ___ is shining. | sun | son ~ sum ~ sung | In the sky. | Sun shines.
+P I ___ the answer. | know | no ~ now ~ knew | To be aware. | “Know” means to be aware.
+P She has a ___ dress. | new | knew ~ gnu ~ now | Not old. | “New” means not old.
+P We ___ the match! | won | one ~ win ~ wan | Past of win. | “Won” is past of win.
+P That is ___ house. | their | there ~ they’re ~ thier | Belonging to them. | “Their” shows ownership.
+P I want ___ apples. | two | to ~ too ~ tow | Number. | Two = 2.
+P The ___ of the dress is torn. | hem | him ~ hum ~ ham | Edge of cloth. | A hem is the folded edge.
+Q I will ___ a letter to Grandma. | write | right ~ rite ~ wright | Write means to put words on paper.
+Q The ___ was very blue today. | sky | ski ~ skye ~ sky’s | The sky is above us.
+Q I have ___ sisters. | two | to ~ too ~ tow | Two is the number 2.
+Q The children put on ___ coats. | their | there ~ they’re ~ thier | “Their” shows the coats belong to them.
+Q We bought ___ at the butcher’s shop. | meat | meet ~ mete ~ met | Meat is food from animals.
+Q She has long black ___. | hair | hare ~ here ~ hear | Hair grows on the head.
+Q The cake was ___ by my brother. | eaten | eighten ~ eatin ~ eat | Past participle of eat.
+Q I am ___ tired to play. | too | to ~ two ~ toe | “Too” means very or more than enough.
+# jumbled-words
+P Unjumble “odg” (a pet). | dog | god ~ gdo ~ dgo | Barks. | d-o-g.
+P Unjumble “nus” (it shines). | sun | nus ~ uns ~ snu | In the sky. | s-u-n.
+P Unjumble “ishf” (it swims). | fish | hisf ~ shif ~ fihs | Lives in water. | f-i-s-h.
+P Unjumble “rtee” (has leaves). | tree | tere ~ reet ~ eter | Plant. | t-r-e-e.
+P Which word is an anagram of “ear”? | are | ears ~ eat ~ air | Same letters. | e-a-r → a-r-e.
+P Unjumble “taem” (food from animals). | meat | beef ~ milk ~ eggs | Think of food. | m-e-a-t.
+P Unjumble “kcolc” (tells the time). | clock | lock ~ colck ~ clokc | Has hands. | c-l-o-c-k.
+P Unjumble “phis” (sails on the sea). | ship | hips ~ pish ~ hisp | Big boat. | s-h-i-p.
+P Unjumble “wco” (gives milk). | cow | owc ~ woc ~ cwo | Farm animal. | c-o-w.
+P Which word is an anagram of “tea”? | eat | ten ~ tie ~ toe | Same letters. | t-e-a → e-a-t.
+Q Unjumble “neh” (lays eggs). | hen | nhe ~ ehn ~ hne | h-e-n: a hen lays eggs.
+Q Unjumble “oorm” (part of a house). | room | moor ~ roam ~ mroo | r-o-o-m.
+Q Unjumble “keac” (a sweet bake). | cake | kace ~ ecak ~ ckae | c-a-k-e.
+Q Which word is an anagram of “stop”? | pots | step ~ spat ~ stoop | p-o-t-s uses the same letters.
+Q Unjumble “gnas” (did sing). | sang | song ~ sing ~ sank | s-a-n-g.
+Q Unjumble “arc” (has four wheels). | car | rac ~ acr ~ cra | c-a-r.
+Q Which word is an anagram of “listen”? | silent | lister ~ stolen ~ lentil | s-i-l-e-n-t uses the same letters.
+Q Unjumble “lebl” (it rings). | bell | ball ~ lleb ~ bele | b-e-l-l.
+# prefixes-and-suffixes
+P “unhappy” means… | not happy | very happy ~ happy again ~ before happy | un- means not. | unhappy = not happy.
+P Which word means “without hope”? | hopeless | hopeful ~ hoping ~ rehope | -less = without. | hopeless.
+P Add a prefix to make the opposite of “like”: | dislike | unlike-ness ~ relike ~ prelike | dis- means not. | dislike.
+P A person who teaches is a… | teacher | teaching ~ teaches ~ teachful | -er = person who. | teach + er.
+P “redo” means to do… | again | before ~ badly ~ never | re- = again. | redo = do again.
+P Which word means “full of colour”? | colourful | colourless ~ discolour ~ recolour | -ful = full of. | colourful.
+P Add a prefix to make the opposite of “possible”: | impossible | unpossible ~ dispossible ~ repossible | im- means not. | impossible.
+P A person who paints is a… | painter | painting ~ paints ~ paintful | -er. | paint + er.
+P “misspell” means to spell… | wrongly | again ~ before ~ well | mis- = wrongly. | misspell = spell wrongly.
+P Which suffix makes “quick” into an adverb? | -ly | -er ~ -ful ~ -ness | quickly. | quick + ly.
+Q “unsafe” means… | not safe | very safe ~ safe again ~ before safe | un- means not.
+Q Which word means “without fear”? | fearless | fearful ~ fearing ~ feared | -less means without.
+Q Add a prefix to make the opposite of “honest”: | dishonest | unhonest ~ rehonest ~ prehonest | dis- makes the opposite.
+Q A person who sings is a… | singer | singing ~ sings ~ singful | sing + er.
+Q “prepay” means to pay… | before | again ~ wrongly ~ never | pre- means before.
+Q Which word means “full of joy”? | joyful | joyless ~ rejoy ~ unjoy | -ful means full of.
+Q “rewrite” means to write… | again | before ~ badly ~ never | re- means again.
+Q Which suffix turns “kind” into a noun? | -ness | -ly ~ -er ~ -ful | kind + ness = kindness.
+# words-in-context
+P “The enormous elephant filled the whole cage.” Enormous means… | very big | very small ~ very fast ~ very old | Filled the whole cage. | Enormous = very big.
+P “She was furious when her bag was stolen.” Furious means… | very angry | very happy ~ very tired ~ calm | Think of the feeling. | Furious = very angry.
+P “The timid puppy hid behind the chair.” Timid means… | shy and easily scared | brave ~ angry ~ big | It hid. | Timid = shy.
+P “Unlike his messy brother, Tayo is very tidy.” Messy means… | untidy | clean ~ tall ~ quiet | Contrast with tidy. | Messy = untidy.
+P “The soup was scalding, so I waited before eating.” Scalding means… | very hot | very cold ~ very salty ~ very sweet | Waited before eating. | Scalding = very hot.
+P “The weary traveller sat down to rest.” Weary means… | tired | happy ~ fast ~ rich | Sat to rest. | Weary = tired.
+P “The path was narrow, so we walked in a single line.” Narrow means… | not wide | very long ~ very wide ~ dirty | Single line. | Narrow = not wide.
+P “He gave a brief speech of only two minutes.” Brief means… | short | long ~ loud ~ boring | Two minutes. | Brief = short.
+P “The generous woman gave food to everyone.” Generous means… | giving freely | selfish ~ angry ~ poor | Gave to everyone. | Generous = giving.
+P “The glittering stars shone brightly.” Glittering means… | sparkling | dull ~ falling ~ dark | Shone brightly. | Glittering = sparkling.
+Q “The gigantic tree was taller than our house.” Gigantic means… | very big | very small ~ very old ~ very green | Taller than a house: very big.
+Q “He was elated when he won the prize.” Elated means… | very happy | very sad ~ very angry ~ very tired | Winning made him very happy.
+Q “Unlike the busy market, the garden was tranquil.” Tranquil means… | calm and quiet | noisy ~ crowded ~ dirty | It contrasts with busy.
+Q “The brittle biscuit snapped in two.” Brittle means… | easily broken | soft ~ sweet ~ heavy | It snapped easily.
+Q “She was hesitant to speak in front of the class.” Hesitant means… | unsure and slow to act | eager ~ loud ~ angry | She held back.
+Q “The swift runner won by a long way.” Swift means… | fast | slow ~ tall ~ tired | Winning by far shows speed.
+Q “The room was dim, so I switched on the light.” Dim means… | not bright | very bright ~ very hot ~ noisy | She needed the light: dim = not bright.
+Q “The famished boy ate three plates of rice.” Famished means… | very hungry | very full ~ very sleepy ~ very angry | Eating so much shows great hunger.
+# spelling-patterns-and-silent-letters
+P Which word has a silent “w”? | write | water ~ wet ~ window | Say it aloud. | The w in “write” is silent.
+P Which is spelt correctly: receive, recieve, receeve or riceive? | receive | recieve ~ receeve ~ riceive | i before e except after c. | receive.
+P hope + ing = | hoping | hopeing ~ hopping ~ hopeng | Drop the e. | hope → hoping.
+P Which word has a silent “h”? | hour | house ~ hat ~ hen | Say it aloud. | The h in “hour” is silent.
+P sit + ing = | sitting | siting ~ sitteing ~ sittng | Short vowel: double. | sit → sitting.
+P Which word has a silent “l”? | walk | lamp ~ leg ~ lion | Say it aloud. | The l in “walk” is silent.
+P Which is spelt correctly: believe, beleive, belive or beleeve? | believe | beleive ~ belive ~ beleeve | i before e. | believe.
+P Which word has a silent “g”? | gnat | goat ~ girl ~ gate | Say it aloud. | The g in “gnat” is silent.
+P hop + ed = | hopped | hoped ~ hopd ~ hopt | Short vowel: double. | hop → hopped.
+P Which word has a silent “t”? | listen | tap ~ table ~ tent | Say it aloud. | The t in “listen” is silent.
+Q Which word has a silent “k”? | knee | kite ~ kick ~ key | The k in “knee” is silent.
+Q Which is spelt correctly: field, feild, feeld or fild? | field | feild ~ feeld ~ fild | i before e: field.
+Q bake + ing = | baking | bakeing ~ bakking ~ bakng | Drop the e: baking.
+Q Which word has a silent “b”? | comb | ball ~ bed ~ bag | The b in “comb” is silent.
+Q swim + ing = | swimming | swiming ~ swimeing ~ swimmng | Short vowel: double the m.
+Q Which word has a silent “w”: wall, west, wind or wrong? | wrong | wind ~ west ~ wall | The w in “wrong” is silent.
+Q Which is spelt correctly: ceiling, cieling, celing or seiling? | ceiling | cieling ~ celing ~ seiling | After c, e before i: ceiling.
+Q Which word has a silent “h”: happy, hill, honest or house? | honest | happy ~ house ~ hill | The h in “honest” is silent.
+# word-codes
+P If CAT is written DBU, how is DOG written? | EPH | CNF ~ DPH ~ EPG | Each letter moves 1 forward. | D→E, O→P, G→H.
+P If A = 1, B = 2, C = 3, what is BAD? | 2 1 4 | 2 1 3 ~ 1 2 4 ~ 3 1 4 | Number each letter. | B=2, A=1, D=4.
+P If PEN is written QFO, how is CUP written? | DVQ | BTO ~ DUQ ~ CVQ | +1 to each letter. | C→D, U→V, P→Q.
+P If BIG is written AHF, what rule is used? | each letter moves 1 back | each letter moves 1 forward ~ letters are reversed ~ each moves 2 back | B→A, I→H, G→F. | One step back.
+P If A = 1, B = 2 …, what word is 8 1 20? | HAT | HAD ~ CAT ~ BAT | H=8, A=1, T=20. | HAT.
+P If SUN is written TVO, how is MOON written? | NPPO | LNNM ~ NPOO ~ MPPO | +1 to each. | M→N, O→P, O→P, N→O.
+P If A = 1, B = 2 …, what is the total of ACE? | 9 | 8 ~ 10 ~ 7 | 1 + 3 + 5. | 9.
+P If HOT is written IPU, how is CAT written? | DBU | BZS ~ DAT ~ CBU | +1 each. | C→D, A→B, T→U.
+P If DOG is written FQI, how many places does each letter move? | 2 forward | 1 forward ~ 2 back ~ 3 forward | D→F is 2. | Two steps forward.
+P If A = 1, B = 2 …, what word is 3 21 16? | CUP | CAP ~ COP ~ CUB | C=3, U=21, P=16. | CUP.
+Q If BAT is written CBU, how is HEN written? | IFO | GDM ~ IFN ~ HFO | +1 each: H→I, E→F, N→O.
+Q If A = 1, B = 2, C = 3, what is ACE? | 1 3 5 | 1 2 3 ~ 3 1 5 ~ 1 3 4 | A=1, C=3, E=5.
+Q If MAN is written NBO, how is TOP written? | UPQ | SNO ~ UOQ ~ TPQ | +1 each: T→U, O→P, P→Q.
+Q If FISH is written EHRG, how is BOOK written? | ANNJ | CPPL ~ ANNL ~ BNNJ | −1 each: B→A, O→N, O→N, K→J.
+Q If A = 1, B = 2 …, what word is 16 9 7? | PIG | PEG ~ BIG ~ PIN | P=16, I=9, G=7.
+Q If CAR is written ECT, how many places does each letter move? | 2 forward | 1 forward ~ 2 back ~ 3 forward | C→E is two steps.
+Q If A = 1, B = 2 …, what is the total of BAG? | 10 | 9 ~ 11 ~ 12 | 2 + 1 + 7 = 10.
+Q If RED is written SFE, how is BAG written? | CBH | AZF ~ CBG ~ BBH | +1 each: B→C, A→B, G→H.
+# sequences-of-letters
+P What comes next: B, D, F, H, …? | J | I ~ K ~ L | Skip one letter. | H, (I), J.
+P What comes next: A, D, G, J, …? | M | K ~ L ~ N | +3 each time. | J + 3 = M.
+P What comes next: Y, W, U, S, …? | Q | R ~ P ~ T | Back 2. | S − 2 = Q.
+P What comes next: AA, BB, CC, …? | DD | CD ~ EE ~ DC | Doubled letters. | DD.
+P What comes next: A, Z, B, Y, C, …? | X | D ~ W ~ Y | Two patterns alternate. | Forward A,B,C and back Z,Y,X.
+P What comes next: AC, BD, CE, …? | DF | DE ~ EF ~ CF | Both letters +1. | D and F.
+P What comes next: E, J, O, …? | T | S ~ U ~ P | +5 each time. | O + 5 = T.
+P What comes next: Z, X, V, T, …? | R | S ~ Q ~ U | Back 2. | T − 2 = R.
+P What comes next: A, B, D, H, …? | P | L ~ O ~ I | Positions double: 1, 2, 4, 8. | 16th letter is P.
+P What comes next: AZ, BY, CX, …? | DW | DV ~ EW ~ DX | First forward, second back. | D and W.
+Q What comes next: D, F, H, J, …? | L | K ~ M ~ N | Skip one letter: J, (K), L.
+Q What comes next: M, L, K, J, …? | I | H ~ K ~ G | Back one each time: J → I.
+Q What comes next: BC, DE, FG, …? | HI | GH ~ IJ ~ HJ | Pairs step on: HI.
+Q What comes next: B, F, J, N, …? | R | Q ~ S ~ P | +4 each time: N + 4 = R.
+Q What comes next: B, C, E, H, …? | L | K ~ M ~ J | Steps +1, +2, +3, +4: H + 4 = L.
+Q What comes next: B, E, H, K, …? | N | M ~ L ~ O | +3 each time: K + 3 = N.
+Q What comes next: X, V, T, R, …? | P | Q ~ O ~ S | Back 2: R − 2 = P.
+Q What comes next: AD, BE, CF, …? | DG | DE ~ EG ~ CG | Both letters +1: D and G.
+# hidden-words
+P Find the hidden four-letter food: “Come at nine.” | meat | come ~ team ~ neat | Join the end of one word to the start of the next. | co(ME AT): meat.
+P Find the hidden four-letter animal: “Do go at once.” | goat | dogs ~ coat ~ toad | Look across “go at”. | (GO AT): goat.
+P Find the hidden three-letter animal: “The lamb at the gate.” | bat | cat ~ rat ~ lamb | Look across “lamb at”. | lam(B AT): bat.
+P Find the hidden three-letter bird: “I saw a cow lying down.” | owl | hen ~ cow ~ ant | Look across “cow lying”. | c(OW L)ying: owl.
+P Find the hidden four-letter word meaning “high”: “We met all day.” | tall | meet ~ tale ~ wall | Look across “met all”. | me(T ALL): tall.
+P Find the hidden four-letter fruit: “Bring the map early.” | pear | plum ~ lime ~ ripe | Look across “map early”. | ma(P EAR)ly: pear.
+P Find the hidden three-letter insect: “Put the pan there.” | ant | bee ~ fly ~ pan | Look across “pan there”. | p(AN T)here: ant.
+P In these puzzles, a hidden word is found… | across the end of one word and the start of the next | at the end of the sentence only ~ only in capital letters ~ by reading backwards | Join neighbouring words. | It runs across two words.
+P Find the hidden four-letter word meaning “comfort”: “Have a seat.” | ease | seat ~ have ~ vase | Look across “have a seat”. | hav(E A SE)at: ease.
+P Find the hidden three-letter word for something you write with: “Open the tin keg.” | ink | pen ~ tin ~ keg | Look across “tin keg”. | t(IN K)eg: ink.
+Q Find the hidden four-letter word meaning “friend”: “Mum ate a mango.” | mate | team ~ meat ~ mum | mu(M ATE): mate.
+Q Find the hidden four-letter word for something that shines at night: “We must arrive early.” | star | rats ~ must ~ moon | mu(ST AR)rive: star.
+Q Find the hidden four-letter word for a day on the calendar: “Ada tells lies.” | date | late ~ tell ~ data | A(DA TE)lls: date.
+Q Find the hidden four-letter word meaning “warmth”: “Is he a tall boy?” | heat | hate ~ tall ~ hall | (HE A T)all: heat.
+Q Find the hidden three-letter word for something on the floor: “Tell Emma to come.” | mat | rug ~ met ~ tom | Em(MA T)o: mat.
+Q Find the hidden four-letter farm animal: “Big oats grow here.” | goat | boat ~ oats ~ sows | Bi(G OAT)s: goat.
+Q When finding a hidden word, its letters must… | stay in the same order | be rearranged ~ be read backwards ~ come from one word only | The letters keep their order.
+Q Find the hidden three-letter animal: “Grab a tray.” | bat | cat ~ rat ~ dog | Gra(B A T)ray: bat.
+# logical-deduction
+P Ada is taller than Bimpe. Bimpe is taller than Chika. Who is shortest? | Chika | Ada ~ Bimpe ~ cannot tell | Put them in a line. | Ada > Bimpe > Chika.
+P All birds have feathers. A parrot is a bird. So a parrot… | has feathers | cannot fly ~ has fur ~ has no feathers | Apply the rule. | All birds have feathers.
+P Today is Wednesday. What day was it yesterday? | Tuesday | Thursday ~ Monday ~ Friday | One day back. | Before Wednesday is Tuesday.
+P Three boxes are red, blue and green. The red box is heavier than the blue. The green box is lightest. Which is heaviest? | red | blue ~ green ~ cannot tell | Order them. | Red > blue > green.
+P Tunde sits left of Ola. Ola sits left of Femi. Who is in the middle? | Ola | Tunde ~ Femi ~ cannot tell | Draw the seats. | Tunde, Ola, Femi.
+P Kemi has more pens than Musa. Musa has more pens than Ali. Who has the fewest? | Ali | Kemi ~ Musa ~ cannot tell | Put them in order. | Kemi > Musa > Ali.
+P Tomorrow is Saturday. What day is today? | Friday | Sunday ~ Thursday ~ Monday | One day before Saturday. | Friday.
+P A, B and C own a cat, a dog and a fish. A has the dog. B does not have the cat. What does C have? | cat | dog ~ fish ~ nothing | Cross out options. | A=dog, B=fish, so C=cat.
+P Bayo arrived before Sade. Sade arrived before Uche. Who arrived last? | Uche | Bayo ~ Sade ~ cannot tell | Order of arrival. | Bayo, Sade, Uche.
+P No dogs can fly. Rex is a dog. So Rex… | cannot fly | can fly ~ is a cat ~ has wings | Apply the rule. | No dog can fly.
+Q Tolu is older than Ngozi. Ngozi is older than Femi. Who is youngest? | Femi | Tolu ~ Ngozi ~ cannot tell | Tolu > Ngozi > Femi.
+Q All fish live in water. A tilapia is a fish. So a tilapia… | lives in water | lives in trees ~ can fly ~ has legs | All fish live in water.
+Q Yesterday was Friday. What day is today? | Saturday | Thursday ~ Sunday ~ Friday | The day after Friday is Saturday.
+Q Ola, Bisi and Chidi have a red, blue and green ball. Ola’s is not red or green. Ola’s ball is… | blue | red ~ green ~ cannot tell | Only blue is left for Ola.
+Q Joy runs faster than Musa. Musa runs faster than Ali. Who is fastest? | Joy | Musa ~ Ali ~ cannot tell | Joy > Musa > Ali.
+Q The bank is east of the school. The market is east of the bank. Which is furthest east? | market | school ~ bank ~ cannot tell | School, bank, market from west to east.
+Q Today is Monday. What day will it be in 2 days? | Wednesday | Tuesday ~ Thursday ~ Sunday | Monday → Tuesday → Wednesday.
+Q P, Q and R have a pen, a book and a bag. P has the bag. Q does not have the book. What does R have? | book | pen ~ bag ~ nothing | P=bag, Q=pen, so R=book.
+# idioms-and-proverbs
+P “Break the ice” means… | start a conversation and make people relaxed | smash something cold ~ go swimming ~ be very cold | Not literal. | It means ending awkwardness.
+P “Spill the beans” means… | tell a secret | drop food ~ cook beans ~ waste food | Not literal. | It means reveal a secret.
+P “Once in a blue moon” means… | very rarely | every night ~ at midnight ~ always | Not literal. | It means hardly ever.
+P “It costs an arm and a leg” means… | it is very expensive | it hurts ~ it is free ~ it is cheap | Not literal. | It means very costly.
+P “Little drops of water make the mighty ocean” teaches that… | small efforts add up | oceans are small ~ water is useless ~ rain is bad | Proverb. | Small things add up.
+P “Hit the books” means… | study hard | beat a book ~ throw books ~ sell books | Not literal. | It means study.
+P “Two heads are better than one” teaches that… | working together helps | people have two heads ~ one person is always right ~ never ask for help | Proverb. | Teamwork helps.
+P “Actions speak louder than words” means… | what you do matters more than what you say | shout loudly ~ never speak ~ words are noisy | Proverb. | Deeds show true intentions.
+P “Over the moon” means… | very happy | in space ~ very sad ~ very tired | Not literal. | It means delighted.
+P “Rome was not built in a day” teaches… | big things take time | Rome is new ~ work fast always ~ never build | Proverb. | Be patient.
+Q “It is raining cats and dogs” means… | it is raining very heavily | animals are falling ~ it is sunny ~ pets are outside | The idiom means heavy rain.
+Q “A piece of cake” means… | something very easy | a slice of cake ~ something hard ~ a birthday party | It means very easy.
+Q “Let the cat out of the bag” means… | reveal a secret by mistake | free a pet ~ go shopping ~ buy a bag | It means a secret slipped out.
+Q “Feeling under the weather” means… | feeling unwell | standing in the rain ~ feeling happy ~ being outside | It means slightly ill.
+Q “When the music changes, so does the dance” teaches that… | we should adapt when things change | music is bad ~ never dance ~ always dance the same way | Adapt to new situations.
+Q “Bite off more than you can chew” means… | take on too much | eat too fast ~ have bad teeth ~ be very hungry | It means attempting too much.
+Q “Where there is a will, there is a way” teaches that… | determination finds a way | wills are legal papers ~ roads are long ~ give up early | Determination helps you succeed.
+Q “Keep an eye on” means… | watch carefully | put your eye on it ~ close your eyes ~ ignore | It means watch something closely.
+# word-classification
+P Which word does not belong: run, jog, sprint, sit? | sit | run ~ jog ~ sprint | Three are ways of moving fast. | Sit is not moving.
+P Which word does not belong: Nigeria, Ghana, Kenya, Lagos? | Lagos | Nigeria ~ Ghana ~ Kenya | Three are countries. | Lagos is a city.
+P Which word belongs with “happy, joyful, glad”? | cheerful | sad ~ angry ~ tired | Same meaning group. | Cheerful means happy.
+P Which does not belong: trumpet, flute, clarinet, drum? | drum | trumpet ~ flute ~ clarinet | Three are blown. | A drum is struck.
+P Which word belongs with “tiny, little, small”? | minute | huge ~ giant ~ vast | Same meaning group. | Minute (my-NEWT) means tiny.
+P Which does not belong: copper, iron, gold, wood? | wood | copper ~ iron ~ gold | Three are metals. | Wood is not a metal.
+P Which word does not belong: angry, cross, furious, calm? | calm | angry ~ cross ~ furious | Three mean annoyed. | Calm is the opposite.
+P Which word belongs with “river, stream, lake”? | pond | hill ~ road ~ desert | Bodies of water. | A pond holds water.
+P Which does not belong: square, circle, triangle, cube? | cube | square ~ circle ~ triangle | Three are flat shapes. | A cube is solid.
+P Which word belongs with “walk, stroll, march”? | stride | sleep ~ sit ~ swim | Ways of walking. | Stride is a way of walking.
+Q Which word does not belong: shout, yell, scream, whisper? | whisper | shout ~ yell ~ scream | Three are loud; whisper is quiet.
+Q Which word does not belong: Kano, Enugu, Ibadan, Togo? | Togo | Kano ~ Enugu ~ Ibadan | Three are Nigerian cities; Togo is a country.
+Q Which word belongs with “huge, enormous, gigantic”? | massive | tiny ~ narrow ~ short | Massive also means very big.
+Q Which does not belong: guitar, violin, harp, trumpet? | trumpet | guitar ~ violin ~ harp | Three have strings; a trumpet is blown.
+Q Which word belongs with “old, aged, elderly”? | ancient | new ~ young ~ fresh | Ancient also means very old.
+Q Which does not belong: rice, maize, millet, cassava? | cassava | rice ~ maize ~ millet | Three are grains; cassava is a root crop.
+Q Which word does not belong: brave, bold, fearless, timid? | timid | brave ~ bold ~ fearless | Timid means shy and fearful.
+Q Which word belongs with “quick, rapid, swift”? | speedy | slow ~ lazy ~ calm | Speedy also means fast.
+# move-a-letter
+P Move t from “train” to the front of “ear”. You get… | rain and tear | train and ear ~ rain and eat ~ ran and tear | Both must be real words. | rain + tear.
+P Move h from “chat” into “ear” to make “hear”. The other word becomes… | cat | hat ~ chat ~ cut | Remove the h. | c-a-t.
+P Move s from “slip” to the front of “cream”. You get… | lip and scream | slip and cream ~ lip and creams ~ sip and cream | Both must be real words. | lip + scream.
+P Move b from “brat” to the front of “and”. You get… | rat and band | bat and rand ~ brat and and ~ rat and bend | Both must be real. | rat + band.
+P Move l from “plan” to the front of “ate”. You get… | pan and late | plan and ate ~ pan and plate ~ pal and ate | Both must be real. | pan + late.
+P Move c from “clock” to the front of “are”. You get… | lock and care | clock and are ~ lock and car ~ cock and lare | Both must be real. | lock + care.
+P Move g from “grow” to the front of “old”. You get… | row and gold | grow and old ~ row and glow ~ cow and gold | Both must be real. | row + gold.
+P Move w from “wheat” to the front of “all”. You get… | heat and wall | wheat and all ~ heat and ball ~ what and all | Both must be real. | heat + wall.
+P Move s from “stone” to the front of “and”. You get… | tone and sand | stone and and ~ tone and band ~ one and sand | Both must be real. | tone + sand.
+P In “move a letter” puzzles, both new words must… | be real words | be the same word ~ be longer than 10 letters ~ rhyme | Rule. | Both must be real.
+Q Take f from “flame” and put it in front of “ace”. The two new words are… | lame and face | flame and ace ~ lame and lace ~ fame and lace | f + ace = face; flame − f = lame.
+Q Move b from “bland” to the front of “east”. You get… | land and beast | bland and east ~ land and best ~ band and east | land + beast.
+Q Move m from “mice” to the front of “eat”. You get… | ice and meat | mice and eat ~ ice and mate ~ rice and meat | ice + meat.
+Q Move r from “bread” into “ace” to make “race”. The other word becomes… | bead | bred ~ bad ~ read | bread − r = bead.
+Q Move t from “stand” to the front of “rain”. You get… | sand and train | stand and rain ~ sand and tray ~ and and train | sand + train.
+Q Move l from “slow” to the front of “and”. You get… | sow and land | slow and and ~ sow and hand ~ low and sand | sow + land.
+Q Which letter moves from “grip” to the front of “ate” to make two real words? | g | r ~ i ~ p | Remove g: “rip”; add to “ate”: “gate”.
+Q Move p from “spin” to the front of “lay”. You get… | sin and play | spin and lay ~ pin and slay ~ sip and lay | spin − p = sin; p + lay = play.
+# statements-and-conclusions
+P “All cows eat grass. Daisy is a cow.” So Daisy… | eats grass | eats meat ~ is a goat ~ may not eat grass | “All” gives certainty. | Daisy must eat grass.
+P “Some birds cannot fly.” Which must be true? | At least one bird cannot fly | No bird can fly ~ All birds can fly ~ Every bird is a penguin | “Some” means at least one. | Only “at least one” is certain.
+P “No snakes have legs. A python is a snake.” So a python… | has no legs | has four legs ~ can walk ~ is a lizard | “No” rules it out. | Pythons have no legs.
+P “Ada is in the football team. Some team members are tall.” Is Ada tall? | We cannot tell | Yes, definitely ~ No, definitely ~ She is short | “Some” is not “all”. | It might be true.
+P “All pupils in Class 5 wear blue. Chika is in Class 5.” So Chika… | wears blue | wears red ~ is not a pupil ~ may not wear blue | Apply “all”. | She must wear blue.
+P “If it rains, the ground gets wet. It is raining.” So… | the ground is wet | the ground is dry ~ the sun is out ~ nothing | Follow the if-then. | Rain makes the ground wet.
+P “Some fruits are sour.” Does that mean all fruits are sour? | No | Yes ~ Only mangoes ~ Only oranges | Some ≠ all. | Only some are sour.
+P “Every Monday Musa plays football. Today is Monday.” So Musa… | plays football today | stays home ~ plays chess ~ might not play | Apply the rule. | He plays every Monday.
+P “No pupil may run in the corridor. Tolu is a pupil.” So Tolu… | may not run in the corridor | may run anywhere ~ is a teacher ~ must run | Apply “no”. | The rule includes Tolu.
+P A conclusion that “might be true” is one that… | the statements do not prove or disprove | must always be true ~ is always false ~ is a question | Uncertain. | Not enough information.
+Q “All triangles have three sides. Shape Y is a triangle.” So Y… | has three sides | has four sides ~ has no sides ~ might have five sides | “All” gives certainty.
+Q “Some pupils walk to school.” Which must be true? | At least one pupil walks to school | All pupils walk ~ No pupil walks ~ Every pupil rides a bus | “Some” means at least one.
+Q “No cats can bark. Tom is a cat.” So Tom… | cannot bark | can bark ~ is a dog ~ barks at night | “No” rules it out.
+Q “Bisi is in the choir. Some choir members play drums.” Does Bisi play drums? | We cannot tell | Yes, definitely ~ No, definitely ~ She plays guitar | “Some” does not tell us about Bisi.
+Q “Every member of the club pays dues. Ike pays dues.” Is Ike a member? | We cannot tell | Yes, definitely ~ No, definitely ~ He runs the club | Others may pay dues too, so we cannot be sure.
+Q “If the bell rings, school ends. The bell has rung.” So… | school has ended | school has started ~ nothing happens ~ the bell is broken | Follow the if-then.
+Q “All mangoes are fruits. This is a mango.” So it is… | a fruit | a vegetable ~ a nut ~ maybe a fruit | All mangoes are fruits.
+Q “Some dogs are brown.” Which is NOT certain? | Every dog is brown | At least one dog is brown ~ Some dogs exist ~ Brown dogs exist | “Some” does not mean all.

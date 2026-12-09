@@ -15,7 +15,6 @@
   ],
   "coming_later": [
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)",
     "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
@@ -116,6 +115,224 @@
           "answer": 3,
           "hint": "Same ending sound.",
           "explain": "book and cook."
+        },
+        {
+          "q": "Which word rhymes with “cake”?",
+          "options": [
+            "cook",
+            "cat",
+            "kite",
+            "lake"
+          ],
+          "answer": 3,
+          "hint": "Listen to the ending.",
+          "explain": "Cake and lake both end in “-ake”."
+        },
+        {
+          "q": "Which word is in the “-op” family?",
+          "options": [
+            "tap",
+            "tip",
+            "top",
+            "pot"
+          ],
+          "answer": 2,
+          "hint": "Same ending, new first letter.",
+          "explain": "Top ends in “-op”."
+        },
+        {
+          "q": "Which word does NOT rhyme with “ring”?",
+          "options": [
+            "sing",
+            "rang",
+            "king",
+            "wing"
+          ],
+          "answer": 1,
+          "hint": "Check each ending.",
+          "explain": "Rang ends in “-ang”, not “-ing”."
+        },
+        {
+          "q": "Change “c” in “cap” to “m”. What word do you get?",
+          "options": [
+            "mop",
+            "cat",
+            "map",
+            "nap"
+          ],
+          "answer": 2,
+          "hint": "Swap the first letter only.",
+          "explain": "c → m gives map."
+        },
+        {
+          "q": "Which pair rhymes: boat and coat, or boat and bat?",
+          "options": [
+            "boat and bat",
+            "neither",
+            "boat and coat",
+            "both"
+          ],
+          "answer": 2,
+          "hint": "Same end sound.",
+          "explain": "Boat and coat both end “-oat”."
+        },
+        {
+          "q": "Which word rhymes with “night”?",
+          "options": [
+            "nine",
+            "nest",
+            "knit",
+            "light"
+          ],
+          "answer": 3,
+          "hint": "“-ight” sound.",
+          "explain": "Night and light rhyme."
+        },
+        {
+          "q": "Which word belongs to the “-an” family?",
+          "options": [
+            "fun",
+            "fin",
+            "fan",
+            "fern"
+          ],
+          "answer": 2,
+          "hint": "Ending “-an”.",
+          "explain": "Fan ends in “-an”."
+        },
+        {
+          "q": "Change “h” in “hen” to “p”. What word do you get?",
+          "options": [
+            "pin",
+            "hip",
+            "pan",
+            "pen"
+          ],
+          "answer": 3,
+          "hint": "Swap the first letter.",
+          "explain": "h → p gives pen."
+        },
+        {
+          "q": "Which word rhymes with “bee”?",
+          "options": [
+            "bed",
+            "bat",
+            "tray",
+            "tree"
+          ],
+          "answer": 3,
+          "hint": "Long “ee” sound.",
+          "explain": "Bee and tree rhyme."
+        },
+        {
+          "q": "Which word does NOT belong to the “-ell” family?",
+          "options": [
+            "bell",
+            "ball",
+            "tell",
+            "well"
+          ],
+          "answer": 1,
+          "hint": "Check the ending.",
+          "explain": "Ball ends in “-all”."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which word rhymes with “goat”?",
+          "options": [
+            "coat",
+            "goal",
+            "gate",
+            "cot"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Goat and coat both end in “-oat”."
+        },
+        {
+          "q": "Which word is in the “-at” family?",
+          "options": [
+            "rat",
+            "rot",
+            "rut",
+            "rate"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Rat ends in “-at”."
+        },
+        {
+          "q": "Which word does NOT rhyme with “cake”?",
+          "options": [
+            "bake",
+            "make",
+            "kick",
+            "rake"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Kick ends in “-ick”, not “-ake”."
+        },
+        {
+          "q": "Change “b” in “bed” to “r”. What word do you get?",
+          "options": [
+            "rod",
+            "red",
+            "bad",
+            "rid"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "b → r gives red."
+        },
+        {
+          "q": "Which pair rhymes: fan and van, or fan and fun?",
+          "options": [
+            "fan and fun",
+            "neither",
+            "fan and van",
+            "both"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Fan and van both end in “-an”."
+        },
+        {
+          "q": "Which word rhymes with “mouse”?",
+          "options": [
+            "mouth",
+            "house",
+            "moose",
+            "mess"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Mouse and house both end in “-ouse”."
+        },
+        {
+          "q": "Which word is in the “-ug” family?",
+          "options": [
+            "mud",
+            "mug",
+            "map",
+            "mig"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Mug ends in “-ug”."
+        },
+        {
+          "q": "Change “d” in “day” to “p”. What word do you get?",
+          "options": [
+            "pay",
+            "pie",
+            "dad",
+            "pad"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "d → p gives pay."
         }
       ]
     },
@@ -210,6 +427,224 @@
           "answer": 3,
           "hint": "Three are shapes.",
           "explain": "Eight is a number."
+        },
+        {
+          "q": "Odd one out: mango, orange, carrot, banana",
+          "options": [
+            "mango",
+            "orange",
+            "banana",
+            "carrot"
+          ],
+          "answer": 3,
+          "hint": "Three are fruits.",
+          "explain": "A carrot is a vegetable."
+        },
+        {
+          "q": "Odd one out: car, bus, lorry, canoe",
+          "options": [
+            "canoe",
+            "car",
+            "bus",
+            "lorry"
+          ],
+          "answer": 0,
+          "hint": "Three travel on roads.",
+          "explain": "A canoe travels on water."
+        },
+        {
+          "q": "Odd one out: red, green, blue, round",
+          "options": [
+            "red",
+            "green",
+            "round",
+            "blue"
+          ],
+          "answer": 2,
+          "hint": "Three are colours.",
+          "explain": "Round is a shape word."
+        },
+        {
+          "q": "Odd one out: January, March, Tuesday, June",
+          "options": [
+            "January",
+            "March",
+            "Tuesday",
+            "June"
+          ],
+          "answer": 2,
+          "hint": "Three are months.",
+          "explain": "Tuesday is a day."
+        },
+        {
+          "q": "Odd one out: hen, duck, parrot, goat",
+          "options": [
+            "goat",
+            "hen",
+            "duck",
+            "parrot"
+          ],
+          "answer": 0,
+          "hint": "Three are birds.",
+          "explain": "A goat is not a bird."
+        },
+        {
+          "q": "Odd one out: pen, pencil, crayon, plate",
+          "options": [
+            "plate",
+            "pen",
+            "pencil",
+            "crayon"
+          ],
+          "answer": 0,
+          "hint": "Three write or draw.",
+          "explain": "A plate does not write."
+        },
+        {
+          "q": "Odd one out: eye, ear, nose, shoe",
+          "options": [
+            "eye",
+            "ear",
+            "shoe",
+            "nose"
+          ],
+          "answer": 2,
+          "hint": "Three are body parts.",
+          "explain": "A shoe is clothing."
+        },
+        {
+          "q": "Odd one out: two, five, nine, blue",
+          "options": [
+            "two",
+            "blue",
+            "five",
+            "nine"
+          ],
+          "answer": 1,
+          "hint": "Three are numbers.",
+          "explain": "Blue is a colour."
+        },
+        {
+          "q": "Odd one out: chair, table, bed, spoon",
+          "options": [
+            "chair",
+            "spoon",
+            "table",
+            "bed"
+          ],
+          "answer": 1,
+          "hint": "Three are furniture.",
+          "explain": "A spoon is cutlery."
+        },
+        {
+          "q": "Odd one out: rain, snow, wind, rock",
+          "options": [
+            "rain",
+            "rock",
+            "snow",
+            "wind"
+          ],
+          "answer": 1,
+          "hint": "Three are weather.",
+          "explain": "Rock is not weather."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Odd one out: cat, dog, rabbit, table",
+          "options": [
+            "table",
+            "cat",
+            "dog",
+            "rabbit"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Three are animals; a table is furniture."
+        },
+        {
+          "q": "Odd one out: apple, pear, potato, grape",
+          "options": [
+            "apple",
+            "pear",
+            "potato",
+            "grape"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Three are fruits; a potato is a vegetable."
+        },
+        {
+          "q": "Odd one out: Saturday, Sunday, Monday, July",
+          "options": [
+            "Saturday",
+            "Sunday",
+            "July",
+            "Monday"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Three are days; July is a month."
+        },
+        {
+          "q": "Odd one out: sock, shoe, sandal, hat",
+          "options": [
+            "hat",
+            "sock",
+            "shoe",
+            "sandal"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Three go on feet; a hat goes on the head."
+        },
+        {
+          "q": "Odd one out: piano, drum, guitar, hammer",
+          "options": [
+            "hammer",
+            "piano",
+            "drum",
+            "guitar"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Three are instruments; a hammer is a tool."
+        },
+        {
+          "q": "Odd one out: aeroplane, helicopter, kite, train",
+          "options": [
+            "aeroplane",
+            "train",
+            "helicopter",
+            "kite"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Three fly; a train runs on rails."
+        },
+        {
+          "q": "Odd one out: ten, six, three, red",
+          "options": [
+            "ten",
+            "red",
+            "six",
+            "three"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Three are numbers; red is a colour."
+        },
+        {
+          "q": "Odd one out: milk, water, juice, bread",
+          "options": [
+            "milk",
+            "water",
+            "bread",
+            "juice"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Three are drinks; bread is food."
         }
       ]
     },
@@ -311,6 +746,224 @@
           "answer": 2,
           "hint": "A to Z.",
           "explain": "26."
+        },
+        {
+          "q": "Which letter comes after R?",
+          "options": [
+            "Q",
+            "S",
+            "T",
+            "P"
+          ],
+          "answer": 1,
+          "hint": "R, S, T.",
+          "explain": "S comes after R."
+        },
+        {
+          "q": "Which letter comes before K?",
+          "options": [
+            "L",
+            "I",
+            "M",
+            "J"
+          ],
+          "answer": 3,
+          "hint": "I, J, K.",
+          "explain": "J comes before K."
+        },
+        {
+          "q": "Which word comes first in alphabetical order: pen, apple, mango or zebra?",
+          "options": [
+            "pen",
+            "mango",
+            "apple",
+            "zebra"
+          ],
+          "answer": 2,
+          "hint": "Look at the first letters.",
+          "explain": "A comes first."
+        },
+        {
+          "q": "Which word comes first: cat or cup?",
+          "options": [
+            "cup",
+            "they are equal",
+            "cat",
+            "neither"
+          ],
+          "answer": 2,
+          "hint": "Same first letter, check the second.",
+          "explain": "a comes before u."
+        },
+        {
+          "q": "Which letter is in the middle of the alphabet?",
+          "options": [
+            "A",
+            "Z",
+            "T",
+            "M"
+          ],
+          "answer": 3,
+          "hint": "13th of 26.",
+          "explain": "M is the 13th letter."
+        },
+        {
+          "q": "Which word comes last in alphabetical order: dog, egg, ant or yam?",
+          "options": [
+            "dog",
+            "yam",
+            "egg",
+            "ant"
+          ],
+          "answer": 1,
+          "hint": "Look at first letters.",
+          "explain": "Y comes last."
+        },
+        {
+          "q": "Which letter comes two after D?",
+          "options": [
+            "E",
+            "G",
+            "F",
+            "C"
+          ],
+          "answer": 2,
+          "hint": "D, E, F.",
+          "explain": "F is two after D."
+        },
+        {
+          "q": "Which word comes first: sit or sat?",
+          "options": [
+            "sit",
+            "sat",
+            "they are equal",
+            "neither"
+          ],
+          "answer": 1,
+          "hint": "Compare second letters.",
+          "explain": "a comes before i."
+        },
+        {
+          "q": "What is the first letter of the alphabet?",
+          "options": [
+            "Z",
+            "B",
+            "M",
+            "A"
+          ],
+          "answer": 3,
+          "hint": "Start.",
+          "explain": "A is first."
+        },
+        {
+          "q": "Put in order: tea, rice, bean. Which is second?",
+          "options": [
+            "rice",
+            "tea",
+            "bean",
+            "none"
+          ],
+          "answer": 0,
+          "hint": "b, r, t.",
+          "explain": "bean, rice, tea."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which letter comes after G?",
+          "options": [
+            "F",
+            "I",
+            "J",
+            "H"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "G, H, I."
+        },
+        {
+          "q": "Which letter comes before T?",
+          "options": [
+            "U",
+            "S",
+            "R",
+            "V"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "S, T, U."
+        },
+        {
+          "q": "Which word comes first: fish, ball, sun or rice?",
+          "options": [
+            "fish",
+            "sun",
+            "rice",
+            "ball"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "B comes before F, R and S."
+        },
+        {
+          "q": "Which word comes first: hat or hit?",
+          "options": [
+            "hit",
+            "hat",
+            "they are equal",
+            "neither"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "a comes before i."
+        },
+        {
+          "q": "Which word comes last: lion, goat, zebra or ant?",
+          "options": [
+            "lion",
+            "goat",
+            "ant",
+            "zebra"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Z comes last."
+        },
+        {
+          "q": "What is the last letter of the alphabet?",
+          "options": [
+            "Y",
+            "X",
+            "Z",
+            "A"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Z is the 26th letter."
+        },
+        {
+          "q": "Which letter comes two before E?",
+          "options": [
+            "D",
+            "B",
+            "F",
+            "C"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "C, D, E."
+        },
+        {
+          "q": "Put in order: yam, egg, milk. Which is first?",
+          "options": [
+            "yam",
+            "milk",
+            "none",
+            "egg"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "e, m, y: egg comes first."
         }
       ]
     },
@@ -410,6 +1063,224 @@
           "answer": 1,
           "hint": "Time.",
           "explain": "Day."
+        },
+        {
+          "q": "The opposite of big is…",
+          "options": [
+            "large",
+            "huge",
+            "tall",
+            "small"
+          ],
+          "answer": 3,
+          "hint": "Size words.",
+          "explain": "Big ↔ small."
+        },
+        {
+          "q": "The opposite of full is…",
+          "options": [
+            "empty",
+            "heavy",
+            "round",
+            "wet"
+          ],
+          "answer": 0,
+          "hint": "Containers.",
+          "explain": "Full ↔ empty."
+        },
+        {
+          "q": "The opposite of fast is…",
+          "options": [
+            "quick",
+            "late",
+            "strong",
+            "slow"
+          ],
+          "answer": 3,
+          "hint": "Speed.",
+          "explain": "Fast ↔ slow."
+        },
+        {
+          "q": "The opposite of old is…",
+          "options": [
+            "new",
+            "aged",
+            "ancient",
+            "big"
+          ],
+          "answer": 0,
+          "hint": "Age of things.",
+          "explain": "Old ↔ new."
+        },
+        {
+          "q": "The opposite of wet is…",
+          "options": [
+            "damp",
+            "dry",
+            "cold",
+            "soft"
+          ],
+          "answer": 1,
+          "hint": "Water.",
+          "explain": "Wet ↔ dry."
+        },
+        {
+          "q": "The opposite of in is…",
+          "options": [
+            "inside",
+            "out",
+            "under",
+            "on"
+          ],
+          "answer": 1,
+          "hint": "Position.",
+          "explain": "In ↔ out."
+        },
+        {
+          "q": "The opposite of strong is…",
+          "options": [
+            "tough",
+            "weak",
+            "big",
+            "loud"
+          ],
+          "answer": 1,
+          "hint": "Strength.",
+          "explain": "Strong ↔ weak."
+        },
+        {
+          "q": "The opposite of laugh is…",
+          "options": [
+            "cry",
+            "smile",
+            "giggle",
+            "talk"
+          ],
+          "answer": 0,
+          "hint": "Feelings.",
+          "explain": "Laugh ↔ cry."
+        },
+        {
+          "q": "The opposite of heavy is…",
+          "options": [
+            "big",
+            "thick",
+            "hard",
+            "light"
+          ],
+          "answer": 3,
+          "hint": "Weight.",
+          "explain": "Heavy ↔ light."
+        },
+        {
+          "q": "The opposite of first is…",
+          "options": [
+            "last",
+            "one",
+            "early",
+            "start"
+          ],
+          "answer": 0,
+          "hint": "Order.",
+          "explain": "First ↔ last."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The opposite of tall is…",
+          "options": [
+            "long",
+            "big",
+            "high",
+            "short"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Tall ↔ short."
+        },
+        {
+          "q": "The opposite of clean is…",
+          "options": [
+            "neat",
+            "tidy",
+            "new",
+            "dirty"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Clean ↔ dirty."
+        },
+        {
+          "q": "The opposite of push is…",
+          "options": [
+            "press",
+            "shove",
+            "pull",
+            "hit"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Push ↔ pull."
+        },
+        {
+          "q": "The opposite of give is…",
+          "options": [
+            "share",
+            "send",
+            "hand",
+            "take"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Give ↔ take."
+        },
+        {
+          "q": "The opposite of early is…",
+          "options": [
+            "soon",
+            "late",
+            "first",
+            "now"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Early ↔ late."
+        },
+        {
+          "q": "The opposite of hard is…",
+          "options": [
+            "soft",
+            "rough",
+            "heavy",
+            "strong"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Hard ↔ soft."
+        },
+        {
+          "q": "The opposite of win is…",
+          "options": [
+            "play",
+            "score",
+            "lose",
+            "beat"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Win ↔ lose."
+        },
+        {
+          "q": "The opposite of loud is…",
+          "options": [
+            "quiet",
+            "noisy",
+            "big",
+            "high"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Loud ↔ quiet."
         }
       ]
     },
@@ -509,6 +1380,224 @@
           "answer": 3,
           "hint": "Body.",
           "explain": "Body parts."
+        },
+        {
+          "q": "“mango, pawpaw, orange” are all…",
+          "options": [
+            "colours",
+            "animals",
+            "fruits",
+            "clothes"
+          ],
+          "answer": 2,
+          "hint": "What are they?",
+          "explain": "They are fruits."
+        },
+        {
+          "q": "Which word belongs with “hen, duck, parrot”?",
+          "options": [
+            "goat",
+            "fish",
+            "pigeon",
+            "cow"
+          ],
+          "answer": 2,
+          "hint": "Birds.",
+          "explain": "A pigeon is a bird."
+        },
+        {
+          "q": "“bus, car, lorry” are…",
+          "options": [
+            "fruits",
+            "animals",
+            "colours",
+            "vehicles"
+          ],
+          "answer": 3,
+          "hint": "Group name.",
+          "explain": "They are vehicles."
+        },
+        {
+          "q": "Which word is a colour?",
+          "options": [
+            "pepper",
+            "purple",
+            "pillow",
+            "puppy"
+          ],
+          "answer": 1,
+          "hint": "Colours.",
+          "explain": "Purple is a colour."
+        },
+        {
+          "q": "“hand, leg, head” are…",
+          "options": [
+            "fruits",
+            "tools",
+            "toys",
+            "body parts"
+          ],
+          "answer": 3,
+          "hint": "Group name.",
+          "explain": "They are parts of the body."
+        },
+        {
+          "q": "Which word belongs with “Monday, Tuesday, Friday”?",
+          "options": [
+            "May",
+            "March",
+            "Sunday",
+            "June"
+          ],
+          "answer": 2,
+          "hint": "Days of the week.",
+          "explain": "Sunday is a day."
+        },
+        {
+          "q": "“hammer, saw, spanner” are…",
+          "options": [
+            "fruits",
+            "clothes",
+            "birds",
+            "tools"
+          ],
+          "answer": 3,
+          "hint": "Group name.",
+          "explain": "They are tools."
+        },
+        {
+          "q": "Which word is an animal?",
+          "options": [
+            "camel",
+            "candle",
+            "cable",
+            "cabbage"
+          ],
+          "answer": 0,
+          "hint": "Animals.",
+          "explain": "A camel is an animal."
+        },
+        {
+          "q": "“guitar, drum, flute” are…",
+          "options": [
+            "musical instruments",
+            "foods",
+            "vehicles",
+            "trees"
+          ],
+          "answer": 0,
+          "hint": "Group name.",
+          "explain": "They are instruments."
+        },
+        {
+          "q": "Which word belongs with “rice, beans, yam”?",
+          "options": [
+            "spoon",
+            "plantain",
+            "table",
+            "bag"
+          ],
+          "answer": 1,
+          "hint": "Foods.",
+          "explain": "Plantain is a food."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "“green, pink, brown” are all…",
+          "options": [
+            "fruits",
+            "animals",
+            "colours",
+            "shapes"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "They are colours."
+        },
+        {
+          "q": "Which word belongs with “lion, tiger, leopard”?",
+          "options": [
+            "cow",
+            "hen",
+            "goat",
+            "cheetah"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Cheetahs are wild big cats."
+        },
+        {
+          "q": "“shoe, sock, sandal” are…",
+          "options": [
+            "fruits",
+            "animals",
+            "tools",
+            "things worn on the feet"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "They are worn on the feet."
+        },
+        {
+          "q": "Which word is a vegetable?",
+          "options": [
+            "apple",
+            "banana",
+            "carrot",
+            "mango"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Carrots are vegetables."
+        },
+        {
+          "q": "“mouth, hand, knee” are…",
+          "options": [
+            "colours",
+            "foods",
+            "body parts",
+            "toys"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "They are parts of the body."
+        },
+        {
+          "q": "Which word belongs with “doctor, teacher, farmer”?",
+          "options": [
+            "nurse",
+            "hospital",
+            "school",
+            "farm"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "They are all jobs; a nurse is a job."
+        },
+        {
+          "q": "“circle, square, triangle” are…",
+          "options": [
+            "shapes",
+            "numbers",
+            "colours",
+            "animals"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "They are shapes."
+        },
+        {
+          "q": "Which word belongs with “January, April, July”?",
+          "options": [
+            "October",
+            "Monday",
+            "Friday",
+            "Sunday"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "They are months; October is a month."
         }
       ]
     },
@@ -608,6 +1697,224 @@
           "answer": 3,
           "hint": "hat.",
           "explain": "h."
+        },
+        {
+          "q": "c _ t (a pet that says miaow)",
+          "options": [
+            "o",
+            "u",
+            "a",
+            "i"
+          ],
+          "answer": 2,
+          "hint": "Sound it out.",
+          "explain": "c-a-t: cat."
+        },
+        {
+          "q": "s _ n (it shines in the sky)",
+          "options": [
+            "i",
+            "u",
+            "o",
+            "a"
+          ],
+          "answer": 1,
+          "hint": "Shines by day.",
+          "explain": "s-u-n: sun."
+        },
+        {
+          "q": "b _ d (you sleep on it)",
+          "options": [
+            "a",
+            "i",
+            "u",
+            "e"
+          ],
+          "answer": 3,
+          "hint": "Bedroom.",
+          "explain": "b-e-d: bed."
+        },
+        {
+          "q": "c _ p (you drink from it)",
+          "options": [
+            "u",
+            "a",
+            "o",
+            "i"
+          ],
+          "answer": 0,
+          "hint": "Drink.",
+          "explain": "c-u-p: cup."
+        },
+        {
+          "q": "g _ a t (it says baa or meh)",
+          "options": [
+            "e",
+            "a",
+            "o",
+            "i"
+          ],
+          "answer": 2,
+          "hint": "Farm animal.",
+          "explain": "g-o-a-t: goat."
+        },
+        {
+          "q": "t r _ e (it has leaves)",
+          "options": [
+            "i",
+            "a",
+            "o",
+            "e"
+          ],
+          "answer": 3,
+          "hint": "Plant.",
+          "explain": "t-r-e-e: tree."
+        },
+        {
+          "q": "_ o g (a pet that barks)",
+          "options": [
+            "l",
+            "f",
+            "b",
+            "d"
+          ],
+          "answer": 3,
+          "hint": "Barks.",
+          "explain": "d-o-g: dog."
+        },
+        {
+          "q": "b _ l l (you kick it)",
+          "options": [
+            "e",
+            "i",
+            "u",
+            "a"
+          ],
+          "answer": 3,
+          "hint": "Football.",
+          "explain": "b-a-l-l: ball."
+        },
+        {
+          "q": "m _ l k (a white drink)",
+          "options": [
+            "a",
+            "e",
+            "i",
+            "o"
+          ],
+          "answer": 2,
+          "hint": "From cows.",
+          "explain": "m-i-l-k: milk."
+        },
+        {
+          "q": "h _ n (a bird that lays eggs)",
+          "options": [
+            "a",
+            "i",
+            "e",
+            "u"
+          ],
+          "answer": 2,
+          "hint": "Farm bird.",
+          "explain": "h-e-n: hen."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "b _ g (you carry books in it)",
+          "options": [
+            "e",
+            "i",
+            "u",
+            "a"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "b-a-g: bag."
+        },
+        {
+          "q": "f _ x (a clever wild animal)",
+          "options": [
+            "i",
+            "o",
+            "a",
+            "e"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "f-o-x: fox."
+        },
+        {
+          "q": "_ o o k (you read it)",
+          "options": [
+            "b",
+            "c",
+            "l",
+            "h"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "b-o-o-k: book."
+        },
+        {
+          "q": "r _ c e (we cook and eat it)",
+          "options": [
+            "a",
+            "o",
+            "i",
+            "u"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "r-i-c-e: rice."
+        },
+        {
+          "q": "d _ o r (you open it to enter a room)",
+          "options": [
+            "o",
+            "e",
+            "a",
+            "i"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "d-o-o-r: door."
+        },
+        {
+          "q": "s h _ e (you wear it on your foot)",
+          "options": [
+            "a",
+            "i",
+            "e",
+            "o"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "s-h-o-e: shoe."
+        },
+        {
+          "q": "m _ o n (it shines at night)",
+          "options": [
+            "a",
+            "e",
+            "i",
+            "o"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "m-o-o-n: moon."
+        },
+        {
+          "q": "c _ r (it has four wheels and drives on roads)",
+          "options": [
+            "o",
+            "u",
+            "a",
+            "e"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "c-a-r: car."
         }
       ]
     },
@@ -707,6 +2014,224 @@
           "answer": 2,
           "hint": "Mark left.",
           "explain": "Print."
+        },
+        {
+          "q": "bed + room =",
+          "options": [
+            "bedtime",
+            "bedroom",
+            "roomed",
+            "bathroom"
+          ],
+          "answer": 1,
+          "hint": "Join the two words.",
+          "explain": "bed + room = bedroom."
+        },
+        {
+          "q": "Which is a compound word: butterfly, happy, table or running?",
+          "options": [
+            "happy",
+            "table",
+            "running",
+            "butterfly"
+          ],
+          "answer": 3,
+          "hint": "Two words joined.",
+          "explain": "butter + fly."
+        },
+        {
+          "q": "sun + ___ = sunshine",
+          "options": [
+            "light",
+            "shine",
+            "set",
+            "flower"
+          ],
+          "answer": 1,
+          "hint": "Missing part.",
+          "explain": "sun + shine."
+        },
+        {
+          "q": "“football” is made from…",
+          "options": [
+            "foo + tball",
+            "foot + ball",
+            "fo + otball",
+            "footb + all"
+          ],
+          "answer": 1,
+          "hint": "Split into words.",
+          "explain": "foot + ball."
+        },
+        {
+          "q": "tooth + ___ = toothbrush",
+          "options": [
+            "brush",
+            "paste",
+            "ache",
+            "pick"
+          ],
+          "answer": 0,
+          "hint": "Missing part.",
+          "explain": "tooth + brush."
+        },
+        {
+          "q": "Which is a compound word: rainbow, river, rabbit or rocket?",
+          "options": [
+            "rainbow",
+            "river",
+            "rabbit",
+            "rocket"
+          ],
+          "answer": 0,
+          "hint": "Two words.",
+          "explain": "rain + bow."
+        },
+        {
+          "q": "class + room =",
+          "options": [
+            "classmate",
+            "classroom",
+            "roomclass",
+            "bedroom"
+          ],
+          "answer": 1,
+          "hint": "Join words.",
+          "explain": "class + room."
+        },
+        {
+          "q": "___ + ball = basketball",
+          "options": [
+            "basket",
+            "base",
+            "foot",
+            "hand"
+          ],
+          "answer": 0,
+          "hint": "Missing part.",
+          "explain": "basket + ball."
+        },
+        {
+          "q": "“pancake” is made from…",
+          "options": [
+            "pa + ncake",
+            "pan + cake",
+            "panc + ake",
+            "pane + cake"
+          ],
+          "answer": 1,
+          "hint": "Split.",
+          "explain": "pan + cake."
+        },
+        {
+          "q": "Which word is NOT a compound word?",
+          "options": [
+            "sunflower",
+            "cupboard",
+            "teapot",
+            "garden"
+          ],
+          "answer": 3,
+          "hint": "Can it split into two words?",
+          "explain": "Garden is one word."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "sun + flower =",
+          "options": [
+            "sunflower",
+            "sunset",
+            "flowerpot",
+            "sunlight"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "sun + flower = sunflower."
+        },
+        {
+          "q": "Which is a compound word: notebook, nothing new, noted or noting?",
+          "options": [
+            "nothing new",
+            "noted",
+            "notebook",
+            "noting"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "note + book = notebook."
+        },
+        {
+          "q": "rain + ___ = raincoat",
+          "options": [
+            "drop",
+            "bow",
+            "fall",
+            "coat"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "rain + coat."
+        },
+        {
+          "q": "“bedtime” is made from…",
+          "options": [
+            "bed + time",
+            "be + dtime",
+            "bedt + ime",
+            "bee + time"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "bed + time."
+        },
+        {
+          "q": "___ + ball = handball",
+          "options": [
+            "foot",
+            "base",
+            "eye",
+            "hand"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "hand + ball."
+        },
+        {
+          "q": "Which is a compound word: teapot, teacher, table or tiger?",
+          "options": [
+            "teacher",
+            "teapot",
+            "table",
+            "tiger"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "tea + pot."
+        },
+        {
+          "q": "home + ___ = homework",
+          "options": [
+            "made",
+            "work",
+            "town",
+            "sick"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "home + work."
+        },
+        {
+          "q": "Which word is NOT a compound word: doorbell, seashell, sunrise or window?",
+          "options": [
+            "window",
+            "sunrise",
+            "seashell",
+            "doorbell"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Window cannot be split into two words."
         }
       ]
     },
@@ -806,6 +2331,224 @@
           "answer": 2,
           "hint": "\"then\" comes after.",
           "explain": "Write name."
+        },
+        {
+          "q": "“Circle the odd number: 4, 9, 6.” You circle…",
+          "options": [
+            "4",
+            "6",
+            "9",
+            "all of them"
+          ],
+          "answer": 2,
+          "hint": "Odd numbers end in 1, 3, 5, 7, 9.",
+          "explain": "9 is odd."
+        },
+        {
+          "q": "Which word tells the first step?",
+          "options": [
+            "finally",
+            "last",
+            "then",
+            "first"
+          ],
+          "answer": 3,
+          "hint": "Order words.",
+          "explain": "“First” starts the steps."
+        },
+        {
+          "q": "“Draw a line under the verb in: Birds fly.” You underline…",
+          "options": [
+            "Birds",
+            "fly",
+            "both words",
+            "the full stop"
+          ],
+          "answer": 1,
+          "hint": "Verbs are actions.",
+          "explain": "Fly is the action."
+        },
+        {
+          "q": "“Write the number before 10.” You write…",
+          "options": [
+            "11",
+            "10",
+            "8",
+            "9"
+          ],
+          "answer": 3,
+          "hint": "Before means one less.",
+          "explain": "9 comes before 10."
+        },
+        {
+          "q": "Instructions often begin with a…",
+          "options": [
+            "bossy (command) verb",
+            "question",
+            "name",
+            "number"
+          ],
+          "answer": 0,
+          "hint": "e.g. Write, Draw.",
+          "explain": "They start with commands."
+        },
+        {
+          "q": "“Colour the triangle red.” What should you do?",
+          "options": [
+            "colour the circle red",
+            "colour the triangle blue",
+            "draw a triangle",
+            "colour the triangle red"
+          ],
+          "answer": 3,
+          "hint": "Read carefully.",
+          "explain": "Do exactly what it says."
+        },
+        {
+          "q": "“Cross out the animal: chair, goat, cup.” You cross out…",
+          "options": [
+            "goat",
+            "chair",
+            "cup",
+            "nothing"
+          ],
+          "answer": 0,
+          "hint": "Find the animal.",
+          "explain": "A goat is an animal."
+        },
+        {
+          "q": "“Write your name, then underline it.” What comes second?",
+          "options": [
+            "write your name",
+            "underline it",
+            "fold the paper",
+            "draw a picture"
+          ],
+          "answer": 1,
+          "hint": "“Then” shows the next step.",
+          "explain": "Underlining is second."
+        },
+        {
+          "q": "If you do not understand an instruction, you should…",
+          "options": [
+            "guess",
+            "skip the work",
+            "ask for help",
+            "copy a friend"
+          ],
+          "answer": 2,
+          "hint": "Get it right.",
+          "explain": "Ask your teacher."
+        },
+        {
+          "q": "“Tick the biggest number: 12, 21, 18.” You tick…",
+          "options": [
+            "12",
+            "21",
+            "18",
+            "none"
+          ],
+          "answer": 1,
+          "hint": "Compare.",
+          "explain": "21 is the biggest."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "“Underline the adjective in: a red ball.” You underline…",
+          "options": [
+            "a",
+            "ball",
+            "red",
+            "nothing"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Red describes the ball."
+        },
+        {
+          "q": "Which word tells you the last step?",
+          "options": [
+            "first",
+            "next",
+            "finally",
+            "then"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "“Finally” marks the last step."
+        },
+        {
+          "q": "“Circle the even number: 5, 8, 11.” You circle…",
+          "options": [
+            "8",
+            "5",
+            "11",
+            "none"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "8 is even."
+        },
+        {
+          "q": "Before starting a task, you should…",
+          "options": [
+            "start at once",
+            "guess",
+            "read all the instructions",
+            "ask a friend to do it"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Reading first avoids mistakes."
+        },
+        {
+          "q": "“Fold the paper, then write your name.” What comes first?",
+          "options": [
+            "write your name",
+            "fold the paper",
+            "draw a picture",
+            "hand it in"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "“Then” shows the second step."
+        },
+        {
+          "q": "“Cross out the fruit: spoon, orange, shoe.” You cross out…",
+          "options": [
+            "orange",
+            "spoon",
+            "shoe",
+            "nothing"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "An orange is a fruit."
+        },
+        {
+          "q": "“Write the number after 19.” You write…",
+          "options": [
+            "20",
+            "18",
+            "19",
+            "21"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "After means one more: 20."
+        },
+        {
+          "q": "“Tick the smallest number: 7, 3, 5.” You tick…",
+          "options": [
+            "7",
+            "5",
+            "none",
+            "3"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "3 is the smallest."
         }
       ]
     },
@@ -906,6 +2649,224 @@
           "answer": 1,
           "hint": "What does each organ do?",
           "explain": "We hear with our ears."
+        },
+        {
+          "q": "Bird is to nest as bee is to …",
+          "options": [
+            "web",
+            "hive",
+            "den",
+            "stable"
+          ],
+          "answer": 1,
+          "hint": "Animal homes.",
+          "explain": "Bees live in a hive."
+        },
+        {
+          "q": "Cow is to calf as sheep is to …",
+          "options": [
+            "kid",
+            "foal",
+            "lamb",
+            "cub"
+          ],
+          "answer": 2,
+          "hint": "Young ones.",
+          "explain": "A young sheep is a lamb."
+        },
+        {
+          "q": "Pen is to write as knife is to …",
+          "options": [
+            "eat",
+            "cook",
+            "cut",
+            "sharp"
+          ],
+          "answer": 2,
+          "hint": "What it does.",
+          "explain": "A knife cuts."
+        },
+        {
+          "q": "Day is to night as up is to …",
+          "options": [
+            "left",
+            "down",
+            "high",
+            "sky"
+          ],
+          "answer": 1,
+          "hint": "Opposites.",
+          "explain": "Up ↔ down."
+        },
+        {
+          "q": "Fish is to water as bird is to …",
+          "options": [
+            "nest",
+            "air",
+            "tree",
+            "feather"
+          ],
+          "answer": 1,
+          "hint": "Where they move.",
+          "explain": "Birds fly in air."
+        },
+        {
+          "q": "Hand is to glove as foot is to …",
+          "options": [
+            "sock",
+            "toe",
+            "leg",
+            "ankle"
+          ],
+          "answer": 0,
+          "hint": "What covers it.",
+          "explain": "A sock covers a foot."
+        },
+        {
+          "q": "Pilot is to aeroplane as driver is to …",
+          "options": [
+            "car",
+            "road",
+            "fuel",
+            "ticket"
+          ],
+          "answer": 0,
+          "hint": "Who controls it.",
+          "explain": "A driver drives a car."
+        },
+        {
+          "q": "Big is to bigger as small is to …",
+          "options": [
+            "smaller",
+            "smallest",
+            "tiny",
+            "short"
+          ],
+          "answer": 0,
+          "hint": "Comparative form.",
+          "explain": "small → smaller."
+        },
+        {
+          "q": "Nose is to smell as tongue is to …",
+          "options": [
+            "talk",
+            "taste",
+            "lick",
+            "teeth"
+          ],
+          "answer": 1,
+          "hint": "Senses.",
+          "explain": "The tongue tastes."
+        },
+        {
+          "q": "Book is to read as song is to …",
+          "options": [
+            "sing",
+            "write",
+            "dance",
+            "hear only"
+          ],
+          "answer": 0,
+          "hint": "Action done with it.",
+          "explain": "We sing a song."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Hen is to chick as goat is to …",
+          "options": [
+            "kid",
+            "calf",
+            "lamb",
+            "puppy"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "A young goat is a kid."
+        },
+        {
+          "q": "Chef is to kitchen as teacher is to …",
+          "options": [
+            "hospital",
+            "farm",
+            "garage",
+            "classroom"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "A teacher works in a classroom."
+        },
+        {
+          "q": "Happy is to sad as wet is to …",
+          "options": [
+            "cold",
+            "rain",
+            "dry",
+            "water"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Wet and dry are opposites."
+        },
+        {
+          "q": "Carpenter is to saw as farmer is to …",
+          "options": [
+            "nail",
+            "needle",
+            "brush",
+            "hoe"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "A farmer uses a hoe."
+        },
+        {
+          "q": "Hand is to finger as foot is to …",
+          "options": [
+            "sock",
+            "toe",
+            "leg",
+            "shoe"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Feet have toes."
+        },
+        {
+          "q": "Lion is to roar as dog is to …",
+          "options": [
+            "miaow",
+            "moo",
+            "bark",
+            "hiss"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Dogs bark."
+        },
+        {
+          "q": "Cold is to colder as hot is to …",
+          "options": [
+            "hottest",
+            "warm",
+            "hotter",
+            "heat"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "hot → hotter."
+        },
+        {
+          "q": "Glove is to hand as hat is to …",
+          "options": [
+            "head",
+            "foot",
+            "neck",
+            "arm"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "A hat is worn on the head."
         }
       ]
     },
@@ -1005,6 +2966,224 @@
           "answer": 1,
           "hint": "Same meaning.",
           "explain": "Difficult and hard mean the same."
+        },
+        {
+          "q": "A synonym of “big” is …",
+          "options": [
+            "small",
+            "large",
+            "thin",
+            "short"
+          ],
+          "answer": 1,
+          "hint": "Same meaning.",
+          "explain": "Big = large."
+        },
+        {
+          "q": "An antonym of “rich” is …",
+          "options": [
+            "wealthy",
+            "happy",
+            "strong",
+            "poor"
+          ],
+          "answer": 3,
+          "hint": "Opposite.",
+          "explain": "Rich ↔ poor."
+        },
+        {
+          "q": "A synonym of “quick” is …",
+          "options": [
+            "slow",
+            "late",
+            "lazy",
+            "fast"
+          ],
+          "answer": 3,
+          "hint": "Same meaning.",
+          "explain": "Quick = fast."
+        },
+        {
+          "q": "An antonym of “kind” is …",
+          "options": [
+            "cruel",
+            "gentle",
+            "nice",
+            "friendly"
+          ],
+          "answer": 0,
+          "hint": "Opposite.",
+          "explain": "Kind ↔ cruel."
+        },
+        {
+          "q": "A synonym of “shut” is …",
+          "options": [
+            "open",
+            "break",
+            "lift",
+            "close"
+          ],
+          "answer": 3,
+          "hint": "Same meaning.",
+          "explain": "Shut = close."
+        },
+        {
+          "q": "An antonym of “visible” is …",
+          "options": [
+            "clear",
+            "invisible",
+            "seen",
+            "bright"
+          ],
+          "answer": 1,
+          "hint": "Prefix in-.",
+          "explain": "visible ↔ invisible."
+        },
+        {
+          "q": "A synonym of “angry” is …",
+          "options": [
+            "calm",
+            "glad",
+            "cross",
+            "tired"
+          ],
+          "answer": 2,
+          "hint": "Same meaning.",
+          "explain": "Angry = cross."
+        },
+        {
+          "q": "An antonym of “like” is …",
+          "options": [
+            "love",
+            "enjoy",
+            "admire",
+            "dislike"
+          ],
+          "answer": 3,
+          "hint": "Prefix dis-.",
+          "explain": "like ↔ dislike."
+        },
+        {
+          "q": "A synonym of “glad” is …",
+          "options": [
+            "sad",
+            "angry",
+            "happy",
+            "bored"
+          ],
+          "answer": 2,
+          "hint": "Same meaning.",
+          "explain": "Glad = happy."
+        },
+        {
+          "q": "An antonym of “possible” is …",
+          "options": [
+            "likely",
+            "able",
+            "impossible",
+            "certain"
+          ],
+          "answer": 2,
+          "hint": "Prefix im-.",
+          "explain": "possible ↔ impossible."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A synonym of “start” is …",
+          "options": [
+            "begin",
+            "stop",
+            "end",
+            "finish"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Start and begin mean the same."
+        },
+        {
+          "q": "An antonym of “ancient” is …",
+          "options": [
+            "old",
+            "aged",
+            "modern",
+            "antique"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Ancient ↔ modern."
+        },
+        {
+          "q": "A synonym of “huge” is …",
+          "options": [
+            "tiny",
+            "small",
+            "short",
+            "enormous"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Huge = enormous."
+        },
+        {
+          "q": "An antonym of “polite” is …",
+          "options": [
+            "kind",
+            "nice",
+            "rude",
+            "gentle"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Polite ↔ rude."
+        },
+        {
+          "q": "A synonym of “easy” is …",
+          "options": [
+            "simple",
+            "hard",
+            "difficult",
+            "tough"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Easy = simple."
+        },
+        {
+          "q": "An antonym of “agree” is …",
+          "options": [
+            "accept",
+            "allow",
+            "disagree",
+            "nod"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Prefix dis- makes the opposite."
+        },
+        {
+          "q": "A synonym of “silent” is …",
+          "options": [
+            "noisy",
+            "loud",
+            "quiet",
+            "busy"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Silent = quiet."
+        },
+        {
+          "q": "An antonym of “lazy” is …",
+          "options": [
+            "idle",
+            "slow",
+            "hardworking",
+            "tired"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Lazy ↔ hardworking."
         }
       ]
     },
@@ -1099,6 +3278,224 @@
           "answer": 1,
           "hint": "\"Yesterday\" means the past.",
           "explain": "Past tense: went."
+        },
+        {
+          "q": "“It was raining, ___ we took umbrellas.”",
+          "options": [
+            "but",
+            "so",
+            "because",
+            "or"
+          ],
+          "answer": 1,
+          "hint": "Result.",
+          "explain": "“so” shows the result."
+        },
+        {
+          "q": "“The girls ___ singing in the choir now.”",
+          "options": [
+            "is",
+            "was",
+            "are",
+            "be"
+          ],
+          "answer": 2,
+          "hint": "Plural, present.",
+          "explain": "“The girls are singing.”"
+        },
+        {
+          "q": "“He was hungry ___ he had not eaten.”",
+          "options": [
+            "but",
+            "so",
+            "because",
+            "or"
+          ],
+          "answer": 2,
+          "hint": "Reason.",
+          "explain": "“because” gives the reason."
+        },
+        {
+          "q": "“The sun ___ in the east.”",
+          "options": [
+            "rises",
+            "rise",
+            "rose",
+            "rising"
+          ],
+          "answer": 0,
+          "hint": "General truth, singular.",
+          "explain": "The sun rises."
+        },
+        {
+          "q": "“Last week, she ___ a letter.”",
+          "options": [
+            "writes",
+            "write",
+            "writing",
+            "wrote"
+          ],
+          "answer": 3,
+          "hint": "Past tense.",
+          "explain": "write → wrote."
+        },
+        {
+          "q": "“I like tea ___ I don’t like coffee.”",
+          "options": [
+            "but",
+            "so",
+            "because",
+            "and so"
+          ],
+          "answer": 0,
+          "hint": "Contrast.",
+          "explain": "“but” shows contrast."
+        },
+        {
+          "q": "“There ___ three pens on the desk.”",
+          "options": [
+            "are",
+            "is",
+            "was",
+            "be"
+          ],
+          "answer": 0,
+          "hint": "Plural.",
+          "explain": "“There are three pens.”"
+        },
+        {
+          "q": "“We will go out ___ it stops raining.”",
+          "options": [
+            "when",
+            "but",
+            "because",
+            "or"
+          ],
+          "answer": 0,
+          "hint": "Time.",
+          "explain": "“when” shows time."
+        },
+        {
+          "q": "“The baby ___ asleep an hour ago.”",
+          "options": [
+            "fell",
+            "falls",
+            "fall",
+            "falling"
+          ],
+          "answer": 0,
+          "hint": "Past.",
+          "explain": "fall → fell."
+        },
+        {
+          "q": "“Would you like rice ___ beans?”",
+          "options": [
+            "but",
+            "so",
+            "or",
+            "because"
+          ],
+          "answer": 2,
+          "hint": "Choice.",
+          "explain": "“or” offers a choice."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "“She studied hard, ___ she passed.”",
+          "options": [
+            "so",
+            "but",
+            "or",
+            "although"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "“so” shows the result."
+        },
+        {
+          "q": "“The cats ___ sleeping on the mat now.”",
+          "options": [
+            "are",
+            "is",
+            "was",
+            "be"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Plural, present: are."
+        },
+        {
+          "q": "“He is small, ___ he is very strong.”",
+          "options": [
+            "but",
+            "so",
+            "because",
+            "or"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "“but” shows contrast."
+        },
+        {
+          "q": "“Ice ___ when it is heated.”",
+          "options": [
+            "melts",
+            "melt",
+            "melted",
+            "melting"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "General truth, singular: melts."
+        },
+        {
+          "q": "“Yesterday, they ___ football.”",
+          "options": [
+            "play",
+            "plays",
+            "playing",
+            "played"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Past tense: played."
+        },
+        {
+          "q": "“I stayed indoors ___ I had a cold.”",
+          "options": [
+            "so",
+            "but",
+            "because",
+            "or"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "“because” gives the reason."
+        },
+        {
+          "q": "“There ___ a bird on the roof.”",
+          "options": [
+            "are",
+            "were",
+            "is",
+            "be"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "One bird: is."
+        },
+        {
+          "q": "“Do you want to walk ___ take a bus?”",
+          "options": [
+            "or",
+            "but",
+            "so",
+            "because"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "“or” gives a choice."
         }
       ]
     },
@@ -1198,6 +3595,224 @@
           "answer": 2,
           "hint": "Come together.",
           "explain": "Meet."
+        },
+        {
+          "q": "The wind ___ hard last night.",
+          "options": [
+            "blew",
+            "blue",
+            "blow",
+            "blown"
+          ],
+          "answer": 0,
+          "hint": "Past of blow.",
+          "explain": "“Blew” is the past of blow."
+        },
+        {
+          "q": "I ate ___ oranges.",
+          "options": [
+            "ate",
+            "eat",
+            "eight",
+            "ait"
+          ],
+          "answer": 2,
+          "hint": "Number.",
+          "explain": "Eight is the number 8."
+        },
+        {
+          "q": "Can you ___ the bell?",
+          "options": [
+            "here",
+            "hair",
+            "hear",
+            "heir"
+          ],
+          "answer": 2,
+          "hint": "With your ears.",
+          "explain": "“Hear” is listening."
+        },
+        {
+          "q": "The ___ is shining.",
+          "options": [
+            "son",
+            "sum",
+            "sun",
+            "sung"
+          ],
+          "answer": 2,
+          "hint": "In the sky.",
+          "explain": "Sun shines."
+        },
+        {
+          "q": "I ___ the answer.",
+          "options": [
+            "no",
+            "now",
+            "know",
+            "knew"
+          ],
+          "answer": 2,
+          "hint": "To be aware.",
+          "explain": "“Know” means to be aware."
+        },
+        {
+          "q": "She has a ___ dress.",
+          "options": [
+            "knew",
+            "new",
+            "gnu",
+            "now"
+          ],
+          "answer": 1,
+          "hint": "Not old.",
+          "explain": "“New” means not old."
+        },
+        {
+          "q": "We ___ the match!",
+          "options": [
+            "one",
+            "won",
+            "win",
+            "wan"
+          ],
+          "answer": 1,
+          "hint": "Past of win.",
+          "explain": "“Won” is past of win."
+        },
+        {
+          "q": "That is ___ house.",
+          "options": [
+            "there",
+            "they’re",
+            "their",
+            "thier"
+          ],
+          "answer": 2,
+          "hint": "Belonging to them.",
+          "explain": "“Their” shows ownership."
+        },
+        {
+          "q": "I want ___ apples.",
+          "options": [
+            "to",
+            "too",
+            "tow",
+            "two"
+          ],
+          "answer": 3,
+          "hint": "Number.",
+          "explain": "Two = 2."
+        },
+        {
+          "q": "The ___ of the dress is torn.",
+          "options": [
+            "him",
+            "hum",
+            "ham",
+            "hem"
+          ],
+          "answer": 3,
+          "hint": "Edge of cloth.",
+          "explain": "A hem is the folded edge."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "I will ___ a letter to Grandma.",
+          "options": [
+            "right",
+            "rite",
+            "write",
+            "wright"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Write means to put words on paper."
+        },
+        {
+          "q": "The ___ was very blue today.",
+          "options": [
+            "ski",
+            "skye",
+            "sky’s",
+            "sky"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The sky is above us."
+        },
+        {
+          "q": "I have ___ sisters.",
+          "options": [
+            "to",
+            "too",
+            "two",
+            "tow"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Two is the number 2."
+        },
+        {
+          "q": "The children put on ___ coats.",
+          "options": [
+            "their",
+            "there",
+            "they’re",
+            "thier"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "“Their” shows the coats belong to them."
+        },
+        {
+          "q": "We bought ___ at the butcher’s shop.",
+          "options": [
+            "meet",
+            "meat",
+            "mete",
+            "met"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Meat is food from animals."
+        },
+        {
+          "q": "She has long black ___.",
+          "options": [
+            "hare",
+            "here",
+            "hear",
+            "hair"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Hair grows on the head."
+        },
+        {
+          "q": "The cake was ___ by my brother.",
+          "options": [
+            "eaten",
+            "eighten",
+            "eatin",
+            "eat"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Past participle of eat."
+        },
+        {
+          "q": "I am ___ tired to play.",
+          "options": [
+            "to",
+            "too",
+            "two",
+            "toe"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "“Too” means very or more than enough."
         }
       ]
     },
@@ -1297,6 +3912,224 @@
           "answer": 1,
           "hint": "Red or green.",
           "explain": "Apple."
+        },
+        {
+          "q": "Unjumble “odg” (a pet).",
+          "options": [
+            "god",
+            "dog",
+            "gdo",
+            "dgo"
+          ],
+          "answer": 1,
+          "hint": "Barks.",
+          "explain": "d-o-g."
+        },
+        {
+          "q": "Unjumble “nus” (it shines).",
+          "options": [
+            "nus",
+            "uns",
+            "sun",
+            "snu"
+          ],
+          "answer": 2,
+          "hint": "In the sky.",
+          "explain": "s-u-n."
+        },
+        {
+          "q": "Unjumble “ishf” (it swims).",
+          "options": [
+            "fish",
+            "hisf",
+            "shif",
+            "fihs"
+          ],
+          "answer": 0,
+          "hint": "Lives in water.",
+          "explain": "f-i-s-h."
+        },
+        {
+          "q": "Unjumble “rtee” (has leaves).",
+          "options": [
+            "tere",
+            "reet",
+            "tree",
+            "eter"
+          ],
+          "answer": 2,
+          "hint": "Plant.",
+          "explain": "t-r-e-e."
+        },
+        {
+          "q": "Which word is an anagram of “ear”?",
+          "options": [
+            "are",
+            "ears",
+            "eat",
+            "air"
+          ],
+          "answer": 0,
+          "hint": "Same letters.",
+          "explain": "e-a-r → a-r-e."
+        },
+        {
+          "q": "Unjumble “taem” (food from animals).",
+          "options": [
+            "beef",
+            "meat",
+            "milk",
+            "eggs"
+          ],
+          "answer": 1,
+          "hint": "Think of food.",
+          "explain": "m-e-a-t."
+        },
+        {
+          "q": "Unjumble “kcolc” (tells the time).",
+          "options": [
+            "lock",
+            "colck",
+            "clock",
+            "clokc"
+          ],
+          "answer": 2,
+          "hint": "Has hands.",
+          "explain": "c-l-o-c-k."
+        },
+        {
+          "q": "Unjumble “phis” (sails on the sea).",
+          "options": [
+            "ship",
+            "hips",
+            "pish",
+            "hisp"
+          ],
+          "answer": 0,
+          "hint": "Big boat.",
+          "explain": "s-h-i-p."
+        },
+        {
+          "q": "Unjumble “wco” (gives milk).",
+          "options": [
+            "owc",
+            "cow",
+            "woc",
+            "cwo"
+          ],
+          "answer": 1,
+          "hint": "Farm animal.",
+          "explain": "c-o-w."
+        },
+        {
+          "q": "Which word is an anagram of “tea”?",
+          "options": [
+            "ten",
+            "tie",
+            "eat",
+            "toe"
+          ],
+          "answer": 2,
+          "hint": "Same letters.",
+          "explain": "t-e-a → e-a-t."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Unjumble “neh” (lays eggs).",
+          "options": [
+            "nhe",
+            "ehn",
+            "hne",
+            "hen"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "h-e-n: a hen lays eggs."
+        },
+        {
+          "q": "Unjumble “oorm” (part of a house).",
+          "options": [
+            "moor",
+            "roam",
+            "mroo",
+            "room"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "r-o-o-m."
+        },
+        {
+          "q": "Unjumble “keac” (a sweet bake).",
+          "options": [
+            "cake",
+            "kace",
+            "ecak",
+            "ckae"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "c-a-k-e."
+        },
+        {
+          "q": "Which word is an anagram of “stop”?",
+          "options": [
+            "step",
+            "spat",
+            "pots",
+            "stoop"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "p-o-t-s uses the same letters."
+        },
+        {
+          "q": "Unjumble “gnas” (did sing).",
+          "options": [
+            "song",
+            "sing",
+            "sank",
+            "sang"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "s-a-n-g."
+        },
+        {
+          "q": "Unjumble “arc” (has four wheels).",
+          "options": [
+            "car",
+            "rac",
+            "acr",
+            "cra"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "c-a-r."
+        },
+        {
+          "q": "Which word is an anagram of “listen”?",
+          "options": [
+            "lister",
+            "stolen",
+            "silent",
+            "lentil"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "s-i-l-e-n-t uses the same letters."
+        },
+        {
+          "q": "Unjumble “lebl” (it rings).",
+          "options": [
+            "bell",
+            "ball",
+            "lleb",
+            "bele"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "b-e-l-l."
         }
       ]
     },
@@ -1396,6 +4229,224 @@
           "answer": 1,
           "hint": "pre-.",
           "explain": "Before."
+        },
+        {
+          "q": "“unhappy” means…",
+          "options": [
+            "very happy",
+            "happy again",
+            "not happy",
+            "before happy"
+          ],
+          "answer": 2,
+          "hint": "un- means not.",
+          "explain": "unhappy = not happy."
+        },
+        {
+          "q": "Which word means “without hope”?",
+          "options": [
+            "hopeless",
+            "hopeful",
+            "hoping",
+            "rehope"
+          ],
+          "answer": 0,
+          "hint": "-less = without.",
+          "explain": "hopeless."
+        },
+        {
+          "q": "Add a prefix to make the opposite of “like”:",
+          "options": [
+            "unlike-ness",
+            "dislike",
+            "relike",
+            "prelike"
+          ],
+          "answer": 1,
+          "hint": "dis- means not.",
+          "explain": "dislike."
+        },
+        {
+          "q": "A person who teaches is a…",
+          "options": [
+            "teaching",
+            "teaches",
+            "teacher",
+            "teachful"
+          ],
+          "answer": 2,
+          "hint": "-er = person who.",
+          "explain": "teach + er."
+        },
+        {
+          "q": "“redo” means to do…",
+          "options": [
+            "before",
+            "again",
+            "badly",
+            "never"
+          ],
+          "answer": 1,
+          "hint": "re- = again.",
+          "explain": "redo = do again."
+        },
+        {
+          "q": "Which word means “full of colour”?",
+          "options": [
+            "colourful",
+            "colourless",
+            "discolour",
+            "recolour"
+          ],
+          "answer": 0,
+          "hint": "-ful = full of.",
+          "explain": "colourful."
+        },
+        {
+          "q": "Add a prefix to make the opposite of “possible”:",
+          "options": [
+            "unpossible",
+            "dispossible",
+            "repossible",
+            "impossible"
+          ],
+          "answer": 3,
+          "hint": "im- means not.",
+          "explain": "impossible."
+        },
+        {
+          "q": "A person who paints is a…",
+          "options": [
+            "painting",
+            "painter",
+            "paints",
+            "paintful"
+          ],
+          "answer": 1,
+          "hint": "-er.",
+          "explain": "paint + er."
+        },
+        {
+          "q": "“misspell” means to spell…",
+          "options": [
+            "again",
+            "wrongly",
+            "before",
+            "well"
+          ],
+          "answer": 1,
+          "hint": "mis- = wrongly.",
+          "explain": "misspell = spell wrongly."
+        },
+        {
+          "q": "Which suffix makes “quick” into an adverb?",
+          "options": [
+            "-er",
+            "-ful",
+            "-ly",
+            "-ness"
+          ],
+          "answer": 2,
+          "hint": "quickly.",
+          "explain": "quick + ly."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "“unsafe” means…",
+          "options": [
+            "not safe",
+            "very safe",
+            "safe again",
+            "before safe"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "un- means not."
+        },
+        {
+          "q": "Which word means “without fear”?",
+          "options": [
+            "fearful",
+            "fearing",
+            "feared",
+            "fearless"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "-less means without."
+        },
+        {
+          "q": "Add a prefix to make the opposite of “honest”:",
+          "options": [
+            "unhonest",
+            "dishonest",
+            "rehonest",
+            "prehonest"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "dis- makes the opposite."
+        },
+        {
+          "q": "A person who sings is a…",
+          "options": [
+            "singing",
+            "singer",
+            "sings",
+            "singful"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "sing + er."
+        },
+        {
+          "q": "“prepay” means to pay…",
+          "options": [
+            "before",
+            "again",
+            "wrongly",
+            "never"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "pre- means before."
+        },
+        {
+          "q": "Which word means “full of joy”?",
+          "options": [
+            "joyless",
+            "rejoy",
+            "joyful",
+            "unjoy"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "-ful means full of."
+        },
+        {
+          "q": "“rewrite” means to write…",
+          "options": [
+            "before",
+            "badly",
+            "again",
+            "never"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "re- means again."
+        },
+        {
+          "q": "Which suffix turns “kind” into a noun?",
+          "options": [
+            "-ly",
+            "-er",
+            "-ful",
+            "-ness"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "kind + ness = kindness."
         }
       ]
     },
@@ -1495,6 +4546,224 @@
           "answer": 0,
           "hint": "Cold river.",
           "explain": "Unwilling."
+        },
+        {
+          "q": "“The enormous elephant filled the whole cage.” Enormous means…",
+          "options": [
+            "very small",
+            "very big",
+            "very fast",
+            "very old"
+          ],
+          "answer": 1,
+          "hint": "Filled the whole cage.",
+          "explain": "Enormous = very big."
+        },
+        {
+          "q": "“She was furious when her bag was stolen.” Furious means…",
+          "options": [
+            "very happy",
+            "very tired",
+            "calm",
+            "very angry"
+          ],
+          "answer": 3,
+          "hint": "Think of the feeling.",
+          "explain": "Furious = very angry."
+        },
+        {
+          "q": "“The timid puppy hid behind the chair.” Timid means…",
+          "options": [
+            "brave",
+            "shy and easily scared",
+            "angry",
+            "big"
+          ],
+          "answer": 1,
+          "hint": "It hid.",
+          "explain": "Timid = shy."
+        },
+        {
+          "q": "“Unlike his messy brother, Tayo is very tidy.” Messy means…",
+          "options": [
+            "clean",
+            "untidy",
+            "tall",
+            "quiet"
+          ],
+          "answer": 1,
+          "hint": "Contrast with tidy.",
+          "explain": "Messy = untidy."
+        },
+        {
+          "q": "“The soup was scalding, so I waited before eating.” Scalding means…",
+          "options": [
+            "very hot",
+            "very cold",
+            "very salty",
+            "very sweet"
+          ],
+          "answer": 0,
+          "hint": "Waited before eating.",
+          "explain": "Scalding = very hot."
+        },
+        {
+          "q": "“The weary traveller sat down to rest.” Weary means…",
+          "options": [
+            "happy",
+            "fast",
+            "tired",
+            "rich"
+          ],
+          "answer": 2,
+          "hint": "Sat to rest.",
+          "explain": "Weary = tired."
+        },
+        {
+          "q": "“The path was narrow, so we walked in a single line.” Narrow means…",
+          "options": [
+            "very long",
+            "very wide",
+            "not wide",
+            "dirty"
+          ],
+          "answer": 2,
+          "hint": "Single line.",
+          "explain": "Narrow = not wide."
+        },
+        {
+          "q": "“He gave a brief speech of only two minutes.” Brief means…",
+          "options": [
+            "short",
+            "long",
+            "loud",
+            "boring"
+          ],
+          "answer": 0,
+          "hint": "Two minutes.",
+          "explain": "Brief = short."
+        },
+        {
+          "q": "“The generous woman gave food to everyone.” Generous means…",
+          "options": [
+            "selfish",
+            "angry",
+            "giving freely",
+            "poor"
+          ],
+          "answer": 2,
+          "hint": "Gave to everyone.",
+          "explain": "Generous = giving."
+        },
+        {
+          "q": "“The glittering stars shone brightly.” Glittering means…",
+          "options": [
+            "dull",
+            "falling",
+            "sparkling",
+            "dark"
+          ],
+          "answer": 2,
+          "hint": "Shone brightly.",
+          "explain": "Glittering = sparkling."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "“The gigantic tree was taller than our house.” Gigantic means…",
+          "options": [
+            "very small",
+            "very old",
+            "very big",
+            "very green"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Taller than a house: very big."
+        },
+        {
+          "q": "“He was elated when he won the prize.” Elated means…",
+          "options": [
+            "very sad",
+            "very angry",
+            "very happy",
+            "very tired"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Winning made him very happy."
+        },
+        {
+          "q": "“Unlike the busy market, the garden was tranquil.” Tranquil means…",
+          "options": [
+            "calm and quiet",
+            "noisy",
+            "crowded",
+            "dirty"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It contrasts with busy."
+        },
+        {
+          "q": "“The brittle biscuit snapped in two.” Brittle means…",
+          "options": [
+            "easily broken",
+            "soft",
+            "sweet",
+            "heavy"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It snapped easily."
+        },
+        {
+          "q": "“She was hesitant to speak in front of the class.” Hesitant means…",
+          "options": [
+            "eager",
+            "loud",
+            "angry",
+            "unsure and slow to act"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "She held back."
+        },
+        {
+          "q": "“The swift runner won by a long way.” Swift means…",
+          "options": [
+            "slow",
+            "fast",
+            "tall",
+            "tired"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Winning by far shows speed."
+        },
+        {
+          "q": "“The room was dim, so I switched on the light.” Dim means…",
+          "options": [
+            "not bright",
+            "very bright",
+            "very hot",
+            "noisy"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "She needed the light: dim = not bright."
+        },
+        {
+          "q": "“The famished boy ate three plates of rice.” Famished means…",
+          "options": [
+            "very full",
+            "very hungry",
+            "very sleepy",
+            "very angry"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Eating so much shows great hunger."
         }
       ]
     },
@@ -1594,6 +4863,224 @@
           "answer": 0,
           "hint": "Double n.",
           "explain": "Running."
+        },
+        {
+          "q": "Which word has a silent “w”?",
+          "options": [
+            "write",
+            "water",
+            "wet",
+            "window"
+          ],
+          "answer": 0,
+          "hint": "Say it aloud.",
+          "explain": "The w in “write” is silent."
+        },
+        {
+          "q": "Which is spelt correctly: receive, recieve, receeve or riceive?",
+          "options": [
+            "recieve",
+            "receeve",
+            "receive",
+            "riceive"
+          ],
+          "answer": 2,
+          "hint": "i before e except after c.",
+          "explain": "receive."
+        },
+        {
+          "q": "hope + ing =",
+          "options": [
+            "hoping",
+            "hopeing",
+            "hopping",
+            "hopeng"
+          ],
+          "answer": 0,
+          "hint": "Drop the e.",
+          "explain": "hope → hoping."
+        },
+        {
+          "q": "Which word has a silent “h”?",
+          "options": [
+            "house",
+            "hat",
+            "hour",
+            "hen"
+          ],
+          "answer": 2,
+          "hint": "Say it aloud.",
+          "explain": "The h in “hour” is silent."
+        },
+        {
+          "q": "sit + ing =",
+          "options": [
+            "siting",
+            "sitting",
+            "sitteing",
+            "sittng"
+          ],
+          "answer": 1,
+          "hint": "Short vowel: double.",
+          "explain": "sit → sitting."
+        },
+        {
+          "q": "Which word has a silent “l”?",
+          "options": [
+            "lamp",
+            "leg",
+            "walk",
+            "lion"
+          ],
+          "answer": 2,
+          "hint": "Say it aloud.",
+          "explain": "The l in “walk” is silent."
+        },
+        {
+          "q": "Which is spelt correctly: believe, beleive, belive or beleeve?",
+          "options": [
+            "beleive",
+            "belive",
+            "believe",
+            "beleeve"
+          ],
+          "answer": 2,
+          "hint": "i before e.",
+          "explain": "believe."
+        },
+        {
+          "q": "Which word has a silent “g”?",
+          "options": [
+            "gnat",
+            "goat",
+            "girl",
+            "gate"
+          ],
+          "answer": 0,
+          "hint": "Say it aloud.",
+          "explain": "The g in “gnat” is silent."
+        },
+        {
+          "q": "hop + ed =",
+          "options": [
+            "hoped",
+            "hopped",
+            "hopd",
+            "hopt"
+          ],
+          "answer": 1,
+          "hint": "Short vowel: double.",
+          "explain": "hop → hopped."
+        },
+        {
+          "q": "Which word has a silent “t”?",
+          "options": [
+            "tap",
+            "table",
+            "listen",
+            "tent"
+          ],
+          "answer": 2,
+          "hint": "Say it aloud.",
+          "explain": "The t in “listen” is silent."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which word has a silent “k”?",
+          "options": [
+            "knee",
+            "kite",
+            "kick",
+            "key"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The k in “knee” is silent."
+        },
+        {
+          "q": "Which is spelt correctly: field, feild, feeld or fild?",
+          "options": [
+            "feild",
+            "field",
+            "feeld",
+            "fild"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "i before e: field."
+        },
+        {
+          "q": "bake + ing =",
+          "options": [
+            "bakeing",
+            "bakking",
+            "baking",
+            "bakng"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Drop the e: baking."
+        },
+        {
+          "q": "Which word has a silent “b”?",
+          "options": [
+            "comb",
+            "ball",
+            "bed",
+            "bag"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The b in “comb” is silent."
+        },
+        {
+          "q": "swim + ing =",
+          "options": [
+            "swiming",
+            "swimming",
+            "swimeing",
+            "swimmng"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Short vowel: double the m."
+        },
+        {
+          "q": "Which word has a silent “w”: wall, west, wind or wrong?",
+          "options": [
+            "wind",
+            "west",
+            "wall",
+            "wrong"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The w in “wrong” is silent."
+        },
+        {
+          "q": "Which is spelt correctly: ceiling, cieling, celing or seiling?",
+          "options": [
+            "cieling",
+            "ceiling",
+            "celing",
+            "seiling"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "After c, e before i: ceiling."
+        },
+        {
+          "q": "Which word has a silent “h”: happy, hill, honest or house?",
+          "options": [
+            "honest",
+            "happy",
+            "house",
+            "hill"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The h in “honest” is silent."
         }
       ]
     },
@@ -1694,6 +5181,224 @@
           "answer": 0,
           "hint": "B is 2, E is 5, D is 4.",
           "explain": "2 5 4 = B E D."
+        },
+        {
+          "q": "If CAT is written DBU, how is DOG written?",
+          "options": [
+            "EPH",
+            "CNF",
+            "DPH",
+            "EPG"
+          ],
+          "answer": 0,
+          "hint": "Each letter moves 1 forward.",
+          "explain": "D→E, O→P, G→H."
+        },
+        {
+          "q": "If A = 1, B = 2, C = 3, what is BAD?",
+          "options": [
+            "2 1 3",
+            "1 2 4",
+            "3 1 4",
+            "2 1 4"
+          ],
+          "answer": 3,
+          "hint": "Number each letter.",
+          "explain": "B=2, A=1, D=4."
+        },
+        {
+          "q": "If PEN is written QFO, how is CUP written?",
+          "options": [
+            "BTO",
+            "DUQ",
+            "DVQ",
+            "CVQ"
+          ],
+          "answer": 2,
+          "hint": "+1 to each letter.",
+          "explain": "C→D, U→V, P→Q."
+        },
+        {
+          "q": "If BIG is written AHF, what rule is used?",
+          "options": [
+            "each letter moves 1 forward",
+            "letters are reversed",
+            "each moves 2 back",
+            "each letter moves 1 back"
+          ],
+          "answer": 3,
+          "hint": "B→A, I→H, G→F.",
+          "explain": "One step back."
+        },
+        {
+          "q": "If A = 1, B = 2 …, what word is 8 1 20?",
+          "options": [
+            "HAD",
+            "HAT",
+            "CAT",
+            "BAT"
+          ],
+          "answer": 1,
+          "hint": "H=8, A=1, T=20.",
+          "explain": "HAT."
+        },
+        {
+          "q": "If SUN is written TVO, how is MOON written?",
+          "options": [
+            "LNNM",
+            "NPOO",
+            "MPPO",
+            "NPPO"
+          ],
+          "answer": 3,
+          "hint": "+1 to each.",
+          "explain": "M→N, O→P, O→P, N→O."
+        },
+        {
+          "q": "If A = 1, B = 2 …, what is the total of ACE?",
+          "options": [
+            "8",
+            "10",
+            "9",
+            "7"
+          ],
+          "answer": 2,
+          "hint": "1 + 3 + 5.",
+          "explain": "9."
+        },
+        {
+          "q": "If HOT is written IPU, how is CAT written?",
+          "options": [
+            "DBU",
+            "BZS",
+            "DAT",
+            "CBU"
+          ],
+          "answer": 0,
+          "hint": "+1 each.",
+          "explain": "C→D, A→B, T→U."
+        },
+        {
+          "q": "If DOG is written FQI, how many places does each letter move?",
+          "options": [
+            "2 forward",
+            "1 forward",
+            "2 back",
+            "3 forward"
+          ],
+          "answer": 0,
+          "hint": "D→F is 2.",
+          "explain": "Two steps forward."
+        },
+        {
+          "q": "If A = 1, B = 2 …, what word is 3 21 16?",
+          "options": [
+            "CAP",
+            "COP",
+            "CUB",
+            "CUP"
+          ],
+          "answer": 3,
+          "hint": "C=3, U=21, P=16.",
+          "explain": "CUP."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "If BAT is written CBU, how is HEN written?",
+          "options": [
+            "GDM",
+            "IFO",
+            "IFN",
+            "HFO"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "+1 each: H→I, E→F, N→O."
+        },
+        {
+          "q": "If A = 1, B = 2, C = 3, what is ACE?",
+          "options": [
+            "1 2 3",
+            "3 1 5",
+            "1 3 5",
+            "1 3 4"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "A=1, C=3, E=5."
+        },
+        {
+          "q": "If MAN is written NBO, how is TOP written?",
+          "options": [
+            "SNO",
+            "UOQ",
+            "TPQ",
+            "UPQ"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "+1 each: T→U, O→P, P→Q."
+        },
+        {
+          "q": "If FISH is written EHRG, how is BOOK written?",
+          "options": [
+            "CPPL",
+            "ANNL",
+            "BNNJ",
+            "ANNJ"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "−1 each: B→A, O→N, O→N, K→J."
+        },
+        {
+          "q": "If A = 1, B = 2 …, what word is 16 9 7?",
+          "options": [
+            "PEG",
+            "BIG",
+            "PIG",
+            "PIN"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "P=16, I=9, G=7."
+        },
+        {
+          "q": "If CAR is written ECT, how many places does each letter move?",
+          "options": [
+            "1 forward",
+            "2 forward",
+            "2 back",
+            "3 forward"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "C→E is two steps."
+        },
+        {
+          "q": "If A = 1, B = 2 …, what is the total of BAG?",
+          "options": [
+            "9",
+            "11",
+            "10",
+            "12"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "2 + 1 + 7 = 10."
+        },
+        {
+          "q": "If RED is written SFE, how is BAG written?",
+          "options": [
+            "CBH",
+            "AZF",
+            "CBG",
+            "BBH"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "+1 each: B→C, A→B, G→H."
         }
       ]
     },
@@ -1795,6 +5500,224 @@
           "answer": 1,
           "hint": "Gaps grow: 1, 2, 3 …",
           "explain": "G + 4 = K."
+        },
+        {
+          "q": "What comes next: B, D, F, H, …?",
+          "options": [
+            "J",
+            "I",
+            "K",
+            "L"
+          ],
+          "answer": 0,
+          "hint": "Skip one letter.",
+          "explain": "H, (I), J."
+        },
+        {
+          "q": "What comes next: A, D, G, J, …?",
+          "options": [
+            "K",
+            "L",
+            "N",
+            "M"
+          ],
+          "answer": 3,
+          "hint": "+3 each time.",
+          "explain": "J + 3 = M."
+        },
+        {
+          "q": "What comes next: Y, W, U, S, …?",
+          "options": [
+            "Q",
+            "R",
+            "P",
+            "T"
+          ],
+          "answer": 0,
+          "hint": "Back 2.",
+          "explain": "S − 2 = Q."
+        },
+        {
+          "q": "What comes next: AA, BB, CC, …?",
+          "options": [
+            "CD",
+            "EE",
+            "DD",
+            "DC"
+          ],
+          "answer": 2,
+          "hint": "Doubled letters.",
+          "explain": "DD."
+        },
+        {
+          "q": "What comes next: A, Z, B, Y, C, …?",
+          "options": [
+            "X",
+            "D",
+            "W",
+            "Y"
+          ],
+          "answer": 0,
+          "hint": "Two patterns alternate.",
+          "explain": "Forward A,B,C and back Z,Y,X."
+        },
+        {
+          "q": "What comes next: AC, BD, CE, …?",
+          "options": [
+            "DE",
+            "DF",
+            "EF",
+            "CF"
+          ],
+          "answer": 1,
+          "hint": "Both letters +1.",
+          "explain": "D and F."
+        },
+        {
+          "q": "What comes next: E, J, O, …?",
+          "options": [
+            "S",
+            "U",
+            "T",
+            "P"
+          ],
+          "answer": 2,
+          "hint": "+5 each time.",
+          "explain": "O + 5 = T."
+        },
+        {
+          "q": "What comes next: Z, X, V, T, …?",
+          "options": [
+            "R",
+            "S",
+            "Q",
+            "U"
+          ],
+          "answer": 0,
+          "hint": "Back 2.",
+          "explain": "T − 2 = R."
+        },
+        {
+          "q": "What comes next: A, B, D, H, …?",
+          "options": [
+            "P",
+            "L",
+            "O",
+            "I"
+          ],
+          "answer": 0,
+          "hint": "Positions double: 1, 2, 4, 8.",
+          "explain": "16th letter is P."
+        },
+        {
+          "q": "What comes next: AZ, BY, CX, …?",
+          "options": [
+            "DW",
+            "DV",
+            "EW",
+            "DX"
+          ],
+          "answer": 0,
+          "hint": "First forward, second back.",
+          "explain": "D and W."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What comes next: D, F, H, J, …?",
+          "options": [
+            "K",
+            "M",
+            "L",
+            "N"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Skip one letter: J, (K), L."
+        },
+        {
+          "q": "What comes next: M, L, K, J, …?",
+          "options": [
+            "I",
+            "H",
+            "K",
+            "G"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Back one each time: J → I."
+        },
+        {
+          "q": "What comes next: BC, DE, FG, …?",
+          "options": [
+            "GH",
+            "IJ",
+            "HI",
+            "HJ"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Pairs step on: HI."
+        },
+        {
+          "q": "What comes next: B, F, J, N, …?",
+          "options": [
+            "Q",
+            "S",
+            "P",
+            "R"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "+4 each time: N + 4 = R."
+        },
+        {
+          "q": "What comes next: B, C, E, H, …?",
+          "options": [
+            "K",
+            "L",
+            "M",
+            "J"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Steps +1, +2, +3, +4: H + 4 = L."
+        },
+        {
+          "q": "What comes next: B, E, H, K, …?",
+          "options": [
+            "M",
+            "L",
+            "N",
+            "O"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "+3 each time: K + 3 = N."
+        },
+        {
+          "q": "What comes next: X, V, T, R, …?",
+          "options": [
+            "Q",
+            "P",
+            "O",
+            "S"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Back 2: R − 2 = P."
+        },
+        {
+          "q": "What comes next: AD, BE, CF, …?",
+          "options": [
+            "DE",
+            "DG",
+            "EG",
+            "CG"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Both letters +1: D and G."
         }
       ]
     },
@@ -1896,6 +5819,224 @@
           "answer": 0,
           "hint": "Rule of the question.",
           "explain": "Cross the gap."
+        },
+        {
+          "q": "Find the hidden four-letter food: “Come at nine.”",
+          "options": [
+            "come",
+            "meat",
+            "team",
+            "neat"
+          ],
+          "answer": 1,
+          "hint": "Join the end of one word to the start of the next.",
+          "explain": "co(ME AT): meat."
+        },
+        {
+          "q": "Find the hidden four-letter animal: “Do go at once.”",
+          "options": [
+            "goat",
+            "dogs",
+            "coat",
+            "toad"
+          ],
+          "answer": 0,
+          "hint": "Look across “go at”.",
+          "explain": "(GO AT): goat."
+        },
+        {
+          "q": "Find the hidden three-letter animal: “The lamb at the gate.”",
+          "options": [
+            "cat",
+            "bat",
+            "rat",
+            "lamb"
+          ],
+          "answer": 1,
+          "hint": "Look across “lamb at”.",
+          "explain": "lam(B AT): bat."
+        },
+        {
+          "q": "Find the hidden three-letter bird: “I saw a cow lying down.”",
+          "options": [
+            "owl",
+            "hen",
+            "cow",
+            "ant"
+          ],
+          "answer": 0,
+          "hint": "Look across “cow lying”.",
+          "explain": "c(OW L)ying: owl."
+        },
+        {
+          "q": "Find the hidden four-letter word meaning “high”: “We met all day.”",
+          "options": [
+            "meet",
+            "tall",
+            "tale",
+            "wall"
+          ],
+          "answer": 1,
+          "hint": "Look across “met all”.",
+          "explain": "me(T ALL): tall."
+        },
+        {
+          "q": "Find the hidden four-letter fruit: “Bring the map early.”",
+          "options": [
+            "plum",
+            "lime",
+            "ripe",
+            "pear"
+          ],
+          "answer": 3,
+          "hint": "Look across “map early”.",
+          "explain": "ma(P EAR)ly: pear."
+        },
+        {
+          "q": "Find the hidden three-letter insect: “Put the pan there.”",
+          "options": [
+            "bee",
+            "fly",
+            "ant",
+            "pan"
+          ],
+          "answer": 2,
+          "hint": "Look across “pan there”.",
+          "explain": "p(AN T)here: ant."
+        },
+        {
+          "q": "In these puzzles, a hidden word is found…",
+          "options": [
+            "at the end of the sentence only",
+            "across the end of one word and the start of the next",
+            "only in capital letters",
+            "by reading backwards"
+          ],
+          "answer": 1,
+          "hint": "Join neighbouring words.",
+          "explain": "It runs across two words."
+        },
+        {
+          "q": "Find the hidden four-letter word meaning “comfort”: “Have a seat.”",
+          "options": [
+            "ease",
+            "seat",
+            "have",
+            "vase"
+          ],
+          "answer": 0,
+          "hint": "Look across “have a seat”.",
+          "explain": "hav(E A SE)at: ease."
+        },
+        {
+          "q": "Find the hidden three-letter word for something you write with: “Open the tin keg.”",
+          "options": [
+            "pen",
+            "tin",
+            "keg",
+            "ink"
+          ],
+          "answer": 3,
+          "hint": "Look across “tin keg”.",
+          "explain": "t(IN K)eg: ink."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Find the hidden four-letter word meaning “friend”: “Mum ate a mango.”",
+          "options": [
+            "team",
+            "mate",
+            "meat",
+            "mum"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "mu(M ATE): mate."
+        },
+        {
+          "q": "Find the hidden four-letter word for something that shines at night: “We must arrive early.”",
+          "options": [
+            "rats",
+            "must",
+            "star",
+            "moon"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "mu(ST AR)rive: star."
+        },
+        {
+          "q": "Find the hidden four-letter word for a day on the calendar: “Ada tells lies.”",
+          "options": [
+            "late",
+            "tell",
+            "date",
+            "data"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "A(DA TE)lls: date."
+        },
+        {
+          "q": "Find the hidden four-letter word meaning “warmth”: “Is he a tall boy?”",
+          "options": [
+            "hate",
+            "tall",
+            "heat",
+            "hall"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "(HE A T)all: heat."
+        },
+        {
+          "q": "Find the hidden three-letter word for something on the floor: “Tell Emma to come.”",
+          "options": [
+            "rug",
+            "mat",
+            "met",
+            "tom"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Em(MA T)o: mat."
+        },
+        {
+          "q": "Find the hidden four-letter farm animal: “Big oats grow here.”",
+          "options": [
+            "boat",
+            "goat",
+            "oats",
+            "sows"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Bi(G OAT)s: goat."
+        },
+        {
+          "q": "When finding a hidden word, its letters must…",
+          "options": [
+            "be rearranged",
+            "be read backwards",
+            "stay in the same order",
+            "come from one word only"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The letters keep their order."
+        },
+        {
+          "q": "Find the hidden three-letter animal: “Grab a tray.”",
+          "options": [
+            "cat",
+            "bat",
+            "rat",
+            "dog"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Gra(B A T)ray: bat."
         }
       ]
     },
@@ -1995,6 +6136,224 @@
           "answer": 1,
           "hint": "Order.",
           "explain": "Lola."
+        },
+        {
+          "q": "Ada is taller than Bimpe. Bimpe is taller than Chika. Who is shortest?",
+          "options": [
+            "Ada",
+            "Bimpe",
+            "cannot tell",
+            "Chika"
+          ],
+          "answer": 3,
+          "hint": "Put them in a line.",
+          "explain": "Ada > Bimpe > Chika."
+        },
+        {
+          "q": "All birds have feathers. A parrot is a bird. So a parrot…",
+          "options": [
+            "cannot fly",
+            "has feathers",
+            "has fur",
+            "has no feathers"
+          ],
+          "answer": 1,
+          "hint": "Apply the rule.",
+          "explain": "All birds have feathers."
+        },
+        {
+          "q": "Today is Wednesday. What day was it yesterday?",
+          "options": [
+            "Thursday",
+            "Monday",
+            "Friday",
+            "Tuesday"
+          ],
+          "answer": 3,
+          "hint": "One day back.",
+          "explain": "Before Wednesday is Tuesday."
+        },
+        {
+          "q": "Three boxes are red, blue and green. The red box is heavier than the blue. The green box is lightest. Which is heaviest?",
+          "options": [
+            "blue",
+            "red",
+            "green",
+            "cannot tell"
+          ],
+          "answer": 1,
+          "hint": "Order them.",
+          "explain": "Red > blue > green."
+        },
+        {
+          "q": "Tunde sits left of Ola. Ola sits left of Femi. Who is in the middle?",
+          "options": [
+            "Tunde",
+            "Ola",
+            "Femi",
+            "cannot tell"
+          ],
+          "answer": 1,
+          "hint": "Draw the seats.",
+          "explain": "Tunde, Ola, Femi."
+        },
+        {
+          "q": "Kemi has more pens than Musa. Musa has more pens than Ali. Who has the fewest?",
+          "options": [
+            "Kemi",
+            "Musa",
+            "Ali",
+            "cannot tell"
+          ],
+          "answer": 2,
+          "hint": "Put them in order.",
+          "explain": "Kemi > Musa > Ali."
+        },
+        {
+          "q": "Tomorrow is Saturday. What day is today?",
+          "options": [
+            "Sunday",
+            "Thursday",
+            "Monday",
+            "Friday"
+          ],
+          "answer": 3,
+          "hint": "One day before Saturday.",
+          "explain": "Friday."
+        },
+        {
+          "q": "A, B and C own a cat, a dog and a fish. A has the dog. B does not have the cat. What does C have?",
+          "options": [
+            "cat",
+            "dog",
+            "fish",
+            "nothing"
+          ],
+          "answer": 0,
+          "hint": "Cross out options.",
+          "explain": "A=dog, B=fish, so C=cat."
+        },
+        {
+          "q": "Bayo arrived before Sade. Sade arrived before Uche. Who arrived last?",
+          "options": [
+            "Bayo",
+            "Sade",
+            "cannot tell",
+            "Uche"
+          ],
+          "answer": 3,
+          "hint": "Order of arrival.",
+          "explain": "Bayo, Sade, Uche."
+        },
+        {
+          "q": "No dogs can fly. Rex is a dog. So Rex…",
+          "options": [
+            "can fly",
+            "is a cat",
+            "cannot fly",
+            "has wings"
+          ],
+          "answer": 2,
+          "hint": "Apply the rule.",
+          "explain": "No dog can fly."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Tolu is older than Ngozi. Ngozi is older than Femi. Who is youngest?",
+          "options": [
+            "Tolu",
+            "Femi",
+            "Ngozi",
+            "cannot tell"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Tolu > Ngozi > Femi."
+        },
+        {
+          "q": "All fish live in water. A tilapia is a fish. So a tilapia…",
+          "options": [
+            "lives in trees",
+            "can fly",
+            "has legs",
+            "lives in water"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "All fish live in water."
+        },
+        {
+          "q": "Yesterday was Friday. What day is today?",
+          "options": [
+            "Thursday",
+            "Sunday",
+            "Saturday",
+            "Friday"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The day after Friday is Saturday."
+        },
+        {
+          "q": "Ola, Bisi and Chidi have a red, blue and green ball. Ola’s is not red or green. Ola’s ball is…",
+          "options": [
+            "red",
+            "green",
+            "cannot tell",
+            "blue"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Only blue is left for Ola."
+        },
+        {
+          "q": "Joy runs faster than Musa. Musa runs faster than Ali. Who is fastest?",
+          "options": [
+            "Musa",
+            "Joy",
+            "Ali",
+            "cannot tell"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Joy > Musa > Ali."
+        },
+        {
+          "q": "The bank is east of the school. The market is east of the bank. Which is furthest east?",
+          "options": [
+            "market",
+            "school",
+            "bank",
+            "cannot tell"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "School, bank, market from west to east."
+        },
+        {
+          "q": "Today is Monday. What day will it be in 2 days?",
+          "options": [
+            "Wednesday",
+            "Tuesday",
+            "Thursday",
+            "Sunday"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Monday → Tuesday → Wednesday."
+        },
+        {
+          "q": "P, Q and R have a pen, a book and a bag. P has the bag. Q does not have the book. What does R have?",
+          "options": [
+            "pen",
+            "book",
+            "bag",
+            "nothing"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "P=bag, Q=pen, so R=book."
         }
       ]
     },
@@ -2094,6 +6453,224 @@
           "answer": 3,
           "hint": "Sick.",
           "explain": "Unwell."
+        },
+        {
+          "q": "“Break the ice” means…",
+          "options": [
+            "smash something cold",
+            "go swimming",
+            "be very cold",
+            "start a conversation and make people relaxed"
+          ],
+          "answer": 3,
+          "hint": "Not literal.",
+          "explain": "It means ending awkwardness."
+        },
+        {
+          "q": "“Spill the beans” means…",
+          "options": [
+            "drop food",
+            "tell a secret",
+            "cook beans",
+            "waste food"
+          ],
+          "answer": 1,
+          "hint": "Not literal.",
+          "explain": "It means reveal a secret."
+        },
+        {
+          "q": "“Once in a blue moon” means…",
+          "options": [
+            "every night",
+            "at midnight",
+            "always",
+            "very rarely"
+          ],
+          "answer": 3,
+          "hint": "Not literal.",
+          "explain": "It means hardly ever."
+        },
+        {
+          "q": "“It costs an arm and a leg” means…",
+          "options": [
+            "it is very expensive",
+            "it hurts",
+            "it is free",
+            "it is cheap"
+          ],
+          "answer": 0,
+          "hint": "Not literal.",
+          "explain": "It means very costly."
+        },
+        {
+          "q": "“Little drops of water make the mighty ocean” teaches that…",
+          "options": [
+            "small efforts add up",
+            "oceans are small",
+            "water is useless",
+            "rain is bad"
+          ],
+          "answer": 0,
+          "hint": "Proverb.",
+          "explain": "Small things add up."
+        },
+        {
+          "q": "“Hit the books” means…",
+          "options": [
+            "study hard",
+            "beat a book",
+            "throw books",
+            "sell books"
+          ],
+          "answer": 0,
+          "hint": "Not literal.",
+          "explain": "It means study."
+        },
+        {
+          "q": "“Two heads are better than one” teaches that…",
+          "options": [
+            "working together helps",
+            "people have two heads",
+            "one person is always right",
+            "never ask for help"
+          ],
+          "answer": 0,
+          "hint": "Proverb.",
+          "explain": "Teamwork helps."
+        },
+        {
+          "q": "“Actions speak louder than words” means…",
+          "options": [
+            "shout loudly",
+            "never speak",
+            "words are noisy",
+            "what you do matters more than what you say"
+          ],
+          "answer": 3,
+          "hint": "Proverb.",
+          "explain": "Deeds show true intentions."
+        },
+        {
+          "q": "“Over the moon” means…",
+          "options": [
+            "in space",
+            "very happy",
+            "very sad",
+            "very tired"
+          ],
+          "answer": 1,
+          "hint": "Not literal.",
+          "explain": "It means delighted."
+        },
+        {
+          "q": "“Rome was not built in a day” teaches…",
+          "options": [
+            "Rome is new",
+            "big things take time",
+            "work fast always",
+            "never build"
+          ],
+          "answer": 1,
+          "hint": "Proverb.",
+          "explain": "Be patient."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "“It is raining cats and dogs” means…",
+          "options": [
+            "animals are falling",
+            "it is raining very heavily",
+            "it is sunny",
+            "pets are outside"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The idiom means heavy rain."
+        },
+        {
+          "q": "“A piece of cake” means…",
+          "options": [
+            "a slice of cake",
+            "something hard",
+            "something very easy",
+            "a birthday party"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It means very easy."
+        },
+        {
+          "q": "“Let the cat out of the bag” means…",
+          "options": [
+            "free a pet",
+            "go shopping",
+            "reveal a secret by mistake",
+            "buy a bag"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It means a secret slipped out."
+        },
+        {
+          "q": "“Feeling under the weather” means…",
+          "options": [
+            "standing in the rain",
+            "feeling unwell",
+            "feeling happy",
+            "being outside"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "It means slightly ill."
+        },
+        {
+          "q": "“When the music changes, so does the dance” teaches that…",
+          "options": [
+            "music is bad",
+            "never dance",
+            "we should adapt when things change",
+            "always dance the same way"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Adapt to new situations."
+        },
+        {
+          "q": "“Bite off more than you can chew” means…",
+          "options": [
+            "eat too fast",
+            "have bad teeth",
+            "take on too much",
+            "be very hungry"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It means attempting too much."
+        },
+        {
+          "q": "“Where there is a will, there is a way” teaches that…",
+          "options": [
+            "determination finds a way",
+            "wills are legal papers",
+            "roads are long",
+            "give up early"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Determination helps you succeed."
+        },
+        {
+          "q": "“Keep an eye on” means…",
+          "options": [
+            "put your eye on it",
+            "close your eyes",
+            "ignore",
+            "watch carefully"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It means watch something closely."
         }
       ]
     },
@@ -2193,6 +6770,224 @@
           "answer": 3,
           "hint": "Old.",
           "explain": "Elderly."
+        },
+        {
+          "q": "Which word does not belong: run, jog, sprint, sit?",
+          "options": [
+            "run",
+            "sit",
+            "jog",
+            "sprint"
+          ],
+          "answer": 1,
+          "hint": "Three are ways of moving fast.",
+          "explain": "Sit is not moving."
+        },
+        {
+          "q": "Which word does not belong: Nigeria, Ghana, Kenya, Lagos?",
+          "options": [
+            "Nigeria",
+            "Lagos",
+            "Ghana",
+            "Kenya"
+          ],
+          "answer": 1,
+          "hint": "Three are countries.",
+          "explain": "Lagos is a city."
+        },
+        {
+          "q": "Which word belongs with “happy, joyful, glad”?",
+          "options": [
+            "sad",
+            "angry",
+            "tired",
+            "cheerful"
+          ],
+          "answer": 3,
+          "hint": "Same meaning group.",
+          "explain": "Cheerful means happy."
+        },
+        {
+          "q": "Which does not belong: trumpet, flute, clarinet, drum?",
+          "options": [
+            "drum",
+            "trumpet",
+            "flute",
+            "clarinet"
+          ],
+          "answer": 0,
+          "hint": "Three are blown.",
+          "explain": "A drum is struck."
+        },
+        {
+          "q": "Which word belongs with “tiny, little, small”?",
+          "options": [
+            "huge",
+            "minute",
+            "giant",
+            "vast"
+          ],
+          "answer": 1,
+          "hint": "Same meaning group.",
+          "explain": "Minute (my-NEWT) means tiny."
+        },
+        {
+          "q": "Which does not belong: copper, iron, gold, wood?",
+          "options": [
+            "copper",
+            "iron",
+            "gold",
+            "wood"
+          ],
+          "answer": 3,
+          "hint": "Three are metals.",
+          "explain": "Wood is not a metal."
+        },
+        {
+          "q": "Which word does not belong: angry, cross, furious, calm?",
+          "options": [
+            "angry",
+            "cross",
+            "furious",
+            "calm"
+          ],
+          "answer": 3,
+          "hint": "Three mean annoyed.",
+          "explain": "Calm is the opposite."
+        },
+        {
+          "q": "Which word belongs with “river, stream, lake”?",
+          "options": [
+            "hill",
+            "road",
+            "desert",
+            "pond"
+          ],
+          "answer": 3,
+          "hint": "Bodies of water.",
+          "explain": "A pond holds water."
+        },
+        {
+          "q": "Which does not belong: square, circle, triangle, cube?",
+          "options": [
+            "square",
+            "cube",
+            "circle",
+            "triangle"
+          ],
+          "answer": 1,
+          "hint": "Three are flat shapes.",
+          "explain": "A cube is solid."
+        },
+        {
+          "q": "Which word belongs with “walk, stroll, march”?",
+          "options": [
+            "stride",
+            "sleep",
+            "sit",
+            "swim"
+          ],
+          "answer": 0,
+          "hint": "Ways of walking.",
+          "explain": "Stride is a way of walking."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which word does not belong: shout, yell, scream, whisper?",
+          "options": [
+            "shout",
+            "whisper",
+            "yell",
+            "scream"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Three are loud; whisper is quiet."
+        },
+        {
+          "q": "Which word does not belong: Kano, Enugu, Ibadan, Togo?",
+          "options": [
+            "Kano",
+            "Enugu",
+            "Togo",
+            "Ibadan"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Three are Nigerian cities; Togo is a country."
+        },
+        {
+          "q": "Which word belongs with “huge, enormous, gigantic”?",
+          "options": [
+            "tiny",
+            "narrow",
+            "short",
+            "massive"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Massive also means very big."
+        },
+        {
+          "q": "Which does not belong: guitar, violin, harp, trumpet?",
+          "options": [
+            "guitar",
+            "violin",
+            "trumpet",
+            "harp"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Three have strings; a trumpet is blown."
+        },
+        {
+          "q": "Which word belongs with “old, aged, elderly”?",
+          "options": [
+            "ancient",
+            "new",
+            "young",
+            "fresh"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Ancient also means very old."
+        },
+        {
+          "q": "Which does not belong: rice, maize, millet, cassava?",
+          "options": [
+            "cassava",
+            "rice",
+            "maize",
+            "millet"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Three are grains; cassava is a root crop."
+        },
+        {
+          "q": "Which word does not belong: brave, bold, fearless, timid?",
+          "options": [
+            "brave",
+            "bold",
+            "fearless",
+            "timid"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Timid means shy and fearful."
+        },
+        {
+          "q": "Which word belongs with “quick, rapid, swift”?",
+          "options": [
+            "slow",
+            "lazy",
+            "speedy",
+            "calm"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Speedy also means fast."
         }
       ]
     },
@@ -2292,6 +7087,224 @@
           "answer": 1,
           "hint": "Rule of the puzzle.",
           "explain": "Stay in order."
+        },
+        {
+          "q": "Move t from “train” to the front of “ear”. You get…",
+          "options": [
+            "train and ear",
+            "rain and eat",
+            "ran and tear",
+            "rain and tear"
+          ],
+          "answer": 3,
+          "hint": "Both must be real words.",
+          "explain": "rain + tear."
+        },
+        {
+          "q": "Move h from “chat” into “ear” to make “hear”. The other word becomes…",
+          "options": [
+            "cat",
+            "hat",
+            "chat",
+            "cut"
+          ],
+          "answer": 0,
+          "hint": "Remove the h.",
+          "explain": "c-a-t."
+        },
+        {
+          "q": "Move s from “slip” to the front of “cream”. You get…",
+          "options": [
+            "slip and cream",
+            "lip and creams",
+            "lip and scream",
+            "sip and cream"
+          ],
+          "answer": 2,
+          "hint": "Both must be real words.",
+          "explain": "lip + scream."
+        },
+        {
+          "q": "Move b from “brat” to the front of “and”. You get…",
+          "options": [
+            "rat and band",
+            "bat and rand",
+            "brat and and",
+            "rat and bend"
+          ],
+          "answer": 0,
+          "hint": "Both must be real.",
+          "explain": "rat + band."
+        },
+        {
+          "q": "Move l from “plan” to the front of “ate”. You get…",
+          "options": [
+            "plan and ate",
+            "pan and plate",
+            "pal and ate",
+            "pan and late"
+          ],
+          "answer": 3,
+          "hint": "Both must be real.",
+          "explain": "pan + late."
+        },
+        {
+          "q": "Move c from “clock” to the front of “are”. You get…",
+          "options": [
+            "clock and are",
+            "lock and car",
+            "cock and lare",
+            "lock and care"
+          ],
+          "answer": 3,
+          "hint": "Both must be real.",
+          "explain": "lock + care."
+        },
+        {
+          "q": "Move g from “grow” to the front of “old”. You get…",
+          "options": [
+            "grow and old",
+            "row and glow",
+            "cow and gold",
+            "row and gold"
+          ],
+          "answer": 3,
+          "hint": "Both must be real.",
+          "explain": "row + gold."
+        },
+        {
+          "q": "Move w from “wheat” to the front of “all”. You get…",
+          "options": [
+            "wheat and all",
+            "heat and wall",
+            "heat and ball",
+            "what and all"
+          ],
+          "answer": 1,
+          "hint": "Both must be real.",
+          "explain": "heat + wall."
+        },
+        {
+          "q": "Move s from “stone” to the front of “and”. You get…",
+          "options": [
+            "stone and and",
+            "tone and band",
+            "one and sand",
+            "tone and sand"
+          ],
+          "answer": 3,
+          "hint": "Both must be real.",
+          "explain": "tone + sand."
+        },
+        {
+          "q": "In “move a letter” puzzles, both new words must…",
+          "options": [
+            "be the same word",
+            "be real words",
+            "be longer than 10 letters",
+            "rhyme"
+          ],
+          "answer": 1,
+          "hint": "Rule.",
+          "explain": "Both must be real."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Take f from “flame” and put it in front of “ace”. The two new words are…",
+          "options": [
+            "flame and ace",
+            "lame and lace",
+            "lame and face",
+            "fame and lace"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "f + ace = face; flame − f = lame."
+        },
+        {
+          "q": "Move b from “bland” to the front of “east”. You get…",
+          "options": [
+            "bland and east",
+            "land and best",
+            "land and beast",
+            "band and east"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "land + beast."
+        },
+        {
+          "q": "Move m from “mice” to the front of “eat”. You get…",
+          "options": [
+            "mice and eat",
+            "ice and mate",
+            "rice and meat",
+            "ice and meat"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "ice + meat."
+        },
+        {
+          "q": "Move r from “bread” into “ace” to make “race”. The other word becomes…",
+          "options": [
+            "bead",
+            "bred",
+            "bad",
+            "read"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "bread − r = bead."
+        },
+        {
+          "q": "Move t from “stand” to the front of “rain”. You get…",
+          "options": [
+            "stand and rain",
+            "sand and train",
+            "sand and tray",
+            "and and train"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "sand + train."
+        },
+        {
+          "q": "Move l from “slow” to the front of “and”. You get…",
+          "options": [
+            "slow and and",
+            "sow and hand",
+            "sow and land",
+            "low and sand"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "sow + land."
+        },
+        {
+          "q": "Which letter moves from “grip” to the front of “ate” to make two real words?",
+          "options": [
+            "r",
+            "i",
+            "p",
+            "g"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Remove g: “rip”; add to “ate”: “gate”."
+        },
+        {
+          "q": "Move p from “spin” to the front of “lay”. You get…",
+          "options": [
+            "spin and lay",
+            "sin and play",
+            "pin and slay",
+            "sip and lay"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "spin − p = sin; p + lay = play."
         }
       ]
     },
@@ -2391,6 +7404,224 @@
           "answer": 2,
           "hint": "Given information.",
           "explain": "Only the statements."
+        },
+        {
+          "q": "“All cows eat grass. Daisy is a cow.” So Daisy…",
+          "options": [
+            "eats grass",
+            "eats meat",
+            "is a goat",
+            "may not eat grass"
+          ],
+          "answer": 0,
+          "hint": "“All” gives certainty.",
+          "explain": "Daisy must eat grass."
+        },
+        {
+          "q": "“Some birds cannot fly.” Which must be true?",
+          "options": [
+            "At least one bird cannot fly",
+            "No bird can fly",
+            "All birds can fly",
+            "Every bird is a penguin"
+          ],
+          "answer": 0,
+          "hint": "“Some” means at least one.",
+          "explain": "Only “at least one” is certain."
+        },
+        {
+          "q": "“No snakes have legs. A python is a snake.” So a python…",
+          "options": [
+            "has four legs",
+            "can walk",
+            "has no legs",
+            "is a lizard"
+          ],
+          "answer": 2,
+          "hint": "“No” rules it out.",
+          "explain": "Pythons have no legs."
+        },
+        {
+          "q": "“Ada is in the football team. Some team members are tall.” Is Ada tall?",
+          "options": [
+            "Yes, definitely",
+            "We cannot tell",
+            "No, definitely",
+            "She is short"
+          ],
+          "answer": 1,
+          "hint": "“Some” is not “all”.",
+          "explain": "It might be true."
+        },
+        {
+          "q": "“All pupils in Class 5 wear blue. Chika is in Class 5.” So Chika…",
+          "options": [
+            "wears blue",
+            "wears red",
+            "is not a pupil",
+            "may not wear blue"
+          ],
+          "answer": 0,
+          "hint": "Apply “all”.",
+          "explain": "She must wear blue."
+        },
+        {
+          "q": "“If it rains, the ground gets wet. It is raining.” So…",
+          "options": [
+            "the ground is dry",
+            "the sun is out",
+            "nothing",
+            "the ground is wet"
+          ],
+          "answer": 3,
+          "hint": "Follow the if-then.",
+          "explain": "Rain makes the ground wet."
+        },
+        {
+          "q": "“Some fruits are sour.” Does that mean all fruits are sour?",
+          "options": [
+            "No",
+            "Yes",
+            "Only mangoes",
+            "Only oranges"
+          ],
+          "answer": 0,
+          "hint": "Some ≠ all.",
+          "explain": "Only some are sour."
+        },
+        {
+          "q": "“Every Monday Musa plays football. Today is Monday.” So Musa…",
+          "options": [
+            "stays home",
+            "plays football today",
+            "plays chess",
+            "might not play"
+          ],
+          "answer": 1,
+          "hint": "Apply the rule.",
+          "explain": "He plays every Monday."
+        },
+        {
+          "q": "“No pupil may run in the corridor. Tolu is a pupil.” So Tolu…",
+          "options": [
+            "may run anywhere",
+            "is a teacher",
+            "may not run in the corridor",
+            "must run"
+          ],
+          "answer": 2,
+          "hint": "Apply “no”.",
+          "explain": "The rule includes Tolu."
+        },
+        {
+          "q": "A conclusion that “might be true” is one that…",
+          "options": [
+            "must always be true",
+            "is always false",
+            "is a question",
+            "the statements do not prove or disprove"
+          ],
+          "answer": 3,
+          "hint": "Uncertain.",
+          "explain": "Not enough information."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "“All triangles have three sides. Shape Y is a triangle.” So Y…",
+          "options": [
+            "has four sides",
+            "has no sides",
+            "might have five sides",
+            "has three sides"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "“All” gives certainty."
+        },
+        {
+          "q": "“Some pupils walk to school.” Which must be true?",
+          "options": [
+            "All pupils walk",
+            "At least one pupil walks to school",
+            "No pupil walks",
+            "Every pupil rides a bus"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "“Some” means at least one."
+        },
+        {
+          "q": "“No cats can bark. Tom is a cat.” So Tom…",
+          "options": [
+            "can bark",
+            "is a dog",
+            "cannot bark",
+            "barks at night"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "“No” rules it out."
+        },
+        {
+          "q": "“Bisi is in the choir. Some choir members play drums.” Does Bisi play drums?",
+          "options": [
+            "Yes, definitely",
+            "No, definitely",
+            "She plays guitar",
+            "We cannot tell"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "“Some” does not tell us about Bisi."
+        },
+        {
+          "q": "“Every member of the club pays dues. Ike pays dues.” Is Ike a member?",
+          "options": [
+            "We cannot tell",
+            "Yes, definitely",
+            "No, definitely",
+            "He runs the club"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Others may pay dues too, so we cannot be sure."
+        },
+        {
+          "q": "“If the bell rings, school ends. The bell has rung.” So…",
+          "options": [
+            "school has started",
+            "nothing happens",
+            "the bell is broken",
+            "school has ended"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Follow the if-then."
+        },
+        {
+          "q": "“All mangoes are fruits. This is a mango.” So it is…",
+          "options": [
+            "a vegetable",
+            "a nut",
+            "a fruit",
+            "maybe a fruit"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "All mangoes are fruits."
+        },
+        {
+          "q": "“Some dogs are brown.” Which is NOT certain?",
+          "options": [
+            "At least one dog is brown",
+            "Some dogs exist",
+            "Every dog is brown",
+            "Brown dogs exist"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "“Some” does not mean all."
         }
       ]
     }
