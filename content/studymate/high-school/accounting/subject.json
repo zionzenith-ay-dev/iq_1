@@ -16,7 +16,6 @@
   ],
   "coming_later": [
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)",
     "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
@@ -117,6 +116,224 @@
           "answer": 2,
           "hint": "Reduces the debt.",
           "explain": "A credit note."
+        },
+        {
+          "q": "Capital ₦600,000 and liabilities ₦150,000. Total assets are…",
+          "options": [
+            "₦450,000",
+            "₦600,000",
+            "₦150,000",
+            "₦750,000"
+          ],
+          "answer": 3,
+          "hint": "A = C + L.",
+          "explain": "600,000 + 150,000."
+        },
+        {
+          "q": "Buying furniture for cash changes…",
+          "options": [
+            "one asset up and another asset down",
+            "capital up",
+            "liabilities up",
+            "nothing"
+          ],
+          "answer": 0,
+          "hint": "Equation.",
+          "explain": "Asset swap."
+        },
+        {
+          "q": "The owner putting cash into the business increases cash and…",
+          "options": [
+            "capital",
+            "liabilities",
+            "expenses",
+            "drawings"
+          ],
+          "answer": 0,
+          "hint": "Equation.",
+          "explain": "Capital."
+        },
+        {
+          "q": "A receipt is evidence of…",
+          "options": [
+            "goods returned",
+            "payment made or received",
+            "a credit sale only",
+            "a loan agreement"
+          ],
+          "answer": 1,
+          "hint": "Documents.",
+          "explain": "Payment."
+        },
+        {
+          "q": "Book-keeping is mainly the…",
+          "options": [
+            "recording of financial transactions",
+            "auditing of tax",
+            "hiring of staff",
+            "selling of goods"
+          ],
+          "answer": 0,
+          "hint": "Meaning.",
+          "explain": "Recording."
+        },
+        {
+          "q": "Money owed by the business to suppliers is a…",
+          "options": [
+            "asset",
+            "capital",
+            "liability",
+            "income"
+          ],
+          "answer": 2,
+          "hint": "Terms.",
+          "explain": "Liability."
+        },
+        {
+          "q": "Goods taken by the owner for private use are…",
+          "options": [
+            "sales",
+            "purchases",
+            "capital",
+            "drawings"
+          ],
+          "answer": 3,
+          "hint": "Terms.",
+          "explain": "Drawings."
+        },
+        {
+          "q": "A cheque counterfoil is kept by the…",
+          "options": [
+            "payee",
+            "bank only",
+            "drawer (payer)",
+            "customer"
+          ],
+          "answer": 2,
+          "hint": "Documents.",
+          "explain": "Drawer."
+        },
+        {
+          "q": "Assets ₦900,000, liabilities ₦300,000. Capital is…",
+          "options": [
+            "₦1,200,000",
+            "₦600,000",
+            "₦300,000",
+            "₦900,000"
+          ],
+          "answer": 1,
+          "hint": "C = A − L.",
+          "explain": "900,000 − 300,000."
+        },
+        {
+          "q": "Recording transactions in money terms follows the…",
+          "options": [
+            "going concern",
+            "money measurement concept",
+            "realisation",
+            "materiality"
+          ],
+          "answer": 1,
+          "hint": "Concept.",
+          "explain": "Money measurement."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Paying a creditor in cash decreases cash and…",
+          "options": [
+            "capital",
+            "expenses",
+            "liabilities",
+            "sales"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Both sides fall."
+        },
+        {
+          "q": "Assets ₦420,000, liabilities ₦70,000. Capital is…",
+          "options": [
+            "₦490,000",
+            "₦70,000",
+            "₦420,000",
+            "₦350,000"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "420,000 − 70,000."
+        },
+        {
+          "q": "A statement sent monthly to a customer showing the balance owed is a…",
+          "options": [
+            "receipt",
+            "debit note",
+            "statement of account",
+            "cash book"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It summarises the account."
+        },
+        {
+          "q": "Which is an asset?",
+          "options": [
+            "bank loan",
+            "capital",
+            "creditors",
+            "motor van"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Assets are owned."
+        },
+        {
+          "q": "Buying goods on credit increases inventory and…",
+          "options": [
+            "capital",
+            "liabilities",
+            "cash",
+            "drawings"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "A creditor is created."
+        },
+        {
+          "q": "A debit note is sent by…",
+          "options": [
+            "a bank",
+            "the owner",
+            "the tax office",
+            "a buyer returning goods"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It asks the seller to credit the buyer."
+        },
+        {
+          "q": "The accounting equation must always…",
+          "options": [
+            "show a profit",
+            "balance",
+            "show a loss",
+            "exclude capital"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "A = C + L always."
+        },
+        {
+          "q": "The person who keeps the books of a business is the…",
+          "options": [
+            "auditor",
+            "book-keeper",
+            "shareholder",
+            "customer"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Book-keepers record transactions."
         }
       ]
     },
@@ -217,6 +434,224 @@
           "answer": 1,
           "hint": "Capital vs revenue.",
           "explain": "Principle."
+        },
+        {
+          "q": "Cash sales of ₦20,000: debit…",
+          "options": [
+            "sales account",
+            "cash account",
+            "purchases account",
+            "capital account"
+          ],
+          "answer": 1,
+          "hint": "Rule.",
+          "explain": "Cash in."
+        },
+        {
+          "q": "Paying wages by cheque: credit…",
+          "options": [
+            "wages account",
+            "capital",
+            "bank account",
+            "sales"
+          ],
+          "answer": 2,
+          "hint": "Rule.",
+          "explain": "Money out of bank."
+        },
+        {
+          "q": "Expenses normally have ___ balances.",
+          "options": [
+            "debit",
+            "credit",
+            "zero",
+            "negative"
+          ],
+          "answer": 0,
+          "hint": "Balances.",
+          "explain": "Debit."
+        },
+        {
+          "q": "Capital normally has a ___ balance.",
+          "options": [
+            "debit",
+            "credit",
+            "zero",
+            "contra"
+          ],
+          "answer": 1,
+          "hint": "Balances.",
+          "explain": "Credit."
+        },
+        {
+          "q": "A trial balance is prepared to…",
+          "options": [
+            "calculate tax",
+            "pay wages",
+            "find customers",
+            "check the arithmetical accuracy of the ledger"
+          ],
+          "answer": 3,
+          "hint": "Purpose.",
+          "explain": "Accuracy."
+        },
+        {
+          "q": "Buying a van on credit from Motors Ltd: credit…",
+          "options": [
+            "van account",
+            "cash",
+            "capital",
+            "Motors Ltd"
+          ],
+          "answer": 3,
+          "hint": "Rule.",
+          "explain": "Supplier."
+        },
+        {
+          "q": "The balance carried down appears on the side with the…",
+          "options": [
+            "larger total",
+            "debit side always",
+            "credit side always",
+            "smaller total"
+          ],
+          "answer": 3,
+          "hint": "Balancing.",
+          "explain": "Smaller side."
+        },
+        {
+          "q": "Recording the correct amount in the wrong class of account is an error of…",
+          "options": [
+            "omission",
+            "principle",
+            "commission",
+            "original entry"
+          ],
+          "answer": 1,
+          "hint": "Errors.",
+          "explain": "Principle."
+        },
+        {
+          "q": "Returns inwards appear in the trial balance as a…",
+          "options": [
+            "debit",
+            "credit",
+            "note",
+            "zero"
+          ],
+          "answer": 0,
+          "hint": "Balances.",
+          "explain": "Debit."
+        },
+        {
+          "q": "Income such as commission received has a ___ balance.",
+          "options": [
+            "debit",
+            "credit",
+            "zero",
+            "contra"
+          ],
+          "answer": 1,
+          "hint": "Balances.",
+          "explain": "Credit."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Rent paid in cash: debit…",
+          "options": [
+            "cash account",
+            "rent account",
+            "capital",
+            "sales"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Expense up = debit."
+        },
+        {
+          "q": "Selling goods on credit to Bisi: debit…",
+          "options": [
+            "Bisi’s account",
+            "sales account",
+            "cash",
+            "purchases"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Bisi becomes a debtor."
+        },
+        {
+          "q": "Creditors appear in the trial balance as a…",
+          "options": [
+            "debit",
+            "credit",
+            "note",
+            "asset"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Liabilities are credits."
+        },
+        {
+          "q": "Recording ₦560 as ₦650 in both accounts is an error of…",
+          "options": [
+            "omission",
+            "original entry",
+            "principle",
+            "reversal"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Wrong figure from the start."
+        },
+        {
+          "q": "Purchases have a ___ balance.",
+          "options": [
+            "debit",
+            "credit",
+            "zero",
+            "contra"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Purchases are expenses."
+        },
+        {
+          "q": "The owner withdrawing cash: credit…",
+          "options": [
+            "cash account",
+            "drawings account",
+            "capital",
+            "sales"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Cash goes out."
+        },
+        {
+          "q": "Bank overdraft in the trial balance is a…",
+          "options": [
+            "debit",
+            "income",
+            "asset",
+            "credit"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "An overdraft is a liability."
+        },
+        {
+          "q": "Which error does a trial balance reveal?",
+          "options": [
+            "error of omission",
+            "a one-sided entry",
+            "error of principle",
+            "compensating error"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Single entries cause imbalance."
         }
       ]
     },
@@ -317,6 +752,224 @@
           "answer": 2,
           "hint": "Owner’s withdrawals.",
           "explain": "Drawings."
+        },
+        {
+          "q": "Opening stock ₦40,000, purchases ₦200,000, closing stock ₦30,000. Cost of sales =",
+          "options": [
+            "₦270,000",
+            "₦210,000",
+            "₦190,000",
+            "₦240,000"
+          ],
+          "answer": 1,
+          "hint": "Formula.",
+          "explain": "40 + 200 − 30."
+        },
+        {
+          "q": "Gross profit ₦120,000, expenses ₦45,000. Net profit =",
+          "options": [
+            "₦165,000",
+            "₦45,000",
+            "₦75,000",
+            "₦120,000"
+          ],
+          "answer": 2,
+          "hint": "GP − expenses.",
+          "explain": "75,000."
+        },
+        {
+          "q": "Carriage inwards is charged to the…",
+          "options": [
+            "profit and loss account",
+            "trading account",
+            "balance sheet",
+            "capital account"
+          ],
+          "answer": 1,
+          "hint": "Placement.",
+          "explain": "Trading."
+        },
+        {
+          "q": "Carriage outwards is charged to the…",
+          "options": [
+            "profit and loss account",
+            "trading account",
+            "balance sheet",
+            "cash book"
+          ],
+          "answer": 0,
+          "hint": "Placement.",
+          "explain": "P&L."
+        },
+        {
+          "q": "Closing stock appears in the balance sheet as a…",
+          "options": [
+            "non-current asset",
+            "liability",
+            "expense",
+            "current asset"
+          ],
+          "answer": 3,
+          "hint": "Placement.",
+          "explain": "Current asset."
+        },
+        {
+          "q": "Returns inwards are deducted from…",
+          "options": [
+            "purchases",
+            "expenses",
+            "sales",
+            "capital"
+          ],
+          "answer": 2,
+          "hint": "Trading.",
+          "explain": "Sales."
+        },
+        {
+          "q": "Returns outwards are deducted from…",
+          "options": [
+            "sales",
+            "expenses",
+            "capital",
+            "purchases"
+          ],
+          "answer": 3,
+          "hint": "Trading.",
+          "explain": "Purchases."
+        },
+        {
+          "q": "A bank loan repayable in 5 years is a…",
+          "options": [
+            "non-current liability",
+            "current liability",
+            "current asset",
+            "expense"
+          ],
+          "answer": 0,
+          "hint": "Placement.",
+          "explain": "Long-term."
+        },
+        {
+          "q": "Net sales ₦500,000, cost of sales ₦320,000. Gross profit =",
+          "options": [
+            "₦820,000",
+            "₦320,000",
+            "₦500,000",
+            "₦180,000"
+          ],
+          "answer": 3,
+          "hint": "Sales − COS.",
+          "explain": "180,000."
+        },
+        {
+          "q": "Opening capital ₦300,000, net profit ₦80,000, drawings ₦20,000. Closing capital =",
+          "options": [
+            "₦400,000",
+            "₦340,000",
+            "₦360,000",
+            "₦280,000"
+          ],
+          "answer": 2,
+          "hint": "Formula.",
+          "explain": "300 + 80 − 20."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which is a current liability?",
+          "options": [
+            "land",
+            "trade creditors",
+            "a 10-year loan",
+            "capital"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Payable within a year."
+        },
+        {
+          "q": "Discount received is shown in the…",
+          "options": [
+            "trading account as a cost",
+            "balance sheet as a liability",
+            "cash book only",
+            "profit and loss account as income"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It is a gain."
+        },
+        {
+          "q": "Gross profit is found in the…",
+          "options": [
+            "trading account",
+            "balance sheet",
+            "cash book",
+            "journal"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Trading account gives GP."
+        },
+        {
+          "q": "Opening stock ₦25,000, purchases ₦150,000, closing stock ₦35,000. Cost of sales =",
+          "options": [
+            "₦140,000",
+            "₦160,000",
+            "₦210,000",
+            "₦175,000"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "25 + 150 − 35."
+        },
+        {
+          "q": "Which is an operating expense?",
+          "options": [
+            "salaries",
+            "purchases",
+            "drawings",
+            "capital"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Salaries are charged to P&L."
+        },
+        {
+          "q": "A net loss ___ capital.",
+          "options": [
+            "increases",
+            "reduces",
+            "does not affect",
+            "doubles"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Losses reduce capital."
+        },
+        {
+          "q": "The balance sheet shows the…",
+          "options": [
+            "profit for the year",
+            "cash received",
+            "sales only",
+            "financial position at a date"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It is a snapshot."
+        },
+        {
+          "q": "Bank balance in hand is a…",
+          "options": [
+            "current asset",
+            "non-current asset",
+            "liability",
+            "expense"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Cash is current."
         }
       ]
     },
@@ -417,6 +1070,224 @@
           "answer": 0,
           "hint": "Check accuracy.",
           "explain": "Find errors faster."
+        },
+        {
+          "q": "Cash received from credit customers goes on the ___ of the sales ledger control account.",
+          "options": [
+            "debit side",
+            "credit side",
+            "both sides",
+            "neither side"
+          ],
+          "answer": 1,
+          "hint": "Entry.",
+          "explain": "Credit."
+        },
+        {
+          "q": "Returns inwards appear on the ___ of the sales ledger control account.",
+          "options": [
+            "debit side",
+            "both sides",
+            "credit side",
+            "neither"
+          ],
+          "answer": 2,
+          "hint": "Entry.",
+          "explain": "Credit."
+        },
+        {
+          "q": "Payments to suppliers go on the ___ of the purchases ledger control account.",
+          "options": [
+            "credit side",
+            "debit side",
+            "both",
+            "neither"
+          ],
+          "answer": 1,
+          "hint": "Entry.",
+          "explain": "Debit."
+        },
+        {
+          "q": "Returns outwards appear on the ___ of the purchases ledger control account.",
+          "options": [
+            "credit side",
+            "both",
+            "neither",
+            "debit side"
+          ],
+          "answer": 3,
+          "hint": "Entry.",
+          "explain": "Debit."
+        },
+        {
+          "q": "Dishonoured cheques from customers are entered on the ___ of the sales ledger control account.",
+          "options": [
+            "credit side",
+            "both",
+            "neither",
+            "debit side"
+          ],
+          "answer": 3,
+          "hint": "Entry.",
+          "explain": "Debit."
+        },
+        {
+          "q": "A contra (set-off) between ledgers is entered in the sales ledger control account on the…",
+          "options": [
+            "credit side",
+            "debit side",
+            "both",
+            "neither"
+          ],
+          "answer": 0,
+          "hint": "Entry.",
+          "explain": "Credit."
+        },
+        {
+          "q": "Another name for the sales ledger control account is…",
+          "options": [
+            "total debtors account",
+            "total creditors account",
+            "cash book",
+            "suspense"
+          ],
+          "answer": 0,
+          "hint": "Name.",
+          "explain": "Total debtors."
+        },
+        {
+          "q": "Another name for the purchases ledger control account is…",
+          "options": [
+            "total debtors account",
+            "journal",
+            "total creditors account",
+            "suspense"
+          ],
+          "answer": 2,
+          "hint": "Name.",
+          "explain": "Total creditors."
+        },
+        {
+          "q": "Opening debtors ₦50,000, credit sales ₦200,000, receipts ₦180,000. Closing debtors =",
+          "options": [
+            "₦30,000",
+            "₦430,000",
+            "₦250,000",
+            "₦70,000"
+          ],
+          "answer": 3,
+          "hint": "Calculation.",
+          "explain": "50 + 200 − 180."
+        },
+        {
+          "q": "Discounts allowed go on the ___ of the sales ledger control account.",
+          "options": [
+            "debit side",
+            "credit side",
+            "both",
+            "neither"
+          ],
+          "answer": 1,
+          "hint": "Entry.",
+          "explain": "Credit."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Cash paid to creditors is entered in the purchases ledger control account on the…",
+          "options": [
+            "credit side",
+            "both",
+            "debit side",
+            "neither"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Payments reduce creditors."
+        },
+        {
+          "q": "Opening creditors ₦40,000, credit purchases ₦160,000, payments ₦150,000. Closing creditors =",
+          "options": [
+            "₦30,000",
+            "₦50,000",
+            "₦350,000",
+            "₦190,000"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "40 + 160 − 150."
+        },
+        {
+          "q": "Interest charged on overdue customer accounts goes on the…",
+          "options": [
+            "credit side",
+            "purchases control",
+            "debit side of the sales ledger control account",
+            "cash book only"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It increases debtors."
+        },
+        {
+          "q": "Cash sales are entered in the sales ledger control account…",
+          "options": [
+            "on the debit side",
+            "on the credit side",
+            "not at all",
+            "on both sides"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Only credit sales go in."
+        },
+        {
+          "q": "The opening balance of a sales ledger control account is normally a…",
+          "options": [
+            "credit",
+            "zero",
+            "contra",
+            "debit"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Debtors are assets."
+        },
+        {
+          "q": "The opening balance of a purchases ledger control account is normally a…",
+          "options": [
+            "debit",
+            "zero",
+            "credit",
+            "contra"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Creditors are liabilities."
+        },
+        {
+          "q": "Figures for control accounts come mainly from the…",
+          "options": [
+            "balance sheet",
+            "books of original entry",
+            "trial balance only",
+            "bank statement only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Day books give totals."
+        },
+        {
+          "q": "If the control account total differs from the ledger list, it shows…",
+          "options": [
+            "a profit",
+            "an error somewhere",
+            "a loss",
+            "nothing"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Disagreement signals errors."
         }
       ]
     },
@@ -517,6 +1388,224 @@
           "answer": 0,
           "hint": "Changing balances.",
           "explain": "Current accounts."
+        },
+        {
+          "q": "Partners’ salaries are shown in the…",
+          "options": [
+            "trading account",
+            "balance sheet only",
+            "appropriation account",
+            "cash book"
+          ],
+          "answer": 2,
+          "hint": "Placement.",
+          "explain": "Appropriation."
+        },
+        {
+          "q": "Under the Partnership Act with no agreement, interest on a partner’s loan is…",
+          "options": [
+            "10%",
+            "5% per annum",
+            "0%",
+            "2%"
+          ],
+          "answer": 1,
+          "hint": "Rule.",
+          "explain": "5%."
+        },
+        {
+          "q": "A partner’s capital account usually stays…",
+          "options": [
+            "changing every month",
+            "negative",
+            "fixed",
+            "empty"
+          ],
+          "answer": 2,
+          "hint": "Fixed capital.",
+          "explain": "Fixed."
+        },
+        {
+          "q": "Interest on drawings is ___ the partners’ profit share.",
+          "options": [
+            "added to",
+            "ignored in",
+            "doubled in",
+            "deducted from"
+          ],
+          "answer": 3,
+          "hint": "Effect.",
+          "explain": "Reduces share."
+        },
+        {
+          "q": "Capital ₦100,000 at 10% interest gives interest on capital of…",
+          "options": [
+            "₦10,000",
+            "₦1,000",
+            "₦100,000",
+            "₦110,000"
+          ],
+          "answer": 0,
+          "hint": "Calculation.",
+          "explain": "10%."
+        },
+        {
+          "q": "Goodwill is…",
+          "options": [
+            "a fixed machine",
+            "the value of a business’s reputation",
+            "cash in hand",
+            "a liability"
+          ],
+          "answer": 1,
+          "hint": "Meaning.",
+          "explain": "Reputation."
+        },
+        {
+          "q": "Profit ₦120,000 shared 3:1 gives the second partner…",
+          "options": [
+            "₦90,000",
+            "₦30,000",
+            "₦40,000",
+            "₦60,000"
+          ],
+          "answer": 1,
+          "hint": "¼ share.",
+          "explain": "120 ÷ 4."
+        },
+        {
+          "q": "A sleeping partner…",
+          "options": [
+            "manages daily",
+            "contributes capital but does not manage",
+            "has no capital",
+            "is an employee"
+          ],
+          "answer": 1,
+          "hint": "Types.",
+          "explain": "Silent."
+        },
+        {
+          "q": "The maximum number of partners in an ordinary partnership (CAMA) is usually…",
+          "options": [
+            "2",
+            "100",
+            "20",
+            "7"
+          ],
+          "answer": 2,
+          "hint": "Law.",
+          "explain": "20."
+        },
+        {
+          "q": "A partner’s current account debit balance means…",
+          "options": [
+            "a large profit",
+            "a loan to the firm",
+            "a fixed capital",
+            "drawings exceeded their profit share"
+          ],
+          "answer": 3,
+          "hint": "Meaning.",
+          "explain": "Overdrawn."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Without an agreement, interest on capital is…",
+          "options": [
+            "5%",
+            "not allowed",
+            "10%",
+            "20%"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The Act gives none."
+        },
+        {
+          "q": "Profit ₦150,000 shared 3:2 gives the first partner…",
+          "options": [
+            "₦60,000",
+            "₦75,000",
+            "₦90,000",
+            "₦100,000"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "3/5 × 150,000."
+        },
+        {
+          "q": "Partners’ salaries are…",
+          "options": [
+            "an expense in the trading account",
+            "a liability",
+            "a current asset",
+            "an appropriation of profit"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "They share out profit."
+        },
+        {
+          "q": "The document setting partnership terms is the…",
+          "options": [
+            "memorandum of association",
+            "partnership deed",
+            "prospectus",
+            "invoice"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The deed holds the agreement."
+        },
+        {
+          "q": "Drawings ₦20,000 charged at 5% interest gives…",
+          "options": [
+            "₦1,000",
+            "₦100",
+            "₦2,000",
+            "₦10,000"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "5% × 20,000."
+        },
+        {
+          "q": "A partner’s salary increases their…",
+          "options": [
+            "capital account",
+            "drawings account",
+            "current account",
+            "suspense"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Salaries are credited to current accounts."
+        },
+        {
+          "q": "Interest on capital is ___ in the partner’s current account.",
+          "options": [
+            "debited",
+            "ignored",
+            "halved",
+            "credited"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It is a share of profit."
+        },
+        {
+          "q": "A partner with unlimited liability is a…",
+          "options": [
+            "limited partner",
+            "shareholder",
+            "general partner",
+            "debenture holder"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "General partners are fully liable."
         }
       ]
     },
@@ -617,6 +1706,224 @@
           "answer": 3,
           "hint": "Public sector.",
           "explain": "Public sector accounting."
+        },
+        {
+          "q": "Building a new road is…",
+          "options": [
+            "recurrent expenditure",
+            "revenue",
+            "a loan repayment",
+            "capital expenditure"
+          ],
+          "answer": 3,
+          "hint": "Types.",
+          "explain": "Capital."
+        },
+        {
+          "q": "Government accounts are mainly prepared by the…",
+          "options": [
+            "Accountant-General",
+            "Auditor-General",
+            "Senate President",
+            "CBN Governor"
+          ],
+          "answer": 0,
+          "hint": "Officers.",
+          "explain": "Accountant-General."
+        },
+        {
+          "q": "The budget is presented to the National Assembly by the…",
+          "options": [
+            "President",
+            "Auditor-General",
+            "Chief Justice",
+            "CBN Governor"
+          ],
+          "answer": 0,
+          "hint": "Process.",
+          "explain": "President."
+        },
+        {
+          "q": "Recurrent expenditure includes…",
+          "options": [
+            "salaries and overheads",
+            "building bridges",
+            "buying land",
+            "constructing dams"
+          ],
+          "answer": 0,
+          "hint": "Types.",
+          "explain": "Running costs."
+        },
+        {
+          "q": "Taxes collected by FIRS are a source of…",
+          "options": [
+            "private profit",
+            "capital expenditure",
+            "loans",
+            "government revenue"
+          ],
+          "answer": 3,
+          "hint": "Revenue.",
+          "explain": "Revenue."
+        },
+        {
+          "q": "Public sector accounting differs from private because its main aim is…",
+          "options": [
+            "profit only",
+            "service, not profit",
+            "dividends",
+            "share capital"
+          ],
+          "answer": 1,
+          "hint": "Aim.",
+          "explain": "Service."
+        },
+        {
+          "q": "A supplementary budget is passed when…",
+          "options": [
+            "there is a profit",
+            "extra spending is needed during the year",
+            "the year ends",
+            "taxes are cancelled"
+          ],
+          "answer": 1,
+          "hint": "Budget.",
+          "explain": "Extra spending."
+        },
+        {
+          "q": "The Public Accounts Committee examines…",
+          "options": [
+            "private companies’ shares",
+            "bank loans",
+            "school fees",
+            "the Auditor-General’s report"
+          ],
+          "answer": 3,
+          "hint": "Oversight.",
+          "explain": "Audit reports."
+        },
+        {
+          "q": "A warrant authorises…",
+          "options": [
+            "arrest of officials",
+            "sale of shares",
+            "release of funds for spending",
+            "printing money"
+          ],
+          "answer": 2,
+          "hint": "Control.",
+          "explain": "Release funds."
+        },
+        {
+          "q": "Government revenue includes…",
+          "options": [
+            "taxes, royalties and fees",
+            "dividends paid",
+            "salaries paid",
+            "subsidies paid"
+          ],
+          "answer": 0,
+          "hint": "Revenue.",
+          "explain": "Taxes."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Payment of pensions is…",
+          "options": [
+            "recurrent expenditure",
+            "capital expenditure",
+            "revenue",
+            "a capital receipt"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Pensions are a running cost."
+        },
+        {
+          "q": "The officer who signs government payment vouchers before release is the…",
+          "options": [
+            "accounting officer (permanent secretary)",
+            "Auditor-General",
+            "Senate President",
+            "CBN Governor"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Accounting officers control votes."
+        },
+        {
+          "q": "Oil royalties paid to government are…",
+          "options": [
+            "expenditure",
+            "revenue",
+            "liabilities",
+            "drawings"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Royalties are income to government."
+        },
+        {
+          "q": "Building a hospital is…",
+          "options": [
+            "recurrent expenditure",
+            "revenue",
+            "a grant received",
+            "capital expenditure"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It creates a lasting asset."
+        },
+        {
+          "q": "The main aim of public sector accounting is…",
+          "options": [
+            "maximising profit",
+            "paying dividends",
+            "selling shares",
+            "accountability for public funds"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Stewardship of public money."
+        },
+        {
+          "q": "The legislature that approves the federal budget is the…",
+          "options": [
+            "Supreme Court",
+            "FEC",
+            "State House of Assembly",
+            "National Assembly"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The NASS passes the Appropriation Act."
+        },
+        {
+          "q": "A budget deficit occurs when…",
+          "options": [
+            "revenue exceeds expenditure",
+            "both are equal",
+            "expenditure exceeds revenue",
+            "no taxes are paid"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Spending is more than income."
+        },
+        {
+          "q": "The Fiscal Responsibility Act aims to…",
+          "options": [
+            "ban taxes",
+            "end budgets",
+            "promote prudent management of public funds",
+            "close ministries"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It encourages discipline."
         }
       ]
     },
@@ -715,6 +2022,224 @@
           "answer": 3,
           "hint": "Careful.",
           "explain": "Prudence."
+        },
+        {
+          "q": "Recording revenue when goods are sold (not when cash is received) follows the…",
+          "options": [
+            "realisation concept",
+            "going concern",
+            "entity",
+            "consistency"
+          ],
+          "answer": 0,
+          "hint": "Concept.",
+          "explain": "Realisation."
+        },
+        {
+          "q": "Ignoring very small items such as a stapler as assets follows…",
+          "options": [
+            "consistency",
+            "dual aspect",
+            "materiality",
+            "entity"
+          ],
+          "answer": 2,
+          "hint": "Convention.",
+          "explain": "Materiality."
+        },
+        {
+          "q": "Disclosing all important information in accounts follows…",
+          "options": [
+            "prudence",
+            "consistency",
+            "full disclosure",
+            "entity"
+          ],
+          "answer": 2,
+          "hint": "Convention.",
+          "explain": "Disclosure."
+        },
+        {
+          "q": "The matching concept matches…",
+          "options": [
+            "debits with credits",
+            "revenue with related expenses in the same period",
+            "assets with capital",
+            "cash with bank"
+          ],
+          "answer": 1,
+          "hint": "Concept.",
+          "explain": "Revenue/expenses."
+        },
+        {
+          "q": "The accounting period concept means accounts are prepared for…",
+          "options": [
+            "the life of the business only",
+            "every day",
+            "no set period",
+            "fixed periods, usually a year"
+          ],
+          "answer": 3,
+          "hint": "Concept.",
+          "explain": "Periods."
+        },
+        {
+          "q": "Treating the owner’s personal car as not a business asset follows the…",
+          "options": [
+            "business entity concept",
+            "going concern",
+            "materiality",
+            "prudence"
+          ],
+          "answer": 0,
+          "hint": "Concept.",
+          "explain": "Entity."
+        },
+        {
+          "q": "Valuing stock at the lower of cost and NRV follows…",
+          "options": [
+            "prudence",
+            "realisation",
+            "going concern",
+            "entity"
+          ],
+          "answer": 0,
+          "hint": "Convention.",
+          "explain": "Prudence."
+        },
+        {
+          "q": "Objectivity means accounts are based on…",
+          "options": [
+            "personal opinions",
+            "guesses",
+            "verifiable evidence",
+            "rumours"
+          ],
+          "answer": 2,
+          "hint": "Concept.",
+          "explain": "Evidence."
+        },
+        {
+          "q": "Recording only items that can be valued in money follows the…",
+          "options": [
+            "money measurement concept",
+            "dual aspect",
+            "going concern",
+            "consistency"
+          ],
+          "answer": 0,
+          "hint": "Concept.",
+          "explain": "Money."
+        },
+        {
+          "q": "Accruals concept records expenses when…",
+          "options": [
+            "they are incurred",
+            "they are paid only",
+            "the year ends",
+            "the owner decides"
+          ],
+          "answer": 0,
+          "hint": "Concept.",
+          "explain": "Incurred."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Charging wages owed at year end in this year’s accounts follows the…",
+          "options": [
+            "entity concept",
+            "materiality",
+            "money measurement",
+            "accruals (matching) concept"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Expenses match the period."
+        },
+        {
+          "q": "Not recording staff skill as an asset follows…",
+          "options": [
+            "going concern",
+            "money measurement",
+            "realisation",
+            "consistency"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Skill can’t be valued in money."
+        },
+        {
+          "q": "Recording a sale when goods are delivered to the buyer follows…",
+          "options": [
+            "prudence",
+            "entity",
+            "dual aspect",
+            "realisation"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Revenue is realised on delivery."
+        },
+        {
+          "q": "Recording a ₦50,000 loan as both an increase in cash and a liability shows the…",
+          "options": [
+            "materiality",
+            "prudence",
+            "realisation",
+            "dual aspect concept"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Two sides of one transaction."
+        },
+        {
+          "q": "Not revaluing land upwards for a higher market price follows…",
+          "options": [
+            "realisation",
+            "the historical cost concept",
+            "materiality",
+            "entity"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Assets stay at cost."
+        },
+        {
+          "q": "Preparing yearly accounts for a business follows the…",
+          "options": [
+            "entity concept",
+            "periodicity (accounting period) concept",
+            "dual aspect",
+            "materiality"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Accounts cover fixed periods."
+        },
+        {
+          "q": "The owner’s private school fees paid from business funds are treated as…",
+          "options": [
+            "a business expense",
+            "capital",
+            "a liability",
+            "drawings"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Entity concept separates them."
+        },
+        {
+          "q": "Showing contingent liabilities in notes follows…",
+          "options": [
+            "full disclosure",
+            "materiality",
+            "entity",
+            "realisation"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Users need full information."
         }
       ]
     },
@@ -813,6 +2338,224 @@
           "answer": 0,
           "hint": "Sent by buyer.",
           "explain": "Debit note."
+        },
+        {
+          "q": "Cash and cheque receipts and payments are first recorded in the…",
+          "options": [
+            "sales day book",
+            "journal proper",
+            "cash book",
+            "purchases day book"
+          ],
+          "answer": 2,
+          "hint": "Books.",
+          "explain": "Cash book."
+        },
+        {
+          "q": "The source document for a credit purchase is the…",
+          "options": [
+            "receipt",
+            "invoice received from the supplier",
+            "credit note issued",
+            "cheque"
+          ],
+          "answer": 1,
+          "hint": "Documents.",
+          "explain": "Purchase invoice."
+        },
+        {
+          "q": "Goods returned to suppliers are recorded in the…",
+          "options": [
+            "returns inwards day book",
+            "returns outwards day book",
+            "sales day book",
+            "cash book"
+          ],
+          "answer": 1,
+          "hint": "Books.",
+          "explain": "Returns outwards."
+        },
+        {
+          "q": "Correcting an error is recorded in the…",
+          "options": [
+            "sales day book",
+            "cash book",
+            "purchases day book",
+            "general journal"
+          ],
+          "answer": 3,
+          "hint": "Books.",
+          "explain": "Journal."
+        },
+        {
+          "q": "Opening entries of a new business are recorded in the…",
+          "options": [
+            "general journal",
+            "sales day book",
+            "petty cash book",
+            "returns book"
+          ],
+          "answer": 0,
+          "hint": "Books.",
+          "explain": "Journal."
+        },
+        {
+          "q": "A narration in the journal…",
+          "options": [
+            "gives the total",
+            "explains the entry",
+            "shows the bank balance",
+            "lists debtors"
+          ],
+          "answer": 1,
+          "hint": "Journal.",
+          "explain": "Explanation."
+        },
+        {
+          "q": "Totals of the sales day book are posted to the…",
+          "options": [
+            "debit of the sales account",
+            "cash book",
+            "credit of the sales account",
+            "capital account"
+          ],
+          "answer": 2,
+          "hint": "Posting.",
+          "explain": "Credit sales."
+        },
+        {
+          "q": "Totals of the purchases day book are posted to the…",
+          "options": [
+            "credit of the purchases account",
+            "sales account",
+            "debit of the purchases account",
+            "cash book"
+          ],
+          "answer": 2,
+          "hint": "Posting.",
+          "explain": "Debit purchases."
+        },
+        {
+          "q": "Small office expenses are recorded in the…",
+          "options": [
+            "petty cash book",
+            "sales day book",
+            "returns day book",
+            "journal proper"
+          ],
+          "answer": 0,
+          "hint": "Books.",
+          "explain": "Petty cash."
+        },
+        {
+          "q": "A pay-in slip is used when…",
+          "options": [
+            "buying goods on credit",
+            "returning goods",
+            "paying wages in cash",
+            "depositing money into a bank"
+          ],
+          "answer": 3,
+          "hint": "Documents.",
+          "explain": "Deposits."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Credit sales are first recorded in the…",
+          "options": [
+            "purchases day book",
+            "cash book",
+            "sales day book",
+            "ledger"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Sales day book lists credit sales."
+        },
+        {
+          "q": "Writing off a bad debt is first recorded in the…",
+          "options": [
+            "sales day book",
+            "cash book",
+            "returns day book",
+            "general journal"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Unusual items go in the journal."
+        },
+        {
+          "q": "A credit note received from a supplier is entered in the…",
+          "options": [
+            "returns inwards day book",
+            "sales day book",
+            "cash book",
+            "returns outwards day book"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It records goods we returned."
+        },
+        {
+          "q": "The source document for a cash payment by cheque is the…",
+          "options": [
+            "cheque counterfoil",
+            "sales invoice",
+            "debit note",
+            "statement"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The counterfoil is the record."
+        },
+        {
+          "q": "Each entry in a day book is later posted to the…",
+          "options": [
+            "trial balance directly",
+            "balance sheet",
+            "bank",
+            "ledger"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Day books feed the ledger."
+        },
+        {
+          "q": "Which book is both a book of original entry and a ledger account?",
+          "options": [
+            "sales day book",
+            "journal",
+            "cash book",
+            "returns day book"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The cash book does both."
+        },
+        {
+          "q": "A credit note issued to a customer is recorded in the…",
+          "options": [
+            "returns outwards day book",
+            "purchases day book",
+            "returns inwards day book",
+            "petty cash book"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It records goods returned to us."
+        },
+        {
+          "q": "Selling an old machine on credit is recorded in the…",
+          "options": [
+            "sales day book",
+            "purchases day book",
+            "returns day book",
+            "general journal"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Non-stock credit sales go in the journal."
         }
       ]
     },
@@ -911,6 +2654,224 @@
           "answer": 0,
           "hint": "Memo.",
           "explain": "Totalled."
+        },
+        {
+          "q": "The three columns of a three-column cash book are discount, cash and…",
+          "options": [
+            "sales",
+            "purchases",
+            "bank",
+            "capital"
+          ],
+          "answer": 2,
+          "hint": "Structure.",
+          "explain": "Bank."
+        },
+        {
+          "q": "Withdrawing cash from the bank for office use is recorded…",
+          "options": [
+            "only in the bank column",
+            "only in the cash column",
+            "in the journal",
+            "as a contra entry"
+          ],
+          "answer": 3,
+          "hint": "Contra.",
+          "explain": "Contra."
+        },
+        {
+          "q": "Total discount allowed is posted to the…",
+          "options": [
+            "debit of the discount allowed account",
+            "credit of the discount allowed account",
+            "sales account",
+            "capital"
+          ],
+          "answer": 0,
+          "hint": "Posting.",
+          "explain": "Expense debit."
+        },
+        {
+          "q": "Total discount received is posted to the…",
+          "options": [
+            "debit",
+            "purchases",
+            "credit of the discount received account",
+            "cash"
+          ],
+          "answer": 2,
+          "hint": "Posting.",
+          "explain": "Income credit."
+        },
+        {
+          "q": "A customer owing ₦10,000 pays ₦9,500. Discount allowed is…",
+          "options": [
+            "₦9,500",
+            "₦10,000",
+            "₦500",
+            "₦950"
+          ],
+          "answer": 2,
+          "hint": "Calculation.",
+          "explain": "10,000 − 9,500."
+        },
+        {
+          "q": "A credit balance in the bank column means…",
+          "options": [
+            "an overdraft",
+            "cash at bank",
+            "a profit",
+            "an error"
+          ],
+          "answer": 0,
+          "hint": "Meaning.",
+          "explain": "Overdraft."
+        },
+        {
+          "q": "The letter \"c\" beside a cash book entry means…",
+          "options": [
+            "cash only",
+            "credit",
+            "contra",
+            "cancelled"
+          ],
+          "answer": 2,
+          "hint": "Symbol.",
+          "explain": "Contra."
+        },
+        {
+          "q": "Cash discount is given to encourage…",
+          "options": [
+            "bulk buying",
+            "late payment",
+            "returns",
+            "prompt payment"
+          ],
+          "answer": 3,
+          "hint": "Purpose.",
+          "explain": "Prompt payment."
+        },
+        {
+          "q": "Trade discount is…",
+          "options": [
+            "recorded in the cash book",
+            "not recorded in the books",
+            "income",
+            "an expense"
+          ],
+          "answer": 1,
+          "hint": "Discount types.",
+          "explain": "Not recorded."
+        },
+        {
+          "q": "The cash column can never have…",
+          "options": [
+            "a debit balance",
+            "receipts",
+            "payments",
+            "a credit balance"
+          ],
+          "answer": 3,
+          "hint": "Rule.",
+          "explain": "Can’t spend more cash than held."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Paying a creditor ₦9,600 to settle ₦10,000 gives discount received of…",
+          "options": [
+            "₦9,600",
+            "₦10,000",
+            "₦400",
+            "₦960"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "10,000 − 9,600."
+        },
+        {
+          "q": "Receiving a cheque from a customer is recorded on the…",
+          "options": [
+            "credit side, bank column",
+            "debit side, bank column",
+            "debit side, cash column",
+            "credit side, cash column"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Money into bank."
+        },
+        {
+          "q": "Paying rent by cheque is recorded on the…",
+          "options": [
+            "debit side, bank column",
+            "credit side, bank column",
+            "credit side, cash column",
+            "debit side, discount column"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Money out of bank."
+        },
+        {
+          "q": "Discount allowed appears in the profit and loss account as…",
+          "options": [
+            "income",
+            "a liability",
+            "capital",
+            "an expense"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It reduces profit."
+        },
+        {
+          "q": "Total of the discount allowed column is posted to the ledger…",
+          "options": [
+            "after every sale individually",
+            "never",
+            "to the bank statement",
+            "periodically as a total"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Discount columns are memorandum totals."
+        },
+        {
+          "q": "Trade discount is given for…",
+          "options": [
+            "prompt payment",
+            "late payment",
+            "buying in bulk or to traders",
+            "returns"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Trade discount reduces list price."
+        },
+        {
+          "q": "List price ₦50,000 with 10% trade discount; invoice value is…",
+          "options": [
+            "₦50,000",
+            "₦5,000",
+            "₦55,000",
+            "₦45,000"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "50,000 − 5,000."
+        },
+        {
+          "q": "A contra entry affects…",
+          "options": [
+            "the ledger only",
+            "both cash and bank columns",
+            "the discount column only",
+            "sales"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "It moves money between them."
         }
       ]
     },
@@ -1009,6 +2970,224 @@
           "answer": 1,
           "hint": "Regular.",
           "explain": "Standing orders."
+        },
+        {
+          "q": "Interest credited by the bank should be added to the…",
+          "options": [
+            "bank statement",
+            "sales account",
+            "trial balance",
+            "cash book"
+          ],
+          "answer": 3,
+          "hint": "Update.",
+          "explain": "Cash book."
+        },
+        {
+          "q": "Standing order payments not yet in the cash book should be…",
+          "options": [
+            "added to the bank statement",
+            "ignored",
+            "deducted in the cash book",
+            "added to the cash book"
+          ],
+          "answer": 2,
+          "hint": "Update.",
+          "explain": "Deduct."
+        },
+        {
+          "q": "A credit transfer from a customer directly into the bank should be…",
+          "options": [
+            "deducted from the cash book",
+            "ignored",
+            "added to the cash book",
+            "added to the bank statement"
+          ],
+          "answer": 2,
+          "hint": "Update.",
+          "explain": "Add."
+        },
+        {
+          "q": "A bank reconciliation statement explains…",
+          "options": [
+            "profit and loss",
+            "differences between the cash book and bank statement",
+            "stock",
+            "partnership shares"
+          ],
+          "answer": 1,
+          "hint": "Purpose.",
+          "explain": "Differences."
+        },
+        {
+          "q": "Bank statement ₦50,000; unpresented cheques ₦8,000. Adjusted balance =",
+          "options": [
+            "₦58,000",
+            "₦42,000",
+            "₦50,000",
+            "₦8,000"
+          ],
+          "answer": 1,
+          "hint": "Calculation.",
+          "explain": "Deduct."
+        },
+        {
+          "q": "Bank statement ₦30,000; uncredited lodgements ₦5,000. Adjusted balance =",
+          "options": [
+            "₦25,000",
+            "₦35,000",
+            "₦30,000",
+            "₦5,000"
+          ],
+          "answer": 1,
+          "hint": "Calculation.",
+          "explain": "Add."
+        },
+        {
+          "q": "A debit balance in the cash book bank column means…",
+          "options": [
+            "money in the bank",
+            "an overdraft",
+            "a loss",
+            "an error"
+          ],
+          "answer": 0,
+          "hint": "Meaning.",
+          "explain": "Positive balance."
+        },
+        {
+          "q": "On a bank statement, deposits appear on the…",
+          "options": [
+            "debit side",
+            "credit side",
+            "both sides",
+            "neither"
+          ],
+          "answer": 1,
+          "hint": "Bank view.",
+          "explain": "Credit."
+        },
+        {
+          "q": "Dividends received directly by the bank should be…",
+          "options": [
+            "deducted from the cash book",
+            "ignored",
+            "added to the bank statement",
+            "added to the cash book"
+          ],
+          "answer": 3,
+          "hint": "Update.",
+          "explain": "Add."
+        },
+        {
+          "q": "Errors made by the bank should be…",
+          "options": [
+            "entered in the cash book",
+            "adjusted in the reconciliation statement",
+            "ignored",
+            "written off"
+          ],
+          "answer": 1,
+          "hint": "Correction.",
+          "explain": "Reconciliation."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Bank charges not yet in the cash book are…",
+          "options": [
+            "added to the cash book",
+            "added to the bank statement",
+            "ignored",
+            "deducted from the cash book balance"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "They reduce money in bank."
+        },
+        {
+          "q": "Bank statement ₦80,000; unpresented cheques ₦12,000; uncredited lodgements ₦7,000. Cash book balance =",
+          "options": [
+            "₦75,000",
+            "₦85,000",
+            "₦99,000",
+            "₦61,000"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "80 − 12 + 7."
+        },
+        {
+          "q": "The bank statement is prepared by the…",
+          "options": [
+            "customer",
+            "bank",
+            "auditor",
+            "supplier"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The bank sends it."
+        },
+        {
+          "q": "A dishonoured cheque is ___ in the cash book.",
+          "options": [
+            "added",
+            "ignored",
+            "deducted",
+            "doubled"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The money was not received."
+        },
+        {
+          "q": "Why do timing differences occur?",
+          "options": [
+            "entries are recorded at different times by the business and bank",
+            "the bank is always wrong",
+            "the business is always wrong",
+            "there is fraud"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Timing causes differences."
+        },
+        {
+          "q": "A direct debit not yet recorded in the cash book should be…",
+          "options": [
+            "deducted from the cash book",
+            "added to the cash book",
+            "added to the bank statement",
+            "ignored"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It reduces the balance."
+        },
+        {
+          "q": "Withdrawals appear on the bank statement on the…",
+          "options": [
+            "credit side",
+            "debit side",
+            "both",
+            "neither"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "From the bank’s view, withdrawals are debits."
+        },
+        {
+          "q": "Bank reconciliation helps to…",
+          "options": [
+            "detect errors and fraud",
+            "calculate depreciation",
+            "value stock",
+            "pay dividends"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It checks agreement."
         }
       ]
     },
@@ -1107,6 +3286,224 @@
           "answer": 0,
           "hint": "Swapped.",
           "explain": "Complete reversal."
+        },
+        {
+          "q": "Buying a van and debiting the motor expenses account is an error of…",
+          "options": [
+            "principle",
+            "commission",
+            "omission",
+            "original entry"
+          ],
+          "answer": 0,
+          "hint": "Type.",
+          "explain": "Principle."
+        },
+        {
+          "q": "₦3,560 entered as ₦3,650 in both accounts is an error of…",
+          "options": [
+            "commission",
+            "principle",
+            "omission",
+            "original entry"
+          ],
+          "answer": 3,
+          "hint": "Type.",
+          "explain": "Wrong figure."
+        },
+        {
+          "q": "Errors that affect the trial balance include…",
+          "options": [
+            "errors of omission",
+            "errors of principle",
+            "single-sided entries",
+            "compensating errors"
+          ],
+          "answer": 2,
+          "hint": "Effect.",
+          "explain": "One-sided."
+        },
+        {
+          "q": "A suspense account is opened when…",
+          "options": [
+            "profit is high",
+            "the trial balance does not agree",
+            "a partner joins",
+            "a debt is paid"
+          ],
+          "answer": 1,
+          "hint": "Use.",
+          "explain": "Disagreement."
+        },
+        {
+          "q": "If debit total exceeds credit total by ₦500, suspense is…",
+          "options": [
+            "debited with ₦500",
+            "ignored",
+            "closed",
+            "credited with ₦500"
+          ],
+          "answer": 3,
+          "hint": "Suspense.",
+          "explain": "Credit."
+        },
+        {
+          "q": "Corrections are made through the…",
+          "options": [
+            "sales day book",
+            "cash book only",
+            "petty cash book",
+            "general journal"
+          ],
+          "answer": 3,
+          "hint": "Method.",
+          "explain": "Journal."
+        },
+        {
+          "q": "Undercasting the sales day book by ₦1,000 affects the…",
+          "options": [
+            "nothing",
+            "trial balance",
+            "the bank only",
+            "the cash book only"
+          ],
+          "answer": 1,
+          "hint": "Effect.",
+          "explain": "Affects TB."
+        },
+        {
+          "q": "Correcting an error may change…",
+          "options": [
+            "net profit",
+            "the business name",
+            "the owner",
+            "the auditor"
+          ],
+          "answer": 0,
+          "hint": "Effect.",
+          "explain": "Profit."
+        },
+        {
+          "q": "An error of complete reversal has…",
+          "options": [
+            "wrong amount",
+            "no entry",
+            "correct amount, wrong sides",
+            "wrong person"
+          ],
+          "answer": 2,
+          "hint": "Meaning.",
+          "explain": "Swapped sides."
+        },
+        {
+          "q": "Correcting an error of omission requires…",
+          "options": [
+            "a suspense account",
+            "cancelling the account",
+            "entering the full transaction",
+            "nothing"
+          ],
+          "answer": 2,
+          "hint": "Fix.",
+          "explain": "Enter it."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Correcting a sale posted to the wrong customer requires…",
+          "options": [
+            "a suspense account",
+            "a journal entry between the two customer accounts",
+            "a new invoice",
+            "nothing"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The trial balance was unaffected."
+        },
+        {
+          "q": "Which error does NOT affect the trial balance?",
+          "options": [
+            "error of principle",
+            "single entry",
+            "wrong addition in one account",
+            "transposition on one side only"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Both sides are still equal."
+        },
+        {
+          "q": "If credits exceed debits by ₦2,000, suspense is…",
+          "options": [
+            "credited with ₦2,000",
+            "ignored",
+            "closed",
+            "debited with ₦2,000"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Debit makes them equal."
+        },
+        {
+          "q": "Rent ₦5,000 recorded only in the cash book is…",
+          "options": [
+            "a compensating error",
+            "an error of principle",
+            "a single-entry error",
+            "an error of omission"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Only one side was posted."
+        },
+        {
+          "q": "Posting a ₦200 payment to the credit of the creditor’s account instead of the debit is…",
+          "options": [
+            "an error of principle",
+            "a single-sided error affecting the trial balance",
+            "an error of omission",
+            "a compensating error"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Both entries are now credits."
+        },
+        {
+          "q": "When all errors are corrected, the suspense account should…",
+          "options": [
+            "grow larger",
+            "become capital",
+            "have a zero balance",
+            "become a liability"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Suspense closes out."
+        },
+        {
+          "q": "A transposition error is when…",
+          "options": [
+            "an entry is omitted",
+            "the wrong account is used",
+            "digits are swapped",
+            "sides are reversed"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "54 becomes 45."
+        },
+        {
+          "q": "Correcting an understated expense ___ net profit.",
+          "options": [
+            "increases",
+            "does not change",
+            "doubles",
+            "reduces"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "More expense, less profit."
         }
       ]
     },
@@ -1205,6 +3602,224 @@
           "answer": 0,
           "hint": "Profit and loss.",
           "explain": "Expense."
+        },
+        {
+          "q": "Cost ₦600,000, residual ₦60,000, life 6 years. Straight-line depreciation =",
+          "options": [
+            "₦90,000",
+            "₦100,000",
+            "₦60,000",
+            "₦110,000"
+          ],
+          "answer": 0,
+          "hint": "Formula.",
+          "explain": "540,000 ÷ 6."
+        },
+        {
+          "q": "Reducing balance 10% on ₦500,000. Year 1 depreciation =",
+          "options": [
+            "₦5,000",
+            "₦50,000",
+            "₦45,000",
+            "₦500,000"
+          ],
+          "answer": 1,
+          "hint": "10%.",
+          "explain": "50,000."
+        },
+        {
+          "q": "Depreciation is caused by…",
+          "options": [
+            "inflation only",
+            "profit",
+            "sales",
+            "wear and tear, time and obsolescence"
+          ],
+          "answer": 3,
+          "hint": "Causes.",
+          "explain": "Wear."
+        },
+        {
+          "q": "Accumulated depreciation is shown in the balance sheet…",
+          "options": [
+            "deducted from the asset’s cost",
+            "as income",
+            "as a current asset",
+            "as capital"
+          ],
+          "answer": 0,
+          "hint": "Presentation.",
+          "explain": "Deducted."
+        },
+        {
+          "q": "Land is usually…",
+          "options": [
+            "not depreciated",
+            "depreciated at 50%",
+            "written off yearly",
+            "an expense"
+          ],
+          "answer": 0,
+          "hint": "Exception.",
+          "explain": "Not depreciated."
+        },
+        {
+          "q": "Sold for ₦70,000; NBV ₦50,000. Result:",
+          "options": [
+            "loss ₦20,000",
+            "profit ₦20,000",
+            "profit ₦70,000",
+            "loss ₦50,000"
+          ],
+          "answer": 1,
+          "hint": "Disposal.",
+          "explain": "Gain."
+        },
+        {
+          "q": "Sold for ₦30,000; NBV ₦45,000. Result:",
+          "options": [
+            "profit ₦15,000",
+            "loss ₦30,000",
+            "profit ₦45,000",
+            "loss ₦15,000"
+          ],
+          "answer": 3,
+          "hint": "Disposal.",
+          "explain": "Loss."
+        },
+        {
+          "q": "Becoming out of date due to new technology is…",
+          "options": [
+            "obsolescence",
+            "wear and tear",
+            "depletion",
+            "appreciation"
+          ],
+          "answer": 0,
+          "hint": "Cause.",
+          "explain": "Obsolescence."
+        },
+        {
+          "q": "Depreciation of a mine due to extraction is…",
+          "options": [
+            "obsolescence",
+            "depletion",
+            "appreciation",
+            "inflation"
+          ],
+          "answer": 1,
+          "hint": "Cause.",
+          "explain": "Depletion."
+        },
+        {
+          "q": "The reducing balance method charges…",
+          "options": [
+            "equal amounts yearly",
+            "more in later years",
+            "nothing",
+            "more depreciation in early years"
+          ],
+          "answer": 3,
+          "hint": "Pattern.",
+          "explain": "Front-loaded."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Cost ₦400,000, no residual, 5 years straight line. Annual depreciation =",
+          "options": [
+            "₦80,000",
+            "₦100,000",
+            "₦40,000",
+            "₦400,000"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "400,000 ÷ 5."
+        },
+        {
+          "q": "Reducing balance 25% on ₦80,000. Year 1 depreciation =",
+          "options": [
+            "₦25,000",
+            "₦20,000",
+            "₦60,000",
+            "₦8,000"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "25% × 80,000."
+        },
+        {
+          "q": "Year 2 at 25% reducing balance (from ₦80,000) =",
+          "options": [
+            "₦15,000",
+            "₦20,000",
+            "₦25,000",
+            "₦60,000"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "25% × 60,000."
+        },
+        {
+          "q": "The account that records the sale of a fixed asset is the…",
+          "options": [
+            "suspense account",
+            "drawings account",
+            "disposal account",
+            "sales account"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Disposal shows gain or loss."
+        },
+        {
+          "q": "The straight-line method charges…",
+          "options": [
+            "more in early years",
+            "the same amount every year",
+            "more in later years",
+            "nothing"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Equal charges."
+        },
+        {
+          "q": "Depreciation is entered in the P&L as…",
+          "options": [
+            "an expense",
+            "income",
+            "a liability",
+            "capital"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It reduces profit."
+        },
+        {
+          "q": "Estimated value at the end of an asset’s life is its…",
+          "options": [
+            "residual (scrap) value",
+            "book value",
+            "cost",
+            "market price"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Residual value."
+        },
+        {
+          "q": "Cost ₦200,000; accumulated depreciation ₦120,000. NBV =",
+          "options": [
+            "₦80,000",
+            "₦320,000",
+            "₦120,000",
+            "₦200,000"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "200 − 120."
         }
       ]
     },
@@ -1303,6 +3918,224 @@
           "answer": 0,
           "hint": "Period.",
           "explain": "Accruals."
+        },
+        {
+          "q": "Rent paid ₦120,000 includes ₦20,000 for next year. P&L rent charge =",
+          "options": [
+            "₦140,000",
+            "₦120,000",
+            "₦100,000",
+            "₦20,000"
+          ],
+          "answer": 2,
+          "hint": "Deduct prepayment.",
+          "explain": "100,000."
+        },
+        {
+          "q": "Commission earned but not yet received is…",
+          "options": [
+            "prepaid income",
+            "an expense",
+            "accrued income",
+            "a liability"
+          ],
+          "answer": 2,
+          "hint": "Terms.",
+          "explain": "Accrued income."
+        },
+        {
+          "q": "Accrued expenses appear in the balance sheet as…",
+          "options": [
+            "current assets",
+            "fixed assets",
+            "capital",
+            "current liabilities"
+          ],
+          "answer": 3,
+          "hint": "Presentation.",
+          "explain": "Liability."
+        },
+        {
+          "q": "Accrued income appears in the balance sheet as a…",
+          "options": [
+            "current liability",
+            "fixed asset",
+            "capital",
+            "current asset"
+          ],
+          "answer": 3,
+          "hint": "Presentation.",
+          "explain": "Asset."
+        },
+        {
+          "q": "Insurance paid ₦36,000 for 12 months; 3 months unexpired. Prepaid =",
+          "options": [
+            "₦27,000",
+            "₦36,000",
+            "₦3,000",
+            "₦9,000"
+          ],
+          "answer": 3,
+          "hint": "3/12.",
+          "explain": "9,000."
+        },
+        {
+          "q": "Income received in advance is shown as a…",
+          "options": [
+            "current liability",
+            "current asset",
+            "expense",
+            "capital"
+          ],
+          "answer": 0,
+          "hint": "Presentation.",
+          "explain": "Liability."
+        },
+        {
+          "q": "Rates paid ₦50,000; ₦10,000 owing. P&L charge =",
+          "options": [
+            "₦60,000",
+            "₦40,000",
+            "₦50,000",
+            "₦10,000"
+          ],
+          "answer": 0,
+          "hint": "Add accrual.",
+          "explain": "60,000."
+        },
+        {
+          "q": "Rent receivable ₦80,000; ₦20,000 received in advance; P&L income =",
+          "options": [
+            "₦100,000",
+            "₦80,000",
+            "₦20,000",
+            "₦60,000"
+          ],
+          "answer": 3,
+          "hint": "Deduct advance.",
+          "explain": "60,000."
+        },
+        {
+          "q": "An accrued expense is one that is…",
+          "options": [
+            "incurred but not yet paid",
+            "paid in advance",
+            "cancelled",
+            "an asset"
+          ],
+          "answer": 0,
+          "hint": "Meaning.",
+          "explain": "Owing."
+        },
+        {
+          "q": "Adjustments for accruals make profit…",
+          "options": [
+            "always bigger",
+            "always smaller",
+            "zero",
+            "more accurate"
+          ],
+          "answer": 3,
+          "hint": "Purpose.",
+          "explain": "Accuracy."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Electricity paid ₦45,000; ₦5,000 owing. P&L charge =",
+          "options": [
+            "₦40,000",
+            "₦45,000",
+            "₦50,000",
+            "₦5,000"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "45 + 5."
+        },
+        {
+          "q": "Salaries paid ₦200,000; owing at start ₦10,000; owing at end ₦15,000. P&L charge =",
+          "options": [
+            "₦200,000",
+            "₦225,000",
+            "₦195,000",
+            "₦205,000"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "200 − 10 + 15."
+        },
+        {
+          "q": "Rent paid ₦60,000 including ₦15,000 for next year. P&L charge =",
+          "options": [
+            "₦75,000",
+            "₦60,000",
+            "₦45,000",
+            "₦15,000"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "60 − 15."
+        },
+        {
+          "q": "Rent ₦10,000 a month, ₦130,000 paid in the year. Prepaid =",
+          "options": [
+            "₦130,000",
+            "₦120,000",
+            "₦0",
+            "₦10,000"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "130 − 120."
+        },
+        {
+          "q": "Interest receivable not yet received is…",
+          "options": [
+            "prepaid expense",
+            "a liability",
+            "accrued income",
+            "drawings"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Earned but not received."
+        },
+        {
+          "q": "Subscriptions received in advance by a firm are…",
+          "options": [
+            "income for this year",
+            "an asset",
+            "a liability",
+            "an expense"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "They belong to next year."
+        },
+        {
+          "q": "Insurance ₦24,000 for 12 months; 4 months unexpired. Prepaid =",
+          "options": [
+            "₦8,000",
+            "₦16,000",
+            "₦6,000",
+            "₦4,000"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "4/12 × 24,000."
+        },
+        {
+          "q": "Ignoring accrued expenses would ___ profit.",
+          "options": [
+            "understate",
+            "not change",
+            "overstate",
+            "halve"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Expenses would be too low."
         }
       ]
     },
@@ -1401,6 +4234,224 @@
           "answer": 2,
           "hint": "Caution.",
           "explain": "Prudence."
+        },
+        {
+          "q": "A bad debt is…",
+          "options": [
+            "a loan to a friend",
+            "a liability",
+            "a prepayment",
+            "a debt that cannot be recovered"
+          ],
+          "answer": 3,
+          "hint": "Meaning.",
+          "explain": "Irrecoverable."
+        },
+        {
+          "q": "Bad debts are charged to the…",
+          "options": [
+            "profit and loss account",
+            "trading account",
+            "capital account",
+            "balance sheet only"
+          ],
+          "answer": 0,
+          "hint": "Placement.",
+          "explain": "P&L."
+        },
+        {
+          "q": "Debtors ₦60,000, provision 5%. Provision =",
+          "options": [
+            "₦6,000",
+            "₦300",
+            "₦30,000",
+            "₦3,000"
+          ],
+          "answer": 3,
+          "hint": "5% × 60,000.",
+          "explain": "3,000."
+        },
+        {
+          "q": "A decrease in provision is ___ the P&L.",
+          "options": [
+            "debited to",
+            "ignored in",
+            "credited to",
+            "taken from capital in"
+          ],
+          "answer": 2,
+          "hint": "Change.",
+          "explain": "Gain."
+        },
+        {
+          "q": "A bad debt later recovered is credited to…",
+          "options": [
+            "bad debts account",
+            "capital",
+            "sales",
+            "bad debts recovered account"
+          ],
+          "answer": 3,
+          "hint": "Recovery.",
+          "explain": "Income."
+        },
+        {
+          "q": "The provision is shown in the balance sheet…",
+          "options": [
+            "added to debtors",
+            "as a liability",
+            "deducted from debtors",
+            "as an asset"
+          ],
+          "answer": 2,
+          "hint": "Presentation.",
+          "explain": "Net debtors."
+        },
+        {
+          "q": "Provision ₦4,000 falls to ₦3,000. P&L effect:",
+          "options": [
+            "₦1,000 debit",
+            "₦1,000 credit (gain)",
+            "₦3,000 debit",
+            "₦4,000 credit"
+          ],
+          "answer": 1,
+          "hint": "Change.",
+          "explain": "Decrease."
+        },
+        {
+          "q": "Debtors ₦100,000; bad debts ₦5,000; provision 4% on the rest. Provision =",
+          "options": [
+            "₦3,800",
+            "₦4,000",
+            "₦5,000",
+            "₦3,000"
+          ],
+          "answer": 0,
+          "hint": "4% × 95,000.",
+          "explain": "3,800."
+        },
+        {
+          "q": "An aged debtors schedule helps to…",
+          "options": [
+            "count stock",
+            "pay wages",
+            "estimate doubtful debts",
+            "value land"
+          ],
+          "answer": 2,
+          "hint": "Tool.",
+          "explain": "Ageing."
+        },
+        {
+          "q": "Writing off a bad debt reduces…",
+          "options": [
+            "creditors",
+            "capital directly",
+            "cash",
+            "debtors"
+          ],
+          "answer": 3,
+          "hint": "Effect.",
+          "explain": "Debtors."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Writing off a bad debt: credit…",
+          "options": [
+            "the debtor’s account",
+            "bad debts account",
+            "cash",
+            "sales"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The debt is removed."
+        },
+        {
+          "q": "Debtors ₦90,000, provision 5%. Provision =",
+          "options": [
+            "₦9,000",
+            "₦4,500",
+            "₦450",
+            "₦45,000"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "5% × 90,000."
+        },
+        {
+          "q": "Provision rising from ₦3,000 to ₦4,500 charges P&L with…",
+          "options": [
+            "₦4,500",
+            "₦3,000",
+            "₦1,500",
+            "₦7,500"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Only the increase."
+        },
+        {
+          "q": "A provision for doubtful debts is created because…",
+          "options": [
+            "all debtors will pay",
+            "some debtors may not pay",
+            "profit is too low",
+            "sales are all cash"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Prudence anticipates losses."
+        },
+        {
+          "q": "Debtors ₦50,000 less provision ₦2,500 appear in the balance sheet as…",
+          "options": [
+            "₦52,500",
+            "₦50,000",
+            "₦2,500",
+            "₦47,500"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Net figure."
+        },
+        {
+          "q": "Bad debts recovered are treated as…",
+          "options": [
+            "income",
+            "an expense",
+            "a liability",
+            "capital"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "They increase profit."
+        },
+        {
+          "q": "A provision for doubtful debts is classed as a…",
+          "options": [
+            "valuation adjustment to debtors",
+            "current liability",
+            "fixed asset",
+            "income"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It reduces debtors' value."
+        },
+        {
+          "q": "Which is NOT a likely cause of bad debts?",
+          "options": [
+            "customer bankruptcy",
+            "customer death without estate",
+            "customers paying early",
+            "customer disappearing"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Early payers aren’t bad debts."
         }
       ]
     },
@@ -1499,6 +4550,224 @@
           "answer": 3,
           "hint": "On sales.",
           "explain": "₦40."
+        },
+        {
+          "q": "Single entry is…",
+          "options": [
+            "full double entry",
+            "an incomplete system of recording",
+            "an audit",
+            "a tax return"
+          ],
+          "answer": 1,
+          "hint": "Meaning.",
+          "explain": "Incomplete."
+        },
+        {
+          "q": "Opening capital ₦200,000, closing ₦260,000, drawings ₦30,000, no new capital. Profit =",
+          "options": [
+            "₦90,000",
+            "₦60,000",
+            "₦30,000",
+            "₦290,000"
+          ],
+          "answer": 0,
+          "hint": "Formula.",
+          "explain": "260 − 200 + 30."
+        },
+        {
+          "q": "Missing credit sales can be found using a…",
+          "options": [
+            "total debtors (sales ledger control) account",
+            "bank reconciliation",
+            "trial balance only",
+            "journal"
+          ],
+          "answer": 0,
+          "hint": "Technique.",
+          "explain": "Control account."
+        },
+        {
+          "q": "Cost ₦400, mark-up 25%. Gross profit =",
+          "options": [
+            "₦80",
+            "₦125",
+            "₦25",
+            "₦100"
+          ],
+          "answer": 3,
+          "hint": "25% of cost.",
+          "explain": "100."
+        },
+        {
+          "q": "Margin 25% equals a mark-up of…",
+          "options": [
+            "25%",
+            "20%",
+            "33⅓%",
+            "50%"
+          ],
+          "answer": 2,
+          "hint": "Conversion.",
+          "explain": "1/3."
+        },
+        {
+          "q": "Mark-up 50% equals a margin of…",
+          "options": [
+            "33⅓%",
+            "50%",
+            "25%",
+            "100%"
+          ],
+          "answer": 0,
+          "hint": "Conversion.",
+          "explain": "1/3."
+        },
+        {
+          "q": "Small traders often keep incomplete records because…",
+          "options": [
+            "they lack accounting knowledge",
+            "they have too much time",
+            "the law requires it",
+            "banks insist"
+          ],
+          "answer": 0,
+          "hint": "Reason.",
+          "explain": "Knowledge."
+        },
+        {
+          "q": "Closing capital ₦150,000; opening ₦120,000; capital introduced ₦10,000; drawings 0. Profit =",
+          "options": [
+            "₦30,000",
+            "₦40,000",
+            "₦20,000",
+            "₦10,000"
+          ],
+          "answer": 2,
+          "hint": "Formula.",
+          "explain": "150 − 120 − 10."
+        },
+        {
+          "q": "A disadvantage of single entry is that it…",
+          "options": [
+            "cannot detect errors easily",
+            "is too detailed",
+            "is required by law",
+            "shows full ledgers"
+          ],
+          "answer": 0,
+          "hint": "Problem.",
+          "explain": "No check."
+        },
+        {
+          "q": "Total creditors account helps find missing…",
+          "options": [
+            "credit purchases",
+            "cash sales",
+            "drawings",
+            "depreciation"
+          ],
+          "answer": 0,
+          "hint": "Technique.",
+          "explain": "Purchases."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Opening capital ₦100,000, closing ₦140,000, drawings ₦20,000. Profit =",
+          "options": [
+            "₦40,000",
+            "₦60,000",
+            "₦20,000",
+            "₦160,000"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "140 − 100 + 20."
+        },
+        {
+          "q": "Cost ₦800, mark-up 25%. Selling price =",
+          "options": [
+            "₦600",
+            "₦825",
+            "₦1,200",
+            "₦1,000"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "800 + 200."
+        },
+        {
+          "q": "Selling price ₦500, margin 30%. Cost =",
+          "options": [
+            "₦150",
+            "₦500",
+            "₦350",
+            "₦650"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "500 − 150."
+        },
+        {
+          "q": "Opening capital is found from the…",
+          "options": [
+            "closing trial balance",
+            "opening statement of affairs",
+            "cash book only",
+            "bank statement"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Statement of affairs gives capital."
+        },
+        {
+          "q": "Assets ₦380,000, liabilities ₦95,000. Capital =",
+          "options": [
+            "₦285,000",
+            "₦475,000",
+            "₦95,000",
+            "₦380,000"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "380 − 95."
+        },
+        {
+          "q": "Profit by capital comparison also deducts…",
+          "options": [
+            "new capital introduced",
+            "drawings",
+            "depreciation",
+            "discounts"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "New capital isn’t profit."
+        },
+        {
+          "q": "Margin 20% equals a mark-up of…",
+          "options": [
+            "20%",
+            "25%",
+            "16⅔%",
+            "33⅓%"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "20/80 = 25%."
+        },
+        {
+          "q": "Cash sales may be missing when…",
+          "options": [
+            "everything is banked",
+            "an auditor checks",
+            "double entry is used",
+            "takings are not recorded daily"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Poor records lose sales."
         }
       ]
     },
@@ -1597,6 +4866,224 @@
           "answer": 2,
           "hint": "Replaces purchases.",
           "explain": "Trading account."
+        },
+        {
+          "q": "Direct labour is…",
+          "options": [
+            "salaries of office staff",
+            "rent of factory",
+            "wages of workers who make the product",
+            "advertising"
+          ],
+          "answer": 2,
+          "hint": "Cost.",
+          "explain": "Direct wages."
+        },
+        {
+          "q": "Direct materials ₦300,000, direct labour ₦200,000, direct expenses ₦20,000. Prime cost =",
+          "options": [
+            "₦500,000",
+            "₦320,000",
+            "₦520,000",
+            "₦220,000"
+          ],
+          "answer": 2,
+          "hint": "Sum.",
+          "explain": "520,000."
+        },
+        {
+          "q": "Factory overheads are…",
+          "options": [
+            "direct materials",
+            "selling costs",
+            "office salaries",
+            "indirect production costs"
+          ],
+          "answer": 3,
+          "hint": "Cost.",
+          "explain": "Indirect."
+        },
+        {
+          "q": "Depreciation of factory machinery is a…",
+          "options": [
+            "factory overhead",
+            "prime cost",
+            "selling expense",
+            "administration expense"
+          ],
+          "answer": 0,
+          "hint": "Cost.",
+          "explain": "Overhead."
+        },
+        {
+          "q": "Opening WIP ₦30,000, closing WIP ₦20,000. Adjustment to factory cost:",
+          "options": [
+            "deduct ₦10,000",
+            "add ₦10,000",
+            "add ₦50,000",
+            "no change"
+          ],
+          "answer": 1,
+          "hint": "WIP.",
+          "explain": "Net decrease adds."
+        },
+        {
+          "q": "Royalties paid per unit produced are…",
+          "options": [
+            "indirect expenses",
+            "direct expenses",
+            "selling expenses",
+            "income"
+          ],
+          "answer": 1,
+          "hint": "Cost.",
+          "explain": "Direct."
+        },
+        {
+          "q": "Raw materials consumed = opening stock + purchases − …",
+          "options": [
+            "sales",
+            "WIP",
+            "finished goods",
+            "closing stock of raw materials"
+          ],
+          "answer": 3,
+          "hint": "Formula.",
+          "explain": "Closing stock."
+        },
+        {
+          "q": "Office salaries go in the…",
+          "options": [
+            "manufacturing account",
+            "trading account",
+            "profit and loss account",
+            "balance sheet"
+          ],
+          "answer": 2,
+          "hint": "Placement.",
+          "explain": "P&L."
+        },
+        {
+          "q": "A manufacturing account is prepared by…",
+          "options": [
+            "retailers only",
+            "firms that make goods",
+            "clubs",
+            "banks"
+          ],
+          "answer": 1,
+          "hint": "Use.",
+          "explain": "Manufacturers."
+        },
+        {
+          "q": "Factory supervisor’s salary is a…",
+          "options": [
+            "factory overhead",
+            "direct labour",
+            "selling expense",
+            "prime cost"
+          ],
+          "answer": 0,
+          "hint": "Cost.",
+          "explain": "Indirect labour."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Opening raw materials ₦50,000, purchases ₦300,000, closing ₦40,000. Raw materials consumed =",
+          "options": [
+            "₦310,000",
+            "₦390,000",
+            "₦290,000",
+            "₦350,000"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "50 + 300 − 40."
+        },
+        {
+          "q": "Factory power and lighting is a…",
+          "options": [
+            "direct material",
+            "selling expense",
+            "factory overhead",
+            "income"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It is indirect."
+        },
+        {
+          "q": "Prime cost is the total of…",
+          "options": [
+            "indirect costs",
+            "selling costs",
+            "direct costs",
+            "all expenses"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Direct materials, labour and expenses."
+        },
+        {
+          "q": "Carriage on raw materials is added to…",
+          "options": [
+            "raw material purchases",
+            "selling expenses",
+            "office expenses",
+            "sales"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It is part of material cost."
+        },
+        {
+          "q": "Wages of machine operators are…",
+          "options": [
+            "direct labour",
+            "indirect labour",
+            "selling expenses",
+            "administration"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "They make the product."
+        },
+        {
+          "q": "Closing work in progress appears in the balance sheet as a…",
+          "options": [
+            "liability",
+            "fixed asset",
+            "expense",
+            "current asset"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It is inventory."
+        },
+        {
+          "q": "Advertising costs go in the…",
+          "options": [
+            "profit and loss account",
+            "manufacturing account",
+            "trading account",
+            "prime cost"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Selling costs are not production."
+        },
+        {
+          "q": "Factory cost ₦800,000 for 10,000 units gives cost per unit of…",
+          "options": [
+            "₦8",
+            "₦800",
+            "₦80",
+            "₦8,000"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "800,000 ÷ 10,000."
         }
       ]
     },
@@ -1695,6 +5182,224 @@
           "answer": 0,
           "hint": "Evaluate.",
           "explain": "Compare performance."
+        },
+        {
+          "q": "Lighting costs are often apportioned by…",
+          "options": [
+            "sales value",
+            "number of customers",
+            "capital",
+            "floor area or number of light points"
+          ],
+          "answer": 3,
+          "hint": "Basis.",
+          "explain": "Area."
+        },
+        {
+          "q": "Advertising is usually apportioned by…",
+          "options": [
+            "floor area",
+            "staff numbers",
+            "machines",
+            "sales"
+          ],
+          "answer": 3,
+          "hint": "Basis.",
+          "explain": "Sales."
+        },
+        {
+          "q": "Insurance of stock is usually apportioned by…",
+          "options": [
+            "floor area",
+            "average stock value",
+            "staff numbers",
+            "sales"
+          ],
+          "answer": 1,
+          "hint": "Basis.",
+          "explain": "Stock."
+        },
+        {
+          "q": "Department A sales ₦300,000, B ₦100,000; advertising ₦40,000. A’s share =",
+          "options": [
+            "₦10,000",
+            "₦20,000",
+            "₦30,000",
+            "₦40,000"
+          ],
+          "answer": 2,
+          "hint": "Ratio 3:1.",
+          "explain": "30,000."
+        },
+        {
+          "q": "Departmental accounts show the…",
+          "options": [
+            "total profit only",
+            "profit of each department",
+            "cash only",
+            "taxes"
+          ],
+          "answer": 1,
+          "hint": "Purpose.",
+          "explain": "Departments."
+        },
+        {
+          "q": "A branch that keeps no full books is a…",
+          "options": [
+            "dependent branch",
+            "independent branch",
+            "head office",
+            "subsidiary company"
+          ],
+          "answer": 0,
+          "hint": "Type.",
+          "explain": "Dependent."
+        },
+        {
+          "q": "Goods sent to branch at selling price are recorded in a…",
+          "options": [
+            "sales account",
+            "capital",
+            "branch stock account",
+            "journal only"
+          ],
+          "answer": 2,
+          "hint": "Method.",
+          "explain": "Branch stock."
+        },
+        {
+          "q": "Goods returned from branch to head office are…",
+          "options": [
+            "debited to sales",
+            "ignored",
+            "credited to the branch stock account",
+            "added to capital"
+          ],
+          "answer": 2,
+          "hint": "Entry.",
+          "explain": "Credit."
+        },
+        {
+          "q": "Wages of workers in one department only are…",
+          "options": [
+            "shared equally",
+            "ignored",
+            "charged directly to that department",
+            "charged to all"
+          ],
+          "answer": 2,
+          "hint": "Allocation.",
+          "explain": "Direct."
+        },
+        {
+          "q": "Staff welfare costs are usually apportioned by…",
+          "options": [
+            "sales",
+            "floor area",
+            "number of employees",
+            "stock"
+          ],
+          "answer": 2,
+          "hint": "Basis.",
+          "explain": "Staff."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Department X has 30 staff and Y 10. Canteen cost ₦80,000. X’s share =",
+          "options": [
+            "₦20,000",
+            "₦40,000",
+            "₦80,000",
+            "₦60,000"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "3:1."
+        },
+        {
+          "q": "Rent ₦90,000; areas 300 m² and 600 m². Larger department’s share =",
+          "options": [
+            "₦30,000",
+            "₦45,000",
+            "₦90,000",
+            "₦60,000"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "600/900 × 90,000."
+        },
+        {
+          "q": "Insurance on machinery is usually apportioned by…",
+          "options": [
+            "sales",
+            "staff numbers",
+            "customers",
+            "value of machinery"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Insure what is valued."
+        },
+        {
+          "q": "A department making a loss may still be kept because it…",
+          "options": [
+            "always loses",
+            "has no sales",
+            "contributes to fixed costs or attracts customers",
+            "wastes stock"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Contribution matters."
+        },
+        {
+          "q": "An independent branch…",
+          "options": [
+            "keeps no books",
+            "keeps its own full books",
+            "is head office",
+            "never trades"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Independent branches account for themselves."
+        },
+        {
+          "q": "Goods stolen at a branch are credited to the…",
+          "options": [
+            "sales account",
+            "capital account",
+            "branch stock account",
+            "purchases account"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "They reduce branch stock."
+        },
+        {
+          "q": "Apportionment means…",
+          "options": [
+            "ignoring costs",
+            "sharing a common cost on a fair basis",
+            "charging only one department",
+            "doubling costs"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Fair sharing."
+        },
+        {
+          "q": "Which cost can be charged directly to one department?",
+          "options": [
+            "its own sales staff wages",
+            "building rent",
+            "general lighting",
+            "general manager’s salary"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Direct costs belong to one department."
         }
       ]
     },
@@ -1793,6 +5498,224 @@
           "answer": 0,
           "hint": "Trading.",
           "explain": "Bar trading account."
+        },
+        {
+          "q": "A surplus in an income and expenditure account is…",
+          "options": [
+            "excess of expenditure over income",
+            "cash balance",
+            "excess of income over expenditure",
+            "capital"
+          ],
+          "answer": 2,
+          "hint": "Terms.",
+          "explain": "Surplus."
+        },
+        {
+          "q": "Members’ annual fees are called…",
+          "options": [
+            "subscriptions",
+            "sales",
+            "dividends",
+            "rent"
+          ],
+          "answer": 0,
+          "hint": "Terms.",
+          "explain": "Subscriptions."
+        },
+        {
+          "q": "The receipts and payments account opening balance shows…",
+          "options": [
+            "accumulated fund",
+            "surplus",
+            "cash and bank at the start",
+            "deficit"
+          ],
+          "answer": 2,
+          "hint": "Meaning.",
+          "explain": "Cash."
+        },
+        {
+          "q": "Depreciation appears in the…",
+          "options": [
+            "receipts and payments account",
+            "cash book",
+            "income and expenditure account",
+            "bar trading account"
+          ],
+          "answer": 2,
+          "hint": "Placement.",
+          "explain": "I&E."
+        },
+        {
+          "q": "Life membership fees are usually…",
+          "options": [
+            "all income this year",
+            "spread over several years or capitalised",
+            "ignored",
+            "treated as a loan"
+          ],
+          "answer": 1,
+          "hint": "Treatment.",
+          "explain": "Spread."
+        },
+        {
+          "q": "Subscriptions received in advance are…",
+          "options": [
+            "income this year",
+            "a current asset",
+            "capital",
+            "a current liability"
+          ],
+          "answer": 3,
+          "hint": "Treatment.",
+          "explain": "Liability."
+        },
+        {
+          "q": "A non-profit organisation’s main aim is to…",
+          "options": [
+            "make profit for owners",
+            "serve members",
+            "pay dividends",
+            "sell shares"
+          ],
+          "answer": 1,
+          "hint": "Aim.",
+          "explain": "Service."
+        },
+        {
+          "q": "Donations for a building fund are usually…",
+          "options": [
+            "income this year",
+            "capitalised",
+            "ignored",
+            "expenses"
+          ],
+          "answer": 1,
+          "hint": "Treatment.",
+          "explain": "Capital."
+        },
+        {
+          "q": "The opening accumulated fund equals…",
+          "options": [
+            "cash received",
+            "surplus",
+            "opening assets − opening liabilities",
+            "subscriptions"
+          ],
+          "answer": 2,
+          "hint": "Calculation.",
+          "explain": "Net assets."
+        },
+        {
+          "q": "Receipts and payments account includes…",
+          "options": [
+            "revenue items only",
+            "depreciation",
+            "accruals",
+            "both capital and revenue items"
+          ],
+          "answer": 3,
+          "hint": "Content.",
+          "explain": "All cash."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Subscriptions due: received ₦40,000, owing at end ₦5,000, none owing at start or prepaid. Income =",
+          "options": [
+            "₦35,000",
+            "₦40,000",
+            "₦5,000",
+            "₦45,000"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "40 + 5."
+        },
+        {
+          "q": "The income and expenditure account follows the…",
+          "options": [
+            "accruals concept",
+            "cash basis only",
+            "entity concept only",
+            "materiality only"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It records income earned."
+        },
+        {
+          "q": "An excess of income over expenditure increases the…",
+          "options": [
+            "liabilities",
+            "subscriptions owed",
+            "deficit",
+            "accumulated fund"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Surplus adds to the fund."
+        },
+        {
+          "q": "Which club is a non-profit organisation?",
+          "options": [
+            "a bank",
+            "a supermarket",
+            "a sports club",
+            "a manufacturer"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Clubs serve members."
+        },
+        {
+          "q": "A deficit is ___ from the accumulated fund.",
+          "options": [
+            "added",
+            "deducted",
+            "ignored",
+            "doubled"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Losses reduce the fund."
+        },
+        {
+          "q": "Buying sports equipment is a…",
+          "options": [
+            "revenue income",
+            "subscription",
+            "deficit",
+            "capital expenditure"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It is an asset."
+        },
+        {
+          "q": "Prize money paid out at competitions is a…",
+          "options": [
+            "capital expenditure",
+            "revenue expenditure",
+            "income",
+            "liability"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "It is a running cost."
+        },
+        {
+          "q": "Subscriptions owing by members are shown in the balance sheet as…",
+          "options": [
+            "a current liability",
+            "a current asset",
+            "capital",
+            "an expense"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Members owe the club."
         }
       ]
     },
@@ -1891,6 +5814,224 @@
           "answer": 2,
           "hint": "Companies.",
           "explain": "CAMA 2020."
+        },
+        {
+          "q": "Ordinary shareholders…",
+          "options": [
+            "receive fixed interest",
+            "are creditors",
+            "cannot vote ever",
+            "own the company and vote"
+          ],
+          "answer": 3,
+          "hint": "Rights.",
+          "explain": "Owners."
+        },
+        {
+          "q": "Preference shareholders usually…",
+          "options": [
+            "vote on everything",
+            "receive a fixed dividend before ordinary shareholders",
+            "have no dividend",
+            "are lenders"
+          ],
+          "answer": 1,
+          "hint": "Rights.",
+          "explain": "Fixed dividend."
+        },
+        {
+          "q": "Debenture interest is…",
+          "options": [
+            "an appropriation of profit",
+            "a dividend",
+            "an expense charged before profit",
+            "a reserve"
+          ],
+          "answer": 2,
+          "hint": "Treatment.",
+          "explain": "Expense."
+        },
+        {
+          "q": "Issued share capital is the…",
+          "options": [
+            "amount of shares actually issued",
+            "maximum allowed",
+            "unpaid capital",
+            "debentures"
+          ],
+          "answer": 0,
+          "hint": "Terms.",
+          "explain": "Issued."
+        },
+        {
+          "q": "Retained profits are kept in…",
+          "options": [
+            "debentures",
+            "liabilities",
+            "reserves",
+            "preference shares"
+          ],
+          "answer": 2,
+          "hint": "Terms.",
+          "explain": "Reserves."
+        },
+        {
+          "q": "A company is a separate legal entity, so shareholders have…",
+          "options": [
+            "unlimited liability",
+            "no rights",
+            "limited liability",
+            "personal debts for the company"
+          ],
+          "answer": 2,
+          "hint": "Feature.",
+          "explain": "Limited."
+        },
+        {
+          "q": "100,000 ordinary shares of ₦1 at 10% dividend. Dividend =",
+          "options": [
+            "₦1,000",
+            "₦100,000",
+            "₦10,000",
+            "₦110,000"
+          ],
+          "answer": 2,
+          "hint": "Calculation.",
+          "explain": "10,000."
+        },
+        {
+          "q": "The amount paid for shares above nominal value is credited to…",
+          "options": [
+            "share capital",
+            "debentures",
+            "share premium",
+            "revenue"
+          ],
+          "answer": 2,
+          "hint": "Terms.",
+          "explain": "Premium."
+        },
+        {
+          "q": "A rights issue offers shares to…",
+          "options": [
+            "existing shareholders",
+            "the general public only",
+            "debenture holders",
+            "creditors"
+          ],
+          "answer": 0,
+          "hint": "Terms.",
+          "explain": "Existing."
+        },
+        {
+          "q": "A bonus issue gives shareholders…",
+          "options": [
+            "cash",
+            "debentures",
+            "loans",
+            "free shares from reserves"
+          ],
+          "answer": 3,
+          "hint": "Terms.",
+          "explain": "Free shares."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Who are creditors of a company?",
+          "options": [
+            "ordinary shareholders",
+            "preference shareholders",
+            "debenture holders",
+            "directors as owners"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Debentures are loans."
+        },
+        {
+          "q": "50,000 shares of ₦2 issued at ₦2.50. Share premium =",
+          "options": [
+            "₦25,000",
+            "₦125,000",
+            "₦100,000",
+            "₦50,000"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "50,000 × 0.50."
+        },
+        {
+          "q": "Corporation tax is shown in the…",
+          "options": [
+            "trading account",
+            "cash book",
+            "share register",
+            "income statement (P&L appropriation)"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Tax reduces profit after tax."
+        },
+        {
+          "q": "The document setting a company’s external relationships (name, objects, capital) is the…",
+          "options": [
+            "articles of association",
+            "memorandum of association",
+            "prospectus",
+            "partnership deed"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The memorandum sets objects."
+        },
+        {
+          "q": "The document inviting the public to buy shares is the…",
+          "options": [
+            "memorandum",
+            "debenture",
+            "invoice",
+            "prospectus"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Prospectus advertises shares."
+        },
+        {
+          "q": "Dividends paid to shareholders are…",
+          "options": [
+            "an expense",
+            "a liability always",
+            "an appropriation of profit",
+            "capital"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Dividends share out profit."
+        },
+        {
+          "q": "Which shareholders bear the highest risk?",
+          "options": [
+            "ordinary shareholders",
+            "preference shareholders",
+            "debenture holders",
+            "bank lenders"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "They are paid last."
+        },
+        {
+          "q": "Called-up capital is the part of issued capital…",
+          "options": [
+            "that is unpaid forever",
+            "that is a debt",
+            "that is authorised only",
+            "that shareholders have been asked to pay"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Called-up = requested."
         }
       ]
     },
@@ -1989,6 +6130,224 @@
           "answer": 1,
           "hint": "Can't pay.",
           "explain": "Liquidity problems."
+        },
+        {
+          "q": "Current assets ₦120,000, current liabilities ₦60,000. Current ratio =",
+          "options": [
+            "1 : 2",
+            "3 : 1",
+            "2 : 1",
+            "1 : 1"
+          ],
+          "answer": 2,
+          "hint": "Ratio.",
+          "explain": "120:60."
+        },
+        {
+          "q": "Net profit ₦30,000, sales ₦150,000. Net profit margin =",
+          "options": [
+            "30%",
+            "20%",
+            "50%",
+            "5%"
+          ],
+          "answer": 1,
+          "hint": "Ratio.",
+          "explain": "30/150."
+        },
+        {
+          "q": "Current assets ₦90,000 (stock ₦30,000), current liabilities ₦40,000. Acid test =",
+          "options": [
+            "2.25 : 1",
+            "0.75 : 1",
+            "1.5 : 1",
+            "3 : 1"
+          ],
+          "answer": 2,
+          "hint": "Ratio.",
+          "explain": "60:40."
+        },
+        {
+          "q": "Liquidity ratios measure…",
+          "options": [
+            "long-term profit",
+            "ability to pay short-term debts",
+            "share price",
+            "staff numbers"
+          ],
+          "answer": 1,
+          "hint": "Type.",
+          "explain": "Liquidity."
+        },
+        {
+          "q": "A high stock turnover usually means…",
+          "options": [
+            "stock is slow",
+            "stock sells quickly",
+            "losses",
+            "fraud"
+          ],
+          "answer": 1,
+          "hint": "Meaning.",
+          "explain": "Fast-moving."
+        },
+        {
+          "q": "Debtors ₦30,000, credit sales ₦360,000. Debtor collection period ≈",
+          "options": [
+            "60 days",
+            "12 days",
+            "30 days",
+            "90 days"
+          ],
+          "answer": 2,
+          "hint": "(30/360) × 360.",
+          "explain": "1 month."
+        },
+        {
+          "q": "Gearing measures…",
+          "options": [
+            "stock speed",
+            "gross profit",
+            "the proportion of borrowed capital",
+            "sales growth"
+          ],
+          "answer": 2,
+          "hint": "Type.",
+          "explain": "Debt."
+        },
+        {
+          "q": "Net profit ₦50,000, capital employed ₦250,000. ROCE =",
+          "options": [
+            "25%",
+            "20%",
+            "50%",
+            "5%"
+          ],
+          "answer": 1,
+          "hint": "Ratio.",
+          "explain": "50/250."
+        },
+        {
+          "q": "A falling gross profit margin may result from…",
+          "options": [
+            "higher selling prices",
+            "lower purchase prices",
+            "less theft",
+            "rising cost of goods"
+          ],
+          "answer": 3,
+          "hint": "Cause.",
+          "explain": "Costs up."
+        },
+        {
+          "q": "Ratios are useful for…",
+          "options": [
+            "replacing accounts",
+            "calculating tax only",
+            "comparing performance over time and with others",
+            "paying wages"
+          ],
+          "answer": 2,
+          "hint": "Use.",
+          "explain": "Comparison."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Current assets ₦200,000, current liabilities ₦100,000. Current ratio =",
+          "options": [
+            "1 : 2",
+            "2 : 1",
+            "1 : 1",
+            "3 : 1"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "200:100."
+        },
+        {
+          "q": "Gross profit ₦60,000, sales ₦240,000. GP margin =",
+          "options": [
+            "40%",
+            "25%",
+            "20%",
+            "60%"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "60/240."
+        },
+        {
+          "q": "Cost of sales ₦300,000, average stock ₦50,000. Stock turnover =",
+          "options": [
+            "5 times",
+            "6 times",
+            "3 times",
+            "15 times"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "300/50."
+        },
+        {
+          "q": "Current assets ₦80,000 (stock ₦20,000), current liabilities ₦30,000. Acid test =",
+          "options": [
+            "2 : 1",
+            "2.67 : 1",
+            "1 : 2",
+            "0.67 : 1"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "60:30."
+        },
+        {
+          "q": "Profitability ratios measure…",
+          "options": [
+            "ability to pay debts",
+            "how well a business earns profit",
+            "number of staff",
+            "share counts"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "They assess earnings."
+        },
+        {
+          "q": "A very high current ratio may suggest…",
+          "options": [
+            "severe liquidity problems",
+            "idle resources",
+            "fraud always",
+            "no stock"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Too much tied up in current assets."
+        },
+        {
+          "q": "Net profit ₦18,000, sales ₦120,000. Net profit margin =",
+          "options": [
+            "18%",
+            "15%",
+            "12%",
+            "6%"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "18/120."
+        },
+        {
+          "q": "A limitation of ratio analysis is that it…",
+          "options": [
+            "uses past data",
+            "always predicts the future",
+            "ignores numbers",
+            "needs no accounts"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Ratios look back."
         }
       ]
     },
@@ -2087,6 +6446,224 @@
           "answer": 0,
           "hint": "Paid later.",
           "explain": "Increases."
+        },
+        {
+          "q": "Cash flow from operating activities comes from…",
+          "options": [
+            "buying land",
+            "issuing shares",
+            "repaying loans",
+            "the main trading activities"
+          ],
+          "answer": 3,
+          "hint": "Section.",
+          "explain": "Operations."
+        },
+        {
+          "q": "Selling an old machine appears under…",
+          "options": [
+            "operating activities",
+            "financing activities",
+            "not at all",
+            "investing activities"
+          ],
+          "answer": 3,
+          "hint": "Section.",
+          "explain": "Investing."
+        },
+        {
+          "q": "Repaying a long-term loan appears under…",
+          "options": [
+            "financing activities",
+            "investing activities",
+            "operating activities",
+            "not at all"
+          ],
+          "answer": 0,
+          "hint": "Section.",
+          "explain": "Financing."
+        },
+        {
+          "q": "Paying dividends is usually shown under…",
+          "options": [
+            "investing activities",
+            "financing activities",
+            "operating only",
+            "not shown"
+          ],
+          "answer": 1,
+          "hint": "Section.",
+          "explain": "Financing."
+        },
+        {
+          "q": "A decrease in debtors ___ cash flow.",
+          "options": [
+            "decreases",
+            "does not affect",
+            "halves",
+            "increases"
+          ],
+          "answer": 3,
+          "hint": "Working capital.",
+          "explain": "More cash collected."
+        },
+        {
+          "q": "A decrease in creditors ___ cash flow.",
+          "options": [
+            "increases",
+            "does not affect",
+            "doubles",
+            "decreases"
+          ],
+          "answer": 3,
+          "hint": "Working capital.",
+          "explain": "Cash paid out."
+        },
+        {
+          "q": "Net profit ₦50,000 + depreciation ₦10,000 gives operating cash (before working capital) of…",
+          "options": [
+            "₦60,000",
+            "₦40,000",
+            "₦50,000",
+            "₦10,000"
+          ],
+          "answer": 0,
+          "hint": "Add back.",
+          "explain": "60,000."
+        },
+        {
+          "q": "A business can be profitable but short of cash because…",
+          "options": [
+            "profit is always cash",
+            "cash is profit",
+            "depreciation is cash",
+            "profits may be tied in debtors and stock"
+          ],
+          "answer": 3,
+          "hint": "Concept.",
+          "explain": "Timing."
+        },
+        {
+          "q": "Taking out a new bank loan appears under…",
+          "options": [
+            "investing activities",
+            "operating activities",
+            "financing activities",
+            "not at all"
+          ],
+          "answer": 2,
+          "hint": "Section.",
+          "explain": "Financing."
+        },
+        {
+          "q": "Cash flow statements help users to…",
+          "options": [
+            "assess liquidity",
+            "value shares only",
+            "calculate depreciation",
+            "count stock"
+          ],
+          "answer": 0,
+          "hint": "Purpose.",
+          "explain": "Liquidity."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Buying land appears under…",
+          "options": [
+            "financing activities",
+            "operating activities",
+            "not at all",
+            "investing activities"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Assets are investments."
+        },
+        {
+          "q": "An increase in debtors ___ cash flow.",
+          "options": [
+            "increases",
+            "does not affect",
+            "reduces",
+            "doubles"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Cash is not yet collected."
+        },
+        {
+          "q": "A decrease in stock ___ cash flow.",
+          "options": [
+            "increases",
+            "reduces",
+            "does not affect",
+            "halves"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Less cash tied up in stock."
+        },
+        {
+          "q": "Interest received on investments is often shown under…",
+          "options": [
+            "financing activities",
+            "investing activities",
+            "only operating",
+            "not shown"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "It comes from investments."
+        },
+        {
+          "q": "Net profit ₦80,000, depreciation ₦15,000, increase in debtors ₦5,000. Operating cash flow =",
+          "options": [
+            "₦100,000",
+            "₦70,000",
+            "₦80,000",
+            "₦90,000"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "80 + 15 − 5."
+        },
+        {
+          "q": "A loss on sale of an asset is…",
+          "options": [
+            "added back to profit",
+            "deducted from profit",
+            "shown as cash paid",
+            "ignored"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It is non-cash."
+        },
+        {
+          "q": "The three sections of a cash flow statement are operating, investing and…",
+          "options": [
+            "trading",
+            "financing",
+            "appropriation",
+            "manufacturing"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Three standard sections."
+        },
+        {
+          "q": "Redeeming debentures appears under…",
+          "options": [
+            "investing",
+            "operating",
+            "not shown",
+            "financing activities"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It repays long-term finance."
         }
       ]
     },
@@ -2185,6 +6762,224 @@
           "answer": 2,
           "hint": "3%.",
           "explain": "₦6,000."
+        },
+        {
+          "q": "In a joint venture, profit is shared…",
+          "options": [
+            "in the agreed ratio",
+            "equally always",
+            "only to one party",
+            "by the government"
+          ],
+          "answer": 0,
+          "hint": "Sharing.",
+          "explain": "Agreed ratio."
+        },
+        {
+          "q": "The consignee is entitled to…",
+          "options": [
+            "all profit",
+            "commission",
+            "the goods",
+            "the consignor’s capital"
+          ],
+          "answer": 1,
+          "hint": "Reward.",
+          "explain": "Commission."
+        },
+        {
+          "q": "Goods on consignment remain the property of the…",
+          "options": [
+            "consignor",
+            "consignee",
+            "customer",
+            "bank"
+          ],
+          "answer": 0,
+          "hint": "Ownership.",
+          "explain": "Consignor."
+        },
+        {
+          "q": "Del credere commission is paid to the consignee for…",
+          "options": [
+            "bearing the risk of bad debts",
+            "storing goods",
+            "transport",
+            "advertising"
+          ],
+          "answer": 0,
+          "hint": "Commission.",
+          "explain": "Bad debt risk."
+        },
+        {
+          "q": "A pro-forma invoice is sent by the…",
+          "options": [
+            "consignor",
+            "consignee",
+            "customer",
+            "bank"
+          ],
+          "answer": 0,
+          "hint": "Documents.",
+          "explain": "Consignor."
+        },
+        {
+          "q": "Unsold consigned goods are valued at…",
+          "options": [
+            "selling price",
+            "zero",
+            "market value only",
+            "cost plus a share of expenses"
+          ],
+          "answer": 3,
+          "hint": "Valuation.",
+          "explain": "Cost + costs."
+        },
+        {
+          "q": "A joint venture ends when…",
+          "options": [
+            "the year ends",
+            "the specific project is completed",
+            "a partner dies only",
+            "never"
+          ],
+          "answer": 1,
+          "hint": "Nature.",
+          "explain": "Project ends."
+        },
+        {
+          "q": "A memorandum joint venture account shows…",
+          "options": [
+            "each party’s capital",
+            "total profit of the venture",
+            "the balance sheet",
+            "the bank statement"
+          ],
+          "answer": 1,
+          "hint": "Method.",
+          "explain": "Total profit."
+        },
+        {
+          "q": "Consignment expenses paid by the consignor are…",
+          "options": [
+            "deducted from sales",
+            "ignored",
+            "paid by customers",
+            "added to the cost of the consignment"
+          ],
+          "answer": 3,
+          "hint": "Treatment.",
+          "explain": "Cost."
+        },
+        {
+          "q": "Commission 5% on sales ₦400,000 =",
+          "options": [
+            "₦4,000",
+            "₦40,000",
+            "₦2,000",
+            "₦20,000"
+          ],
+          "answer": 3,
+          "hint": "5%.",
+          "explain": "20,000."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Goods sent on consignment are…",
+          "options": [
+            "sales to the consignee",
+            "purchases",
+            "liabilities",
+            "not sales"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Ownership doesn’t pass."
+        },
+        {
+          "q": "Commission 4% on sales ₦250,000 =",
+          "options": [
+            "₦4,000",
+            "₦10,000",
+            "₦25,000",
+            "₦1,000"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "4% × 250,000."
+        },
+        {
+          "q": "In a joint venture, cash introduced by a venturer is…",
+          "options": [
+            "credited to sales",
+            "ignored",
+            "debited to the joint bank account",
+            "debited to purchases"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It goes into the venture's bank."
+        },
+        {
+          "q": "The consignee’s expenses are…",
+          "options": [
+            "paid by customers",
+            "reimbursed by the consignor",
+            "ignored",
+            "the consignee’s loss always"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The consignor bears them."
+        },
+        {
+          "q": "Profit on consignment = sales − (cost of goods + expenses + … )",
+          "options": [
+            "discount received",
+            "commission",
+            "capital",
+            "drawings"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Commission is a cost."
+        },
+        {
+          "q": "In a joint venture, each venturer’s share of profit is credited to…",
+          "options": [
+            "sales",
+            "capital only",
+            "their joint venture account",
+            "suspense"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Each records their share."
+        },
+        {
+          "q": "Unsold goods at the consignee’s premises appear in the consignor’s books as…",
+          "options": [
+            "sales",
+            "debtors",
+            "expenses",
+            "stock on consignment"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It is still the consignor’s stock."
+        },
+        {
+          "q": "The consignor sends goods to the consignee in order to…",
+          "options": [
+            "lend them",
+            "have them sold on commission",
+            "return them",
+            "destroy them"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Consignment is agency selling."
         }
       ]
     },
@@ -2283,6 +7078,224 @@
           "answer": 3,
           "hint": "Stores.",
           "explain": "Stores ledger cards."
+        },
+        {
+          "q": "Under LIFO, issues are priced at…",
+          "options": [
+            "the latest purchase prices",
+            "the oldest prices",
+            "average price",
+            "selling price"
+          ],
+          "answer": 0,
+          "hint": "Method.",
+          "explain": "Latest."
+        },
+        {
+          "q": "Weighted average cost =",
+          "options": [
+            "latest price",
+            "oldest price",
+            "selling price",
+            "total cost ÷ total units"
+          ],
+          "answer": 3,
+          "hint": "Method.",
+          "explain": "Average."
+        },
+        {
+          "q": "In rising prices, FIFO gives ___ closing stock than LIFO.",
+          "options": [
+            "lower",
+            "the same",
+            "zero",
+            "higher"
+          ],
+          "answer": 3,
+          "hint": "Effect.",
+          "explain": "Higher."
+        },
+        {
+          "q": "In rising prices, FIFO gives ___ profit than LIFO.",
+          "options": [
+            "lower",
+            "the same",
+            "higher",
+            "zero"
+          ],
+          "answer": 2,
+          "hint": "Effect.",
+          "explain": "Higher profit."
+        },
+        {
+          "q": "Net realisable value =",
+          "options": [
+            "cost + profit",
+            "selling price − costs to complete and sell",
+            "cost only",
+            "selling price + costs"
+          ],
+          "answer": 1,
+          "hint": "NRV.",
+          "explain": "Selling − costs."
+        },
+        {
+          "q": "Cost ₦500, NRV ₦450. Stock value =",
+          "options": [
+            "₦500",
+            "₦450",
+            "₦950",
+            "₦50"
+          ],
+          "answer": 1,
+          "hint": "Lower.",
+          "explain": "450."
+        },
+        {
+          "q": "Overstating closing stock ___ profit.",
+          "options": [
+            "understates",
+            "overstates",
+            "does not change",
+            "halves"
+          ],
+          "answer": 1,
+          "hint": "Effect.",
+          "explain": "Higher profit."
+        },
+        {
+          "q": "A stock count is also called…",
+          "options": [
+            "stocktaking",
+            "auditing",
+            "budgeting",
+            "costing"
+          ],
+          "answer": 0,
+          "hint": "Term.",
+          "explain": "Stocktaking."
+        },
+        {
+          "q": "10 units at ₦5 and 10 at ₦7. Weighted average =",
+          "options": [
+            "₦5",
+            "₦7",
+            "₦12",
+            "₦6"
+          ],
+          "answer": 3,
+          "hint": "(50 + 70) ÷ 20.",
+          "explain": "6."
+        },
+        {
+          "q": "Closing stock of one year becomes the…",
+          "options": [
+            "purchases of the next",
+            "sales",
+            "capital",
+            "opening stock of the next"
+          ],
+          "answer": 3,
+          "hint": "Link.",
+          "explain": "Opening stock."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Under FIFO, issues are priced at…",
+          "options": [
+            "the latest prices",
+            "average price",
+            "selling price",
+            "the oldest prices"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "First in, first out."
+        },
+        {
+          "q": "Cost ₦800, NRV ₦900. Stock value =",
+          "options": [
+            "₦900",
+            "₦1,700",
+            "₦100",
+            "₦800"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Lower of the two."
+        },
+        {
+          "q": "4 units at ₦10 and 6 at ₦15. Weighted average =",
+          "options": [
+            "₦12.50",
+            "₦13",
+            "₦10",
+            "₦15"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "150 ÷ 10."
+        },
+        {
+          "q": "Understating closing stock ___ profit.",
+          "options": [
+            "overstates",
+            "understates",
+            "does not change",
+            "doubles"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Lower stock raises cost of sales."
+        },
+        {
+          "q": "IAS 2 deals with…",
+          "options": [
+            "inventories",
+            "leases",
+            "cash flows",
+            "taxes"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "IAS 2 = Inventories."
+        },
+        {
+          "q": "Buy 10 at ₦4, then 10 at ₦6; sell 12 (FIFO). Closing stock =",
+          "options": [
+            "₦32",
+            "₦40",
+            "₦60",
+            "₦48"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "8 left at ₦6."
+        },
+        {
+          "q": "In falling prices, FIFO gives ___ profit than LIFO.",
+          "options": [
+            "higher",
+            "the same",
+            "zero",
+            "lower"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Old high costs are charged first."
+        },
+        {
+          "q": "Damaged stock should be valued at…",
+          "options": [
+            "original cost always",
+            "selling price",
+            "net realisable value if lower than cost",
+            "zero always"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Prudence applies."
         }
       ]
     },
@@ -2381,6 +7394,224 @@
           "answer": 1,
           "hint": "Public.",
           "explain": "IPSAS."
+        },
+        {
+          "q": "A budget is a…",
+          "options": [
+            "financial plan for a period",
+            "report of past spending only",
+            "bank statement",
+            "tax receipt"
+          ],
+          "answer": 0,
+          "hint": "Meaning.",
+          "explain": "Plan."
+        },
+        {
+          "q": "The Nigerian fiscal year runs…",
+          "options": [
+            "January to December",
+            "April to March",
+            "July to June",
+            "October to September"
+          ],
+          "answer": 0,
+          "hint": "Period.",
+          "explain": "Calendar year."
+        },
+        {
+          "q": "Virement means…",
+          "options": [
+            "stealing funds",
+            "raising taxes",
+            "printing money",
+            "transferring funds between budget heads with approval"
+          ],
+          "answer": 3,
+          "hint": "Term.",
+          "explain": "Transfer."
+        },
+        {
+          "q": "The TSA was introduced to…",
+          "options": [
+            "improve transparency and control of government cash",
+            "close banks",
+            "hide funds",
+            "pay dividends"
+          ],
+          "answer": 0,
+          "hint": "Purpose.",
+          "explain": "Control."
+        },
+        {
+          "q": "An internal auditor in a ministry…",
+          "options": [
+            "checks controls within the ministry",
+            "audits the Federation’s accounts",
+            "makes laws",
+            "collects taxes"
+          ],
+          "answer": 0,
+          "hint": "Role.",
+          "explain": "Internal check."
+        },
+        {
+          "q": "A zero-based budget starts…",
+          "options": [
+            "from last year’s figures",
+            "from zero, justifying all spending",
+            "with a surplus",
+            "with debt"
+          ],
+          "answer": 1,
+          "hint": "Type.",
+          "explain": "Zero base."
+        },
+        {
+          "q": "The Auditor-General submits reports to the…",
+          "options": [
+            "President only",
+            "CBN",
+            "National Assembly",
+            "courts"
+          ],
+          "answer": 2,
+          "hint": "Process.",
+          "explain": "Legislature."
+        },
+        {
+          "q": "The Medium-Term Expenditure Framework plans spending over…",
+          "options": [
+            "one week",
+            "fifty years",
+            "one day",
+            "about three years"
+          ],
+          "answer": 3,
+          "hint": "Planning.",
+          "explain": "3 years."
+        },
+        {
+          "q": "Budget implementation is monitored to…",
+          "options": [
+            "hide spending",
+            "raise prices",
+            "stop projects",
+            "ensure funds are spent as approved"
+          ],
+          "answer": 3,
+          "hint": "Purpose.",
+          "explain": "Compliance."
+        },
+        {
+          "q": "The Bureau of Public Procurement ensures…",
+          "options": [
+            "farming",
+            "foreign policy",
+            "elections",
+            "due process in government contracts"
+          ],
+          "answer": 3,
+          "hint": "Body.",
+          "explain": "Procurement."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Moving approved funds from one budget head to another is…",
+          "options": [
+            "appropriation",
+            "audit",
+            "virement",
+            "supplementary budget"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Virement transfers."
+        },
+        {
+          "q": "The Treasury Single Account is managed through the…",
+          "options": [
+            "Central Bank of Nigeria",
+            "First Bank",
+            "World Bank",
+            "IMF"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "TSA sits at the CBN."
+        },
+        {
+          "q": "A budget where revenue equals expenditure is…",
+          "options": [
+            "surplus",
+            "deficit",
+            "supplementary",
+            "balanced"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Balanced budgets match."
+        },
+        {
+          "q": "The Appropriation Bill becomes law when signed by the…",
+          "options": [
+            "Auditor-General",
+            "President",
+            "Accountant-General",
+            "Chief Justice"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Assent makes it law."
+        },
+        {
+          "q": "External audit of a state government is done by the…",
+          "options": [
+            "State Auditor-General",
+            "Federal Accountant-General",
+            "CBN",
+            "EFCC"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Each state has its own Auditor-General."
+        },
+        {
+          "q": "A budget surplus means…",
+          "options": [
+            "expenditure exceeds revenue",
+            "they are equal",
+            "no taxes",
+            "revenue exceeds expenditure"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Income is greater."
+        },
+        {
+          "q": "Due process in procurement aims to…",
+          "options": [
+            "increase costs",
+            "hide contracts",
+            "prevent inflated contracts",
+            "delay projects"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It ensures value for money."
+        },
+        {
+          "q": "Spending public funds without appropriation is…",
+          "options": [
+            "encouraged",
+            "a virement",
+            "illegal",
+            "an audit"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Spending needs legal authority."
         }
       ]
     }

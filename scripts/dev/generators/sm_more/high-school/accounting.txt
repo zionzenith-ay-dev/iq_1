@@ -1,0 +1,456 @@
+# principles-of-book-keeping
+P Capital ₦600,000 and liabilities ₦150,000. Total assets are… | ₦750,000 | ₦450,000 ~ ₦600,000 ~ ₦150,000 | A = C + L. | 600,000 + 150,000.
+P Buying furniture for cash changes… | one asset up and another asset down | capital up ~ liabilities up ~ nothing | Equation. | Asset swap.
+P The owner putting cash into the business increases cash and… | capital | liabilities ~ expenses ~ drawings | Equation. | Capital.
+P A receipt is evidence of… | payment made or received | goods returned ~ a credit sale only ~ a loan agreement | Documents. | Payment.
+P Book-keeping is mainly the… | recording of financial transactions | auditing of tax ~ hiring of staff ~ selling of goods | Meaning. | Recording.
+P Money owed by the business to suppliers is a… | liability | asset ~ capital ~ income | Terms. | Liability.
+P Goods taken by the owner for private use are… | drawings | sales ~ purchases ~ capital | Terms. | Drawings.
+P A cheque counterfoil is kept by the… | drawer (payer) | payee ~ bank only ~ customer | Documents. | Drawer.
+P Assets ₦900,000, liabilities ₦300,000. Capital is… | ₦600,000 | ₦1,200,000 ~ ₦300,000 ~ ₦900,000 | C = A − L. | 900,000 − 300,000.
+P Recording transactions in money terms follows the… | money measurement concept | going concern ~ realisation ~ materiality | Concept. | Money measurement.
+Q Paying a creditor in cash decreases cash and… | liabilities | capital ~ expenses ~ sales | Both sides fall.
+Q Assets ₦420,000, liabilities ₦70,000. Capital is… | ₦350,000 | ₦490,000 ~ ₦70,000 ~ ₦420,000 | 420,000 − 70,000.
+Q A statement sent monthly to a customer showing the balance owed is a… | statement of account | receipt ~ debit note ~ cash book | It summarises the account.
+Q Which is an asset? | motor van | bank loan ~ capital ~ creditors | Assets are owned.
+Q Buying goods on credit increases inventory and… | liabilities | capital ~ cash ~ drawings | A creditor is created.
+Q A debit note is sent by… | a buyer returning goods | a bank ~ the owner ~ the tax office | It asks the seller to credit the buyer.
+Q The accounting equation must always… | balance | show a profit ~ show a loss ~ exclude capital | A = C + L always.
+Q The person who keeps the books of a business is the… | book-keeper | auditor ~ shareholder ~ customer | Book-keepers record transactions.
+# ledgers-and-trial-balance
+P Cash sales of ₦20,000: debit… | cash account | sales account ~ purchases account ~ capital account | Rule. | Cash in.
+P Paying wages by cheque: credit… | bank account | wages account ~ capital ~ sales | Rule. | Money out of bank.
+P Expenses normally have ___ balances. | debit | credit ~ zero ~ negative | Balances. | Debit.
+P Capital normally has a ___ balance. | credit | debit ~ zero ~ contra | Balances. | Credit.
+P A trial balance is prepared to… | check the arithmetical accuracy of the ledger | calculate tax ~ pay wages ~ find customers | Purpose. | Accuracy.
+P Buying a van on credit from Motors Ltd: credit… | Motors Ltd | van account ~ cash ~ capital | Rule. | Supplier.
+P The balance carried down appears on the side with the… | smaller total | larger total ~ debit side always ~ credit side always | Balancing. | Smaller side.
+P Recording the correct amount in the wrong class of account is an error of… | principle | omission ~ commission ~ original entry | Errors. | Principle.
+P Returns inwards appear in the trial balance as a… | debit | credit ~ note ~ zero | Balances. | Debit.
+P Income such as commission received has a ___ balance. | credit | debit ~ zero ~ contra | Balances. | Credit.
+Q Rent paid in cash: debit… | rent account | cash account ~ capital ~ sales | Expense up = debit.
+Q Selling goods on credit to Bisi: debit… | Bisi’s account | sales account ~ cash ~ purchases | Bisi becomes a debtor.
+Q Creditors appear in the trial balance as a… | credit | debit ~ note ~ asset | Liabilities are credits.
+Q Recording ₦560 as ₦650 in both accounts is an error of… | original entry | omission ~ principle ~ reversal | Wrong figure from the start.
+Q Purchases have a ___ balance. | debit | credit ~ zero ~ contra | Purchases are expenses.
+Q The owner withdrawing cash: credit… | cash account | drawings account ~ capital ~ sales | Cash goes out.
+Q Bank overdraft in the trial balance is a… | credit | debit ~ income ~ asset | An overdraft is a liability.
+Q Which error does a trial balance reveal? | a one-sided entry | error of omission ~ error of principle ~ compensating error | Single entries cause imbalance.
+# final-accounts
+P Opening stock ₦40,000, purchases ₦200,000, closing stock ₦30,000. Cost of sales = | ₦210,000 | ₦270,000 ~ ₦190,000 ~ ₦240,000 | Formula. | 40 + 200 − 30.
+P Gross profit ₦120,000, expenses ₦45,000. Net profit = | ₦75,000 | ₦165,000 ~ ₦45,000 ~ ₦120,000 | GP − expenses. | 75,000.
+P Carriage inwards is charged to the… | trading account | profit and loss account ~ balance sheet ~ capital account | Placement. | Trading.
+P Carriage outwards is charged to the… | profit and loss account | trading account ~ balance sheet ~ cash book | Placement. | P&L.
+P Closing stock appears in the balance sheet as a… | current asset | non-current asset ~ liability ~ expense | Placement. | Current asset.
+P Returns inwards are deducted from… | sales | purchases ~ expenses ~ capital | Trading. | Sales.
+P Returns outwards are deducted from… | purchases | sales ~ expenses ~ capital | Trading. | Purchases.
+P A bank loan repayable in 5 years is a… | non-current liability | current liability ~ current asset ~ expense | Placement. | Long-term.
+P Net sales ₦500,000, cost of sales ₦320,000. Gross profit = | ₦180,000 | ₦820,000 ~ ₦320,000 ~ ₦500,000 | Sales − COS. | 180,000.
+P Opening capital ₦300,000, net profit ₦80,000, drawings ₦20,000. Closing capital = | ₦360,000 | ₦400,000 ~ ₦340,000 ~ ₦280,000 | Formula. | 300 + 80 − 20.
+Q Which is a current liability? | trade creditors | land ~ a 10-year loan ~ capital | Payable within a year.
+Q Discount received is shown in the… | profit and loss account as income | trading account as a cost ~ balance sheet as a liability ~ cash book only | It is a gain.
+Q Gross profit is found in the… | trading account | balance sheet ~ cash book ~ journal | Trading account gives GP.
+Q Opening stock ₦25,000, purchases ₦150,000, closing stock ₦35,000. Cost of sales = | ₦140,000 | ₦160,000 ~ ₦210,000 ~ ₦175,000 | 25 + 150 − 35.
+Q Which is an operating expense? | salaries | purchases ~ drawings ~ capital | Salaries are charged to P&L.
+Q A net loss ___ capital. | reduces | increases ~ does not affect ~ doubles | Losses reduce capital.
+Q The balance sheet shows the… | financial position at a date | profit for the year ~ cash received ~ sales only | It is a snapshot.
+Q Bank balance in hand is a… | current asset | non-current asset ~ liability ~ expense | Cash is current.
+# control-accounts
+P Cash received from credit customers goes on the ___ of the sales ledger control account. | credit side | debit side ~ both sides ~ neither side | Entry. | Credit.
+P Returns inwards appear on the ___ of the sales ledger control account. | credit side | debit side ~ both sides ~ neither | Entry. | Credit.
+P Payments to suppliers go on the ___ of the purchases ledger control account. | debit side | credit side ~ both ~ neither | Entry. | Debit.
+P Returns outwards appear on the ___ of the purchases ledger control account. | debit side | credit side ~ both ~ neither | Entry. | Debit.
+P Dishonoured cheques from customers are entered on the ___ of the sales ledger control account. | debit side | credit side ~ both ~ neither | Entry. | Debit.
+P A contra (set-off) between ledgers is entered in the sales ledger control account on the… | credit side | debit side ~ both ~ neither | Entry. | Credit.
+P Another name for the sales ledger control account is… | total debtors account | total creditors account ~ cash book ~ suspense | Name. | Total debtors.
+P Another name for the purchases ledger control account is… | total creditors account | total debtors account ~ journal ~ suspense | Name. | Total creditors.
+P Opening debtors ₦50,000, credit sales ₦200,000, receipts ₦180,000. Closing debtors = | ₦70,000 | ₦30,000 ~ ₦430,000 ~ ₦250,000 | Calculation. | 50 + 200 − 180.
+P Discounts allowed go on the ___ of the sales ledger control account. | credit side | debit side ~ both ~ neither | Entry. | Credit.
+Q Cash paid to creditors is entered in the purchases ledger control account on the… | debit side | credit side ~ both ~ neither | Payments reduce creditors.
+Q Opening creditors ₦40,000, credit purchases ₦160,000, payments ₦150,000. Closing creditors = | ₦50,000 | ₦30,000 ~ ₦350,000 ~ ₦190,000 | 40 + 160 − 150.
+Q Interest charged on overdue customer accounts goes on the… | debit side of the sales ledger control account | credit side ~ purchases control ~ cash book only | It increases debtors.
+Q Cash sales are entered in the sales ledger control account… | not at all | on the debit side ~ on the credit side ~ on both sides | Only credit sales go in.
+Q The opening balance of a sales ledger control account is normally a… | debit | credit ~ zero ~ contra | Debtors are assets.
+Q The opening balance of a purchases ledger control account is normally a… | credit | debit ~ zero ~ contra | Creditors are liabilities.
+Q Figures for control accounts come mainly from the… | books of original entry | balance sheet ~ trial balance only ~ bank statement only | Day books give totals.
+Q If the control account total differs from the ledger list, it shows… | an error somewhere | a profit ~ a loss ~ nothing | Disagreement signals errors.
+# partnership-accounts
+P Partners’ salaries are shown in the… | appropriation account | trading account ~ balance sheet only ~ cash book | Placement. | Appropriation.
+P Under the Partnership Act with no agreement, interest on a partner’s loan is… | 5% per annum | 10% ~ 0% ~ 2% | Rule. | 5%.
+P A partner’s capital account usually stays… | fixed | changing every month ~ negative ~ empty | Fixed capital. | Fixed.
+P Interest on drawings is ___ the partners’ profit share. | deducted from | added to ~ ignored in ~ doubled in | Effect. | Reduces share.
+P Capital ₦100,000 at 10% interest gives interest on capital of… | ₦10,000 | ₦1,000 ~ ₦100,000 ~ ₦110,000 | Calculation. | 10%.
+P Goodwill is… | the value of a business’s reputation | a fixed machine ~ cash in hand ~ a liability | Meaning. | Reputation.
+P Profit ₦120,000 shared 3:1 gives the second partner… | ₦30,000 | ₦90,000 ~ ₦40,000 ~ ₦60,000 | ¼ share. | 120 ÷ 4.
+P A sleeping partner… | contributes capital but does not manage | manages daily ~ has no capital ~ is an employee | Types. | Silent.
+P The maximum number of partners in an ordinary partnership (CAMA) is usually… | 20 | 2 ~ 100 ~ 7 | Law. | 20.
+P A partner’s current account debit balance means… | drawings exceeded their profit share | a large profit ~ a loan to the firm ~ a fixed capital | Meaning. | Overdrawn.
+Q Without an agreement, interest on capital is… | not allowed | 5% ~ 10% ~ 20% | The Act gives none.
+Q Profit ₦150,000 shared 3:2 gives the first partner… | ₦90,000 | ₦60,000 ~ ₦75,000 ~ ₦100,000 | 3/5 × 150,000.
+Q Partners’ salaries are… | an appropriation of profit | an expense in the trading account ~ a liability ~ a current asset | They share out profit.
+Q The document setting partnership terms is the… | partnership deed | memorandum of association ~ prospectus ~ invoice | The deed holds the agreement.
+Q Drawings ₦20,000 charged at 5% interest gives… | ₦1,000 | ₦100 ~ ₦2,000 ~ ₦10,000 | 5% × 20,000.
+Q A partner’s salary increases their… | current account | capital account ~ drawings account ~ suspense | Salaries are credited to current accounts.
+Q Interest on capital is ___ in the partner’s current account. | credited | debited ~ ignored ~ halved | It is a share of profit.
+Q A partner with unlimited liability is a… | general partner | limited partner ~ shareholder ~ debenture holder | General partners are fully liable.
+# public-sector-accounting-basics
+P Building a new road is… | capital expenditure | recurrent expenditure ~ revenue ~ a loan repayment | Types. | Capital.
+P Government accounts are mainly prepared by the… | Accountant-General | Auditor-General ~ Senate President ~ CBN Governor | Officers. | Accountant-General.
+P The budget is presented to the National Assembly by the… | President | Auditor-General ~ Chief Justice ~ CBN Governor | Process. | President.
+P Recurrent expenditure includes… | salaries and overheads | building bridges ~ buying land ~ constructing dams | Types. | Running costs.
+P Taxes collected by FIRS are a source of… | government revenue | private profit ~ capital expenditure ~ loans | Revenue. | Revenue.
+P Public sector accounting differs from private because its main aim is… | service, not profit | profit only ~ dividends ~ share capital | Aim. | Service.
+P A supplementary budget is passed when… | extra spending is needed during the year | there is a profit ~ the year ends ~ taxes are cancelled | Budget. | Extra spending.
+P The Public Accounts Committee examines… | the Auditor-General’s report | private companies’ shares ~ bank loans ~ school fees | Oversight. | Audit reports.
+P A warrant authorises… | release of funds for spending | arrest of officials ~ sale of shares ~ printing money | Control. | Release funds.
+P Government revenue includes… | taxes, royalties and fees | dividends paid ~ salaries paid ~ subsidies paid | Revenue. | Taxes.
+Q Payment of pensions is… | recurrent expenditure | capital expenditure ~ revenue ~ a capital receipt | Pensions are a running cost.
+Q The officer who signs government payment vouchers before release is the… | accounting officer (permanent secretary) | Auditor-General ~ Senate President ~ CBN Governor | Accounting officers control votes.
+Q Oil royalties paid to government are… | revenue | expenditure ~ liabilities ~ drawings | Royalties are income to government.
+Q Building a hospital is… | capital expenditure | recurrent expenditure ~ revenue ~ a grant received | It creates a lasting asset.
+Q The main aim of public sector accounting is… | accountability for public funds | maximising profit ~ paying dividends ~ selling shares | Stewardship of public money.
+Q The legislature that approves the federal budget is the… | National Assembly | Supreme Court ~ FEC ~ State House of Assembly | The NASS passes the Appropriation Act.
+Q A budget deficit occurs when… | expenditure exceeds revenue | revenue exceeds expenditure ~ both are equal ~ no taxes are paid | Spending is more than income.
+Q The Fiscal Responsibility Act aims to… | promote prudent management of public funds | ban taxes ~ end budgets ~ close ministries | It encourages discipline.
+# accounting-concepts-and-conventions
+P Recording revenue when goods are sold (not when cash is received) follows the… | realisation concept | going concern ~ entity ~ consistency | Concept. | Realisation.
+P Ignoring very small items such as a stapler as assets follows… | materiality | consistency ~ dual aspect ~ entity | Convention. | Materiality.
+P Disclosing all important information in accounts follows… | full disclosure | prudence ~ consistency ~ entity | Convention. | Disclosure.
+P The matching concept matches… | revenue with related expenses in the same period | debits with credits ~ assets with capital ~ cash with bank | Concept. | Revenue/expenses.
+P The accounting period concept means accounts are prepared for… | fixed periods, usually a year | the life of the business only ~ every day ~ no set period | Concept. | Periods.
+P Treating the owner’s personal car as not a business asset follows the… | business entity concept | going concern ~ materiality ~ prudence | Concept. | Entity.
+P Valuing stock at the lower of cost and NRV follows… | prudence | realisation ~ going concern ~ entity | Convention. | Prudence.
+P Objectivity means accounts are based on… | verifiable evidence | personal opinions ~ guesses ~ rumours | Concept. | Evidence.
+P Recording only items that can be valued in money follows the… | money measurement concept | dual aspect ~ going concern ~ consistency | Concept. | Money.
+P Accruals concept records expenses when… | they are incurred | they are paid only ~ the year ends ~ the owner decides | Concept. | Incurred.
+Q Charging wages owed at year end in this year’s accounts follows the… | accruals (matching) concept | entity concept ~ materiality ~ money measurement | Expenses match the period.
+Q Not recording staff skill as an asset follows… | money measurement | going concern ~ realisation ~ consistency | Skill can’t be valued in money.
+Q Recording a sale when goods are delivered to the buyer follows… | realisation | prudence ~ entity ~ dual aspect | Revenue is realised on delivery.
+Q Recording a ₦50,000 loan as both an increase in cash and a liability shows the… | dual aspect concept | materiality ~ prudence ~ realisation | Two sides of one transaction.
+Q Not revaluing land upwards for a higher market price follows… | the historical cost concept | realisation ~ materiality ~ entity | Assets stay at cost.
+Q Preparing yearly accounts for a business follows the… | periodicity (accounting period) concept | entity concept ~ dual aspect ~ materiality | Accounts cover fixed periods.
+Q The owner’s private school fees paid from business funds are treated as… | drawings | a business expense ~ capital ~ a liability | Entity concept separates them.
+Q Showing contingent liabilities in notes follows… | full disclosure | materiality ~ entity ~ realisation | Users need full information.
+# source-documents-and-books-of-original-entry
+P Cash and cheque receipts and payments are first recorded in the… | cash book | sales day book ~ journal proper ~ purchases day book | Books. | Cash book.
+P The source document for a credit purchase is the… | invoice received from the supplier | receipt ~ credit note issued ~ cheque | Documents. | Purchase invoice.
+P Goods returned to suppliers are recorded in the… | returns outwards day book | returns inwards day book ~ sales day book ~ cash book | Books. | Returns outwards.
+P Correcting an error is recorded in the… | general journal | sales day book ~ cash book ~ purchases day book | Books. | Journal.
+P Opening entries of a new business are recorded in the… | general journal | sales day book ~ petty cash book ~ returns book | Books. | Journal.
+P A narration in the journal… | explains the entry | gives the total ~ shows the bank balance ~ lists debtors | Journal. | Explanation.
+P Totals of the sales day book are posted to the… | credit of the sales account | debit of the sales account ~ cash book ~ capital account | Posting. | Credit sales.
+P Totals of the purchases day book are posted to the… | debit of the purchases account | credit of the purchases account ~ sales account ~ cash book | Posting. | Debit purchases.
+P Small office expenses are recorded in the… | petty cash book | sales day book ~ returns day book ~ journal proper | Books. | Petty cash.
+P A pay-in slip is used when… | depositing money into a bank | buying goods on credit ~ returning goods ~ paying wages in cash | Documents. | Deposits.
+Q Credit sales are first recorded in the… | sales day book | purchases day book ~ cash book ~ ledger | Sales day book lists credit sales.
+Q Writing off a bad debt is first recorded in the… | general journal | sales day book ~ cash book ~ returns day book | Unusual items go in the journal.
+Q A credit note received from a supplier is entered in the… | returns outwards day book | returns inwards day book ~ sales day book ~ cash book | It records goods we returned.
+Q The source document for a cash payment by cheque is the… | cheque counterfoil | sales invoice ~ debit note ~ statement | The counterfoil is the record.
+Q Each entry in a day book is later posted to the… | ledger | trial balance directly ~ balance sheet ~ bank | Day books feed the ledger.
+Q Which book is both a book of original entry and a ledger account? | cash book | sales day book ~ journal ~ returns day book | The cash book does both.
+Q A credit note issued to a customer is recorded in the… | returns inwards day book | returns outwards day book ~ purchases day book ~ petty cash book | It records goods returned to us.
+Q Selling an old machine on credit is recorded in the… | general journal | sales day book ~ purchases day book ~ returns day book | Non-stock credit sales go in the journal.
+# three-column-cash-book-and-discounts
+P The three columns of a three-column cash book are discount, cash and… | bank | sales ~ purchases ~ capital | Structure. | Bank.
+P Withdrawing cash from the bank for office use is recorded… | as a contra entry | only in the bank column ~ only in the cash column ~ in the journal | Contra. | Contra.
+P Total discount allowed is posted to the… | debit of the discount allowed account | credit of the discount allowed account ~ sales account ~ capital | Posting. | Expense debit.
+P Total discount received is posted to the… | credit of the discount received account | debit ~ purchases ~ cash | Posting. | Income credit.
+P A customer owing ₦10,000 pays ₦9,500. Discount allowed is… | ₦500 | ₦9,500 ~ ₦10,000 ~ ₦950 | Calculation. | 10,000 − 9,500.
+P A credit balance in the bank column means… | an overdraft | cash at bank ~ a profit ~ an error | Meaning. | Overdraft.
+P The letter "c" beside a cash book entry means… | contra | cash only ~ credit ~ cancelled | Symbol. | Contra.
+P Cash discount is given to encourage… | prompt payment | bulk buying ~ late payment ~ returns | Purpose. | Prompt payment.
+P Trade discount is… | not recorded in the books | recorded in the cash book ~ income ~ an expense | Discount types. | Not recorded.
+P The cash column can never have… | a credit balance | a debit balance ~ receipts ~ payments | Rule. | Can’t spend more cash than held.
+Q Paying a creditor ₦9,600 to settle ₦10,000 gives discount received of… | ₦400 | ₦9,600 ~ ₦10,000 ~ ₦960 | 10,000 − 9,600.
+Q Receiving a cheque from a customer is recorded on the… | debit side, bank column | credit side, bank column ~ debit side, cash column ~ credit side, cash column | Money into bank.
+Q Paying rent by cheque is recorded on the… | credit side, bank column | debit side, bank column ~ credit side, cash column ~ debit side, discount column | Money out of bank.
+Q Discount allowed appears in the profit and loss account as… | an expense | income ~ a liability ~ capital | It reduces profit.
+Q Total of the discount allowed column is posted to the ledger… | periodically as a total | after every sale individually ~ never ~ to the bank statement | Discount columns are memorandum totals.
+Q Trade discount is given for… | buying in bulk or to traders | prompt payment ~ late payment ~ returns | Trade discount reduces list price.
+Q List price ₦50,000 with 10% trade discount; invoice value is… | ₦45,000 | ₦50,000 ~ ₦5,000 ~ ₦55,000 | 50,000 − 5,000.
+Q A contra entry affects… | both cash and bank columns | the ledger only ~ the discount column only ~ sales | It moves money between them.
+# bank-reconciliation-statement
+P Interest credited by the bank should be added to the… | cash book | bank statement ~ sales account ~ trial balance | Update. | Cash book.
+P Standing order payments not yet in the cash book should be… | deducted in the cash book | added to the bank statement ~ ignored ~ added to the cash book | Update. | Deduct.
+P A credit transfer from a customer directly into the bank should be… | added to the cash book | deducted from the cash book ~ ignored ~ added to the bank statement | Update. | Add.
+P A bank reconciliation statement explains… | differences between the cash book and bank statement | profit and loss ~ stock ~ partnership shares | Purpose. | Differences.
+P Bank statement ₦50,000; unpresented cheques ₦8,000. Adjusted balance = | ₦42,000 | ₦58,000 ~ ₦50,000 ~ ₦8,000 | Calculation. | Deduct.
+P Bank statement ₦30,000; uncredited lodgements ₦5,000. Adjusted balance = | ₦35,000 | ₦25,000 ~ ₦30,000 ~ ₦5,000 | Calculation. | Add.
+P A debit balance in the cash book bank column means… | money in the bank | an overdraft ~ a loss ~ an error | Meaning. | Positive balance.
+P On a bank statement, deposits appear on the… | credit side | debit side ~ both sides ~ neither | Bank view. | Credit.
+P Dividends received directly by the bank should be… | added to the cash book | deducted from the cash book ~ ignored ~ added to the bank statement | Update. | Add.
+P Errors made by the bank should be… | adjusted in the reconciliation statement | entered in the cash book ~ ignored ~ written off | Correction. | Reconciliation.
+Q Bank charges not yet in the cash book are… | deducted from the cash book balance | added to the cash book ~ added to the bank statement ~ ignored | They reduce money in bank.
+Q Bank statement ₦80,000; unpresented cheques ₦12,000; uncredited lodgements ₦7,000. Cash book balance = | ₦75,000 | ₦85,000 ~ ₦99,000 ~ ₦61,000 | 80 − 12 + 7.
+Q The bank statement is prepared by the… | bank | customer ~ auditor ~ supplier | The bank sends it.
+Q A dishonoured cheque is ___ in the cash book. | deducted | added ~ ignored ~ doubled | The money was not received.
+Q Why do timing differences occur? | entries are recorded at different times by the business and bank | the bank is always wrong ~ the business is always wrong ~ there is fraud | Timing causes differences.
+Q A direct debit not yet recorded in the cash book should be… | deducted from the cash book | added to the cash book ~ added to the bank statement ~ ignored | It reduces the balance.
+Q Withdrawals appear on the bank statement on the… | debit side | credit side ~ both ~ neither | From the bank’s view, withdrawals are debits.
+Q Bank reconciliation helps to… | detect errors and fraud | calculate depreciation ~ value stock ~ pay dividends | It checks agreement.
+# errors-and-suspense-accounts
+P Buying a van and debiting the motor expenses account is an error of… | principle | commission ~ omission ~ original entry | Type. | Principle.
+P ₦3,560 entered as ₦3,650 in both accounts is an error of… | original entry | commission ~ principle ~ omission | Type. | Wrong figure.
+P Errors that affect the trial balance include… | single-sided entries | errors of omission ~ errors of principle ~ compensating errors | Effect. | One-sided.
+P A suspense account is opened when… | the trial balance does not agree | profit is high ~ a partner joins ~ a debt is paid | Use. | Disagreement.
+P If debit total exceeds credit total by ₦500, suspense is… | credited with ₦500 | debited with ₦500 ~ ignored ~ closed | Suspense. | Credit.
+P Corrections are made through the… | general journal | sales day book ~ cash book only ~ petty cash book | Method. | Journal.
+P Undercasting the sales day book by ₦1,000 affects the… | trial balance | nothing ~ the bank only ~ the cash book only | Effect. | Affects TB.
+P Correcting an error may change… | net profit | the business name ~ the owner ~ the auditor | Effect. | Profit.
+P An error of complete reversal has… | correct amount, wrong sides | wrong amount ~ no entry ~ wrong person | Meaning. | Swapped sides.
+P Correcting an error of omission requires… | entering the full transaction | a suspense account ~ cancelling the account ~ nothing | Fix. | Enter it.
+Q Correcting a sale posted to the wrong customer requires… | a journal entry between the two customer accounts | a suspense account ~ a new invoice ~ nothing | The trial balance was unaffected.
+Q Which error does NOT affect the trial balance? | error of principle | single entry ~ wrong addition in one account ~ transposition on one side only | Both sides are still equal.
+Q If credits exceed debits by ₦2,000, suspense is… | debited with ₦2,000 | credited with ₦2,000 ~ ignored ~ closed | Debit makes them equal.
+Q Rent ₦5,000 recorded only in the cash book is… | a single-entry error | a compensating error ~ an error of principle ~ an error of omission | Only one side was posted.
+Q Posting a ₦200 payment to the credit of the creditor’s account instead of the debit is… | a single-sided error affecting the trial balance | an error of principle ~ an error of omission ~ a compensating error | Both entries are now credits.
+Q When all errors are corrected, the suspense account should… | have a zero balance | grow larger ~ become capital ~ become a liability | Suspense closes out.
+Q A transposition error is when… | digits are swapped | an entry is omitted ~ the wrong account is used ~ sides are reversed | 54 becomes 45.
+Q Correcting an understated expense ___ net profit. | reduces | increases ~ does not change ~ doubles | More expense, less profit.
+# depreciation-of-fixed-assets
+P Cost ₦600,000, residual ₦60,000, life 6 years. Straight-line depreciation = | ₦90,000 | ₦100,000 ~ ₦60,000 ~ ₦110,000 | Formula. | 540,000 ÷ 6.
+P Reducing balance 10% on ₦500,000. Year 1 depreciation = | ₦50,000 | ₦5,000 ~ ₦45,000 ~ ₦500,000 | 10%. | 50,000.
+P Depreciation is caused by… | wear and tear, time and obsolescence | inflation only ~ profit ~ sales | Causes. | Wear.
+P Accumulated depreciation is shown in the balance sheet… | deducted from the asset’s cost | as income ~ as a current asset ~ as capital | Presentation. | Deducted.
+P Land is usually… | not depreciated | depreciated at 50% ~ written off yearly ~ an expense | Exception. | Not depreciated.
+P Sold for ₦70,000; NBV ₦50,000. Result: | profit ₦20,000 | loss ₦20,000 ~ profit ₦70,000 ~ loss ₦50,000 | Disposal. | Gain.
+P Sold for ₦30,000; NBV ₦45,000. Result: | loss ₦15,000 | profit ₦15,000 ~ loss ₦30,000 ~ profit ₦45,000 | Disposal. | Loss.
+P Becoming out of date due to new technology is… | obsolescence | wear and tear ~ depletion ~ appreciation | Cause. | Obsolescence.
+P Depreciation of a mine due to extraction is… | depletion | obsolescence ~ appreciation ~ inflation | Cause. | Depletion.
+P The reducing balance method charges… | more depreciation in early years | equal amounts yearly ~ more in later years ~ nothing | Pattern. | Front-loaded.
+Q Cost ₦400,000, no residual, 5 years straight line. Annual depreciation = | ₦80,000 | ₦100,000 ~ ₦40,000 ~ ₦400,000 | 400,000 ÷ 5.
+Q Reducing balance 25% on ₦80,000. Year 1 depreciation = | ₦20,000 | ₦25,000 ~ ₦60,000 ~ ₦8,000 | 25% × 80,000.
+Q Year 2 at 25% reducing balance (from ₦80,000) = | ₦15,000 | ₦20,000 ~ ₦25,000 ~ ₦60,000 | 25% × 60,000.
+Q The account that records the sale of a fixed asset is the… | disposal account | suspense account ~ drawings account ~ sales account | Disposal shows gain or loss.
+Q The straight-line method charges… | the same amount every year | more in early years ~ more in later years ~ nothing | Equal charges.
+Q Depreciation is entered in the P&L as… | an expense | income ~ a liability ~ capital | It reduces profit.
+Q Estimated value at the end of an asset’s life is its… | residual (scrap) value | book value ~ cost ~ market price | Residual value.
+Q Cost ₦200,000; accumulated depreciation ₦120,000. NBV = | ₦80,000 | ₦320,000 ~ ₦120,000 ~ ₦200,000 | 200 − 120.
+# accruals-and-prepayments
+P Rent paid ₦120,000 includes ₦20,000 for next year. P&L rent charge = | ₦100,000 | ₦140,000 ~ ₦120,000 ~ ₦20,000 | Deduct prepayment. | 100,000.
+P Commission earned but not yet received is… | accrued income | prepaid income ~ an expense ~ a liability | Terms. | Accrued income.
+P Accrued expenses appear in the balance sheet as… | current liabilities | current assets ~ fixed assets ~ capital | Presentation. | Liability.
+P Accrued income appears in the balance sheet as a… | current asset | current liability ~ fixed asset ~ capital | Presentation. | Asset.
+P Insurance paid ₦36,000 for 12 months; 3 months unexpired. Prepaid = | ₦9,000 | ₦27,000 ~ ₦36,000 ~ ₦3,000 | 3/12. | 9,000.
+P Income received in advance is shown as a… | current liability | current asset ~ expense ~ capital | Presentation. | Liability.
+P Rates paid ₦50,000; ₦10,000 owing. P&L charge = | ₦60,000 | ₦40,000 ~ ₦50,000 ~ ₦10,000 | Add accrual. | 60,000.
+P Rent receivable ₦80,000; ₦20,000 received in advance; P&L income = | ₦60,000 | ₦100,000 ~ ₦80,000 ~ ₦20,000 | Deduct advance. | 60,000.
+P An accrued expense is one that is… | incurred but not yet paid | paid in advance ~ cancelled ~ an asset | Meaning. | Owing.
+P Adjustments for accruals make profit… | more accurate | always bigger ~ always smaller ~ zero | Purpose. | Accuracy.
+Q Electricity paid ₦45,000; ₦5,000 owing. P&L charge = | ₦50,000 | ₦40,000 ~ ₦45,000 ~ ₦5,000 | 45 + 5.
+Q Salaries paid ₦200,000; owing at start ₦10,000; owing at end ₦15,000. P&L charge = | ₦205,000 | ₦200,000 ~ ₦225,000 ~ ₦195,000 | 200 − 10 + 15.
+Q Rent paid ₦60,000 including ₦15,000 for next year. P&L charge = | ₦45,000 | ₦75,000 ~ ₦60,000 ~ ₦15,000 | 60 − 15.
+Q Rent ₦10,000 a month, ₦130,000 paid in the year. Prepaid = | ₦10,000 | ₦130,000 ~ ₦120,000 ~ ₦0 | 130 − 120.
+Q Interest receivable not yet received is… | accrued income | prepaid expense ~ a liability ~ drawings | Earned but not received.
+Q Subscriptions received in advance by a firm are… | a liability | income for this year ~ an asset ~ an expense | They belong to next year.
+Q Insurance ₦24,000 for 12 months; 4 months unexpired. Prepaid = | ₦8,000 | ₦16,000 ~ ₦6,000 ~ ₦4,000 | 4/12 × 24,000.
+Q Ignoring accrued expenses would ___ profit. | overstate | understate ~ not change ~ halve | Expenses would be too low.
+# bad-debts-and-provision-for-doubtful-debts
+P A bad debt is… | a debt that cannot be recovered | a loan to a friend ~ a liability ~ a prepayment | Meaning. | Irrecoverable.
+P Bad debts are charged to the… | profit and loss account | trading account ~ capital account ~ balance sheet only | Placement. | P&L.
+P Debtors ₦60,000, provision 5%. Provision = | ₦3,000 | ₦6,000 ~ ₦300 ~ ₦30,000 | 5% × 60,000. | 3,000.
+P A decrease in provision is ___ the P&L. | credited to | debited to ~ ignored in ~ taken from capital in | Change. | Gain.
+P A bad debt later recovered is credited to… | bad debts recovered account | bad debts account ~ capital ~ sales | Recovery. | Income.
+P The provision is shown in the balance sheet… | deducted from debtors | added to debtors ~ as a liability ~ as an asset | Presentation. | Net debtors.
+P Provision ₦4,000 falls to ₦3,000. P&L effect: | ₦1,000 credit (gain) | ₦1,000 debit ~ ₦3,000 debit ~ ₦4,000 credit | Change. | Decrease.
+P Debtors ₦100,000; bad debts ₦5,000; provision 4% on the rest. Provision = | ₦3,800 | ₦4,000 ~ ₦5,000 ~ ₦3,000 | 4% × 95,000. | 3,800.
+P An aged debtors schedule helps to… | estimate doubtful debts | count stock ~ pay wages ~ value land | Tool. | Ageing.
+P Writing off a bad debt reduces… | debtors | creditors ~ capital directly ~ cash | Effect. | Debtors.
+Q Writing off a bad debt: credit… | the debtor’s account | bad debts account ~ cash ~ sales | The debt is removed.
+Q Debtors ₦90,000, provision 5%. Provision = | ₦4,500 | ₦9,000 ~ ₦450 ~ ₦45,000 | 5% × 90,000.
+Q Provision rising from ₦3,000 to ₦4,500 charges P&L with… | ₦1,500 | ₦4,500 ~ ₦3,000 ~ ₦7,500 | Only the increase.
+Q A provision for doubtful debts is created because… | some debtors may not pay | all debtors will pay ~ profit is too low ~ sales are all cash | Prudence anticipates losses.
+Q Debtors ₦50,000 less provision ₦2,500 appear in the balance sheet as… | ₦47,500 | ₦52,500 ~ ₦50,000 ~ ₦2,500 | Net figure.
+Q Bad debts recovered are treated as… | income | an expense ~ a liability ~ capital | They increase profit.
+Q A provision for doubtful debts is classed as a… | valuation adjustment to debtors | current liability ~ fixed asset ~ income | It reduces debtors' value.
+Q Which is NOT a likely cause of bad debts? | customers paying early | customer bankruptcy ~ customer death without estate ~ customer disappearing | Early payers aren’t bad debts.
+# incomplete-records-and-single-entry
+P Single entry is… | an incomplete system of recording | full double entry ~ an audit ~ a tax return | Meaning. | Incomplete.
+P Opening capital ₦200,000, closing ₦260,000, drawings ₦30,000, no new capital. Profit = | ₦90,000 | ₦60,000 ~ ₦30,000 ~ ₦290,000 | Formula. | 260 − 200 + 30.
+P Missing credit sales can be found using a… | total debtors (sales ledger control) account | bank reconciliation ~ trial balance only ~ journal | Technique. | Control account.
+P Cost ₦400, mark-up 25%. Gross profit = | ₦100 | ₦80 ~ ₦125 ~ ₦25 | 25% of cost. | 100.
+P Margin 25% equals a mark-up of… | 33⅓% | 25% ~ 20% ~ 50% | Conversion. | 1/3.
+P Mark-up 50% equals a margin of… | 33⅓% | 50% ~ 25% ~ 100% | Conversion. | 1/3.
+P Small traders often keep incomplete records because… | they lack accounting knowledge | they have too much time ~ the law requires it ~ banks insist | Reason. | Knowledge.
+P Closing capital ₦150,000; opening ₦120,000; capital introduced ₦10,000; drawings 0. Profit = | ₦20,000 | ₦30,000 ~ ₦40,000 ~ ₦10,000 | Formula. | 150 − 120 − 10.
+P A disadvantage of single entry is that it… | cannot detect errors easily | is too detailed ~ is required by law ~ shows full ledgers | Problem. | No check.
+P Total creditors account helps find missing… | credit purchases | cash sales ~ drawings ~ depreciation | Technique. | Purchases.
+Q Opening capital ₦100,000, closing ₦140,000, drawings ₦20,000. Profit = | ₦60,000 | ₦40,000 ~ ₦20,000 ~ ₦160,000 | 140 − 100 + 20.
+Q Cost ₦800, mark-up 25%. Selling price = | ₦1,000 | ₦600 ~ ₦825 ~ ₦1,200 | 800 + 200.
+Q Selling price ₦500, margin 30%. Cost = | ₦350 | ₦150 ~ ₦500 ~ ₦650 | 500 − 150.
+Q Opening capital is found from the… | opening statement of affairs | closing trial balance ~ cash book only ~ bank statement | Statement of affairs gives capital.
+Q Assets ₦380,000, liabilities ₦95,000. Capital = | ₦285,000 | ₦475,000 ~ ₦95,000 ~ ₦380,000 | 380 − 95.
+Q Profit by capital comparison also deducts… | new capital introduced | drawings ~ depreciation ~ discounts | New capital isn’t profit.
+Q Margin 20% equals a mark-up of… | 25% | 20% ~ 16⅔% ~ 33⅓% | 20/80 = 25%.
+Q Cash sales may be missing when… | takings are not recorded daily | everything is banked ~ an auditor checks ~ double entry is used | Poor records lose sales.
+# manufacturing-accounts
+P Direct labour is… | wages of workers who make the product | salaries of office staff ~ rent of factory ~ advertising | Cost. | Direct wages.
+P Direct materials ₦300,000, direct labour ₦200,000, direct expenses ₦20,000. Prime cost = | ₦520,000 | ₦500,000 ~ ₦320,000 ~ ₦220,000 | Sum. | 520,000.
+P Factory overheads are… | indirect production costs | direct materials ~ selling costs ~ office salaries | Cost. | Indirect.
+P Depreciation of factory machinery is a… | factory overhead | prime cost ~ selling expense ~ administration expense | Cost. | Overhead.
+P Opening WIP ₦30,000, closing WIP ₦20,000. Adjustment to factory cost: | add ₦10,000 | deduct ₦10,000 ~ add ₦50,000 ~ no change | WIP. | Net decrease adds.
+P Royalties paid per unit produced are… | direct expenses | indirect expenses ~ selling expenses ~ income | Cost. | Direct.
+P Raw materials consumed = opening stock + purchases − … | closing stock of raw materials | sales ~ WIP ~ finished goods | Formula. | Closing stock.
+P Office salaries go in the… | profit and loss account | manufacturing account ~ trading account ~ balance sheet | Placement. | P&L.
+P A manufacturing account is prepared by… | firms that make goods | retailers only ~ clubs ~ banks | Use. | Manufacturers.
+P Factory supervisor’s salary is a… | factory overhead | direct labour ~ selling expense ~ prime cost | Cost. | Indirect labour.
+Q Opening raw materials ₦50,000, purchases ₦300,000, closing ₦40,000. Raw materials consumed = | ₦310,000 | ₦390,000 ~ ₦290,000 ~ ₦350,000 | 50 + 300 − 40.
+Q Factory power and lighting is a… | factory overhead | direct material ~ selling expense ~ income | It is indirect.
+Q Prime cost is the total of… | direct costs | indirect costs ~ selling costs ~ all expenses | Direct materials, labour and expenses.
+Q Carriage on raw materials is added to… | raw material purchases | selling expenses ~ office expenses ~ sales | It is part of material cost.
+Q Wages of machine operators are… | direct labour | indirect labour ~ selling expenses ~ administration | They make the product.
+Q Closing work in progress appears in the balance sheet as a… | current asset | liability ~ fixed asset ~ expense | It is inventory.
+Q Advertising costs go in the… | profit and loss account | manufacturing account ~ trading account ~ prime cost | Selling costs are not production.
+Q Factory cost ₦800,000 for 10,000 units gives cost per unit of… | ₦80 | ₦8 ~ ₦800 ~ ₦8,000 | 800,000 ÷ 10,000.
+# departmental-and-branch-accounts
+P Lighting costs are often apportioned by… | floor area or number of light points | sales value ~ number of customers ~ capital | Basis. | Area.
+P Advertising is usually apportioned by… | sales | floor area ~ staff numbers ~ machines | Basis. | Sales.
+P Insurance of stock is usually apportioned by… | average stock value | floor area ~ staff numbers ~ sales | Basis. | Stock.
+P Department A sales ₦300,000, B ₦100,000; advertising ₦40,000. A’s share = | ₦30,000 | ₦10,000 ~ ₦20,000 ~ ₦40,000 | Ratio 3:1. | 30,000.
+P Departmental accounts show the… | profit of each department | total profit only ~ cash only ~ taxes | Purpose. | Departments.
+P A branch that keeps no full books is a… | dependent branch | independent branch ~ head office ~ subsidiary company | Type. | Dependent.
+P Goods sent to branch at selling price are recorded in a… | branch stock account | sales account ~ capital ~ journal only | Method. | Branch stock.
+P Goods returned from branch to head office are… | credited to the branch stock account | debited to sales ~ ignored ~ added to capital | Entry. | Credit.
+P Wages of workers in one department only are… | charged directly to that department | shared equally ~ ignored ~ charged to all | Allocation. | Direct.
+P Staff welfare costs are usually apportioned by… | number of employees | sales ~ floor area ~ stock | Basis. | Staff.
+Q Department X has 30 staff and Y 10. Canteen cost ₦80,000. X’s share = | ₦60,000 | ₦20,000 ~ ₦40,000 ~ ₦80,000 | 3:1.
+Q Rent ₦90,000; areas 300 m² and 600 m². Larger department’s share = | ₦60,000 | ₦30,000 ~ ₦45,000 ~ ₦90,000 | 600/900 × 90,000.
+Q Insurance on machinery is usually apportioned by… | value of machinery | sales ~ staff numbers ~ customers | Insure what is valued.
+Q A department making a loss may still be kept because it… | contributes to fixed costs or attracts customers | always loses ~ has no sales ~ wastes stock | Contribution matters.
+Q An independent branch… | keeps its own full books | keeps no books ~ is head office ~ never trades | Independent branches account for themselves.
+Q Goods stolen at a branch are credited to the… | branch stock account | sales account ~ capital account ~ purchases account | They reduce branch stock.
+Q Apportionment means… | sharing a common cost on a fair basis | ignoring costs ~ charging only one department ~ doubling costs | Fair sharing.
+Q Which cost can be charged directly to one department? | its own sales staff wages | building rent ~ general lighting ~ general manager’s salary | Direct costs belong to one department.
+# non-profit-organisations
+P A surplus in an income and expenditure account is… | excess of income over expenditure | excess of expenditure over income ~ cash balance ~ capital | Terms. | Surplus.
+P Members’ annual fees are called… | subscriptions | sales ~ dividends ~ rent | Terms. | Subscriptions.
+P The receipts and payments account opening balance shows… | cash and bank at the start | accumulated fund ~ surplus ~ deficit | Meaning. | Cash.
+P Depreciation appears in the… | income and expenditure account | receipts and payments account ~ cash book ~ bar trading account | Placement. | I&E.
+P Life membership fees are usually… | spread over several years or capitalised | all income this year ~ ignored ~ treated as a loan | Treatment. | Spread.
+P Subscriptions received in advance are… | a current liability | income this year ~ a current asset ~ capital | Treatment. | Liability.
+P A non-profit organisation’s main aim is to… | serve members | make profit for owners ~ pay dividends ~ sell shares | Aim. | Service.
+P Donations for a building fund are usually… | capitalised | income this year ~ ignored ~ expenses | Treatment. | Capital.
+P The opening accumulated fund equals… | opening assets − opening liabilities | cash received ~ surplus ~ subscriptions | Calculation. | Net assets.
+P Receipts and payments account includes… | both capital and revenue items | revenue items only ~ depreciation ~ accruals | Content. | All cash.
+Q Subscriptions due: received ₦40,000, owing at end ₦5,000, none owing at start or prepaid. Income = | ₦45,000 | ₦35,000 ~ ₦40,000 ~ ₦5,000 | 40 + 5.
+Q The income and expenditure account follows the… | accruals concept | cash basis only ~ entity concept only ~ materiality only | It records income earned.
+Q An excess of income over expenditure increases the… | accumulated fund | liabilities ~ subscriptions owed ~ deficit | Surplus adds to the fund.
+Q Which club is a non-profit organisation? | a sports club | a bank ~ a supermarket ~ a manufacturer | Clubs serve members.
+Q A deficit is ___ from the accumulated fund. | deducted | added ~ ignored ~ doubled | Losses reduce the fund.
+Q Buying sports equipment is a… | capital expenditure | revenue income ~ subscription ~ deficit | It is an asset.
+Q Prize money paid out at competitions is a… | revenue expenditure | capital expenditure ~ income ~ liability | It is a running cost.
+Q Subscriptions owing by members are shown in the balance sheet as… | a current asset | a current liability ~ capital ~ an expense | Members owe the club.
+# company-accounts-and-share-capital
+P Ordinary shareholders… | own the company and vote | receive fixed interest ~ are creditors ~ cannot vote ever | Rights. | Owners.
+P Preference shareholders usually… | receive a fixed dividend before ordinary shareholders | vote on everything ~ have no dividend ~ are lenders | Rights. | Fixed dividend.
+P Debenture interest is… | an expense charged before profit | an appropriation of profit ~ a dividend ~ a reserve | Treatment. | Expense.
+P Issued share capital is the… | amount of shares actually issued | maximum allowed ~ unpaid capital ~ debentures | Terms. | Issued.
+P Retained profits are kept in… | reserves | debentures ~ liabilities ~ preference shares | Terms. | Reserves.
+P A company is a separate legal entity, so shareholders have… | limited liability | unlimited liability ~ no rights ~ personal debts for the company | Feature. | Limited.
+P 100,000 ordinary shares of ₦1 at 10% dividend. Dividend = | ₦10,000 | ₦1,000 ~ ₦100,000 ~ ₦110,000 | Calculation. | 10,000.
+P The amount paid for shares above nominal value is credited to… | share premium | share capital ~ debentures ~ revenue | Terms. | Premium.
+P A rights issue offers shares to… | existing shareholders | the general public only ~ debenture holders ~ creditors | Terms. | Existing.
+P A bonus issue gives shareholders… | free shares from reserves | cash ~ debentures ~ loans | Terms. | Free shares.
+Q Who are creditors of a company? | debenture holders | ordinary shareholders ~ preference shareholders ~ directors as owners | Debentures are loans.
+Q 50,000 shares of ₦2 issued at ₦2.50. Share premium = | ₦25,000 | ₦125,000 ~ ₦100,000 ~ ₦50,000 | 50,000 × 0.50.
+Q Corporation tax is shown in the… | income statement (P&L appropriation) | trading account ~ cash book ~ share register | Tax reduces profit after tax.
+Q The document setting a company’s external relationships (name, objects, capital) is the… | memorandum of association | articles of association ~ prospectus ~ partnership deed | The memorandum sets objects.
+Q The document inviting the public to buy shares is the… | prospectus | memorandum ~ debenture ~ invoice | Prospectus advertises shares.
+Q Dividends paid to shareholders are… | an appropriation of profit | an expense ~ a liability always ~ capital | Dividends share out profit.
+Q Which shareholders bear the highest risk? | ordinary shareholders | preference shareholders ~ debenture holders ~ bank lenders | They are paid last.
+Q Called-up capital is the part of issued capital… | that shareholders have been asked to pay | that is unpaid forever ~ that is a debt ~ that is authorised only | Called-up = requested.
+# interpretation-of-accounts-ratios
+P Current assets ₦120,000, current liabilities ₦60,000. Current ratio = | 2 : 1 | 1 : 2 ~ 3 : 1 ~ 1 : 1 | Ratio. | 120:60.
+P Net profit ₦30,000, sales ₦150,000. Net profit margin = | 20% | 30% ~ 50% ~ 5% | Ratio. | 30/150.
+P Current assets ₦90,000 (stock ₦30,000), current liabilities ₦40,000. Acid test = | 1.5 : 1 | 2.25 : 1 ~ 0.75 : 1 ~ 3 : 1 | Ratio. | 60:40.
+P Liquidity ratios measure… | ability to pay short-term debts | long-term profit ~ share price ~ staff numbers | Type. | Liquidity.
+P A high stock turnover usually means… | stock sells quickly | stock is slow ~ losses ~ fraud | Meaning. | Fast-moving.
+P Debtors ₦30,000, credit sales ₦360,000. Debtor collection period ≈ | 30 days | 60 days ~ 12 days ~ 90 days | (30/360) × 360. | 1 month.
+P Gearing measures… | the proportion of borrowed capital | stock speed ~ gross profit ~ sales growth | Type. | Debt.
+P Net profit ₦50,000, capital employed ₦250,000. ROCE = | 20% | 25% ~ 50% ~ 5% | Ratio. | 50/250.
+P A falling gross profit margin may result from… | rising cost of goods | higher selling prices ~ lower purchase prices ~ less theft | Cause. | Costs up.
+P Ratios are useful for… | comparing performance over time and with others | replacing accounts ~ calculating tax only ~ paying wages | Use. | Comparison.
+Q Current assets ₦200,000, current liabilities ₦100,000. Current ratio = | 2 : 1 | 1 : 2 ~ 1 : 1 ~ 3 : 1 | 200:100.
+Q Gross profit ₦60,000, sales ₦240,000. GP margin = | 25% | 40% ~ 20% ~ 60% | 60/240.
+Q Cost of sales ₦300,000, average stock ₦50,000. Stock turnover = | 6 times | 5 times ~ 3 times ~ 15 times | 300/50.
+Q Current assets ₦80,000 (stock ₦20,000), current liabilities ₦30,000. Acid test = | 2 : 1 | 2.67 : 1 ~ 1 : 2 ~ 0.67 : 1 | 60:30.
+Q Profitability ratios measure… | how well a business earns profit | ability to pay debts ~ number of staff ~ share counts | They assess earnings.
+Q A very high current ratio may suggest… | idle resources | severe liquidity problems ~ fraud always ~ no stock | Too much tied up in current assets.
+Q Net profit ₦18,000, sales ₦120,000. Net profit margin = | 15% | 18% ~ 12% ~ 6% | 18/120.
+Q A limitation of ratio analysis is that it… | uses past data | always predicts the future ~ ignores numbers ~ needs no accounts | Ratios look back.
+# cash-flow-statements
+P Cash flow from operating activities comes from… | the main trading activities | buying land ~ issuing shares ~ repaying loans | Section. | Operations.
+P Selling an old machine appears under… | investing activities | operating activities ~ financing activities ~ not at all | Section. | Investing.
+P Repaying a long-term loan appears under… | financing activities | investing activities ~ operating activities ~ not at all | Section. | Financing.
+P Paying dividends is usually shown under… | financing activities | investing activities ~ operating only ~ not shown | Section. | Financing.
+P A decrease in debtors ___ cash flow. | increases | decreases ~ does not affect ~ halves | Working capital. | More cash collected.
+P A decrease in creditors ___ cash flow. | decreases | increases ~ does not affect ~ doubles | Working capital. | Cash paid out.
+P Net profit ₦50,000 + depreciation ₦10,000 gives operating cash (before working capital) of… | ₦60,000 | ₦40,000 ~ ₦50,000 ~ ₦10,000 | Add back. | 60,000.
+P A business can be profitable but short of cash because… | profits may be tied in debtors and stock | profit is always cash ~ cash is profit ~ depreciation is cash | Concept. | Timing.
+P Taking out a new bank loan appears under… | financing activities | investing activities ~ operating activities ~ not at all | Section. | Financing.
+P Cash flow statements help users to… | assess liquidity | value shares only ~ calculate depreciation ~ count stock | Purpose. | Liquidity.
+Q Buying land appears under… | investing activities | financing activities ~ operating activities ~ not at all | Assets are investments.
+Q An increase in debtors ___ cash flow. | reduces | increases ~ does not affect ~ doubles | Cash is not yet collected.
+Q A decrease in stock ___ cash flow. | increases | reduces ~ does not affect ~ halves | Less cash tied up in stock.
+Q Interest received on investments is often shown under… | investing activities | financing activities ~ only operating ~ not shown | It comes from investments.
+Q Net profit ₦80,000, depreciation ₦15,000, increase in debtors ₦5,000. Operating cash flow = | ₦90,000 | ₦100,000 ~ ₦70,000 ~ ₦80,000 | 80 + 15 − 5.
+Q A loss on sale of an asset is… | added back to profit | deducted from profit ~ shown as cash paid ~ ignored | It is non-cash.
+Q The three sections of a cash flow statement are operating, investing and… | financing | trading ~ appropriation ~ manufacturing | Three standard sections.
+Q Redeeming debentures appears under… | financing activities | investing ~ operating ~ not shown | It repays long-term finance.
+# joint-ventures-and-consignment
+P In a joint venture, profit is shared… | in the agreed ratio | equally always ~ only to one party ~ by the government | Sharing. | Agreed ratio.
+P The consignee is entitled to… | commission | all profit ~ the goods ~ the consignor’s capital | Reward. | Commission.
+P Goods on consignment remain the property of the… | consignor | consignee ~ customer ~ bank | Ownership. | Consignor.
+P Del credere commission is paid to the consignee for… | bearing the risk of bad debts | storing goods ~ transport ~ advertising | Commission. | Bad debt risk.
+P A pro-forma invoice is sent by the… | consignor | consignee ~ customer ~ bank | Documents. | Consignor.
+P Unsold consigned goods are valued at… | cost plus a share of expenses | selling price ~ zero ~ market value only | Valuation. | Cost + costs.
+P A joint venture ends when… | the specific project is completed | the year ends ~ a partner dies only ~ never | Nature. | Project ends.
+P A memorandum joint venture account shows… | total profit of the venture | each party’s capital ~ the balance sheet ~ the bank statement | Method. | Total profit.
+P Consignment expenses paid by the consignor are… | added to the cost of the consignment | deducted from sales ~ ignored ~ paid by customers | Treatment. | Cost.
+P Commission 5% on sales ₦400,000 = | ₦20,000 | ₦4,000 ~ ₦40,000 ~ ₦2,000 | 5%. | 20,000.
+Q Goods sent on consignment are… | not sales | sales to the consignee ~ purchases ~ liabilities | Ownership doesn’t pass.
+Q Commission 4% on sales ₦250,000 = | ₦10,000 | ₦4,000 ~ ₦25,000 ~ ₦1,000 | 4% × 250,000.
+Q In a joint venture, cash introduced by a venturer is… | debited to the joint bank account | credited to sales ~ ignored ~ debited to purchases | It goes into the venture's bank.
+Q The consignee’s expenses are… | reimbursed by the consignor | paid by customers ~ ignored ~ the consignee’s loss always | The consignor bears them.
+Q Profit on consignment = sales − (cost of goods + expenses + … ) | commission | discount received ~ capital ~ drawings | Commission is a cost.
+Q In a joint venture, each venturer’s share of profit is credited to… | their joint venture account | sales ~ capital only ~ suspense | Each records their share.
+Q Unsold goods at the consignee’s premises appear in the consignor’s books as… | stock on consignment | sales ~ debtors ~ expenses | It is still the consignor’s stock.
+Q The consignor sends goods to the consignee in order to… | have them sold on commission | lend them ~ return them ~ destroy them | Consignment is agency selling.
+# stock-valuation
+P Under LIFO, issues are priced at… | the latest purchase prices | the oldest prices ~ average price ~ selling price | Method. | Latest.
+P Weighted average cost = | total cost ÷ total units | latest price ~ oldest price ~ selling price | Method. | Average.
+P In rising prices, FIFO gives ___ closing stock than LIFO. | higher | lower ~ the same ~ zero | Effect. | Higher.
+P In rising prices, FIFO gives ___ profit than LIFO. | higher | lower ~ the same ~ zero | Effect. | Higher profit.
+P Net realisable value = | selling price − costs to complete and sell | cost + profit ~ cost only ~ selling price + costs | NRV. | Selling − costs.
+P Cost ₦500, NRV ₦450. Stock value = | ₦450 | ₦500 ~ ₦950 ~ ₦50 | Lower. | 450.
+P Overstating closing stock ___ profit. | overstates | understates ~ does not change ~ halves | Effect. | Higher profit.
+P A stock count is also called… | stocktaking | auditing ~ budgeting ~ costing | Term. | Stocktaking.
+P 10 units at ₦5 and 10 at ₦7. Weighted average = | ₦6 | ₦5 ~ ₦7 ~ ₦12 | (50 + 70) ÷ 20. | 6.
+P Closing stock of one year becomes the… | opening stock of the next | purchases of the next ~ sales ~ capital | Link. | Opening stock.
+Q Under FIFO, issues are priced at… | the oldest prices | the latest prices ~ average price ~ selling price | First in, first out.
+Q Cost ₦800, NRV ₦900. Stock value = | ₦800 | ₦900 ~ ₦1,700 ~ ₦100 | Lower of the two.
+Q 4 units at ₦10 and 6 at ₦15. Weighted average = | ₦13 | ₦12.50 ~ ₦10 ~ ₦15 | 150 ÷ 10.
+Q Understating closing stock ___ profit. | understates | overstates ~ does not change ~ doubles | Lower stock raises cost of sales.
+Q IAS 2 deals with… | inventories | leases ~ cash flows ~ taxes | IAS 2 = Inventories.
+Q Buy 10 at ₦4, then 10 at ₦6; sell 12 (FIFO). Closing stock = | ₦48 | ₦32 ~ ₦40 ~ ₦60 | 8 left at ₦6.
+Q In falling prices, FIFO gives ___ profit than LIFO. | lower | higher ~ the same ~ zero | Old high costs are charged first.
+Q Damaged stock should be valued at… | net realisable value if lower than cost | original cost always ~ selling price ~ zero always | Prudence applies.
+# public-sector-budgeting-and-audit
+P A budget is a… | financial plan for a period | report of past spending only ~ bank statement ~ tax receipt | Meaning. | Plan.
+P The Nigerian fiscal year runs… | January to December | April to March ~ July to June ~ October to September | Period. | Calendar year.
+P Virement means… | transferring funds between budget heads with approval | stealing funds ~ raising taxes ~ printing money | Term. | Transfer.
+P The TSA was introduced to… | improve transparency and control of government cash | close banks ~ hide funds ~ pay dividends | Purpose. | Control.
+P An internal auditor in a ministry… | checks controls within the ministry | audits the Federation’s accounts ~ makes laws ~ collects taxes | Role. | Internal check.
+P A zero-based budget starts… | from zero, justifying all spending | from last year’s figures ~ with a surplus ~ with debt | Type. | Zero base.
+P The Auditor-General submits reports to the… | National Assembly | President only ~ CBN ~ courts | Process. | Legislature.
+P The Medium-Term Expenditure Framework plans spending over… | about three years | one week ~ fifty years ~ one day | Planning. | 3 years.
+P Budget implementation is monitored to… | ensure funds are spent as approved | hide spending ~ raise prices ~ stop projects | Purpose. | Compliance.
+P The Bureau of Public Procurement ensures… | due process in government contracts | farming ~ foreign policy ~ elections | Body. | Procurement.
+Q Moving approved funds from one budget head to another is… | virement | appropriation ~ audit ~ supplementary budget | Virement transfers.
+Q The Treasury Single Account is managed through the… | Central Bank of Nigeria | First Bank ~ World Bank ~ IMF | TSA sits at the CBN.
+Q A budget where revenue equals expenditure is… | balanced | surplus ~ deficit ~ supplementary | Balanced budgets match.
+Q The Appropriation Bill becomes law when signed by the… | President | Auditor-General ~ Accountant-General ~ Chief Justice | Assent makes it law.
+Q External audit of a state government is done by the… | State Auditor-General | Federal Accountant-General ~ CBN ~ EFCC | Each state has its own Auditor-General.
+Q A budget surplus means… | revenue exceeds expenditure | expenditure exceeds revenue ~ they are equal ~ no taxes | Income is greater.
+Q Due process in procurement aims to… | prevent inflated contracts | increase costs ~ hide contracts ~ delay projects | It ensures value for money.
+Q Spending public funds without appropriation is… | illegal | encouraged ~ a virement ~ an audit | Spending needs legal authority.
