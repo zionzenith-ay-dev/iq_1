@@ -26,7 +26,7 @@
 | **MindGames** (games) | 5 | 0 | 5 | 0 | 0 | 5 of 5 playable (steps 2.2 and 3.3) | `░░░░░░░░░░` |
 | **Olympiad, resources, skill graph** | 6 | 0 | 0 | 0 | 6 | see §6 | `░░░░░░░░░░` |
 
-Practice and quiz questions written: **6740** StudyMate practice · **1728** StudyMate end-of-topic quiz · **513** TechKids quiz · **246** EdNet quiz.
+Practice and quiz questions written: **6980** StudyMate practice · **1920** StudyMate end-of-topic quiz · **513** TechKids quiz · **246** EdNet quiz.
 
 ## 2. StudyMate
 
@@ -279,7 +279,7 @@ _Coming later:_ Labs and simulations where useful · More practice items (40+ pe
 |---|---|---|---|---|---|---|---|
 | **Basic Science** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
 | **Basic Technology** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
-| **Business Studies** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **Business Studies** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
 | **Civic Education** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
 | **Computer Studies** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
 | **English Language** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
@@ -357,32 +357,32 @@ _Coming later:_ Labs and simulations where useful · More practice items (40+ pe
 
 | # | Topic | Time | Lesson | Practice | Quiz | Status |
 |---|---|---|---|---|---|---|
-| 1 | Commerce basics | 25 min | ✅ | 5 | — | ✅ Complete |
-| 2 | Office practice | 25 min | ✅ | 5 | — | ✅ Complete |
-| 3 | Book-keeping | 25 min | ✅ | 5 | — | ✅ Complete |
-| 4 | Keyboarding | 25 min | ✅ | 5 | — | ✅ Complete |
-| 5 | Consumer education | 25 min | ✅ | 5 | — | ✅ Complete |
-| 6 | Entrepreneurship | 25 min | ✅ | 5 | — | ✅ Complete |
-| 7 | Production and its factors | 20 min | ✅ | 5 | — | ✅ Complete |
-| 8 | Trade: home and foreign | 20 min | ✅ | 5 | — | ✅ Complete |
-| 9 | Aids to trade | 20 min | ✅ | 5 | — | ✅ Complete |
-| 10 | Money and banking | 20 min | ✅ | 5 | — | ✅ Complete |
-| 11 | Insurance | 20 min | ✅ | 5 | — | ✅ Complete |
-| 12 | Transport | 20 min | ✅ | 5 | — | ✅ Complete |
-| 13 | Communication in business | 20 min | ✅ | 5 | — | ✅ Complete |
-| 14 | Advertising and sales promotion | 20 min | ✅ | 5 | — | ✅ Complete |
-| 15 | Business documents | 20 min | ✅ | 5 | — | ✅ Complete |
-| 16 | Forms of business ownership | 20 min | ✅ | 5 | — | ✅ Complete |
-| 17 | Co-operative societies | 20 min | ✅ | 5 | — | ✅ Complete |
-| 18 | Office equipment and records management | 20 min | ✅ | 5 | — | ✅ Complete |
-| 19 | Office ethics and reception | 20 min | ✅ | 5 | — | ✅ Complete |
-| 20 | The ledger and trial balance | 20 min | ✅ | 5 | — | ✅ Complete |
-| 21 | Trading, profit and loss account | 20 min | ✅ | 5 | — | ✅ Complete |
-| 22 | Petty cash book | 20 min | ✅ | 5 | — | ✅ Complete |
-| 23 | Consumer rights and protection | 20 min | ✅ | 5 | — | ✅ Complete |
-| 24 | Business plans and small business management | 20 min | ✅ | 5 | — | ✅ Complete |
+| 1 | Commerce basics | 25 min | ✅ | 15 | 8 | ✅ Complete |
+| 2 | Office practice | 25 min | ✅ | 15 | 8 | ✅ Complete |
+| 3 | Book-keeping | 25 min | ✅ | 15 | 8 | ✅ Complete |
+| 4 | Keyboarding | 25 min | ✅ | 15 | 8 | ✅ Complete |
+| 5 | Consumer education | 25 min | ✅ | 15 | 8 | ✅ Complete |
+| 6 | Entrepreneurship | 25 min | ✅ | 15 | 8 | ✅ Complete |
+| 7 | Production and its factors | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 8 | Trade: home and foreign | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 9 | Aids to trade | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 10 | Money and banking | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 11 | Insurance | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 12 | Transport | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 13 | Communication in business | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 14 | Advertising and sales promotion | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 15 | Business documents | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 16 | Forms of business ownership | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 17 | Co-operative societies | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 18 | Office equipment and records management | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 19 | Office ethics and reception | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 20 | The ledger and trial balance | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 21 | Trading, profit and loss account | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 22 | Petty cash book | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 23 | Consumer rights and protection | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 24 | Business plans and small business management | 20 min | ✅ | 15 | 8 | ✅ Complete |
 
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+_Coming later:_ Labs and simulations where useful · More practice items (40+ per topic) and spaced review
 
 </details>
 

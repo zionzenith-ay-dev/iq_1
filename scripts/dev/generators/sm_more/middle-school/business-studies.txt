@@ -1,0 +1,456 @@
+# commerce-basics
+P Commerce is made up of trade and… | aids to trade | farming ~ mining ~ manufacturing only | Two parts. | Trade + aids to trade.
+P A retailer sells goods to… | final consumers | manufacturers only ~ wholesalers only ~ the government only | Last link. | Retailers serve consumers.
+P Selling goods to another country is… | exporting | importing ~ retailing ~ hoarding | Outward trade. | Exports leave the country.
+P Which aid to trade moves goods from place to place? | transport | insurance ~ banking ~ advertising | Distance. | Transport moves goods.
+P Which aid to trade tells people about goods? | advertising | warehousing ~ insurance ~ transport | Information. | Advertising informs buyers.
+P Which aid to trade protects traders against loss? | insurance | advertising ~ transport ~ communication | Risk. | Insurance covers risk.
+P The longest channel of distribution is producer → … | wholesaler → retailer → consumer | consumer ~ retailer only ~ wholesaler only | All middlemen. | It has both middlemen.
+P Trade within one country is… | home trade | foreign trade ~ entrepôt trade ~ barter only | Domestic. | Home trade.
+P A middleman between the producer and the retailer is the… | wholesaler | consumer ~ manufacturer ~ banker | Bulk buyer. | The wholesaler.
+P Which aid to trade provides loans and safe keeping of money? | banking | warehousing ~ advertising ~ transport | Finance. | Banks.
+Q Which aid to trade allows buyers and sellers to exchange messages? | communication | warehousing ~ insurance ~ transport | Communication links traders.
+Q A person who buys goods for their own use is a… | consumer | wholesaler ~ producer ~ middleman | Consumers use goods.
+Q Exchanging goods and services for money is… | trade | production ~ saving ~ insurance | Trade is buying and selling.
+Q Which is an example of foreign trade? | Nigeria selling cocoa to Ghana | a shop in Kano selling bread ~ a farmer selling yam in Ibadan ~ a hawker selling water | Foreign trade crosses borders.
+Q A market woman who buys a bag of rice and sells it in cups is a… | retailer | manufacturer ~ wholesaler ~ importer | She sells in small quantities to consumers.
+Q Goods moving from producer straight to consumer use the channel… | producer → consumer | producer → wholesaler → retailer → consumer ~ consumer → producer ~ retailer → wholesaler | The direct channel has no middlemen.
+Q Which removes the problem of distance between producer and consumer? | transport | banking ~ insurance ~ advertising | Transport bridges distance.
+Q Which is NOT an aid to trade? | farming | banking ~ insurance ~ warehousing | Farming is production, not an aid.
+# office-practice
+P The department that buys materials for an organisation is… | purchasing | sales ~ personnel ~ accounts | Buying. | Purchasing.
+P The department that hires and trains staff is… | personnel (human resources) | sales ~ accounts ~ purchasing | People. | Personnel.
+P Outgoing mail is recorded in the… | outgoing mail register (dispatch book) | visitors’ book ~ cash book ~ stock book | Records. | Dispatch register.
+P Filing in A–Z order of names is… | alphabetical filing | numerical filing ~ geographical filing ~ chronological filing | Letters. | Alphabetical.
+P Filing by number is… | numerical filing | subject filing ~ alphabetical filing ~ geographical filing | Numbers. | Numerical.
+P Filing by topic is… | subject filing | chronological filing ~ numerical filing ~ geographical filing | Topic. | Subject.
+P A machine that adds and subtracts quickly is a… | calculator | shredder ~ stapler ~ perforator | Figures. | Calculator.
+P Incoming mail is stamped with the… | date received | price ~ colour ~ owner’s age | Date stamp. | It shows when it arrived.
+P A stapler is used to… | fasten papers together | punch holes ~ shred paper ~ copy documents | Joining. | It fastens sheets.
+P An office is a place where… | clerical and administrative work is done | crops are grown ~ goods are mined ~ cars are repaired | Paper work. | Administrative work.
+Q Which department sells the company’s products? | sales | personnel ~ accounts ~ purchasing | Sales sells products.
+Q Which department keeps the company’s money records? | accounts | sales ~ personnel ~ purchasing | Accounts handles money.
+Q Filing by number order is… | numerical filing | alphabetical filing ~ subject filing ~ geographical filing | Numbers in order.
+Q Which filing method arranges files by topic? | subject | alphabetical ~ numerical ~ chronological | Subject filing groups by topic.
+Q Incoming letters are recorded in the… | incoming mail register | visitors’ book ~ petty cash book ~ stock book | A register logs incoming mail.
+Q A filing cabinet is used to… | store documents safely | type letters ~ shred papers ~ copy files | Cabinets keep files.
+Q Which equipment punches holes in paper for a file? | perforator | stapler ~ shredder ~ calculator | Perforators punch holes.
+Q Why should files be kept in order? | so they can be found quickly | to make them heavy ~ to hide them ~ to waste space | Order saves time.
+# book-keeping
+P Book-keeping is… | recording business transactions | selling goods ~ making goods ~ advertising | Records. | Recording transactions.
+P Cash paid out is entered on which side of the cash book? | credit side | debit side ~ both sides ~ neither side | Outflow. | Payments go on credit.
+P A document sent to request payment for goods sold is an… | invoice | receipt ~ credit note ~ cheque | Bill. | An invoice.
+P Opening cash ₦3,000; received ₦5,000; paid ₦2,500. Balance? | ₦5,500 | ₦10,500 ~ ₦500 ~ ₦8,000 | Add receipts, subtract payments. | 3,000 + 5,000 − 2,500 = 5,500.
+P A book where all accounts are kept is the… | ledger | diary ~ register ~ visitors’ book | Accounts book. | The ledger.
+P Source documents are… | evidence of transactions | posters ~ adverts ~ maps | Proof. | They prove transactions.
+P Which is a source document? | receipt | trial balance ~ ledger ~ balance sheet | Original. | Receipts are source documents.
+P Money a business owes is a… | liability | asset ~ income ~ profit | Debt. | Liabilities are debts.
+P Things a business owns are… | assets | liabilities ~ expenses ~ losses | Owned. | Assets.
+P The cash book records… | cash received and paid | only stock ~ only staff names ~ only visitors | Cash. | Cash receipts and payments.
+Q Which side of the cash book records cash paid out? | credit | debit ~ middle ~ top | Payments go on the credit side.
+Q Opening cash ₦1,500; received ₦3,500; paid ₦2,000. Balance? | ₦3,000 | ₦7,000 ~ ₦1,000 ~ ₦5,000 | 1,500 + 3,500 − 2,000 = 3,000.
+Q A bill sent to a customer asking for payment is an… | invoice | receipt ~ credit note ~ voucher | Invoices request payment.
+Q In double entry, every debit has an equal… | credit | debit ~ profit ~ asset | Debit and credit always match.
+Q Which book contains all the accounts of a business? | ledger | cash book only ~ visitors’ book ~ dispatch book | The ledger holds all accounts.
+Q A shop’s building is an example of an… | asset | liability ~ expense ~ income | Property owned is an asset.
+Q A loan owed to the bank is a… | liability | asset ~ income ~ sale | Debts are liabilities.
+Q Why do businesses keep books of account? | to know their profit or loss | to decorate the office ~ to avoid paying staff ~ to hide money | Records show performance.
+# keyboarding
+P Which keys are the right-hand home keys? | J K L ; | A S D F ~ Q W E R ~ Z X C V | Home row. | J K L ;.
+P Which fingers rest on F and J? | the index fingers | the thumbs ~ the little fingers ~ the ring fingers | Bumps. | Index fingers.
+P The small bumps on F and J help you to… | find the home keys without looking | type faster by magic ~ change font ~ save files | Touch typing. | Locate home row.
+P 600 characters in 3 minutes = ? wpm | 40 | 200 ~ 120 ~ 30 | ÷5 ÷ minutes. | 600 ÷ 5 ÷ 3 = 40 wpm.
+P Which key makes capital letters? | Shift | Enter ~ Tab ~ Backspace | Hold. | Shift.
+P The Enter key… | starts a new line | deletes a letter ~ makes a space ~ prints | New line. | It moves to a new line.
+P Backspace deletes… | the character to the left of the cursor | the whole file ~ the line below ~ nothing | Delete. | Left of cursor.
+P Touch typing means typing… | without looking at the keys | with one finger ~ while looking at the keys ~ only numbers | Eyes on copy. | No looking.
+P Which key is pressed with the left little finger? | A | J ~ K ~ L | Home row. | A.
+P Margins on a document are… | blank spaces around the edge | the title ~ the page number only ~ the font | Edges. | Blank borders.
+Q Which key is pressed with the right little finger on the home row? | ; | J ~ K ~ A | The right little finger rests on ;.
+Q 400 characters in 2 minutes = ? wpm | 40 | 200 ~ 80 ~ 20 | 400 ÷ 5 ÷ 2 = 40 wpm.
+Q The key that moves the cursor to the next line is… | Enter | Shift ~ Tab ~ Ctrl | Enter starts a new line.
+Q Touch typists keep their eyes on… | the copy | the keys ~ their fingers ~ the floor | Eyes stay on the text being copied.
+Q Which key gives a capital letter when held down? | Shift | Enter ~ Delete ~ Space bar | Shift capitalises.
+Q The keys F and J have small bumps to help… | place the index fingers | find the space bar ~ type numbers ~ print | Bumps guide the index fingers.
+Q Words per minute measures typing… | speed | colour ~ font ~ paper size | wpm measures speed.
+Q Which key deletes the letter just typed? | Backspace | Enter ~ Shift ~ Caps Lock | Backspace removes the previous character.
+# consumer-education
+P A consumer is a person who… | buys and uses goods or services | makes goods only ~ sells goods only ~ advertises | User. | Consumers use goods.
+P The right to choose means a consumer can… | pick from different products and prices | be forced to buy one brand ~ never complain ~ not see prices | Choice. | Freedom to choose.
+P An expiry date tells you… | when a product should no longer be used | when it was made only ~ its price ~ who sold it | Safety. | Use before that date.
+P A duty of a consumer is to… | pay for goods and use them properly | steal ~ damage goods ~ ignore labels | Responsibility. | Pay and use correctly.
+P FCCPC protects consumers against… | unfair business practices | weather ~ disease only ~ floods | Competition and consumer protection. | Unfair practices.
+P A fake product is… | a copy pretending to be a genuine brand | a new invention ~ a free sample ~ a discount | Counterfeit. | A counterfeit.
+P Before buying, a wise consumer should… | compare prices and quality | buy the first thing seen ~ ignore labels ~ pay double | Compare. | Compare first.
+P The right to safety means goods should… | not harm the user | be very cheap ~ be imported ~ be large | Protection. | Goods must be safe.
+P A NAFDAC number on a product shows that it is… | registered and approved | free ~ expired ~ imported only | Registration. | Approved by NAFDAC.
+P Keeping receipts helps a consumer to… | prove purchase if there is a problem | pay twice ~ throw goods away ~ avoid labels | Evidence. | Proof for complaints.
+Q The right to be heard means consumers can… | complain and have their views considered | be ignored ~ never return goods ~ not choose | Consumers have a voice.
+Q Which date shows when food should no longer be eaten? | expiry date | manufacture date ~ birthday ~ sales date | Do not use after expiry.
+Q Which agency sets standards for products in Nigeria? | Standards Organisation of Nigeria (SON) | NAFDAC only ~ NDLEA ~ INEC | SON sets standards.
+Q A wise consumer… | compares prices before buying | buys without looking ~ ignores labels ~ throws away receipts | Comparing saves money.
+Q A consumer’s duty is to… | pay for goods and use them correctly | refuse to pay ~ damage products ~ hide receipts | Consumers have duties too.
+Q What should you do if you buy a fake product? | report it to the right agency | keep quiet ~ sell it on ~ copy it | Report fakes to NAFDAC, SON or FCCPC.
+Q Which is a sign that a drug may be fake? | it has no NAFDAC number | it has a clear label ~ it has an expiry date ~ it has a receipt | Approved drugs carry a NAFDAC number.
+Q Consumer education teaches people to… | buy wisely and know their rights | spend all their money ~ ignore prices ~ buy fake goods | It builds wise buying habits.
+# entrepreneurship
+P Starting a business carries… | risk | no risk at all ~ guaranteed profit ~ no costs | Uncertainty. | Every business has risk.
+P Sales ₦12,000; costs ₦7,000. Profit? | ₦5,000 | ₦19,000 ~ ₦7,000 ~ ₦12,000 | Revenue − costs. | 12,000 − 7,000 = 5,000.
+P A business opportunity comes from… | an unmet need in the community | nothing ~ copying blindly ~ luck only | Needs. | Unmet needs.
+P The money used to start a business is… | capital | profit ~ wages ~ rent | Start-up funds. | Capital.
+P Which is a quality of a good entrepreneur? | creativity and hard work | laziness ~ fear of all risk ~ dishonesty | Traits. | Creative and hardworking.
+P Sales ₦6,000; costs ₦7,500. Result? | a loss of ₦1,500 | a profit of ₦1,500 ~ a profit of ₦13,500 ~ no change | Costs > sales. | Loss of 1,500.
+P A small business selling snacks near a school is an example of… | identifying a local need | foreign trade ~ banking ~ insurance | Market. | Meeting a local need.
+P Which is a source of start-up capital? | personal savings | stealing ~ gambling ~ selling school books | Finance. | Savings.
+P Revenue is the money a business… | receives from sales | pays for rent ~ borrows ~ spends on wages | Income. | Money from sales.
+P Customers are important because they… | buy the goods or services | set up the business ~ pay the rent ~ do the book-keeping | Demand. | They provide income.
+Q Profit = | revenue − costs | costs − revenue ~ revenue + costs ~ revenue × costs | Profit is what remains after costs.
+Q Sales ₦10,000; costs ₦6,500. Profit? | ₦3,500 | ₦16,500 ~ ₦6,500 ~ ₦4,500 | 10,000 − 6,500 = 3,500.
+Q A person who takes the risk of starting a business is an… | entrepreneur | employee ~ customer ~ auditor | Entrepreneurs bear the risk.
+Q Money used to start a business is called… | capital | profit ~ wages ~ interest | Capital starts the business.
+Q Which is a quality of a successful entrepreneur? | determination | laziness ~ dishonesty ~ wastefulness | Determination helps overcome problems.
+Q Sales ₦4,000; costs ₦5,000. The business made… | a loss of ₦1,000 | a profit of ₦1,000 ~ a profit of ₦9,000 ~ no profit or loss | Costs exceed sales.
+Q Which is a small-business idea in a busy area? | a phone-charging and recharge-card kiosk | building a refinery ~ launching a satellite ~ opening a central bank | Small ideas meet local needs.
+Q Who buys the goods or services of a business? | customers | competitors ~ suppliers ~ owners only | Customers bring in revenue.
+# production-and-its-factors
+P The reward for capital is… | interest | wages ~ rent ~ profit | Factor rewards. | Interest.
+P Teaching and banking are… | tertiary production | primary production ~ secondary production ~ no production | Services. | Tertiary.
+P Mining crude oil is… | primary production | secondary production ~ tertiary production ~ consumption | Extraction. | Primary.
+P Machines and tools used in production are… | capital | land ~ labour ~ entrepreneur | Man-made aids. | Capital.
+P Human effort used in production is… | labour | land ~ capital ~ rent | Work. | Labour.
+P The factor that organises the others is the… | entrepreneur | land ~ labour ~ capital | Organiser. | Entrepreneur.
+P Production is complete when goods reach the… | consumer | factory ~ warehouse only ~ mine | Final user. | The consumer.
+P Baking bread from flour is… | secondary production | primary production ~ tertiary production ~ extraction | Processing. | Secondary.
+P Division of labour means… | each worker does one part of a job | one person does everything ~ no work is done ~ only machines work | Specialisation. | Splitting tasks.
+P Natural resources like forests and minerals are… | land | labour ~ capital ~ entrepreneur | Free gifts of nature. | Land.
+Q Fishermen and miners are engaged in… | primary production | secondary production ~ tertiary production ~ direct services only | They take from nature.
+Q Building a road is an example of… | secondary (construction) production | primary production ~ tertiary production ~ consumption | Construction is secondary production.
+Q Farming is an example of… | primary production | secondary production ~ tertiary production ~ consumption | Farming takes from nature.
+Q Banking services are… | tertiary production | primary production ~ secondary production ~ extraction | Services are tertiary.
+Q Which is a factor of production? | labour | money only ~ profit ~ consumers | Land, labour, capital, entrepreneur.
+Q Factory machines are an example of… | capital | land ~ labour ~ rent | Man-made aids are capital.
+Q Turning cotton into cloth is… | secondary production | primary production ~ tertiary production ~ direct service | Manufacturing is secondary.
+Q Who combines land, labour and capital to produce goods? | the entrepreneur | the consumer ~ the landlord only ~ the government only | The entrepreneur organises production.
+# trade-home-and-foreign
+P Selling goods to other countries is… | exporting | importing ~ retailing ~ wholesaling | Out. | Export.
+P Trade between two countries only is… | bilateral trade | multilateral trade ~ home trade ~ retail trade | Two. | Bilateral.
+P A hawker is a type of… | retailer | wholesaler ~ manufacturer ~ importer | Small seller. | Mobile retailer.
+P A wholesaler sells to… | retailers | foreign governments only ~ miners ~ manufacturers only | Next link. | Retailers.
+P A supermarket is a type of… | large-scale retailer | wholesaler ~ manufacturer ~ importer | Shop. | Large retailer.
+P Trade among many countries is… | multilateral trade | bilateral trade ~ home trade ~ barter | Many. | Multilateral.
+P A document needed to import goods is an… | import licence | birth certificate ~ school report ~ receipt only | Permit. | Import licence.
+P Taxes on imported goods are… | customs duties (tariffs) | rent ~ wages ~ interest | Border taxes. | Import duties.
+P Nigeria imports many… | machines and vehicles | crude oil only ~ cocoa only ~ groundnuts only | Imports. | Machinery and vehicles.
+P Wholesalers help retailers by… | breaking bulk into smaller quantities | refusing credit ~ stopping supply ~ hiding goods | Service. | Breaking bulk.
+Q Selling goods to another country is… | exporting | importing ~ retailing ~ entrepôt | Exports go out.
+Q Trade between Nigeria and many other countries is… | multilateral trade | home trade ~ bilateral trade only ~ retail trade | Multilateral involves many countries.
+Q A person who sells goods by moving around the streets is a… | hawker | wholesaler ~ manufacturer ~ exporter | Hawkers are mobile retailers.
+Q A wholesaler sells mainly to… | retailers | consumers only ~ producers ~ foreign banks | Wholesalers supply retailers.
+Q Taxes charged on imported goods are… | import duties | wages ~ rent ~ profit | Customs collect import duties.
+Q Which is an example of home trade? | a trader in Onitsha selling to a shop in Enugu | Nigeria selling oil to India ~ importing cars from Japan ~ exporting cocoa | Home trade stays within the country.
+Q Breaking bulk means… | dividing large quantities into smaller ones | buying in bulk ~ storing goods ~ exporting | Wholesalers break bulk for retailers.
+Q Which agency collects customs duties in Nigeria? | Nigeria Customs Service | NAFDAC ~ INEC ~ NPF | Customs collects import duties.
+# aids-to-trade
+P Banking removes the hindrance of… | finance | distance ~ time ~ risk | Money. | Finance.
+P Warehousing removes the hindrance of… | time | distance ~ risk ~ ignorance | Storage. | Time.
+P Insurance removes the hindrance of… | risk | distance ~ time ~ finance | Loss. | Risk.
+P Advertising removes the hindrance of… | ignorance | distance ~ risk ~ finance | Information. | Ignorance.
+P Communication helps traders to… | send and receive information quickly | store goods ~ insure goods ~ make goods | Messages. | Exchange information.
+P A bonded warehouse stores… | imported goods before duty is paid | farm tools only ~ school books ~ fresh bread | Customs. | Goods awaiting duty.
+P Loans and overdrafts are services of… | banks | insurance companies ~ transport firms ~ warehouses | Finance. | Banks.
+P Cold rooms are warehouses for… | perishable goods | sand ~ cement ~ metal | Cooling. | Perishables.
+P Mobile phones help trade by… | allowing quick contact with buyers and sellers | storing goods ~ insuring goods ~ building roads | Communication. | Quick contact.
+P An advertising medium seen on roadsides is a… | billboard | radio ~ newspaper ~ magazine | Outdoor. | Billboards.
+Q Banking helps trade by providing… | finance and safe keeping of money | storage only ~ transport only ~ insurance only | Banks provide finance.
+Q Which aid to trade keeps goods safe until they are needed? | warehousing | advertising ~ banking ~ transport | Warehouses store goods.
+Q Which aid to trade compensates a trader whose shop burns down? | insurance | advertising ~ transport ~ communication | Insurance pays for losses.
+Q Which aid to trade informs buyers about new products? | advertising | warehousing ~ insurance ~ banking | Advertising informs.
+Q Which aid to trade uses telephones, letters and the internet? | communication | warehousing ~ insurance ~ transport | Communication links traders.
+Q A warehouse for imported goods awaiting customs duty is a… | bonded warehouse | public warehouse ~ cold room ~ retail shop | Bonded warehouses hold goods under customs.
+Q Perishable goods such as fish are best stored in… | cold rooms | open sheds ~ bonded warehouses only ~ offices | Cold rooms keep perishables fresh.
+Q Moving goods from farms to markets is the work of… | transport | banking ~ insurance ~ advertising | Transport moves goods.
+# money-and-banking
+P Money used to buy goods acts as a… | medium of exchange | store of value only ~ standard of deferred payment ~ unit of weight | Exchange. | Medium of exchange.
+P Saving money for later shows money as a… | store of value | medium of exchange only ~ measure of distance ~ barter | Saving. | Store of value.
+P Paying a debt in the future shows money as a… | standard of deferred payment | measure of value only ~ store of value only ~ barter | Later payment. | Deferred payment.
+P A problem of barter is… | double coincidence of wants | too much money ~ banks ~ cheques | Matching needs. | Both sides must want each other’s goods.
+P A savings account mainly… | earns interest on money saved | issues cheques only ~ gives free money ~ has no records | Savings. | It earns interest.
+P The central bank is the… | bankers’ bank | farmers’ bank only ~ shop ~ insurance company | Role. | Banker to banks.
+P An ATM allows customers to… | withdraw cash at any time | print naira ~ borrow from CBN ~ buy shares only | Machine. | Withdraw cash.
+P A cheque is… | a written order to a bank to pay money | a coin ~ a receipt ~ an invoice | Payment. | Order to pay.
+P Money must be durable, meaning it… | lasts a long time | is heavy ~ is perishable ~ is very large | Quality. | It lasts.
+P Commercial banks make profit mainly by… | lending money at interest | printing money ~ making laws ~ collecting taxes | Business. | Interest on loans.
+Q Exchanging goods directly for goods without money is… | barter | banking ~ insurance ~ lending | Barter is direct exchange.
+Q Which bank issues the naira? | Central Bank of Nigeria | a commercial bank ~ a microfinance bank ~ the World Bank | The CBN issues currency.
+Q Money used to buy and sell goods is a… | medium of exchange | store of value ~ standard of deferred payment ~ unit of weight | Money is a medium of exchange.
+Q The main problem of barter is… | double coincidence of wants | too many banks ~ too much money ~ inflation only | Both parties must want each other’s goods.
+Q A savings account is used mainly to… | keep money safely and earn interest | write many cheques ~ borrow from the CBN ~ print notes | Savings accounts earn interest.
+Q Which machine lets customers withdraw cash without entering the bank? | ATM | photocopier ~ shredder ~ calculator | ATMs dispense cash.
+Q Commercial banks lend money and charge… | interest | rent ~ wages ~ tax | Interest is the price of loans.
+Q Money that can be broken into smaller units is… | divisible | perishable ~ heavy ~ scarce | Divisibility allows small payments.
+# insurance
+P Insurance means… | pooling small payments to cover the losses of a few | gambling ~ saving in a bank ~ borrowing | Risk sharing. | Pooling risk.
+P The person who buys insurance is the… | insured | insurer ~ broker ~ agent only | Buyer. | The insured.
+P The company that provides insurance is the… | insurer | insured ~ claimant ~ beneficiary | Seller. | The insurer.
+P A claim is… | a request for payment after a loss | the premium ~ the policy ~ the agent | Loss. | Request for compensation.
+P You can only insure something you have a financial interest in. This is… | insurable interest | indemnity ~ subrogation ~ contribution | Principle. | Insurable interest.
+P Life assurance covers… | death or reaching an agreed age | car accidents only ~ fire only ~ theft only | Certainty. | Life events.
+P Fire insurance covers losses from… | fire | old age ~ exams ~ rain only | Type. | Fire damage.
+P Marine insurance covers… | ships and goods at sea | houses only ~ people’s health only ~ farms | Sea. | Marine risks.
+P An insurance broker… | arranges insurance for clients | prints money ~ sells food ~ builds ships | Middleman. | Arranges cover.
+P The main cause of a loss must be an insured risk. This is… | proximate cause | indemnity ~ utmost good faith ~ premium | Principle. | Proximate cause.
+Q The money paid regularly for insurance cover is the… | premium | claim ~ interest ~ policy | Premiums buy cover.
+Q The company that pays out when a loss occurs is the… | insurer | insured ~ broker ~ customer | The insurer pays claims.
+Q A request to the insurer for payment after a loss is a… | claim | premium ~ policy ~ quotation | Claims seek compensation.
+Q Telling the insurer the full truth is the principle of… | utmost good faith | indemnity ~ subrogation ~ contribution | Utmost good faith requires honesty.
+Q Insurance on a person’s life is called… | life assurance | marine insurance ~ fire insurance ~ motor insurance | Life assurance covers life.
+Q Insurance for goods carried by ship is… | marine insurance | fire insurance ~ life assurance ~ motor insurance | Marine covers sea risks.
+Q The principle that you can only insure what you would lose from is… | insurable interest | indemnity ~ premium ~ proximate cause | You need a financial interest.
+Q Insurance helps traders because it… | reduces the fear of loss | increases risk ~ removes all accidents ~ makes goods cheaper always | It spreads risk.
+# transport
+P The main advantage of road transport is… | door-to-door delivery | very cheap for bulky goods ~ fastest ~ carries oil only | Flexibility. | Door-to-door.
+P A disadvantage of air transport is… | high cost | slow speed ~ only for heavy goods ~ very cheap | Cost. | Expensive.
+P Pipelines are used to carry… | oil, gas and water | passengers ~ cattle ~ cars | Liquids. | Oil and gas.
+P Rail transport is good for… | heavy goods over land | door-to-door delivery ~ small parcels only ~ crossing oceans | Bulk. | Heavy loads.
+P Perishable goods over long distances are best sent by… | air | pipeline ~ canoe ~ wheelbarrow | Speed. | Air is fast.
+P Ships carry goods between… | countries across the sea | towns on land only ~ houses ~ offices | Water. | International sea trade.
+P A disadvantage of road transport is… | traffic jams and accidents | cannot carry anything ~ very slow ~ needs a runway | Problems. | Congestion.
+P Murtala Muhammed Airport is in… | Lagos | Abuja ~ Kano ~ Port Harcourt | Airport. | Lagos.
+P Inland waterways use… | rivers and lakes | pipelines ~ roads ~ railways | Water. | Rivers and lakes.
+P Transport removes the hindrance of… | distance (place) | time ~ risk ~ ignorance | Gap. | Distance.
+Q The cheapest way to carry heavy goods across the sea is by… | ship | air ~ road ~ pipeline | Ships carry bulk cheaply.
+Q Which transport carries crude oil from oil fields to refineries? | pipeline | air ~ bicycle ~ canoe | Pipelines move oil.
+Q Which transport is fastest over long distances? | air | rail ~ water ~ road | Aircraft are fastest.
+Q A major seaport in Nigeria is… | Apapa Port | Kainji Dam ~ Zuma Rock ~ Yankari | Apapa is Lagos’ main port.
+Q Which transport gives door-to-door delivery? | road | rail ~ air ~ pipeline | Road reaches every doorstep.
+Q A disadvantage of rail transport is that it… | follows fixed routes | is always fastest ~ goes door to door ~ cannot carry goods | Trains need tracks.
+Q Fresh flowers sent abroad are best sent by… | air | pipeline ~ rail ~ sea | Air is fast for perishables.
+Q A disadvantage of water transport is that it is… | slow | the most expensive ~ unable to carry bulk ~ door to door | Ships are slow.
+# communication-in-business
+P A letter is a form of… | written communication | oral communication ~ visual communication only ~ body language | Writing. | Written.
+P A telephone call is… | oral communication | written communication ~ visual communication ~ non-verbal only | Speaking. | Oral.
+P Charts and graphs are… | visual communication | oral communication ~ written letters ~ telephone calls | Pictures. | Visual.
+P Email is… | electronic communication | oral only ~ face to face ~ sign language | Digital. | Electronic.
+P An internal memo is sent… | within the organisation | to other countries only ~ to customers only ~ to the government only | Internal. | Inside the firm.
+P The person who sends a message is the… | sender | receiver ~ medium ~ feedback | Source. | Sender.
+P The response to a message is… | feedback | noise ~ medium ~ channel | Reply. | Feedback.
+P Anything that disturbs a message is… | noise (a barrier) | feedback ~ the sender ~ the medium | Barrier. | Noise.
+P Courier services deliver… | parcels and documents quickly | electricity ~ water ~ oil | Delivery. | Fast delivery.
+P A notice board is used to… | display information for many people | send private letters ~ make phone calls ~ store files | Display. | Public information.
+Q A short written message within an office is a… | memo | invoice ~ receipt ~ cheque | Memos are internal messages.
+Q Email is an example of… | electronic communication | oral communication ~ sign language ~ face-to-face talk | Email is electronic.
+Q The reply or reaction to a message is… | feedback | noise ~ channel ~ sender | Feedback completes communication.
+Q Which is a barrier to communication? | noise | clear language ~ feedback ~ good listening | Noise interrupts messages.
+Q The person who gets a message is the… | receiver | sender ~ medium ~ editor | The receiver gets the message.
+Q Which is an example of oral communication? | a telephone call | a letter ~ an email ~ a chart | Oral means spoken.
+Q Which communication is best for sending a parcel quickly? | courier service | radio ~ notice board ~ telephone | Couriers deliver parcels fast.
+Q Graphs and pictures are forms of… | visual communication | oral communication ~ written letters only ~ telephone | Visual uses images.
+# advertising-and-sales-promotion
+P Competitive advertising… | compares a product with rivals | gives public health facts only ~ is illegal ~ never uses media | Rivals. | Compares with competitors.
+P Radio advertising reaches… | people who cannot read | only readers ~ only people abroad ~ no one | Wide reach. | Non-readers too.
+P A slogan is… | a short catchy phrase in an advert | a price list ~ a receipt ~ an invoice | Catchy. | Short phrase.
+P An advantage of advertising is that it… | informs consumers about products | always lowers quality ~ hides prices ~ stops trade | Benefit. | Informs.
+P Advertising on TV is… | expensive but reaches many people | free ~ reaches no one ~ only in newspapers | Cost. | Costly, wide reach.
+P A sales promotion method is… | “buy one, get one free” | closing the shop ~ hiding goods ~ raising prices only | Promotion. | Special offers.
+P The body that regulates advertising in Nigeria is… | ARCON | NAFDAC only ~ CBN ~ INEC | Regulator. | ARCON.
+P Newspaper adverts are a form of… | print media | electronic media only ~ outdoor media ~ word of mouth | Medium. | Print.
+P A trade fair helps businesses to… | display products to many buyers | hide goods ~ stop sales ~ avoid customers | Exhibition. | Show products.
+P Adverts must be… | truthful | misleading ~ false ~ hidden | Ethics. | Honest.
+Q Adverts that persuade people to buy are… | persuasive | informative only ~ competitive only ~ illegal | Persuasive adverts create desire.
+Q Which advertising medium reaches people who cannot read? | radio | newspaper ~ magazine ~ leaflet | Radio is heard.
+Q A short catchy phrase used in adverts is a… | slogan | receipt ~ invoice ~ memo | Slogans are memorable phrases.
+Q Which is a sales promotion method? | free samples | closing the shop ~ hiding prices ~ refusing credit | Samples promote sales.
+Q Advertising on billboards is an example of… | outdoor advertising | print media only ~ radio advertising ~ word of mouth | Billboards are outdoor media.
+Q A disadvantage of advertising is that it may… | mislead consumers | inform consumers ~ create jobs ~ increase sales | Some adverts exaggerate.
+Q The agency that regulates advertising in Nigeria is… | ARCON | SON ~ CBN ~ NDLEA | ARCON regulates adverts.
+Q A large exhibition where firms display products is a… | trade fair | receipt ~ memo ~ ledger | Trade fairs show products.
+# business-documents
+P A buyer’s letter asking about prices is an… | enquiry | invoice ~ receipt ~ credit note | First document. | Enquiry.
+P A note that comes with goods listing what is delivered is a… | delivery note | receipt ~ order ~ quotation | Delivery. | Delivery note.
+P A document that increases the amount owed by a buyer is a… | debit note | credit note ~ receipt ~ enquiry | Undercharge. | Debit note.
+P A document that reduces the amount owed is a… | credit note | debit note ~ invoice ~ order | Returns. | Credit note.
+P A statement of account shows… | the balance owed over a period | the price list only ~ the delivery time ~ the staff list | Summary. | Balance owed.
+P A catalogue is… | a book showing goods and prices | a receipt ~ a delivery note ~ a cheque | Goods list. | Product list.
+P A pro-forma invoice is sent… | before goods are delivered | after payment ~ instead of a receipt ~ with a credit note | Advance. | Before delivery.
+P The correct order is enquiry, quotation, order, … | invoice | credit note ~ enquiry ~ statement first | Sequence. | Invoice follows.
+P Trade discount is given to… | traders buying for resale | everyone paying late ~ employees only ~ the government | Discount. | Traders.
+P Errors and omissions excepted (E&OE) on an invoice means… | mistakes can be corrected later | the invoice is final ~ no discount ~ payment is not needed | Protection. | Allows corrections.
+Q The first document sent by a buyer asking about goods is an… | enquiry | invoice ~ receipt ~ credit note | Enquiries ask about goods.
+Q A document that reduces the amount a buyer owes is a… | credit note | debit note ~ invoice ~ order | Credit notes reduce debts.
+Q A document that lists the goods delivered is a… | delivery note | quotation ~ receipt ~ enquiry | Delivery notes accompany goods.
+Q A document showing how much a customer still owes is a… | statement of account | catalogue ~ enquiry ~ order | Statements show balances.
+Q Which document comes after the order? | invoice | enquiry ~ quotation ~ catalogue | Order → invoice.
+Q A discount given to traders who buy to resell is… | trade discount | cash discount ~ tax ~ premium | Trade discount is for traders.
+Q A debit note is sent when the buyer was… | undercharged | overcharged ~ paid twice ~ given free goods | Debit notes increase the amount owed.
+Q A book showing a seller’s goods and prices is a… | catalogue | ledger ~ receipt ~ memo | Catalogues list goods.
+# forms-of-business-ownership
+P Unlimited liability means the owner may… | lose personal property to pay business debts | lose only their shares ~ never pay debts ~ be paid by the government | Risk. | Personal assets at risk.
+P A disadvantage of a sole proprietorship is… | limited capital | sharing profit ~ many owners ~ shares sold to the public | Size. | Little capital.
+P A partnership agreement is called a… | deed of partnership | memorandum only ~ receipt ~ invoice | Agreement. | Deed of partnership.
+P Ltd after a company name means… | private limited company | public limited company ~ partnership ~ co-operative | Private. | Private limited.
+P A public company sells shares… | to the general public | to family only ~ to no one ~ only to the government | Public. | Anyone can buy.
+P Owners of a company are called… | shareholders | partners ~ customers ~ suppliers | Owners. | Shareholders.
+P Companies are managed by a… | board of directors | single sole trader ~ customer group ~ union | Management. | Board.
+P An advantage of a sole proprietorship is… | quick decision-making | unlimited capital ~ limited liability ~ shared risk | Benefit. | Fast decisions.
+P A public corporation is owned by… | the government | one individual ~ partners only ~ foreigners only | State. | Government.
+P Limited liability means shareholders lose only… | the amount they invested | all their property ~ nothing ever ~ their house | Risk. | Only their investment.
+Q A business owned by two to twenty people sharing profits is a… | partnership | sole proprietorship ~ public company ~ public corporation | Partnerships have several owners.
+Q The owners of a limited company are… | shareholders | partners ~ customers ~ suppliers | Shareholders own companies.
+Q Which business form has unlimited liability? | sole proprietorship | public limited company ~ private limited company ~ public corporation | Sole traders are personally liable.
+Q A company that sells shares to the public is a… | public limited company | sole proprietorship ~ partnership ~ private company only | Plcs sell shares publicly.
+Q A government-owned business is a… | public corporation | partnership ~ sole proprietorship ~ co-operative | Public corporations are state-owned.
+Q Partners in an ordinary partnership have… | unlimited liability | limited liability ~ no liability ~ shares on the stock market | Ordinary partners are personally liable.
+Q A company is run by a… | board of directors | single shopkeeper ~ group of customers ~ union | Directors manage companies.
+Q Which agency registers businesses in Nigeria? | Corporate Affairs Commission | NAFDAC ~ SON ~ NPC | The CAC registers businesses.
+# co-operative-societies
+P A co-operative society is owned by… | its members | the government ~ one person ~ foreign investors | Ownership. | Members.
+P A consumer co-operative sells goods to… | its members at fair prices | the government ~ foreign buyers only ~ no one | Purpose. | Members.
+P A producer co-operative is formed by… | producers such as farmers | consumers only ~ banks ~ governments | Members. | Producers.
+P Surplus in a co-operative is shared according to… | members’ purchases or contributions | age ~ gender ~ height | Dividend. | Patronage.
+P A disadvantage of co-operatives is… | limited capital | too much capital ~ no members ~ no rules | Weakness. | Little capital.
+P Co-operatives are registered with the… | Ministry of Co-operatives (state) | CBN ~ NAFDAC ~ INEC | Registration. | State ministry.
+P The main aim of a co-operative is… | service to members | maximum profit for one owner ~ control by government ~ selling to foreigners | Purpose. | Members’ welfare.
+P Ajo or esusu is a… | rotating savings group | bank ~ insurance company ~ co-operative shop only | Tradition. | Savings rotation.
+P Members of a thrift society can… | borrow at low interest | print money ~ avoid saving ~ sell shares to the public | Benefit. | Cheap loans.
+P Co-operative principles include… | open membership | one owner only ~ secret rules ~ unlimited votes for the rich | Rule. | Open to all.
+Q A co-operative society is owned and controlled by… | its members | the government ~ one rich person ~ a bank | Members own co-operatives.
+Q In a co-operative, each member has… | one vote | votes by shares ~ no vote ~ ten votes | One member, one vote.
+Q Farmers who join together to buy fertiliser and sell crops form a… | producer co-operative | consumer co-operative ~ public company ~ partnership | Producers co-operate.
+Q A society where members save regularly and borrow cheaply is a… | thrift and credit society | public company ~ bank ~ insurance firm | Thrift societies encourage saving.
+Q A benefit of co-operatives is… | lower prices for members | unlimited capital ~ one-man rule ~ no meetings | Members buy cheaply.
+Q A problem of co-operatives is… | limited capital | too many profits ~ no members ~ government ownership | Members’ savings are small.
+Q A rotating savings group in Yoruba communities is called… | ajo (esusu) | ARCON ~ CAC ~ SON | Ajo rotates savings.
+Q Profits in a co-operative are shared according to… | members’ purchases or contributions | members’ ages ~ members’ heights ~ equally to strangers | Patronage dividends.
+# office-equipment-and-records-management
+P A computer printer is used to… | produce paper copies of documents | destroy files ~ punch holes ~ shred | Output. | Prints documents.
+P A guillotine in an office is used to… | cut paper neatly | punch holes ~ staple ~ copy | Cutting. | Trims paper.
+P Records management means… | creating, storing and disposing of records properly | throwing everything away ~ never filing ~ selling files | Control. | Managing records.
+P Confidential files should be kept… | locked away | on the reception desk ~ in the bin ~ outside | Security. | Locked.
+P Filing by subject is… | subject filing | numerical filing ~ alphabetical filing ~ chronological filing | Topic. | Subject.
+P A scanner is used to… | turn paper documents into digital copies | shred papers ~ make tea ~ punch holes | Digital. | Digitises papers.
+P A franking machine is used to… | print postage on letters | shred letters ~ type letters ~ copy letters | Mail. | Prints postage.
+P A cross-reference in a file helps to… | find a document filed in another place | destroy files ~ hide files ~ rename staff | Link. | Points to another place.
+P Backing up computer files protects against… | loss of data | dust ~ heat ~ noise | Safety. | Data loss.
+P A guide card in a filing drawer… | divides files into sections | destroys files ~ locks the cabinet ~ prints labels | Divider. | It separates sections.
+Q A machine that makes copies of documents is a… | photocopier | shredder ~ perforator ~ stapler | Photocopiers copy papers.
+Q Which machine turns paper documents into computer files? | scanner | stapler ~ shredder ~ guillotine | Scanners digitise documents.
+Q Confidential records should be… | kept locked and secure | left on desks ~ shown to visitors ~ thrown in the street | Confidential files must be secured.
+Q Which equipment cuts large amounts of paper neatly? | guillotine | perforator ~ stapler ~ photocopier | Guillotines trim paper.
+Q A franking machine prints… | postage on envelopes | photographs ~ receipts only ~ money | It replaces stamps.
+Q Filing alphabetically means arranging by… | the first letters of names | dates ~ numbers ~ regions | A–Z order.
+Q Why should computer records be backed up? | to avoid losing data | to slow the computer ~ to delete files ~ to waste paper | Backups protect data.
+Q Which tool joins sheets of paper with a metal wire? | stapler | perforator ~ shredder ~ scanner | Staplers fasten papers.
+# office-ethics-and-reception
+P A receptionist’s main job is to… | welcome and direct visitors | repair machines ~ cook meals ~ drive buses | Front desk. | Receive visitors.
+P Office ethics are… | rules of good conduct at work | office machines ~ office furniture ~ salaries | Conduct. | Good conduct.
+P Telling outsiders about company plans breaks… | confidentiality | punctuality ~ neatness ~ courtesy | Secrets. | Confidentiality.
+P A telephone message should include… | the caller’s name, number, time and message | only the time ~ nothing ~ the weather | Details. | Full details.
+P Dressing neatly for work shows… | good appearance and respect | laziness ~ rudeness ~ dishonesty | Image. | Professionalism.
+P Being polite to visitors is… | courtesy | rudeness ~ lateness ~ secrecy | Manners. | Courtesy.
+P A receptionist should handle angry visitors… | calmly and politely | rudely ~ by shouting ~ by ignoring them | Calm. | Stay calm.
+P An appointment diary records… | meetings and times | salaries ~ stock ~ sales | Schedule. | Appointments.
+P Stealing office property is… | dishonest and wrong | acceptable ~ a reward ~ good ethics | Integrity. | Dishonest.
+P Gossiping about colleagues is… | unprofessional | good ethics ~ required ~ courteous | Conduct. | Unprofessional.
+Q Not telling outsiders about office matters is… | confidentiality | lateness ~ rudeness ~ dishonesty | Confidentiality keeps secrets.
+Q The book where visitors sign in is the… | visitors’ book | cash book ~ ledger ~ dispatch book | Visitors sign the visitors’ book.
+Q Being on time for work is… | punctuality | courtesy ~ honesty ~ loyalty | Punctuality means being on time.
+Q A receptionist should greet visitors… | politely and warmly | rudely ~ with silence ~ angrily | Courtesy creates a good image.
+Q A telephone message should record… | the caller’s name, number and message | only the colour of the phone ~ nothing ~ only the weather | Full details help follow-up.
+Q Taking office stationery home for personal use is… | dishonest | allowed ~ good practice ~ required | Office property is for office use.
+Q Appointments with the manager are recorded in the… | appointment diary | petty cash book ~ ledger ~ stock book | Diaries list appointments.
+Q Being loyal to your employer means… | working in the organisation’s interest | sharing secrets with rivals ~ coming late ~ stealing | Loyalty supports the organisation.
+# the-ledger-and-trial-balance
+P Credit sales to Ade: debit… | Ade’s account | sales account ~ cash account ~ capital account | Receiver. | Ade receives goods.
+P Buying goods for resale on credit from Bola: credit… | Bola’s account | purchases account ~ cash account ~ sales account | Giver. | Bola gives goods.
+P Cash purchases: debit… | purchases account | cash account ~ sales account ~ capital account | Receiver. | Purchases receives.
+P The left side of a ledger account is the… | debit side | credit side ~ balance side ~ top | Sides. | Debit.
+P The right side of a ledger account is the… | credit side | debit side ~ total side ~ bottom | Sides. | Credit.
+P Expenses usually have… | debit balances | credit balances ~ no balances ~ double balances | Normal balances. | Debit.
+P Capital usually has a… | credit balance | debit balance ~ zero balance ~ negative balance | Owner’s funds. | Credit.
+P If a trial balance does not agree, it shows… | an error has been made | the business made a profit ~ the books are perfect ~ there is no cash | Mismatch. | An error.
+P Paying wages in cash: credit… | cash account | wages account ~ capital account ~ sales account | Giver. | Cash goes out.
+P Buying a van by cash: debit… | van (motor vehicle) account | cash account ~ sales account ~ capital account | Receiver. | Van account.
+Q Cash sales: which account is debited? | cash account | sales account ~ capital account ~ purchases account | Cash comes in.
+Q The rule of double entry is debit the… | receiver, credit the giver | giver, credit the receiver ~ owner only ~ customer only | Debit receiver, credit giver.
+Q A trial balance is a list of… | ledger balances | customers’ names ~ staff salaries only ~ office equipment | It lists balances.
+Q Received cash from Ngozi, a debtor: credit… | Ngozi’s account | cash account ~ sales account ~ capital account | Ngozi gives the cash.
+Q Buying goods on credit from Musa: credit… | Musa’s account | purchases account ~ cash account ~ capital account | Musa gives the goods.
+Q Expenses such as rent normally have… | debit balances | credit balances ~ no balance ~ two balances | Expenses are debits.
+Q Paying wages in cash: debit… | wages account | cash account ~ capital account ~ sales account | Wages receives the value.
+Q If trial balance totals agree, it means… | the books are arithmetically correct | there are no errors of any kind ~ profit is high ~ cash is zero | Some errors may still be hidden.
+# trading-profit-and-loss-account
+P Sales ₦60,000, cost of sales ₦35,000. Gross profit = | ₦25,000 | ₦95,000 ~ ₦35,000 ~ ₦60,000 | Sales − cost of sales. | 60,000 − 35,000.
+P Net profit = gross profit minus… | expenses | sales ~ purchases ~ stock | Formula. | Minus expenses.
+P Closing stock is stock… | left unsold at the end of the period | bought on the first day ~ sold yesterday ~ returned | End. | Unsold stock.
+P Opening stock 4,000 + purchases 16,000 − closing 2,000 = | 18,000 | 22,000 ~ 14,000 ~ 20,000 | Cost of sales. | 4,000 + 16,000 − 2,000.
+P Which is an expense? | electricity bill | sales ~ capital ~ closing stock | Costs. | Electricity.
+P The trading account calculates… | gross profit | net profit only ~ cash balance ~ capital | Purpose. | Gross profit.
+P The profit and loss account calculates… | net profit | gross profit only ~ stock ~ purchases | Purpose. | Net profit.
+P Gross profit ₦30,000, expenses ₦32,000. Result = | net loss ₦2,000 | net profit ₦2,000 ~ net profit ₦62,000 ~ no change | Expenses > GP. | Loss.
+P Returns inwards are deducted from… | sales | purchases ~ expenses ~ capital | Sales returns. | Sales.
+P Carriage inwards is added to… | purchases (cost of sales) | sales ~ capital ~ cash | Cost. | Cost of sales.
+Q Gross profit = | sales − cost of sales | sales + expenses ~ net profit − expenses ~ purchases − sales | Gross profit is sales less cost of sales.
+Q Gross profit ₦50,000, expenses ₦20,000. Net profit = | ₦30,000 | ₦70,000 ~ ₦20,000 ~ ₦50,000 | 50,000 − 20,000 = 30,000.
+Q Opening stock 6,000 + purchases 24,000 − closing 4,000 = | 26,000 | 34,000 ~ 30,000 ~ 22,000 | Cost of sales = 26,000.
+Q Wages paid to staff are… | expenses | sales ~ capital ~ stock | Wages are expenses.
+Q Gross profit ₦20,000, expenses ₦25,000. The result is a… | net loss of ₦5,000 | net profit of ₦5,000 ~ net profit of ₦45,000 ~ gross loss | Expenses exceed gross profit.
+Q The account that shows gross profit is the… | trading account | profit and loss account only ~ cash book ~ ledger | The trading account finds gross profit.
+Q Stock left unsold at the end of a year is… | closing stock | opening stock ~ purchases ~ sales | Closing stock remains at year end.
+Q Net profit = | gross profit − expenses | sales − purchases ~ gross profit + expenses ~ sales + stock | Expenses are deducted.
+# petty-cash-book
+P The petty cash book is kept by the… | petty cashier | managing director ~ customer ~ supplier | Person. | Petty cashier.
+P Imprest ₦10,000, spent ₦7,400. Reimbursement = | ₦7,400 | ₦2,600 ~ ₦10,000 ~ ₦17,400 | Spent amount. | Restore what was spent.
+P Imprest ₦6,000, spent ₦4,250. Balance = | ₦1,750 | ₦10,250 ~ ₦4,250 ~ ₦6,000 | Subtract. | 6,000 − 4,250.
+P Analysis columns in the petty cash book… | group payments by type | list customers ~ show sales ~ record capital | Columns. | Group expenses.
+P Large payments such as salaries are made from… | the main cash book | petty cash ~ the visitors’ book ~ the stock book | Size. | Main cash book.
+P The imprest system helps to… | control small payments | increase theft ~ remove records ~ pay big bills | Control. | Controls spending.
+P Which is a petty cash expense? | buying stamps | buying a delivery van ~ paying the annual rent ~ buying a building | Small. | Stamps.
+P At the end of the period the petty cashier is given money equal to… | the amount spent | the full imprest again ~ nothing ~ double the imprest | Top-up. | Amount spent.
+P A petty cash voucher should be… | signed and numbered | thrown away ~ blank ~ hidden | Control. | Signed and numbered.
+P The petty cash book is a type of… | subsidiary book (cash book) | ledger only ~ trial balance ~ balance sheet | Book. | Subsidiary cash book.
+Q The petty cash book records… | small payments | large loans ~ capital ~ salaries | Petty cash is for small items.
+Q Imprest ₦4,000, spent ₦2,700. Reimbursement = | ₦2,700 | ₦1,300 ~ ₦4,000 ~ ₦6,700 | Restore what was spent.
+Q Imprest ₦7,000, spent ₦5,200. Balance before top-up = | ₦1,800 | ₦12,200 ~ ₦5,200 ~ ₦7,000 | 7,000 − 5,200 = 1,800.
+Q The person who keeps petty cash is the… | petty cashier | sales manager ~ receptionist only ~ customer | The petty cashier keeps it.
+Q Which item is paid from petty cash? | taxi fare for a messenger | buying a factory ~ staff salaries ~ a bank loan | Small sums use petty cash.
+Q The imprest system means… | the float is restored to a fixed amount | no records are kept ~ unlimited spending ~ paying salaries | The fixed float is topped up.
+Q Columns that group petty payments by type are… | analysis columns | debit columns only ~ total columns only ~ date columns | Analysis columns sort expenses.
+Q Why is a petty cash voucher used? | to support each payment | to pay salaries ~ to hide spending ~ to record sales | Vouchers are evidence.
+# consumer-rights-and-protection
+P FCCPC stands for… | Federal Competition and Consumer Protection Commission | Federal Cash and Credit Payment Council ~ Food and Chemical Control Commission ~ Federal Customs Control Commission | Name. | FCCPC.
+P The right to safety protects consumers from… | dangerous goods | low prices ~ advertising ~ choice | Harm. | Dangerous goods.
+P The right to education means consumers should… | learn how to buy wisely | never read labels ~ avoid school ~ pay more | Knowledge. | Learn to buy wisely.
+P A guarantee (warranty) promises to… | repair or replace faulty goods within a time | double the price ~ never repair ~ give free food | Promise. | Repair or replace.
+P SON checks that products… | meet quality standards | are cheap ~ are imported ~ are advertised | Standards. | Quality standards.
+P Hoarding goods to raise prices is… | unfair to consumers | good for consumers ~ required ~ legal always | Exploitation. | Unfair.
+P Short measures (selling less than stated) are… | cheating | generous ~ fair ~ legal | Weights. | Cheating.
+P A consumer protection law aims to… | protect buyers from exploitation | help sellers cheat ~ ban all trade ~ raise prices | Law. | Protect buyers.
+P A consumer should read labels to know… | ingredients, use and expiry date | the seller’s age ~ the weather ~ the shop’s rent | Information. | Product details.
+P A consumer association… | speaks up for consumers | sells fake goods ~ sets taxes ~ prints money | Group. | Advocates for consumers.
+Q The agency that controls food and drugs in Nigeria is… | NAFDAC | INEC ~ CBN ~ FRSC | NAFDAC regulates food and drugs.
+Q Which agency handles complaints about unfair business practices? | FCCPC | NDLEA ~ NPC ~ WAEC | FCCPC protects consumers.
+Q The right to safety means… | goods must not harm consumers | goods must be cheap ~ goods must be imported ~ goods must be large | Safety comes first.
+Q A promise to repair faulty goods within a period is a… | guarantee | receipt ~ invoice ~ discount | Guarantees cover faults.
+Q Selling less than the stated quantity is… | short measure | fair trade ~ discount ~ guarantee | Short measures cheat consumers.
+Q A wise consumer keeps the receipt because it is… | proof of purchase | a coupon ~ a free gift ~ an advert | Receipts prove purchase.
+Q Hoarding goods to cause scarcity is… | an unfair practice | consumer protection ~ advertising ~ insurance | Hoarding exploits buyers.
+Q Which agency fights unfair business practices against consumers? | FCCPC | SON only ~ NDLEA ~ WAEC | FCCPC protects consumers.
+# business-plans-and-small-business-management
+P A business plan helps an entrepreneur to… | set goals and get funding | avoid planning ~ hide the business ~ stop selling | Purpose. | Goals and funding.
+P The executive summary in a business plan… | gives a short overview | lists every receipt ~ shows staff birthdays ~ is the last page only | Summary. | Overview.
+P Cost ₦200, price ₦320. Profit per item = | ₦120 | ₦520 ~ ₦200 ~ ₦320 | Price − cost. | 320 − 200.
+P Separating business and personal money helps to… | know the true profit | hide money ~ avoid records ~ pay more tax | Records. | True profit.
+P A marketing plan explains… | how to reach and attract customers | how to repair machines ~ how to pay taxes ~ how to hire lawyers | Customers. | Reaching customers.
+P A cash flow forecast shows… | expected money coming in and going out | only staff names ~ the shop layout ~ the owner’s age | Planning. | Money in and out.
+P Microfinance banks give… | small loans to small businesses | free money to everyone ~ loans only to governments ~ insurance only | Finance. | Small loans.
+P Pricing below cost leads to… | losses | profit ~ more capital ~ no change | Pricing. | Loss on each sale.
+P A strength of a small business is… | personal service to customers | huge capital ~ many branches ~ unlimited staff | Advantage. | Personal service.
+P Studying competitors helps a business to… | find ways to be better | copy them illegally ~ close down ~ raise prices only | Competition. | Improve.
+Q A business plan is written… | before starting a business | after closing ~ only by banks ~ never | Plan before starting.
+Q Cost ₦100, price ₦175. Profit per item = | ₦75 | ₦275 ~ ₦100 ~ ₦175 | 175 − 100 = 75.
+Q A forecast of money coming in and going out is a… | cash flow forecast | trial balance ~ receipt ~ catalogue | Cash flow forecasts plan money.
+Q Which section of a business plan explains how to attract customers? | marketing plan | trial balance ~ staff list ~ receipt book | The marketing plan covers customers.
+Q Microfinance banks help entrepreneurs by giving… | small loans | free shops ~ government jobs ~ imported goods | Microfinance gives small loans.
+Q Why should business money be kept separate from personal money? | to know the true profit or loss | to pay more tax ~ to confuse records ~ to avoid customers | Separate records show the true position.
+Q Selling goods below cost price leads to… | a loss | a profit ~ more capital ~ no change | Price below cost loses money.
+Q A short overview at the start of a business plan is the… | executive summary | appendix ~ invoice ~ receipt | The executive summary comes first.
