@@ -6,6 +6,9 @@
 ## Unreleased
 
 ### Added
+- **New home page from the client-approved design:** a typing hero ("Raising tomorrow's Great Thinkers…"), special-offer strip, StudyMate and TechKids spotlights, Mind Games, featured TechKids courses with a level filter, the four platforms, and an ecosystem banner, in the client colours (`#ee22e7`, `#f9b0f7`, `#ffb9fd`). It is built with IQSkool's own templates, CSS and JavaScript, uses real figures, and works without JavaScript. The approved mock-up is kept in [design/home-page-client-approved.html](./design/home-page-client-approved.html).
+- **New navigation:** a home icon, Products, TechKids and Resource Hub as their own links, a search icon instead of the Search link, and a floating vertical social bar (Facebook, X, LinkedIn, Instagram, TikTok; set the pages with `SOCIAL_*` in `.env`). The footer is redesigned with the newsletter, contact details and "Powered by Bipnnov Dev-Lab".
+- **One Products page:** [/products](../public/products.php) replaces the Products drop-down and covers all seven products: what each does, its plans and its launch date.
 - **StudyMate quizzes and more practice:** every one of the 916 topics in all 38 subjects now has an 8-question end-of-topic quiz (no hints, 80% to pass, results saved and shown on the subject page) and 15 practice questions, answered in rounds of 5. That is 16,488 new questions: 13,740 practice and 7,328 quiz questions in total. Database: migration 238.
 - **Demo data with Composer:** [local-setup.md](./local-setup.md) shows how to set up, migrate, seed the demo and serve with Composer scripts.
 - **Runs on MySQL and older MariaDB:** IDs are now `CHAR(36)` instead of the `UUID` type, so the database can be MariaDB 10.4+ or MySQL 8.0.19+ (XAMPP, cPanel, Amazon RDS, Azure Database for MySQL). Existing databases convert automatically on the next `php scripts/db-migrate.php`; no data changes. CI now also tests MySQL 8.4.

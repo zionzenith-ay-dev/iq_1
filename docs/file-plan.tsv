@@ -992,6 +992,7 @@ public/assets/css/base.css	css	0	0.5	Stylesheet: base
 public/assets/css/components.css	css	0	0.5	Stylesheet: components
 public/assets/css/dashboard.css	css	0	0.5	Stylesheet: dashboard
 public/assets/css/marketing.css	css	0	0.5	Stylesheet: marketing
+public/assets/css/home.css	css	0	0.6	Stylesheet: home page (client-approved design) and Products page
 public/assets/css/print.css	css	0	0.5	Stylesheet: print
 public/assets/css/tokens.css	css	0	0.5	Stylesheet: tokens
 public/assets/fonts/.gitkeep	keep	0	0.5	fonts assets
@@ -1007,6 +1008,7 @@ public/assets/js/chess-board.js	js	2	2.2	Chess board UI
 public/assets/js/contest.js	js	3	3.1	Live contest UI
 public/assets/js/dashboard.js	js	0	0.8	Dashboard sidebar, menus, role switcher
 public/assets/js/forms.js	js	0	0.5	Form helpers
+public/assets/js/home.js	js	0	0.6	Home page: typing headline, course level filter, counters
 public/assets/js/kanban.js	js	1	1.3	Project board drag and drop
 public/assets/js/lesson-player.js	js	1	1.2	Lesson player, read-aloud, 240p
 public/assets/js/observation-offline.js	js	3	3.4	Offline observation form
@@ -1254,7 +1256,7 @@ public/handlers/words-try.php	handler	3	3.3	POST handler: words try
 public/help/article.php	page	0	0.6	Help article (?slug=)
 public/help/index.php	page	0	0.6	Help centre home with search
 public/how-it-works.php	page	0	0.6	Journeys per audience
-public/index.php	page	0	0.6	Home: hero, six modules, value pathways, pricing preview (individual + bulk), FAQ
+public/index.php	page	0	0.6	Home (client-approved design): typing hero, partner strip, StudyMate and TechKids spotlights, Mind Games, featured courses, four platforms
 public/judge/appeals.php	page	3	3.1	Appeals
 public/judge/index.php	page	3	3.1	Judge home: assigned contests and deadlines
 public/judge/marking.php	page	3	3.1	Marking with rubric
@@ -1335,6 +1337,7 @@ public/play/wordduel.php	page	2	2.2	Word Duel: IQSkool's own two-player word boa
 public/play/wordgrid.php	page	2	2.2	Word Grid: IQSkool's own word board game — build words across and down from seven tiles; practice games and the weekly Cup board
 public/play/words.php	page	3	3.3	Original IQSkool word-tile game
 public/pricing.php	page	0	0.6	Pricing tabs: individual (Pro/Elite/Genius), families, teachers, schools — from cat_prices
+public/products.php	page	0	0.6	Products: every product on one page (replaces the Products drop-down menu)
 public/register.php	page	0	0.7	Register: parent, student 13–18, teacher, tutor, school or club
 public/report.php	page	1	1.5	Read-only shared progress report (?t=), first name only, expiring link
 public/reset-password.php	page	0	0.7	Set new password
@@ -1569,6 +1572,7 @@ templates/partials/report.php	template	0	0.7	Partial: Study / MindGames / Olympi
 templates/partials/resource-card.php	template	0	0.6	Resource Hub item card
 templates/partials/school-invitations.php	template	1	1.7	Staff invitations for the signed-in adult, with accept and decline
 templates/partials/section-head.php	template	0	0.6	Section heading with lead
+templates/partials/social-bar.php	template	0	0.6	Floating vertical social bar (public pages)
 templates/partials/sg-queue.php	template	0	0.10	Safeguarding queue with response-time timers
 templates/partials/social-buttons.php	template	0	0.7	Partial: Google / Facebook / LinkedIn sign-in buttons
 templates/partials/stepper.php	template	0	0.5	Partial: stepper
@@ -1666,6 +1670,7 @@ tests/Feature/Pages/Page2faPageTest.php	test	0	0.7	Feature test for /2fa
 tests/Feature/Pages/ParentConsentPageTest.php	test	0	0.7	Feature test for /parent-consent
 tests/Feature/Pages/ParentsPageTest.php	test	0	0.6	Feature test for /parents
 tests/Feature/Pages/PricingPageTest.php	test	0	0.6	Feature test for /pricing
+tests/Feature/Pages/ProductsPageTest.php	test	0	0.6	Feature test for /products
 tests/Feature/Pages/RegisterPageTest.php	test	0	0.7	Feature test for /register
 tests/Feature/Pages/ReportPageTest.php	test	1	1.5	Feature test for /report
 tests/Feature/Pages/ResetPasswordPageTest.php	test	0	0.7	Feature test for /reset-password

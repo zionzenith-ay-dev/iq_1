@@ -69,11 +69,11 @@ Report or AI flag → triage → DSL (≤ 1 h for risk of harm) → action → r
 
 Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ planned. Details per page: [page-features.md](./page-features.md).
 
-### Public, sign-in and checkout (70)
+### Public, sign-in and checkout (71)
 
 | | URL | Who | What it is for |
 |---|---|---|---|
-| ✅ | `/` | public | Home page |
+| ✅ | `/` | public | Home page, from the client-approved design: hero with typing headline, partner strip, StudyMate and TechKids spotlights, Mind Games, featured courses with a level filter, four platforms, ecosystem banner, call to action |
 | ✅ | `/2fa` | staff, and adults who turned on two-step verification (signed in, 2FA pending) | Second step at sign-in: enter a TOTP code, or set up an authenticator app the first time |
 | ✅ | `/about` | public | About: mission, values, story |
 | ✅ | `/auth/oauth` | public | Start social sign-in |
@@ -123,6 +123,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/parent-consent` | public (token holder) | Guardian approves a teenager's self-registered account |
 | ✅ | `/parents` | public | Audience page: problems, how IQSkool helps, getting started |
 | ✅ | `/pricing` | public | Pricing |
+| ✅ | `/products` | public | Products: every product on one page (replaces the Products drop-down menu) |
 | ✅ | `/register` | public | Create an account: parent, student 13–18, teacher, tutor, school or club |
 | ✅ | `/report` | public (link holder) | Public read-only shared report |
 | ✅ | `/reset-password` | public | Choose a new password from the emailed link |

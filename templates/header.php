@@ -1,6 +1,7 @@
 <?php
 /**
- * IQSkool — public page header: <head>, skip link, top navigation (Products menu without JavaScript).
+ * IQSkool — public page header: <head>, skip link, top navigation (home icon, Products page, TechKids, Resource Hub,
+ * search icon) and the floating social bar.
  * Variables: $page = ['title', 'description', 'key', 'canonical'?, 'noindex'?]
  */
 declare(strict_types=1);
@@ -21,7 +22,7 @@ $ctaLabel = $signupOpen ? t('common.nav.start') : t('common.nav.waitlist');
   <meta property="og:title" content="<?= e($page['title'] ?? t('common.brand')) ?>">
   <meta property="og:description" content="<?= e($page['description'] ?? t('common.tagline')) ?>">
   <meta property="og:type" content="website">
-  <meta name="theme-color" content="#DB2E9A">
+  <meta name="theme-color" content="#EE22E7">
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="icon" href="<?= e(asset('img/favicon.svg')) ?>" type="image/svg+xml">
   <link rel="stylesheet" href="<?= e(asset('css/tokens.css')) ?>">
@@ -32,6 +33,8 @@ $ctaLabel = $signupOpen ? t('common.nav.start') : t('common.nav.waitlist');
   <?php endforeach; ?><link rel="stylesheet" href="<?= e(asset('css/print.css')) ?>" media="print">
   <script src="<?= e(asset('js/app.js')) ?>" defer></script>
   <script src="<?= e(asset('js/forms.js')) ?>" defer></script>
+  <?php foreach ((array) ($page['js'] ?? []) as $extraJs): ?><script src="<?= e(asset('js/' . basename((string) $extraJs) . '.js')) ?>" defer></script>
+  <?php endforeach; ?>
 </head>
 <body class="page-<?= e($page['key'] ?? 'default') ?>">
 <a class="skip-link" href="#main"><?= e(t('common.skip_to_content')) ?></a>
@@ -39,7 +42,7 @@ $ctaLabel = $signupOpen ? t('common.nav.start') : t('common.nav.waitlist');
 <header class="site-header">
   <div class="container site-header__inner">
     <a class="brand" href="/" aria-label="<?= e(t('common.brand')) ?> home">
-      <span class="brand__mark" aria-hidden="true">IQ</span><span class="brand__name"><?= e(t('common.brand')) ?></span>
+      <span class="brand__mark" aria-hidden="true"><?= icon('brain') ?></span><span class="brand__name"><?= e(t('common.brand')) ?></span><span class="brand__tag" aria-hidden="true">Ed-Tech</span>
     </a>
     <nav class="site-nav site-nav--desktop" aria-label="<?= e(t('common.nav.label')) ?>">
       <?php view('partials/nav-links', ['ctaUrl' => $ctaUrl, 'ctaLabel' => $ctaLabel]); ?>
@@ -52,5 +55,6 @@ $ctaLabel = $signupOpen ? t('common.nav.start') : t('common.nav.waitlist');
     </details>
   </div>
 </header>
+<?php view('partials/social-bar'); ?>
 <main id="main" tabindex="-1">
 <?php if (($__flash = flash_take()) !== []): ?><div class="container"><?php view('partials/toast', ['messages' => $__flash]); ?></div><?php endif; ?>

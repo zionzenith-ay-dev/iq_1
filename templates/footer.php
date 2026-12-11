@@ -1,19 +1,45 @@
 <?php
-/** IQSkool — public page footer. */
+/** IQSkool — public page footer: newsletter, contact details, link columns, legal links. */
 declare(strict_types=1);
+$phone = (string) config('app.support_phone');
 ?>
 </main>
 <?php view('cookie-notice'); ?>
 <footer class="site-footer">
-  <div class="container site-footer__grid">
-    <div>
-      <a class="brand brand--footer" href="/"><span class="brand__mark" aria-hidden="true">IQ</span><span class="brand__name"><?= e(t('common.brand')) ?></span></a>
-      <p class="muted"><?= e(t('common.footer.note')) ?></p>
-      <p><a href="/newsletter"><?= e(t('marketing.newsletter.footer_title')) ?></a> <span class="muted">· <?= e(t('marketing.newsletter.footer_text')) ?></span></p>
+  <div class="container site-footer__top">
+    <div class="site-footer__about">
+      <a class="brand brand--footer" href="/"><span class="brand__mark" aria-hidden="true"><?= icon('brain') ?></span><span class="brand__name"><?= e(t('common.brand')) ?></span></a>
+      <p><?= e(t('common.footer.note')) ?></p>
+      <div class="site-footer__newsletter">
+        <h2 class="site-footer__heading"><?= e(t('common.footer.newsletter_title')) ?></h2>
+        <p><?= e(t('common.footer.newsletter_text')) ?></p>
+        <a class="btn btn--light" href="/newsletter"><?= e(t('common.footer.newsletter_cta')) ?></a>
+      </div>
     </div>
+    <div>
+      <h2 class="site-footer__heading"><?= e(t('common.footer.contact_title')) ?></h2>
+      <ul class="site-footer__contact">
+        <li><?= icon('inbox') ?><a href="mailto:<?= e(config('app.support_email')) ?>"><?= e(config('app.support_email')) ?></a></li>
+        <li><?= icon('message') ?><a href="tel:<?= e(preg_replace('/[^+0-9]/', '', $phone)) ?>"><?= e($phone) ?></a></li>
+        <li><?= icon('map') ?><span><?= e(config('app.address')) ?></span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container site-footer__grid">
     <nav aria-label="<?= e(t('common.footer.products')) ?>">
       <h2 class="site-footer__heading"><?= e(t('common.footer.products')) ?></h2>
-      <ul><?php foreach (site_modules() as $code => $m): ?><li><a href="<?= e($m['url']) ?>"><?= e(t("common.modules.$code.name")) ?></a></li><?php endforeach; ?></ul>
+      <ul>
+        <?php foreach (site_modules() as $code => $m): ?><li><a href="/products#<?= e($code) ?>"><?= e(t("common.modules.$code.name")) ?></a></li><?php endforeach; ?>
+        <li><a href="/products"><?= e(t('common.footer.all_products')) ?></a></li>
+      </ul>
+    </nav>
+    <nav aria-label="<?= e(t('common.footer.services')) ?>">
+      <h2 class="site-footer__heading"><?= e(t('common.footer.services')) ?></h2>
+      <ul>
+        <li><a href="/etutor"><?= e(t('common.footer.etutor')) ?></a></li><li><a href="/ednet"><?= e(t('common.footer.ednet')) ?></a></li>
+        <li><a href="/olympiad"><?= e(t('common.modules.olympiad.name')) ?></a></li><li><a href="/schools"><?= e(t('common.footer.schools')) ?></a></li>
+        <li><a href="/parents"><?= e(t('common.footer.parents')) ?></a></li><li><a href="/developers"><?= e(t('common.footer.developers')) ?></a></li>
+      </ul>
     </nav>
     <nav aria-label="<?= e(t('common.footer.company')) ?>">
       <h2 class="site-footer__heading"><?= e(t('common.footer.company')) ?></h2>
@@ -27,19 +53,20 @@ declare(strict_types=1);
       <h2 class="site-footer__heading"><?= e(t('common.footer.help')) ?></h2>
       <ul>
         <li><a href="/help"><?= e(t('common.footer.help_centre')) ?></a></li><li><a href="/status"><?= e(t('common.footer.status')) ?></a></li>
-        <li><a href="/changelog"><?= e(t('common.footer.changelog')) ?></a></li>
+        <li><a href="/changelog"><?= e(t('common.footer.changelog')) ?></a></li><li><a href="/search"><?= e(t('common.nav.search')) ?></a></li>
       </ul>
     </nav>
+  </div>
+  <div class="container site-footer__bottom">
+    <p><?= e(t('common.footer.copyright', ['year' => gmdate('Y')])) ?> · <?= e(t('common.footer.powered')) ?></p>
     <nav aria-label="<?= e(t('common.footer.legal')) ?>">
-      <h2 class="site-footer__heading"><?= e(t('common.footer.legal')) ?></h2>
-      <ul>
+      <ul class="site-footer__legal">
         <li><a href="/legal/terms"><?= e(t('common.footer.terms')) ?></a></li><li><a href="/legal/privacy"><?= e(t('common.footer.privacy')) ?></a></li>
         <li><a href="/legal/children-privacy"><?= e(t('common.footer.children_privacy')) ?></a></li><li><a href="/legal/cookies"><?= e(t('common.footer.cookies')) ?></a></li>
         <li><a href="/legal/refunds"><?= e(t('common.footer.refunds')) ?></a></li><li><a href="/legal/acceptable-use"><?= e(t('common.footer.acceptable_use')) ?></a></li>
       </ul>
     </nav>
   </div>
-  <div class="container site-footer__bottom"><p class="muted"><?= e(t('common.footer.copyright', ['year' => gmdate('Y')])) ?></p></div>
 </footer>
 </body>
 </html>

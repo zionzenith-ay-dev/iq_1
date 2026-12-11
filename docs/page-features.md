@@ -4,13 +4,13 @@
 
 > What every page shows and does, who can open it, and what it is built from — read from each page's header comment and code. Related: [workflows.md](./workflows.md) · [dashboards.csv](./dashboards.csv) · [functionality-summary.md](./functionality-summary.md) · [progress-tracking.md](./progress-tracking.md)
 
-**263 pages:** 241 ✅ built · 16 ◐ working shell (tools coming) · 6 ⬜ placeholder.
+**264 pages:** 242 ✅ built · 16 ◐ working shell (tools coming) · 6 ⬜ placeholder.
 
 Every page uses the layout for its role (public header and footer, the sign-in card, or the dashboard with the role menu), escapes output with `e()`, needs no inline script or style, and has a feature test in `tests/Feature/Pages/` (dashboard pages also in `tests/Feature/DashboardPagesTest.php`). Building blocks are `templates/partials/*` and `templates/sections/*`; see them all at `/admin/ui`.
 
 ## Contents
 
-- [Public, sign-in and checkout](#public-sign-in-and-checkout) (70)
+- [Public, sign-in and checkout](#public-sign-in-and-checkout) (71)
 - [Account](#account) (9)
 - [Learner](#learner) (31)
 - [MindGames](#mindgames) (12)
@@ -28,7 +28,7 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 
 | URL | Status | Shows and does | Who | Layout | Built from | Posts to | Step |
 |---|---|---|---|---|---|---|---|
-| `/` | ✅ | Home page (/). Hero, modules, pathways, how it works, audiences, pricing preview, safety, FAQ, CTA | public | public | checklist, cta, empty-state, faq, feature-grid, module-card, price-card, section-head, steps | — | 0.6 |
+| `/` | ✅ | Home page (/), from the client-approved design: hero with typing headline, partner strip, StudyMate and TechKids spotlights, Mind Games, featured courses with a level filter, four platforms, ecosystem banner, call to action | public | public | cta, empty-state | — | — |
 | `/2fa` | ✅ | Second step at sign-in (/2fa): enter a TOTP code, or set up an authenticator app the first time. Only reachable after a correct password (session has uid but not mfa_ok) | staff, and adults who turned on two-step verification (signed in, 2FA pending) | sign-in | field | `/handlers/logout`, `/handlers/two-factor` | — |
 | `/about` | ✅ | About (/about): mission, values, story | public | public | cta, feature-grid | — | 0.6 |
 | `/auth/oauth` | ✅ | Start social sign-in (/auth/oauth?provider=google\|facebook\|linkedin&intent=login\|register). Stores state, nonce and PKCE verifier in the session and redirects to the provider | public | own | — | — | 0.7 |
@@ -78,6 +78,7 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | `/parent-consent` | ✅ | Guardian approves a teenager's self-registered account (/parent-consent?token=). Explains what IQSkool does, records consent (cns_consents, method guardian_email_link) and creates or confirms the parent account | public (token holder) | sign-in | field | `/handlers/parent-consent` | 0.7 |
 | `/parents` | ✅ | Audience page (/parents): problems, how IQSkool helps, getting started | public | public | audience, cta | — | 0.6 |
 | `/pricing` | ✅ | Pricing (/pricing). Individual plans (Pro, Elite, Genius per learner) and bulk plans (Family, Family Plus, Teacher Pro, School) read from the price book (cat_prices) — never hard-coded. Tenure toggle: monthly / 6 / 12 months | public | public | cta, empty-state, faq, price-card, section-head | — | 0.6 |
+| `/products` | ✅ | Products (/products): every product on one page (replaces the Products drop-down menu) | public | public | cta | — | — |
 | `/register` | ✅ | Create an account (/register): parent, student 13–18, teacher, tutor, school or club. Email + password (then email verification) or Google / Facebook / LinkedIn. Students under 18 need guardian approval; under-13s are added by a parent or school | public | sign-in | register-fields, social-buttons | `/handlers/register` | 0.7 |
 | `/report` | ✅ | Public read-only shared report (/report?t=…). Opened from a link a guardian created; shows first name and age band only; noindex; expires; can be turned off | public (link holder) | public | report | — | 1.5 |
 | `/reset-password` | ✅ | Choose a new password from the emailed link (/reset-password?token=) | public | sign-in | field | `/handlers/reset-password` | 0.7 |

@@ -96,7 +96,7 @@ function site_status(): array
 /** Every public URL for sitemap.xml and the smoke test. */
 function site_public_urls(): array
 {
-    $urls = ['/', '/studymate', '/techkids', '/techkids/courses', '/examprep', '/olympiad', '/mindgames', '/ednet',
+    $urls = ['/', '/products', '/studymate', '/techkids', '/techkids/courses', '/examprep', '/olympiad', '/mindgames', '/ednet',
              '/resource-hub', '/pricing', '/how-it-works', '/parents', '/schools', '/teachers', '/about', '/careers',
              '/contact', '/help', '/blog', '/search', '/status', '/changelog', '/newsletter',
              '/legal/terms', '/legal/privacy', '/legal/cookies', '/legal/children-privacy', '/legal/refunds', '/legal/acceptable-use'];
