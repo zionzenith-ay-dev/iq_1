@@ -316,6 +316,82 @@
 
 ---
 
+#### PL-051 — Home page from the client-approved design; new nav, social bar and one Products page
+
+**Prompt (verbatim):**
+
+> Index page - use the code below for the index page in a professional format as this has been approved by the client.
+>
+> nav -
+> separate the Techkids into main nav and the resource Hub (then remove the search nav --- just add search icon somewhere ) also add the social links as a floating vertical fixed nav
+>
+> Then ensure the products dropdown menu pages are now combined into 1 products page
+>
+> Also add the home icon to the nav
+
+The prompt went on with the full HTML of the approved page (Bootstrap and Font Awesome from CDNs). It is saved unchanged as [design/home-page-client-approved.html](./design/home-page-client-approved.html).
+
+**Interpretation and assumptions**
+- **"In a professional format":** the design is rebuilt in the house stack rather than pasted in.
+  - Templates, `lang/en` copy, `icon()` sprite icons, and local CSS and JS.
+  - No Bootstrap, Font Awesome or inline scripts: the strict CSP allows only same-origin scripts and styles.
+  - Sections, order, colours and wording follow the mock-up.
+- **Brand name:** IQSkool, following ADR-016 (IQBoom was renamed). The client colours become tokens:
+  - logo and Ed-Tech text `#ee22e7`;
+  - testimony background `#f9b0f7` (used for the partner strip);
+  - footer text `#ffb9fd`.
+  - The hero gradient is a deeper purple-to-pink than `#8a2be2 → #ff69b4`, because white text on `#ff69b4` fails contrast (2.65:1).
+- **Honest numbers:** the site launches in April 2027, so the mock-up's sample figures are replaced with real ones.
+  - Dropped: ratings, student counts, "Live now", "$250K+ prize pool", "12K+ lessons", "AI tutoring 24/7".
+  - Used instead: 916 topics, 21,068 questions, 23 courses, 9 exams, and the launch dates.
+  - The two spotlight cards are labelled "Sample".
+- **Mind games:** the mock-up names Scrabble. IQSkool's own games are used instead (Chess, Word Duel, Logic puzzles, Q-Maths Quest, Q-Code Quest, Word Grid), so no third-party trademark appears.
+- **Featured courses:** these are the nine TechKids courses that match the mock-up, read from `tk_courses`.
+  - Scratch, Digital Marketing, Computer Literacy (the Microsoft Office course), Mobile App Development, Game Development, Python, Web Design, IoT and Robotics, Data Science.
+  - The plan tier sets the filter level: Free/Pro = Beginner, Elite = Intermediate, Genius = Advanced.
+- **Nav:**
+  - Home icon, Products, TechKids, Resource Hub, Pricing, For parents, For schools, For teachers, a search icon (to `/search`), Log in and Start free.
+  - The Products drop-down and the Search text link are gone.
+- **"Combined into 1 products page":** the new `/products` page covers all seven products, with anchors, features, plans and launch dates. The nav and footer link to it.
+  - The module pages (`/studymate`, `/techkids` and so on) stay as the deeper pages each product links to. Removing them would break course, level and exam links.
+- **Social bar:**
+  - Shows Facebook, X, LinkedIn, Instagram and TikTok from `config/app.php` (`SOCIAL_*` in `.env`).
+  - Until the real IQSkool pages are set, each link goes to the platform's home page, as in the mock-up.
+  - Hidden on phones and in child sessions; links open in a new tab with `rel="noopener noreferrer"`.
+- **Footer:** rebuilt from the design, with a newsletter box (links to the double opt-in page), contact details, Products, Services, Company and Help columns, "Powered by Bipnnov Dev-Lab" and the legal links.
+  - Email and phone come from config (`support@iqskool.com` per D-13 and the existing `SUPPORT_PHONE`), not the mock-up's `iqboom@bipnnov.com` and +234 80 3066 0006.
+  - The Ibadan address is new (`SUPPORT_ADDRESS`).
+
+**What changed**
+- **Home page:** `public/index.php` is rebuilt; copy is in `lang/en/marketing.php` (`home`).
+  - New `public/assets/css/home.css` and `public/assets/js/home.js` (typing headline, course filter, count-up numbers).
+  - The page works without JavaScript and respects reduced motion.
+  - The header gained `$page['js']`, so a page can load its own script.
+- **Products page:** new `public/products.php`, `marketing.products` copy, and `/products` in the sitemap.
+- **Nav and header:**
+  - `templates/partials/nav-links.php` rewritten;
+  - brain logo mark with "Ed-Tech" tag;
+  - theme colour `#EE22E7`;
+  - scroll shadow;
+  - nav collapses to the menu button below 1180px.
+- **Social bar:** new `templates/partials/social-bar.php`; new X, Instagram, TikTok and brain icons in `icons.svg`.
+- **Footer:** `templates/footer.php` rewritten with a dark gradient and `#ffb9fd` text.
+- **Config:** `app.address` and `app.social` added, with matching lines in `.env.example`.
+- **StudyMate:** the levels section has an `id="levels"` anchor for "See the curriculum".
+- **Tests:**
+  - `HomePageTest` covers the new sections, filter, nav, social bar and footer;
+  - new `ProductsPageTest`.
+- **Docs:**
+  - `docs/file-plan.tsv` gains the five new files;
+  - regenerated `ideal-file-set.md`, `page-features.md`, `workflows.md` and `functionality-summary.md`.
+
+**Verification**
+- **Tests:** PHPUnit 861 tests, all passing (33 incomplete placeholders, as before). PHPStan, php-cs-fixer and `composer lint` are clean.
+- **Checks:** architecture check, docs drift (all 4 generated docs current), smoke test (76 URLs) and auth smoke all pass.
+- **Browser journeys:** all 17 Playwright tests pass (desktop and phone).
+- **Screenshots:** home at 1366px and 390px, and `/products`, show no horizontal scroll and no console errors.
+- **Accessibility:** axe passes on 618 page views (light, dark and phone), with no problems. `/products` was added to the run afterwards and checked on its own in light, dark, phone and 900px: also no problems.
+
 #### PL-050 — Composer demo-data docs; StudyMate quizzes and 15 practice questions for every topic
 
 **Prompt (verbatim):**
