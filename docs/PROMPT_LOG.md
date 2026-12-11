@@ -316,6 +316,143 @@
 
 ---
 
+#### PL-053 — Course photos from the client's list of 24 tracks; "View all courses" goes to the TechKids page
+
+**Prompt (verbatim):**
+
+> now with 9 courses showing, add the link the More button for the courses  to the Tchkids page 
+>
+> then use the links in the list below in the index page  and then update the Techkids page also 
+>
+> 1. Computer Literacy - IC3
+> https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&h=400&fit=crop
+>
+> 2. MOS/MOE (Microsoft)
+> https://images.unsplash.com/photo-1649433391420-542fcd3835ea?w=600&h=400&fit=crop
+>
+> 3. Scratch (Explainer / PicoBlox)
+> https://images.unsplash.com/photo-1603354350317-6f7aaa5911c5?w=600&h=400&fit=crop
+>
+> 4. Coding: Python - PyGame - Roblox
+> https://images.unsplash.com/photo-1542831371-29b0f74f9713?w=600&h=400&fit=crop
+>
+> 5. mApp Design
+> https://images.unsplash.com/photo-1551650975-87deedd944c3?w=600&h=400&fit=crop
+>
+> 6. Web Design
+> https://images.unsplash.com/photo-1547658719-da2b51169166?w=600&h=400&fit=crop
+>
+> 7. UIUX
+> https://images.unsplash.com/photo-1545235617-9465d2a55698?w=600&h=400&fit=crop
+>
+> 8. Web Scripting (Full Stack)
+> https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=600&h=400&fit=crop
+>
+> 9. Cloud Engineering
+> https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&h=400&fit=crop
+>
+> 10. Web3 Engineering
+> https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=600&h=400&fit=crop
+>
+> 11. Software Engineering (DevOps, Test Eng, QA)
+> https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=600&h=400&fit=crop
+>
+> 12. Graphics
+> https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&h=400&fit=crop
+>
+> 13. Media Production (Photography & Video)
+> https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=600&h=400&fit=crop
+>
+> 14. CAD
+> https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=600&h=400&fit=crop
+>
+> 15. No Code
+> https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=400&fit=crop
+>
+> 16. Digital Marketing - Content Writing
+> https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop
+>
+> 17. DA, Data Eng & BI
+> https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop
+>
+> 18. AI & ML - Data Science
+> https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=600&h=400&fit=crop
+>
+> 19. SysAdm
+> https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=600&h=400&fit=crop
+>
+> 20. HW Engineering
+> https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&h=400&fit=crop
+>
+> 21. Robotics & IoT
+> https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=600&h=400&fit=crop
+>
+> 22. Networking
+> https://images.unsplash.com/photo-1560253023-3ec5d502959f?w=600&h=400&fit=crop
+>
+> 23. Cyber Security
+> https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=600&h=400&fit=crop
+>
+> 24. Informatics (Biz, Edu, GIS, Bio, Fin, Med)
+> https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600&h=400&fit=crop
+**Interpretation and assumptions**
+- **"Add the link the More button … to the Techkids page":** the home page's "View all courses" button is now a plain link to `/techkids#courses`, where every course is listed. The pop-up course list from PL-052 is removed.
+- **The list of 24:** each entry is a skill track with a photo. The tracks, their photos and the courses in each live in `config/techkids_tracks.php`; the titles are in `marketing.techkids.tracks`.
+  - 18 tracks map to the 23 existing courses. A course takes the photo of the first track that lists it.
+  - Shared tracks:
+    - Python, PyGame and Roblox: Python and Game Development.
+    - Digital marketing: Digital Marketing, Business Development and Project Management.
+    - Data: Data Analysis and Business Intelligence.
+    - AI and data science: Data Science and AI Engineering.
+    - Computer Literacy (IC3) and Microsoft (MOS/MOE): both point to Computer Literacy and Microsoft Office.
+  - 5 tracks have no course yet: full-stack web scripting, CAD, no-code, hardware engineering and informatics. They show "Coming soon" and a waitlist link, so no course is invented.
+- **"Use the links … in the index page":** the nine home cards use the track photos.
+  - Game Development is swapped for App Design (UI/UX) so that each card has its own photo; Python and Game Development share the Python track photo.
+- **"Update the Techkids page also":**
+  - `/techkids` now shows the 24 tracks with photos, then all 23 courses with photos (`#courses`).
+  - Course cards in the library and each course page also show the photo.
+- **Self-hosting:**
+  - images.unsplash.com was blocked; the user approved a new environment that allows it.
+  - The 24 photos were then copied into `public/assets/img/courses/` (600×400 JPEG, 1.2 MB in total) with the new `scripts/fetch-course-images.php`. Visitors' browsers therefore never contact Unsplash, which matters for a children's site.
+  - If a copy is missing, the page falls back to the Unsplash URL.
+  - If a photo fails to load, `app.js` swaps in IQSkool's own illustration.
+  - Photos are under the Unsplash License.
+- **Photo check:** every photo was checked by eye against its label.
+  - #15 "No Code" shows someone soldering, which looks like hardware. It was kept as given and flagged to the user.
+
+**What changed**
+- **New files:**
+  - `config/techkids_tracks.php`
+  - `templates/partials/photo.php`: photo with a fallback, `referrerpolicy="no-referrer"` for remote photos
+  - `scripts/fetch-course-images.php`: curl, honours the proxy
+  - 24 JPEGs in `public/assets/img/courses/`
+- **Code changes:**
+  - Course image helpers in `includes/techkids_functions.php`.
+  - Home page:
+    - the nine cards use the photos;
+    - the button links to `/techkids#courses`;
+    - the dialog markup, strings, CSS and JS are removed.
+  - `public/techkids/index.php`: tracks and all courses.
+  - `templates/partials/course-card.php` and `public/techkids/course.php`: photos.
+  - CSS in `home.css`, `components.css` and `marketing.css`.
+- **Tests:**
+  - `HomePageTest` updated (photos or illustrations exist, nine different photos, link to `/techkids#courses`, no dialog).
+  - `Techkids_IndexPageTest` gains: all 24 tracks with photos, "coming soon" counts, every course listed, every track course exists and every course has a track.
+- **Docs:** `file-plan.tsv` rows; regenerated docs; changelog.
+
+**Verification**
+- **PHPUnit:** 870 tests passed (33 incomplete placeholders).
+- **Playwright:** 17/17.
+- **Smoke tests:** smoke test 76 URLs; auth smoke all passed.
+- **Link check:** 144 URLs, 104 pages, 789 anchors, all working.
+- **Static checks:** architecture; docs drift 4/4; lint; php-cs-fixer 0; PHPStan clean.
+- **Accessibility:** 621 page views passed in light, dark and phone views (run on its own after a fresh demo seed; an earlier run in parallel with the sign-in journeys saw admin pages redirect to 2FA).
+- **In the browser:**
+  - `/`, `/techkids`, a course page and `/techkids/courses` load every image from the site, with no console errors.
+  - With photos blocked, the illustrations appear.
+
+---
+
 #### PL-052 — Home page from the second approved design; mock-up phone number; every link and image checked
 
 **Prompt (verbatim):**
