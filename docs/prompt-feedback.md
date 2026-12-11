@@ -58,7 +58,8 @@
 | [PL-050](#pl-050) | now how to run the demo seed in composer | 2026-12-04 13:00 | 1 |
 | [PL-051](#pl-051) | add these composer commands to the local-setup doc | 2026-12-09 06:48 | 9 |
 | [PL-052](#pl-052) | Index page - use the code below for the index page in a professional format as this has been approved by the c | 2026-12-11 07:57 | 8 |
-| [PL-053](#pl-053) | use the mock-up's phone number +234 (0)80 3066 0006 | 2026-12-11 08:57 | 0 |
+| [PL-053](#pl-053) | use the mock-up's phone number +234 (0)80 3066 0006 | 2026-12-11 08:57 | 2 |
+| [PL-054](#pl-054) | now with 9 courses showing, add the link the More button for the courses to the Tchkids page  | 2026-12-11 09:55 | 0 |
 
 ---
 
@@ -7393,9 +7394,7 @@ I still need one answer: should the footer show the site's current number, +234 
 > </body>
 > </html>
 
-_No finished reply recorded._
-
-### Reply · 2026-12-11 09:43 UTC
+### Reply after a context continuation · 2026-12-11 09:02 UTC
 
 The home page is rebuilt from the second design, the footer shows +234 (0)80 3066 0006, and every link and image on the public site now works. A new checker proves it and runs on every push. It's pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1) and all CI checks are green.
 
@@ -7428,3 +7427,120 @@ The home page is rebuilt from the second design, the footer shows +234 (0)80 306
 - **Automated tests:** 868 code tests, 17 browser journeys and the smoke tests pass.
 - **Accessibility:** 621 page views pass. The first run flagged one contrast problem in the new design, which I fixed before the passing run.
 - The saved mock-up is in `docs/design/home-page-client-approved-v2.html`.
+
+### Reply after a CI or GitHub notice · 2026-12-11 09:45 UTC
+
+All CI checks passed on the commit with the code (`ac49462`). That GitHub notice was for it.
+
+The last commit only adds my reply to `docs/prompt-feedback.md`. On it, four of five checks have passed and the main test job is still running. GitHub will notify me when it finishes.
+
+---
+
+## PL-054
+
+**Prompt** (2026-12-11 09:55 UTC):
+
+> now with 9 courses showing, add the link the More button for the courses  to the Tchkids page 
+>
+> then use the links in the list below in the index page  and then update the Techkids page also 
+>
+> 1. Computer Literacy - IC3
+> https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&h=400&fit=crop
+>
+> 2. MOS/MOE (Microsoft)
+> https://images.unsplash.com/photo-1649433391420-542fcd3835ea?w=600&h=400&fit=crop
+>
+> 3. Scratch (Explainer / PicoBlox)
+> https://images.unsplash.com/photo-1603354350317-6f7aaa5911c5?w=600&h=400&fit=crop
+>
+> 4. Coding: Python - PyGame - Roblox
+> https://images.unsplash.com/photo-1542831371-29b0f74f9713?w=600&h=400&fit=crop
+>
+> 5. mApp Design
+> https://images.unsplash.com/photo-1551650975-87deedd944c3?w=600&h=400&fit=crop
+>
+> 6. Web Design
+> https://images.unsplash.com/photo-1547658719-da2b51169166?w=600&h=400&fit=crop
+>
+> 7. UIUX
+> https://images.unsplash.com/photo-1545235617-9465d2a55698?w=600&h=400&fit=crop
+>
+> 8. Web Scripting (Full Stack)
+> https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=600&h=400&fit=crop
+>
+> 9. Cloud Engineering
+> https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&h=400&fit=crop
+>
+> 10. Web3 Engineering
+> https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=600&h=400&fit=crop
+>
+> 11. Software Engineering (DevOps, Test Eng, QA)
+> https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=600&h=400&fit=crop
+>
+> 12. Graphics
+> https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&h=400&fit=crop
+>
+> 13. Media Production (Photography & Video)
+> https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=600&h=400&fit=crop
+>
+> 14. CAD
+> https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=600&h=400&fit=crop
+>
+> 15. No Code
+> https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=400&fit=crop
+>
+> 16. Digital Marketing - Content Writing
+> https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop
+>
+> 17. DA, Data Eng & BI
+> https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop
+>
+> 18. AI & ML - Data Science
+> https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=600&h=400&fit=crop
+>
+> 19. SysAdm
+> https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=600&h=400&fit=crop
+>
+> 20. HW Engineering
+> https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&h=400&fit=crop
+>
+> 21. Robotics & IoT
+> https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=600&h=400&fit=crop
+>
+> 22. Networking
+> https://images.unsplash.com/photo-1560253023-3ec5d502959f?w=600&h=400&fit=crop
+>
+> 23. Cyber Security
+> https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=600&h=400&fit=crop
+>
+> 24. Informatics (Biz, Edu, GIS, Bio, Fin, Med)
+> https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600&h=400&fit=crop
+
+_No finished reply recorded._
+
+### Reply · 2026-12-11 15:15 UTC
+
+The home page's "View all courses" button now goes to the TechKids page. Your 24 photos are used on the home page, the TechKids page and every course card and course page. It's pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1) and all CI checks are green.
+
+**Home page:**
+- "View all courses" links to `/techkids#courses`, which lists every course. The pop-up list from last time is gone.
+- The nine course cards use your photos. I swapped Game Development for App Design (UI/UX), because your list puts game development under the Python photo and two cards would have shown the same picture.
+
+**TechKids page:**
+- It now shows all 24 of your tracks, each with its photo and links to the courses that teach it. Below them are all 23 courses with photos.
+- Five tracks have no course yet, so they show "Coming soon" with a waitlist link instead of a made-up course: Web Scripting (full stack), CAD, No-Code, Hardware Engineering and Informatics.
+- Some tracks share courses:
+  - IC3 and Microsoft (MOS/MOE) both point to Computer Literacy and Microsoft Office.
+  - Data Analysis and BI are one track, as are AI and Data Science.
+  - Digital Marketing covers the business courses too.
+- The course library cards and each course's own page show the photos too.
+
+**The photos are stored on the site itself:**
+- Unsplash was blocked from my environment. You approved a new environment that allows it, and I copied all 24 photos into the site (`public/assets/img/courses/`, 1.2 MB in total).
+- Because they're stored locally, visitors' browsers never contact Unsplash, which is better for a children's site.
+- If a photo ever fails to load, the page shows the site's own illustration instead. I checked this by blocking the photos in a browser.
+- To change a photo later, edit its link in `config/techkids_tracks.php` and run `php scripts/fetch-course-images.php --force`.
+
+**One photo to check:** I looked at every photo against its label. #15 "No Code" shows someone soldering, which looks more like hardware. I kept it as you gave it, but you may want a different photo.
+
+**Testing:** 870 code tests, the 17 browser journeys, smoke tests, the link checker (144 addresses, including every photo) and all 621 accessibility page views pass.
