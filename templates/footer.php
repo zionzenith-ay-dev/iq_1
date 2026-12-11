@@ -2,6 +2,7 @@
 /** IQSkool — public page footer: newsletter, contact details, link columns, legal links. */
 declare(strict_types=1);
 $phone = (string) config('app.support_phone');
+$tel = preg_replace('/[^+0-9]/', '', str_replace('(0)', '', $phone));   // +234 (0)80… dials as +23480…
 ?>
 </main>
 <?php view('cookie-notice'); ?>
@@ -13,14 +14,18 @@ $phone = (string) config('app.support_phone');
       <div class="site-footer__newsletter">
         <h2 class="site-footer__heading"><?= e(t('common.footer.newsletter_title')) ?></h2>
         <p><?= e(t('common.footer.newsletter_text')) ?></p>
-        <a class="btn btn--light" href="/newsletter"><?= e(t('common.footer.newsletter_cta')) ?></a>
+        <form class="site-footer__subscribe" method="get" action="/newsletter">
+          <label class="visually-hidden" for="footer-email"><?= e(t('common.footer.newsletter_email')) ?></label>
+          <input id="footer-email" type="email" name="email" autocomplete="email" placeholder="<?= e(t('common.footer.newsletter_placeholder')) ?>" required>
+          <button class="btn btn--light" type="submit"><?= e(t('common.footer.newsletter_cta')) ?></button>
+        </form>
       </div>
     </div>
     <div>
       <h2 class="site-footer__heading"><?= e(t('common.footer.contact_title')) ?></h2>
       <ul class="site-footer__contact">
         <li><?= icon('inbox') ?><a href="mailto:<?= e(config('app.support_email')) ?>"><?= e(config('app.support_email')) ?></a></li>
-        <li><?= icon('message') ?><a href="tel:<?= e(preg_replace('/[^+0-9]/', '', $phone)) ?>"><?= e($phone) ?></a></li>
+        <li><?= icon('message') ?><a href="tel:<?= e($tel) ?>"><?= e($phone) ?></a></li>
         <li><?= icon('map') ?><span><?= e(config('app.address')) ?></span></li>
       </ul>
     </div>
@@ -36,7 +41,7 @@ $phone = (string) config('app.support_phone');
     <nav aria-label="<?= e(t('common.footer.services')) ?>">
       <h2 class="site-footer__heading"><?= e(t('common.footer.services')) ?></h2>
       <ul>
-        <li><a href="/etutor"><?= e(t('common.footer.etutor')) ?></a></li><li><a href="/ednet"><?= e(t('common.footer.ednet')) ?></a></li>
+        <li><a href="/contact?topic=tutoring"><?= e(t('common.footer.etutor')) ?></a></li><li><a href="/ednet"><?= e(t('common.footer.ednet')) ?></a></li>
         <li><a href="/olympiad"><?= e(t('common.modules.olympiad.name')) ?></a></li><li><a href="/schools"><?= e(t('common.footer.schools')) ?></a></li>
         <li><a href="/parents"><?= e(t('common.footer.parents')) ?></a></li><li><a href="/developers"><?= e(t('common.footer.developers')) ?></a></li>
       </ul>

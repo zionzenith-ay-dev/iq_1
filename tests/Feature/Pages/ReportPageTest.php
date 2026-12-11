@@ -33,7 +33,8 @@ final class ReportPageTest extends PageTestCase
             $html = $this->assertHtmlPage($this->page('/report', ['t' => $token]));
             $this->assertStringContainsString(e($child['display_name']), $html);
             $this->assertStringContainsString('noindex', $html);
-            $this->assertStringNotContainsString('<form', $html, 'read-only: no forms');
+            $main = substr($html, (int) strpos($html, '<main'), (int) strpos($html, '</main>') - (int) strpos($html, '<main'));
+            $this->assertStringNotContainsString('<form', $main, 'read-only: no forms in the report (the footer newsletter box is site-wide)');
             $share = report_share_open($token);
             report_share_revoke($parent, (string) $share['id']);
             $this->assertSame(404, $this->page('/report', ['t' => $token])['status'], 'a revoked link stops working');

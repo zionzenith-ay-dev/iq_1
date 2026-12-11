@@ -17,7 +17,7 @@ $ctaLabel = $signupOpen ? t('common.nav.start') : t('common.nav.waitlist');
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title><?= e($page['title'] ?? t('common.brand')) ?></title>
   <meta name="description" content="<?= e($page['description'] ?? t('common.tagline')) ?>">
-  <link rel="canonical" href="<?= e($page['canonical'] ?? url(current_path())) ?>">
+  <link rel="canonical" href="<?= e($page['canonical'] ?? url(current_path() . (is_string($_GET['slug'] ?? null) && $_GET['slug'] !== '' ? '?slug=' . rawurlencode($_GET['slug']) : ''))) ?>"><?php /* ?slug= names the course, exam, article or event, so it stays in the canonical URL */ ?>
   <?php if (!empty($page['noindex'])): ?><meta name="robots" content="noindex"><?php endif; ?>
   <meta property="og:title" content="<?= e($page['title'] ?? t('common.brand')) ?>">
   <meta property="og:description" content="<?= e($page['description'] ?? t('common.tagline')) ?>">

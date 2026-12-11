@@ -140,6 +140,8 @@ jobs:
           for i in $(seq 1 30); do curl -sf -o /dev/null http://localhost:8080/ && break; sleep 1; done
       - name: Smoke test (public pages, sign-in redirects, hidden files)
         run: php scripts/smoke-test.php http://localhost:8080
+      - name: Link and image check (every public link, image, stylesheet, script and anchor)
+        run: php scripts/link-check.php http://localhost:8080 3000
       - name: End-to-end journeys (sign-up, consent, child sign-in, checkout, courses, tutoring, StudyMate, TechKids)
         run: php scripts/auth-smoke.php http://localhost:8080
       - name: Cache the Playwright browser

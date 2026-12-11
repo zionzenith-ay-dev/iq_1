@@ -32,7 +32,7 @@ return [
         'copyright' => '© {year} IQSkool. All rights reserved.',
         'powered' => 'Powered by Bipnnov Dev-Lab', 'contact_title' => 'Contact us', 'services' => 'Services',
         'newsletter_title' => 'IQSkool newsletter', 'newsletter_text' => 'Learning tips, new courses and Olympiad dates for parents and educators — once a month.',
-        'newsletter_cta' => 'Subscribe', 'all_products' => 'All products', 'etutor' => 'Get an eTutor', 'ednet' => 'EdNet for educators',
+        'newsletter_cta' => 'Subscribe', 'newsletter_email' => 'Your email address', 'newsletter_placeholder' => 'Your email address', 'all_products' => 'All products', 'etutor' => 'Get an eTutor', 'ednet' => 'EdNet for educators',
         'schools' => 'IQSkool for schools', 'parents' => 'For parents', 'developers' => 'Developers',
     ],
     'actions' => ['learn_more' => 'Learn more', 'see_pricing' => 'See pricing', 'contact_us' => 'Contact us', 'send' => 'Send',

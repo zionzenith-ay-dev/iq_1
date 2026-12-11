@@ -277,7 +277,11 @@ php scripts/smoke-test.php http://localhost:8080
 php scripts/auth-smoke.php http://localhost:8080
 ```
 
-`smoke-test` opens every public page and asset and checks that partials (`_*.php`), `.env` and `.htaccess` are never served; `auth-smoke` runs every sign-up, sign-in, child, checkout, course and tutor journey. Both must end with "passed". Then sign in with a demo account from section 5 (password `IQSkool-Demo-2026`).
+```bash
+php scripts/link-check.php http://localhost:8080 3000
+```
+
+`smoke-test` opens every public page and asset and checks that partials (`_*.php`), `.env` and `.htaccess` are never served; `auth-smoke` runs every sign-up, sign-in, child, checkout, course and tutor journey. Both must end with "passed". `link-check` follows every link, image, stylesheet, script, icon and `#anchor` on the public site and must end with "All links work". Then sign in with a demo account from section 5 (password `IQSkool-Demo-2026`).
 
 | Symptom | Cause and fix |
 |---|---|
@@ -319,6 +323,10 @@ composer smoke:auth
 ```
 
 ```bash
+composer links -- http://localhost:8080 3000
+```
+
+```bash
 composer test
 ```
 
@@ -330,6 +338,7 @@ composer test
 | `composer migrate` / `migrate:status` | `make migrate` / `make status` | Apply / list migrations |
 | `composer seed` / `seed-demo` | `make seed` / `make seed-demo` | Reference data / plus demo accounts and samples |
 | `composer smoke` / `smoke:auth` | `make smoke` | Public pages + dashboards need sign-in / full sign-in journeys |
+| `composer links` | `php scripts/link-check.php` | Every public link, image, stylesheet, script and `#anchor` works |
 | `composer test` | `vendor/bin/phpunit` | Unit and feature tests (no database needed) |
 | `composer lint` / `check` | `make lint` | Syntax check / lint + scaffold check + tests |
 | `composer mail:last` | `php scripts/dev/mail-last.php` | Show the newest email and its links (`MAIL_DRIVER=log`) |

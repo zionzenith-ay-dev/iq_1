@@ -22,7 +22,16 @@
 @media (min-width: 1180px) {
   .nav-toggle { display: none; }
   .site-nav--desktop { display: flex; align-items: center; gap: 2px; font-size: .95rem; }
+  /* Gradient-text links and a TechKids pill, as in the approved design */
+  .site-nav--desktop > a:not(.btn):not(.site-nav__icon):not(.site-nav__pill) { color: var(--nav-ink); background: var(--nav-grad); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+  .site-nav--desktop > a:not(.btn):not(.site-nav__icon):not(.site-nav__pill):hover { -webkit-text-fill-color: var(--nav-ink); }
 }
+:root { --nav-ink: #7e22ce; --nav-grad: linear-gradient(90deg, #7e22ce, #be185d); }
+@media (prefers-color-scheme: dark) { :root { --nav-ink: #e9d5ff; --nav-grad: linear-gradient(90deg, #e9d5ff, #fbcfe8); } }
+@media (forced-colors: active), (prefers-contrast: more) { .site-nav--desktop > a { -webkit-text-fill-color: currentColor !important; background: none !important; } }
+.site-nav a.site-nav__pill { background: var(--g-brand); color: #fff; border-radius: var(--radius-pill); padding: var(--sp-2) var(--sp-4); margin-inline: var(--sp-1); }
+.site-nav a.site-nav__pill:hover, .site-nav a.site-nav__pill[aria-current="page"] { color: #fff; box-shadow: 0 6px 16px color-mix(in srgb, var(--c-brand) 35%, transparent); }
+.site-nav--mobile a.site-nav__pill { align-self: flex-start; }
 /* Floating social bar (left edge, tablets and up) */
 .social-bar { display: none; }
 @media (min-width: 768px) {
@@ -63,6 +72,10 @@
 .site-footer .brand { color: #fff; }
 .site-footer__top { display: grid; gap: var(--sp-6); grid-template-columns: 1fr; padding-bottom: var(--sp-6); border-bottom: 1px solid rgba(255, 185, 253, .2); margin-bottom: var(--sp-6); }
 @media (min-width: 800px) { .site-footer__top { grid-template-columns: 2fr 1fr; } }
+.site-footer__subscribe { display: flex; flex-wrap: wrap; gap: var(--sp-2); }
+.site-footer__subscribe input { flex: 1 1 200px; min-height: 44px; padding: var(--sp-2) var(--sp-4); border-radius: var(--radius-pill); border: 1px solid rgba(255, 185, 253, .45); background: rgba(255, 255, 255, .08); color: #fff; font: inherit; }
+.site-footer__subscribe input::placeholder { color: #f5d0fe; opacity: .85; }
+.site-footer__subscribe .btn { border-radius: var(--radius-pill); }
 .site-footer__newsletter { background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 185, 253, .25); border-radius: var(--radius); padding: var(--sp-5); max-width: 560px; }
 .site-footer__contact li { display: flex; gap: var(--sp-3); align-items: flex-start; }
 .site-footer__contact .icon { margin-top: 3px; color: #fff; }

@@ -39,7 +39,7 @@ public_page(['key' => 'contact', 'title' => t('marketing.contact.meta.title'), '
   <aside class="card card--feature">
     <h2 class="card__title"><?= e(t('marketing.contact.other_ways')) ?></h2>
     <p><strong><?= e(t('marketing.contact.email')) ?>:</strong> <a href="mailto:<?= e(config('app.support_email')) ?>"><?= e(config('app.support_email')) ?></a></p>
-    <p><strong><?= e(t('marketing.contact.whatsapp')) ?>:</strong> <a href="https://wa.me/<?= e(config('app.whatsapp')) ?>" rel="noopener"><?= e(config('app.support_phone')) ?></a></p>
+    <p><strong><?= e(t('marketing.contact.whatsapp')) ?>:</strong> <a href="https://wa.me/<?= e(config('app.whatsapp')) ?>" rel="noopener">+<?= e(config('app.whatsapp')) ?></a></p>
     <p class="muted"><?= e(t('marketing.contact.hours')) ?></p>
   </aside>
 </div></section>

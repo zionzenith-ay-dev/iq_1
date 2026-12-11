@@ -9,7 +9,7 @@ $cur = fn (string $href): string => ($here === $href || ($href !== '/' && str_st
 ?>
 <a class="site-nav__icon" href="/"<?= $cur('/') ?> title="<?= e(t('common.nav.home')) ?>"><?= icon('home') ?><span class="visually-hidden"><?= e(t('common.nav.home')) ?></span></a>
 <?php foreach (['/products' => 'products', '/techkids' => 'techkids', '/resource-hub' => 'resources', '/pricing' => 'pricing', '/parents' => 'parents', '/schools' => 'schools', '/teachers' => 'teachers'] as $href => $key): ?>
-  <a href="<?= e($href) ?>"<?= $cur($href) ?>><?= e(t("common.nav.$key")) ?></a>
+  <a<?= $key === 'techkids' ? ' class="site-nav__pill"' : '' ?> href="<?= e($href) ?>"<?= $cur($href) ?>><?= e(t("common.nav.$key")) ?></a>
 <?php endforeach; ?>
 <a class="site-nav__icon" href="/search"<?= $cur('/search') ?> title="<?= e(t('common.nav.search')) ?>"><?= icon('search') ?><span class="visually-hidden"><?= e(t('common.nav.search')) ?></span></a>
 <?php if (current_user() !== null): ?>

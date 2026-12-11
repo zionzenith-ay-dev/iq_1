@@ -43,7 +43,7 @@
 | Repository root | 17 | 17 | 0 | 0 | 0 | 100% |
 | Safeguarding pages | 6 | 4 | 2 | 0 | 0 | 67% |
 | School and club pages | 14 | 14 | 0 | 0 | 0 | 100% |
-| Scripts and scheduled jobs | 54 | 51 | 0 | 3 | 0 | 94% |
+| Scripts and scheduled jobs | 56 | 53 | 0 | 3 | 0 | 95% |
 | Seeds (reference and demo) | 37 | 37 | 0 | 0 | 0 | 100% |
 | Self-hosted AI gateway | 39 | 25 | 0 | 14 | 0 | 64% |
 | Services (workers, realtime, code runner) | 12 | 4 | 0 | 8 | 0 | 33% |
@@ -56,7 +56,7 @@
 | Tests | 187 | 154 | 0 | 33 | 0 | 82% |
 | Translations | 108 | 36 | 0 | 72 | 0 | 33% |
 | Webhooks | 6 | 6 | 0 | 0 | 0 | 100% |
-| **All files** | **1794** | **1496** | **16** | **282** | **0** | **83%** |
+| **All files** | **1796** | **1498** | **16** | **282** | **0** | **83%** |
 
 The learner and tutor rows count their pages. The functions, handlers, templates, content and tests behind those pages are counted in their own areas below.
 
@@ -616,7 +616,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Scripts and scheduled jobs</b> — 3 still needed of 54</summary>
+<details><summary><b>Scripts and scheduled jobs</b> — 3 still needed of 56</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|

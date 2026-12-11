@@ -28,7 +28,7 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 
 | URL | Status | Shows and does | Who | Layout | Built from | Posts to | Step |
 |---|---|---|---|---|---|---|---|
-| `/` | ✅ | Home page (/), from the client-approved design: hero with typing headline, partner strip, StudyMate and TechKids spotlights, Mind Games, featured courses with a level filter, four platforms, ecosystem banner, call to action | public | public | cta, empty-state | — | — |
+| `/` | ✅ | Home page (/), from the second client-approved design (docs/design/home-page-client-approved-v2.html): hero with typing headline and illustration, partner strip, numbers band, regions, StudyMate and TechKids spotlights, course library sample with level filter and an all-courses dialog, what's next, pricing with course finder and tenure toggle, promises and FAQ, why-these-two banner, three audiences, call to action. Images are self-hosted in assets/img/home/ (drawn by scripts/dev/generators/home_illustrations.py) | public | public | checklist, cta, empty-state, faq, price-card | — | — |
 | `/2fa` | ✅ | Second step at sign-in (/2fa): enter a TOTP code, or set up an authenticator app the first time. Only reachable after a correct password (session has uid but not mfa_ok) | staff, and adults who turned on two-step verification (signed in, 2FA pending) | sign-in | field | `/handlers/logout`, `/handlers/two-factor` | — |
 | `/about` | ✅ | About (/about): mission, values, story | public | public | cta, feature-grid | — | 0.6 |
 | `/auth/oauth` | ✅ | Start social sign-in (/auth/oauth?provider=google\|facebook\|linkedin&intent=login\|register). Stores state, nonce and PKCE verifier in the session and redirects to the provider | public | own | — | — | 0.7 |

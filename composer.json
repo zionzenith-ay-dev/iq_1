@@ -39,6 +39,7 @@
         "seed-demo": "@php scripts/db-seed.php --demo",
         "smoke": "@php scripts/smoke-test.php",
         "smoke:auth": "@php scripts/auth-smoke.php",
+        "links": "@php scripts/link-check.php",
         "test": "phpunit",
         "lint": "find public includes templates scripts config lang tests -name '*.php' -print0 | xargs -0 -n1 -P4 php -l > /dev/null",
         "check": [
@@ -78,6 +79,7 @@
         "seed-demo": "Load reference + demo data (demo accounts for every role)",
         "smoke": "Check every public URL and that dashboards require sign-in (site must be running)",
         "smoke:auth": "End-to-end sign-up, email verification, consent, 2FA, reset and role checks (site must be running)",
+        "links": "Crawl the public site and check every link, image, stylesheet, script and #anchor works (site must be running)",
         "test": "Run PHPUnit",
         "lint": "php -l every PHP file",
         "check": "Lint, architecture check, scaffold check and tests (what CI runs before the database jobs)",

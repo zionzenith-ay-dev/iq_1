@@ -15,7 +15,7 @@ return [
     'support_email' => env('SUPPORT_EMAIL', 'support@iqskool.com'),   // D-13: every address is on iqskool.com
     // Realtime server (step 2.2) for games between learners and live contests, e.g. wss://rt.iqskool.com; empty = off.
     'realtime_url' => env('REALTIME_URL', ''),
-    'support_phone' => env('SUPPORT_PHONE', '+234 904 128 8005'),
+    'support_phone' => env('SUPPORT_PHONE', '+234 (0)80 3066 0006'),
     'whatsapp' => env('SUPPORT_WHATSAPP', '2349041288005'),
     'address' => env('SUPPORT_ADDRESS', '1 Surulere Street, Gospel Road, Ojoo, Ibadan, Nigeria'),
     // Social pages for the floating social bar on public pages (hidden in child sessions). Set each to the IQSkool page;

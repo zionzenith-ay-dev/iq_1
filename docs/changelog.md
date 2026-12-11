@@ -6,6 +6,9 @@
 ## Unreleased
 
 ### Added
+- **Home page from the second approved design:** a "Two flagship platforms, one mission" hero with an illustration and floating chips, special-offer strip, a dark numbers band, regions bar, StudyMate and TechKids spotlights with images, "Inside the TechKids course library" (nine illustrated cards, a level filter and a "View all courses" dialog with Pro, Elite and Genius tabs), "More is coming", pricing with a course finder and Free, Pro, Elite and Genius cards, our promise to families with an FAQ, "Why StudyMate and TechKids come first", three audiences and a final call to action. Nav links use the design's gradient text, with TechKids as a pill. Every image is an original illustration hosted on the site (`public/assets/img/home/`), and only real figures are shown. The mock-up is kept in [design/home-page-client-approved-v2.html](./design/home-page-client-approved-v2.html).
+- **Support phone +234 (0)80 3066 0006** in the footer, with a working `tel:` link. The footer newsletter box now takes an email address.
+- **Link and image checker:** `composer links` ([scripts/link-check.php](../scripts/link-check.php)) follows every link, image, stylesheet, script, icon and `#anchor` on the public site and runs in CI.
 - **New home page from the client-approved design:** a typing hero ("Raising tomorrow's Great Thinkers…"), special-offer strip, StudyMate and TechKids spotlights, Mind Games, featured TechKids courses with a level filter, the four platforms, and an ecosystem banner, in the client colours (`#ee22e7`, `#f9b0f7`, `#ffb9fd`). It is built with IQSkool's own templates, CSS and JavaScript, uses real figures, and works without JavaScript. The approved mock-up is kept in [design/home-page-client-approved.html](./design/home-page-client-approved.html).
 - **New navigation:** a home icon, Products, TechKids and Resource Hub as their own links, a search icon instead of the Search link, and a floating vertical social bar (Facebook, X, LinkedIn, Instagram, TikTok; set the pages with `SOCIAL_*` in `.env`). The footer is redesigned with the newsletter, contact details and "Powered by Bipnnov Dev-Lab".
 - **One Products page:** [/products](../public/products.php) replaces the Products drop-down and covers all seven products: what each does, its plans and its launch date.
@@ -92,6 +95,8 @@
   - **Exam mocks:** WAEC, NECO and JAMB mocks now work, built from the High School subjects. BECE mocks cover all 9 Middle School subjects.
 
 ### Fixed
+- **"Get an eTutor"** in the footer went to a page that does not exist; it now opens the contact form with a new "Find an eTutor for my child" topic.
+- **Canonical URLs** for course, exam, help article, Olympiad event and Resource Hub item pages now keep `?slug=`, so search engines see each one as its own page.
 - High School mocks were never offered: exam names such as "WAEC WASSCE" did not match subject labels such as "WAEC (WASSCE)". They now match whatever the punctuation.
 - **Every learner has a class:** families that buy a plan directly (no eTutor link needed; every plan is still on sale at `/pricing`) are placed in an IQSkool Academy class for their plan tier and level. The IQSkool lead tutor teaches those classes, setting work and following progress with the usual class tools. A learner taught by a school class or an eTutor educator moves to that educator's class, and comes back if they leave.
 - **The Olympiad is part of MindGames:**

@@ -3,6 +3,8 @@
  * - Typing headline: cycles the words in data-typing (static first word when motion is reduced).
  * - Featured courses: level filter buttons (all courses stay visible without JavaScript).
  * - Hero numbers count up once when they come into view.
+ * - "View all courses" opens the course dialog (the link goes to /techkids/courses without JavaScript or <dialog>),
+ *   with plan tabs (arrow keys move between tabs; every panel is shown without JavaScript).
  */
 (function () {
   'use strict';
@@ -60,4 +62,38 @@
     }, { threshold: 0.4 });
     counters.forEach(function (c) { observer.observe(c); });
   }
+
+  document.querySelectorAll('[data-dialog-open]').forEach(function (opener) {
+    var dialog = document.getElementById(opener.getAttribute('data-dialog-open'));
+    if (!dialog || typeof dialog.showModal !== 'function') { return; }
+    opener.addEventListener('click', function (event) { event.preventDefault(); dialog.showModal(); });
+    dialog.querySelectorAll('[data-dialog-close]').forEach(function (b) { b.addEventListener('click', function () { dialog.close(); }); });
+    dialog.addEventListener('click', function (event) { if (event.target === dialog) { dialog.close(); } });
+  });
+
+  document.querySelectorAll('[data-tabs]').forEach(function (box) {
+    var list = box.querySelector('[role="tablist"]');
+    var tabs = Array.prototype.slice.call(box.querySelectorAll('[role="tab"]'));
+    if (!list || !tabs.length) { return; }
+    var select = function (tab, focus) {
+      tabs.forEach(function (t) {
+        var on = t === tab;
+        t.setAttribute('aria-selected', String(on));
+        t.tabIndex = on ? 0 : -1;
+        document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+      });
+      if (focus) { tab.focus(); }
+    };
+    tabs.forEach(function (tab, i) {
+      tab.addEventListener('click', function () { select(tab, false); });
+      tab.addEventListener('keydown', function (event) {
+        var next = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 }[event.key];
+        if (next === undefined) { return; }
+        event.preventDefault();
+        select(tabs[(next + tabs.length) % tabs.length], true);
+      });
+    });
+    list.hidden = false;
+    select(tabs[0], false);
+  });
 })();

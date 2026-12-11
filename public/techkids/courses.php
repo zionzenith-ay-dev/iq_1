@@ -7,6 +7,12 @@ declare(strict_types=1);
 
 require __DIR__ . '/../../includes/bootstrap.php';
 
+// The home page's course finder can name one course: go straight to it when it exists.
+$slug = is_string($_GET['slug'] ?? null) ? $_GET['slug'] : '';
+if ($slug !== '' && preg_match('/^[a-z0-9-]{1,64}$/', $slug) && in_array($slug, array_column(site_safe(fn () => techkids_courses(), []), 'slug'), true)) {
+    redirect('/techkids/course?slug=' . rawurlencode($slug));
+}
+
 $tier = in_array($_GET['tier'] ?? '', TECHKIDS_TIERS, true) ? $_GET['tier'] : null;
 $age = filter_var($_GET['age'] ?? null, FILTER_VALIDATE_INT, ['options' => ['min_range' => 5, 'max_range' => 18]]) ?: null;
 $categories = t_list('marketing.course.categories');

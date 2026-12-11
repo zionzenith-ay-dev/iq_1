@@ -1448,6 +1448,7 @@ scripts/dev/generators/build_dashboards_json.py	text	0	0.1	One-off generator (re
 scripts/dev/generators/comparison/model.py	text	0	0.1	Planning model behind docs/bipnov-vs-iqskool.md
 scripts/dev/generators/content_gen.py	text	0	0.1	One-off generator (reference only): content_gen
 scripts/dev/generators/content_tk.py	text	0	0.1	One-off generator (reference only): content_tk
+scripts/dev/generators/home_illustrations.py	text	0	0.1	Draws the home page illustrations in public/assets/img/home/ (re-run to redraw them)
 scripts/dev/generators/cpd/build.py	text	2	2.4	Course content generator (reference only): cpd/build
 scripts/dev/generators/cpd/c1.py	text	2	2.4	Course content generator (reference only): cpd/c1
 scripts/dev/generators/cpd/c2.py	text	2	2.4	Course content generator (reference only): cpd/c2
@@ -1476,6 +1477,7 @@ scripts/renewals.php	script	0	0.9	Renewal reminders before each term ends
 scripts/retention-cleanup.php	script	0	0.4	Retention and anonymisation
 scripts/royalties-run.php	script	4	4.x	Monthly tutor-subject royalties (cron on the 1st)
 scripts/smoke-test.php	script	0	0.6	Requests every public URL and checks status and title
+scripts/link-check.php	script	0	0.6	Crawls the public site; every link, image, stylesheet, script and #anchor must work
 scripts/sql_functions.php	script	0	0.4	SQL helpers shared by db-migrate.php and db-seed.php
 scripts/webhooks-deliver.php	script	2	2.6	Queue and send signed outbound webhooks
 scripts/weekly-parent-report.php	script	1	1.5	Weekly parent report
