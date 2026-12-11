@@ -316,6 +316,76 @@
 
 ---
 
+#### PL-052 — Home page from the second approved design; mock-up phone number; every link and image checked
+
+**Prompt (verbatim):**
+
+> use the mock-up's phone number +234 (0)80 3066 0006
+>
+> Use this for the index and ensure the page is professional with all needed premium format
+> and note the design in the image provided.
+> Also ensure all links work even to all public relevant images used
+
+The prompt included a full-page screenshot of the design and the full HTML of the second approved page. The HTML is saved unchanged as [design/home-page-client-approved-v2.html](./design/home-page-client-approved-v2.html).
+
+**Interpretation and assumptions**
+- **Phone number:** `+234 (0)80 3066 0006` becomes the default `SUPPORT_PHONE` and shows in the footer.
+  - The `tel:` link drops the "(0)" so it dials: `tel:+2348030660006`.
+  - WhatsApp (`app.whatsapp`) is a separate setting and was not changed. The contact page now shows the WhatsApp number itself, so the two numbers can't be confused.
+- **"Use this for the index":** the home page is rebuilt from the second design, in its section order, with the house stack as in PL-051 (no Bootstrap, Font Awesome or CDN scripts; the CSP allows same-origin only).
+  - Hero: "Two flagship platforms, one mission" badge, the five typing words, the StudyMate + TechKids lead, "Start free today" and "See what's next", and an illustration with floating chips.
+  - Partner strip, dark numbers band with icons, regions bar, the two spotlights with images and floating cards.
+  - "Inside the TechKids course library": nine cards with images, a level filter, and "View all courses" opening a dialog with Pro, Elite and Genius tabs.
+  - "More is coming", pricing with a course finder, tenure toggle and four plan cards, promises and FAQ, the "why these two come first" banner, three audiences and the final call to action.
+  - Nav styled like the design: gradient-text links and a TechKids pill. The PL-051 nav order is kept.
+- **Images:** the mock-up's images come from images.unsplash.com and plus.unsplash.com.
+  - Both are blocked from this environment, and plus.unsplash images are Unsplash+ premium photos that need a paid licence.
+  - So original illustrations were drawn for every image (hero, two spotlights, nine courses) and self-hosted in `public/assets/img/home/`. Real photos can replace the files at the same paths.
+- **Honest content**, as in PL-051. The site launches in April 2027.
+  - Not used: 5,000 students, 12 countries, 300 tutors, 97% success, star ratings, student counts, "Live now".
+  - Not used: the two quoted testimonials. Nobody has said them yet, so the pink testimony panel holds "Our promise to families" instead.
+  - Used instead: real figures (916 topics, 21,068 questions, 23 courses, 9 exams), "Launching April 2027", and cards labelled "Sample".
+- **Prices** come from the price book, not the mock-up: Pro ₦4,500, Elite ₦6,500, Genius ₦9,000 a month (the mock-up showed ₦9,500 and ₦18,000).
+  - The course dialog shows naira prices from the price book, not the mock-up's US dollar prices.
+- **"Ensure all links work even to all public relevant images":** a new crawler checks every link, image, stylesheet, script, icon and `#anchor` on the public site, and runs in CI.
+  - Its first run found two real bugs, both fixed:
+    - the footer's "Get an eTutor" went to `/etutor`, which has no page (404);
+    - every `?slug=` page (course, exam, help article, Olympiad event, Resource Hub item) had a canonical URL without its slug, so search engines would treat all 23 courses as one page.
+
+**What changed**
+- **Home page:**
+  - `public/index.php` rewritten.
+  - `marketing.home` copy rewritten in `lang/en/marketing.php`.
+  - `public/assets/css/home.css`: new sections.
+  - `public/assets/js/home.js`: the dialog and keyboard tabs. Without JavaScript the button is a plain link to `/techkids/courses` and every tab panel shows.
+- **Illustrations:** 12 SVGs in `public/assets/img/home/`, drawn by `scripts/dev/generators/home_illustrations.py`.
+- **Course finder:** `/techkids/courses?slug=` now jumps to that course when it exists; unknown or malformed slugs are ignored.
+- **Header and footer:**
+  - Nav: gradient links and the TechKids pill (`marketing.css`). Plain colours under high contrast and forced colours.
+  - Footer: an email box that opens `/newsletter` with the address filled in (only a valid email is used), the dialable phone link, and "Get an eTutor" now going to `/contact?topic=tutoring` (new topic).
+  - Canonical URLs keep `?slug=`.
+- **Link checker:** `scripts/link-check.php`, `composer links`, a CI step, and `docs/local-setup.md`.
+- **Tests:** `HomePageTest` rewritten (11 tests: sections, local images exist with alt and size, filter and dialog, finder, the slug jump, nav, footer phone and newsletter, the newsletter prefill, canonical with slug).
+  - `ReportPageTest` now checks "no forms" inside the report only, since the footer newsletter box is site-wide.
+- **Docs:**
+  - `file-plan.tsv` rows for the checker and the generator.
+  - Regenerated: ideal-file-set, page-features, workflows, functionality-summary, content-tracker.
+  - Changelog.
+
+**Verification**
+- **PHPUnit:** 868 tests passed (33 incomplete placeholders, as before).
+- **Playwright:** 17/17.
+- **Smoke tests:** smoke test 76 URLs; auth smoke all passed.
+- **Link check:** 129 URLs, 104 pages, 787 anchors, all working.
+- **Static checks:** architecture check; docs drift (4/4); `composer lint`; php-cs-fixer (0 fixable); PHPStan (no errors).
+- **Accessibility:** 621 page views passed in light, dark and phone views. The first run flagged one contrast problem on `/` (the spotlight label, pink on light pink); it was darkened and the rerun passed. Separately, `/`, the open course dialog, `/products`, `/newsletter`, `/contact` and `/techkids/courses` had 0 violations in 4 modes.
+- **Screenshots** checked at desktop, phone and dark mode:
+  - all 12 images load once scrolled into view;
+  - the course dialog opens;
+  - no console errors.
+
+---
+
 #### PL-051 — Home page from the client-approved design; new nav, social bar and one Products page
 
 **Prompt (verbatim):**
