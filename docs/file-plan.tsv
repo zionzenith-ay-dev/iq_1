@@ -46,6 +46,7 @@ ai-gateway/serving/vision-ocr.yaml	yaml	2	2.3	vLLM / model-server config: vision
 composer.json	composer	0	0.2	PHP dependencies (no framework)
 config/ai.php	config	0	0.2	Internal self-hosted AI gateway endpoint only — no third-party AI APIs
 config/app.php	config	0	0.2	App name, URLs, environment
+config/techkids_tracks.php	config	0	0.6	The 24 TechKids skill tracks: photo and courses for each
 config/auth.php	config	0	0.2	Sign-in rules, token lifetimes, OAuth providers
 config/bands.php	config	0	0.2	Age bands 5–7, 8–11, 12–14, 15–18
 config/dashboards.json	json	0	0.8	Roles → sidebar groups → dashboard pages (single source of truth)
@@ -1478,6 +1479,7 @@ scripts/retention-cleanup.php	script	0	0.4	Retention and anonymisation
 scripts/royalties-run.php	script	4	4.x	Monthly tutor-subject royalties (cron on the 1st)
 scripts/smoke-test.php	script	0	0.6	Requests every public URL and checks status and title
 scripts/link-check.php	script	0	0.6	Crawls the public site; every link, image, stylesheet, script and #anchor must work
+scripts/fetch-course-images.php	script	0	0.6	Copies the skill-track photos from Unsplash into public/assets/img/courses
 scripts/sql_functions.php	script	0	0.4	SQL helpers shared by db-migrate.php and db-seed.php
 scripts/webhooks-deliver.php	script	2	2.6	Queue and send signed outbound webhooks
 scripts/weekly-parent-report.php	script	1	1.5	Weekly parent report
@@ -1566,6 +1568,7 @@ templates/partials/payout-setup.php	template	4	4.x	Getting paid: the identity ch
 templates/partials/plan-gate.php	template	0	0.7	Partial: Upgrade panel on learner pages that need a higher plan
 templates/partials/plan-includes.php	template	0	0.9	What a plan includes
 templates/partials/price-card.php	template	0	0.5	Partial: price-card
+templates/partials/photo.php	template	0	0.6	Photo with a local illustration fallback (swapped by app.js)
 templates/partials/progress-ring.php	template	0	0.5	Partial: progress-ring
 templates/partials/register-fields.php	template	0	0.7	Partial: Registration fields shared by /register and /auth/social-complete
 templates/partials/report-concern.php	template	0	0.10	Report a concern form (children and adults) → safety queue

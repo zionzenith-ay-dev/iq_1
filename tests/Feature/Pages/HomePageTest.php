@@ -2,7 +2,7 @@
 /**
  * IQSkool — Feature test for /: the home page from the second client-approved design shows the typing hero with its
  * illustration, partner strip, numbers band, regions, StudyMate and TechKids spotlights, the course library sample with a
- * level filter and all-courses dialog, what's next, pricing with the course finder, promises and FAQ, the why-these-two
+ * level filter and a link to every course on the TechKids page, what's next, pricing with the course finder, promises and FAQ, the why-these-two
  * banner, three audiences and the call to action; every home image is self-hosted and exists; the header has the home
  * icon, Products, the TechKids pill, Resource Hub, a search icon and the social bar; the footer has the newsletter box
  * and a dialable phone link. Also: the finder's ?slug= jump and the newsletter ?email= prefill.
@@ -46,16 +46,18 @@ final class HomePageTest extends PageTestCase
         preg_match_all('#<img\b[^>]*>#', $html, $imgs);
         $this->assertNotEmpty($imgs[0]);
         foreach ($imgs[0] as $img) {
-            $this->assertMatchesRegularExpression('#src="/assets/img/home/[a-z0-9-]+\.svg"#', $img, 'home images are local files');
+            $this->assertMatchesRegularExpression('#src="(/assets/img/home/[a-z0-9-]+\.svg|/assets/img/courses/[a-z0-9-]+\.jpg|https://images\.unsplash\.com/[^"]+)"#', $img, 'home images: illustrations, self-hosted photos or (before fetch-course-images) Unsplash');
             $this->assertMatchesRegularExpression('#\balt="#', $img, 'every image has alt text (empty when decorative)');
             $this->assertMatchesRegularExpression('#width="\d+" height="\d+"#', $img, 'size set to avoid layout shift');
-            preg_match('#src="([^"]+)"#', $img, $m);
-            $this->assertFileExists(dirname(__DIR__, 3) . '/public' . $m[1]);
+            foreach (['src', 'data-fallback'] as $attr) {
+                if (preg_match('#\b' . $attr . '="(/[^"]+)"#', $img, $m)) {
+                    $this->assertFileExists(dirname(__DIR__, 3) . '/public' . $m[1]);
+                }
+            }
         }
-        $this->assertStringNotContainsString('unsplash.com', $html);
     }
 
-    public function test_course_library_filter_and_dialog(): void
+    public function test_course_library_filter_and_link(): void
     {
         $html = $this->page('/')['html'];
         if (!str_contains($html, 'class="course-tile"')) {
@@ -67,9 +69,10 @@ final class HomePageTest extends PageTestCase
         foreach (['beginner', 'intermediate', 'advanced'] as $level) {
             $this->assertStringContainsString('<li data-level="' . $level . '">', $html);
         }
-        $this->assertStringContainsString('href="/techkids/courses" data-dialog-open="courses-dialog"', $html, 'works as a link without JavaScript');
-        $this->assertStringContainsString('<dialog class="course-dialog" id="courses-dialog"', $html);
-        $this->assertMatchesRegularExpression('#role="tablist"[^>]*hidden>#', $html, 'tabs show only with JavaScript');
+        $this->assertStringContainsString('href="/techkids#courses"', $html, '"View all courses" goes to every course on the TechKids page');
+        $this->assertStringNotContainsString('<dialog', $html);
+        preg_match_all('#<img src="([^"]+)"#', substr($html, (int) strpos($html, 'class="course-grid"')), $m);
+        $this->assertCount(9, array_unique(array_slice($m[1], 0, 9)), 'each featured course has its own photo');
     }
 
     public function test_pricing_finder_and_plans(): void

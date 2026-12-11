@@ -7,6 +7,44 @@
 declare(strict_types=1);
 
 const TECHKIDS_TIERS = ['free', 'pro', 'elite', 'genius'];
+/** IQSkool's own illustrations (public/assets/img/home/), shown when a course photo cannot load. */
+const TECHKIDS_ILLUSTRATIONS = [
+    'scratch' => 'course-scratch', 'digital-marketing' => 'course-digital-marketing', 'python' => 'course-python',
+    'computer-literacy' => 'course-office', 'mobile-app-development' => 'course-mobile-app', 'game-development' => 'course-game-dev',
+    'web-design' => 'course-web', 'iot-and-robotics' => 'course-robotics', 'data-science' => 'course-data-science',
+];
+
+/** Photo URL for a skill track (config/techkids_tracks.php): the self-hosted copy once fetched, else the Unsplash URL. */
+function techkids_track_image(string $key): string
+{
+    $local = '/assets/img/courses/' . $key . '.jpg';
+    return is_file(IQS_ROOT . '/public' . $local) ? $local : (string) config("techkids_tracks.$key.image", '');
+}
+
+/** The skill track whose photo a course uses (the first track that lists it), or null. */
+function techkids_course_track(string $slug): ?string
+{
+    foreach ((array) config('techkids_tracks') as $key => $track) {
+        if (in_array($slug, $track['courses'], true)) {
+            return (string) $key;
+        }
+    }
+    return null;
+}
+
+/** Fallback illustration for a course (its own, or the TechKids one). */
+function techkids_course_fallback(string $slug): string
+{
+    return '/assets/img/home/' . (TECHKIDS_ILLUSTRATIONS[$slug] ?? 'techkids') . '.svg';
+}
+
+/** Image for a course card: ['src' => photo or illustration, 'fallback' => illustration]. */
+function techkids_course_image(string $slug): array
+{
+    $track = techkids_course_track($slug);
+    $fallback = techkids_course_fallback($slug);
+    return ['src' => $track !== null ? techkids_track_image($track) : $fallback, 'fallback' => $fallback];
+}
 
 /** Published courses, optionally filtered by tier, age and category. */
 function techkids_courses(?string $tier = null, ?int $age = null, ?string $category = null): array

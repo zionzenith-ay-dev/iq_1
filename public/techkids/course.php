@@ -16,7 +16,7 @@ if ($course === null) {
 }
 $outline = techkids_outline($course['slug']);
 public_page(['key' => 'techkids-course', 'title' => $course['title'] . ' — TechKids | IQSkool', 'description' => $course['summary']], function () use ($course, $outline): void { ?>
-<section class="hero hero--module hero--techkids"><div class="container">
+<section class="hero hero--module hero--techkids"><div class="container course-hero"><div>
   <?php view('partials/breadcrumbs', ['items' => [['TechKids', '/techkids'], [t('marketing.techkids.courses_title'), '/techkids/courses'], [$course['title']]]]); ?>
   <?php view('partials/badge', ['label' => t('common.tiers.' . $course['tier']), 'variant' => $course['tier'], 'srPrefix' => t('marketing.course.plan')]); ?>
   <h1><?= e($course['title']) ?></h1>
@@ -27,6 +27,8 @@ public_page(['key' => 'techkids-course', 'title' => $course['title'] . ' — Tec
     <?php if ($course['duration_weeks']): ?><tr><th scope="row"><?= e(t('marketing.course.duration')) ?></th><td><?= e(t('marketing.course.weeks', ['n' => $course['duration_weeks']])) ?></td></tr><?php endif; ?>
     <tr><th scope="row"><?= e(t('marketing.course.runtime')) ?></th><td><?= e($course['runtime']) ?></td></tr>
   </tbody></table>
+</div>
+<div class="course-hero__media"><?php view('partials/photo', techkids_course_image($course['slug']) + ['alt' => '', 'lazy' => false]); ?></div>
 </div></section>
 <section class="section"><div class="container grid grid--3">
   <?php foreach (['Learning outcomes', 'Projects (Kanban milestones)'] as $section): if (empty($outline[$section])) { continue; } ?>

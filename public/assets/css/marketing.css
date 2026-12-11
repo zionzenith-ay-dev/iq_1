@@ -48,6 +48,9 @@
 .hero--mindgames { --mod: var(--c-mindgames); } .hero--olympiad { --mod: var(--c-olympiad); } .hero--ednet { --mod: var(--c-ednet); } .hero--resources { --mod: var(--c-resources); }
 .hero--module { background: radial-gradient(1200px 400px at 10% -10%, color-mix(in srgb, var(--mod) 22%, transparent), transparent), var(--c-surface); }
 .hero--module .eyebrow { color: var(--mod); }
+.course-hero { display: grid; gap: var(--sp-6); align-items: center; }
+@media (min-width: 900px) { .course-hero { grid-template-columns: 3fr 2fr; } }
+.course-hero__media img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--radius); box-shadow: var(--shadow-lg); background: var(--c-surface-2); }
 .section { padding: var(--sp-7) 0; }
 .section--alt { background: var(--c-surface); }
 .section-head { margin-bottom: var(--sp-5); }

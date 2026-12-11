@@ -1,6 +1,7 @@
 /*
  * IQSkool — small progressive enhancements for public pages (the site works without JavaScript).
  * - Pricing tenure toggle: shows monthly, 6-month or 12-month prices (all rendered server-side).
+ * - Photos with data-fallback (partials/photo.php) show IQSkool's own illustration if the photo cannot load.
  */
 (function () {
   'use strict';
@@ -132,4 +133,14 @@
   var update = function () { header.classList.toggle('is-scrolled', window.scrollY > 8); };
   window.addEventListener('scroll', update, { passive: true });
   update();
+
+  // Photos with a local fallback (templates/partials/photo.php): swap in the illustration if the photo fails.
+  document.querySelectorAll('img[data-fallback]').forEach(function (img) {
+    var swap = function () {
+      var fb = img.getAttribute('data-fallback');
+      if (fb && img.getAttribute('src') !== fb) { img.removeAttribute('referrerpolicy'); img.setAttribute('src', fb); }
+    };
+    img.addEventListener('error', swap);
+    if (img.complete && img.naturalWidth === 0) { swap(); }
+  });
 })();

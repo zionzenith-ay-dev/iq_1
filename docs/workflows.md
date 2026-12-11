@@ -73,7 +73,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 
 | | URL | Who | What it is for |
 |---|---|---|---|
-| ✅ | `/` | public | Home page, from the second client-approved design: hero with typing headline and illustration, partner strip, numbers band, regions, StudyMate and TechKids spotlights, course library sample with level filter and an all-courses dialog, what's next, pricing with course finder and tenure toggle, promises and FAQ, why-these-two banner, three audiences, call to action |
+| ✅ | `/` | public | Home page, from the second client-approved design: hero with typing headline and illustration, partner strip, numbers band, regions, StudyMate and TechKids spotlights, course library sample with level filter, a link to every course on the TechKids page, what's next, pricing with course finder and tenure toggle, promises and FAQ, why-these-two banner, three audiences, call to action |
 | ✅ | `/2fa` | staff, and adults who turned on two-step verification (signed in, 2FA pending) | Second step at sign-in: enter a TOTP code, or set up an authenticator app the first time |
 | ✅ | `/about` | public | About: mission, values, story |
 | ✅ | `/auth/oauth` | public | Start social sign-in |
@@ -138,7 +138,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/studymate/high-school` | public | StudyMate level page: classes, ages, subjects and linked exams |
 | ✅ | `/studymate/middle-school` | public | StudyMate level page: classes, ages, subjects and linked exams |
 | ✅ | `/teachers` | public | Audience page: problems, how IQSkool helps, getting started |
-| ✅ | `/techkids` | public | TechKids landing page with a preview of the course library |
+| ✅ | `/techkids` | public | TechKids landing page: the module overview, the 24 skill tracks with their photos and the courses in each (tracks without a course yet show "coming soon"), then every course (#courses, the home page's "View all courses" target) with its photo |
 | ✅ | `/techkids/course` | public | TechKids course detail: ages, plan, duration, outcomes, modules, projects |
 | ✅ | `/techkids/courses` | public | TechKids course library with filters (plan tier, child's age, category) |
 | ✅ | `/verify-certificate` | public | Public certificate verification: checks EdNet course certificates (Ed25519 signature, not revoked or expired) and Olympiad certificates |

@@ -25,7 +25,7 @@
 | Author pages | 11 | 11 | 0 | 0 | 0 | 100% |
 | Back-end functions (includes) | 69 | 69 | 0 | 0 | 0 | 100% |
 | CI | 1 | 1 | 0 | 0 | 0 | 100% |
-| Configuration | 15 | 15 | 0 | 0 | 0 | 100% |
+| Configuration | 16 | 16 | 0 | 0 | 0 | 100% |
 | Database (generated SQL) | 7 | 7 | 0 | 0 | 0 | 100% |
 | Database migrations | 238 | 238 | 0 | 0 | 0 | 100% |
 | Documentation | 79 | 79 | 0 | 0 | 0 | 100% |
@@ -43,7 +43,7 @@
 | Repository root | 17 | 17 | 0 | 0 | 0 | 100% |
 | Safeguarding pages | 6 | 4 | 2 | 0 | 0 | 67% |
 | School and club pages | 14 | 14 | 0 | 0 | 0 | 100% |
-| Scripts and scheduled jobs | 56 | 53 | 0 | 3 | 0 | 95% |
+| Scripts and scheduled jobs | 57 | 54 | 0 | 3 | 0 | 95% |
 | Seeds (reference and demo) | 37 | 37 | 0 | 0 | 0 | 100% |
 | Self-hosted AI gateway | 39 | 25 | 0 | 14 | 0 | 64% |
 | Services (workers, realtime, code runner) | 12 | 4 | 0 | 8 | 0 | 33% |
@@ -52,11 +52,11 @@
 | Staff API | 6 | 0 | 0 | 6 | 0 | 0% |
 | Support pages | 4 | 4 | 0 | 0 | 0 | 100% |
 | Teacher pages | 24 | 24 | 0 | 0 | 0 | 100% |
-| Templates and emails | 87 | 87 | 0 | 0 | 0 | 100% |
+| Templates and emails | 88 | 88 | 0 | 0 | 0 | 100% |
 | Tests | 187 | 154 | 0 | 33 | 0 | 82% |
 | Translations | 108 | 36 | 0 | 72 | 0 | 33% |
 | Webhooks | 6 | 6 | 0 | 0 | 0 | 100% |
-| **All files** | **1796** | **1498** | **16** | **282** | **0** | **83%** |
+| **All files** | **1799** | **1501** | **16** | **282** | **0** | **83%** |
 
 The learner and tutor rows count their pages. The functions, handlers, templates, content and tests behind those pages are counted in their own areas below.
 
@@ -616,7 +616,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Scripts and scheduled jobs</b> — 3 still needed of 56</summary>
+<details><summary><b>Scripts and scheduled jobs</b> — 3 still needed of 57</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|

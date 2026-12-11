@@ -102,21 +102,20 @@
 .course-tile__cta { font-weight: 800; color: var(--c-primary-strong); }
 .course-grid__also { text-align: center; color: var(--c-muted); margin-top: var(--sp-5); }
 
-/* All-courses dialog with plan tabs */
-.course-dialog { width: min(92vw, 760px); max-height: 86vh; border: 0; border-radius: var(--radius); padding: var(--sp-5) var(--sp-6); background: var(--c-bg); color: var(--c-text); box-shadow: 0 30px 80px rgba(15, 23, 42, .45); }
-.course-dialog::backdrop { background: rgba(15, 23, 42, .6); backdrop-filter: blur(3px); }
-.course-dialog__head { display: flex; justify-content: space-between; align-items: flex-start; gap: var(--sp-3); }
-.course-dialog__head h2 { margin: 0; }
-.course-dialog__close { flex: none; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--c-border); background: var(--c-surface-2); color: var(--c-text); font-size: 1.6rem; line-height: 1; cursor: pointer; }
-.course-dialog:not([open]) { display: none; }
-.tabs__list { display: flex; flex-wrap: wrap; gap: var(--sp-1); padding: var(--sp-1); background: var(--c-surface-2); border-radius: var(--radius-pill); margin: var(--sp-4) 0; }
-.tabs__list button { flex: 1; min-height: 44px; border: 0; background: transparent; color: var(--c-text); font: inherit; font-weight: 800; border-radius: var(--radius-pill); cursor: pointer; }
-.tabs__list button[aria-selected="true"] { background: var(--g-brand); color: #fff; }
-.tabs__panel h3 small { font-size: var(--fs-sm); font-weight: 600; color: var(--c-muted); }
-.course-dialog__list { list-style: none; padding: 0; margin: 0 0 var(--sp-5); display: grid; gap: var(--sp-2); grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
-.course-dialog__list li { display: flex; flex-direction: column; padding: var(--sp-3); border: 1px solid var(--c-border); border-radius: var(--radius-sm); }
-.course-dialog__list a { font-weight: 700; }
-.course-dialog__list small { color: var(--c-muted); }
+/* TechKids skill tracks (/techkids) */
+.track-grid { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--sp-5); grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
+@media (min-width: 1100px) { .track-grid { grid-template-columns: repeat(4, 1fr); } }
+.track-card { display: flex; flex-direction: column; background: var(--c-bg); border: 1px solid var(--c-border); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow);
+  scroll-margin-top: 90px; transition: transform .2s var(--ease), box-shadow .2s; }
+.track-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); }
+.track-card__media { position: relative; aspect-ratio: 3 / 2; overflow: hidden; background: var(--c-surface-2); }
+.track-card__media img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.track-card__ribbon { position: absolute; top: var(--sp-3); right: var(--sp-3); background: #1e1036; color: #fff; font-size: .75rem; font-weight: 800; padding: var(--sp-1) var(--sp-3); border-radius: var(--radius-pill); }
+.track-card__body { display: flex; flex-direction: column; gap: var(--sp-2); padding: var(--sp-4); flex: 1; }
+.track-card h3 { font-size: var(--fs-md); margin: 0; }
+.track-card__courses { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--sp-1); font-size: var(--fs-sm); }
+.track-card__courses li { display: flex; justify-content: space-between; align-items: center; gap: var(--sp-2); }
+.track-card__courses a { font-weight: 700; }
 
 /* What's next */
 .next-grid { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--sp-5); grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }

@@ -2,21 +2,17 @@
 /**
  * IQSkool — Home page (/), from the second client-approved design (docs/design/home-page-client-approved-v2.html):
  * hero with typing headline and illustration, partner strip, numbers band, regions, StudyMate and TechKids spotlights,
- * course library sample with level filter and an all-courses dialog, what's next, pricing with course finder and tenure
- * toggle, promises and FAQ, why-these-two banner, three audiences, call to action. Images are self-hosted in
- * assets/img/home/ (drawn by scripts/dev/generators/home_illustrations.py).
+ * course library sample with level filter, a link to every course on the TechKids page, what's next, pricing with course finder and tenure
+ * toggle, promises and FAQ, why-these-two banner, three audiences, call to action. Course photos come from
+ * config/techkids_tracks.php (partials/photo falls back to the illustrations in assets/img/home/).
  * Roles: public · Copy: lang/en/marketing.php (home) · Styles: assets/css/home.css · Script: assets/js/home.js
  */
 declare(strict_types=1);
 
 require __DIR__ . '/../includes/bootstrap.php';
 
-/** Featured TechKids courses (the design's nine), in this order, with their illustration in assets/img/home/. */
-const HOME_FEATURED = [
-    'scratch' => 'course-scratch', 'digital-marketing' => 'course-digital-marketing', 'python' => 'course-python',
-    'computer-literacy' => 'course-office', 'mobile-app-development' => 'course-mobile-app', 'game-development' => 'course-game-dev',
-    'web-design' => 'course-web', 'iot-and-robotics' => 'course-robotics', 'data-science' => 'course-data-science',
-];
+/** Featured TechKids courses (nine, each with its own photo), in this order. */
+const HOME_FEATURED = ['scratch', 'digital-marketing', 'python', 'computer-literacy', 'mobile-app-development', 'app-design', 'web-design', 'iot-and-robotics', 'data-science'];
 /** The plan tier sets the level filter. */
 const HOME_LEVELS = ['free' => 'beginner', 'pro' => 'beginner', 'elite' => 'intermediate', 'genius' => 'advanced'];
 /** Platforms in the "what's next" section, after StudyMate and TechKids. */
@@ -24,35 +20,14 @@ const HOME_NEXT = ['examprep', 'mindgames', 'olympiad', 'ednet', 'resources'];
 
 $courses = site_safe(fn () => techkids_courses(), []);
 $bySlug = array_column($courses, null, 'slug');
-$featured = [];
-foreach (HOME_FEATURED as $slug => $img) {
-    if (isset($bySlug[$slug])) {
-        $featured[] = $bySlug[$slug] + ['image' => $img];
-    }
-}
-$byTier = [];
-foreach ($courses as $c) {
-    $byTier[$c['tier']][] = $c;
-}
+$featured = array_values(array_filter(array_map(fn ($s) => $bySlug[$s] ?? null, HOME_FEATURED)));
 $plans = array_column(array_filter(catalog_plans_safe((string) config('app.region')), fn ($p) => $p['kind'] === 'plan'), null, 'tier');
-
-/** Lowest monthly price of a plan (its longest access period), formatted, or null. */
-$fromPrice = static function (?array $plan): ?string {
-    $best = null;
-    foreach ($plan['prices'] ?? [] as $p) {
-        if ($p['interval'] === 'month' && $p['interval_count'] > 0) {
-            $per = intdiv($p['amount_minor'], $p['interval_count']);
-            $best = $best === null || $per < $best[0] ? [$per, $p['currency']] : $best;
-        }
-    }
-    return $best ? format_money($best[0], $best[1]) : null;
-};
 
 $signupOpen = feature_on('auth.registration');
 $ctaUrl = $signupOpen ? '/register' : '/contact?topic=waitlist';
 
 public_page(['key' => 'home', 'title' => t('marketing.home.meta.title'), 'description' => t('marketing.home.meta.description'), 'css' => ['home'], 'js' => ['home']],
-    function () use ($featured, $courses, $byTier, $plans, $fromPrice, $signupOpen, $ctaUrl): void {
+    function () use ($featured, $courses, $plans, $signupOpen, $ctaUrl): void {
     $h = 'marketing.home';
     $words = t_list("$h.hero.words"); ?>
 <section class="home-hero" aria-labelledby="home-title">
@@ -142,7 +117,7 @@ public_page(['key' => 'home', 'title' => t('marketing.home.meta.title'), 'descri
           <li data-level="<?= e($level) ?>">
             <a class="course-tile" href="/techkids/course?slug=<?= e(rawurlencode($c['slug'])) ?>">
               <span class="course-tile__media">
-                <img src="/assets/img/home/<?= e($c['image']) ?>.svg" width="600" height="400" alt="" loading="lazy">
+                <?php view('partials/photo', techkids_course_image($c['slug']) + ['alt' => '']); ?>
                 <span class="badge badge--<?= e($c['tier']) ?>"><?= e(t('common.tiers.' . $c['tier'])) ?></span>
               </span>
               <span class="course-tile__body">
@@ -157,29 +132,7 @@ public_page(['key' => 'home', 'title' => t('marketing.home.meta.title'), 'descri
         <?php endforeach; ?>
       </ul>
       <p class="course-grid__also"><?= e(t("$h.courses.also")) ?></p>
-      <p class="center"><a class="btn btn--primary" href="/techkids/courses" data-dialog-open="courses-dialog"><?= e(t("$h.courses.all")) ?></a></p>
-
-      <dialog class="course-dialog" id="courses-dialog" aria-labelledby="h-course-dialog">
-        <div class="course-dialog__head">
-          <h2 id="h-course-dialog"><?= e(t("$h.courses.dialog_title")) ?></h2>
-          <button type="button" class="course-dialog__close" data-dialog-close aria-label="<?= e(t("$h.courses.close")) ?>">×</button>
-        </div>
-        <p class="muted"><?= e(t("$h.courses.dialog_lead")) ?> <?= e(t("$h.courses.dialog_free")) ?></p>
-        <div class="tabs" data-tabs>
-          <div class="tabs__list" role="tablist" aria-label="<?= e(t("$h.courses.dialog_tabs")) ?>" hidden>
-            <?php foreach (array_keys($byTier) as $i => $tier): ?><button type="button" role="tab" id="tab-<?= e($tier) ?>" aria-controls="panel-<?= e($tier) ?>" aria-selected="<?= $i === 0 ? 'true' : 'false' ?>"<?= $i === 0 ? '' : ' tabindex="-1"' ?>><?= e(t('common.tiers.' . $tier)) ?></button><?php endforeach; ?>
-          </div>
-          <?php foreach ($byTier as $tier => $list): $from = $fromPrice($plans[$tier] ?? null); ?>
-            <section class="tabs__panel" role="tabpanel" id="panel-<?= e($tier) ?>" aria-labelledby="tab-<?= e($tier) ?>">
-              <h3><?= e(t('common.tiers.' . $tier)) ?><?php if ($from): ?> <small><?= e(t("$h.courses.dialog_price", ['price' => $from])) ?></small><?php endif; ?></h3>
-              <ul class="course-dialog__list">
-                <?php foreach ($list as $c): ?><li><a href="/techkids/course?slug=<?= e(rawurlencode($c['slug'])) ?>"><?= e($c['title']) ?></a><small><?= e(t('common.ages', ['min' => $c['min_age'], 'max' => $c['max_age']])) ?></small></li><?php endforeach; ?>
-              </ul>
-            </section>
-          <?php endforeach; ?>
-        </div>
-        <p><a class="btn btn--secondary" href="/techkids/courses"><?= e(t("$h.courses.dialog_library")) ?></a></p>
-      </dialog>
+      <p class="center"><a class="btn btn--primary" href="/techkids#courses"><?= e(t("$h.courses.all")) ?> <span aria-hidden="true">→</span></a></p>
     <?php endif; ?>
   </div>
 </section>
