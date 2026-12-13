@@ -1,5 +1,5 @@
 <?php
-/** Price card with tenure variants for the JS toggle. Vars: $plan (from catalog_plans), $featured? */
+/** Price card with tenure variants for the JS toggle. Vars: $plan (from catalog_plans), $featured?, $badge? (short label above the card) */
 declare(strict_types=1);
 $copy = t_list('marketing.pricing.plans')[$plan['code']] ?? [];   // plan codes contain dots, so look up by key
 $monthly = catalog_price($plan, 'month', 1);
@@ -9,7 +9,8 @@ $cta = $isYearSeat ? ['/schools#demo', t('marketing.pricing.school_cta')]
     : ($buyable ? ['/checkout?type=plan&code=' . rawurlencode($plan['code']) . '&months=3', t('marketing.pricing.buy_cta')]
     : ($plan['code'] === 'bulk.teacher_pro' ? ['/register?role=teacher', t('marketing.pricing.cta')] : ['/contact?topic=waitlist', t('marketing.pricing.cta')]));
 ?>
-<article class="price-card<?= !empty($featured) ? ' price-card--featured' : '' ?>">
+<article class="price-card<?= !empty($featured) ? ' price-card--featured' : '' ?><?= !empty($badge) ? ' price-card--badged' : '' ?>">
+  <?php if (!empty($badge)): ?><p class="price-card__badge"><?= e($badge) ?></p><?php endif; ?>
   <h3 class="price-card__name"><?= e($plan['name']) ?></h3>
   <p class="price-card__tagline muted"><?= e($copy['tagline'] ?? '') ?></p>
   <?php if ($isYearSeat): $p = $plan['prices'][0]; ?>

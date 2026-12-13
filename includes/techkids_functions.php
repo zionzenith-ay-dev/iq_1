@@ -14,6 +14,9 @@ const TECHKIDS_ILLUSTRATIONS = [
     'web-design' => 'course-web', 'iot-and-robotics' => 'course-robotics', 'data-science' => 'course-data-science',
 ];
 
+/** Courses that borrow another track's photo, so courses sharing a track still look different side by side. */
+const TECHKIDS_COURSE_PHOTOS = ['game-development' => 'networking'];
+
 /** Photo URL for a skill track (config/techkids_tracks.php): the self-hosted copy once fetched, else the Unsplash URL. */
 function techkids_track_image(string $key): string
 {
@@ -41,7 +44,7 @@ function techkids_course_fallback(string $slug): string
 /** Image for a course card: ['src' => photo or illustration, 'fallback' => illustration]. */
 function techkids_course_image(string $slug): array
 {
-    $track = techkids_course_track($slug);
+    $track = TECHKIDS_COURSE_PHOTOS[$slug] ?? techkids_course_track($slug);
     $fallback = techkids_course_fallback($slug);
     return ['src' => $track !== null ? techkids_track_image($track) : $fallback, 'fallback' => $fallback];
 }

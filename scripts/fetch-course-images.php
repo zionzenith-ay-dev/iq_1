@@ -1,7 +1,7 @@
 <?php
 /**
  * IQSkool — copies the TechKids skill-track photos (config/techkids_tracks.php, from images.unsplash.com) into
- * public/assets/img/courses/<track>.jpg. Once a copy exists the site serves it instead of the Unsplash URL, so visitors'
+ * public/assets/img/courses/<track>.jpg, and the home page photos (config/home_photos.php) into public/assets/img/home/<key>.jpg. Once a copy exists the site serves it instead of the Unsplash URL, so visitors'
  * browsers never contact Unsplash. Run it on a machine with internet access, then commit the new .jpg files.
  *
  * Usage: php scripts/fetch-course-images.php [--force]     (--force downloads again even when a copy exists)
@@ -29,19 +29,23 @@ function fetch_image(string $url): string|false
     $ctx = stream_context_create(['http' => ['timeout' => 30, 'header' => "Accept: image/jpeg\r\n"]]);
     return @file_get_contents($url, false, $ctx);
 }
-$dir = IQS_ROOT . '/public/assets/img/courses';
-if (!is_dir($dir) && !mkdir($dir, 0775, true)) {
-    fwrite(STDERR, "Cannot create $dir\n");
-    exit(1);
+$jobs = [];
+foreach ((array) config('techkids_tracks') as $key => $track) {
+    $jobs[] = [(string) $key, (string) $track['image'], IQS_ROOT . "/public/assets/img/courses/$key.jpg"];
+}
+foreach ((array) config('home_photos') as $key => $url) {
+    $jobs[] = ["home/$key", (string) $url, IQS_ROOT . "/public/assets/img/home/$key.jpg"];
 }
 $failed = 0;
-foreach ((array) config('techkids_tracks') as $key => $track) {
-    $file = "$dir/$key.jpg";
+foreach ($jobs as [$key, $url, $file]) {
+    if (!is_dir(dirname($file)) && !mkdir(dirname($file), 0775, true)) {
+        fwrite(STDERR, 'Cannot create ' . dirname($file) . "\n");
+        exit(1);
+    }
     if (is_file($file) && !$force) {
         echo "  have  $key\n";
         continue;
     }
-    $url = (string) $track['image'];
     if (!str_starts_with($url, 'https://images.unsplash.com/')) {
         echo "  SKIP  $key: not an images.unsplash.com URL\n";
         $failed++;
@@ -57,5 +61,5 @@ foreach ((array) config('techkids_tracks') as $key => $track) {
     file_put_contents($file, $data);
     printf("  got   %s (%dx%d, %d KB)\n", $key, $info[0], $info[1], intdiv(strlen($data), 1024));
 }
-echo $failed === 0 ? "All track photos are self-hosted.\n" : "$failed photo(s) missing — the site keeps loading those from Unsplash.\n";
+echo $failed === 0 ? "All photos are self-hosted.\n" : "$failed photo(s) missing — the site keeps loading those from Unsplash.\n";
 exit($failed === 0 ? 0 : 1);

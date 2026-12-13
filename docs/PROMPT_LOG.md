@@ -316,6 +316,70 @@
 
 ---
 
+#### PL-054 — Home page matched to the client's full-page mock-up
+
+**Prompt (verbatim):**
+
+> can you now ensure the index page looks like this
+>
+> [image: full-page mock-up of the home page, 332 × 2000 px — kept as docs/design/home-page-client-mockup-v3.webp]
+
+(An earlier copy of the same message, with a draft mock-up that repeated one row of course cards many times, was sent first and then replaced by this one.)
+
+**Interpretation and assumptions**
+- **"Looks like this":** match the mock-up section by section, in its order, colours and card styles. The site-wide header and footer are left as they are; they were set by earlier requests (PL-050, PL-052).
+- **Photos:**
+  - The mock-up uses photos where the page had illustrations.
+  - The StudyMate photo ("Love to learn" pencil sign) comes from the client's v2 design file, so it is exactly the one in the mock-up.
+  - The hero and TechKids photos are not in any design file, and the mock-up is too small to reuse. Close stand-ins from Unsplash are used instead, and flagged to the user: a girl cheering at her laptop, and a young learner in a VR headset.
+  - All three are self-hosted (`public/assets/img/home/*.jpg`), with the illustrations as a fallback.
+- **Honesty rules kept:** the mock-up's placeholder figures are not copied, and only real figures are shown.
+  - Left out: "25+ active students", "1% success rate", star ratings, student counts, the two testimonials and "Join 5,000+ families".
+  - Kept: the real numbers band and the "Our promise to families" panel, restyled like the mock-up's testimonial panel.
+  - Course ribbons use descriptive labels ("Beginner friendly", "Build an app") rather than "Trending" or "Popular". The Pro plan's badge says "Recommended", not "Most popular".
+- **Prices:** the mock-up shows Elite at ₦9,500 and Genius at ₦18,000. The page keeps the price book (₦6,500 and ₦9,000), because changing prices changes billing. Flagged to the user.
+- **Course cards:** the mock-up's nine courses include Game Development, so it replaces App Design again. It borrows the Networking track's photo (young people with headsets at computers) so that every card still has its own photo.
+- **Roadmap cards:** in the mock-up's order (EdNet, Olympiad, MindGames, then the eBook/Resource Hub). "Multi-Student Hub" is not an IQSkool product, so ExamPrep keeps that place. Flagged to the user.
+
+**What changed**
+- **New files:**
+  - `config/home_photos.php`
+  - three photos in `public/assets/img/home/`: `hero.jpg`, `studymate.jpg`, `techkids.jpg`
+  - icons `pin`, `info` and `zap` in `icons.svg`
+- **`scripts/fetch-course-images.php`** also copies the home photos.
+- **`public/index.php`, rebuilt to the mock-up's layout:**
+  - **Hero:** photo with "StudyMate" and "TechKids" tags; an outlined "Start free today" and a blue "See what's next".
+  - **Top bands:** a white partner strip with a gradient button, a navy numbers band with round icons, and regions with map pins.
+  - **Spotlights:** photos with a floating card; a 2 × 2 grid of round coloured feature icons; the buttons sit under the photo.
+  - **Course library:**
+    - level filter pills and a small "View all courses" button above the cards;
+    - each card has a level badge, a ribbon, category and age chips, and weeks and plan in the footer;
+    - an "Also available" line and a large blue "View all courses" button below the cards.
+  - **Platform roadmap:** a "Platform roadmap" label, diagonal "Coming soon" corner ribbons and a light waitlist card.
+  - **Pricing:**
+    - a "Simple, transparent pricing" label and a centred course finder with an "or view the full course list" link;
+    - a pill tenure toggle;
+    - "Recommended" and "Founding members" badges, and a dark Genius card with a gold button.
+  - **Promises and FAQ:** a pink panel of white cards; the FAQ is an accordion with the first answer open under a gradient header.
+  - **Closing sections:** a boxed gradient "Why StudyMate and TechKids come first" banner, audience cards with blue, green and purple icons, and a full-width gradient call to action.
+- **Shared partials:**
+  - `price-card.php` takes an optional `$badge`.
+  - `faq.php` takes `$openFirst`.
+- **`includes/techkids_functions.php`:** `TECHKIDS_COURSE_PHOTOS` lets a course borrow another track's photo; Game Development uses Networking's.
+- **`assets/css/home.css`:** rewritten for the new look, in the mock-up's purple-to-pink gradient and blue buttons. Colours were chosen to keep text contrast at WCAG AA.
+- **`lang/en/marketing.php`:** shorter feature tiles, course ribbons, pricing badges, roadmap label and order, and photo alt texts.
+- **Tests:** `HomePageTest` checks that the home photos exist and are self-hosted with fallbacks, and checks the pricing badge, roadmap ribbon and open first FAQ.
+
+**Verification**
+- **Tests:** PHPUnit 871 tests OK; Playwright 17/17.
+- **Smoke tests:** smoke test 76 URLs; auth smoke passed.
+- **Link check:** 144 URLs, all working.
+- **Accessibility:** 621 page views passed (axe 4.10.2).
+- **Static checks:** architecture passed; docs drift 4/4; lint, php-cs-fixer and PHPStan clean.
+- **Browser check:** compared side by side with the mock-up at 1280 px. At phone width (iPhone 13) there is no horizontal scroll, no broken images and no console errors.
+
+---
+
 #### PL-053 — Course photos from the client's list of 24 tracks; "View all courses" goes to the TechKids page
 
 **Prompt (verbatim):**

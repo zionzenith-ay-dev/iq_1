@@ -46,7 +46,7 @@ final class HomePageTest extends PageTestCase
         preg_match_all('#<img\b[^>]*>#', $html, $imgs);
         $this->assertNotEmpty($imgs[0]);
         foreach ($imgs[0] as $img) {
-            $this->assertMatchesRegularExpression('#src="(/assets/img/home/[a-z0-9-]+\.svg|/assets/img/courses/[a-z0-9-]+\.jpg|https://images\.unsplash\.com/[^"]+)"#', $img, 'home images: illustrations, self-hosted photos or (before fetch-course-images) Unsplash');
+            $this->assertMatchesRegularExpression('#src="(/assets/img/home/[a-z0-9-]+\.(?:svg|jpg)|/assets/img/courses/[a-z0-9-]+\.jpg|https://images\.unsplash\.com/[^"]+)"#', $img, 'home images: illustrations, self-hosted photos or (before fetch-course-images) Unsplash');
             $this->assertMatchesRegularExpression('#\balt="#', $img, 'every image has alt text (empty when decorative)');
             $this->assertMatchesRegularExpression('#width="\d+" height="\d+"#', $img, 'size set to avoid layout shift');
             foreach (['src', 'data-fallback'] as $attr) {
@@ -55,6 +55,18 @@ final class HomePageTest extends PageTestCase
                 }
             }
         }
+    }
+
+    public function test_hero_and_spotlights_use_self_hosted_photos_with_fallbacks(): void
+    {
+        $html = $this->page('/')['html'];
+        foreach (array_keys((array) config('home_photos')) as $key) {
+            $this->assertFileExists(dirname(__DIR__, 3) . "/public/assets/img/home/$key.jpg", "run scripts/fetch-course-images.php for $key");
+            $this->assertMatchesRegularExpression('#<img[^>]*src="/assets/img/home/' . $key . '\.jpg"[^>]*data-fallback="/assets/img/home/' . $key . '\.svg"#', $html);
+        }
+        $this->assertStringContainsString(self::copy('marketing.home.pricing.badge_pro'), $html);
+        $this->assertStringContainsString('class="next-card__ribbon"', $html);
+        $this->assertStringContainsString('<details class="faq__item" open>', $html, 'first FAQ answer shows, as in the design');
     }
 
     public function test_course_library_filter_and_link(): void

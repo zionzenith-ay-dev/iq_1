@@ -73,7 +73,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 
 | | URL | Who | What it is for |
 |---|---|---|---|
-| ✅ | `/` | public | Home page, from the second client-approved design: hero with typing headline and illustration, partner strip, numbers band, regions, StudyMate and TechKids spotlights, course library sample with level filter, a link to every course on the TechKids page, what's next, pricing with course finder and tenure toggle, promises and FAQ, why-these-two banner, three audiences, call to action |
+| ✅ | `/` | public | Home page, from the client's design: hero with typing headline and photo, partner strip, numbers band, regions, StudyMate and TechKids spotlights with photos, course library sample with level filter and a link to every course on the TechKids page, platform roadmap, pricing with course finder and tenure toggle, promises and FAQ, why-these-two banner, three audiences, call to action |
 | ✅ | `/2fa` | staff, and adults who turned on two-step verification (signed in, 2FA pending) | Second step at sign-in: enter a TOTP code, or set up an authenticator app the first time |
 | ✅ | `/about` | public | About: mission, values, story |
 | ✅ | `/auth/oauth` | public | Start social sign-in |

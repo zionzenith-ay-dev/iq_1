@@ -1798,3 +1798,5 @@ infra/load-tests/k6/signin-and-home.js	js	3	3.6	k6: public browsing and adult si
 infra/load-tests/k6/checkout-webhooks.js	js	3	3.6	k6: Paystack webhook burst, 200 a minute
 docs/runbooks/production-access.md	doc	3	3.6	Runbook: production access with named accounts and MFA
 docs/runbooks/repo-protection.md	doc	3	3.6	Runbook: GitHub branch protection, secret scanning, Dependabot
+config/home_photos.php	config	1	1.4	Home page photos (hero, StudyMate, TechKids); self-hosted by fetch-course-images.php
+docs/design/home-page-client-mockup-v3.webp	doc	1	1.4	Client full-page home mock-up (v3) the home page follows
