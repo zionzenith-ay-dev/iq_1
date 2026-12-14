@@ -701,7 +701,7 @@ for path, kind, phase, step, desc in [
     ("scripts/a11y-check.js", "script", 0, "0.5", "Accessibility check (axe-core in Playwright): roles, phone width, dark mode"),
     ("scripts/dev/sms-last.php", "script", 0, "0.7", "Show the newest SMS from the local log driver"),
     ("scripts/ideal-file-set.php", "script", 0, "0.2", "Generate the ideal file set (every planned file and its status)"),
-    ("templates/partials/audience.php", "template", 0, "0.6", "Who a page is for"),
+    ("templates/partials/ednet-hub.php", "template", 0, "0.6", "EdNet hub body: role tabs with hero, what you get and the school demo form"),
     ("templates/partials/checklist.php", "template", 0, "0.6", "Tick list"),
     ("templates/partials/cta.php", "template", 0, "0.6", "Call to action band"),
     ("templates/partials/faq.php", "template", 0, "0.6", "Questions and answers"),

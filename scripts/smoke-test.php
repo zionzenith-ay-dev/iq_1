@@ -94,7 +94,7 @@ foreach ($contactHeaders as $h) {
         $cookie = $cm[1];
     }
 }
-foreach (['/', '/pricing', '/schools', '/contact', '/resource-hub'] as $path) {
+foreach (['/', '/pricing', '/ednet', '/contact', '/resource-hub'] as $path) {
     $ctx = stream_context_create(['http' => ['ignore_errors' => true, 'timeout' => 15, 'header' => "Cookie: $cookie\r\n"]]);
     $body = (string) @file_get_contents($base . $path, false, $ctx);
     preg_match('#HTTP/\S+\s+(\d{3})#', $http_response_header[0] ?? '', $sm);

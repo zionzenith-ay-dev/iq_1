@@ -1,13 +1,10 @@
 <?php
 /**
- * IQSkool — EdNet Lab audience page (/parents): hero, problems and solutions, what you get, plans, getting started, FAQ.
- * Roles: public · Step 0.6 · Copy: lang/en/marketing.php (parents)
+ * IQSkool — old EdNet parents page (/parents): moved into the EdNet hub. Redirects to /ednet?tab=parents so old links keep working.
+ * Roles: public · Step 0.6
  */
 declare(strict_types=1);
 
 require __DIR__ . '/../includes/bootstrap.php';
 
-public_page(['key' => 'parents', 'title' => t('marketing.parents.meta.title'), 'description' => t('marketing.parents.meta.description')], function (): void {
-    view('partials/audience', ['key' => 'parents']);
-    view('partials/cta', ['title' => t('marketing.home.cta_title'), 'text' => t('marketing.home.cta_text')]);
-});
+redirect('/ednet?tab=parents');

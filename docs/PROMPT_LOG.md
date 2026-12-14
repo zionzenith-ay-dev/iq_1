@@ -316,6 +316,76 @@
 
 ---
 
+#### PL-062 — One EdNet page with role tabs, Q-fit media and Event Hub with club registration, search moved to the social bar, and a Get a Tutor page with per-hour bookings in the database
+
+**Prompt (verbatim):**
+
+> In the ednet page - can you merge  the tabs to make it easier use ednet page retain all hero sections and what you get for the tabs in the new single ednet page in a professional premium and attractive way.
+>
+> In q-fit page, can you remove "What every Q-fit member gets" section
+> and then in an interactive premium format - add the media section (col-6) and then Event Hub: col-6 also(upcoming and Archive links. Ensure the media is for facebook pictures and youtube videos as well as library of sample picture from past events (local on site) ---- then add more button to media to open the qfit media page. Also add a qfit registration page - for 2 physical locations Akobo-ng or UI-ng (separate from the Signup Page )
+>
+> Remove the Search Icon from the nav bar and add at as the last icon in the social media floating side bar. then bring ednet link before pricing link in the nav
+>
+> Get a Tutor page (link in footer already) - Now create the page to get a tutor for any student category with special classes sction in English, Yoruba, Mathematics, Science subjects or Commercial Subjects (with per hour billing ) - so add the booking to the db also
+
+**Interpretation and assumptions:**
+- **EdNet:** `/ednet` is now one page. It has a single page heading, then four premium tabs: Main EdTech, Parents, Schools and Teachers. Each tab keeps its own hero (title, lead, call to action, photo with sample app cards) and its "What you get". The tabs are radio buttons, so they work without JavaScript, and `?tab=` opens a given tab. The Schools tab also holds the school demo request form (`#demo`). After the tabs come how EdNet works, outcomes, plans and FAQ links for every role.
+  - `/parents`, `/schools` and `/teachers` now redirect to their tab, so old links still work. The footer, the home audience cards, the price card's school button and the demo handler point to the tabs.
+  - Only the hero and "What you get" were asked to be kept. The other old audience sections (problems, engagement loop, plan cards, journey, steps) are no longer shown; their copy is still in the language file.
+- **Q-fit Academy:**
+  - "What every Q-fit member gets" is removed, along with its copy.
+  - A new two-column section (6 + 6 on wide screens):
+    - **Media card:** Photos, Facebook and YouTube tabs and a "More photos and videos" button to the new `/q-fit-academy/media` page.
+    - **Event Hub:** the next three events, "All upcoming events" and "Past events archive" (`/q-fit-academy/events`, `?view=archive`).
+  - **Photos:** 9 self-hosted images in `public/assets/img/qfit/`: two crops of IQSkool's own Q-fit artwork, five Unsplash photos saved locally, and two existing page photos. There are no real past-event photos yet, so the library is clearly labelled **"Sample photos — real club photos will replace these"**.
+  - The media page has filter chips (All, Chess, Taekwondo, Awards, Club life). Clicking a photo opens a viewer with previous and next.
+  - **Facebook and YouTube:** IQSkool's Q-fit pages don't exist yet, so these are settings in `config/qfit.php`: `QFIT_FACEBOOK_URL` (falls back to `SOCIAL_FACEBOOK`), `facebook_albums`, `QFIT_YOUTUBE_URL` and `QFIT_YOUTUBE_VIDEOS` (video IDs). Videos open on YouTube from a thumbnail instead of an embedded player, so the strict security policy stays unchanged and no Google cookies are set until someone chooses to watch.
+  - **Events:** these live in a new `qf_events` table. With no real events, the hub says so. The demo seed adds three upcoming and two past events titled "(demo)".
+  - **Registration:** `/q-fit-academy/register` is separate from IQSkool sign-up. It covers the two locations, Akobo and the University of Ibadan (UI), and three tracks: chess, taekwondo or both. It asks for the child's name, date of birth (ages 5–17) and experience, the guardian's contact details and preferred days, and consent. Each registration is stored in `qf_registrations` with a QF- reference shown on screen, and no payment is taken.
+  - Street addresses are not published; the area only says "Akobo, Ibadan" and "UI campus, Ibadan".
+  - The page's main buttons now go to registration, and there is a "Two club locations in Ibadan" section with one button for each location.
+- **Nav:** the search icon is gone from the header bar and is now the last icon in the floating social bar. That bar is hidden on phones, so the phone menu keeps a "Search" text link. EdNet now comes before Pricing.
+- **Get a Tutor (`/get-a-tutor`):**
+  - Linked from the footer; the link is renamed "Get a Tutor" and no longer goes to the contact form.
+  - The page covers the four student categories (Elementary, Junior High, Senior High, A'Level), the special classes section (English, Yoruba, Mathematics, Science subjects, Commercial subjects), an hourly rate table, how booking works, and a booking form with a live estimate.
+  - Bookings are stored in `en_class_bookings`. The hourly rate comes from the new `en_class_rates` table, and the total (rate × hours a week × weeks) is worked out on the server. A TB- reference is shown.
+  - **The hourly rates are proposed and need your confirmation:**
+    - Online base rates: Elementary ₦2,500, Junior High ₦3,000, Senior High ₦3,500, A'Level ₦5,000.
+    - Subject extras: +₦500 for Maths and Commercial subjects, +₦1,000 for Sciences.
+    - Home visits: +₦1,500 an hour.
+    - Commercial subjects start at Junior High.
+  - No payment is taken yet. Staff screens for handling Q-fit registrations and tutor bookings are not built yet; the rows are in the database.
+
+**What changed:**
+- New:
+  - Migrations 241–244 (`qf_events`, `qf_registrations`, `en_class_rates`, `en_class_bookings`; new `qf_` prefix registered).
+  - Seeds: `database/seeds/reference/class_rates.sql` and `database/seeds/demo/qfit_events.sql`.
+  - `config/qfit.php`, `includes/qfit_functions.php` and `includes/tutor_booking_functions.php`.
+  - Pages: `public/q-fit-academy/{media,events,register}.php` and `public/get-a-tutor.php`.
+  - Handlers: `qfit-register` and `tutor-booking`.
+  - Templates: `templates/partials/{ednet-hub,qfit-media,qfit-events}.php`.
+  - Scripts: `public/assets/js/{qfit-media,tutor-booking}.js`.
+  - Images: 9 Q-fit sample photos.
+- Changed:
+  - `public/ednet.php`; `public/{parents,schools,teachers}.php` (now redirects).
+  - `public/q-fit-academy.php` moved to `public/q-fit-academy/index.php`.
+  - Nav links, social bar, footer, header docblock, module landing, price card, school demo handler and site URL list.
+  - Copy: marketing (ednet.hub, qfit media/events/register/locations, tutor) and common.
+  - Marketing CSS, `.env.example`, the accessibility page list, the smoke test, the architecture prefix list, DATABASE.md (§3, §5.11, new §5.16, §13), and the scaffold plan entry.
+- Removed: `templates/partials/audience.php` and `templates/partials/ednet-tabs.php`.
+- Tests:
+  - EdnetPageTest is rewritten: one heading, every hero and "What you get", the tabs, `?tab=`, the demo form and the redirects.
+  - Parents/Schools/TeachersPageTest now check the redirects.
+  - New: QFitAcademy_Media/Events/RegisterPageTest and GetATutorPageTest. They cover validation, server pricing, and the stored registration and booking.
+  - QFitAcademyPageTest checks the media card, Event Hub and locations.
+  - HomePageTest checks the nav order, search in the social bar and the Get a Tutor footer link.
+  - FaqPageTest is updated.
+
+**Verification:** VERIFY_PLACEHOLDER
+
+---
+
 #### PL-061 — TechKids course fees from the database, a course fee table on pricing, StudyMate class categories, and MindGames renames, an Olympiad flagship card and tabbed top-10 leaderboards
 
 **Prompt (verbatim):**

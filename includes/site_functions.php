@@ -25,6 +25,19 @@ function site_module(string $code): array
     return site_modules()[$code] ?? ['olympiad' => ['url' => '/olympiad', 'icon' => '🏆', 'color' => 'olympiad', 'parent' => 'mindgames']][$code];
 }
 
+/** The EdNet hub tabs (/ednet): key => [label copy key, icon]. The old /parents, /schools and /teachers pages open these tabs. */
+function ednet_hub_tabs(): array
+{
+    return ['main' => ['common.nav.ednet_main', 'layers'], 'parents' => ['common.nav.parents', 'heart'],
+            'schools' => ['common.nav.schools', 'building'], 'teachers' => ['common.nav.teachers', 'briefcase']];
+}
+
+/** The EdNet tab to open from ?tab= (unknown values open the main tab). */
+function ednet_hub_tab(mixed $tab): string
+{
+    return is_string($tab) && isset(ednet_hub_tabs()[$tab]) ? $tab : 'main';
+}
+
 /** Run a data loader; on database failure log it and return $default so the page still renders. */
 function site_safe(callable $loader, mixed $default = []): mixed
 {
@@ -97,8 +110,8 @@ function site_status(): array
 function site_public_urls(): array
 {
     $urls = ['/', '/products', '/studymate', '/techkids', '/techkids/courses', '/examprep', '/olympiad', '/mindgames', '/ednet',
-             '/resource-hub', '/pricing', '/how-it-works', '/parents', '/schools', '/teachers', '/about', '/careers',
-             '/contact', '/help', '/blog', '/search', '/status', '/changelog', '/newsletter', '/q-fit-academy', '/faq', '/start', '/roadmap',
+             '/resource-hub', '/pricing', '/how-it-works', '/about', '/careers',
+             '/contact', '/help', '/blog', '/search', '/status', '/changelog', '/newsletter', '/q-fit-academy', '/q-fit-academy/media', '/q-fit-academy/events', '/q-fit-academy/register', '/get-a-tutor', '/faq', '/start', '/roadmap',
              '/legal/terms', '/legal/privacy', '/legal/cookies', '/legal/children-privacy', '/legal/refunds', '/legal/acceptable-use'];
     foreach (site_safe(fn () => curriculum_levels(), []) as $l) {
         $urls[] = '/studymate/' . $l['code'];

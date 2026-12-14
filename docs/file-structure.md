@@ -493,7 +493,7 @@ templates/partials/alert.php                                           Partial: 
 templates/partials/appraisal-compare.php                               Partial: Self vs appraiser averages
 templates/partials/appraisal-extras.php                                Partial: Appraisal evidence, goals, observations
 templates/partials/appraisal-ratings.php                               Partial: Appraisal ratings grid
-templates/partials/audience.php                                        Who a page is for
+templates/partials/ednet-hub.php                                       EdNet hub body: role tabs with hero, what you get and the school demo form
 templates/partials/badge.php                                           Partial: badge
 templates/partials/band-theme.php                                      Partial: band-theme
 templates/partials/breadcrumbs.php                                     Partial: breadcrumbs

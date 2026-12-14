@@ -98,7 +98,7 @@ Every table below also has `created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIME
 | ExamPrep | `ep_` | `ep_exams`, `ep_mock_blueprints`, `ep_cbt_sessions`, `ep_cbt_responses`, `ep_score_predictions` |
 | Olympiad | `ol_` | `ol_seasons`, `ol_contests`, `ol_contest_problems`, `ol_registrations`, `ol_submissions`, `ol_results`, `ol_teams`, `ol_integrity_flags` |
 | MindGames | `mg_` | `mg_ratings`, `mg_games`, `mg_game_participants`, `mg_puzzles`, `mg_puzzle_attempts`, `mg_tournaments`, `mg_tournament_pairings`, `mg_quest_worlds`, `mg_quest_levels`, `mg_quest_progress`, `mg_word_lists` |
-| EdNet | `en_` | `en_educator_profiles`, `en_appraisal_frameworks`, `en_appraisal_cycles`, `en_appraisals`, `en_observations`, `en_appraisal_evidence`, `en_development_goals`, `en_cpd_courses`, `en_cpd_enrollments`, `en_cpd_log`, `en_credential_definitions`, `en_credentials`, `en_resources`, `en_collections`, `en_communities`, `en_posts`, `en_mentorships`, `en_events`, `en_job_posts`, `en_applications`, `en_tutors`, `en_bookings`, `en_payouts`, `en_lesson_plans`, `en_report_comments`, `en_time_saved_log` |
+| EdNet | `en_` | `en_educator_profiles`, `en_appraisal_frameworks`, `en_appraisal_cycles`, `en_appraisals`, `en_observations`, `en_appraisal_evidence`, `en_development_goals`, `en_cpd_courses`, `en_cpd_enrollments`, `en_cpd_log`, `en_credential_definitions`, `en_credentials`, `en_resources`, `en_collections`, `en_communities`, `en_posts`, `en_mentorships`, `en_events`, `en_job_posts`, `en_applications`, `en_tutors`, `en_bookings`, `en_class_rates`, `en_class_bookings`, `en_payouts`, `en_lesson_plans`, `en_report_comments`, `en_time_saved_log` |
 | Gamification | `gm_` | `gm_xp_ledger`, `gm_coin_ledger`, `gm_streaks`, `gm_badges`, `gm_learner_badges`, `gm_leagues`, `gm_league_members`, `gm_rules` |
 | Classroom | `cls_` | `cls_classes`, `cls_class_members`, `cls_assignments`, `cls_assignment_results` |
 | Notifications | `ntf_` | `ntf_templates`, `ntf_preferences`, `ntf_deliveries` (partitioned) |
@@ -110,6 +110,7 @@ Every table below also has `created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIME
 | Analytics | `an_` | `an_learning_events` (partitioned), `an_daily_learner_activity`, `an_item_stats` |
 | Audit | `aud_` | `aud_audit_log` (partitioned, insert-only) |
 | Platform | `sys_` | `sys_outbox`, `sys_inbox_dedup`, `sys_idempotency_keys`, `sys_feature_switches`, `sys_jobs_failed`, `sys_migrations` |
+| Q-fit Academy | `qf_` | `qf_events` (Event Hub: upcoming and archive), `qf_registrations` (club registrations for Akobo and UI; separate from accounts) |
 | Report sharing | `rpt_` | `rpt_share_links` (expiring read-only links to study, MindGames and Olympiad reports) |
 | AI retrieval (`iqskool_ai` database) | `rag_` | `rag_chunks`, `rag_prompt_templates`, `rag_eval_runs` |
 
@@ -1024,6 +1025,23 @@ CREATE TABLE en_bookings (
   recording_consent BOOLEAN NOT NULL, guardian_present BOOLEAN NOT NULL DEFAULT FALSE, payment_id CHAR(36) NULL, payout_id CHAR(36) NULL,
   CONSTRAINT fk_bk_tutor FOREIGN KEY (tutor_id) REFERENCES en_tutors(educator_id)
 );
+CREATE TABLE en_class_rates (                          -- migration 243: Get a Tutor hourly rates (proposed; seeds/reference/class_rates.sql)
+  subject_code VARCHAR(20) NOT NULL,                     -- english | yoruba | mathematics | sciences | commercial
+  category VARCHAR(12) NOT NULL,                         -- elementary | junior | senior | alevel (the StudyMate levels)
+  mode VARCHAR(8) NOT NULL,                              -- online | home
+  hourly_rate_minor INT UNSIGNED NOT NULL, currency CHAR(3) NOT NULL DEFAULT 'NGN', active BOOLEAN NOT NULL DEFAULT TRUE,
+  PRIMARY KEY (subject_code, category, mode)
+);
+CREATE TABLE en_class_bookings (                       -- migration 244: /get-a-tutor bookings, billed per hour; no payment taken yet
+  id CHAR(36) PRIMARY KEY, reference VARCHAR(12) NOT NULL UNIQUE,   -- TB-XXXXXX shown to the family
+  user_id CHAR(36) NULL, subject_code VARCHAR(20) NOT NULL, category VARCHAR(12) NOT NULL, mode VARCHAR(8) NOT NULL,
+  hours_per_week TINYINT UNSIGNED NOT NULL, weeks TINYINT UNSIGNED NOT NULL,   -- 1–10 and 1–24
+  hourly_rate_minor INT UNSIGNED NOT NULL, total_minor INT UNSIGNED NOT NULL,  -- copied from en_class_rates; total worked out on the server
+  student_name VARCHAR(120) NOT NULL, contact_name VARCHAR(120) NOT NULL, contact_email VARCHAR(254) NOT NULL, contact_phone VARCHAR(30) NOT NULL,
+  area VARCHAR(160) NOT NULL DEFAULT '', preferred_times VARCHAR(160) NOT NULL DEFAULT '', notes VARCHAR(1000) NOT NULL DEFAULT '',
+  status VARCHAR(12) NOT NULL DEFAULT 'requested' CHECK (status IN ('requested','confirmed','cancelled','completed')),
+  CONSTRAINT fk_ecb_rate FOREIGN KEY (subject_code, category, mode) REFERENCES en_class_rates(subject_code, category, mode)
+);
 
 CREATE TABLE en_lesson_plans (
   id CHAR(36) PRIMARY KEY, educator_id CHAR(36) NOT NULL, org_id CHAR(36) NULL, framework_code VARCHAR(20) NULL, class_level VARCHAR(12) NULL,
@@ -1250,6 +1268,38 @@ CREATE TABLE IF NOT EXISTS rs_reading_progress (
 
 ---
 
+### 5.16 Q-fit Academy (`qf_`)
+
+The in-person chess and taekwondo club (/q-fit-academy). Locations, media links and sample photos are settings in
+`config/qfit.php`; only events and registrations are stored. Migrations 241–242.
+
+```sql
+CREATE TABLE qf_events (                               -- migration 241: Event Hub (upcoming = not yet ended; archive = ended)
+  id CHAR(36) PRIMARY KEY, title VARCHAR(160) NOT NULL, summary VARCHAR(500) NOT NULL DEFAULT '',
+  programme VARCHAR(12) NOT NULL DEFAULT 'both' CHECK (programme IN ('chess','taekwondo','both')),
+  location VARCHAR(12) NOT NULL CHECK (location IN ('akobo','ui','online')),
+  starts_at DATETIME NOT NULL, ends_at DATETIME NULL, photo_url VARCHAR(255) NOT NULL DEFAULT '',
+  facebook_url VARCHAR(255) NOT NULL DEFAULT '', youtube_id VARCHAR(20) NOT NULL DEFAULT '',   -- the event's album and video, once posted
+  status VARCHAR(10) NOT NULL DEFAULT 'published' CHECK (status IN ('draft','published','cancelled')),
+  KEY ix_qfe_when (status, starts_at)
+);
+CREATE TABLE qf_registrations (                        -- migration 242: /q-fit-academy/register (not an account sign-up)
+  id CHAR(36) PRIMARY KEY, reference VARCHAR(12) NOT NULL UNIQUE,   -- QF-XXXXXX
+  location VARCHAR(12) NOT NULL CHECK (location IN ('akobo','ui')),
+  programme VARCHAR(12) NOT NULL CHECK (programme IN ('chess','taekwondo','both')),
+  child_name VARCHAR(120) NOT NULL, child_dob DATE NOT NULL,         -- ages 5–17 on the day of registration
+  experience VARCHAR(12) NOT NULL DEFAULT 'none' CHECK (experience IN ('none','some','competes')),
+  guardian_name VARCHAR(120) NOT NULL, guardian_email VARCHAR(254) NOT NULL, guardian_phone VARCHAR(30) NOT NULL,
+  preferred_days VARCHAR(40) NOT NULL DEFAULT '', notes VARCHAR(1000) NOT NULL DEFAULT '', consent_at DATETIME(3) NOT NULL,
+  status VARCHAR(12) NOT NULL DEFAULT 'new' CHECK (status IN ('new','contacted','enrolled','cancelled')),
+  KEY ix_qfr_status (location, status, created_at)
+);
+```
+
+Retention: registrations are deleted 24 months after their last status change (§13).
+
+---
+
 ## 6. Multi-tenant isolation
 
 MariaDB has no row-level security, so isolation is enforced in three layers:
@@ -1427,6 +1477,7 @@ Every object key that belongs to a learner starts with `{orgId}/{learnerId}`, so
 | Audit log | 7 years |
 | Safeguarding cases | Per legal advice; restricted access |
 | EdNet appraisal records | Set by the school's HR policy (default: employment + 2 years); visible only to appraisee, appraisers and authorised leaders |
+| Q-fit registrations, Get a Tutor bookings | 24 months after the last status change, then deleted (clean-up job still to be written) |
 | EdNet credentials and CPD log | Kept while the educator's account exists (they own them); revocation records kept 7 years |
 
 **Erasure flow:** guardian request → `learner.erasure_requested` event → each module's PHP listener deletes or anonymises its rows (keyed by `learner_id`) and confirms → object storage prefix delete → analytics rows are re-keyed to a tombstone pseudo-id → completion recorded in `aud_audit_log`.

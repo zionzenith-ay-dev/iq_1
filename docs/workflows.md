@@ -69,7 +69,7 @@ Report or AI flag → triage → DSL (≤ 1 h for risk of harm) → action → r
 
 Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ planned. Details per page: [page-features.md](./page-features.md).
 
-### Public, sign-in and checkout (77)
+### Public, sign-in and checkout (81)
 
 | | URL | Who | What it is for |
 |---|---|---|---|
@@ -100,12 +100,13 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/dev/oauth` | public | LOCAL ONLY fake identity provider for testing social sign-in without real keys |
 | ✅ | `/dev/paystack` | public | LOCAL ONLY Paystack test checkout |
 | ✅ | `/developers` | public | Developer portal: how apps and school systems connect to IQSkool: app tokens and scopes, the endpoints available today, errors and limits, signed webhooks (with a verification example) and OneRoster exports |
-| ✅ | `/ednet` | public | Ednet landing page |
+| ✅ | `/ednet` | public | EdNet hub: one page with tabs for Main EdTech, Parents, Schools and Teachers — each tab keeps its hero and "What you get"; the Schools tab holds the demo request form |
 | ✅ | `/etutor/join` | public | Join an educator: the page an eTutor registration link opens |
 | ✅ | `/examprep` | public | ExamPrep landing page with the exams covered |
 | ✅ | `/examprep/exam` | public | Public exam page: format, candidates, level, how ExamPrep helps |
 | ✅ | `/faq` | public | FAQ: every question and answer on one page, grouped by topic (getting started, plans and payments, each product, parents, schools, teachers and Q-fit Academy), with topic links at the top |
 | ✅ | `/forgot-password` | public | Request a password reset link |
+| ✅ | `/get-a-tutor` | public | Get a Tutor: book a tutor for any student category (Elementary, Junior High, Senior High, A'Level) |
 | ✅ | `/healthz` | public | /healthz: a small JSON answer for load balancers and uptime monitors (200 ok, 503 degraded) |
 | ✅ | `/help` | public | Help centre: articles by category from lang/en/help.php |
 | ✅ | `/help/article` | public | Help article |
@@ -124,17 +125,20 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/olympiad` | public | The IQSkool Olympiad, part of MindGames: contests by age division, event pages and leaderboards |
 | ✅ | `/olympiad/event` | public | Public Olympiad event: what the contest is, who it is for, when it runs, how it is marked, sponsors, and once results are final the leaderboard (first names only) |
 | ✅ | `/parent-consent` | public (token holder) | Guardian approves a teenager's self-registered account |
-| ✅ | `/parents` | public | EdNet Lab audience page: hero, problems and solutions, what you get, plans, getting started, FAQ |
+| ✅ | `/parents` | public | Old EdNet parents page: moved into the EdNet hub |
 | ✅ | `/pricing` | public | Pricing |
 | ✅ | `/products` | public | Products: every product on one page (replaces the Products drop-down menu) |
 | ✅ | `/q-fit-academy` | public | Q-fit Academy: the chess and taekwondo club for kids, from zero to hero (coming soon) |
+| ✅ | `/q-fit-academy/events` | public | Q-fit Academy Event Hub: upcoming events (default) and the archive of past events (?view=archive), with each past event's Facebook photos and YouTube video when they have been added |
+| ✅ | `/q-fit-academy/media` | public | Q-fit Academy media: the full photo library with filters (All, Chess, Taekwondo, Awards, Club life — radio buttons, CSS filters the grid; each photo opens in the viewer from qfit-media.js), the Facebook page and albums, and the YouTube channel and videos |
+| ✅ | `/q-fit-academy/register` | public | Q-fit Academy club registration: separate from IQSkool account sign-up |
 | ✅ | `/register` | public | Create an account: parent, student 13–18, teacher, tutor, school or club |
 | ✅ | `/report` | public (link holder) | Public read-only shared report |
 | ✅ | `/reset-password` | public | Choose a new password from the emailed link |
 | ✅ | `/resource-hub` | public | Resource Hub: hero, what you get, "a library that grows with your child", then sample resources (eBooks, eWorkbooks, ed-tools, software — IQSkool's own and partner picks) |
 | ✅ | `/resource-hub/item` | public | Resource Hub item |
 | ✅ | `/roadmap` | public | Platform roadmap: the platforms that follow StudyMate and TechKids (EdNet, Olympiad, MindGames, Resource Hub, ExamPrep), each with its launch date and a link to its product section, and a waitlist card |
-| ✅ | `/schools` | public | EdNet Lab schools page: the audience page and the school demo request form |
+| ✅ | `/schools` | public | Old EdNet schools page: moved into the EdNet hub |
 | ✅ | `/search` | public | Search: courses, subjects, exams, Resource Hub items |
 | ✅ | `/start` | public | Start free: onboarding for free users |
 | ✅ | `/status` | public | Service status: live checks of web, database and cache |
@@ -143,7 +147,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/studymate/elementary` | public | StudyMate level page: classes, ages, subjects and linked exams |
 | ✅ | `/studymate/high-school` | public | StudyMate level page: classes, ages, subjects and linked exams |
 | ✅ | `/studymate/middle-school` | public | StudyMate level page: classes, ages, subjects and linked exams |
-| ✅ | `/teachers` | public | EdNet Lab audience page: hero, problems and solutions, what you get, plans, getting started, FAQ |
+| ✅ | `/teachers` | public | Old EdNet teachers page: moved into the EdNet hub |
 | ✅ | `/techkids` | public | TechKids landing page: the module overview, the 24 skill tracks with their photos and the courses in each (tracks without a course yet show "coming soon"), then "What you get" (#what-you-get) |
 | ✅ | `/techkids/course` | public | TechKids course detail: ages, level, the course's own fee, duration, outcomes, modules, projects |
 | ✅ | `/techkids/courses` | public | TechKids course library with filters (plan tier, child's age, category) |

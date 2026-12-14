@@ -17,7 +17,7 @@ final class QFitAcademyPageTest extends PageTestCase
     public function test_chess_and_taekwondo_club_from_zero_to_hero(): void
     {
         $html = $this->assertHtmlPage($this->page('/q-fit-academy'), 200, self::copy('marketing.qfit.meta.title'));
-        foreach (['eyebrow', 'title', 'lead', 'why_title', 'tracks_title', 'chess.title', 'taekwondo.title', 'features_title', 'how_title', 'for_title', 'hero_title'] as $k) {
+        foreach (['eyebrow', 'title', 'lead', 'why_title', 'tracks_title', 'chess.title', 'taekwondo.title', 'how_title', 'for_title', 'hero_title'] as $k) {
             $this->assertStringContainsString(self::copy("marketing.qfit.$k"), $html, $k);
         }
         $this->assertSame(['Pawn', 'Knight', 'Bishop', 'Rook', 'Queen', 'King'], array_column(t_list('marketing.qfit.chess.levels'), 'name'));
@@ -26,10 +26,9 @@ final class QFitAcademyPageTest extends PageTestCase
         foreach (t_list('marketing.qfit.taekwondo.belts') as $b) {
             $this->assertStringContainsString('belt belt--' . $b['colour'], $html);
         }
-        foreach (t_list('marketing.qfit.features') as $f) {
-            $this->assertStringContainsString(e($f['title']), $html);
-        }
-        $this->assertStringContainsString('href="/contact?topic=waitlist"', $html);
+        $this->assertStringNotContainsString('id="features"', $html, '"What every Q-fit member gets" was removed');
+        $this->assertNull(trans_raw('marketing.qfit.features_title'), 'and its copy');
+        $this->assertStringContainsString('href="/q-fit-academy/register"', $html, 'register for the club');
         $this->assertStringContainsString('href="/faq#qfit"', $html, 'questions live on /faq');
         $this->assertStringNotContainsString('class="faq__item"', $html);
         $this->assertStringContainsString('<a href="/q-fit-academy">', substr($html, (int) strpos($html, '<footer')), 'linked from the footer');
@@ -50,5 +49,45 @@ final class QFitAcademyPageTest extends PageTestCase
     {
         $this->assertContains('/q-fit-academy', site_public_urls());
         $this->assertContains('/faq', site_public_urls());
+    }
+
+    public function test_media_card_beside_the_event_hub(): void
+    {
+        $html = $this->page('/q-fit-academy')['html'];
+        $hub = substr($html, (int) strpos($html, 'id="media-events"'));
+        $this->assertStringContainsString('class="container qfit-hub__grid"', $hub, 'two columns');
+        $this->assertLessThan(strpos($hub, 'qfit-panel--events'), strpos($hub, 'qfit-panel--media'), 'media first, Event Hub second');
+        foreach (['photos', 'facebook', 'youtube'] as $tab) {
+            $this->assertStringContainsString('id="qfit-media-' . $tab . '"', $hub, "$tab tab");
+        }
+        $this->assertSame(6, substr_count(substr($hub, 0, (int) strpos($hub, 'qfit-panel--events')), 'class="qfit-photo"'), 'six local photos on the card');
+        $this->assertStringContainsString('src="/assets/img/qfit/media-01.jpg"', $hub, 'photos are self-hosted');
+        $this->assertStringContainsString(self::copy('marketing.qfit.media.sample'), $hub, 'labelled as samples');
+        $this->assertStringContainsString('href="' . e((string) config('qfit.facebook_url')) . '"', $hub);
+        $this->assertStringContainsString('href="' . e((string) config('qfit.youtube_url')) . '"', $hub);
+        $this->assertStringContainsString('href="/q-fit-academy/media"', $hub, 'More button');
+        $this->assertStringContainsString('href="/q-fit-academy/events"', $hub, 'upcoming events');
+        $this->assertStringContainsString('href="/q-fit-academy/events?view=archive"', $hub, 'archive');
+        $this->assertStringContainsString('src="' . e(asset('js/qfit-media.js')) . '"', $html, 'photo viewer');
+        $this->assertStringNotContainsString('<iframe', $html, 'no embedded players');
+    }
+
+    public function test_two_locations_with_registration(): void
+    {
+        $html = $this->page('/q-fit-academy')['html'];
+        $this->assertSame(['akobo', 'ui'], array_keys(qfit_locations()));
+        foreach (qfit_locations() as $code => $loc) {
+            $this->assertStringContainsString(e($loc['name']), $html);
+            $this->assertStringContainsString('href="/q-fit-academy/register?location=' . $code . '"', $html);
+        }
+    }
+
+    public function test_media_files_exist(): void
+    {
+        foreach ((array) config('qfit.photos') as $p) {
+            $this->assertFileExists(IQS_ROOT . '/public/assets/img/qfit/' . $p['file']);
+            $this->assertGreaterThan(10, strlen($p['alt']));
+        }
+        $this->assertCount(9, (array) config('qfit.photos'));
     }
 }

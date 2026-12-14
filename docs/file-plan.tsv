@@ -1055,7 +1055,7 @@ public/dev/login.php	page	0	0.7	DEMO one-click sign-in for every demo account an
 public/dev/oauth.php	page	0	0.7	LOCAL ONLY fake identity provider for testing social sign-in
 public/dev/paystack.php	page	0	0.7	LOCAL ONLY Paystack test checkout (mock gateway when no PAYSTACK_SECRET)
 public/developers.php	page	3	3.5	Developer portal
-public/ednet.php	page	0	0.6	EdNet landing page for educators and schools
+public/ednet.php	page	0	0.6	EdNet hub: one page with Main, Parents, Schools and Teachers tabs + school demo form
 public/errors/403.php	page	0	0.6	Branded 403 error page
 public/errors/404.php	page	0	0.6	Branded 404 error page
 public/errors/419.php	page	0	0.6	Branded 419 error page
@@ -1324,7 +1324,7 @@ public/parent/mentoring.php	page	4	4.x	Premium one-to-one mentoring by approved 
 public/parent/reports.php	page	1	1.5	Study, MindGames and Olympiad reports for each child, with print and share links
 public/parent/tutors.php	page	4	4.x	Match your child with a top-appraised tutor for any exam, for 3 or 6 months
 public/parent/wellbeing.php	page	1	1.5	Screen time, bedtime and chat settings
-public/parents.php	page	0	0.6	Audience page for parents
+public/parents.php	page	0	0.6	Redirects the old parents page to the EdNet Parents tab
 public/play/chess/game.php	page	2	2.2	Live chess game over WebSocket
 public/play/chess/index.php	page	2	2.2	Chess lobby: vs AI, casual, rated
 public/play/chess/puzzles.php	page	2	2.2	Daily and themed puzzles
@@ -1365,7 +1365,7 @@ public/school/roster-import.php	page	1	1.7	CSV roster import
 public/school/seats.php	page	2	2.5	Seats at the school price per learner per year
 public/school/staff-cpd.php	page	3	3.4	Staff course progress, completions and CPD hours
 public/school/teachers.php	page	1	1.7	Teachers
-public/schools.php	page	0	0.6	Audience page for schools + demo request form
+public/schools.php	page	0	0.6	Redirects the old schools page to the EdNet Schools tab
 public/search.php	page	0	0.6	Site search (MariaDB FULLTEXT)
 public/sitemap.xml.php	page	0	0.6	Generated sitemap.xml
 public/sponsor/impact.php	page	3	3.1	Impact report (aggregated, no child data)
@@ -1408,7 +1408,7 @@ public/teach/profile.php	page	3	3.4	Verified educator profile
 public/teach/report-comments.php	page	2	2.4	Report-card comment drafts
 public/teach/resource.php	page	2	2.4	Resource detail, download and assign
 public/teach/resources.php	page	2	2.4	Resource library
-public/teachers.php	page	0	0.6	Audience page for teachers + sign-up
+public/teachers.php	page	0	0.6	Redirects the old teachers page to the EdNet Teachers tab
 public/techkids/course.php	page	0	0.6	Public course detail (?slug=)
 public/techkids/courses.php	page	0	0.6	TechKids course library by tier and age, from tk_courses
 public/techkids/index.php	page	0	0.6	TechKids landing page
@@ -1532,7 +1532,7 @@ templates/partials/alert.php	template	0	0.5	Partial: alert
 templates/partials/appraisal-compare.php	template	0	0.7	Partial: Self vs appraiser averages
 templates/partials/appraisal-extras.php	template	0	0.7	Partial: Appraisal evidence, goals, observations
 templates/partials/appraisal-ratings.php	template	0	0.7	Partial: Appraisal ratings grid
-templates/partials/audience.php	template	0	0.6	Who a page is for
+templates/partials/ednet-hub.php	template	0	0.6	EdNet hub body: role tabs with hero, what you get and the school demo form
 templates/partials/badge.php	template	0	0.5	Partial: badge
 templates/partials/band-theme.php	template	0	0.5	Partial: band-theme
 templates/partials/breadcrumbs.php	template	0	0.5	Partial: breadcrumbs
@@ -1643,7 +1643,7 @@ tests/Feature/Pages/Dev_LoginPageTest.php	test	0	0.7	Feature test for /dev/login
 tests/Feature/Pages/Dev_OauthPageTest.php	test	0	0.7	Feature test for /dev/oauth
 tests/Feature/Pages/Dev_PaystackPageTest.php	test	0	0.7	Feature test for /dev/paystack
 tests/Feature/Pages/DevelopersPageTest.php	test	3	3.5	Feature test for /developers
-tests/Feature/Pages/EdnetPageTest.php	test	0	0.6	Feature test for /ednet
+tests/Feature/Pages/EdnetPageTest.php	test	0	0.6	Feature test for /ednet (tabs, heroes, features, demo form, )
 tests/Feature/Pages/Errors_403PageTest.php	test	0	0.6	Feature test for (error 403)
 tests/Feature/Pages/Errors_404PageTest.php	test	0	0.6	Feature test for (error 404)
 tests/Feature/Pages/Errors_419PageTest.php	test	0	0.6	Feature test for (error 419)
@@ -1673,7 +1673,6 @@ tests/Feature/Pages/Olympiad_EventPageTest.php	test	3	3.1	Feature test for /olym
 tests/Feature/Pages/Olympiad_IndexPageTest.php	test	0	0.6	Feature test for /olympiad
 tests/Feature/Pages/Page2faPageTest.php	test	0	0.7	Feature test for /2fa
 tests/Feature/Pages/ParentConsentPageTest.php	test	0	0.7	Feature test for /parent-consent
-tests/Feature/Pages/ParentsPageTest.php	test	0	0.6	Feature test for /parents
 tests/Feature/Pages/PricingPageTest.php	test	0	0.6	Feature test for /pricing
 tests/Feature/Pages/ProductsPageTest.php	test	0	0.6	Feature test for /products
 tests/Feature/Pages/RegisterPageTest.php	test	0	0.7	Feature test for /register
@@ -1681,7 +1680,6 @@ tests/Feature/Pages/ReportPageTest.php	test	1	1.5	Feature test for /report
 tests/Feature/Pages/ResetPasswordPageTest.php	test	0	0.7	Feature test for /reset-password
 tests/Feature/Pages/ResourceHub_IndexPageTest.php	test	0	0.6	Feature test for /resource-hub
 tests/Feature/Pages/ResourceHub_ItemPageTest.php	test	0	0.6	Feature test for /resource-hub/item
-tests/Feature/Pages/SchoolsPageTest.php	test	0	0.6	Feature test for /schools
 tests/Feature/Pages/SearchPageTest.php	test	0	0.6	Feature test for /search
 tests/Feature/Pages/SitemapXmlPageTest.php	test	0	0.6	Feature test for /sitemap.xml
 tests/Feature/Pages/StatusPageTest.php	test	0	0.6	Feature test for /status
@@ -1690,7 +1688,6 @@ tests/Feature/Pages/Studymate_ElementaryPageTest.php	test	0	0.6	Feature test for
 tests/Feature/Pages/Studymate_HighSchoolPageTest.php	test	0	0.6	Feature test for /studymate/high-school
 tests/Feature/Pages/Studymate_IndexPageTest.php	test	0	0.6	Feature test for /studymate
 tests/Feature/Pages/Studymate_MiddleSchoolPageTest.php	test	0	0.6	Feature test for /studymate/middle-school
-tests/Feature/Pages/TeachersPageTest.php	test	0	0.6	Feature test for /teachers
 tests/Feature/Pages/Techkids_CoursePageTest.php	test	0	0.6	Feature test for /techkids/course
 tests/Feature/Pages/Techkids_CoursesPageTest.php	test	0	0.6	Feature test for /techkids/courses
 tests/Feature/Pages/Techkids_IndexPageTest.php	test	0	0.6	Feature test for /techkids
@@ -1812,7 +1809,7 @@ templates/partials/theme-toggle.php	template	1	1.4	Light/dark theme switch (publ
 public/assets/js/theme.js	js	1	1.4	Light/dark theme switch: data-theme on <html> and the iq_theme cookie
 tests/Unit/PriceBookFallbackTest.php	test	1	0.9	The built-in price book matches the seeded one
 tests/Unit/ThemePrefTest.php	test	1	1.4	Light/dark theme cookie and layout wiring
-public/q-fit-academy.php	page	0	0.6	Q-fit Academy: new feature page (coming soon), linked from the footer New Features column
+public/q-fit-academy/index.php	page	0	0.6	Q-fit Academy: tracks, media card + Event Hub, two locations, registration links
 tests/Feature/Pages/QFitAcademyPageTest.php	test	0	0.6	Feature test for /q-fit-academy
 public/faq.php	page	0	0.6	FAQ: every question from every public page, grouped by topic with jump links; linked from the footer (Company)
 templates/partials/faq-link.php	template	0	0.6	Card linking a page to its topic on /faq
@@ -1823,7 +1820,6 @@ config/page_photos.php	config	0	0.6	Unsplash photos for the product, EdNet and Q
 tests/Feature/Pages/FaqPageTest.php	test	0	0.6	Feature test for /faq and the FAQ links on every page
 templates/partials/resource-samples.php	template	0	0.6	Resource Hub sample resources (eBooks, eWorkbooks, ed-tools, software; own and partner)
 public/start.php	page	0	0.6	Start free: onboarding for free users with the limited launch offer
-templates/partials/ednet-tabs.php	template	0	0.6	EdNet section tabs (Main EdTech, Parents, Schools, Teachers)
 templates/dev-layout.php	template	0	0.7	Developer dashboard layout (sidebar with guides and tools)
 public/dev/guides.php	page	0	0.7	Developer dashboard: user guides from docs/ rendered in place
 public/dev/environment.php	page	0	0.7	Developer dashboard: environment, commands, tools and docs
@@ -1833,3 +1829,29 @@ database/seeds/reference/tk_courses_fees.sql	seed	1	1.3	TechKids course fees: on
 scripts/dev/generators/gen_tk_course_fees.py	text	1	1.3	Course fee seed generator (reference only): gen_tk_course_fees
 templates/partials/class-categories.php	template	0	0.6	StudyMate class categories (Elementary, Junior High, Senior High, A'Level)
 templates/partials/mindgames-boards.php	template	0	0.6	MindGames leaderboards: Weekly Challenge, Monthly League and Olympiad top 10 tabs
+config/qfit.php	config	0	0.6	Q-fit Academy locations (Akobo, UI), Facebook/YouTube links and the local sample photo library
+database/migrations/241_create_qf_events.sql	migration	0	0.6	Q-fit Academy events for the Event Hub (qf_events)
+database/migrations/242_create_qf_registrations.sql	migration	0	0.6	Q-fit Academy club registrations for Akobo and UI (qf_registrations)
+database/migrations/243_create_en_class_rates.sql	migration	0	0.6	Get a Tutor hourly rates per subject, category and mode (en_class_rates)
+database/migrations/244_create_en_class_bookings.sql	migration	0	0.6	Get a Tutor bookings priced per hour (en_class_bookings)
+database/seeds/demo/qfit_events.sql	seed	0	0.6	Demo Q-fit events, upcoming and past, marked (demo) (never in production)
+database/seeds/reference/class_rates.sql	seed	0	0.6	Proposed hourly rates for the Get a Tutor special classes
+includes/qfit_functions.php	include	0	0.6	Q-fit locations, media library, Event Hub queries and club registrations
+includes/tutor_booking_functions.php	include	0	0.6	Get a Tutor rates, quotes, booking validation and storage
+public/assets/js/qfit-media.js	js	0	0.6	Q-fit photo viewer (dialog with previous/next) for the media card and page
+public/assets/js/tutor-booking.js	js	0	0.6	Get a Tutor live booking estimate
+public/get-a-tutor.php	page	0	0.6	Get a Tutor: categories, special classes billed per hour, rate table and booking form
+public/handlers/qfit-register.php	handler	0	0.6	POST handler: Q-fit Academy club registration
+public/handlers/tutor-booking.php	handler	0	0.6	POST handler: Get a Tutor booking
+public/q-fit-academy/events.php	page	0	0.6	Q-fit Event Hub: upcoming events and the archive
+public/q-fit-academy/media.php	page	0	0.6	Q-fit media: photo library with filters, Facebook albums and YouTube videos
+public/q-fit-academy/register.php	page	0	0.6	Q-fit club registration for Akobo or University of Ibadan (separate from sign-up)
+templates/partials/qfit-events.php	template	0	0.6	Q-fit events list (date tile, track, location, photo/video links)
+templates/partials/qfit-media.php	template	0	0.6	Q-fit media card: Photos, Facebook and YouTube tabs with the More button
+tests/Feature/Pages/GetATutorPageTest.php	test	0	0.6	Feature test for /get-a-tutor (rates, quote, validation, stored booking)
+tests/Feature/Pages/QFitAcademy_EventsPageTest.php	test	0	0.6	Feature test for /q-fit-academy/events
+tests/Feature/Pages/QFitAcademy_MediaPageTest.php	test	0	0.6	Feature test for /q-fit-academy/media
+tests/Feature/Pages/QFitAcademy_RegisterPageTest.php	test	0	0.6	Feature test for /q-fit-academy/register (validation, stored registration)
+tests/Feature/Pages/ParentsPageTest.php	test	0	0.6	Feature test for /parents (redirects to its EdNet tab)
+tests/Feature/Pages/SchoolsPageTest.php	test	0	0.6	Feature test for /schools (redirects to its EdNet tab)
+tests/Feature/Pages/TeachersPageTest.php	test	0	0.6	Feature test for /teachers (redirects to its EdNet tab)

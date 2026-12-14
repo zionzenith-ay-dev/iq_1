@@ -1,6 +1,9 @@
 <?php
 /**
- * IQSkool — Feature test for /ednet: the EdNet landing page shows its hero, features, steps and outcomes from marketing.ednet, and links to the waitlist and pricing.
+ * IQSkool — Feature test for /ednet: the EdNet hub is one page with a single heading and four role tabs (Main EdTech,
+ * Parents, Schools, Teachers). Each tab keeps its hero (title, lead, call to action, photo with sample app cards) and
+ * its "What you get"; ?tab= opens a tab; the Schools tab holds the demo request form; the old /parents, /schools and
+ * /teachers pages redirect to their tab.
  * Renders the real page (tests/Support/PageClient.php) and runs the shared layout checks. Step 0.6
  */
 declare(strict_types=1);
@@ -11,31 +14,60 @@ use IQSkool\Tests\Support\PageTestCase;
 
 final class EdnetPageTest extends PageTestCase
 {
-    public function test_landing_shows_hero_features_and_outcomes(): void
+    public function test_one_page_keeps_every_hero_and_what_you_get(): void
     {
         $html = $this->assertHtmlPage($this->page('/ednet'), 200, self::copy('marketing.ednet.meta.title'));
-        $this->assertStringContainsString(self::copy('marketing.ednet.hero.title'), $html);
-        foreach (t_list('marketing.ednet.features') as $f) {
-            $this->assertStringContainsString(e($f['title']), $html);
+        $this->assertSame(1, substr_count($html, '<h1'), 'one page heading');
+        $this->assertStringContainsString(self::copy('marketing.ednet.hub.title'), $html);
+        $this->assertStringContainsString(self::copy('marketing.ednet.hero.title'), $html, 'main hero');
+        foreach (['parents', 'schools', 'teachers'] as $key) {
+            foreach (['title', 'lead', 'cta'] as $k) {
+                $this->assertStringContainsString(self::copy("marketing.$key.$k"), $html, "$key $k");
+            }
         }
+        foreach (['ednet', 'parents', 'schools', 'teachers'] as $key) {
+            foreach (t_list("marketing.$key.features") as $f) {
+                $this->assertStringContainsString(e($f['title']), $html, "$key feature");
+            }
+        }
+        $this->assertSame(4, substr_count($html, 'class="hero-media"'), 'a photo hero in every tab');
+        $this->assertSame(4, substr_count($html, 'class="ednet-hub__features-title"'), 'what you get in every tab');
         foreach (t_list('marketing.ednet.outcomes') as $o) {
             $this->assertStringContainsString(e($o), $html);
         }
         $this->assertStringContainsString('href="/contact?topic=waitlist"', $html);
         $this->assertStringContainsString('href="/pricing"', $html);
+        $this->assertStringNotContainsString('class="ednet-tabs"', $html, 'the old link tabs are gone');
     }
 
-    public function test_ednet_pages_switch_with_tabs(): void
+    public function test_tabs_are_radio_buttons_and_tab_query_opens_one(): void
     {
-        foreach (['/ednet', '/parents', '/schools', '/teachers'] as $url) {
-            $html = $this->page($url)['html'];
-            $nav = substr($html, (int) strpos($html, '<nav class="ednet-tabs"'), 900);
-            $this->assertStringContainsString('aria-label="' . e(self::copy('common.nav.ednet_tabs')) . '"', $nav, $url);
-            foreach (['/ednet', '/parents', '/schools', '/teachers'] as $href) {
-                $this->assertStringContainsString('href="' . $href . '"', $nav, "$url tab $href");
-            }
-            $this->assertStringContainsString('href="' . $url . '" aria-current="page"', $nav, "$url is the current tab");
+        $html = $this->page('/ednet')['html'];
+        foreach (ednet_hub_tabs() as $key => [$label]) {
+            $this->assertStringContainsString('<label class="ednet-hub__tab ednet-hub__tab--' . $key . '" for="ednet-' . $key . '">', $html);
+            $this->assertStringContainsString(self::copy($label), $html);
         }
-        $this->assertStringContainsString(self::copy('common.nav.ednet_main'), $this->page('/ednet')['html']);
+        $this->assertStringContainsString('id="ednet-main" value="main" checked', $html, 'main tab opens by default');
+        $html = $this->page('/ednet', ['tab' => 'teachers'])['html'];
+        $this->assertStringContainsString('id="ednet-teachers" value="teachers" checked', $html);
+        $this->assertSame(1, substr_count($html, ' checked>'), 'one open tab');
+        $this->assertStringContainsString('id="ednet-main" value="main" checked', $this->page('/ednet', ['tab' => 'nope'])['html'], 'unknown tab');
+    }
+
+    public function test_schools_tab_has_the_demo_form(): void
+    {
+        $html = $this->page('/ednet', ['tab' => 'schools'])['html'];
+        $this->assertStringContainsString(self::copy('marketing.schools.form_title'), $html);
+        $this->assertStringContainsString('id="demo"', $html);
+        $this->assertStringContainsString('href="#demo"', $html, 'the schools hero button goes to the form');
+        $this->assertForm($html, '/handlers/school-demo-request', ['name', 'email', 'phone', 'organisation', 'role', 'learners_count', 'message', 'website']);
+        $this->assertLabelsMatchFields($html);
+    }
+
+    public function test_old_pages_redirect_to_their_tab(): void
+    {
+        foreach (['parents', 'schools', 'teachers'] as $key) {
+            $this->assertRedirect($this->page("/$key"), "/ednet?tab=$key");
+        }
     }
 }

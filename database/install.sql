@@ -3603,6 +3603,88 @@ CREATE TABLE IF NOT EXISTS tk_track_courses (
 -- 240_alter_tk_courses_photo
 ALTER TABLE tk_courses ADD COLUMN photo_url VARCHAR(255) NOT NULL DEFAULT '' AFTER runtime;
 
+-- 241_create_qf_events
+CREATE TABLE IF NOT EXISTS qf_events (
+  id CHAR(36) PRIMARY KEY,
+  title VARCHAR(160) NOT NULL,
+  summary VARCHAR(500) NOT NULL DEFAULT '',
+  programme VARCHAR(12) NOT NULL DEFAULT 'both' CHECK (programme IN ('chess','taekwondo','both')),
+  location VARCHAR(12) NOT NULL CHECK (location IN ('akobo','ui','online')),
+  starts_at DATETIME NOT NULL,
+  ends_at DATETIME NULL,
+  photo_url VARCHAR(255) NOT NULL DEFAULT '',
+  facebook_url VARCHAR(255) NOT NULL DEFAULT '',
+  youtube_id VARCHAR(20) NOT NULL DEFAULT '',
+  status VARCHAR(10) NOT NULL DEFAULT 'published' CHECK (status IN ('draft','published','cancelled')),
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  KEY ix_qfe_when (status, starts_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 242_create_qf_registrations
+CREATE TABLE IF NOT EXISTS qf_registrations (
+  id CHAR(36) PRIMARY KEY,
+  reference VARCHAR(12) NOT NULL,
+  location VARCHAR(12) NOT NULL CHECK (location IN ('akobo','ui')),
+  programme VARCHAR(12) NOT NULL CHECK (programme IN ('chess','taekwondo','both')),
+  child_name VARCHAR(120) NOT NULL,
+  child_dob DATE NOT NULL,
+  experience VARCHAR(12) NOT NULL DEFAULT 'none' CHECK (experience IN ('none','some','competes')),
+  guardian_name VARCHAR(120) NOT NULL,
+  guardian_email VARCHAR(254) NOT NULL,
+  guardian_phone VARCHAR(30) NOT NULL,
+  preferred_days VARCHAR(40) NOT NULL DEFAULT '',
+  notes VARCHAR(1000) NOT NULL DEFAULT '',
+  consent_at DATETIME(3) NOT NULL,
+  status VARCHAR(12) NOT NULL DEFAULT 'new' CHECK (status IN ('new','contacted','enrolled','cancelled')),
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_qfr_reference (reference),
+  KEY ix_qfr_status (location, status, created_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 243_create_en_class_rates
+CREATE TABLE IF NOT EXISTS en_class_rates (
+  subject_code VARCHAR(20) NOT NULL,
+  category VARCHAR(12) NOT NULL CHECK (category IN ('elementary','junior','senior','alevel')),
+  mode VARCHAR(8) NOT NULL CHECK (mode IN ('online','home')),
+  hourly_rate_minor INT UNSIGNED NOT NULL,
+  currency CHAR(3) NOT NULL DEFAULT 'NGN',
+  active BOOLEAN NOT NULL DEFAULT TRUE,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (subject_code, category, mode)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 244_create_en_class_bookings
+CREATE TABLE IF NOT EXISTS en_class_bookings (
+  id CHAR(36) PRIMARY KEY,
+  reference VARCHAR(12) NOT NULL,
+  user_id CHAR(36) NULL,
+  subject_code VARCHAR(20) NOT NULL,
+  category VARCHAR(12) NOT NULL,
+  mode VARCHAR(8) NOT NULL,
+  hours_per_week TINYINT UNSIGNED NOT NULL CHECK (hours_per_week BETWEEN 1 AND 10),
+  weeks TINYINT UNSIGNED NOT NULL CHECK (weeks BETWEEN 1 AND 24),
+  hourly_rate_minor INT UNSIGNED NOT NULL,
+  total_minor INT UNSIGNED NOT NULL,
+  currency CHAR(3) NOT NULL DEFAULT 'NGN',
+  student_name VARCHAR(120) NOT NULL,
+  contact_name VARCHAR(120) NOT NULL,
+  contact_email VARCHAR(254) NOT NULL,
+  contact_phone VARCHAR(30) NOT NULL,
+  area VARCHAR(160) NOT NULL DEFAULT '',
+  preferred_times VARCHAR(160) NOT NULL DEFAULT '',
+  notes VARCHAR(1000) NOT NULL DEFAULT '',
+  status VARCHAR(12) NOT NULL DEFAULT 'requested' CHECK (status IN ('requested','confirmed','cancelled','completed')),
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_ecb_reference (reference),
+  KEY ix_ecb_status (status, created_at),
+  KEY ix_ecb_user (user_id),
+  CONSTRAINT fk_ecb_rate FOREIGN KEY (subject_code, category, mode) REFERENCES en_class_rates(subject_code, category, mode)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 -- Mark these migrations as applied
 INSERT INTO sys_migrations (version, name, checksum) VALUES
   ('001', '001_create_sys_migrations', '5abb5fc363557394c78e7a0c7678f5b588d6bd4ff8998f158affb8f20e6258f4'),
@@ -3844,4 +3926,8 @@ INSERT INTO sys_migrations (version, name, checksum) VALUES
   ('237', '237_create_sys_job_heartbeats', '1f41fa5ed186847331d8faadd491248e6ca4352a73e6951f43139114bb4a4b51'),
   ('238', '238_create_sm_quiz_results', '504fcbf6a5bb3f6948b05eb8b5f55ba2f12ae6c65992fc82296f7e52d74ec284'),
   ('239', '239_create_tk_tracks', 'a45299405e511dafc3e4d4a817f3f51100ab088e6290cacf86abafc9a0e1405c'),
-  ('240', '240_alter_tk_courses_photo', '35f9799e26d3e3c9015cdcb6b4162bdc73e7170aa1ecee8c58acee71ee9e1e61');
+  ('240', '240_alter_tk_courses_photo', '35f9799e26d3e3c9015cdcb6b4162bdc73e7170aa1ecee8c58acee71ee9e1e61'),
+  ('241', '241_create_qf_events', '2bc04b5f12c41eb9ea68e80091cf6888b7701998c598d683ae9401dec1dc011a'),
+  ('242', '242_create_qf_registrations', 'b94162d8574b952bd6b57fd108b3934ecf12243a9aa6e6278e0b33fb54bc78fb'),
+  ('243', '243_create_en_class_rates', '42c17236153d0129814b0e33267a4cc9d7ce662b465c0322993e0310e00ad487'),
+  ('244', '244_create_en_class_bookings', 'f3c3273b50d23882e4258ef568904397003601ede12bf10dc06a6457b4a69004');

@@ -38,7 +38,7 @@ return [
         'note' => 'Built for Nigerian, African and diaspora learners aged 5–18, and the educators who teach them.',
         'copyright' => '© {year} IQSkool. All rights reserved.',
         'powered' => 'Powered by Bipnnov Dev-Lab', 'contact_title' => 'Contact us', 'services' => 'Services',
-        'newsletter_title' => 'IQSkool newsletter', 'newsletter_cta' => 'Subscribe', 'newsletter_email' => 'Your email address', 'newsletter_placeholder' => 'Email for monthly tips', 'all_products' => 'All products', 'roadmap' => 'Platform roadmap', 'etutor' => 'Get an eTutor', 'ednet' => 'EdNet for educators',
+        'newsletter_title' => 'IQSkool newsletter', 'newsletter_cta' => 'Subscribe', 'newsletter_email' => 'Your email address', 'newsletter_placeholder' => 'Email for monthly tips', 'all_products' => 'All products', 'roadmap' => 'Platform roadmap', 'etutor' => 'Get a Tutor', 'ednet' => 'EdNet for educators',
         'schools' => 'IQSkool for schools', 'parents' => 'For parents', 'developers' => 'Developers',
     ],
     'actions' => ['learn_more' => 'Learn more', 'see_pricing' => 'See pricing', 'contact_us' => 'Contact us', 'send' => 'Send',

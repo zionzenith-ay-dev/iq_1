@@ -35,9 +35,9 @@ $tel = preg_replace('/[^+0-9]/', '', str_replace('(0)', '', $phone));   // +234 
     <nav aria-label="<?= e(t('common.footer.services')) ?>">
       <h2 class="site-footer__heading"><?= e(t('common.footer.services')) ?></h2>
       <ul>
-        <li><a href="/contact?topic=tutoring"><?= e(t('common.footer.etutor')) ?></a></li><li><a href="/ednet"><?= e(t('common.footer.ednet')) ?></a></li>
-        <li><a href="/olympiad"><?= e(t('common.modules.olympiad.name')) ?></a></li><li><a href="/schools"><?= e(t('common.footer.schools')) ?></a></li>
-        <li><a href="/parents"><?= e(t('common.footer.parents')) ?></a></li><li><a href="/developers"><?= e(t('common.footer.developers')) ?></a></li>
+        <li><a href="/get-a-tutor"><?= e(t('common.footer.etutor')) ?></a></li><li><a href="/ednet"><?= e(t('common.footer.ednet')) ?></a></li>
+        <li><a href="/olympiad"><?= e(t('common.modules.olympiad.name')) ?></a></li><li><a href="/ednet?tab=schools"><?= e(t('common.footer.schools')) ?></a></li>
+        <li><a href="/ednet?tab=parents"><?= e(t('common.footer.parents')) ?></a></li><li><a href="/developers"><?= e(t('common.footer.developers')) ?></a></li>
       </ul>
     </nav>
     <nav aria-label="<?= e(t('common.footer.company')) ?>">

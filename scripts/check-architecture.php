@@ -27,7 +27,7 @@ foreach (array_slice($argv, 1) as $a) {
 $fail = [];
 
 const PREFIXES = ['acc', 'org', 'prf', 'cns', 'cat', 'bil', 'cur', 'cnt', 'sm', 'tk', 'ep', 'ol', 'mg', 'en', 'gm', 'cls', 'ntf', 'mkt',
-                  'sg', 'rs', 'sup', 'ai', 'an', 'aud', 'sys', 'rag', 'rpt'];
+                  'sg', 'rs', 'sup', 'ai', 'an', 'aud', 'sys', 'rag', 'rpt', 'qf'];
 const SQL_START = '/(["\'])\s*(SELECT\s.+\sFROM|INSERT\s+(IGNORE\s+)?INTO|UPDATE\s+[a-z_]+\s+SET|DELETE\s+FROM)\b/i';
 
 /** @return list<string> */

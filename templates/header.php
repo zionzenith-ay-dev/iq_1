@@ -1,8 +1,8 @@
 <?php
 /**
  * IQSkool — public page header: <head>, skip link, top navigation (home icon, StudyMate, MindGames, TechKids,
- * Resources, Pricing, the EdNet menu, search icon), the light/dark theme switch, the Q-fit Academy belt icon and the
- * floating social bar.
+ * Resources, EdNet, Pricing), the light/dark theme switch, the Q-fit Academy belt icon and the floating social bar
+ * (social links, then search).
  * Variables: $page = ['title', 'description', 'key', 'canonical'?, 'noindex'?]
  */
 declare(strict_types=1);

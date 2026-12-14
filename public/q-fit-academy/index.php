@@ -2,15 +2,17 @@
 /**
  * IQSkool — Q-fit Academy (/q-fit-academy): the chess and taekwondo club for kids, from zero to hero (coming soon).
  * Hero with photo and badges, why the two together, the two tracks (chess levels Pawn → King, taekwondo belts White →
- * Black) with photos, what members get, how it will work, who it is for, the "every hero started at zero" band, a link
- * to its questions on /faq and the waitlist. Linked from the header belt icon and the footer (Products).
+ * Black) with photos, the media card (photos, Facebook, YouTube; "More" opens /q-fit-academy/media) beside the Event Hub
+ * (upcoming events, links to all events and the archive), the two club locations (Akobo and UI) with registration
+ * buttons (/q-fit-academy/register), how it will work, who it is for, the "every hero started at zero" band, a link to
+ * its questions on /faq and the call to action. Linked from the header belt icon and the footer (Products).
  * Roles: public · Copy: lang/en/marketing.php (qfit) · Photos: config/page_photos.php (qfit-*)
  */
 declare(strict_types=1);
 
-require __DIR__ . '/../includes/bootstrap.php';
+require __DIR__ . '/../../includes/bootstrap.php';
 
-public_page(['key' => 'qfit', 'title' => t('marketing.qfit.meta.title'), 'description' => t('marketing.qfit.meta.description')], function (): void {
+public_page(['key' => 'qfit', 'title' => t('marketing.qfit.meta.title'), 'description' => t('marketing.qfit.meta.description'), 'js' => ['qfit-media']], function (): void {
     $k = 'marketing.qfit'; ?>
 <section class="hero hero--qfit">
   <div class="container hero-split">
@@ -19,7 +21,7 @@ public_page(['key' => 'qfit', 'title' => t('marketing.qfit.meta.title'), 'descri
       <h1><?= e(t("$k.title")) ?></h1>
       <p class="lead"><?= e(t("$k.lead")) ?></p>
       <div class="hero__actions">
-        <a class="btn btn--primary btn--lg" href="/contact?topic=waitlist"><?= e(t("$k.cta")) ?></a>
+        <a class="btn btn--primary btn--lg" href="/q-fit-academy/register"><?= e(t("$k.register_cta")) ?></a>
         <a class="btn btn--secondary btn--lg" href="/mindgames"><?= e(t("$k.secondary")) ?></a>
       </div>
       <ul class="hero-badges"><?php foreach (t_list("$k.badges") as $b): ?><li><?= icon('check') ?><?= e($b) ?></li><?php endforeach; ?></ul>
@@ -66,12 +68,33 @@ public_page(['key' => 'qfit', 'title' => t('marketing.qfit.meta.title'), 'descri
   </div>
 </div></section>
 
-<section class="section" id="features" aria-labelledby="h-qfit-features"><div class="container">
-  <div class="section-head section-head--center"><h2 id="h-qfit-features"><?= e(t("$k.features_title")) ?></h2></div>
-  <?php view('partials/feature-grid', ['items' => t_list("$k.features")]); ?>
+<section class="section qfit-hub" id="media-events" aria-label="<?= e(t("$k.media.title")) ?> · <?= e(t("$k.events.eyebrow")) ?>"><div class="container qfit-hub__grid">
+  <?php view('partials/qfit-media', ['media' => qfit_media()]); ?>
+  <article class="qfit-panel qfit-panel--events" aria-labelledby="h-qfit-events">
+    <header class="qfit-panel__head">
+      <p class="qfit-panel__eyebrow"><?= icon('calendar') ?><?= e(t("$k.events.eyebrow")) ?></p>
+      <h2 id="h-qfit-events"><?= e(t("$k.events.title")) ?></h2>
+      <p><?= e(t("$k.events.text")) ?></p>
+    </header>
+    <?php view('partials/qfit-events', ['events' => qf_events_safe('upcoming', 3), 'empty' => t("$k.events.empty")]); ?>
+    <div class="qfit-panel__actions">
+      <a class="btn btn--primary" href="/q-fit-academy/events"><?= e(t("$k.events.all")) ?> <span aria-hidden="true">→</span></a>
+      <a class="btn btn--secondary" href="/q-fit-academy/events?view=archive"><?= icon('folder') ?> <?= e(t("$k.events.archive")) ?></a>
+    </div>
+  </article>
 </div></section>
 
-<section class="section section--alt"><div class="container grid grid--2">
+<section class="section section--alt qfit-locations" aria-labelledby="h-qfit-locations"><div class="container">
+  <div class="section-head section-head--center"><h2 id="h-qfit-locations"><?= e(t("$k.locations.title")) ?></h2></div>
+  <ul class="qfit-locations__grid">
+    <?php foreach (qfit_locations() as $code => $loc): ?>
+      <li class="card qfit-location"><span class="qfit-location__icon" aria-hidden="true"><?= icon('pin') ?></span><h3><?= e($loc['name']) ?></h3><p class="qfit-location__area"><?= e($loc['area']) ?></p><p><?= e(t("$k.locations.$code")) ?></p>
+        <a class="btn btn--primary" href="/q-fit-academy/register?location=<?= e($code) ?>"><?= e(t("$k.register_cta")) ?> · <?= e($loc['name']) ?></a></li>
+    <?php endforeach; ?>
+  </ul>
+</div></section>
+
+<section class="section"><div class="container grid grid--2">
   <div><?php view('partials/section-head', ['title' => t("$k.how_title")]); view('partials/steps', ['items' => t_list("$k.how")]); ?></div>
   <div><?php view('partials/section-head', ['title' => t("$k.for_title")]); view('partials/checklist', ['items' => t_list("$k.for")]); ?></div>
 </div></section>
@@ -81,7 +104,7 @@ public_page(['key' => 'qfit', 'title' => t('marketing.qfit.meta.title'), 'descri
   <div class="qfit-zero__text">
     <h2 id="h-qfit-hero"><?= e(t("$k.hero_title")) ?></h2>
     <p class="lead"><?= e(t("$k.hero_text")) ?></p>
-    <a class="btn btn--light btn--lg" href="/contact?topic=waitlist"><?= e(t("$k.cta")) ?></a>
+    <a class="btn btn--light btn--lg" href="/q-fit-academy/register"><?= e(t("$k.register_cta")) ?></a>
   </div>
 </div></section>
 

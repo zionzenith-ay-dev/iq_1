@@ -12,7 +12,7 @@ $isFree = $plan['code'] === 'plan.free';
 $signupOpen = feature_on('auth.registration');
 $buyable = in_array($plan['code'], billing_plan_codes(), true) && $signupOpen;
 $cta = $isFree ? [$signupOpen ? '/register' : '/contact?topic=waitlist', t($signupOpen ? 'marketing.pricing.free_cta' : 'marketing.pricing.cta')]
-    : ($isYearSeat ? ['/schools#demo', t('marketing.pricing.school_cta')]
+    : ($isYearSeat ? ['/ednet?tab=schools#demo', t('marketing.pricing.school_cta')]
     : ($buyable ? ['/checkout?type=plan&code=' . rawurlencode($plan['code']) . '&months=3', t('marketing.pricing.buy_cta')]
     : ($plan['code'] === 'bulk.teacher_pro' ? ['/register?role=teacher', t('marketing.pricing.cta')] : ['/contact?topic=waitlist', t('marketing.pricing.cta')])));
 ?>

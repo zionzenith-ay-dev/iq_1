@@ -4,8 +4,8 @@
  * illustration, partner strip, numbers band, regions, StudyMate and TechKids spotlights, the course library sample with a
  * level filter, each course's own fee and a link to the course library, what's next (no course finder and no price cards: they live on /pricing), promises and a link to the FAQ page, the why-these-two
  * banner, three audiences and the call to action; every home image is self-hosted and exists; the header has the home
- * icon, then StudyMate, MindGames, TechKids, Resources, Pricing and the EdNet menu (Parents, Schools, Teachers; no "Ed-Tech",
- * "For", "Hub" or Products), a search icon, the light/dark theme switch (light by default) and the social bar; the footer has
+ * icon, then StudyMate, MindGames, TechKids, Resources, EdNet and Pricing (no "Ed-Tech", "For", "Hub" or Products; no
+ * search icon — search is the last icon of the floating social bar), the light/dark theme switch (light by default) and the social bar; the footer has
  * a one-line newsletter, Products (Q-fit Academy and the other new features, but not the main-menu products), Services,
  * Company (with the FAQ) and Contact us with a dialable phone link (and no search link); the header has the Q-fit Academy belt icon. Also: the course library's ?slug= jump and the newsletter ?email= prefill.
  * Renders the real page (tests/Support/PageClient.php) and runs the shared layout checks.
@@ -137,16 +137,18 @@ final class HomePageTest extends PageTestCase
         $html = $html['html'];
         $header = substr($html, (int) strpos($html, '<header'), (int) strpos($html, '<main') - (int) strpos($html, '<header'));
         $this->assertStringContainsString('#i-home', $header, 'home icon');
-        $this->assertStringContainsString('#i-search', $header, 'search icon');
+        $this->assertStringNotContainsString('class="site-nav__icon" href="/search"', $header, 'no search icon in the header bar');
+        $this->assertStringContainsString('class="site-nav__link site-nav__link--search" href="/search"', $header, 'search stays as a text link in the phone menu (hidden on desktop)');
         $at = [];
-        foreach (['/studymate', '/mindgames', '/techkids', '/resource-hub', '/pricing'] as $href) {
+        foreach (['/studymate', '/mindgames', '/techkids', '/resource-hub', '/ednet', '/pricing'] as $href) {
             $this->assertStringContainsString('<a class="site-nav__link" href="' . $href . '"', $header, "main menu: $href");
             $at[] = (int) strpos($header, '<a class="site-nav__link" href="' . $href . '"');
         }
-        $at[] = (int) strpos($header, 'href="/ednet"');
         $sorted = $at;
         sort($sorted);
-        $this->assertSame($sorted, $at, 'order: StudyMate, MindGames, TechKids, Resources, Pricing, EdNet');
+        $this->assertSame($sorted, $at, 'order: StudyMate, MindGames, TechKids, Resources, EdNet, Pricing');
+        $bar = substr($html, (int) strpos($html, 'class="social-bar"'), 3000);
+        $this->assertMatchesRegularExpression('#social-bar__link--search" href="/search"[^>]*>.*?</a>\s*</(nav|div|aside)>#s', $bar, 'search is the last icon in the social bar');
         $this->assertStringNotContainsString('nav-menu', $header, 'no EdNet drop-down: its pages switch with tabs');
         $this->assertStringContainsString('href="/ednet">' . e(self::copy('common.nav.ednet_lab')) . '</a>', $header);
         $this->assertStringContainsString('class="site-nav__icon site-nav__icon--home" href="/"', $header, 'home icon has its own background');
@@ -175,7 +177,7 @@ final class HomePageTest extends PageTestCase
             $this->assertStringContainsString('href="tel:+2348030660006"', $html);
         }
         $this->assertForm($html, '/newsletter', ['email'], 'get');
-        $this->assertStringContainsString('href="/contact?topic=tutoring"', $html, 'Get an eTutor goes to a working page');
+        $this->assertStringContainsString('<a href="/get-a-tutor">', $html, 'Get a Tutor opens its booking page');
         $this->assertStringContainsString(e(t('common.footer.powered')), $html);
         $footer = substr($html, (int) strpos($html, '<footer'));
         $this->assertSame(1, substr_count($footer, '<form class="site-footer__subscribe"'), 'one-line newsletter');

@@ -323,7 +323,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `scripts/docs-pages.php` — Generate docs/page-features.md from page headers
 - `scripts/smoke-test.php` — Requests every public URL and checks status and title
 - `templates/emails/newsletter-confirm.php` — Email template: newsletter-confirm
-- `templates/partials/audience.php` — Who a page is for
+- `templates/partials/ednet-hub.php` — EdNet hub body: role tabs with hero, what you get and the school demo form
 - `templates/partials/checklist.php` — Tick list
 - `templates/partials/cta.php` — Call to action band
 - `templates/partials/faq.php` — Questions and answers
