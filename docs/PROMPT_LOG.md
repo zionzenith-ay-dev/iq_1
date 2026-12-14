@@ -358,7 +358,7 @@
   - New cases in Techkids_IndexPageTest (no library section, no plans line, fees from the price book on cards and the course page), PricingPageTest (fee table after the plans, one row per course, the database fee), Studymate_IndexPageTest (class categories replace "What you get") and MindgamesPageTest (renames, flagship card, tabs, top 10 capped, no ages 5–7, empty boards say so).
   - HomePageTest (no finder, fees on tiles) and ProductsPageTest updated.
 
-**Verification:** VERIFY_PLACEHOLDER
+**Verification:** PHPUnit 908 tests OK (33 incomplete placeholders); Playwright 17/17; smoke 80 URLs; auth smoke passed; link check 158 URLs (104 pages) all working; accessibility passed (621 page views, axe 4.10.2); architecture, docs-drift (7/7 with the database), lint, php-cs-fixer and PHPStan clean; ideal file set 0 unplanned. Screenshots checked at 1440px, in dark mode and on an iPhone 13 (no sideways scroll). CI on GitHub is still blocked by the account billing problem (jobs not started).
 
 ---
 
