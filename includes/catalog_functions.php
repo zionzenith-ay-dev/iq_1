@@ -49,16 +49,56 @@ function catalog_price(array $plan, string $interval = 'month', int $count = 1):
     return $plan['prices'][0] ?? null;
 }
 
-/** Catalogue for public pages; returns [] (and logs) when the database is down. */
+/**
+ * Catalogue for public pages. Reads the price book; when the database is down, not seeded or has no prices for the
+ * region, falls back to the NG prices in the database, then to the built-in copy (config/price_book.php), so the
+ * plan cards always show. Checkout never uses the fallback.
+ */
 function catalog_plans_safe(string $region = 'NG'): array
 {
-    if (!db_available()) {
-        return [];
+    if (db_available()) {
+        try {
+            $plans = catalog_plans($region);
+            if ($plans === [] && $region !== 'NG') {
+                $plans = catalog_plans('NG');
+            }
+            if ($plans !== []) {
+                return $plans;
+            }
+            app_log('warning', 'catalog_empty', ['region' => $region]);
+        } catch (Throwable $e) {
+            app_log('error', 'catalog_unavailable', ['message' => $e->getMessage()]);
+        }
     }
-    try {
-        return catalog_plans($region);
-    } catch (Throwable $e) {
-        app_log('error', 'catalog_unavailable', ['message' => $e->getMessage()]);
-        return [];
+    return catalog_plans_fallback();
+}
+
+/**
+ * The built-in price book (config/price_book.php) in the same shape as catalog_plans(); price_id is null.
+ * @return list<array<string, mixed>>
+ */
+function catalog_plans_fallback(): array
+{
+    $book = (array) config('price_book');
+    $plans = [];
+    foreach ((array) ($book['products'] ?? []) as $p) {
+        $prices = [];
+        $price = fn (int $amount, string $interval, int $count, int $bps): array => [
+            'price_id' => null, 'amount_minor' => $amount, 'currency' => (string) $book['currency'], 'interval' => $interval,
+            'interval_count' => $count, 'unit' => $p['unit'], 'discount_bps' => $bps,
+            'monthly_equivalent_minor' => $interval === 'month' ? intdiv($amount, $count) : null,
+        ];
+        if (isset($p['yearly'])) {
+            $prices[] = $price((int) $p['yearly'], 'year', 1, 0);
+        } elseif ((int) $p['monthly'] === 0) {
+            $prices[] = $price(0, 'month', 1, 0);
+        } else {
+            foreach ((array) $book['terms'] as $months => $bps) {
+                $prices[] = $price(intdiv((int) $p['monthly'] * (int) $months * (10000 - (int) $bps), 10000), 'month', (int) $months, (int) $bps);
+            }
+        }
+        $plans[] = ['code' => $p['code'], 'name' => $p['name'], 'kind' => $p['kind'], 'tier' => $p['tier'], 'summary' => '',
+            'features' => [], 'min_learners' => $p['min'], 'max_learners' => $p['max'], 'prices' => $prices];
     }
+    return $plans;
 }

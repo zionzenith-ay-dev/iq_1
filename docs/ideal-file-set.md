@@ -25,7 +25,7 @@
 | Author pages | 11 | 11 | 0 | 0 | 0 | 100% |
 | Back-end functions (includes) | 69 | 69 | 0 | 0 | 0 | 100% |
 | CI | 1 | 1 | 0 | 0 | 0 | 100% |
-| Configuration | 17 | 17 | 0 | 0 | 0 | 100% |
+| Configuration | 18 | 18 | 0 | 0 | 0 | 100% |
 | Database (generated SQL) | 7 | 7 | 0 | 0 | 0 | 100% |
 | Database migrations | 240 | 240 | 0 | 0 | 0 | 100% |
 | Documentation | 80 | 80 | 0 | 0 | 0 | 100% |
@@ -33,7 +33,7 @@
 | Exam-manager pages | 6 | 6 | 0 | 0 | 0 | 100% |
 | Finance pages | 8 | 8 | 0 | 0 | 0 | 100% |
 | Form handlers | 164 | 164 | 0 | 0 | 0 | 100% |
-| Front-end assets (CSS, JS, images) | 35 | 35 | 0 | 0 | 0 | 100% |
+| Front-end assets (CSS, JS, images) | 36 | 36 | 0 | 0 | 0 | 100% |
 | Game-manager pages | 10 | 0 | 10 | 0 | 0 | 0% |
 | Infrastructure and deployment | 23 | 23 | 0 | 0 | 0 | 100% |
 | Judge pages | 4 | 4 | 0 | 0 | 0 | 100% |
@@ -52,11 +52,11 @@
 | Staff API | 6 | 0 | 0 | 6 | 0 | 0% |
 | Support pages | 4 | 4 | 0 | 0 | 0 | 100% |
 | Teacher pages | 24 | 24 | 0 | 0 | 0 | 100% |
-| Templates and emails | 89 | 89 | 0 | 0 | 0 | 100% |
-| Tests | 189 | 156 | 0 | 33 | 0 | 83% |
+| Templates and emails | 90 | 90 | 0 | 0 | 0 | 100% |
+| Tests | 191 | 158 | 0 | 33 | 0 | 83% |
 | Translations | 108 | 36 | 0 | 72 | 0 | 33% |
 | Webhooks | 6 | 6 | 0 | 0 | 0 | 100% |
-| **All files** | **1808** | **1510** | **16** | **282** | **0** | **84%** |
+| **All files** | **1813** | **1515** | **16** | **282** | **0** | **84%** |
 
 The learner and tutor rows count their pages. The functions, handlers, templates, content and tests behind those pages are counted in their own areas below.
 
@@ -686,7 +686,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Tests</b> — 33 still needed of 189</summary>
+<details><summary><b>Tests</b> — 33 still needed of 191</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|

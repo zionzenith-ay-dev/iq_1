@@ -22,7 +22,7 @@ return [
                            ['h' => 'Retention', 'p' => 'We keep data while the account is active and delete or anonymise it afterwards, as set out in our retention rules.'],
                            ['h' => 'Contact our Data Protection Officer', 'p' => 'Use the contact page and choose “Privacy request”.']]],
         'cookies' => ['title' => 'Cookie notice', 'summary' => ['We use only the cookies needed to run the site and keep you signed in.', 'No advertising or tracking cookies.'],
-            'sections' => [['h' => 'Essential cookies', 'p' => 'A session cookie (iqs_session) to keep you signed in and protect forms, and a trusted-device cookie for children’s PIN sign-in.'],
+            'sections' => [['h' => 'Essential cookies', 'p' => 'A session cookie (iqs_session) to keep you signed in and protect forms, and a trusted-device cookie for children’s PIN sign-in, and a theme cookie (iq_theme) that remembers light or dark mode if you choose one.'],
                            ['h' => 'Analytics', 'p' => 'We measure usage with our own privacy-friendly analytics; no third-party trackers on children’s pages.']]],
         'children-privacy' => ['title' => 'Children’s privacy (for parents)', 'summary' => ['You create and control your child’s profile.', 'Your child has no public profile and no free chat under 13.', 'You can see, download or delete your child’s data at any time.'],
             'sections' => [['h' => 'Consent', 'p' => 'We ask for your verified consent before a child under 13 can use IQSkool, and separately for optional features such as the AI study buddy or voice practice.'],

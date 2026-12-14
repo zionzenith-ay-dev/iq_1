@@ -2,7 +2,8 @@
 
 :root { --home-eyebrow: #86198f; --g-mock: linear-gradient(120deg, #7c3aed 0%, #c026d3 55%, #db2777 100%); --g-btn: linear-gradient(90deg, #7c3aed, #be185d);
   --c-sky: #2563eb; --c-sky-strong: #1d4ed8; --c-navy: #1e293b; }
-@media (prefers-color-scheme: dark) { :root { --home-eyebrow: #f5d0fe; --c-sky-strong: #93c5fd; } }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --home-eyebrow: #f5d0fe; --c-sky-strong: #93c5fd; } }
+:root[data-theme="dark"] { --home-eyebrow: #f5d0fe; --c-sky-strong: #93c5fd; }
 
 /* Buttons used on the home page */
 .btn--gradient { background: var(--g-btn); color: #fff; border: 0; border-radius: var(--radius-pill); box-shadow: 0 6px 18px rgba(124, 58, 237, .28); }
@@ -102,8 +103,6 @@
 .spotlight__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--sp-3); margin-top: var(--sp-7); }
 
 /* Course library sample */
-.section-head--center { text-align: center; } .section-head--center .lead { margin-inline: auto; }
-.center { text-align: center; }
 .home-library { background: linear-gradient(180deg, var(--c-surface), var(--c-bg)); }
 .course-filter { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--sp-2); margin-bottom: var(--sp-4); }
 .course-filter button { min-height: 44px; padding: var(--sp-2) var(--sp-5); border-radius: var(--radius-pill); border: 1px solid var(--c-border); background: var(--c-bg); color: var(--c-text);
@@ -166,27 +165,11 @@
 .finder__list { text-align: center; margin: var(--sp-4) 0 0; font-size: var(--fs-sm); }
 .finder__list a { display: inline-flex; align-items: center; gap: var(--sp-1); color: var(--c-sky-strong); }
 .finder__list .icon { width: 16px; height: 16px; }
-.tenure-toggle--center { display: flex; width: fit-content; margin: 0 auto var(--sp-6); padding: var(--sp-1); gap: var(--sp-1); border-radius: var(--radius-pill); background: var(--c-bg); border: 1px solid var(--c-border); box-shadow: var(--shadow); }
-.tenure-toggle--center button { border-radius: var(--radius-pill); }
-.tenure-toggle--center button[aria-pressed="true"] { background: var(--g-btn); color: #fff; border-color: transparent; }
 .price-grid--home { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: var(--sp-5); align-items: stretch; }
-.price-grid--home .price-card { position: relative; box-shadow: var(--shadow); transition: transform .2s var(--ease), box-shadow .2s; }
-.price-grid--home .price-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
-.price-card__badge { position: absolute; top: -14px; left: 50%; transform: translateX(-50%); margin: 0; white-space: nowrap; font-size: .72rem; font-weight: 800; text-transform: uppercase;
-  letter-spacing: .04em; padding: 4px var(--sp-3); border-radius: var(--radius-pill); background: var(--g-btn); color: #fff; }
-.price-grid--home .price-card--featured { border: 2px solid #a78bfa; }
-.price-grid--home .price-card--featured .btn--primary { background: var(--g-btn); border: 0; color: #fff; border-radius: var(--radius-pill); }
-.price-grid--learners .price-card:last-child { background: #1e1b3a; color: #fff; border-color: #1e1b3a; }
-.price-grid--learners .price-card:last-child .price-card__badge { background: #d4a72c; color: #1e1b3a; }
-.price-grid--learners .price-card:last-child .muted, .price-grid--learners .price-card:last-child .price-card__price span,
-.price-grid--learners .price-card:last-child .price-card__billed { color: #e9d5ff; }
-.price-grid--learners .price-card:last-child .checklist li::before { color: #86efac; }
-.price-grid--learners .price-card:last-child .btn--secondary { background: #d4a72c; color: #1e1b3a; border-color: #d4a72c; }
-.price-grid--learners .price-card:last-child :focus-visible { outline-color: #fff; }
+.price-grid--home .price-card__badge { top: -13px; }
 
 /* Pricing groups (one learner; families, teachers and schools) */
 .price-group__title { text-align: center; font-size: var(--fs-md); text-transform: uppercase; letter-spacing: .08em; color: var(--c-muted); margin: var(--sp-6) 0 var(--sp-5); }
-.price-grid--groups .price-card__badge { background: #15803d; }
 .home-tracks__all { margin-top: var(--sp-6); }
 #whats-next h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); }
 

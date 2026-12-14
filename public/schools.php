@@ -1,6 +1,7 @@
 <?php
 /**
- * IQSkool — schools page (/schools) with the school demo request form (posts to /handlers/school-demo-request).
+ * IQSkool — EdNet Lab schools page (/schools): the audience page (partials/audience) and the school demo request
+ * form (posts to /handlers/school-demo-request).
  * Roles: public · Step 0.6
  */
 declare(strict_types=1);
@@ -10,9 +11,9 @@ require __DIR__ . '/../includes/bootstrap.php';
 csrf_token();   // start the session before any output (forms need a CSRF token)
 [$errors, $old] = form_state('school_demo');
 public_page(['key' => 'schools', 'title' => t('marketing.schools.meta.title'), 'description' => t('marketing.schools.meta.description')], function () use ($errors, $old): void {
-    view('partials/audience', ['key' => 'schools']);
+    view('partials/audience', ['key' => 'schools', 'ctaUrl' => '#demo']);
     $f = 'marketing.contact.fields'; ?>
-<section class="section section--alt" id="demo"><div class="container">
+<section class="section" id="demo"><div class="container">
   <h2><?= e(t('marketing.schools.form_title')) ?></h2>
   <form class="form" method="post" action="/handlers/school-demo-request" novalidate>
     <?= csrf_field() ?>

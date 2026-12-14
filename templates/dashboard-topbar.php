@@ -22,6 +22,7 @@ declare(strict_types=1);
   <div class="topbar__actions">
     <?php $unread = (function () use ($user): int { try { return notify_unread_count($user); } catch (Throwable $e) { return 0; } })(); ?>
     <a class="topbar__icon topbar__icon--badge" href="/notifications" aria-label="<?= e($unread > 0 ? t('dashboard.notifications_unread', ['n' => $unread]) : t('dashboard.notifications')) ?>"><?= icon('bell') ?><?php if ($unread > 0): ?><span class="topbar__count" aria-hidden="true"><?= e($unread > 9 ? '9+' : (string) $unread) ?></span><?php endif; ?></a>
+    <?php view('partials/theme-toggle', ['class' => 'topbar__theme']); ?>
     <a class="topbar__icon" href="/help" aria-label="<?= e(t('dashboard.help')) ?>"><?= icon('help') ?></a>
     <details class="topbar__menu">
       <summary class="topbar__user" aria-label="<?= e(t('dashboard.account_menu')) ?>">

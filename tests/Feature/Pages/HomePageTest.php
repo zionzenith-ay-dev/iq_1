@@ -4,7 +4,9 @@
  * illustration, partner strip, numbers band, regions, StudyMate and TechKids spotlights, the course library sample with a
  * level filter and a link to every course on the TechKids page, what's next, pricing with the course finder, promises and FAQ, the why-these-two
  * banner, three audiences and the call to action; every home image is self-hosted and exists; the header has the home
- * icon, Products, TechKids, Resources, Pricing, Parents, Schools, Teachers (classic links, no "Ed-Tech", "For" or "Hub"), a search icon and the social bar; the footer has the newsletter box
+ * icon, StudyMate, TechKids, MindGames, Resources, Pricing and the EdNet Lab menu (Parents, Schools, Teachers; no "Ed-Tech", "For",
+ * "Hub" or Products), a search icon, the light/dark theme switch and the social bar; every plan shows in its coloured price card
+ * (from the built-in price book when the database is down); the footer has Products, the newsletter box
  * and a dialable phone link. Also: the finder's ?slug= jump and the newsletter ?email= prefill.
  * Renders the real page (tests/Support/PageClient.php) and runs the shared layout checks.
  */
@@ -106,14 +108,24 @@ final class HomePageTest extends PageTestCase
         $html = $this->page('/')['html'];
         $this->assertForm($html, '/techkids/courses', ['age', 'tier'], 'get');
         $this->assertLabelsMatchFields($html);
-        $this->assertStringContainsString(self::copy('marketing.home.pricing.free_price'), $html, 'Free plan card');
+        $this->assertStringContainsString(self::copy('marketing.pricing.free_price'), $html, 'Free plan card');
         $this->assertStringContainsString('href="/pricing"', $html);
         foreach (catalog_plans_safe((string) config('app.region')) as $plan) {
             $this->assertStringContainsString('>' . e($plan['name']) . '</h3>', $html, "every plan is on the home page: {$plan['name']}");
+            $this->assertStringContainsString('price-card--' . str_replace('_', '-', substr((string) strrchr('.' . $plan['code'], '.'), 1)), $html, "{$plan['name']} has its coloured card");
             foreach ($plan['code'] === 'seat.school' || $plan['code'] === 'plan.free' ? [] : [3, 6, 12] as $n) {
                 $this->assertMatchesRegularExpression('#data-tenure="' . $n . '"#', $html, "{$plan['name']} has a $n-month price");
             }
         }
+    }
+
+    public function test_plans_show_without_the_database(): void
+    {
+        $html = $this->page('/', [], ['DB_HOST' => '127.0.0.1', 'DB_PORT' => '1'])['html'];
+        foreach (['Free', 'Pro', 'Elite', 'Genius', 'Family', 'Family Plus', 'Teacher Pro', 'School'] as $name) {
+            $this->assertStringContainsString('<h3 class="price-card__name">' . e($name) . '</h3>', $html, "$name shows from the built-in price book");
+        }
+        $this->assertStringContainsString(e(format_money(450000, 'NGN')), $html, 'Pro: ₦4,500 a month');
     }
 
     public function test_finder_course_jump_ignores_unknown_slugs(): void
@@ -132,17 +144,27 @@ final class HomePageTest extends PageTestCase
 
     public function test_header_nav_and_social_bar(): void
     {
-        $html = $this->page('/')['html'];
-        $this->assertStringContainsString('#i-home', $html, 'home icon');
-        $this->assertStringContainsString('#i-search', $html, 'search icon');
-        foreach (['/products', '/resource-hub', '/search'] as $href) {
-            $this->assertStringContainsString('href="' . $href . '"', $html);
+        $html = $this->page('/');
+        $html = $html['html'];
+        $header = substr($html, (int) strpos($html, '<header'), (int) strpos($html, '<main') - (int) strpos($html, '<header'));
+        $this->assertStringContainsString('#i-home', $header, 'home icon');
+        $this->assertStringContainsString('#i-search', $header, 'search icon');
+        foreach (['/studymate', '/techkids', '/mindgames', '/resource-hub', '/pricing'] as $href) {
+            $this->assertStringContainsString('<a class="site-nav__link" href="' . $href . '"', $header, "main menu: $href");
         }
-        $this->assertStringContainsString('<a class="site-nav__link" href="/techkids"', $html);
+        $this->assertStringContainsString('<details class="nav-menu" data-nav-menu>', $header, 'EdNet Lab drop-down');
+        $this->assertStringContainsString(e(self::copy('common.nav.ednet_lab')), $header);
+        foreach (['/parents', '/schools', '/teachers', '/ednet'] as $href) {
+            $this->assertStringContainsString('href="' . $href . '"', $header, "EdNet Lab: $href");
+        }
+        $this->assertStringNotContainsString('href="/products"', $header, 'Products moved to the footer');
+        $this->assertStringContainsString('<a href="/products">', substr($html, (int) strpos($html, '<footer')), 'the footer links to every product');
         foreach (['Ed-Tech', '>For parents<', '>Resource Hub</a>'] as $gone) {
-            $this->assertStringNotContainsString($gone, substr($html, (int) strpos($html, '<header'), (int) strpos($html, '<main') - (int) strpos($html, '<header')), "clean nav: no \"$gone\"");
+            $this->assertStringNotContainsString($gone, $header, "clean nav: no \"$gone\"");
         }
-        $this->assertStringNotContainsString('products-menu', $html, 'no Products drop-down any more');
+        $this->assertStringContainsString('data-theme-toggle', $header, 'light/dark switch');
+        $this->assertStringContainsString('src="' . e(asset('js/theme.js')) . '"', $html);
+        $this->assertStringNotContainsString('data-theme=', substr($html, 0, (int) strpos($html, '<head')), 'no saved theme: follow the device');
         $this->assertStringContainsString('class="social-bar"', $html);
         $this->assertSame(5, substr_count($html, 'rel="noopener noreferrer"'));
     }

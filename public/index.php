@@ -213,15 +213,7 @@ public_page(['key' => 'home', 'title' => t('marketing.home.meta.title'), 'descri
     </div>
     <h3 class="price-group__title"><?= e(t("$h.pricing.learners_title")) ?></h3>
     <div class="price-grid price-grid--home price-grid--learners">
-      <?php $free = t_list('marketing.pricing.plans')['plan.free'] ?? []; ?>
-      <article class="price-card">
-        <h3 class="price-card__name"><?= e(t('common.tiers.free')) ?></h3>
-        <p class="price-card__tagline muted"><?= e($free['tagline'] ?? '') ?></p>
-        <p class="price-card__price"><?= e(t("$h.pricing.free_price")) ?> <span><?= e(t("$h.pricing.free_period")) ?></span></p>
-        <?php view('partials/checklist', ['items' => $free['features'] ?? []]); ?>
-        <a class="btn btn--secondary btn--block" href="<?= e($ctaUrl) ?>"><?= e(t($signupOpen ? "$h.pricing.free_cta" : "$h.hero.waitlist")) ?></a>
-      </article>
-      <?php foreach (['pro' => "$h.pricing.badge_pro", 'elite' => null, 'genius' => "$h.pricing.badge_genius"] as $tier => $badge):
+      <?php foreach (['free' => null, 'pro' => "$h.pricing.badge_pro", 'elite' => null, 'genius' => "$h.pricing.badge_genius"] as $tier => $badge):
           if (isset($plans[$tier])) { view('partials/price-card', ['plan' => $plans[$tier], 'featured' => $tier === 'pro', 'badge' => $badge !== null ? t($badge) : null]); }
       endforeach; ?>
     </div>

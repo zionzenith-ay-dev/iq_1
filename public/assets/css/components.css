@@ -418,3 +418,16 @@ a.card:hover { border-color: var(--c-primary); }
 .dl-grid dt { color: var(--c-muted); font-size: var(--fs-sm); }
 .dl-grid dd { margin: 0; overflow-wrap: anywhere; }
 @media (max-width: 36rem) { .dl-grid { grid-template-columns: minmax(0, 1fr); } .dl-grid dd { margin-bottom: var(--sp-2); } }
+
+/* Light/dark theme switch (partials/theme-toggle.php, theme.js). The icon shows the theme you will switch to. */
+.theme-toggle { position: relative; display: inline-grid; place-items: center; width: 40px; height: 40px; flex: none; padding: 0; cursor: pointer;
+  border: 1px solid var(--c-border); border-radius: 50%; background: var(--c-surface); color: var(--c-text); transition: background .2s, border-color .2s, transform .2s var(--ease); }
+.theme-toggle:hover { border-color: var(--c-primary); color: var(--c-primary-strong); transform: rotate(-12deg); }
+.theme-toggle:focus-visible { outline: 3px solid var(--c-focus); outline-offset: 2px; }
+.theme-toggle__icon { grid-area: 1 / 1; display: grid; transition: opacity .25s var(--ease), transform .35s var(--ease); }
+.theme-toggle__icon .icon { width: 18px; height: 18px; }
+.theme-toggle__icon--sun { opacity: 0; transform: rotate(-90deg) scale(.6); }
+.theme-toggle[aria-pressed="true"] .theme-toggle__icon--moon { opacity: 0; transform: rotate(90deg) scale(.6); }
+.theme-toggle[aria-pressed="true"] .theme-toggle__icon--sun { opacity: 1; transform: none; }
+.theme-switching body, .theme-switching body * { transition: background-color .3s var(--ease), border-color .3s var(--ease), color .3s var(--ease) !important; }
+@media (prefers-reduced-motion: reduce) { .theme-toggle, .theme-toggle__icon { transition: none; } .theme-switching body, .theme-switching body * { transition: none !important; } }

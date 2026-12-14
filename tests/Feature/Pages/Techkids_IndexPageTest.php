@@ -1,7 +1,8 @@
 <?php
 /**
  * IQSkool — Feature test for /techkids: the TechKids landing page shows its hero, features, steps and outcomes from marketing.techkids,
- * the 24 skill tracks with photos (courses or "coming soon"), every course with a photo (#courses), and links to the waitlist and pricing.
+ * the 24 skill tracks with photos (courses or "coming soon"), every course with a photo (#courses), then "What you get" after the
+ * courses, and links to the waitlist and pricing.
  * Renders the real page (tests/Support/PageClient.php) and runs the shared layout checks. Step 0.6
  */
 declare(strict_types=1);
@@ -24,6 +25,23 @@ final class Techkids_IndexPageTest extends PageTestCase
         }
         $this->assertStringContainsString('href="/contact?topic=waitlist"', $html);
         $this->assertStringContainsString('href="/pricing"', $html);
+    }
+
+    public function test_what_you_get_comes_after_the_courses(): void
+    {
+        $html = $this->page('/techkids')['html'];
+        $courses = strpos($html, 'id="courses"');
+        $features = strpos($html, 'id="what-you-get"');
+        $this->assertNotFalse($courses);
+        $this->assertNotFalse($features);
+        $this->assertGreaterThan($courses, $features, '"What you get" follows the course list');
+        $this->assertGreaterThan(strpos($html, 'id="tracks"'), $courses);
+    }
+
+    public function test_other_module_pages_keep_what_you_get_first(): void
+    {
+        $html = $this->page('/mindgames')['html'];
+        $this->assertLessThan(strpos($html, 'id="mg-olympiad"'), strpos($html, 'id="what-you-get"'));
     }
 
     public function test_shows_courses_and_links_to_the_library(): void

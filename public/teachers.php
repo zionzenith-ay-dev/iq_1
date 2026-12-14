@@ -1,6 +1,6 @@
 <?php
 /**
- * IQSkool — audience page (/teachers): problems, how IQSkool helps, getting started.
+ * IQSkool — EdNet Lab audience page (/teachers): hero, problems and solutions, what you get, plans, getting started, FAQ.
  * Roles: public · Step 0.6 · Copy: lang/en/marketing.php (teachers)
  */
 declare(strict_types=1);

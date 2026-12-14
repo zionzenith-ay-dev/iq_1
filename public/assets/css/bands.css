@@ -49,10 +49,13 @@
 .band-senior .stats { grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr)); }
 
 @media (prefers-color-scheme: dark) {
-  .band-junior .subject-card, .band-junior .stat { background: var(--c-surface); border-color: var(--c-border); }
-  .band-little { --c-primary: #f06bbf; --c-primary-strong: #f48fcd; }
-  .band-teen { --c-primary: #e27fcf; --c-primary-strong: #eea3df; }
+  :root:not([data-theme="light"]) .band-junior .subject-card, :root:not([data-theme="light"]) .band-junior .stat { background: var(--c-surface); border-color: var(--c-border); }
+  :root:not([data-theme="light"]) .band-little { --c-primary: #f06bbf; --c-primary-strong: #f48fcd; }
+  :root:not([data-theme="light"]) .band-teen { --c-primary: #e27fcf; --c-primary-strong: #eea3df; }
 }
+:root[data-theme="dark"] .band-junior .subject-card, :root[data-theme="dark"] .band-junior .stat { background: var(--c-surface); border-color: var(--c-border); }
+:root[data-theme="dark"] .band-little { --c-primary: #f06bbf; --c-primary-strong: #f48fcd; }
+:root[data-theme="dark"] .band-teen { --c-primary: #e27fcf; --c-primary-strong: #eea3df; }
 
 /* Read-aloud: hidden unless the band shows it and the browser can speak (dashboard.js removes [hidden]). */
 .read-aloud { display: none; align-items: center; gap: 6px; margin: 0 0 var(--sp-3); }

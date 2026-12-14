@@ -7,7 +7,7 @@
 declare(strict_types=1);
 $title = $item['label'] . ' · ' . dashboard_role_label($role) . ' | IQSkool';
 ?><!doctype html>
-<html lang="en">
+<html lang="en"<?= theme_attr() ?>>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -23,6 +23,7 @@ $title = $item['label'] . ' · ' . dashboard_role_label($role) . ' | IQSkool';
   <link rel="stylesheet" href="<?= e(asset('css/print.css')) ?>" media="print">
   <meta name="csrf-token" content="<?= e(csrf_token()) ?>">
   <script src="<?= e(asset('js/dashboard.js')) ?>" defer></script>
+  <script src="<?= e(asset('js/theme.js')) ?>" defer></script>
   <script src="<?= e(asset('js/forms.js')) ?>" defer></script>
   <script src="<?= e(asset('js/api.js')) ?>" defer></script>
   <meta name="iqs-i18n" content="<?= e((string) json_encode(t_list('common.js'), JSON_UNESCAPED_UNICODE)) ?>">

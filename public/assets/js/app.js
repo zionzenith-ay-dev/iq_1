@@ -143,4 +143,22 @@
     img.addEventListener('error', swap);
     if (img.complete && img.naturalWidth === 0) { swap(); }
   });
+
+  // EdNet Lab menu (partials/nav-links.php): close on Escape (focus back on the toggle), on an outside click,
+  // and when another menu opens.
+  var menus = Array.prototype.slice.call(document.querySelectorAll('[data-nav-menu]'));
+  menus.forEach(function (menu) {
+    menu.addEventListener('toggle', function () {
+      if (menu.open) { menus.forEach(function (other) { if (other !== menu) { other.open = false; } }); }
+    });
+  });
+  document.addEventListener('click', function (event) {
+    menus.forEach(function (menu) { if (menu.open && !menu.contains(event.target)) { menu.open = false; } });
+  });
+  document.addEventListener('keydown', function (event) {
+    if (event.key !== 'Escape') { return; }
+    menus.forEach(function (menu) {
+      if (menu.open) { menu.open = false; var s = menu.querySelector('summary'); if (s) { s.focus(); } }
+    });
+  });
 })();

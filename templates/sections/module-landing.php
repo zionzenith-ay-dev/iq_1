@@ -1,7 +1,8 @@
 <?php
 /**
  * Module landing page body (StudyMate, TechKids, ExamPrep, MindGames and its Olympiad, EdNet, Resource Hub).
- * Vars: $code (module), $copyKey (marketing.<key>), $extra (callable|null) rendered after the features.
+ * Vars: $code (module), $copyKey (marketing.<key>), $extra (callable|null) rendered after the features,
+ *       $featuresLast? (true: "What you get" comes after $extra instead — TechKids puts it after its courses).
  */
 declare(strict_types=1);
 $m = site_module($code);
@@ -18,11 +19,16 @@ $k = 'marketing.' . $copyKey;
     </div>
   </div>
 </section>
-<section class="section"><div class="container">
+<?php $features = function () use ($k): void { ?>
+<section class="section" id="what-you-get"><div class="container">
   <?php view('partials/section-head', ['title' => t('marketing.module.features_title')]); ?>
   <?php view('partials/feature-grid', ['items' => t_list("$k.features")]); ?>
 </div></section>
-<?php if (isset($extra) && is_callable($extra)) { $extra(); } ?>
+<?php };
+$featuresLast = !empty($featuresLast);
+if (!$featuresLast) { $features(); }
+if (isset($extra) && is_callable($extra)) { $extra(); }
+if ($featuresLast) { $features(); } ?>
 <section class="section section--alt"><div class="container grid grid--2">
   <div><?php view('partials/section-head', ['title' => t('marketing.module.how_title')]); view('partials/steps', ['items' => t_list("$k.how")]); ?></div>
   <div>

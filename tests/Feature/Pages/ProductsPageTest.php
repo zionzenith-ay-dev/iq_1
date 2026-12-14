@@ -22,7 +22,9 @@ final class ProductsPageTest extends PageTestCase
             $this->assertStringContainsString(self::copy("marketing.$code.plans"), $html);
             $this->assertStringContainsString('href="' . e(site_module($code)['url']) . '"', $html);
         }
-        $this->assertStringContainsString('aria-current="page"', $html, 'Products is the current nav item');
+        $header = substr($html, (int) strpos($html, '<header'), (int) strpos($html, '<main') - (int) strpos($html, '<header'));
+        $this->assertStringNotContainsString('href="/products"', $header, 'Products is no longer in the top nav');
+        $this->assertStringContainsString('<a href="/products">' . e(self::copy('common.footer.all_products')) . '</a>', $html, 'the footer links to every product');
     }
 
     public function test_listed_in_public_urls(): void

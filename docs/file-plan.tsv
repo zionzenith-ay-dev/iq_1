@@ -1807,3 +1807,8 @@ templates/partials/track-card.php	template	1	1.4	TechKids skill-track card (phot
 public/roadmap.php	page	1	1.4	Platform roadmap: the platforms after StudyMate and TechKids
 tests/Feature/Pages/RoadmapPageTest.php	test	1	1.4	Feature test for /roadmap
 tests/Unit/TechkidsTracksSeedTest.php	test	1	1.3	The tk_tracks seed matches config/techkids_tracks.php
+config/price_book.php	config	1	0.9	Built-in copy of the NGN price book, shown when the database cannot be read
+templates/partials/theme-toggle.php	template	1	1.4	Light/dark theme switch (public header and dashboard top bar)
+public/assets/js/theme.js	js	1	1.4	Light/dark theme switch: data-theme on <html> and the iq_theme cookie
+tests/Unit/PriceBookFallbackTest.php	test	1	0.9	The built-in price book matches the seeded one
+tests/Unit/ThemePrefTest.php	test	1	1.4	Light/dark theme cookie and layout wiring

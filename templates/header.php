@@ -1,7 +1,7 @@
 <?php
 /**
- * IQSkool — public page header: <head>, skip link, top navigation (home icon, Products page, TechKids, Resource Hub,
- * search icon) and the floating social bar.
+ * IQSkool — public page header: <head>, skip link, top navigation (home icon, StudyMate, TechKids, MindGames,
+ * Resources, Pricing, the EdNet Lab menu, search icon), the light/dark theme switch and the floating social bar.
  * Variables: $page = ['title', 'description', 'key', 'canonical'?, 'noindex'?]
  */
 declare(strict_types=1);
@@ -11,7 +11,7 @@ $signupOpen = feature_on('auth.registration');
 $ctaUrl = $signupOpen ? '/register' : '/contact?topic=waitlist';
 $ctaLabel = $signupOpen ? t('common.nav.start') : t('common.nav.waitlist');
 ?><!doctype html>
-<html lang="en">
+<html lang="en"<?= theme_attr() ?>>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -32,6 +32,7 @@ $ctaLabel = $signupOpen ? t('common.nav.start') : t('common.nav.waitlist');
   <?php foreach ((array) ($page['css'] ?? []) as $extraCss): ?><link rel="stylesheet" href="<?= e(asset('css/' . basename((string) $extraCss) . '.css')) ?>">
   <?php endforeach; ?><link rel="stylesheet" href="<?= e(asset('css/print.css')) ?>" media="print">
   <script src="<?= e(asset('js/app.js')) ?>" defer></script>
+  <script src="<?= e(asset('js/theme.js')) ?>" defer></script>
   <script src="<?= e(asset('js/forms.js')) ?>" defer></script>
   <?php foreach ((array) ($page['js'] ?? []) as $extraJs): ?><script src="<?= e(asset('js/' . basename((string) $extraJs) . '.js')) ?>" defer></script>
   <?php endforeach; ?>
@@ -47,6 +48,7 @@ $ctaLabel = $signupOpen ? t('common.nav.start') : t('common.nav.waitlist');
     <nav class="site-nav site-nav--desktop" aria-label="<?= e(t('common.nav.label')) ?>">
       <?php view('partials/nav-links', ['ctaUrl' => $ctaUrl, 'ctaLabel' => $ctaLabel]); ?>
     </nav>
+    <?php view('partials/theme-toggle', ['class' => 'site-header__theme']); ?>
     <details class="nav-toggle">
       <summary class="btn btn--ghost nav-toggle__button"><?= e(t('common.nav.menu')) ?></summary>
       <nav class="site-nav site-nav--mobile" aria-label="<?= e(t('common.nav.label')) ?> (<?= e(t('common.nav.menu')) ?>)">

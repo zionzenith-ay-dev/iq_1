@@ -152,7 +152,7 @@ How this doc becomes code. **✅** built and tested · **◐** partly built (the
 
 | ID | Requirement | Status | Step | Delivered by |
 |---|---|---|---|---|
-| BL-01 | The price book is the only source of prices; docs are checked against it | ✅ | 0.9 | `database/seeds/reference/price_book.sql` · `tests/Unit/DocsConsistencyTest.php` |
+| BL-01 | The price book is the only source of prices; docs are checked against it. Public pages fall back to a built-in copy (`config/price_book.php`, checked against the seed) when the database cannot be read; checkout never does | ✅ | 0.9 | `database/seeds/reference/price_book.sql` · `config/price_book.php` · `tests/Unit/DocsConsistencyTest.php` · `tests/Unit/PriceBookFallbackTest.php` |
 | BL-02 | 3, 6 and 12-month prepaid terms with 10% and 20% discounts | ✅ | 0.9 | `includes/billing_functions.php` · `tests/Feature/BillingRulesTest.php` |
 | BL-03 | Checkout: quote, invoice, lines and Paystack hosted payment | ✅ | 0.9 | `public/checkout/index.php` · `public/handlers/checkout-create.php` · `includes/payments/paystack_functions.php` |
 | BL-04 | Return page and signed webhook both confirm through `transaction/verify`, once | ✅ | 0.9 | `public/checkout/return.php` · `public/webhooks/paystack.php` · `includes/billing_functions.php` |

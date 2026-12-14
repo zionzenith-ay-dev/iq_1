@@ -316,6 +316,92 @@
 
 ---
 
+#### PL-056 — Light and dark mode switch, every plan card always shown, TechKids "What you get" after the courses, and the EdNet Lab menu
+
+**Prompt (verbatim):**
+
+> billing is fixed, re-run the CI and then ensure the saas app can swich between dark and light theme mode easily in a professional way
+>
+> Also the price section on the index page needs to have 3 more plans - as shown in the the image ( free & Standard, Premium Ultimate )
+>
+> in Techkids page - take "What you get" section after the Courses
+>
+> Brint MindGames to the main menu and Studymate - then put in a single dropdown the (parent, school, Teachers ) as EdNet Lab with ideal content for each page
+>
+> Move the product link to the footer away from the nav
+
+*(With an image of three price cards — Standard, Premium "Best value" and Ultimate — each with a coloured head, a large price "/month", a tagline and a divided list of ticked features.)*
+
+Asked which plans were meant, the client answered: "the promo, elite, genius are not showing on the index page at all (only the free plan is showing - so ensure they show in the right professional premium way)" and "they are not new plan - just ensure they can be seen in the right way".
+
+**Interpretation and assumptions**
+- **CI:** the failed runs for the reply-55 commit had never started (a GitHub billing block). Both were re-run once billing was fixed.
+- **Light and dark mode:**
+  - A sun and moon switch in the public header (beside the phone Menu button too) and in the dashboard top bar.
+  - With no choice saved, the site follows the device setting, as before. A click switches theme with a short colour fade and saves the choice for a year in an `iq_theme` cookie that holds only "light" or "dark".
+  - The layouts read the cookie and put `data-theme` on `<html>`, so the chosen theme is there before the page paints (no flash, and no inline script under the strict CSP).
+  - Every dark-mode CSS block now also applies with `data-theme="dark"`, and is switched off by `data-theme="light"`.
+  - The cookie notice lists the new cookie.
+- **"3 more plans as shown in the image":** these are not new plans. Pro, Elite and Genius were missing on the live site because the cards came only from the database price book, so an unseeded or unreachable database left just the hard-coded Free card.
+  - The cards now fall back to a built-in copy of the price book (`config/price_book.php`), and a region with no prices of its own (such as the diaspora) falls back to the Nigerian prices. Checkout still reads only the database.
+  - A unit test fails if the built-in copy and the seed ever disagree.
+  - The cards follow the image: a coloured head with the plan name (Free slate, Pro blue, Elite purple, Genius near-black; Family teal, Family Plus green, Teacher Pro orange, School navy), a large centred price per month, the tagline, ticked features with dividers, and a yellow badge on the top-right corner.
+  - The same card is used on `/pricing` and the EdNet Lab pages. The feature lists grew to 5–6 lines each, all taken from what each plan includes in the price book.
+- **TechKids:** "What you get" now follows the course list (`#what-you-get`). Other product pages keep it first.
+- **Nav:**
+  - The main menu is Home, StudyMate, TechKids, MindGames, Resources and Pricing, then an "EdNet Lab" drop-down.
+  - The drop-down lists Parents, Schools and Teachers, each with an icon and a one-line description, plus "Explore EdNet". It is a `<details>`, so it works without JavaScript; `app.js` closes it on Escape or an outside click.
+  - Products is no longer in the nav; the footer already links to it ("All products").
+- **"Ideal content for each page":** `/parents`, `/schools` and `/teachers` are now full pages:
+  - a hero with an "EdNet Lab · …" eyebrow and a call to action (create a parent or teacher account, or request a school demo);
+  - the problems and solutions;
+  - six "What you get" features;
+  - the matching plans in the new cards with the 3/6/12-month toggle (Family, Family Plus and Pro; School; Teacher Pro);
+  - getting-started steps and four FAQs.
+  - All copy describes features the platform has, with no invented figures.
+
+**What changed**
+- **New files:**
+  - `config/price_book.php`
+  - `templates/partials/theme-toggle.php`
+  - `public/assets/js/theme.js`
+  - `tests/Unit/PriceBookFallbackTest.php` and `tests/Unit/ThemePrefTest.php`
+- **Theme:**
+  - `theme_pref()` and `theme_attr()` in `includes/view_functions.php`
+  - `templates/header.php`, `dashboard-layout.php` and `dashboard-topbar.php`
+  - the sun and moon icons
+  - the `[data-theme]` versions of the dark blocks in `tokens.css`, `dashboard.css`, `marketing.css`, `bands.css` and `home.css`
+  - the switch styles in `components.css`
+- **Pricing:**
+  - `catalog_plans_safe()` and the new `catalog_plans_fallback()` in `includes/catalog_functions.php`
+  - `templates/partials/price-card.php` (coloured head, Free and School prices)
+  - the card styles in `marketing.css`
+  - the home page uses the shared card for Free too
+- **TechKids:** `templates/sections/module-landing.php` takes `featuresLast`.
+- **Nav:**
+  - `templates/partials/nav-links.php` and the drop-down styles in `marketing.css`
+  - the Escape and outside-click handling in `app.js`
+  - nav labels in `lang/en/common.php`
+- **EdNet Lab pages:**
+  - `templates/partials/audience.php`
+  - the parents, schools and teachers copy in `lang/en/marketing.php`
+  - the schools hero button goes to the demo form
+- **Tests:**
+  - `HomePageTest`: the new menu, Products only in the footer, the theme switch, a coloured card for every plan, and every plan still shown with the database unreachable.
+  - The parents, schools and teachers page tests cover the full pages and their plan cards.
+  - `Techkids_IndexPageTest` checks the section order.
+  - `ProductsPageTest` checks the footer link.
+
+**Verification**
+- **Tests:** PHPUnit 889 tests OK; Playwright 17/17.
+- **Smoke tests:** smoke test 76 URLs; auth smoke passed.
+- **Link check:** 147 URLs (106 pages, 809 anchors), all working.
+- **Static checks:** architecture passed; all 7 generated-doc checks pass (with the database); lint, php-cs-fixer and PHPStan clean; ideal file set 1813 planned, 0 unplanned.
+- **Browser check:** in Chromium at 1440 px, in light and dark, the header and drop-down, the home pricing, `/parents`, `/teachers`, `/schools` and the TechKids order. Also the phone menu at 390 px, and a click on the switch (it sets `data-theme` and the cookie).
+- **Accessibility:** `npm run a11y` passed (621 page views, axe 4.10.2, 0 violations), including the dark-mode views, the header switch and the drop-down.
+
+---
+
 #### PL-055 — Course photos in the database, a clean classic nav, the diaspora, every plan on the home page, and the roadmap on its own page
 
 **Prompt (verbatim):**

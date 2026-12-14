@@ -6,6 +6,11 @@
 ## Unreleased
 
 ### Added
+- **Light and dark mode switch:** a sun and moon button in the site header and the dashboard top bar. Without a choice the site follows the device; a chosen theme is remembered (cookie `iq_theme`) and applies before the page paints.
+- **Plan cards that always show:** Free, Pro, Elite, Genius, Family, Family Plus, Teacher Pro and School now appear even when the database is not installed, seeded or reachable, from a built-in copy of the price book ([config/price_book.php](../config/price_book.php), checked against the seed by a test). The cards have a coloured head, a large price, the tagline and a ticked feature list.
+- **EdNet Lab menu:** the main menu is StudyMate, TechKids, MindGames, Resources and Pricing, with Parents, Schools and Teachers in an "EdNet Lab" drop-down. Products moved to the footer.
+- **Full Parents, Schools and Teachers pages:** each has a hero, what you get, its plans with the 3/6/12-month toggle, getting started and an FAQ.
+- **TechKids page order:** "What you get" now follows the course list.
 - **Clean, classic navigation:** Products, TechKids, Resources, Pricing | Parents, Schools, Teachers, with a gradient underline on hover, an outlined "Log in" and a gradient "Start free" button. "Ed-Tech", "For" and "Hub" are gone from the header.
 - **Platform roadmap page:** [/roadmap](../public/roadmap.php) now holds the "More is coming" section, linked from the footer and the home hero. On the home page it is replaced by 12 TechKids skill tracks with photos.
 - **Every plan on the home page:** Free, Pro, Elite and Genius for one learner, plus Family, Family Plus, Teacher Pro and School, all with the 3, 6 and 12-month toggle.

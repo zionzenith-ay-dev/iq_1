@@ -121,7 +121,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/olympiad` | public | The IQSkool Olympiad, part of MindGames: contests by age division, event pages and leaderboards |
 | ✅ | `/olympiad/event` | public | Public Olympiad event: what the contest is, who it is for, when it runs, how it is marked, sponsors, and once results are final the leaderboard (first names only) |
 | ✅ | `/parent-consent` | public (token holder) | Guardian approves a teenager's self-registered account |
-| ✅ | `/parents` | public | Audience page: problems, how IQSkool helps, getting started |
+| ✅ | `/parents` | public | EdNet Lab audience page: hero, problems and solutions, what you get, plans, getting started, FAQ |
 | ✅ | `/pricing` | public | Pricing |
 | ✅ | `/products` | public | Products: every product on one page (replaces the Products drop-down menu) |
 | ✅ | `/register` | public | Create an account: parent, student 13–18, teacher, tutor, school or club |
@@ -130,7 +130,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/resource-hub` | public | Resource Hub catalogue: eBooks, eWorkbooks, software, ed-tools and kits — IQSkool's own items and partner picks |
 | ✅ | `/resource-hub/item` | public | Resource Hub item |
 | ✅ | `/roadmap` | public | Platform roadmap: the platforms that follow StudyMate and TechKids (EdNet, Olympiad, MindGames, Resource Hub, ExamPrep), each with its launch date and a link to its product section, and a waitlist card |
-| ✅ | `/schools` | public | Schools page with the school demo request form |
+| ✅ | `/schools` | public | EdNet Lab schools page: the audience page and the school demo request form |
 | ✅ | `/search` | public | Search: courses, subjects, exams, Resource Hub items |
 | ✅ | `/status` | public | Service status: live checks of web, database and cache |
 | ✅ | `/studymate` | public | StudyMate landing page with the four levels from cur_levels |
@@ -138,8 +138,8 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/studymate/elementary` | public | StudyMate level page: classes, ages, subjects and linked exams |
 | ✅ | `/studymate/high-school` | public | StudyMate level page: classes, ages, subjects and linked exams |
 | ✅ | `/studymate/middle-school` | public | StudyMate level page: classes, ages, subjects and linked exams |
-| ✅ | `/teachers` | public | Audience page: problems, how IQSkool helps, getting started |
-| ✅ | `/techkids` | public | TechKids landing page: the module overview, the 24 skill tracks with their photos and the courses in each (tracks without a course yet show "coming soon"), then every course (#courses, the home page's "View all courses" target) with its photo |
+| ✅ | `/teachers` | public | EdNet Lab audience page: hero, problems and solutions, what you get, plans, getting started, FAQ |
+| ✅ | `/techkids` | public | TechKids landing page: the module overview, the 24 skill tracks with their photos and the courses in each (tracks without a course yet show "coming soon"), then every course (#courses, the home page's "View all courses" target) with its photo, then "What you get" (#what-you-get) |
 | ✅ | `/techkids/course` | public | TechKids course detail: ages, plan, duration, outcomes, modules, projects |
 | ✅ | `/techkids/courses` | public | TechKids course library with filters (plan tier, child's age, category) |
 | ✅ | `/verify-certificate` | public | Public certificate verification: checks EdNet course certificates (Ed25519 signature, not revoked or expired) and Olympiad certificates |

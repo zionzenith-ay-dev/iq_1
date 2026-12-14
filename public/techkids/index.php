@@ -2,7 +2,7 @@
 /**
  * IQSkool — TechKids landing page (/techkids): the module overview, the 24 skill tracks with their photos and the
  * courses in each (tracks without a course yet show "coming soon"), then every course (#courses, the home page's
- * "View all courses" target) with its photo.
+ * "View all courses" target) with its photo, then "What you get" (#what-you-get).
  * Roles: public · Step 0.6 · Copy: lang/en/marketing.php (techkids) · Tracks and photos: tk_tracks (seeded from config/techkids_tracks.php) · Card: partials/track-card
  */
 declare(strict_types=1);
@@ -11,7 +11,7 @@ require __DIR__ . '/../../includes/bootstrap.php';
 
 $courses = site_safe(fn () => techkids_courses(), []);
 public_page(['key' => 'techkids', 'title' => t('marketing.techkids.meta.title'), 'description' => t('marketing.techkids.meta.description'), 'css' => ['home']], function () use ($courses): void {
-    view('sections/module-landing', ['code' => 'techkids', 'copyKey' => 'techkids', 'extra' => function () use ($courses): void {
+    view('sections/module-landing', ['code' => 'techkids', 'copyKey' => 'techkids', 'featuresLast' => true, 'extra' => function () use ($courses): void {
         $k = 'marketing.techkids';
         $bySlug = array_column($courses, null, 'slug'); ?>
 <section class="section section--alt" id="tracks" aria-labelledby="h-tracks"><div class="container">
