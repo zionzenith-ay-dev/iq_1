@@ -382,7 +382,7 @@
   - HomePageTest checks the nav order, search in the social bar and the Get a Tutor footer link.
   - FaqPageTest is updated.
 
-**Verification:** VERIFY_PLACEHOLDER
+**Verification:** PHPUnit 922 tests OK (33 incomplete placeholders); Playwright 17/17; smoke 81 URLs; auth smoke passed; link check 184 URLs (119 pages) all working; accessibility 645 page views: 642 passed and 3 failed on the new media page (the Facebook button blue was 4.2:1), the blue was darkened and an axe re-run of the Q-fit, media and Get a Tutor pages (light, dark, desktop and phone) passed; both new forms submitted through a real browser and stored (QF- and TB- references; the live estimate matched the server total); architecture check, docs drift 7/7, lint, PHP-CS-Fixer and PHPStan clean; ideal file set 1856 planned, 0 unplanned; migrations 241–244 applied and seeds loaded.
 
 ---
 

@@ -549,7 +549,7 @@
 .qfit-tabs__panel { display: none; }
 #qfit-media-photos:checked ~ .qfit-tabs__panel--photos, #qfit-media-facebook:checked ~ .qfit-tabs__panel--facebook, #qfit-media-youtube:checked ~ .qfit-tabs__panel--youtube { display: block; animation: ednet-in .3s var(--ease); }
 #qfit-media-photos:checked ~ .qfit-tabs__list .qfit-tabs__tab--photos { background: var(--c-primary-strong); color: var(--c-primary-ink); }
-#qfit-media-facebook:checked ~ .qfit-tabs__list .qfit-tabs__tab--facebook { background: #1877f2; color: #fff; }
+#qfit-media-facebook:checked ~ .qfit-tabs__list .qfit-tabs__tab--facebook { background: #1259c3; color: #fff; }
 #qfit-media-youtube:checked ~ .qfit-tabs__list .qfit-tabs__tab--youtube { background: #c4302b; color: #fff; }
 .qfit-tabs__input:focus-visible ~ .qfit-tabs__list, .qfit-filter__input:focus-visible ~ .qfit-filter__list { outline: 3px solid var(--c-focus); outline-offset: 3px; }
 .qfit-gallery { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
@@ -564,10 +564,10 @@
 .qfit-sample .icon, .tutor-note .icon { width: 16px; height: 16px; flex: none; margin-top: 2px; }
 .qfit-social { display: grid; justify-items: start; gap: var(--sp-3); padding: var(--sp-5); border-radius: 16px; background: var(--c-surface-2); }
 .qfit-social p { margin: 0; }
-.qfit-social__icon { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 14px; color: #fff; background: #1877f2; }
+.qfit-social__icon { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 14px; color: #fff; background: #1259c3; }
 .qfit-social--youtube .qfit-social__icon { background: #c4302b; }
 .qfit-social__icon .icon { width: 24px; height: 24px; }
-.btn--facebook { background: #1877f2; color: #fff; border-color: #1877f2; }
+.btn--facebook { background: #1259c3; color: #fff; border-color: #1259c3; }
 .btn--youtube { background: #c4302b; color: #fff; border-color: #c4302b; }
 .btn--facebook:hover, .btn--youtube:hover { filter: brightness(1.08); color: #fff; }
 .btn--facebook .icon, .btn--youtube .icon { width: 18px; height: 18px; vertical-align: -4px; }
