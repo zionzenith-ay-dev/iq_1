@@ -440,6 +440,9 @@ function pay_redirect(?string $location, bool $succeed = true): ?string
 if (paystack_mode() === 'mock') {
     echo "Billing and Paystack checkout (mock gateway)\n";
     fresh_session();
+    $r = submit('/pricing', '/handlers/cart', ['action' => 'add', 'course' => 'scratch', 'return' => '/pricing#course-fees']);
+    check('a signed-out visitor can Select a course (session and CSRF from /pricing)', $r['status'] === 303 && str_contains(get('/cart')['body'], 'Scratch Programming'));
+    fresh_session();
     submit('/login', '/handlers/login', ['email' => $student, 'password' => $pw]);
     check('Free learner sees a plan gate on Pro pages', str_contains(get('/learn/examprep/mocks')['body'], 'This needs the Pro plan'));
     check('Free learner can open StudyMate', !str_contains(get('/learn/studymate')['body'], 'This needs the'));
@@ -475,6 +478,19 @@ if (paystack_mode() === 'mock') {
     $r = submit("/checkout?type=resource&slug=sample-jss1-maths-workbook&months=6&learner[]=$kid", '/handlers/checkout-create', ['type' => 'resource', 'slug' => 'sample-jss1-maths-workbook', 'months' => 6, 'learner' => [$kid]]);
     pay_redirect($r['location']);
     check('Resource Hub workbook bought for 6 months', db_one("SELECT expires_at FROM rs_library_items li JOIN rs_items i ON i.id = li.item_id WHERE i.slug = 'sample-jss1-maths-workbook' AND li.learner_id = ? ORDER BY li.created_at DESC LIMIT 1", [$kid]) !== null);
+    // PL-064: TechKids add-on cart — Select on /pricing, review in /cart, one checkout, the course is the learner's to keep
+    db_exec("DELETE FROM bil_entitlements WHERE learner_id = ? AND feature = 'techkids:java'", [$ada]);
+    $r = submit('/pricing', '/handlers/cart', ['action' => 'add', 'course' => 'java', 'return' => '/pricing#course-fees']);
+    check('Select adds the course to the cart', (string) $r['location'] === '/pricing#course-fees' && str_contains(get('/cart')['body'], 'Java Programming'));
+    $r = submit('/pricing', '/handlers/cart', ['action' => 'add', 'course' => 'java', 'return' => 'https://evil.example/']);
+    check('the cart handler never redirects off-site', str_starts_with((string) $r['location'], '/'));
+    $co = get("/checkout?type=cart&learner[]=$ada")['body'];
+    check('cart checkout shows the course fee', str_contains($co, e(format_money((int) techkids_course('java')['fee_minor']))));
+    $r = submit("/checkout?type=cart&learner[]=$ada", '/handlers/checkout-create', ['type' => 'cart', 'months' => 3, 'learner' => [$ada]]);
+    pay_redirect($r['location']);
+    check('paying the cart gives Ada the Java course to keep', techkids_owned($ada, 'java') && db_one("SELECT expires_at FROM bil_entitlements WHERE learner_id = ? AND feature = 'techkids:java'", [$ada])['expires_at'] === null);
+    check('the cart is empty after paying', str_contains(get('/cart')['body'], 'Your cart is empty'));
+    db_exec("DELETE FROM bil_entitlements WHERE learner_id = ? AND feature = 'techkids:java'", [$ada]);   // keep the demo as seeded (local test data only)
     $wh = http('POST', "$base/webhooks/paystack", ['event' => 'charge.success']);
     check('webhook without a valid signature is rejected', $wh['status'] === 401);
     fresh_session();
@@ -620,14 +636,15 @@ if (db_available()) {
     check('TechKids module 1 is a free taster', str_contains(get('/learn/techkids/course?slug=python&m=0')['body'], 'Quick quiz'));
     submit('/learn/techkids/course?slug=python&m=0', '/handlers/techkids-quiz-submit', ['slug' => 'python', 'm' => 0, 'a' => $quiz(0)]);
     check('Free learner passes module 1', str_contains(get('/learn/techkids/course?slug=python&m=0')['body'], 'Module passed'));
-    check('module 2 needs the course plan', str_contains(get('/learn/techkids/course?slug=python&m=1')['body'], 'included in the Pro plan'));
+    check('module 2 needs the course add-on', str_contains(get('/learn/techkids/course?slug=python&m=1')['body'], 'Every other module opens when the course is added'));
     submit('/learn/techkids/course?slug=python', '/handlers/techkids-quiz-submit', ['slug' => 'python', 'm' => 1, 'a' => $quiz(1)]);
     check('locked module quiz is refused', count(json_decode((string) db_one("SELECT completed_modules FROM tk_enrollments e JOIN tk_courses c ON c.id = e.course_id WHERE e.learner_id = ? AND c.slug = 'python'", [$prof['id']])['completed_modules'], true)) === 1);
     check('home shows the course in progress', str_contains(get('/learn')['body'], 'Python Programming'));
     fresh_session();
     submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
     check('Elite learner opens every topic', str_contains(get(sm_url('lesson', 'middle-school', 'mathematics', $subj['topics'][6]['code']))['body'], 'Worked example'));
-    check('Elite learner opens every module', str_contains(get('/learn/techkids/course?slug=web-design&m=5')['body'], 'Quick quiz'));
+    check('a learner who owns the Web Design add-on opens every module', str_contains(get('/learn/techkids/course?slug=web-design&m=5')['body'], 'Quick quiz'));
+    check('an Elite plan alone does not open a course that was not added', !str_contains(get('/learn/techkids/course?slug=java&m=1')['body'], 'Quick quiz'));
     check('demo progress shows mastered topics', str_contains(get(sm_url('subject', 'middle-school', 'mathematics'))['body'], 'topics mastered'));
     check('demo learner sees upcoming live sessions', str_contains(get('/learn')['body'], 'BECE mock paper review'));
 }

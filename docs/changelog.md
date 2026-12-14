@@ -6,6 +6,14 @@
 ## Unreleased
 
 ### Added
+- **Pricing: subscription vs add-ons, Select buttons and a cart:** the pricing page opens with a clear banner — a plan is the subscription for StudyMate and MindGames; TechKids, Resource Hub and EdTech are premium add-ons you pay for only if you want them. Each TechKids course in the fee table has a **Select** button that puts it in a new `/cart`, where you can add a plan and pay for everything in one checkout. A bought course is the learner's to keep; module 1 of every course stays free.
+- **TechKids course fees set from the market:** a weekly rate × course length (Pro ₦3,000, Elite ₦3,500, Genius ₦4,500 a week, rounded to ₦5,000), in line with Nigerian kids' coding classes; for example Python (12 weeks) is ₦35,000.
+- **Currency menu:** prices on `/pricing` and `/cart` can be shown approximately in US dollars, euros, Ghanaian cedis, South African rand or Kenyan shillings; payment stays in naira.
+- **Pictures and names:** the home StudyMate and TechKids pictures are swapped, StudyMate has a new photo beside its steps, and the EdNet tabs now read Specialists and eTutors. Tab bars have a tinted background and a rule beneath them so they stand out.
+
+### Changed
+- **Plans no longer unlock TechKids courses.** Pro, Elite and Genius cover StudyMate and MindGames; each TechKids course is bought on its own (migration 245 allows the new invoice line type).
+
 - **EdNet hub:** one `/ednet` page with Main EdTech, Parents, Schools and Teachers tabs, each with its own hero and "What you get"; the school demo form sits in the Schools tab, and `/parents`, `/schools` and `/teachers` redirect to their tab.
 - **Q-fit Academy media and Event Hub:** a media card (sample photo library, Facebook, YouTube) beside the Event Hub (upcoming events and the archive), a full media page with a photo viewer, an events page, and club registration for Akobo or the University of Ibadan (`qf_events`, `qf_registrations`). "What every Q-fit member gets" is removed.
 - **Get a Tutor:** `/get-a-tutor` with student categories, special classes in English, Yoruba, Mathematics, Science and Commercial subjects billed per hour (confirmed rates in `en_class_rates`), and bookings stored in `en_class_bookings`.

@@ -27,6 +27,7 @@ $newTab = ' target="_blank" rel="noopener noreferrer"';
         <label class="qfit-tabs__tab qfit-tabs__tab--<?= e($key) ?>" for="qfit-media-<?= e($key) ?>"><?= icon(['photos' => 'grid', 'facebook' => 'facebook', 'youtube' => 'play'][$key]) ?><?= e($label) ?></label>
       <?php endforeach; ?>
     </div>
+    <hr class="tabs-rule">
     <div class="qfit-tabs__panel qfit-tabs__panel--photos">
       <ul class="qfit-gallery qfit-gallery--card" data-lightbox>
         <?php foreach ($photos as $p): ?>

@@ -1856,3 +1856,13 @@ tests/Feature/Pages/QFitAcademy_RegisterPageTest.php	test	0	0.6	Feature test for
 tests/Feature/Pages/ParentsPageTest.php	test	0	0.6	Feature test for /parents (redirects to its EdNet tab)
 tests/Feature/Pages/SchoolsPageTest.php	test	0	0.6	Feature test for /schools (redirects to its EdNet tab)
 tests/Feature/Pages/TeachersPageTest.php	test	0	0.6	Feature test for /teachers (redirects to its EdNet tab)
+database/migrations/245_alter_bil_invoice_lines_techkids.sql	migration	0	0.9	Invoice lines can carry a TechKids course add-on (item_type techkids)
+database/seeds/demo/techkids_addons.sql	seed	0	0.9	Demo: TechKids course add-ons owned by the demo learner (never in production)
+config/currency.php	config	0	0.9	Display currencies for prices (NGN base; USD, EUR, GHS, ZAR, KES at rates set by hand)
+includes/cart_functions.php	include	0	0.9	TechKids add-on cart (session), totals and invoice lines; money_html() for the currency menu
+public/assets/js/currency.js	js	0	0.9	Currency menu: shows approximate prices in the chosen currency (payment stays in naira)
+templates/partials/currency-picker.php	template	0	0.9	Currency menu used on the pricing and cart pages
+public/cart.php	page	0	0.9	Cart: selected TechKids courses, optional plan, total and checkout
+public/handlers/cart.php	handler	0	0.9	POST handler: add or remove a course, choose a plan, empty the cart
+tests/Unit/CartFunctionsTest.php	test	0	0.9	Unit tests for the cart: add/remove, cap, totals, quote lines, currencies
+tests/Feature/Pages/CartPageTest.php	test	0	0.9	Feature test for /cart and the pricing page Select buttons and currency menu

@@ -1,6 +1,7 @@
 <?php
 /**
- * IQSkool — checkout (/checkout?type=plan|course|resource|tutoring|etutoring|mentoring&code=…|slug=…|booking=…&months=3|6|12&learner=…).
+ * IQSkool — checkout (/checkout?type=plan|course|resource|cart|tutoring|etutoring|mentoring&code=…|slug=…|booking=…&months=3|6|12&learner=…).
+ * type=cart pays the cart (/cart): TechKids course add-ons and an optional plan, for one learner.
  * Shows the order with term and learner choices; "Pay" posts to /handlers/checkout-create, which sends the payer to
  * Paystack. Roles: signed-in adults (children are asked to involve a parent) · Step 0.9 · docs/billing.md
  */
@@ -14,29 +15,33 @@ $type = (string) ($_GET['type'] ?? 'plan');
 $months = (int) ($_GET['months'] ?? 3);
 $learnersChosen = array_values(array_filter((array) ($_GET['learner'] ?? []), 'is_string'));
 $payable = empty($user['is_child']) ? billing_payable_learners($user) : [];
-if ($learnersChosen === [] && in_array($type, ['plan'], true) && count($payable) >= 1) {
+if ($learnersChosen === [] && in_array($type, ['plan', 'cart'], true) && count($payable) >= 1) {
     $learnersChosen = [array_key_first($payable)];
 }
 $item = ['type' => $type, 'code' => (string) ($_GET['code'] ?? ''), 'slug' => (string) ($_GET['slug'] ?? ''), 'booking' => (string) ($_GET['booking'] ?? ''),
          'months' => $months, 'learners' => $learnersChosen];
+if ($type === 'cart') {
+    $item['cart'] = cart();
+}
+$termless = in_array($type, ['tutoring', 'etutoring', 'mentoring'], true) || ($type === 'cart' && $item['cart']['plan'] === null);
 $quote = empty($user['is_child']) ? billing_quote($user, $item) : ['ok' => false, 'error' => t('billing.ask_parent')];
 
-auth_page(['key' => 'checkout', 'title' => t('billing.checkout') . ' | IQSkool', 'aside' => 'none'], function () use ($type, $months, $item, $quote, $payable, $learnersChosen): void { ?>
+auth_page(['key' => 'checkout', 'title' => t('billing.checkout') . ' | IQSkool', 'aside' => 'none'], function () use ($type, $months, $item, $quote, $payable, $learnersChosen, $termless): void { ?>
   <h1><?= e(t('billing.checkout')) ?></h1>
   <p class="muted"><?= e(t('billing.checkout_lead')) ?></p>
   <form class="form" method="get" action="/checkout">
     <input type="hidden" name="type" value="<?= e($type) ?>">
     <?php foreach (['code', 'slug', 'booking'] as $k): if ($item[$k] !== ''): ?><input type="hidden" name="<?= e($k) ?>" value="<?= e($item[$k]) ?>"><?php endif; endforeach; ?>
-    <?php if (!in_array($type, ['tutoring', 'etutoring', 'mentoring'], true)): ?>
+    <?php if (!$termless): ?>
       <fieldset class="role-picker"><legend><?= e(t('billing.term')) ?></legend>
         <?php foreach (billing_terms() as $m): ?>
           <label class="role-option"><input type="radio" name="months" value="<?= e($m) ?>"<?= $m === $months ? ' checked' : '' ?>><span><strong><?= e(t("billing.terms.$m")) ?></strong></span></label>
         <?php endforeach; ?>
       </fieldset>
     <?php endif; ?>
-    <?php if (in_array($type, ['plan', 'resource'], true) && $payable !== []):
+    <?php if (in_array($type, ['plan', 'resource', 'cart'], true) && $payable !== []):
         $bulk = $type === 'plan' && str_starts_with($item['code'], 'bulk.'); ?>
-      <fieldset class="role-picker"><legend><?= e(t($bulk ? 'billing.learners' : 'billing.learner')) ?></legend>
+      <fieldset class="role-picker"><legend><?= e(t($bulk ? 'billing.learners' : ($type === 'cart' ? 'billing.cart_learner' : 'billing.learner'))) ?></legend>
         <?php if ($type === 'resource'): ?><label class="role-option"><input type="radio" name="learner[]" value=""<?= $learnersChosen === [] ? ' checked' : '' ?>><span><strong><?= e(t('billing.myself')) ?></strong></span></label><?php endif; ?>
         <?php foreach ($payable as $id => $name): ?>
           <label class="role-option"><input type="<?= $bulk ? 'checkbox' : 'radio' ?>" name="learner[]" value="<?= e($id) ?>"<?= in_array($id, $learnersChosen, true) ? ' checked' : '' ?>><span><strong><?= e($name) ?></strong><small><?= e(learner_plan($id)['name']) ?></small></span></label>
@@ -44,6 +49,7 @@ auth_page(['key' => 'checkout', 'title' => t('billing.checkout') . ' | IQSkool',
       </fieldset>
     <?php endif; ?>
     <?php if (!in_array($type, ['tutoring', 'etutoring', 'mentoring'], true)): ?><button class="btn btn--secondary" type="submit"><?= e(t('billing.update')) ?></button><?php endif; ?>
+    <?php if ($type === 'cart'): ?><a class="btn btn--ghost" href="/cart"><?= e(t('marketing.cart.edit')) ?></a><?php endif; ?>
   </form>
   <?php if (!$quote['ok']): ?>
     <div class="alert alert--warning" role="status"><?= e($quote['error']) ?></div>
@@ -54,7 +60,7 @@ auth_page(['key' => 'checkout', 'title' => t('billing.checkout') . ' | IQSkool',
         <?php foreach ($quote['lines'] as $l): ?><tr><td><?= e($l['description']) ?></td><td class="num"><?= $l['unit'] > 0 ? e(format_money($l['unit'] * $l['quantity'])) : '' ?></td></tr><?php endforeach; ?>
         <tr class="order__total"><th><?= e(t('billing.total')) ?></th><th class="num"><?= e(format_money($quote['total'])) ?></th></tr>
       </tbody></table>
-      <?php if (!in_array($type, ['tutoring', 'etutoring', 'mentoring'], true)): ?><p class="muted"><?= e(t('billing.per_month', ['amount' => format_money(intdiv($quote['total'], max(1, $months)))])) ?></p><?php endif; ?>
+      <?php if (!in_array($type, ['tutoring', 'etutoring', 'mentoring', 'cart'], true)): ?><p class="muted"><?= e(t('billing.per_month', ['amount' => format_money(intdiv($quote['total'], max(1, $months)))])) ?></p><?php endif; ?>
       <p class="field__hint"><?= e(t('billing.no_renew')) ?></p>
       <form method="post" action="/handlers/checkout-create"><?= csrf_field() ?>
         <?php foreach (['type' => $type, 'code' => $item['code'], 'slug' => $item['slug'], 'booking' => $item['booking'], 'months' => $months] as $k => $v): ?><input type="hidden" name="<?= e($k) ?>" value="<?= e($v) ?>"><?php endforeach; ?>

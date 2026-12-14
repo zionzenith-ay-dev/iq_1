@@ -69,7 +69,7 @@ Report or AI flag → triage → DSL (≤ 1 h for risk of harm) → action → r
 
 Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ planned. Details per page: [page-features.md](./page-features.md).
 
-### Public, sign-in and checkout (81)
+### Public, sign-in and checkout (82)
 
 | | URL | Who | What it is for |
 |---|---|---|---|
@@ -82,6 +82,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/blog` | public | Blog |
 | ✅ | `/blog/post` | public | Blog post |
 | ✅ | `/careers` | public | Careers |
+| ✅ | `/cart` | public | Cart: the TechKids courses picked with "Select" on /pricing (premium add-ons, one-off fee per learner), an optional StudyMate + MindGames plan (Pro, Elite or Genius; 3-month price shown, term chosen at checkout), the total with the currency menu, and "Continue to checkout" |
 | ✅ | `/certificate` | public | Printable certificate: shows a signed EdNet course certificate and whether it verifies |
 | ✅ | `/changelog` | public | What's new |
 | ✅ | `/checkout` | signed-in adults (children are asked to involve a parent) | Checkout |
@@ -142,7 +143,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/search` | public | Search: courses, subjects, exams, Resource Hub items |
 | ✅ | `/start` | public | Start free: onboarding for free users |
 | ✅ | `/status` | public | Service status: live checks of web, database and cache |
-| ✅ | `/studymate` | public | StudyMate landing page: the class categories (#levels, in place of "What you get") — Elementary, Junior High School, Senior High School and A'Level, each with its classes, ages and subjects from cur_levels — then inside every topic (learn, practise, quiz, review), the curricula topics map to (cur_frameworks), how it works and questions |
+| ✅ | `/studymate` | public | StudyMate landing page: the class categories (#levels, in place of "What you get") — Elementary, Junior High School, Senior High School and A'Level, each with its classes, ages and subjects from cur_levels — then inside every topic (photo beside the four steps: learn, practise, quiz, review), the curricula topics map to (cur_frameworks), how it works and questions |
 | ✅ | `/studymate/a-level` | public | StudyMate level page: classes, ages, subjects and linked exams |
 | ✅ | `/studymate/elementary` | public | StudyMate level page: classes, ages, subjects and linked exams |
 | ✅ | `/studymate/high-school` | public | StudyMate level page: classes, ages, subjects and linked exams |

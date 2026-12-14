@@ -3685,6 +3685,12 @@ CREATE TABLE IF NOT EXISTS en_class_bookings (
   CONSTRAINT fk_ecb_rate FOREIGN KEY (subject_code, category, mode) REFERENCES en_class_rates(subject_code, category, mode)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+-- 245_alter_bil_invoice_lines_techkids
+ALTER TABLE bil_invoice_lines
+  MODIFY item_type VARCHAR(16) NULL;
+ALTER TABLE bil_invoice_lines DROP CONSTRAINT chk_bil_invoice_lines_item_type;
+ALTER TABLE bil_invoice_lines ADD CONSTRAINT chk_bil_invoice_lines_item_type CHECK (item_type IN ('plan','course','resource','tutoring','seat','etutoring','mentoring','techkids'));
+
 -- Mark these migrations as applied
 INSERT INTO sys_migrations (version, name, checksum) VALUES
   ('001', '001_create_sys_migrations', '5abb5fc363557394c78e7a0c7678f5b588d6bd4ff8998f158affb8f20e6258f4'),
@@ -3930,4 +3936,5 @@ INSERT INTO sys_migrations (version, name, checksum) VALUES
   ('241', '241_create_qf_events', '2bc04b5f12c41eb9ea68e80091cf6888b7701998c598d683ae9401dec1dc011a'),
   ('242', '242_create_qf_registrations', 'b94162d8574b952bd6b57fd108b3934ecf12243a9aa6e6278e0b33fb54bc78fb'),
   ('243', '243_create_en_class_rates', '42c17236153d0129814b0e33267a4cc9d7ce662b465c0322993e0310e00ad487'),
-  ('244', '244_create_en_class_bookings', 'f3c3273b50d23882e4258ef568904397003601ede12bf10dc06a6457b4a69004');
+  ('244', '244_create_en_class_bookings', 'f3c3273b50d23882e4258ef568904397003601ede12bf10dc06a6457b4a69004'),
+  ('245', '245_alter_bil_invoice_lines_techkids', '19807aaaf4440295b1ea293133399749fc1be10a4532cde6b83ace57acd4df42');

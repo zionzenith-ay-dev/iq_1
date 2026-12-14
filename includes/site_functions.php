@@ -32,10 +32,12 @@ function ednet_hub_tabs(): array
             'schools' => ['common.nav.schools', 'building'], 'teachers' => ['common.nav.teachers', 'briefcase']];
 }
 
-/** The EdNet tab to open from ?tab= (unknown values open the main tab). */
+/** The EdNet tab to open from ?tab= (schools or specialists, teachers or etutors; unknown values open the main tab). */
 function ednet_hub_tab(mixed $tab): string
 {
-    return is_string($tab) && isset(ednet_hub_tabs()[$tab]) ? $tab : 'main';
+    $alias = ['specialists' => 'schools', 'etutors' => 'teachers'];   // the tabs' display names (PL-064)
+    $tab = is_string($tab) ? ($alias[$tab] ?? $tab) : '';
+    return isset(ednet_hub_tabs()[$tab]) ? $tab : 'main';
 }
 
 /** Run a data loader; on database failure log it and return $default so the page still renders. */

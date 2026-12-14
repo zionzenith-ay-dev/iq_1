@@ -60,8 +60,8 @@ dashboard_page('/account/billing', function (array $user): void {
     <?php if ($access === []): ?><p class="muted"><?= e(t('billing.none_active')) ?></p><?php endif; ?>
     <ul class="list-plain"><?php foreach ($access as $a): [$kind, $ref] = array_pad(explode(':', $a['feature'], 2), 2, ''); $l = json_decode((string) $a['limits'], true) ?: []; ?>
       <li class="row-card"><span><strong><?= e($kind === 'plan' ? ($l['name'] ?? 'Plan') . ' — ' . billing_learner_name((string) $a['learner_id'])
-          : ($kind === 'course' ? billing_item_title('course', $ref) : billing_item_title('resource', $ref))) ?></strong>
-        <br><small class="muted"><?= e(t('billing.feature_names.' . $kind)) ?> · <?= e(t('billing.until', ['date' => format_date($a['expires_at'])])) ?></small></span></li>
+          : billing_item_title(in_array($kind, ['course', 'techkids'], true) ? $kind : 'resource', $ref) . ($kind === 'techkids' ? ' — ' . billing_learner_name((string) $a['learner_id']) : '')) ?></strong>
+        <br><small class="muted"><?= e(t('billing.feature_names.' . $kind)) ?> · <?= e($a['expires_at'] === null ? t('billing.yours_to_keep') : t('billing.until', ['date' => format_date($a['expires_at'])])) ?></small></span></li>
     <?php endforeach; ?></ul>
   </section>
   <section class="panel">

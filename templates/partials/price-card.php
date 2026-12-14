@@ -1,6 +1,6 @@
 <?php
 /**
- * Price card with tenure variants for the JS toggle: a coloured head with the plan name, the price (3/6/12-month
+ * Price card with tenure variants for the JS toggle (amounts carry data-money for the currency menu): a coloured head with the plan name, the price (3/6/12-month
  * lines; Free shows ₦0; School shows per learner per year), the tagline and a divided tick list.
  * Vars: $plan (from catalog_plans / catalog_plans_safe), $featured?, $badge? (short label above the card)
  */
@@ -23,13 +23,13 @@ $cta = $isFree ? [$signupOpen ? '/register' : '/contact?topic=waitlist', t($sign
     <?php if ($isFree): ?>
       <p class="price-card__price"><?= e(t('marketing.pricing.free_price')) ?> <span><?= e(t('marketing.pricing.free_period')) ?></span></p>
     <?php elseif ($isYearSeat): $p = $plan['prices'][0]; ?>
-      <p class="price-card__price"><?= e(format_money($p['amount_minor'], $p['currency'])) ?> <span><?= e(t('marketing.pricing.per_learner_year')) ?></span></p>
+      <p class="price-card__price"><?= money_html((int) $p['amount_minor']) ?> <span><?= e(t('marketing.pricing.per_learner_year')) ?></span></p>
     <?php else: ?>
       <?php foreach ($plan['prices'] as $p): if ($p['interval'] !== 'month' || $p['interval_count'] === 1) { continue; }
           $n = $p['interval_count']; $perMonth = intdiv($p['amount_minor'], $n); ?>
         <p class="price-card__price" data-tenure="<?= $n ?>"<?= $n === 3 ? '' : ' hidden' ?>>
-          <?= e(format_money($perMonth, $p['currency'])) ?> <span><?= e(t('marketing.pricing.per_month')) ?></span>
-          <small class="price-card__billed"><?= e(t('marketing.pricing.billed', ['total' => format_money($p['amount_minor'], $p['currency']), 'n' => $n])) ?></small>
+          <?= money_html($perMonth) ?> <span><?= e(t('marketing.pricing.per_month')) ?></span>
+          <small class="price-card__billed"><?= str_replace('@@total@@', money_html((int) $p['amount_minor']), e(t('marketing.pricing.billed', ['total' => '@@total@@', 'n' => $n]))) ?></small>
         </p>
       <?php endforeach; ?>
     <?php endif; ?>

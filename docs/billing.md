@@ -1,6 +1,6 @@
 # IQSkool — Billing
 
-> Owner: Finance lead + Tech lead · Last reviewed: 2026-11-19 · Status: Current
+> Owner: Finance lead + Tech lead · Last reviewed: 2026-12-14 · Status: Current
 > Purpose: plans, subscriptions, invoices, tax, refunds, ledger, reconciliation, tutoring escrow, mentoring and educator payouts. Paystack set-up end to end (payments, webhooks, refunds, transfers, escrow options incl. Kuda): [paystack-integration.md](./paystack-integration.md). Related: [ARCHITECTURE.md §9.4](./ARCHITECTURE.md) · [DATABASE.md §5.4](./DATABASE.md) · [OPERATIONS.md P10](./OPERATIONS.md) · `includes/billing_functions.php`
 
 ## 1. Price book (NGN)
@@ -8,9 +8,9 @@
 | Code | Plan | Unit | Price | Rules |
 |---|---|---|---|---|
 | `plan.free` | Free | learner | ₦0 | Limits in entitlements |
-| `plan.pro` | Pro | learner / month | ₦4,500 | TechKids Pro courses included |
-| `plan.elite` | Elite | learner / month | ₦6,500 | + Elite courses |
-| `plan.genius` | Genius | learner / month | ₦9,000 | + Genius courses; 12-month price lock |
+| `plan.pro` | Pro | learner / month | ₦4,500 | StudyMate + MindGames (all subjects, ExamPrep, games, leagues) |
+| `plan.elite` | Elite | learner / month | ₦6,500 | + Olympiad qualifiers, tutor subjects |
+| `plan.genius` | Genius | learner / month | ₦9,000 | + Olympiad finals, 10% off live tutoring; 12-month price lock |
 | `bulk.family` | Family | household / month | ₦7,500 | Exactly up to **2 children**, Pro-level access |
 | `bulk.family_plus` | Family Plus | household / month | ₦12,500 | **3–5 children**, Pro-level access + live clubs, tutor review credits |
 | `bulk.teacher_pro` | Teacher Pro | educator / month | ₦5,000 | EdNet Pro limits |
@@ -23,26 +23,33 @@
 | Plan | StudyMate | ExamPrep | MindGames | Olympiad | Also |
 |---|---|---|---|---|---|
 | Free | Taster: the first topic of every subject (lesson and practice) — decided 19 Nov 2026 | Limited (overview, 2 mocks/month later) | Limited (chess, Q-Maths) | Daily challenge | — |
-| Pro | Full (roadmap, review, labs, AI helper) | Full (mocks, CBT, reports) | Full (leagues, tournaments, Q-Code, word tiles, Q-Lang) | Monthly contests | TechKids Pro courses |
+| Pro | Full (roadmap, review, labs, AI helper) | Full (mocks, CBT, reports) | Full (leagues, tournaments, Q-Code, word tiles, Q-Lang) | Monthly contests | — |
 | Elite | Full | Full | Full | + qualifiers | **Tutor StudyMate subjects** |
 | Genius | Full | Full | Full | All, incl. finals | Tutor subjects; **10% off live tutoring**; price lock |
 | Family / Family Plus | Pro level for each covered child | Pro | Pro | Monthly | Family Plus: tutor subjects |
 
-**StudyMate and TechKids inside a page:** on Free, the first topic of every StudyMate subject and Module 1 of every TechKids course are open as tasters; Pro, Elite and Genius open every StudyMate topic, and a TechKids course is fully open when the plan reaches the course's tier (`tk_courses.tier`). The lesson, practice and quiz handlers check the same rule (`sm_can_open()`, `techkids_can_open()`), so a locked topic can't be submitted directly. `/learn/techkids` and `/learn/techkids/course` therefore no longer declare `requires`.
+**Subscription vs add-ons (PL-064, 14 Dec 2026):** a plan is the subscription for **StudyMate and MindGames**. TechKids courses, Resource Hub items and EdTech (EdNet courses, tutoring) are **premium add-ons**, paid for separately. Plans no longer open TechKids courses by tier.
+
+**StudyMate and TechKids inside a page:** on Free, the first topic of every StudyMate subject is open as a taster; Pro, Elite and Genius open every StudyMate topic. Module 1 of every TechKids course is free for everyone; the other modules open only when the course has been bought for that learner (`bil_entitlements.feature = 'techkids:<slug>'`, no end date — see §1b). The lesson, practice and quiz handlers check the same rule (`sm_can_open()`, `techkids_can_open()` → `techkids_owned()`), so a locked topic can't be submitted directly. `/learn/techkids` and `/learn/techkids/course` therefore no longer declare `requires`.
 
 Learner pages declare `requires` in `config/dashboards.json`; `dashboard_page()` shows an upgrade panel instead of the page when the learner's plan is lower (children are told to ask a parent). The learner's plan and end date show in the top bar.
 
-### 1b. One-off items (all time-limited)
+### 1b. One-off items and add-ons
 
 | Item | Price | Access | Who pays |
 |---|---|---|---|
 | EdNet course (booked one at a time) | 3 months ₦5,000 for educator, school-leader and management courses; ₦3,000 for parent, children's-home and special-needs courses; 6 and 12 months by the term rule (₦9,000 / ₦16,000 and ₦5,400 / ₦9,600) — **provisional, decision D-16** | Lessons, checks and certificate until the end date; progress is kept if they book again | The educator or parent |
 | Resource Hub own item (eBook, eWorkbook, software) | `rs_items.price_minor` is the 3-month price; 6 and 12 months by the term rule | `rs_library_items.expires_at` for the chosen child (or the adult) | A guardian, or a learner aged 18 |
 | Live tutoring | Tutor's monthly rate × 3 or 6 months (Genius: −10%) | Booking `starts_on`–`ends_on` | A guardian |
+| TechKids course (add-on) | One-off fee per course, `cat_prices` of product `techkids.<slug>` (`course_addon`, `one_time`). Weekly rate × course weeks, rounded to the nearest ₦5,000: Pro ₦3,000/week, Elite ₦3,500, Genius ₦4,500 (e.g. Python 12 weeks ₦35,000). Set from Nigerian kids' coding classes (₦25,000–₦60,000 a term) and global subscriptions ($6–$29 a month) — sources in `scripts/dev/generators/gen_tk_course_fees.py` | Every module, **kept for good** (entitlement with no end date) | A guardian, or a learner aged 18 |
+
+**Cart (PL-064):** on `/pricing` each course in the fee table has a **Select** button (POST `/handlers/cart`, CSRF, rate-limited, same-site return only). The cart lives in the session (`includes/cart_functions.php`, up to 12 courses) and can also hold one single-learner plan (Pro, Elite or Genius). `/cart` shows the courses, an optional plan and the total; **Continue to checkout** opens `/checkout?type=cart`, where the payer picks one learner and the term (only when the cart has a plan). `billing_quote()` builds the lines from the price book (`cart_quote_lines()`): a `plan` line plus one `techkids` line per course (`term_months` NULL); a course the learner already owns is refused. Fulfilment (`billing_fulfil_line`, item type `techkids`) grants `techkids:<slug>` with source `purchase`; the cart is emptied on the paid return page.
+
+**Display currencies (PL-064):** a **Show prices in** menu on `/pricing` and `/cart` (₦, US$, €, GH₵, R, KSh) shows approximate amounts with `Intl.NumberFormat` (`public/assets/js/currency.js`). Rates are set by hand in `config/currency.php` (env `CURRENCY_RATE_<CODE>`, `CURRENCY_RATES_DATE`) and are shown with their date. **Payment is always in naira** through Paystack; this does not settle decision D-02 (non-NGN prices).
 
 ### 1c. Checkout flow
 
-1. `/checkout?type=plan|course|resource|tutoring&…&months=3|6|12` → `billing_quote()` builds the lines (family bundles add one ₦0 line per covered child).
+1. `/checkout?type=plan|course|resource|tutoring|cart&…&months=3|6|12` → `billing_quote()` builds the lines (family bundles add one ₦0 line per covered child).
 2. **Pay** → `checkout_create()`: open invoice, lines with `item_type`/`item_ref`/`learner_id`/`term_months`, pending payment, unique reference → Paystack `transaction/initialize` → hosted checkout (card, bank, USSD, transfer).
 3. Paystack returns to `/checkout/return?reference=…` **and** posts the signed webhook `/webhooks/paystack`. Both call `billing_confirm()`, which **verifies with `transaction/verify`**, checks amount and currency, then — once, under a row lock — marks the invoice paid, grants entitlements, writes the ledger and emails the receipt.
 4. Renewals extend from the current end date of the same plan or course.

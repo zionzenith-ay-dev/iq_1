@@ -74,9 +74,12 @@ final class AuthzFunctionsTest extends TestCase
         $this->assertFalse(can($parent, 'studymate.topic', ['learner' => self::ADA, 'index' => 1]));
         $this->assertFalse(can($parent, 'studymate.topic', ['learner' => self::ADA, 'index' => -1]));
         $this->assertTrue(can($parent, 'studymate.topic', ['learner' => self::TOLU, 'index' => 5]));
-        $java = ['tier' => 'elite'];
-        $this->assertTrue(can($parent, 'techkids.module', ['learner' => self::TOLU, 'course' => $java, 'index' => 3]));
-        $this->assertFalse(can($parent, 'techkids.module', ['learner' => self::ADA, 'course' => $java, 'index' => 3]));
+        $java = ['slug' => 'java', 'tier' => 'elite'];
+        $web = ['slug' => 'web-design', 'tier' => 'elite'];
+        $this->assertTrue(can($parent, 'techkids.module', ['learner' => self::TOLU, 'course' => $java, 'index' => 0]), 'module 1 is a free taster');
+        $this->assertFalse(can($parent, 'techkids.module', ['learner' => self::TOLU, 'course' => $java, 'index' => 3]), 'TechKids is an add-on: an Elite plan alone does not open it');
+        $this->assertTrue(can($parent, 'techkids.module', ['learner' => self::TOLU, 'course' => $web, 'index' => 3]), 'Tolu owns the Web Design add-on (demo seed)');
+        $this->assertFalse(can($parent, 'techkids.module', ['learner' => self::ADA, 'course' => $web, 'index' => 3]));
         $this->assertFalse(can($this->user('tutor@demo.iqskool.com'), 'plan:elite', ['learner' => self::TOLU]), 'tutors view, never act as the learner');
     }
 

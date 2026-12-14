@@ -26,6 +26,7 @@ $first = array_key_first($tabs);
         <label class="board-tabs__tab board-tabs__tab--<?= e($key) ?>" for="board-<?= e($key) ?>"><?= icon($key === 'olympiad' ? 'trophy' : ($key === 'monthly' ? 'calendar' : 'zap')) ?><?= e($label) ?></label>
       <?php endforeach; ?>
     </div>
+    <hr class="tabs-rule">
     <?php foreach ($tabs as $key => $label): $board = $boards[$key] ?? ['period' => null, 'rows' => []]; $rows = $board['rows']; ?>
     <div class="board-tabs__panel board-tabs__panel--<?= e($key) ?>">
       <div class="board">

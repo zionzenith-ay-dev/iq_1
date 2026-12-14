@@ -14,6 +14,9 @@ if (!rate_limit('checkout:' . $user['id'], 20, 3600)) {
 $item = ['type' => (string) ($_POST['type'] ?? ''), 'code' => (string) ($_POST['code'] ?? ''), 'slug' => (string) ($_POST['slug'] ?? ''),
          'booking' => (string) ($_POST['booking'] ?? ''), 'months' => (int) ($_POST['months'] ?? 3),
          'learners' => array_values(array_filter((array) ($_POST['learner'] ?? []), fn ($v) => is_string($v) && $v !== ''))];
+if ($item['type'] === 'cart') {
+    $item['cart'] = cart();   // the cart in this session (TechKids course add-ons and an optional plan)
+}
 $result = checkout_create($user, $item);
 if (!$result['ok']) {
     flash('error', $result['error']);

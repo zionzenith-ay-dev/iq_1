@@ -45,7 +45,10 @@ return [
     'quiz_after_practice' => 'Ready to check yourself? Take the end-of-topic quiz.',
 
     // TechKids
-    'tk_title' => 'TechKids courses', 'tk_lead' => 'Build real projects in coding, design, data and more. Module 1 of every course is free to try; the full course is included in the plan shown on it.',
+    'tk_title' => 'TechKids courses', 'tk_lead' => 'Build real projects in coding, design, data and more. Module 1 of every course is free to try; each full course is a premium add-on with a one-off fee.',
+    'tk_taster' => 'Module 1 free · full course {fee}, paid once', 'tk_owned' => 'Course unlocked — every module is yours', 'tk_add' => 'Add the full course to your cart',
+    'tk_ask_parent' => 'Ask your parent or guardian to add this course from the pricing page.', 'tk_locked' => 'Module 1 is free for everyone. Every other module opens when the course is added ({fee}, paid once).',
+    'tk_locked_chip' => 'Locked', 'tk_fee' => 'Full course: {fee}', 'tk_fee_note' => 'one-off fee per learner, yours to keep. TechKids courses are add-ons: a plan covers StudyMate and MindGames.',
     'tk_filter_age' => 'Courses for my age ({age})', 'tk_filter_all' => 'All courses', 'ages' => 'Ages {min}–{max}', 'weeks' => '{n} weeks',
     'included' => 'Included in your plan', 'taster' => 'Module 1 free · full course in {tier}', 'tk_full' => 'Full course', 'tk_outline' => 'Outline — lessons coming',
     'course_missing' => 'That course isn’t available.', 'module_locked' => 'This module is included in the {tier} plan. Module 1 is free for everyone.',

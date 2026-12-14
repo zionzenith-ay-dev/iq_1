@@ -203,6 +203,10 @@
 .inside-steps__item { position: relative; padding: var(--sp-5); border: 1px solid var(--c-border); border-radius: 16px; background: var(--c-bg); box-shadow: var(--shadow); }
 .inside-steps__item h3 { margin: var(--sp-3) 0 var(--sp-2); }
 .inside-steps__item p { margin: 0; color: var(--c-muted); }
+.inside-split { display: grid; gap: var(--sp-6); align-items: center; }
+.inside-split__media { margin: 0; border-radius: 20px; overflow: hidden; box-shadow: var(--shadow); aspect-ratio: 900 / 650; }
+.inside-split__media img { display: block; width: 100%; height: 100%; object-fit: cover; }
+@media (min-width: 900px) { .inside-split { grid-template-columns: 5fr 6fr; } .inside-steps--two { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .inside-steps__n { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--c-studymate); color: #fff; font-weight: 800; }
 :root[data-theme="dark"] .inside-steps__n { color: #0f1115; }
 /* Curricula chips */
@@ -704,3 +708,71 @@
 .tutor-estimate__label { font-size: var(--fs-sm); font-weight: 800; letter-spacing: .08em; text-transform: uppercase; opacity: .8; }
 .tutor-estimate__total { font-size: 2.2rem; font-weight: 800; }
 .tutor-estimate__line { font-size: var(--fs-sm); opacity: .85; }
+
+/* Tab headers (EdNet, pricing group plans, MindGames leaderboards, Q-fit media): a tinted container with a clear border
+   and a rule underneath, so the tab bar stands out from the page in light and dark themes (PL-064). */
+:root { --tabbar-bg: color-mix(in srgb, var(--c-primary) 10%, var(--c-surface)); --tabbar-border: color-mix(in srgb, var(--c-primary) 35%, var(--c-border)); }
+.ednet-hub__list, .plan-tabs__list, .board-tabs__list, .qfit-tabs__list, .qfit-switch { background: var(--tabbar-bg); border: 1px solid var(--tabbar-border); box-shadow: 0 6px 18px -10px rgba(17, 24, 39, .35); }
+.ednet-hub__list { margin-bottom: var(--sp-4); }
+.ednet-hub__tab, .plan-tabs__tab, .board-tabs__tab, .qfit-tabs__tab, .qfit-switch__tab { color: var(--c-text); }
+.ednet-hub__tab:hover, .plan-tabs__tab:hover, .board-tabs__tab:hover, .qfit-tabs__tab:hover { background: var(--c-bg); }
+.ednet-hub__tab-icon { background: var(--c-bg); }
+.tabs-rule { height: 2px; margin: 0 auto var(--sp-5); border: 0; max-width: 100%;
+  background: linear-gradient(90deg, transparent, var(--tabbar-border) 12%, var(--c-primary) 50%, var(--tabbar-border) 88%, transparent); opacity: .9; }
+.ednet-hub .tabs-rule { max-width: 860px; margin-bottom: var(--sp-6); }
+.plan-tabs .tabs-rule { margin-bottom: var(--sp-3); }
+
+/* Pricing banner: subscription (StudyMate + MindGames) + premium add-ons (TechKids, Resource Hub, EdNet) — PL-064 */
+.pricing-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: var(--sp-4); margin-bottom: var(--sp-5); }
+.pricing-head h1 { margin-bottom: var(--sp-2); }
+.pricing-head .lead { margin: 0; max-width: 62ch; }
+.pricing-model { display: grid; gap: var(--sp-3); align-items: stretch; margin: 0 0 var(--sp-7); }
+@media (min-width: 860px) { .pricing-model { grid-template-columns: 1fr auto 1.25fr; } }
+.pricing-model__card { position: relative; padding: var(--sp-5) var(--sp-5) var(--sp-4); border-radius: 22px; overflow: hidden; box-shadow: var(--shadow-lg); }
+.pricing-model__card p { margin: 0 0 var(--sp-3); }
+.pricing-model__card--sub { background: linear-gradient(135deg, #4c1d95, #7c3aed 55%, #db2777); color: #fff; }
+.pricing-model__card--add { background: var(--c-bg); border: 2px solid var(--tabbar-border); }
+.pricing-model__card--add::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 5px; background: linear-gradient(90deg, #f59e0b, #db2777, #7c3aed); }
+.pricing-model__eyebrow { display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px; border-radius: 999px; font-size: .76rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
+.pricing-model__card--sub .pricing-model__eyebrow { background: rgba(255, 255, 255, .18); }
+.pricing-model__card--add .pricing-model__eyebrow { background: #fef3c7; color: #92400e; }
+.pricing-model__eyebrow .icon { width: 14px; height: 14px; }
+.pricing-model__title { margin: var(--sp-2) 0 var(--sp-2); font-size: clamp(1.3rem, 2.4vw, 1.7rem); color: inherit; }
+.pricing-model__chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--sp-2); }
+.pricing-model__chips li, .pricing-model__chips a { display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: 999px; font-weight: 700; font-size: .9rem; text-decoration: none; }
+.pricing-model__card--sub .pricing-model__chips li { background: rgba(255, 255, 255, .95); color: #4c1d95; }
+.pricing-model__card--add .pricing-model__chips a { background: var(--tabbar-bg); border: 1px solid var(--tabbar-border); color: var(--c-text); }
+.pricing-model__card--add .pricing-model__chips a:hover { background: var(--c-surface-2); }
+.pricing-model__chips .icon { width: 16px; height: 16px; }
+.pricing-model__plus { display: grid; place-items: center; width: 48px; height: 48px; margin: auto; border-radius: 50%; background: var(--c-bg); border: 2px solid var(--tabbar-border); font-size: 1.6rem; font-weight: 800; color: var(--c-primary-strong); box-shadow: var(--shadow); }
+/* Currency menu */
+.currency-picker { display: grid; gap: 6px; min-width: 230px; }
+.currency-picker__label { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; font-size: .85rem; color: var(--c-muted); }
+.currency-picker__label .icon { width: 16px; height: 16px; }
+.currency-picker__select { padding: 10px 12px; border-radius: 12px; border: 1px solid var(--tabbar-border); background: var(--tabbar-bg); color: var(--c-text); font-weight: 700; font-size: .95rem; }
+.currency-picker__note { margin: 0; max-width: 32ch; font-size: .78rem; color: var(--c-muted); }
+.currency-picker__note .icon { width: 14px; height: 14px; vertical-align: -2px; }
+/* Course fee table: Select buttons and the cart bar */
+.fee-table__select { text-align: right; white-space: nowrap; }
+.fee-table__select form { margin: 0; }
+.fee-table tr.is-selected { background: var(--tabbar-bg); }
+.btn--selected { background: #047857; color: #fff; border-color: #047857; }
+.btn--selected:hover { background: #065f46; color: #fff; }
+.cart-bar { position: sticky; bottom: var(--sp-3); z-index: 5; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--sp-3);
+  margin-top: var(--sp-4); padding: var(--sp-3) var(--sp-4); border-radius: 18px; background: var(--c-bg); border: 2px solid var(--tabbar-border); box-shadow: var(--shadow-lg); }
+.cart-bar__text { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; }
+.cart-bar__text .icon { width: 20px; height: 20px; color: var(--c-primary-strong); }
+/* Cart page */
+.cart-grid { display: grid; gap: var(--sp-5); align-items: start; }
+@media (min-width: 900px) { .cart-grid { grid-template-columns: minmax(0, 1.6fr) minmax(280px, 1fr); } .cart-summary { position: sticky; top: var(--sp-5); } }
+.cart-list { list-style: none; margin: 0; padding: 0; }
+.cart-item { display: grid; grid-template-columns: 1fr auto auto; gap: var(--sp-3); align-items: center; padding: var(--sp-3) 0; border-top: 1px solid var(--c-border); }
+.cart-item:first-child { border-top: 0; }
+.cart-item__body { display: grid; gap: 4px; min-width: 0; }
+.cart-item form { margin: 0; }
+@media (max-width: 560px) { .cart-item { grid-template-columns: 1fr auto; } .cart-item form { grid-column: 1 / -1; } }
+.cart-summary__lines { list-style: none; margin: 0 0 var(--sp-3); padding: 0; display: grid; gap: var(--sp-2); }
+.cart-summary__lines li { display: flex; justify-content: space-between; gap: var(--sp-3); font-size: .92rem; }
+.cart-summary__total { display: flex; justify-content: space-between; align-items: baseline; padding: var(--sp-3) 0; margin: 0 0 var(--sp-3); border-top: 2px solid var(--tabbar-border); font-size: 1.15rem; }
+.cart-plans .role-picker { margin-bottom: var(--sp-3); }
+.role-option span[data-money] { display: inline; height: auto; padding: 0; border: 0; border-radius: 0; background: none; }

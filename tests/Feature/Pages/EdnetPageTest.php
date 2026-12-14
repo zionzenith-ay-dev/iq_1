@@ -1,7 +1,7 @@
 <?php
 /**
  * IQSkool — Feature test for /ednet: the EdNet hub is one page with a single heading and four role tabs (Main EdTech,
- * Parents, Schools, Teachers). Each tab keeps its hero (title, lead, call to action, photo with sample app cards) and
+ * Parents, Specialists (key schools), eTutors (key teachers)). Each tab keeps its hero (title, lead, call to action, photo with sample app cards) and
  * its "What you get"; ?tab= opens a tab; the Schools tab holds the demo request form; the old /parents, /schools and
  * /teachers pages redirect to their tab.
  * Renders the real page (tests/Support/PageClient.php) and runs the shared layout checks. Step 0.6
@@ -52,6 +52,17 @@ final class EdnetPageTest extends PageTestCase
         $this->assertStringContainsString('id="ednet-teachers" value="teachers" checked', $html);
         $this->assertSame(1, substr_count($html, ' checked>'), 'one open tab');
         $this->assertStringContainsString('id="ednet-main" value="main" checked', $this->page('/ednet', ['tab' => 'nope'])['html'], 'unknown tab');
+        $this->assertStringContainsString('id="ednet-schools" value="schools" checked', $this->page('/ednet', ['tab' => 'specialists'])['html'], 'specialists alias');
+        $this->assertStringContainsString('id="ednet-teachers" value="teachers" checked', $this->page('/ednet', ['tab' => 'etutors'])['html'], 'etutors alias');
+    }
+
+    public function test_tab_names_are_specialists_and_etutors(): void
+    {
+        $html = $this->page('/ednet')['html'];
+        $this->assertSame('Specialists', self::copy('common.nav.schools'));
+        $this->assertSame('eTutors', self::copy('common.nav.teachers'));
+        $this->assertStringContainsString('<span>Specialists</span>', $html);
+        $this->assertStringContainsString('<span>eTutors</span>', $html);
     }
 
     public function test_schools_tab_has_the_demo_form(): void

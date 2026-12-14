@@ -136,6 +136,21 @@ function billing_quote(array $user, array $item): array
             $lines = [['description' => $title, 'price_id' => null, 'quantity' => 1, 'unit' => (int) $b['total_minor'], 'item_type' => 'tutoring',
                        'item_ref' => $b['id'], 'learner_id' => $b['learner_id'], 'term_months' => (int) $b['tenure_months']]];
             break;
+        case 'cart':
+            // TechKids courses (one-off fees) and an optional plan from the cart, all for one learner (includes/cart_functions.php).
+            if (count($learners) !== 1) {
+                return ['ok' => false, 'error' => t('billing.choose_learner', ['min' => 1, 'max' => 1])];
+            }
+            if (!billing_can_pay_for($user, $learners[0])) {
+                return ['ok' => false, 'error' => t('billing.not_your_child')];
+            }
+            $built = cart_quote_lines((array) ($item['cart'] ?? []), $learners[0], $months);
+            if (isset($built['error'])) {
+                return ['ok' => false, 'error' => $built['error']];
+            }
+            $lines = $built['lines'];
+            $title = t('billing.cart_title', ['n' => count($lines)]);
+            break;
         case 'mentoring':
             $line = mentoring_quote_line($user, (string) ($item['booking'] ?? ''));
             if ($line === null) {
@@ -452,6 +467,13 @@ function billing_fulfil_line(array $invoice, array $line): array
             db_exec("INSERT INTO bil_entitlements (id, org_id, learner_id, educator_id, feature, limits, source, invoice_id, starts_at, expires_at) VALUES (?, ?, ?, ?, ?, '{}', 'purchase', ?, ?, ?)",
                 [uuid7(), $invoice['org_id'], $line['learner_id'], $line['learner_id'] ? null : $invoice['buyer_user_id'], 'resource:' . $line['item_ref'], $invoice['id'], $now, $end]);
             return [$amount, 0];
+        case 'techkids':
+            // A TechKids course add-on: every module of that course for that learner, paid once (no expiry).
+            if (!techkids_owned($line['learner_id'], (string) $line['item_ref'])) {
+                db_exec("INSERT INTO bil_entitlements (id, org_id, learner_id, feature, limits, source, invoice_id, starts_at, expires_at) VALUES (?, ?, ?, ?, ?, 'purchase', ?, ?, NULL)",
+                    [uuid7(), $invoice['org_id'], $line['learner_id'], 'techkids:' . $line['item_ref'], json_encode(['course' => $line['item_ref']]), $invoice['id'], $now]);
+            }
+            return [$amount, 0];
         case 'tutoring':
             return marketplace_activate_booking((string) $line['item_ref'], $invoice);
         case 'etutoring':
@@ -523,10 +545,10 @@ function billing_invoice(string $userId, string $invoiceId): ?array
 function billing_active_access(string $userId): array
 {
     $learners = array_keys(billing_payable_learners(['id' => $userId, 'is_child' => false]) + array_column(child_list_for_guardian($userId), 'display_name', 'id'));
-    $rows = db_all('SELECT feature, learner_id, educator_id, limits, starts_at, expires_at FROM bil_entitlements WHERE educator_id = ? AND expires_at > UTC_TIMESTAMP() ORDER BY expires_at', [$userId]);
+    $rows = db_all('SELECT feature, learner_id, educator_id, limits, starts_at, expires_at FROM bil_entitlements WHERE educator_id = ? AND (expires_at IS NULL OR expires_at > UTC_TIMESTAMP()) ORDER BY expires_at', [$userId]);
     if ($learners !== []) {
         $in = implode(',', array_fill(0, count($learners), '?'));
-        $rows = array_merge($rows, db_all("SELECT feature, learner_id, educator_id, limits, starts_at, expires_at FROM bil_entitlements WHERE learner_id IN ($in) AND expires_at > UTC_TIMESTAMP() ORDER BY expires_at", $learners));
+        $rows = array_merge($rows, db_all("SELECT feature, learner_id, educator_id, limits, starts_at, expires_at FROM bil_entitlements WHERE learner_id IN ($in) AND (expires_at IS NULL OR expires_at > UTC_TIMESTAMP()) ORDER BY expires_at", $learners));
     }
     return $rows;
 }
@@ -562,7 +584,11 @@ function billing_invoice_by_id(string $invoiceId): ?array
 /** Display name of a purchased item for billing pages. */
 function billing_item_title(string $kind, string $ref): string
 {
-    return $kind === 'course' ? (cpd_course($ref)['title'] ?? $ref) : (db_one('SELECT title FROM rs_items WHERE slug = ?', [$ref])['title'] ?? $ref);
+    return match ($kind) {
+        'course' => cpd_course($ref)['title'] ?? $ref,
+        'techkids' => techkids_course($ref)['title'] ?? $ref,
+        default => db_one('SELECT title FROM rs_items WHERE slug = ?', [$ref])['title'] ?? $ref,
+    };
 }
 
 /** Record a provider webhook once. Returns false when the event was already stored (a retry). */

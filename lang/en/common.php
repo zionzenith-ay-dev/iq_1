@@ -9,7 +9,7 @@ return [
     'nav' => [
         'label' => 'Main navigation', 'menu' => 'Menu', 'pricing' => 'Pricing',
         'studymate' => 'StudyMate', 'mindgames' => 'MindGames',
-        'parents' => 'Parents', 'schools' => 'Schools', 'teachers' => 'Teachers',
+        'parents' => 'Parents', 'schools' => 'Specialists', 'teachers' => 'eTutors',
         'ednet_lab' => 'EdNet', 'qfit' => 'Q-fit Academy: chess and taekwondo club', 'ednet_lab_intro' => 'For the adults behind every learner',
         'parents_text' => 'Weekly progress, safety controls and family plans',
         'schools_text' => 'Every module for every learner, plus school dashboards',

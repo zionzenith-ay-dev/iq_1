@@ -893,6 +893,8 @@ CREATE TABLE en_etutor_lessons (id CHAR(36) PRIMARY KEY, offer_id CHAR(36), educ
   topic, room_url NULL, status VARCHAR(10), started_at NULL, ended_at NULL, notes NULL, homework NULL, cancel_reason NULL);  -- scheduled, live, completed, cancelled
 CREATE TABLE en_etutor_attendance (lesson_id CHAR(36), learner_id CHAR(36), status NULL, joined_at NULL, PRIMARY KEY (lesson_id, learner_id));  -- present, late, absent
 -- bil_invoice_lines.item_type gains 'etutoring' (210); en_payouts.source_type gains 'etutoring' and 'referral' (211)
+-- bil_invoice_lines.item_type gains 'techkids' (245): a TechKids course add-on, item_ref = course slug, term_months NULL;
+--   paid → bil_entitlements feature 'techkids:<slug>', source 'purchase', expires_at NULL (kept for good)
 
 CREATE TABLE en_tutor_sessions (                       -- migration 186: live sessions inside an active en_bookings row
   id CHAR(36) PRIMARY KEY, booking_id CHAR(36), tutor_user_id CHAR(36), learner_id CHAR(36),

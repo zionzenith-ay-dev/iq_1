@@ -316,6 +316,44 @@
 
 ---
 
+#### PL-064 — Install and schema SQL checked on three database engines; swapped home pictures; Specialists and eTutors; pricing banner, course Select buttons with a cart, market-based TechKids fees and a currency menu
+
+**Prompt (verbatim):**
+
+> ensure the install and schema sql file are up to date and the composer migrate work without error for local or vps setup without errors
+>
+> switch the picure in studymate and techkids on the index page
+>
+> In ednet. change schol to SPecialist and Teachers to eTurors
+>
+> In the pricing page - add the top clear attractive cature that subscription is for Studymate and mindgames while techkids, resources and edtech are premium addon (pay for any extra service). Then add the "select" button to each row in the  course price section for the cart to be used to finalize the subscription. then ensure the fee for each course is meaning full according to the average fee on other platforms. then add the currency dropdown for dollar, euro, Gh, SA and kenya
+>
+> Then add a new suitable image to the Studymate
+>
+> Add a clear hr and tab header container bg to ensure visibility of the header
+
+**Interpretation and assumptions:**
+- **SQL and migrate:** checked rather than assumed, on MariaDB 10.4 (XAMPP), MariaDB 11.8 and MySQL 8.4 (typical VPS). Each engine ran: a fresh `migrate` twice (the second run applies nothing), `migrate --check`, `seed --demo`, then `install.sql` imported into an empty database, the reference seeds loaded, and `migrate` (0 applied, `--check` ok). Both routes ended with the same 219 tables. Also checked: upgrading a 10.4 database with demo data from migration 240 to 244; every table has a primary key, and a fresh migrate works on MySQL 8.4 with `sql_require_primary_key=ON` (common on managed hosts); no migration needs extra privileges (no DEFINER, triggers or events). The committed `install.sql`, `upgrade.sql` and `schema.sql` matched freshly generated ones. This prompt adds migration 245, and all three files were regenerated with it.
+- **Home pictures:** the StudyMate and TechKids pictures on the home page are swapped. TechKids now uses the illustrated child at a laptop, and StudyMate uses a new Unsplash photo of a "Love to learn" sign. The alt text was swapped to match.
+- **New StudyMate image:** a photo (apple, books and ABC blocks; Unsplash) now sits beside the "how it works" steps on `/studymate`, with a local illustration as a fallback.
+- **EdNet names:** the tab labels are now **Specialists** (was Schools) and **eTutors** (was Teachers), plural like the Parents tab. Their leads are adjusted to match. Old links (`?tab=schools`, `?tab=teachers`) keep working, and `?tab=specialists` / `?tab=etutors` work as aliases.
+- **Tab headers:** every tab bar (EdNet, pricing group tabs, MindGames leaderboards, Q-fit media) has a tinted container background, a border and a shadow, plus a 2px rule (`<hr class="tabs-rule">`) under it. Works in light and dark themes.
+- **Pricing banner:** at the top of `/pricing`, two cards joined by a "+": **Subscription — StudyMate + MindGames** and **Premium add-ons — TechKids, Resource Hub, EdTech (pay only for what you add)**.
+- **This makes TechKids a true add-on:** plans no longer open TechKids courses by tier. Module 1 of every course is free; the rest opens when that course is bought for the learner. A bought course has no end date. Plan features and FAQs were reworded to match. *This changes access for anyone who expected a plan to include TechKids; before launch there are no real subscribers.*
+- **Select buttons and cart:** each row in the course fee table has a **Select** button, which changes to **Selected** to remove the course. A cart bar shows the count and total. The new `/cart` lists the courses and can add one Pro, Elite or Genius plan to "finalise the subscription". **Continue to checkout** uses the existing Paystack checkout (`type=cart`) for one learner. Totals always come from the price book on the server.
+- **Course fees:** new formula, weekly rate × course weeks, rounded to the nearest ₦5,000: Pro ₦3,000, Elite ₦3,500, Genius ₦4,500 a week. Examples: Scratch 8 weeks ₦25,000, Python 12 weeks ₦35,000, Java 14 weeks ₦50,000, AI Engineering 16 weeks ₦70,000. The benchmarks were Nigerian kids' coding classes, about ₦25,000–₦60,000 a term (9jacodekids ₦50,000 for 9 weeks; Kidz Tech ₦40,000 group terms; earlySTEMer ₦45,000 per 10 classes; Sabi Coders ₦25,000–₦60,000; CodeEarly ₦25,000 camp), and global platforms at $6–$29 a month (CodeMonkey, Tynker, CodaKid). The amounts are seeded in the price book and can be changed in the admin price book.
+- **Currency menu:** "Show prices in" offers ₦ (default), US$, €, GH₵ (Ghana), R (South Africa) and KSh (Kenya) on `/pricing` and `/cart`. Converted amounts start with "≈" and the note gives the date of the rates. Rates are set by hand in `config/currency.php` (overridable from `.env`). **Payment is always in naira**: this is a display aid, not multi-currency billing (D-02 stays open).
+
+**What changed:**
+- New: migration 245 (invoice lines may be `techkids`), `includes/cart_functions.php`, `public/cart.php`, `public/handlers/cart.php`, `config/currency.php`, `public/assets/js/currency.js`, `templates/partials/currency-picker.php`, demo seed `techkids_addons.sql` (the demo learner owns Scratch, Python and Web Design), StudyMate inside photo, CartPageTest and CartFunctionsTest.
+- Changed: pricing page and copy, price cards (amounts carry `data-money`), checkout (cart type, learner picker, edit cart), checkout return (empties the cart), billing (quote, fulfilment, item titles, add-ons on the billing page), TechKids access (`techkids_owned()`), learner TechKids pages (price panel, add to cart for adults, "ask a parent" for children), fee generator and seed, home and page photo config, EdNet labels, tab bar CSS, auth-smoke (cart journey), a11y and smoke URL lists, billing.md, DATABASE.md, changelog, file plan, generated docs.
+
+**Found and fixed while checking:** a signed-out visitor's **Select** was refused (419), because `/pricing` didn't start a session before printing the form. `/pricing` and `/cart` now start it first, like the contact page, and auth-smoke and CartPageTest cover this case. Also fixed: the plan choices in the cart showed each price in a box, and one add-on link pointed to `/resources` instead of `/resource-hub`.
+
+**Verification:** the database checks above (three engines). PHPUnit 932 OK (33 incomplete placeholders). `auth-smoke.php` passes all 658 checks, including a signed-out Select and the new cart journey: Select on `/pricing`, the course in `/cart`, an off-site return refused, the checkout fee, a mock Paystack payment, Ada keeps Java, and the cart is emptied. Also: module 2 locked without the add-on, the owned add-on opens every module, and an Elite plan alone does not. Smoke 81 URLs, link check (fixed one `/resources` link to `/resource-hub`), Playwright 17 passed, accessibility check, architecture, docs drift 7/7, lint, PHP-CS-Fixer and PHPStan clean. Screenshots of pricing, cart, home, StudyMate and EdNet in light and dark themes.
+
+---
+
 #### PL-063 — Get a Tutor hourly rates confirmed; clear fix for the XAMPP "Tablespace is missing" migrate error
 
 **Prompt (verbatim):**

@@ -57,9 +57,9 @@ final class Techkids_IndexPageTest extends PageTestCase
             $this->assertSame((int) $row['amount_minor'], (int) $c['fee_minor'], $c['slug']);
         }
         $python = techkids_course('python');
-        $this->assertSame('₦13,500', techkids_fee_label($python['fee_minor']), 'Pro ₦4,500 a month x 3 months (12 weeks)');
+        $this->assertSame('₦35,000', techkids_fee_label($python['fee_minor']), 'Pro: ₦3,000 a week x 12 weeks, rounded to the nearest ₦5,000');
         $html = $this->page('/techkids/course', ['slug' => 'python'])['html'];
-        $this->assertStringContainsString('₦13,500', $html);
+        $this->assertStringContainsString('₦35,000', $html);
         $this->assertStringContainsString(self::copy('marketing.techkids.fee_label'), $html);
         $list = $this->page('/techkids/courses')['html'];
         $this->assertSame(23, substr_count($list, 'class="card__fee"'), 'every course card shows its fee');

@@ -1,7 +1,8 @@
 <?php
 /**
  * IQSkool — TechKids courses. Public catalogue reads now (step 0.6); labs, projects and portfolio in step 1.3.
- * Each course has its own one-off fee in the price book (cat_products kind course_addon, code techkids.<slug>).
+ * Each course has its own one-off fee in the price book (cat_products kind course_addon, code techkids.<slug>), bought
+ * from the cart (includes/cart_functions.php); module 1 of every course is a free taster.
  * Spec: docs/ARCHITECTURE.md §8.2 · content/techkids/
  */
 declare(strict_types=1);
@@ -182,16 +183,30 @@ function techkids_modules(string $slug): array
     return ['status' => (string) $d['status'], 'modules' => $d['modules'], 'coming_later' => $d['coming_later'] ?? []];
 }
 
-/** Can the learner open module $index? Module 1 is a free taster; the rest need the course's plan tier. */
+/**
+ * Can the learner open module $index? Module 1 is a free taster; the rest open once the course is bought (TechKids
+ * courses are premium add-ons, not part of the StudyMate + MindGames plans — PL-064).
+ */
 function techkids_can_open(?array $profile, array $course, int $index): bool
 {
-    return $index === 0 || learner_has_tier($profile['id'] ?? null, (string) $course['tier']);
+    return $index === 0 || techkids_included($profile, $course);
 }
 
-/** Is the course open to the learner at all (its plan tier reached)? */
+/** Has the learner bought the whole course? */
 function techkids_included(?array $profile, array $course): bool
 {
-    return learner_has_tier($profile['id'] ?? null, (string) $course['tier']);
+    return techkids_owned($profile['id'] ?? null, (string) ($course['slug'] ?? ''));
+}
+
+/** True when the learner holds a current "techkids:<slug>" entitlement (bought from the cart, or granted by staff). */
+function techkids_owned(?string $learnerId, string $slug): bool
+{
+    static $cache = [];
+    if ($learnerId === null || $slug === '') {
+        return false;
+    }
+    return $cache["$learnerId|$slug"] ??= db_one('SELECT 1 AS x FROM bil_entitlements WHERE learner_id = ? AND feature = ?
+        AND starts_at <= UTC_TIMESTAMP(3) AND (expires_at IS NULL OR expires_at > UTC_TIMESTAMP(3)) LIMIT 1', [$learnerId, 'techkids:' . $slug]) !== null;
 }
 
 function techkids_course_id(string $slug): ?string

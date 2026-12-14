@@ -1,7 +1,8 @@
 <?php
 /**
  * IQSkool — TechKids course (/learn/techkids/course?slug=&m=): overview (outcomes, modules, projects) or one module
- * (lessons with code, a challenge and a 3-question quiz). Module 1 free; the rest need the course's plan tier.
+ * (lessons with code, a challenge and a 3-question quiz). Module 1 free; the rest open once the course is bought — TechKids
+ * courses are premium add-ons with a one-off fee (cart: /handlers/cart → /cart → /checkout?type=cart).
  * Roles: learner · Step 1.3
  */
 declare(strict_types=1);
@@ -21,7 +22,8 @@ dashboard_page('/learn/techkids/course', function (array $user): void {
     $en = $profile ? (techkids_enrollments_for($profile['id'])[$slug] ?? null) : null;
     $done = $en['completed_modules'] ?? [];
     $inc = techkids_included($profile, $c);
-    $upgrade = learner_upgrade_url($user, $profile, (string) $c['tier']);
+    $canBuy = learner_upgrade_url($user, $profile, (string) $c['tier']) !== null;   // an adult learner buying for themselves
+    $fee = techkids_fee_label($c['fee_minor'] ?? null);
     $m = isset($_GET['m']) ? (int) $_GET['m'] : null;
     $module = $m !== null ? ($content['modules'][$m] ?? null) : null;
 
@@ -58,7 +60,7 @@ dashboard_page('/learn/techkids/course', function (array $user): void {
         return;
     }
     if ($module !== null) {   // locked module
-        echo '<p class="alert alert--warning">' . e(t('learner.module_locked', ['tier' => ucfirst((string) $c['tier'])])) . '</p>';
+        echo '<p class="alert alert--warning">' . e(t('learner.tk_locked', ['fee' => $fee])) . '</p>';
     }
     $mods = techkids_modules($slug);
     $pct = $content ? (int) round(100 * count($done) / count($content['modules'])) : 0; ?>
@@ -67,8 +69,10 @@ dashboard_page('/learn/techkids/course', function (array $user): void {
       <h2 class="panel__title"><?= e($c['title']) ?></h2><p class="muted"><?= e($c['summary']) ?></p>
       <p><small><?= e(t('learner.runtime')) ?>: <?= e($c['runtime']) ?></small></p></div>
     <div class="hero-stats"><?php if ($content): ?><?= svg_progress($pct, t('learner.progress', ['pct' => $pct])) ?><p><strong><?= e(t('learner.progress', ['pct' => $pct])) ?></strong></p><?php endif; ?>
-      <p><?= e($inc ? t('learner.included') : t('learner.taster', ['tier' => ucfirst($c['tier'])])) ?></p>
-      <?php if (!$inc && $upgrade): ?><a class="btn btn--primary btn--sm" href="<?= e($upgrade) ?>"><?= e(t('learner.upgrade')) ?></a><?php elseif (!$inc): ?><small class="muted"><?= e(t('learner.upgrade_child')) ?></small><?php endif; ?></div>
+      <p><?= e($inc ? t('learner.tk_owned') : t('learner.tk_taster', ['fee' => $fee])) ?></p>
+      <?php if (!$inc && $canBuy && $fee !== ''): ?><form method="post" action="/handlers/cart"><?= csrf_field() ?><input type="hidden" name="action" value="add"><input type="hidden" name="course" value="<?= e($slug) ?>"><input type="hidden" name="return" value="/cart">
+        <button class="btn btn--primary btn--sm" type="submit"><?= icon('cart') ?> <?= e(t('learner.tk_add')) ?></button></form>
+      <?php elseif (!$inc): ?><small class="muted"><?= e(t('learner.tk_ask_parent')) ?></small><?php endif; ?></div>
   </section>
   <section class="panel"><h2 class="panel__title"><?= e(t('learner.what_you_learn')) ?></h2>
     <ul class="feature-list"><?php foreach ($outline['Learning outcomes'] ?? [] as $o): ?><li class="feature-list__item"><?= icon('check') ?><span><?= e($o) ?></span></li><?php endforeach; ?></ul>
@@ -79,12 +83,20 @@ dashboard_page('/learn/techkids/course', function (array $user): void {
         <div class="topic-row__body"><div><h3><?= e($mod['title']) ?></h3>
           <?php if (!empty($mod['summary'])): ?><small class="muted"><?= e($mod['summary']) ?><?= !empty($mod['minutes']) ? ' · ' . e(t('learner.topic_desc_minutes', ['n' => $mod['minutes']])) : '' ?></small><?php endif; ?></div><div class="topic-row__actions">
           <?php if (!$content): ?><span class="chip chip--draw"><?= e(t('learner.topic_soon')) ?></span>
-          <?php elseif (!$open): ?><span class="chip chip--<?= e($c['tier']) ?>"><?= icon('lock') ?> <?= e(ucfirst($c['tier'])) ?></span>
+          <?php elseif (!$open): ?><span class="chip chip--<?= e($c['tier']) ?>"><?= icon('lock') ?> <?= e(t('learner.tk_locked_chip')) ?></span>
           <?php else: ?><?php if ($passed): ?><span class="chip chip--win"><?= e(t('learner.module_passed')) ?></span><?php endif; ?>
             <a class="btn btn--<?= $passed ? 'secondary' : 'primary' ?> btn--sm" href="/learn/techkids/course?slug=<?= e($slug) ?>&amp;m=<?= e($i) ?>"><?= e(t($passed ? 'learner.module_open' : 'learner.module_start')) ?></a><?php endif; ?>
         </div></div></li>
     <?php endforeach; ?></ol></section>
-  <?php view('partials/plan-includes', ['tier' => (string) $c['tier'], 'kind' => 'course', 'upgrade' => $upgrade, 'included' => $inc, 'coming' => $mods['coming_later']]); ?>
+  <section class="panel"><h2 class="panel__title"><?= e(t('learner.price_title')) ?></h2>
+    <ul class="feature-list">
+      <li class="feature-list__item"><?= icon('gift') ?><span><strong><?= e(t('learner.price_free')) ?></strong> <?= e(t('learner.price_free_course')) ?></span></li>
+      <?php if ($fee !== ''): ?><li class="feature-list__item"><?= icon('tag') ?><span><strong><?= e(t('learner.tk_fee', ['fee' => $fee])) ?></strong> <?= e(t('learner.tk_fee_note')) ?></span></li><?php endif; ?>
+    </ul>
+    <?php if ($inc): ?><p class="alert alert--success"><?= e(t('learner.tk_owned')) ?></p><?php endif; ?>
+    <?php if (!empty($mods['coming_later'])): ?><h3><?= e(t('learner.coming_later')) ?></h3>
+      <ul class="list-plain"><?php foreach ($mods['coming_later'] as $later): ?><li class="row-card"><span><?= icon('clock') ?> <?= e($later) ?></span><span class="chip chip--draw"><?= e(t('learner.topic_soon')) ?></span></li><?php endforeach; ?></ul><?php endif; ?>
+  </section>
   <?php if (!empty($outline['Projects (Kanban milestones)'])): ?><section class="panel"><h2 class="panel__title"><?= e(t('learner.projects')) ?></h2>
     <ul class="feature-list"><?php foreach ($outline['Projects (Kanban milestones)'] as $p): ?><li class="feature-list__item"><?= icon('kanban') ?><span><?= e($p) ?></span></li><?php endforeach; ?></ul></section><?php endif; ?>
 <?php });

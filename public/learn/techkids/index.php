@@ -29,6 +29,6 @@ dashboard_page('/learn/techkids', function (array $user): void {
         <span class="chips"><span class="chip chip--<?= e($c['tier']) ?>"><?= e(ucfirst($c['tier'])) ?></span><span class="chip <?= $full ? 'chip--win' : 'chip--draw' ?>"><?= e(t($full ? 'learner.tk_full' : 'learner.tk_outline')) ?></span></span>
         <h3><?= e($c['title']) ?></h3><p class="muted"><?= e($c['summary']) ?></p>
         <small class="muted"><?= e(t('learner.ages', ['min' => $c['min_age'], 'max' => $c['max_age']])) ?> · <?= e(t('learner.weeks', ['n' => $c['duration_weeks']])) ?></small>
-        <small><?= e($inc ? t('learner.included') : t('learner.taster', ['tier' => ucfirst($c['tier'])])) ?></small></a>
+        <small><?= e($inc ? t('learner.tk_owned') : t('learner.tk_taster', ['fee' => techkids_fee_label($c['fee_minor'] ?? null)])) ?></small></a>
     <?php endforeach; ?></div></section>
 <?php });

@@ -69,7 +69,7 @@ final class PricingPageTest extends PageTestCase
         $section = substr($html, (int) $table);
         $this->assertSame(count($courses), substr_count($section, '<td class="fee-table__fee">'), 'one row per course');
         foreach ($courses as $c) {
-            $this->assertMatchesRegularExpression('#' . preg_quote(e($c['title']), '#') . '</a></th>.*?<td class="fee-table__fee"><strong>' . preg_quote(techkids_fee_label($c['fee_minor']), '#') . '</strong>#s',
+            $this->assertMatchesRegularExpression('#' . preg_quote(e($c['title']), '#') . '</a></th>.*?<td class="fee-table__fee"><strong><span data-money="' . (int) $c['fee_minor'] . '">' . preg_quote(techkids_fee_label($c['fee_minor']), '#') . '</span></strong>#s',
                 $section, "{$c['slug']} shows its own fee from the price book");
         }
         $this->assertMatchesRegularExpression('#<div class="fee-table" role="region" aria-labelledby="h-course-fees" tabindex="0">#', $html, 'the scrolling table is keyboard reachable');

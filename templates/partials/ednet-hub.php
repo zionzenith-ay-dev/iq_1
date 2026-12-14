@@ -40,6 +40,7 @@ $panels = [
         <label class="ednet-hub__tab ednet-hub__tab--<?= e($key) ?>" for="ednet-<?= e($key) ?>"><span class="ednet-hub__tab-icon" aria-hidden="true"><?= icon($ico) ?></span><span><?= e(t($label)) ?></span></label>
       <?php endforeach; ?>
     </div>
+    <hr class="tabs-rule">
     <?php foreach ($panels as $key => $p): $open = $key === $tab; ?>
     <div class="ednet-hub__panel ednet-hub__panel--<?= e($key) ?>" id="panel-<?= e($key) ?>">
       <div class="ednet-hub__hero">
