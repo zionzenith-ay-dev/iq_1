@@ -6,7 +6,7 @@
 |---|---|
 | Slug | `java` |
 | Ages | 13–18 (shown to learners in this range; band-adapted UI) |
-| Plan | Included in **Elite** (₦6,500/month); taster lessons free |
+| Course fee | **₦26,000** one-off per learner (Elite level); Module 1 free |
 | Duration | About 14 weeks at 2–3 sessions a week |
 | Runtime | Server code runner (Java 21) |
 | Certificate | IQSkool TechKids certificate (verifiable) on passing the final project |

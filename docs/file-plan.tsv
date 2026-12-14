@@ -1829,3 +1829,7 @@ public/dev/guides.php	page	0	0.7	Developer dashboard: user guides from docs/ ren
 public/dev/environment.php	page	0	0.7	Developer dashboard: environment, commands, tools and docs
 tests/Feature/Pages/StartPageTest.php	test	0	0.6	Feature test for /start
 tests/Unit/MarkdownGuideTest.php	test	0	0.7	Unit test for the guide Markdown renderer
+database/seeds/reference/tk_courses_fees.sql	seed	1	1.3	TechKids course fees: one price per course (cat_products course_addon, code techkids.<slug>)
+scripts/dev/generators/gen_tk_course_fees.py	text	1	1.3	Course fee seed generator (reference only): gen_tk_course_fees
+templates/partials/class-categories.php	template	0	0.6	StudyMate class categories (Elementary, Junior High, Senior High, A'Level)
+templates/partials/mindgames-boards.php	template	0	0.6	MindGames leaderboards: Weekly Challenge, Monthly League and Olympiad top 10 tabs

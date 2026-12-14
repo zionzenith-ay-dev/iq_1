@@ -73,7 +73,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 
 | | URL | Who | What it is for |
 |---|---|---|---|
-| ✅ | `/` | public | Home page, from the client's design: hero with typing headline and photo, partner strip, numbers band, regions, StudyMate and TechKids spotlights with photos, course library sample with level filter and a link to every course on the TechKids page, 12 TechKids skill tracks with photos, the TechKids course finder, promises and FAQ, why-these-two banner, three audiences, call to action |
+| ✅ | `/` | public | Home page, from the client's design: hero with typing headline and photo, partner strip, numbers band, regions, StudyMate and TechKids spotlights with photos, course library sample with level filter, each course's own fee and a link to the course library, 12 TechKids skill tracks with photos, promises and FAQ, why-these-two banner, three audiences, call to action |
 | ✅ | `/2fa` | staff, and adults who turned on two-step verification (signed in, 2FA pending) | Second step at sign-in: enter a TOTP code, or set up an authenticator app the first time |
 | ✅ | `/about` | public | About: mission, values, story |
 | ✅ | `/auth/oauth` | public | Start social sign-in |
@@ -119,7 +119,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/legal/refunds` | public | Legal page |
 | ✅ | `/legal/terms` | public | Legal page |
 | ✅ | `/login` | public | Sign in: email + password, or Google / Facebook / LinkedIn when configured |
-| ✅ | `/mindgames` | public | MindGames landing page: the games, what each builds, the IQSkool Olympiad as part of MindGames, how it works, safety and questions |
+| ✅ | `/mindgames` | public | MindGames landing page: the games (the IQSkool Olympiad as a special flagship card), then the leaderboards (#leaderboards: tabs for the Weekly Challenge, Monthly League and Olympiad top 10, from the database), how it works, safety and questions |
 | ✅ | `/newsletter` | public | Newsletter link page: explains the newsletter and shows a button to confirm the sign-up or to unsubscribe |
 | ✅ | `/olympiad` | public | The IQSkool Olympiad, part of MindGames: contests by age division, event pages and leaderboards |
 | ✅ | `/olympiad/event` | public | Public Olympiad event: what the contest is, who it is for, when it runs, how it is marked, sponsors, and once results are final the leaderboard (first names only) |
@@ -138,14 +138,14 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/search` | public | Search: courses, subjects, exams, Resource Hub items |
 | ✅ | `/start` | public | Start free: onboarding for free users |
 | ✅ | `/status` | public | Service status: live checks of web, database and cache |
-| ✅ | `/studymate` | public | StudyMate landing page: what you get, inside every topic (learn, practise, quiz, review), the four levels from cur_levels, the curricula topics map to (cur_frameworks), how it works and questions |
+| ✅ | `/studymate` | public | StudyMate landing page: the class categories (#levels, in place of "What you get") — Elementary, Junior High School, Senior High School and A'Level, each with its classes, ages and subjects from cur_levels — then inside every topic (learn, practise, quiz, review), the curricula topics map to (cur_frameworks), how it works and questions |
 | ✅ | `/studymate/a-level` | public | StudyMate level page: classes, ages, subjects and linked exams |
 | ✅ | `/studymate/elementary` | public | StudyMate level page: classes, ages, subjects and linked exams |
 | ✅ | `/studymate/high-school` | public | StudyMate level page: classes, ages, subjects and linked exams |
 | ✅ | `/studymate/middle-school` | public | StudyMate level page: classes, ages, subjects and linked exams |
 | ✅ | `/teachers` | public | EdNet Lab audience page: hero, problems and solutions, what you get, plans, getting started, FAQ |
-| ✅ | `/techkids` | public | TechKids landing page: the module overview, the 24 skill tracks with their photos and the courses in each (tracks without a course yet show "coming soon"), then every course (#courses, the home page's "View all courses" target) with its photo, then "What you get" (#what-you-get) |
-| ✅ | `/techkids/course` | public | TechKids course detail: ages, plan, duration, outcomes, modules, projects |
+| ✅ | `/techkids` | public | TechKids landing page: the module overview, the 24 skill tracks with their photos and the courses in each (tracks without a course yet show "coming soon"), then "What you get" (#what-you-get) |
+| ✅ | `/techkids/course` | public | TechKids course detail: ages, level, the course's own fee, duration, outcomes, modules, projects |
 | ✅ | `/techkids/courses` | public | TechKids course library with filters (plan tier, child's age, category) |
 | ✅ | `/verify-certificate` | public | Public certificate verification: checks EdNet course certificates (Ed25519 signature, not revoked or expired) and Olympiad certificates |
 | ✅ | `/verify-email` | public | Confirm an email address |

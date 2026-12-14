@@ -4,6 +4,8 @@
  * between Family, Family Plus, Teacher Pro and School. Free is not listed here: free users start at /start.
  * Prices come from the price book (cat_prices) — never hard-coded. Tenure toggle: 3 / 6 / 12 months.
  * The mini tabs are radio buttons (CSS shows the chosen panel), so they work without JavaScript.
+ * After the plans: the course fee table (#course-fees) — every TechKids course with its own one-off fee from the price book
+ * (cat_products kind course_addon, code techkids.<slug>, via techkids_courses()).
  * Roles: public · Step 0.6 · Spec: docs/billing.md §1
  */
 declare(strict_types=1);
@@ -13,8 +15,9 @@ require __DIR__ . '/../includes/bootstrap.php';
 $plans = catalog_plans_safe((string) config('app.region'));
 $individual = array_values(array_filter($plans, fn ($p) => $p['kind'] === 'plan' && $p['code'] !== 'plan.free'));
 $bulk = array_values(array_filter($plans, fn ($p) => $p['kind'] !== 'plan'));
+$fees = array_values(array_filter(site_safe(fn () => techkids_courses(), []), fn ($c) => techkids_fee_label($c['fee_minor'] ?? null) !== ''));
 
-public_page(['key' => 'pricing', 'title' => t('marketing.pricing.meta.title'), 'description' => t('marketing.pricing.meta.description')], function () use ($individual, $bulk): void { ?>
+public_page(['key' => 'pricing', 'title' => t('marketing.pricing.meta.title'), 'description' => t('marketing.pricing.meta.description')], function () use ($individual, $bulk, $fees): void { ?>
 <section class="section"><div class="container">
   <h1><?= e(t('marketing.pricing.title')) ?></h1>
   <p class="lead"><?= e(t('marketing.pricing.intro')) ?></p>
@@ -51,6 +54,32 @@ public_page(['key' => 'pricing', 'title' => t('marketing.pricing.meta.title'), '
     <p class="pricing-free"><?= icon('gift') ?> <?= e(t('marketing.pricing.free_note')) ?> <a href="/start"><?= e(t('marketing.pricing.free_link')) ?></a></p>
   <?php endif; ?>
 </div></section>
-<section class="section section--alt"><div class="container"><?php view('partials/faq-link', ['topic' => 'pricing']); ?></div></section>
+<?php if ($fees !== []): $f = 'marketing.pricing.fees'; ?>
+<section class="section section--alt course-fees" id="course-fees" aria-labelledby="h-course-fees"><div class="container">
+  <div class="section-head section-head--center">
+    <h2 id="h-course-fees"><?= e(t("$f.title")) ?></h2>
+    <p class="lead"><?= e(t("$f.lead")) ?></p>
+  </div>
+  <div class="fee-table" role="region" aria-labelledby="h-course-fees" tabindex="0">
+    <table class="table">
+      <caption class="visually-hidden"><?= e(t("$f.caption", ['n' => count($fees)])) ?></caption>
+      <thead><tr><th scope="col"><?= e(t("$f.cols.course")) ?></th><th scope="col"><?= e(t("$f.cols.level")) ?></th><th scope="col"><?= e(t("$f.cols.ages")) ?></th><th scope="col"><?= e(t("$f.cols.length")) ?></th><th scope="col" class="fee-table__fee"><?= e(t("$f.cols.fee")) ?></th></tr></thead>
+      <tbody>
+        <?php foreach ($fees as $c): ?>
+        <tr>
+          <th scope="row"><a href="/techkids/course?slug=<?= e(rawurlencode($c['slug'])) ?>"><?= e($c['title']) ?></a></th>
+          <td><span class="badge badge--<?= e($c['tier']) ?>"><?= e(t('common.tiers.' . $c['tier'])) ?></span></td>
+          <td><?= e($c['min_age']) ?>–<?= e($c['max_age']) ?></td>
+          <td><?= $c['duration_weeks'] ? e(t('marketing.course.weeks', ['n' => $c['duration_weeks']])) : '—' ?></td>
+          <td class="fee-table__fee"><strong><?= e(techkids_fee_label($c['fee_minor'])) ?></strong></td>
+        </tr>
+        <?php endforeach; ?>
+      </tbody>
+    </table>
+  </div>
+  <p class="fee-table__note"><?= icon('info') ?> <?= e(t("$f.note")) ?></p>
+</div></section>
+<?php endif; ?>
+<section class="section"><div class="container"><?php view('partials/faq-link', ['topic' => 'pricing']); ?></div></section>
 <?php view('partials/cta', ['title' => t('marketing.home.cta_title'), 'text' => t('marketing.home.cta_text')]);
 });

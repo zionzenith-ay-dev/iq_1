@@ -2165,7 +2165,7 @@ if ($mv !== null) {
 }
 $cupScore = (int) db_one('SELECT score FROM mg_wordgrid_games WHERE id = ?', [$cup36['id']])['score'];
 $wc = get('/play/tournaments')['body'];
-check('the Weekly Cup page shows the three events and counts the Cup board', str_contains($wc, 'Weekly Cup') && str_contains($wc, 'Q-Maths sprint') && str_contains($wc, 'Word Grid cup board')
+check('the Weekly Cup page shows the three events and counts the Cup board', str_contains($wc, 'Weekly Challenge') && str_contains($wc, 'Q-Maths sprint') && str_contains($wc, 'Word Grid cup board')
     && str_contains($wc, 'Chess puzzles') && mg_cup_me($wgLearner)['wordgrid'] === min(MG_CUP_WORDGRID_MAX, $cupScore));
 // Closing a week stores places and gives gold, silver and bronze with bonus XP (test only: a past week with three players).
 $pastWeek = gm_week(time() - 21 * 86400);
@@ -2186,7 +2186,7 @@ if (count($teens) === 3) {
     check('…and third place bronze', (db_one('SELECT award FROM mg_cup_results WHERE week = ? AND learner_id = ?', [$pastWeek, $teens[2]['id']])['award'] ?? null) === 'bronze');
 }
 check('closing again changes nothing', mg_cup_close_due() === 0);
-check('the public MindGames page shows Word Grid and the Weekly Cup', str_contains($mgp = get('/mindgames')['body'], 'Word Grid') && str_contains($mgp, 'Weekly Cup'));
+check('the public MindGames page shows Word Grid, the Weekly Challenge and the Monthly League', str_contains($mgp = get('/mindgames')['body'], 'Word Grid') && str_contains($mgp, 'Weekly Challenge') && str_contains($mgp, 'Monthly League'));
 
 // 37. Elementary class groups (Primary 1–2, 3–4, 5–6): gap check and a roadmap that closes earlier gaps first (step 1.2)
 echo "Elementary class groups and gap check\n";

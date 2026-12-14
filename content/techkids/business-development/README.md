@@ -6,7 +6,7 @@
 |---|---|
 | Slug | `business-development` |
 | Ages | 14–18 (shown to learners in this range; band-adapted UI) |
-| Plan | Included in **Pro** (₦4,500/month); taster lessons free |
+| Course fee | **₦13,500** one-off per learner (Pro level); Module 1 free |
 | Duration | About 10 weeks at 2–3 sessions a week |
 | Runtime | Simulations and templates (no real transactions) |
 | Certificate | IQSkool TechKids certificate (verifiable) on passing the final project |

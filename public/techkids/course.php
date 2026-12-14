@@ -1,7 +1,7 @@
 <?php
 /**
- * IQSkool — TechKids course detail (/techkids/course?slug=): ages, plan, duration, outcomes, modules, projects.
- * Roles: public · Step 0.6 · Data: tk_courses + content/techkids/<slug>/README.md outline
+ * IQSkool — TechKids course detail (/techkids/course?slug=): ages, level, the course's own fee, duration, outcomes, modules, projects.
+ * Roles: public · Step 0.6 · Data: tk_courses, its fee in the price book (cat_products techkids.<slug>) + content/techkids/<slug>/README.md outline
  */
 declare(strict_types=1);
 
@@ -24,6 +24,7 @@ public_page(['key' => 'techkids-course', 'title' => $course['title'] . ' — Tec
   <table class="table"><tbody>
     <tr><th scope="row"><?= e(t('marketing.course.ages')) ?></th><td><?= e($course['min_age']) ?>–<?= e($course['max_age']) ?></td></tr>
     <tr><th scope="row"><?= e(t('marketing.course.plan')) ?></th><td><?= e(t('common.tiers.' . $course['tier'])) ?></td></tr>
+    <?php if (($fee = techkids_fee_label($course['fee_minor'] ?? null)) !== ''): ?><tr><th scope="row"><?= e(t('marketing.techkids.fee_label')) ?></th><td><strong><?= e($fee) ?></strong> <span class="muted"><?= e(t('marketing.techkids.fee_note')) ?></span></td></tr><?php endif; ?>
     <?php if ($course['duration_weeks']): ?><tr><th scope="row"><?= e(t('marketing.course.duration')) ?></th><td><?= e(t('marketing.course.weeks', ['n' => $course['duration_weeks']])) ?></td></tr><?php endif; ?>
     <tr><th scope="row"><?= e(t('marketing.course.runtime')) ?></th><td><?= e($course['runtime']) ?></td></tr>
   </tbody></table>
@@ -34,11 +35,11 @@ public_page(['key' => 'techkids-course', 'title' => $course['title'] . ' — Tec
   <?php foreach (['Learning outcomes', 'Projects (Kanban milestones)'] as $section): if (empty($outline[$section])) { continue; } ?>
     <div class="card card--feature"><h2 class="card__title"><?= e($section) ?></h2><?php view('partials/checklist', ['items' => $outline[$section]]); ?></div>
   <?php endforeach; ?>
-  <?php $price = $course['tier'] === 'free' ? null : site_safe(fn () => plan_price_summary((string) $course['tier']), null); if ($price): ?>
+  <?php if (($fee = techkids_fee_label($course['fee_minor'] ?? null)) !== ''): ?>
     <div class="card card--feature"><h2 class="card__title"><?= e(t('learner.price_title')) ?></h2>
-      <p><strong><?= e($price['name']) ?></strong> — <?= e(t('learner.price_monthly', ['amount' => format_money($price['monthly'])])) ?></p>
-      <p class="muted"><?= e(implode(' · ', array_map(fn ($m, $a) => t('learner.price_term', ['n' => $m, 'amount' => format_money($a)]), array_keys($price['terms']), $price['terms']))) ?></p>
-      <p><?= e(t('learner.price_free') . ' ' . t('learner.price_free_course')) ?></p></div>
+      <p class="course-fee"><strong><?= e($fee) ?></strong> <span class="muted"><?= e(t('marketing.techkids.fee_note')) ?></span></p>
+      <p><?= e(t('learner.price_free') . ' ' . t('learner.price_free_course')) ?></p>
+      <p><a href="/pricing#course-fees"><?= e(t('marketing.techkids.fees.link')) ?></a></p></div>
   <?php endif; ?>
 </div></section>
 <?php $mods = techkids_modules($course['slug']); if ($mods['modules']): ?>

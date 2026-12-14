@@ -1,23 +1,17 @@
 <?php
 /**
- * IQSkool — MindGames landing page (/mindgames): the games, what each builds, the IQSkool Olympiad as part of
- * MindGames, how it works, safety and questions.
- * Roles: public · Step 0.6 · Copy: lang/en/marketing.php (mindgames)
+ * IQSkool — MindGames landing page (/mindgames): the games (the IQSkool Olympiad as a special flagship card), then the
+ * leaderboards (#leaderboards: tabs for the Weekly Challenge, Monthly League and Olympiad top 10, from the database),
+ * how it works, safety and questions.
+ * Roles: public · Step 0.6 · Copy: lang/en/marketing.php (mindgames) · Boards: mg_public_boards(), partials/mindgames-boards
  */
 declare(strict_types=1);
 
 require __DIR__ . '/../includes/bootstrap.php';
 
-public_page(['key' => 'mindgames', 'title' => t('marketing.mindgames.meta.title'), 'description' => t('marketing.mindgames.meta.description')], function (): void {
-    view('sections/module-landing', ['code' => 'mindgames', 'copyKey' => 'mindgames', 'extra' => function (): void { ?>
-  <section class="section" id="skills" aria-labelledby="h-skills"><div class="container">
-    <div class="section-head section-head--center"><h2 id="h-skills"><?= e(t('marketing.mindgames.skills_title')) ?></h2></div>
-    <?php view('partials/feature-grid', ['items' => t_list('marketing.mindgames.skills')]); ?>
-  </div></section>
-  <section class="section section--alt" aria-labelledby="mg-olympiad"><div class="container">
-    <h2 id="mg-olympiad"><span aria-hidden="true">🏆</span> <?= e(t('marketing.mindgames.olympiad_title')) ?></h2>
-    <p class="lead"><?= e(t('marketing.mindgames.olympiad_text')) ?></p>
-    <p class="hero__actions"><a class="btn btn--primary" href="/olympiad"><?= e(t('marketing.mindgames.olympiad_cta')) ?></a> <a class="btn btn--secondary" href="/leaderboard"><?= e(t('marketing.mindgames.olympiad_board')) ?></a></p>
-  </div></section>
-<?php }]);
+$boards = site_safe(fn () => mg_public_boards(), []);
+public_page(['key' => 'mindgames', 'title' => t('marketing.mindgames.meta.title'), 'description' => t('marketing.mindgames.meta.description')], function () use ($boards): void {
+    view('sections/module-landing', ['code' => 'mindgames', 'copyKey' => 'mindgames', 'extra' => function () use ($boards): void {
+        view('partials/mindgames-boards', ['boards' => $boards]);
+    }]);
 });

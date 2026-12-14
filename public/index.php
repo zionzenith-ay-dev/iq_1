@@ -2,8 +2,8 @@
 /**
  * IQSkool — Home page (/), from the client's design (docs/design/home-page-client-approved-v2.html and the later full-page
  * mock-up): hero with typing headline and photo, partner strip, numbers band, regions, StudyMate and TechKids spotlights
- * with photos, course library sample with level filter and a link to every course on the TechKids page, 12 TechKids skill
- * tracks with photos (the roadmap moved to /roadmap), the TechKids course finder (plans and prices live on /pricing), promises and FAQ, why-these-two banner, three audiences, call to action.
+ * with photos, course library sample with level filter, each course's own fee and a link to the course library, 12 TechKids
+ * skill tracks with photos (the roadmap moved to /roadmap), promises and FAQ, why-these-two banner, three audiences, call to action.
  * Photos: config/home_photos.php and config/techkids_tracks.php, self-hosted by scripts/fetch-course-images.php
  * (partials/photo falls back to the illustrations in assets/img/home/).
  * Roles: public · Copy: lang/en/marketing.php (home) · Styles: assets/css/home.css · Script: assets/js/home.js
@@ -84,7 +84,7 @@ public_page(['key' => 'home', 'title' => t('marketing.home.meta.title'), 'descri
   </div>
 </div>
 
-<?php foreach (['studymate' => ['/studymate', '/studymate#levels', 'play', 'info'], 'techkids' => ['/techkids', '/techkids#courses', 'play', 'info']] as $code => [$primary, $secondary, $iconA, $iconB]):
+<?php foreach (['studymate' => ['/studymate', '/studymate#levels', 'play', 'info'], 'techkids' => ['/techkids', '/techkids/courses', 'play', 'info']] as $code => [$primary, $secondary, $iconA, $iconB]):
     $k = "$h.$code"; ?>
 <section class="section spotlight spotlight--<?= e($code) ?><?= $code === 'techkids' ? ' section--alt' : '' ?>" id="<?= e($code) ?>" aria-labelledby="h-<?= e($code) ?>">
   <div class="container spotlight__grid">
@@ -123,7 +123,7 @@ public_page(['key' => 'home', 'title' => t('marketing.home.meta.title'), 'descri
       <div class="course-filter" role="group" aria-label="<?= e(t("$h.courses.filter_label")) ?>" data-course-filter hidden>
         <?php foreach (t_list("$h.courses.levels") as $level => $label): ?><button type="button" data-level="<?= e($level) ?>" aria-pressed="<?= $level === 'all' ? 'true' : 'false' ?>"><?= e($label) ?></button><?php endforeach; ?>
       </div>
-      <p class="center"><a class="btn btn--outline-sky btn--sm" href="/techkids#courses"><?= icon('grid') ?><?= e(t("$h.courses.all")) ?></a></p>
+      <p class="center"><a class="btn btn--outline-sky btn--sm" href="/techkids/courses"><?= icon('grid') ?><?= e(t("$h.courses.all")) ?></a></p>
       <ul class="course-grid">
         <?php foreach ($featured as $c): $level = HOME_LEVELS[$c['tier']] ?? 'beginner'; $ribbon = t_list("$h.courses.ribbons")[$c['slug']] ?? ''; ?>
           <li data-level="<?= e($level) ?>">
@@ -142,7 +142,7 @@ public_page(['key' => 'home', 'title' => t('marketing.home.meta.title'), 'descri
                 <span class="course-tile__text"><?= e($c['summary']) ?></span>
                 <span class="course-tile__meta">
                   <span><?= icon('clock') ?><?= e($c['duration_weeks'] ? t('marketing.course.weeks', ['n' => $c['duration_weeks']]) : t('marketing.course.duration')) ?></span>
-                  <span><?= icon('tag') ?><?= e(t("$h.courses.plan", ['tier' => t('common.tiers.' . $c['tier'])])) ?></span>
+                  <?php if (($fee = techkids_fee_label($c['fee_minor'] ?? null)) !== ''): ?><span><?= icon('tag') ?><?= e(t("$h.courses.fee", ['fee' => $fee])) ?></span><?php endif; ?>
                 </span>
               </span>
             </a>
@@ -150,7 +150,7 @@ public_page(['key' => 'home', 'title' => t('marketing.home.meta.title'), 'descri
         <?php endforeach; ?>
       </ul>
       <p class="course-grid__also"><?= icon('info') ?><strong><?= e(t("$h.courses.also_label")) ?></strong> <?= e(t("$h.courses.also")) ?></p>
-      <p class="center"><a class="btn btn--sky btn--lg" href="/techkids#courses"><?= icon('award') ?><?= e(t("$h.courses.all")) ?></a></p>
+      <p class="center"><a class="btn btn--sky btn--lg" href="/techkids/courses"><?= icon('award') ?><?= e(t("$h.courses.all")) ?></a></p>
     <?php endif; ?>
   </div>
 </section>
@@ -167,36 +167,6 @@ public_page(['key' => 'home', 'title' => t('marketing.home.meta.title'), 'descri
       foreach (array_slice(techkids_tracks(), 0, HOME_TRACKS, true) as $key => $track) { view('partials/track-card', ['key' => $key, 'track' => $track, 'bySlug' => $bySlug]); } ?>
     </ul>
     <p class="center home-tracks__all"><a class="btn btn--gradient btn--lg" href="/techkids#tracks"><?= e(t("$h.tracks.all")) ?> <span aria-hidden="true">→</span></a></p>
-  </div>
-</section>
-
-<section class="section home-finder" id="finder" aria-labelledby="h-finder">
-  <div class="container">
-    <form class="finder" method="get" action="/techkids/courses" aria-labelledby="h-finder">
-      <div class="finder__intro">
-        <h2 id="h-finder"><?= icon('zap') ?><?= e(t("$h.pricing.finder_title")) ?></h2>
-        <p><?= e(t("$h.pricing.finder_lead")) ?></p>
-      </div>
-      <div class="finder__fields">
-        <div class="field"><label for="finder-age"><?= e(t("$h.pricing.finder_age")) ?></label>
-          <select id="finder-age" name="age"><option value=""><?= e(t("$h.pricing.finder_any")) ?></option>
-            <?php for ($a = 5; $a <= 18; $a++): ?><option value="<?= $a ?>"><?= $a ?></option><?php endfor; ?>
-          </select></div>
-        <div class="field"><label for="finder-tier"><?= e(t("$h.pricing.finder_plan")) ?></label>
-          <select id="finder-tier" name="tier"><option value=""><?= e(t("$h.pricing.finder_any")) ?></option>
-            <?php foreach (TECHKIDS_TIERS as $tr): ?><option value="<?= e($tr) ?>"><?= e(t('common.tiers.' . $tr)) ?></option><?php endforeach; ?>
-          </select></div>
-        <?php if ($courses !== []): ?>
-        <div class="field"><label for="finder-course"><?= e(t("$h.pricing.finder_course")) ?></label>
-          <select id="finder-course" name="slug"><option value="">—</option>
-            <?php foreach ($courses as $c): ?><option value="<?= e($c['slug']) ?>"><?= e($c['title']) ?></option><?php endforeach; ?>
-          </select></div>
-        <?php endif; ?>
-        <button class="btn btn--gradient" type="submit"><span aria-hidden="true">→</span> <?= e(t("$h.pricing.finder_submit")) ?></button>
-      </div>
-      <p class="finder__list"><a href="/techkids/courses"><?= icon('list') ?><?= e(t("$h.pricing.finder_list")) ?></a></p>
-    </form>
-
   </div>
 </section>
 

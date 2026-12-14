@@ -150,21 +150,6 @@
 .next-card--waitlist .btn { align-self: flex-start; }
 .next-card__icon { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 14px; background: var(--g-btn); color: #fff; }
 
-/* TechKids course finder (prices are on /pricing) */
-.home-finder .finder { margin-bottom: 0; }
-.finder { padding: var(--sp-5) var(--sp-6); margin: 0 auto var(--sp-6); max-width: 1000px; border-radius: var(--radius); background: var(--c-bg); border: 1px solid var(--c-border); box-shadow: var(--shadow-lg); }
-.finder__intro { text-align: center; margin-bottom: var(--sp-4); }
-.finder__intro h2 { font-size: var(--fs-lg); display: inline-flex; align-items: center; gap: var(--sp-2); margin: 0 0 var(--sp-1); }
-.finder__intro h2 .icon { color: #7c3aed; fill: currentColor; }
-.finder__intro p { margin: 0; color: var(--c-muted); font-size: var(--fs-sm); }
-.finder__fields { display: grid; gap: var(--sp-4); align-items: end; }
-@media (min-width: 760px) { .finder__fields { grid-template-columns: 1fr 1fr 1.6fr auto; } }
-.finder .field { margin: 0; }
-.finder label { font-size: .72rem; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: var(--c-muted); }
-.finder select { width: 100%; }
-.finder__list { text-align: center; margin: var(--sp-4) 0 0; font-size: var(--fs-sm); }
-.finder__list a { display: inline-flex; align-items: center; gap: var(--sp-1); color: var(--c-sky-strong); }
-.finder__list .icon { width: 16px; height: 16px; }
 .home-tracks__all { margin-top: var(--sp-6); }
 #whats-next h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); }
 

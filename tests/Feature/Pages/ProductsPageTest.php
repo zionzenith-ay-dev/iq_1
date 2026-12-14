@@ -19,7 +19,7 @@ final class ProductsPageTest extends PageTestCase
             $this->assertStringContainsString('id="' . $code . '"', $html, $code);
             $this->assertStringContainsString('href="#' . $code . '"', $html, "jump link $code");
             $this->assertStringContainsString(self::copy("common.modules.$code.description"), $html);
-            $this->assertStringContainsString(self::copy("marketing.$code.plans"), $html);
+            $this->assertStringContainsString(self::copy(is_string(trans_raw("marketing.$code.plans")) ? "marketing.$code.plans" : "marketing.$code.fees.text"), $html, 'plans, or (TechKids) its own course fees');
             $this->assertStringContainsString('href="' . e(site_module($code)['url']) . '"', $html);
         }
         $header = substr($html, (int) strpos($html, '<header'), (int) strpos($html, '<main') - (int) strpos($html, '<header'));

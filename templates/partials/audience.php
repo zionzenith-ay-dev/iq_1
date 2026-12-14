@@ -53,7 +53,7 @@ $monthly = array_filter($plans, fn ($p) => $p['code'] !== 'seat.school') !== [];
   <div class="price-grid price-grid--audience price-grid--n<?= count($plans) ?>">
     <?php foreach ($plans as $i => $plan) { view('partials/price-card', ['plan' => $plan, 'featured' => $i === 0]); } ?>
   </div>
-  <p class="center"><a class="card__link" href="/pricing"><?= e(t('marketing.home.pricing.all')) ?> <span aria-hidden="true">→</span></a></p>
+  <p class="center"><a class="card__link" href="/pricing"><?= e(t('marketing.pricing.compare')) ?> <span aria-hidden="true">→</span></a></p>
 </div></section>
 <?php view('partials/journey', ['c' => "$c.engage"]); ?>
 <section class="section section--alt"><div class="container grid grid--2">

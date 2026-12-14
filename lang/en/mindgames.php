@@ -5,7 +5,7 @@ declare(strict_types=1);
 return [
     'hub_title' => 'MindGames', 'hub_lead' => 'Chess, Word Duel, the IQ Ninja games, the League and the IQSkool Olympiad: brain games that build real skills — no chat, no strangers.',
     'sections' => 'MindGames sections', 'ninja' => 'IQ Ninja', 'ninja_lead' => 'Quick skill games for maths, coding, spelling, words and languages.',
-    'league' => 'League', 'league_lead' => 'Compete every week with learners your age: the Weekly Cup tournament and weekly XP leagues.', 'leagues_open' => 'Go to the leagues',
+    'league' => 'League', 'league_lead' => 'Compete every week with learners your age: the Weekly Challenge tournament and weekly XP leagues.', 'leagues_open' => 'Go to the leagues',
     'wordduel_lead' => 'IQSkool’s own word board game: take turns with the computer to build words, using bonus squares to score big.',
     'olympiad_annual' => 'The annual Olympiad: qualifier rounds through the season, then the national final ({n} open or coming for you).',
     'olympiad_special' => 'Special competitions for special days and events ({n} open or coming for you).',
@@ -16,7 +16,7 @@ return [
     'qlang' => 'Q-Lang', 'qlang_lead' => 'Flashcards for phonics, French, Yoruba, Igbo and Hausa.',
     'leagues' => 'Leagues', 'leagues_lead' => 'Weekly XP leagues with learners your age: move up from Bronze to Diamond.',
     'wordgrid_lead' => 'IQSkool’s own word board game: build words across and down from seven tiles.',
-    'cup_lead' => 'The weekly tournament for your age group: Q-Maths sprint, Word Grid cup board and chess puzzles. Top three win gold, silver and bronze.', 'cup_open' => 'Go to the Weekly Cup',
+    'cup_lead' => 'The weekly tournament for your age group: Q-Maths sprint, Word Grid cup board and chess puzzles. Top three win gold, silver and bronze.', 'cup_open' => 'Go to the Weekly Challenge',
     'chess' => 'Chess', 'chess_lead' => 'Play the computer at your level and solve checkmate puzzles.', 'puzzles' => 'Chess puzzles',
     'qmaths' => 'Q-Maths Quest', 'qmaths_lead' => 'Quick mental maths in five worlds. Earn stars to open the next level.',
     'play' => 'Play', 'coming' => 'Coming with {step}', 'coming_live' => 'Live games, leagues and tournaments arrive with the realtime server.',

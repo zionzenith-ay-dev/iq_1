@@ -6,7 +6,7 @@
 |---|---|
 | Slug | `sysadmin` |
 | Ages | 15–18 (shown to learners in this range; band-adapted UI) |
-| Plan | Included in **Genius** (₦9,000/month); taster lessons free |
+| Course fee | **₦27,000** one-off per learner (Genius level); Module 1 free |
 | Duration | About 12 weeks at 2–3 sessions a week |
 | Runtime | Sandboxed Linux containers |
 | Certificate | IQSkool TechKids certificate (verifiable) on passing the final project |

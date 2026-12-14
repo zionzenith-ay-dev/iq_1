@@ -2,12 +2,12 @@
 /**
  * IQSkool — Feature test for /: the home page from the second client-approved design shows the typing hero with its
  * illustration, partner strip, numbers band, regions, StudyMate and TechKids spotlights, the course library sample with a
- * level filter and a link to every course on the TechKids page, what's next, the course finder (no price cards: they live on /pricing), promises and a link to the FAQ page, the why-these-two
+ * level filter, each course's own fee and a link to the course library, what's next (no course finder and no price cards: they live on /pricing), promises and a link to the FAQ page, the why-these-two
  * banner, three audiences and the call to action; every home image is self-hosted and exists; the header has the home
  * icon, then StudyMate, MindGames, TechKids, Resources, Pricing and the EdNet menu (Parents, Schools, Teachers; no "Ed-Tech",
  * "For", "Hub" or Products), a search icon, the light/dark theme switch (light by default) and the social bar; the footer has
  * a one-line newsletter, Products (Q-fit Academy and the other new features, but not the main-menu products), Services,
- * Company (with the FAQ) and Contact us with a dialable phone link (and no search link); the header has the Q-fit Academy belt icon. Also: the finder's ?slug= jump and the newsletter ?email= prefill.
+ * Company (with the FAQ) and Contact us with a dialable phone link (and no search link); the header has the Q-fit Academy belt icon. Also: the course library's ?slug= jump and the newsletter ?email= prefill.
  * Renders the real page (tests/Support/PageClient.php) and runs the shared layout checks.
  */
 declare(strict_types=1);
@@ -22,7 +22,7 @@ final class HomePageTest extends PageTestCase
     {
         $html = $this->assertHtmlPage($this->page('/'), 200, self::copy('marketing.home.meta.title'));
         foreach (['hero.title', 'hero.subtitle', 'hero.badge', 'partner.cta', 'stats_title', 'regions.lead', 'studymate.title', 'techkids.title',
-                  'courses.title', 'tracks.title', 'pricing.finder_title', 'promises.title',
+                  'courses.title', 'tracks.title', 'promises.title',
                   'why.title', 'audiences.title', 'cta_title'] as $k) {
             $this->assertStringContainsString(self::copy("marketing.home.$k"), $html, $k);
         }
@@ -70,7 +70,7 @@ final class HomePageTest extends PageTestCase
     public function test_twelve_skill_tracks_with_photos(): void
     {
         $html = $this->page('/')['html'];
-        $section = substr($html, (int) strpos($html, 'id="tracks"'), (int) strpos($html, 'id="finder"') - (int) strpos($html, 'id="tracks"'));
+        $section = substr($html, (int) strpos($html, 'id="tracks"'), (int) strpos($html, 'home-trust') - (int) strpos($html, 'id="tracks"'));
         $this->assertSame(12, substr_count($section, 'class="track-card"'));
         foreach (array_slice(array_keys(techkids_tracks()), 0, 12) as $key) {
             $this->assertStringContainsString('id="track-' . $key . '"', $section);
@@ -96,19 +96,22 @@ final class HomePageTest extends PageTestCase
         foreach (['beginner', 'intermediate', 'advanced'] as $level) {
             $this->assertStringContainsString('<li data-level="' . $level . '">', $html);
         }
-        $this->assertStringContainsString('href="/techkids#courses"', $html, '"View all courses" goes to every course on the TechKids page');
+        $this->assertStringContainsString('href="/techkids/courses"', $html, '"View all courses" goes to the course library');
+        $this->assertStringNotContainsString('/techkids#courses', $html, 'the TechKids page has no #courses section any more');
+        if (db_available()) {
+            $this->assertSame(9, preg_match_all('#₦[0-9,]+ course</span>#u', substr($html, (int) strpos($html, 'class="course-grid"'))), 'each tile shows the course\'s own fee');
+        }
         $this->assertStringNotContainsString('<dialog', $html);
         preg_match_all('#<img src="([^"]+)"#', substr($html, (int) strpos($html, 'class="course-grid"')), $m);
         $this->assertCount(9, array_unique(array_slice($m[1], 0, 9)), 'each featured course has its own photo');
     }
 
-    public function test_course_finder_but_no_price_cards(): void
+    public function test_no_course_finder_and_no_price_cards(): void
     {
         $html = $this->page('/')['html'];
-        $this->assertStringContainsString('id="finder"', $html);
-        $this->assertStringContainsString('<h2 id="h-finder">', $html);
-        $this->assertForm($html, '/techkids/courses', ['age', 'tier'], 'get');
-        $this->assertLabelsMatchFields($html);
+        $this->assertStringNotContainsString('id="finder"', $html, '"Find the right courses" was removed (PL-061)');
+        $this->assertStringNotContainsString('<form class="finder"', $html);
+        $this->assertNull(trans_raw('marketing.home.pricing'));
         $this->assertStringNotContainsString('id="pricing"', $html, 'the price section moved to /pricing');
         $this->assertStringNotContainsString('price-card', $html, 'no plan cards on the home page');
         $this->assertStringContainsString('<a class="site-nav__link" href="/pricing"', $html, 'the nav links to the full pricing page');

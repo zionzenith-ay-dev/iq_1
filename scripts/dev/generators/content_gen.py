@@ -10,7 +10,7 @@ def w(p,s): Path(p).write_text(s)
 for slug,title,lo,hi,tier in sc.TECHKIDS_COURSES:
     weeks,rt,outs,mods,projs=TK[slug]
     s=f"# TechKids course: {title}\n\n"+HDR
-    s+=f"| Field | Value |\n|---|---|\n| Slug | `{slug}` |\n| Ages | {lo}–{hi} (shown to learners in this range; band-adapted UI) |\n| Plan | Included in **{tier.title()}** (₦{ {'pro':'4,500','elite':'6,500','genius':'9,000'}[tier] }/month); taster lessons free |\n| Duration | About {weeks} weeks at 2–3 sessions a week |\n| Runtime | {rt} |\n| Certificate | IQSkool TechKids certificate (verifiable) on passing the final project |\n\n"
+    s+=f"| Field | Value |\n|---|---|\n| Slug | `{slug}` |\n| Ages | {lo}–{hi} (shown to learners in this range; band-adapted UI) |\n| Course fee | **₦{ {'pro':4500,'elite':6500,'genius':9000}[tier]*-(-weeks//4):,}** one-off per learner ({tier.title()} level); Module 1 free |\n| Duration | About {weeks} weeks at 2–3 sessions a week |\n| Runtime | {rt} |\n| Certificate | IQSkool TechKids certificate (verifiable) on passing the final project |\n\n"
     s+="## Learning outcomes\n\n"+"".join(f"- {o}\n" for o in outs)
     s+="\n## Modules\n\n"+"".join(f"{i}. {m}\n" for i,m in enumerate(mods,1))
     s+="\nEach module: short lessons, guided exercises with visible tests (hidden tests on the server), a quiz, and a badge.\n"

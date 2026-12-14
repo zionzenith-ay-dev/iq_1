@@ -44,7 +44,7 @@ return [
     'wg_play' => 'Play word', 'wg_swap' => 'Swap all tiles (uses a turn)', 'wg_finish' => 'End game', 'wg_turn' => 'Turn {n} of {max}', 'wg_score' => 'Score: {n}',
     'wg_tiles_left' => '{n} tiles left in the bag', 'wg_values' => 'Letter values', 'wg_moves' => 'Moves', 'wg_swapped' => 'swapped tiles',
     'wg_ok' => '{words} — {n} points!', 'wg_swap_ok' => 'New tiles. Your turn is used.', 'wg_over' => 'Game over: {n} points.', 'wg_best' => 'Best score: {n}',
-    'wg_cup_note' => 'Cup board: everyone in your age group gets the same tiles this week, and you get one go. Your score counts in the Weekly Cup.',
+    'wg_cup_note' => 'Cup board: everyone in your age group gets the same tiles this week, and you get one go. Your score counts in the Weekly Challenge.',
     'wg_reasons' => ['format' => 'Type a word of 3 to 7 letters and choose across or down.', 'off_board' => 'That word would run off the board.', 'not_word' => 'That isn’t in our word list.',
         'clash' => 'A letter on the board doesn’t match your word.', 'no_tiles' => 'You don’t have the tiles for that word (and it must use at least one of yours).',
         'not_connected' => 'Your word must touch or cross a word already on the board.', 'extends' => 'Your word runs into letters before or after it — try the whole word.',
@@ -60,13 +60,13 @@ return [
     'wd_over' => ['won' => 'You won {me} to {cpu}! Well played.', 'lost' => 'The computer won {cpu} to {me}. Try again!', 'draw' => 'A draw: {me} each.'],
     'wd_who' => ['me' => 'You', 'cpu' => 'Computer'], 'wd_swapped' => 'swapped tiles', 'wd_passed' => 'passed', 'wd_moves' => 'Moves',
     'wd_history' => 'Recent duels', 'wd_no_moves' => 'No moves yet: you go first.', 'wd_no_history' => 'No finished duels yet.', 'wd_vs' => '{me}–{cpu} vs {level}', 'wd_results' => ['won' => 'Won', 'lost' => 'Lost', 'draw' => 'Draw'],
-    // The Weekly Cup
-    'cup_title' => 'Weekly Cup', 'cup_lead' => 'MindGames’ weekly tournament for your age group. Three events count: the Q-Maths sprint, the Word Grid cup board and chess puzzles you solve this week. The top three on Monday win gold, silver and bronze with bonus XP.',
+    // The Weekly Challenge
+    'cup_title' => 'Weekly Challenge', 'cup_lead' => 'MindGames’ weekly tournament for your age group. Three events count: the Q-Maths sprint, the Word Grid cup board and chess puzzles you solve this week. The top three on Monday win gold, silver and bronze with bonus XP.',
     'cup_closes' => 'This week’s Cup closes {date} UTC', 'cup_events' => 'This week’s events', 'cup_my_points' => 'Your Cup points: {n}', 'cup_place' => 'You are {n} in your age group',
     'cup_event_sprint' => 'Q-Maths sprint', 'cup_event_sprint_lead' => '10 points for each right answer (one go, ten minutes).',
     'cup_event_wordgrid' => 'Word Grid cup board', 'cup_event_wordgrid_lead' => 'Your cup board score counts (up to {max}).', 'cup_play_board' => 'Play the cup board',
     'cup_event_puzzles' => 'Chess puzzles', 'cup_event_puzzles_lead' => '10 points for each puzzle solved this week (up to {max}).', 'cup_solve' => 'Solve puzzles',
     'cup_points' => 'Points', 'cup_standings' => 'Cup standings', 'cup_last_week' => 'Last week’s winners', 'cup_no_winners' => 'No winners yet — this could be you next week.',
     'cup_history' => 'My Cup results', 'cup_no_history' => 'No finished Cups yet.', 'cup_awards' => ['gold' => 'Gold', 'silver' => 'Silver', 'bronze' => 'Bronze'],
-    'cup_award_title' => 'You won {award} in the Weekly Cup!', 'cup_award_body' => 'Week {week}: well done — bonus XP added: {xp}.', 'cup_events_short' => 'Sprint {s} · Word Grid {w} · Puzzles {p}',
+    'cup_award_title' => 'You won {award} in the Weekly Challenge!', 'cup_award_body' => 'Week {week}: well done — bonus XP added: {xp}.', 'cup_events_short' => 'Sprint {s} · Word Grid {w} · Puzzles {p}',
 ];

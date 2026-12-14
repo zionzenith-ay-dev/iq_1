@@ -1,12 +1,16 @@
 <?php
 /**
  * IQSkool — TechKids courses. Public catalogue reads now (step 0.6); labs, projects and portfolio in step 1.3.
- * Courses are included in the matching plan tier (Pro ₦4,500, Elite ₦6,500, Genius ₦9,000).
+ * Each course has its own one-off fee in the price book (cat_products kind course_addon, code techkids.<slug>).
  * Spec: docs/ARCHITECTURE.md §8.2 · content/techkids/
  */
 declare(strict_types=1);
 
 const TECHKIDS_TIERS = ['free', 'pro', 'elite', 'genius'];
+/** The course's current NG fee in kobo from the price book (null when it has none); selected as fee_minor. */
+const TECHKIDS_FEE_SQL = "(SELECT pr.amount_minor FROM cat_products p JOIN cat_prices pr ON pr.product_id = p.id AND pr.region_code = 'NG' AND pr.billing_interval = 'one_time'
+            AND pr.active_from <= UTC_TIMESTAMP() AND (pr.active_to IS NULL OR pr.active_to > UTC_TIMESTAMP())
+          WHERE p.code = CONCAT('techkids.', tk_courses.slug) AND p.active = 1 ORDER BY pr.active_from DESC LIMIT 1) AS fee_minor";
 /** IQSkool's own illustrations (public/assets/img/home/), shown when a course photo cannot load. */
 const TECHKIDS_ILLUSTRATIONS = [
     'scratch' => 'course-scratch', 'digital-marketing' => 'course-digital-marketing', 'python' => 'course-python',
@@ -102,7 +106,7 @@ function techkids_course_image(string $slug): array
 /** Published courses, optionally filtered by tier, age and category. */
 function techkids_courses(?string $tier = null, ?int $age = null, ?string $category = null): array
 {
-    $sql = "SELECT slug, title, summary, category, tier, min_age, max_age, duration_weeks, runtime, photo_url FROM tk_courses WHERE status = 'published'";
+    $sql = 'SELECT slug, title, summary, category, tier, min_age, max_age, duration_weeks, runtime, photo_url, ' . TECHKIDS_FEE_SQL . " FROM tk_courses WHERE status = 'published'";
     $params = [];
     if ($tier !== null && in_array($tier, TECHKIDS_TIERS, true)) {
         $sql .= ' AND tier = ?';
@@ -119,9 +123,15 @@ function techkids_courses(?string $tier = null, ?int $age = null, ?string $categ
     return db_all($sql . ' ORDER BY sort_order, title', $params);
 }
 
+/** A course fee in kobo as "₦13,500"; '' when the course has no fee in the price book. */
+function techkids_fee_label(mixed $feeMinor): string
+{
+    return is_numeric($feeMinor) ? '₦' . number_format(intdiv((int) $feeMinor, 100)) : '';
+}
+
 function techkids_course(string $slug): ?array
 {
-    return db_one("SELECT slug, title, summary, category, tier, min_age, max_age, duration_weeks, runtime FROM tk_courses WHERE slug = ? AND status = 'published'", [$slug]);
+    return db_one('SELECT slug, title, summary, category, tier, min_age, max_age, duration_weeks, runtime, ' . TECHKIDS_FEE_SQL . " FROM tk_courses WHERE slug = ? AND status = 'published'", [$slug]);
 }
 
 /** Outline sections from content/techkids/<slug>/README.md (outcomes, modules, projects). */

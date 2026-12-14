@@ -6,7 +6,7 @@
 |---|---|
 | Slug | `computer-literacy` |
 | Ages | 8–18 (shown to learners in this range; band-adapted UI) |
-| Plan | Included in **Pro** (₦4,500/month); taster lessons free |
+| Course fee | **₦9,000** one-off per learner (Pro level); Module 1 free |
 | Duration | About 8 weeks at 2–3 sessions a week |
 | Runtime | Browser simulations + office suite files |
 | Certificate | IQSkool TechKids certificate (verifiable) on passing the final project |

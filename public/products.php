@@ -30,7 +30,8 @@ public_page(['key' => 'products', 'title' => t('marketing.products.meta.title'),
       <p class="eyebrow"><?php if (!empty($m['parent'])): ?><?= e(t('marketing.products.part_of', ['name' => t('common.modules.' . $m['parent'] . '.name')])) ?> · <?php endif; ?><?= e(t('marketing.products.launch', ['when' => t("marketing.$code.when")])) ?></p>
       <h2 id="h-<?= e($code) ?>"><?= e($name) ?> <span class="product-block__tagline">— <?= e(t("common.modules.$code.tagline")) ?></span></h2>
       <p class="lead"><?= e(t("common.modules.$code.description")) ?></p>
-      <p><strong><?= e(t('marketing.products.included')) ?>:</strong> <?= e(t("marketing.$code.plans")) ?></p>
+      <?php if (is_string(trans_raw("marketing.$code.plans"))): ?><p><strong><?= e(t('marketing.products.included')) ?>:</strong> <?= e(t("marketing.$code.plans")) ?></p>
+      <?php elseif (is_array(trans_raw("marketing.$code.fees"))): ?><p><strong><?= e(t("marketing.$code.fees.title")) ?>:</strong> <?= e(t("marketing.$code.fees.text")) ?> <a href="<?= e(t("marketing.$code.fees.href")) ?>"><?= e(t("marketing.$code.fees.link")) ?></a></p><?php endif; ?>
       <div class="hero__actions">
         <a class="btn btn--primary" href="<?= e($m['url']) ?>"><?= e(t('marketing.products.explore', ['name' => $name])) ?></a>
         <a class="btn btn--secondary" href="/pricing"><?= e(t('common.actions.see_pricing')) ?></a>

@@ -6,6 +6,10 @@
 ## Unreleased
 
 ### Added
+- **TechKids course fees:** every TechKids course has its own one-off fee in the price book (`techkids.<slug>`, proposed amounts to confirm), shown on course cards, course pages, home tiles and a new course fee table on `/pricing`. The TechKids page no longer has the course library section or the "Included in" plans line.
+- **StudyMate class categories:** Elementary, Junior High School, Senior High School and A'Level cards replace "What you get".
+- **MindGames leaderboards and flagship card:** tabbed top-10 boards for the Weekly Challenge, Monthly League and Olympiad from real results; the IQSkool Olympiad is a special flagship card. "Weekly Cup" is now "Weekly Challenge", "Word-tile game" is now "Monthly League", and "What each game builds" is removed.
+- **Home page:** the "Find the right courses" finder is removed.
 - **Start Free and free onboarding:** the header button now says "Start Free" and opens a new `/start` page with a limited launch offer, what the free account includes and the four onboarding steps.
 - **One-row pricing with group tabs:** Pro, Elite, Genius, then a Family card whose mini tabs switch to Family Plus, Teacher Pro and School. The Free plan is no longer listed on the pricing page.
 - **EdNet tabs:** Main EdTech, Parents, Schools and Teachers switch with a tab bar instead of a header drop-down.

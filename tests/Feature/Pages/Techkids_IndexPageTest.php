@@ -1,8 +1,8 @@
 <?php
 /**
  * IQSkool — Feature test for /techkids: the TechKids landing page shows its hero, features, steps and outcomes from marketing.techkids,
- * the 24 skill tracks with photos (courses or "coming soon"), every course with a photo (#courses), then "What you get" after the
- * courses, and links to the waitlist and pricing.
+ * the 24 skill tracks with photos (courses or "coming soon"), then "What you get" — no course library section and no plan-inclusion
+ * line, since each course has its own fee from the price book (shown on the course, its card and /pricing#course-fees).
  * Renders the real page (tests/Support/PageClient.php) and runs the shared layout checks. Step 0.6
  */
 declare(strict_types=1);
@@ -27,32 +27,42 @@ final class Techkids_IndexPageTest extends PageTestCase
         $this->assertStringContainsString('href="/pricing"', $html);
     }
 
-    public function test_what_you_get_comes_after_the_courses(): void
+    public function test_no_course_library_section_and_no_plan_inclusion_line(): void
     {
         $html = $this->page('/techkids')['html'];
-        $courses = strpos($html, 'id="courses"');
-        $features = strpos($html, 'id="what-you-get"');
-        $this->assertNotFalse($courses);
-        $this->assertNotFalse($features);
-        $this->assertGreaterThan($courses, $features, '"What you get" follows the course list');
-        $this->assertGreaterThan(strpos($html, 'id="tracks"'), $courses);
+        $this->assertStringNotContainsString('id="courses"', $html, 'the course library section was removed (PL-061)');
+        $this->assertStringNotContainsString('class="card card--course"', $html);
+        $this->assertStringNotContainsString(self::copy('marketing.module.plans_title'), $html, 'no "Included in" plans line: each course has its own fee');
+        $this->assertNull(trans_raw('marketing.techkids.plans'));
+        $this->assertStringContainsString(self::copy('marketing.techkids.fees.title'), $html);
+        $this->assertStringContainsString('href="/pricing#course-fees"', $html);
+        $this->assertGreaterThan(strpos($html, 'id="tracks"'), strpos($html, 'id="what-you-get"'), '"What you get" follows the skill tracks');
     }
 
     public function test_other_module_pages_keep_what_you_get_first(): void
     {
         $html = $this->page('/mindgames')['html'];
-        $this->assertLessThan(strpos($html, 'id="mg-olympiad"'), strpos($html, 'id="what-you-get"'));
+        $this->assertLessThan(strpos($html, 'id="leaderboards"'), strpos($html, 'id="what-you-get"'));
     }
 
-    public function test_shows_courses_and_links_to_the_library(): void
+    public function test_course_fees_come_from_the_price_book(): void
     {
         $this->needsDatabase();
-        $html = $this->page('/techkids')['html'];
-        $this->assertStringContainsString('id="courses"', $html, 'target of the home page\'s "View all courses"');
-        $this->assertStringContainsString('href="/techkids/courses"', $html);
-        $n = count(techkids_courses());
-        $this->assertStringContainsString(self::copy('marketing.techkids.all_courses_title', ['n' => $n]), $html);
-        $this->assertSame($n, substr_count($html, 'class="card card--course"'), 'every course is listed');
+        $courses = techkids_courses();
+        $this->assertCount(23, $courses);
+        foreach ($courses as $c) {
+            $row = db_one("SELECT pr.amount_minor FROM cat_products p JOIN cat_prices pr ON pr.product_id = p.id
+                            WHERE p.code = ? AND p.kind = 'course_addon' AND pr.region_code = 'NG' AND pr.billing_interval = 'one_time'", ['techkids.' . $c['slug']]);
+            $this->assertNotNull($row, "{$c['slug']} has its own fee");
+            $this->assertSame((int) $row['amount_minor'], (int) $c['fee_minor'], $c['slug']);
+        }
+        $python = techkids_course('python');
+        $this->assertSame('₦13,500', techkids_fee_label($python['fee_minor']), 'Pro ₦4,500 a month x 3 months (12 weeks)');
+        $html = $this->page('/techkids/course', ['slug' => 'python'])['html'];
+        $this->assertStringContainsString('₦13,500', $html);
+        $this->assertStringContainsString(self::copy('marketing.techkids.fee_label'), $html);
+        $list = $this->page('/techkids/courses')['html'];
+        $this->assertSame(23, substr_count($list, 'class="card__fee"'), 'every course card shows its fee');
     }
 
     public function test_shows_all_24_skill_tracks_with_photos(): void

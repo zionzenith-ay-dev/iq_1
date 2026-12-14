@@ -466,3 +466,49 @@ function mg_cup_history(array $profile): array
 {
     return db_all('SELECT week, points, rank_pos, award FROM mg_cup_results WHERE learner_id = ? ORDER BY week DESC LIMIT 10', [$profile['id']]);
 }
+
+// --- public leaderboards on /mindgames: Weekly Challenge, Monthly League and Olympiad, top 10 each ----------------------
+// First names only (ol_public_name). Ages 5–7 (band little) never appear in public rankings (SG-05).
+
+const MG_BOARD_TOP = 10;
+
+/**
+ * The three public boards. Weekly Challenge: the latest closed week in mg_cup_results. Monthly League: Weekly Challenge
+ * points added up over the latest month with closed weeks (a week counts in the month its Monday falls in). Olympiad:
+ * the most recent contest with final results (ol_leaderboard).
+ * @return array{weekly: array{period:?string, rows:list<array>}, monthly: array{period:?string, rows:list<array>}, olympiad: array{period:?string, href:?string, rows:list<array>}}
+ */
+function mg_public_boards(): array
+{
+    $boards = ['weekly' => ['period' => null, 'rows' => []], 'monthly' => ['period' => null, 'rows' => []], 'olympiad' => ['period' => null, 'href' => null, 'rows' => []]];
+    $weeks = array_column(db_all("SELECT DISTINCT week FROM mg_cup_results WHERE band <> 'little' ORDER BY week DESC LIMIT 12"), 'week');
+    if ($weeks !== []) {
+        $latest = (string) $weeks[0];
+        $boards['weekly']['period'] = t('marketing.mindgames.boards.week', ['week' => (int) substr($latest, 6), 'year' => substr($latest, 0, 4)]);
+        $boards['weekly']['rows'] = mg_board_rows(db_all("SELECT r.points, r.band, p.display_name FROM mg_cup_results r JOIN prf_learner_profiles p ON p.id = r.learner_id
+            WHERE r.week = ? AND r.band <> 'little' ORDER BY r.points DESC, p.display_name LIMIT " . MG_BOARD_TOP, [$latest]));   // sql: fixed fragment
+        $month = substr(gm_week_bounds($latest)[0], 0, 7);
+        $inMonth = array_values(array_filter($weeks, fn ($w) => substr(gm_week_bounds((string) $w)[0], 0, 7) === $month));
+        $in = implode(',', array_fill(0, count($inMonth), '?'));
+        $boards['monthly']['period'] = format_date($month . '-01', 'F Y');
+        $boards['monthly']['rows'] = mg_board_rows(db_all("SELECT SUM(r.points) AS points, MAX(r.band) AS band, p.display_name FROM mg_cup_results r JOIN prf_learner_profiles p ON p.id = r.learner_id
+            WHERE r.week IN ($in) AND r.band <> 'little' GROUP BY r.learner_id, p.display_name ORDER BY points DESC, p.display_name LIMIT " . MG_BOARD_TOP, $inMonth));   // sql: fixed fragment
+    }
+    foreach (ol_public_contests()['recent'] as $c) {
+        $rows = ol_leaderboard($c, MG_BOARD_TOP);
+        if ($rows !== []) {
+            $boards['olympiad'] = ['period' => (string) $c['name'], 'href' => '/olympiad/event?slug=' . rawurlencode((string) $c['slug']),
+                'rows' => array_map(fn ($r) => ['rank' => $r['rank'], 'name' => $r['name'], 'points' => $r['score'], 'band' => (string) $c['division'], 'award' => $r['award']], $rows)];
+            break;
+        }
+    }
+    return $boards;
+}
+
+/** Ranked board rows: rank, first name, points, band and medal (top three). */
+function mg_board_rows(array $rows): array
+{
+    $medals = [1 => 'gold', 2 => 'silver', 3 => 'bronze'];
+    return array_map(fn ($r, $i) => ['rank' => $i + 1, 'name' => ol_public_name((string) $r['display_name']), 'points' => (float) $r['points'],
+        'band' => (string) $r['band'], 'award' => $medals[$i + 1] ?? null], $rows, array_keys($rows));
+}

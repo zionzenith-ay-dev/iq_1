@@ -6,7 +6,7 @@
 |---|---|
 | Slug | `web-design` |
 | Ages | 10–18 (shown to learners in this range; band-adapted UI) |
-| Plan | Included in **Pro** (₦4,500/month); taster lessons free |
+| Course fee | **₦13,500** one-off per learner (Pro level); Module 1 free |
 | Duration | About 10 weeks at 2–3 sessions a week |
 | Runtime | Sandboxed iframe (HTML/CSS/JS) on usercontent.iqskool.com |
 | Certificate | IQSkool TechKids certificate (verifiable) on passing the final project |

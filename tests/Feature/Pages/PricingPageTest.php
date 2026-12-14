@@ -56,4 +56,23 @@ final class PricingPageTest extends PageTestCase
             $this->assertStringContainsString('class="plan-tabs__panel plan-tabs__panel--' . $v . '"', $html);
         }
     }
+
+    public function test_course_fee_table_after_the_plans(): void
+    {
+        $this->needsDatabase();
+        $html = $this->page('/pricing')['html'];
+        $table = strpos($html, 'id="course-fees"');
+        $this->assertNotFalse($table);
+        $this->assertGreaterThan(strpos($html, 'class="price-grid'), $table, 'the fee table comes after the plans');
+        $this->assertStringContainsString(self::copy('marketing.pricing.fees.title'), $html);
+        $courses = techkids_courses();
+        $section = substr($html, (int) $table);
+        $this->assertSame(count($courses), substr_count($section, '<td class="fee-table__fee">'), 'one row per course');
+        foreach ($courses as $c) {
+            $this->assertMatchesRegularExpression('#' . preg_quote(e($c['title']), '#') . '</a></th>.*?<td class="fee-table__fee"><strong>' . preg_quote(techkids_fee_label($c['fee_minor']), '#') . '</strong>#s',
+                $section, "{$c['slug']} shows its own fee from the price book");
+        }
+        $this->assertMatchesRegularExpression('#<div class="fee-table" role="region" aria-labelledby="h-course-fees" tabindex="0">#', $html, 'the scrolling table is keyboard reachable');
+        $this->assertStringNotContainsString(e('Each course is included in the matching plan'), $html);
+    }
 }

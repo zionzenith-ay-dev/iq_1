@@ -316,6 +316,52 @@
 
 ---
 
+#### PL-061 — TechKids course fees from the database, a course fee table on pricing, StudyMate class categories, and MindGames renames, an Olympiad flagship card and tabbed top-10 leaderboards
+
+**Prompt (verbatim):**
+
+> Remove the "The course library" section from the Techkids page. Then each course has a separate cost so remove
+> (Included in
+> Pro (₦4,500), Elite (₦6,500) and Genius (₦9,000) tracks; taster lessons free) - - - Then add the Course fee table in the pricing page aftre the plan section
+>
+> Remove the "Find the right courses" section from the index page
+>
+> In the studymate page - - - Replace "What you get" section with the Class Categories to Studymate Page (Elementray, Junior High School, Senior High School and A'Level )
+>
+> In mindgames page,  change "Word Grid" to "Scrabble Go" then "The Weekly Cup and leagues"  to "Weekly Challenge" then "Word-tile game" to "Monthly League" - then make "The IQSkool Olympiad" a special card that is unique among others.
+>
+> In mindgames - remove "What each game builds" section and then ensure the leadboard shows top 10 players for the weekly challenge, monthly league and Olympiad in a professional premium way (use tabs )
+>
+> Ensure the Techkids courses have their pricies according to the db content
+
+**Interpretation and assumptions:**
+- The database had no TechKids course prices, so each of the 23 courses now has its own product in the price book: `cat_products` kind `course_addon`, code `techkids.<slug>`, with a one-off NG price per learner in `cat_prices`. The seed is `database/seeds/reference/tk_courses_fees.sql` (from `scripts/dev/generators/gen_tk_course_fees.py`). Every page reads the fee from the database (`techkids_courses()` / `techkids_course()` return `fee_minor`); nothing hard-codes a fee.
+- The amounts are **proposed** and need the business to confirm: the level's monthly price × the course length in months (weeks ÷ 4, rounded up). Pro courses are ₦9,000 or ₦13,500, Elite ₦19,500 or ₦26,000, Genius ₦27,000 or ₦36,000. To change one, set it in the generator's `FEES_OVERRIDE` (or edit the price row) and re-seed.
+- TechKids page: the "course library" section (`#courses`) is gone, and so is the "Included in Pro (₦4,500)…; taster lessons free" line. In its place is a short "Course fees" note linking to `/pricing#course-fees`. The library page `/techkids/courses` stays, and its cards now show each fee. The course page shows the fee instead of the plan's monthly price, and "Plan" became "Level".
+- Pricing: a "TechKids course fees" table (course, level, ages, length, fee) comes straight after the plans. Plan cards now say "Pro-level TechKids courses (course fee per course)", and the FAQ says courses are extra. Module 1 of every course is still free to try.
+- Home: "Find the right courses" (the course finder) is removed. Course tiles show each course's fee, and the "View all courses" and "See the course library" links go to `/techkids/courses`.
+- StudyMate: "What you get" is replaced by **Class categories**: Elementary, Junior High School, Senior High School and A'Level, each a card with its level number, classes, ages, subjects from the database and a link to its level page (`#levels`, which the home page links to). The old "Four levels" section merged into it. The level names inside the app (`cur_levels`) are unchanged.
+- MindGames: "The Weekly Cup and leagues" became **Weekly Challenge** and "Word-tile game" became **Monthly League**. "Weekly Cup" is renamed to "Weekly Challenge" in the app copy too, for consistency. "What each game builds" is removed.
+- **"Word Grid" was not renamed to "Scrabble Go".** SCRABBLE is a registered trademark, and SCRABBLE GO is an existing commercial game, so naming IQSkool's own word game after it would copy another product's name and could cause a trademark problem. Word Grid keeps its name until the business picks a different one.
+- The IQSkool Olympiad is a special flagship card: a deep purple card with a gold border, a "Flagship competition" badge, a trophy, four highlights and a "See the Olympiad" button. It is two columns wide and the other games fill three even rows.
+- Leaderboards: a premium tabbed board (Weekly Challenge, Monthly League, Olympiad) shows the top 10 from real data. Weekly is the latest closed week in `mg_cup_results`. Monthly adds up Weekly Challenge points over the month of that week. Olympiad is the latest contest with final results. Boards show first names only and never ages 5–7. The tabs are radio buttons, so they work without JavaScript. An empty board says so; no sample players are invented.
+- Not changed: the learner app still unlocks TechKids modules by plan tier. Charging per course at checkout (buying a `techkids.<slug>` product and unlocking that course) is a separate change for the business to confirm.
+
+**What changed:**
+- New: `database/seeds/reference/tk_courses_fees.sql`, `scripts/dev/generators/gen_tk_course_fees.py`, `templates/partials/class-categories.php`, `templates/partials/mindgames-boards.php`; `TECHKIDS_FEE_SQL` and `techkids_fee_label()` in `includes/techkids_functions.php`; `mg_public_boards()` and `mg_board_rows()` in `includes/mindgames_functions.php`.
+- Changed:
+  - Pages: the TechKids landing and course pages, the course card, pricing (fee table), the home page (finder removed, fees on tiles), StudyMate, MindGames and the products page (fees for TechKids).
+  - Templates: `module-landing` (`$replaceFeatures`, and the plans line is optional), the feature grid (flagship card) and the audience template (link copy).
+  - Copy: marketing, common, mindgames and play.
+  - Other: the 23 course READMEs (fee line), marketing CSS and `scripts/auth-smoke.php` (Weekly Challenge).
+- Tests:
+  - New cases in Techkids_IndexPageTest (no library section, no plans line, fees from the price book on cards and the course page), PricingPageTest (fee table after the plans, one row per course, the database fee), Studymate_IndexPageTest (class categories replace "What you get") and MindgamesPageTest (renames, flagship card, tabs, top 10 capped, no ages 5–7, empty boards say so).
+  - HomePageTest (no finder, fees on tiles) and ProductsPageTest updated.
+
+**Verification:** VERIFY_PLACEHOLDER
+
+---
+
 #### PL-060 — Learner photo on TechKids and StudyMate, a fuller TechKids page, narrower layout, Start Free and onboarding, one-row pricing with group tabs, EdNet tabs, and a developer dashboard
 
 **Prompt (verbatim):**

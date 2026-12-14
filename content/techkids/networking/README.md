@@ -6,7 +6,7 @@
 |---|---|
 | Slug | `networking` |
 | Ages | 13–18 (shown to learners in this range; band-adapted UI) |
-| Plan | Included in **Elite** (₦6,500/month); taster lessons free |
+| Course fee | **₦19,500** one-off per learner (Elite level); Module 1 free |
 | Duration | About 12 weeks at 2–3 sessions a week |
 | Runtime | Network simulator in the browser; sandboxed containers |
 | Certificate | IQSkool TechKids certificate (verifiable) on passing the final project |

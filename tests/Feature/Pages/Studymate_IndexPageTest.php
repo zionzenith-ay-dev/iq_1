@@ -1,6 +1,7 @@
 <?php
 /**
- * IQSkool — Feature test for /studymate: the StudyMate landing page shows its hero, features, a photo hero with sample app cards, why learners come back, how a topic works, the curricula, the first-term
+ * IQSkool — Feature test for /studymate: the StudyMate landing page shows its hero, the class categories (Elementary, Junior
+ * High School, Senior High School and A'Level, in place of "What you get"), a photo hero with sample app cards, why learners come back, how a topic works, the curricula, the first-term
  * journey, steps, outcomes and a link to its questions on /faq from marketing.studymate, and links to the waitlist and pricing.
  * Renders the real page (tests/Support/PageClient.php) and runs the shared layout checks. Step 0.6
  */
@@ -16,14 +17,25 @@ final class Studymate_IndexPageTest extends PageTestCase
     {
         $html = $this->assertHtmlPage($this->page('/studymate'), 200, self::copy('marketing.studymate.meta.title'));
         $this->assertStringContainsString(self::copy('marketing.studymate.hero.title'), $html);
-        foreach (t_list('marketing.studymate.features') as $f) {
-            $this->assertStringContainsString(e($f['title']), $html);
-        }
         foreach (t_list('marketing.studymate.outcomes') as $o) {
             $this->assertStringContainsString(e($o), $html);
         }
         $this->assertStringContainsString('href="/contact?topic=waitlist"', $html);
         $this->assertStringContainsString('href="/pricing"', $html);
+    }
+
+    public function test_class_categories_replace_what_you_get(): void
+    {
+        $html = $this->page('/studymate')['html'];
+        $this->assertStringNotContainsString('id="what-you-get"', $html, '"What you get" is replaced by the class categories');
+        $this->assertSame(1, substr_count($html, 'id="levels"'), 'one categories section (the home page links to #levels)');
+        $this->assertStringContainsString(self::copy('marketing.studymate.categories.title'), $html);
+        $names = array_column(t_list('marketing.studymate.categories.items'), 'name');
+        $this->assertSame(['Elementary', 'Junior High School', 'Senior High School', 'A’Level'], $names);
+        foreach ($names as $n) {
+            $this->assertStringContainsString('class="class-cat__name">' . e($n) . '</h3>', $html);
+        }
+        $this->assertLessThan(strpos($html, 'id="inside"'), strpos($html, 'id="levels"'), 'categories come where "What you get" was');
     }
 
     public function test_links_every_level(): void

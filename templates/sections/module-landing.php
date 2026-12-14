@@ -5,7 +5,8 @@
  * and the page gains "why they come back" (after the features) and the first-term journey (before how it works).
  * Vars: $code (module), $copyKey (marketing.<key>), $extra (callable|null) rendered after the features,
  *       $featuresLast? (true: "What you get" comes after $extra instead — TechKids puts it after its courses),
- *       $endAfterExtra? (true: the page ends with $extra — the Resource Hub stops after its loop and sample resources).
+ *       $endAfterExtra? (true: the page ends with $extra — the Resource Hub stops after its loop and sample resources),
+ *       $replaceFeatures? (callable: rendered where "What you get" would be, instead of it — StudyMate's class categories).
  * Ends with a link to the module's questions on /faq (when marketing.<key>.faq exists) and the call to action.
  */
 declare(strict_types=1);
@@ -28,7 +29,7 @@ $k = 'marketing.' . $copyKey;
     <?php if ($engage): ?><div class="hero-split__media"><?php view('partials/hero-media', ['photo' => page_photo($copyKey, t("$engage.photo"), false), 'cards' => t_list("$engage.cards")]); ?></div><?php endif; ?>
   </div>
 </section>
-<?php $features = function () use ($k): void { ?>
+<?php $features = isset($replaceFeatures) && is_callable($replaceFeatures) ? $replaceFeatures : function () use ($k): void { ?>
 <section class="section" id="what-you-get"><div class="container">
   <?php view('partials/section-head', ['title' => t('marketing.module.features_title')]); ?>
   <?php view('partials/feature-grid', ['items' => t_list("$k.features")]); ?>
@@ -45,7 +46,8 @@ if ($engage) { view('partials/journey', ['c' => $engage]); } ?>
   <div><?php view('partials/section-head', ['title' => t('marketing.module.how_title')]); view('partials/steps', ['items' => t_list("$k.how")]); ?></div>
   <div>
     <?php view('partials/section-head', ['title' => t('marketing.module.outcomes_title')]); view('partials/checklist', ['items' => t_list("$k.outcomes")]); ?>
-    <h3><?= e(t('marketing.module.plans_title')) ?></h3><p><?= e(t("$k.plans")) ?></p>
+    <?php if (is_string(trans_raw("$k.plans"))): ?><h3><?= e(t('marketing.module.plans_title')) ?></h3><p><?= e(t("$k.plans")) ?></p>
+    <?php elseif (is_array(trans_raw("$k.fees"))): ?><h3><?= e(t("$k.fees.title")) ?></h3><p><?= e(t("$k.fees.text")) ?> <a href="<?= e(t("$k.fees.href")) ?>"><?= e(t("$k.fees.link")) ?></a></p><?php endif; ?>
     <?php if (is_string(trans_raw("$k.safety"))): ?><h3><?= e(t('marketing.module.safety_title')) ?></h3><p><?= e(t("$k.safety")) ?></p><?php endif; ?>
   </div>
 </div></section>
