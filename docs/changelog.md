@@ -8,7 +8,8 @@
 ### Added
 - **EdNet hub:** one `/ednet` page with Main EdTech, Parents, Schools and Teachers tabs, each with its own hero and "What you get"; the school demo form sits in the Schools tab, and `/parents`, `/schools` and `/teachers` redirect to their tab.
 - **Q-fit Academy media and Event Hub:** a media card (sample photo library, Facebook, YouTube) beside the Event Hub (upcoming events and the archive), a full media page with a photo viewer, an events page, and club registration for Akobo or the University of Ibadan (`qf_events`, `qf_registrations`). "What every Q-fit member gets" is removed.
-- **Get a Tutor:** `/get-a-tutor` with student categories, special classes in English, Yoruba, Mathematics, Science and Commercial subjects billed per hour (proposed rates in `en_class_rates`), and bookings stored in `en_class_bookings`.
+- **Get a Tutor:** `/get-a-tutor` with student categories, special classes in English, Yoruba, Mathematics, Science and Commercial subjects billed per hour (confirmed rates in `en_class_rates`), and bookings stored in `en_class_bookings`.
+- **`composer db:reset -- --yes`** (local only): drops and re-creates an empty database; `composer migrate` now explains MariaDB's "Tablespace is missing for a table" error (a damaged XAMPP data folder) and points to it.
 - **Navigation:** search moved from the header bar to the end of the floating social bar; EdNet now comes before Pricing.
 - **TechKids course fees:** every TechKids course has its own one-off fee in the price book (`techkids.<slug>`, proposed amounts to confirm), shown on course cards, course pages, home tiles and a new course fee table on `/pricing`. The TechKids page no longer has the course library section or the "Included in" plans line.
 - **StudyMate class categories:** Elementary, Junior High School, Senior High School and A'Level cards replace "What you get".

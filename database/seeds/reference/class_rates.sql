@@ -3,7 +3,7 @@
 -- File:    database/seeds/reference/class_rates.sql
 -- Step:    0.6 (docs/a0_dev.md) · Page: /get-a-tutor
 --
--- PROPOSED rates — confirm with the owner before launch. Naira per hour, stored in kobo:
+-- Rates confirmed by the owner (PL-063). Naira per hour, stored in kobo:
 --   online base: Elementary 2,500 · Junior High 3,000 · Senior High 3,500 · A'Level 5,000
 --   subject extra: English and Yoruba +0 · Mathematics +500 · Science subjects +1,000 · Commercial subjects +500
 --   home visits: +1,500 an hour (tutor travel). Commercial subjects start at Junior High (Business Studies).

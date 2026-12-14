@@ -794,6 +794,7 @@ add("ai-gateway/finetune/README.md", "doc", 2, "2.3", "LoRA / DPO fine-tuning pi
 
 for f, phase, step, desc in [
     ("db-migrate.php", 0, "0.4", "Apply migrations, record checksums, regenerate schema/install/upgrade SQL"),
+    ("db-reset.php", 0, "0.4", "Local only: drop and re-create an empty database (fix for a damaged XAMPP database)"),
     ("db-seed.php", 0, "0.4", "Load reference (and demo) seeds"),
     ("check-architecture.php", 0, "0.3", "CI: SQL only in includes/, table prefixes, tenant helper"),
     ("docs-drift.php", 0, "0.3", "CI: generated docs up to date"),

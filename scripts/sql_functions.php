@@ -193,3 +193,32 @@ function sql_name_column_checks(PDO $pdo): int
     }
     return $n;
 }
+
+/**
+ * True when MariaDB/MySQL says a table's InnoDB data file (.ibd) is missing or unreadable: error 1030 with engine
+ * error 194 "Tablespace is missing", 1812 "Tablespace is missing", 1813 "Tablespace exists" or 1932 "doesn't exist in
+ * engine". It happens when a server's data folder is copied, restored or loses a file (common with XAMPP).
+ */
+function sql_is_missing_tablespace(PDOException $e): bool
+{
+    $code = (int) ($e->errorInfo[1] ?? 0);
+    $msg = $e->getMessage();
+    return in_array($code, [1812, 1813, 1932], true)
+        || ($code === 1030 && (str_contains($msg, 'error 194') || stripos($msg, 'tablespace') !== false))
+        || stripos($msg, 'Tablespace is missing') !== false;
+}
+
+/** The message db-migrate prints for a missing tablespace: what it means and the two ways to fix it. */
+function sql_missing_tablespace_help(string $dbName, string $error): string
+{
+    return "\nThe database '$dbName' is damaged: $error\n\n"
+        . "MariaDB still lists a table but its data file is gone. This usually happens after the XAMPP mysql\\data\n"
+        . "folder was copied, restored from a backup, or MySQL was stopped mid-write. The migrations are fine.\n\n"
+        . "Fix (LOCAL databases only: this deletes all rows in '$dbName'):\n"
+        . "  composer db:reset -- --yes\n"
+        . "  composer migrate\n"
+        . "  composer seed-demo\n\n"
+        . "If db:reset can't drop the database: stop MySQL in the XAMPP Control Panel, delete the folder\n"
+        . "xampp\\mysql\\data\\$dbName (only that one), start MySQL, then run the three commands again.\n"
+        . "Guide: docs/local-setup.md §6 (Troubleshooting).\n";
+}

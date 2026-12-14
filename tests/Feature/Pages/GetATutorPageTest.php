@@ -48,7 +48,7 @@ final class GetATutorPageTest extends PageTestCase
         foreach (TUTOR_CLASS_SUBJECTS as $s) {
             $this->assertStringContainsString(e(self::copy('marketing.tutor.from', ['price' => format_money((int) tutor_class_from_rate($rates, $s))])), $html);
         }
-        $this->assertStringContainsString(self::copy('marketing.tutor.rates_proposed'), $html, 'rates are flagged as proposed');
+        $this->assertStringContainsString(self::copy('marketing.tutor.rates_note'), $html, 'the rate table explains how billing works');
         $this->assertArrayNotHasKey('elementary', $rates['commercial'], 'commercial subjects start at Junior High');
     }
 

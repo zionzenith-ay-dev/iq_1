@@ -4,7 +4,7 @@
  * Commercial subjects for every student category (the StudyMate levels), billed per hour. Hourly rates live in
  * en_class_rates (subject × category × mode); bookings in en_class_bookings, priced on the server from the rate table.
  * Page: public/get-a-tutor.php · Handler: public/handlers/tutor-booking.php · Tables: migrations 243–244
- * Rates: database/seeds/reference/class_rates.sql (proposed — confirm with the owner) · Spec: docs/DATABASE.md §5.11
+ * Rates: database/seeds/reference/class_rates.sql (confirmed by the owner) · Spec: docs/DATABASE.md §5.11
  */
 declare(strict_types=1);
 

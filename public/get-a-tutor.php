@@ -92,7 +92,7 @@ public_page(['key' => 'get-a-tutor', 'title' => t("$c.meta.title"), 'description
         </tbody>
       </table>
     </div>
-    <p class="tutor-note"><?= icon('info') ?><?= e(t("$c.rates_proposed")) ?></p>
+    <p class="tutor-note"><?= icon('info') ?><?= e(t("$c.rates_note")) ?></p>
   <?php endif; ?>
 </div></section>
 

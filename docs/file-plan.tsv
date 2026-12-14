@@ -1442,6 +1442,7 @@ scripts/create-user.php	script	0	0.7	Create invited accounts (staff, judges, spo
 scripts/credential-expiry.php	script	2	2.4	Credential expiry reminders
 scripts/db-docs.php	script	0	0.4	Generate the data dictionary
 scripts/db-migrate.php	script	0	0.4	Apply migrations, record checksums, regenerate schema/install/upgrade SQL
+scripts/db-reset.php	script	0	0.4	Local only: drop and re-create an empty database (fix for a damaged XAMPP database)
 scripts/db-seed.php	script	0	0.4	Load reference (and demo) seeds
 scripts/dev-router.php	script	0	0.2	Router for the PHP built-in server (no-Docker local option)
 scripts/dev/generators/README.md	doc	0	0.1	What each one-off generator produced; do not re-run

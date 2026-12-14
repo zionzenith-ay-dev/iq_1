@@ -510,6 +510,7 @@ The same URI works for all three. Then run `php scripts/oauth-check.php --online
 | `make migrate` | Apply new migrations and regenerate `database/*.sql` |
 | `make seed` / `make seed-demo` | Reference data / plus demo data (both safe to re-run) |
 | `make fresh` | Drop and rebuild the database with demo data |
+| `composer db:reset -- --yes` | Local only, without Docker: drop the database and create it empty (then `composer migrate` and `composer seed-demo`) |
 | `make smoke` | Check every public URL and that dashboards require sign-in |
 | `make smoke-auth` | Sign-up, email links, consent, 2FA, reset, every role, social (Dev provider) |
 | `make totp EMAIL=admin@demo.iqskool.com` | Local only: current 2FA code for a demo staff account |
@@ -535,6 +536,7 @@ App logs (JSON lines with request IDs) are in `storage/logs/app-YYYY-MM-DD.log`.
 | "Sign-ups open with the pilot" on `/register` | Turn on the switch: `UPDATE sys_feature_switches SET enabled = 1 WHERE code = 'auth.registration';` (new databases have it on) |
 | Staff 2FA code rejected | Codes change every 30 s and the clock must be right; run `composer totp -- <email>` again |
 | Start completely clean | `docker compose -f infra/compose.yml down -v` (deletes the database volume), then step 2 again |
+| `composer migrate` fails with `1030 Got error 194 "Tablespace is missing for a table"` (XAMPP) | The local database is damaged: MariaDB still lists a table but its data file in `xampp\mysql\data\<DB_NAME>` is gone (the data folder was copied or restored, or MySQL stopped mid-write). The migrations are fine. Run `composer db:reset -- --yes`, then `composer migrate` and `composer seed-demo`. This deletes every row in the local database. If the reset can't drop the database: stop MySQL in the XAMPP Control Panel, delete only the `xampp\mysql\data\<DB_NAME>` folder, start MySQL and run the three commands again. `db:reset` is refused unless `APP_ENV` is `local` or `testing`. |
 
 ## 7. How this was verified
 

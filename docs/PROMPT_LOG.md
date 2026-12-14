@@ -316,6 +316,30 @@
 
 ---
 
+#### PL-063 — Get a Tutor hourly rates confirmed; clear fix for the XAMPP "Tablespace is missing" migrate error
+
+**Prompt (verbatim):**
+
+> Confirm the hourly rates as proposed
+>
+> correct the composer migrate  error
+> C:\xampp_2a\htdocs\w\2_26_q\2b_iq>composer migrate
+> {"ts":"2026-12-14T12:42:58+00:00","level":"error","msg":"uncaught_exception","request_id":"950ccad5ef870a20","type":"PDOException","message":"SQLSTATE[HY000]: General error: 1030 Got error 194 \"Tablespace is missing for a table\" from storage engine InnoDB","file":"\\includes\\db_functions.php","line":67}
+> PDOException: SQLSTATE[HY000]: General error: 1030 Got error 194 "Tablespace is missing for a table" from storage engine InnoDB in C:\xampp_2a\htdocs\w\2_26_q\2b_iq\includes\db_functions.php:67
+> (stack trace: db_all('SELECT version,...') called from scripts/db-migrate.php line 78; "Script @php scripts/db-migrate.php handling the migrate event returned with error code 1")
+
+**Interpretation and assumptions:**
+- **Rates:** the PL-062 hourly rates are now final. The amounts don't change (Elementary ₦2,500, Junior High ₦3,000, Senior High ₦3,500, A'Level ₦5,000 online; +₦500 Maths and Commercial, +₦1,000 Sciences; +₦1,500 an hour for home visits). Only the "proposed" wording goes: the seed comment, the code comment, DATABASE.md and the note under the rate table on `/get-a-tutor`. The note now says prices are per hour in naira and that payment comes only after the tutor and times are confirmed. Migration 243's comment still says "proposed" because an applied migration is never edited.
+- **Migrate error:** this is not a bug in the migrations. Error 1030 / engine error 194 means MariaDB still lists a table (here `sys_migrations`, the first table `migrate` reads) but its InnoDB data file (`.ibd`) is gone. That happens when XAMPP's `mysql\data` folder is copied, restored or MySQL stops mid-write. Code can't bring back the missing file, so the fix for a local database is to rebuild it:
+  - New `composer db:reset -- --yes` (`scripts/db-reset.php`) drops the database and creates it empty, then `composer migrate` and `composer seed-demo` rebuild everything. It connects without choosing the database, so a damaged one can still be dropped. It is refused unless `APP_ENV` is `local` or `testing`, and does nothing without `--yes`. If MariaDB can't drop the database, it prints the manual fix (stop MySQL, delete only `xampp\mysql\data\<DB_NAME>`, start MySQL).
+  - `composer migrate` now catches this error and prints what it means and the commands to run, instead of a stack trace.
+
+**What changed:**
+- New: `scripts/db-reset.php` and the `db:reset` Composer script.
+- Changed: `scripts/db-migrate.php` (friendly handler), `scripts/sql_functions.php` (`sql_is_missing_tablespace`, `sql_missing_tablespace_help`), `docs/local-setup.md` (§5c command, §6 troubleshooting row), the rate wording (seed comment, `includes/tutor_booking_functions.php`, `lang/en/marketing.php` `tutor.rates_note`, `public/get-a-tutor.php`, GetATutorPageTest, DATABASE.md), the file plan and the scaffold entry.
+
+**Verification:** reproduced the exact error on a throwaway MariaDB database by deleting `sys_migrations.ibd` and restarting the server: `migrate` printed the new help and exited 1. `db:reset --yes`, then `migrate` (244 applied) and `seed-demo` rebuilt it; without `--yes` and with `APP_ENV=production` it refused; the throwaway database was then dropped. PHPUnit 922 OK (33 incomplete placeholders); smoke 81 URLs; architecture check, docs drift 7/7, lint, PHP-CS-Fixer and PHPStan clean.
+
 #### PL-062 — One EdNet page with role tabs, Q-fit media and Event Hub with club registration, search moved to the social bar, and a Get a Tutor page with per-hour bookings in the database
 
 **Prompt (verbatim):**

@@ -1025,7 +1025,7 @@ CREATE TABLE en_bookings (
   recording_consent BOOLEAN NOT NULL, guardian_present BOOLEAN NOT NULL DEFAULT FALSE, payment_id CHAR(36) NULL, payout_id CHAR(36) NULL,
   CONSTRAINT fk_bk_tutor FOREIGN KEY (tutor_id) REFERENCES en_tutors(educator_id)
 );
-CREATE TABLE en_class_rates (                          -- migration 243: Get a Tutor hourly rates (proposed; seeds/reference/class_rates.sql)
+CREATE TABLE en_class_rates (                          -- migration 243: Get a Tutor hourly rates (confirmed; seeds/reference/class_rates.sql)
   subject_code VARCHAR(20) NOT NULL,                     -- english | yoruba | mathematics | sciences | commercial
   category VARCHAR(12) NOT NULL,                         -- elementary | junior | senior | alevel (the StudyMate levels)
   mode VARCHAR(8) NOT NULL,                              -- online | home

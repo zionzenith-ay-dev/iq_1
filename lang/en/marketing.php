@@ -716,7 +716,7 @@ return [
         'from' => 'from {price}/hour',
         'rates_title' => 'Hourly rates',
         'rates_text' => 'Per hour of teaching, per student. Home visits include the tutor’s travel.',
-        'rates_proposed' => 'Proposed launch rates — confirmed before tutoring opens.',
+        'rates_note' => 'Prices are per hour, in naira. You pay only after we confirm your tutor and times.',
         'rates_unavailable' => 'Rates are shown here when booking opens.',
         'subject' => 'Subject', 'online' => 'Online', 'home' => 'Home visit', 'not_offered' => 'Not offered',
         'how_title' => 'How booking works',

@@ -19,6 +19,21 @@ require __DIR__ . '/../includes/bootstrap.php';
 require __DIR__ . '/sql_functions.php';
 
 $mode = $argv[1] ?? '--apply';
+
+// A damaged local database (InnoDB data file missing for a table, e.g. after XAMPP's mysql/data folder was copied
+// or restored) fails on the first query. Say what happened and how to fix it instead of printing a stack trace.
+$previousHandler = set_exception_handler(null);
+set_exception_handler(static function (Throwable $e) use ($previousHandler): void {
+    if ($e instanceof PDOException && sql_is_missing_tablespace($e)) {
+        fwrite(STDERR, sql_missing_tablespace_help((string) config('database.name'), $e->getMessage()));
+        exit(1);
+    }
+    if ($previousHandler !== null) {
+        $previousHandler($e);
+        return;
+    }
+    throw $e;
+});
 if ($mode === '--ai') {
     // The AI database lives beside the main one; it keeps its own sys_migrations. No schema files are regenerated.
     $aiName = (string) config('database.ai_name');
