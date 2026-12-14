@@ -280,11 +280,12 @@
 /* Q-fit Academy: chess and taekwondo club */
 .hero--qfit { --mod: #0d9488; background: radial-gradient(900px 420px at 85% -10%, rgba(245, 158, 11, .22), transparent), radial-gradient(900px 420px at 0% 110%, rgba(13, 148, 136, .18), transparent), var(--c-surface); }
 .hero--qfit h1 { font-size: clamp(2.1rem, 4.8vw, 3.3rem); letter-spacing: -.02em; }
+.hero--qfit .hero-split__photo { aspect-ratio: 16 / 9; }
 .hero-split__media { position: relative; }
 .qfit-hero__belts { position: absolute; left: 50%; bottom: -16px; transform: translateX(-50%); display: flex; gap: 6px; padding: 8px 12px; border-radius: var(--radius-pill); background: var(--c-bg); box-shadow: var(--shadow-lg); }
 .qfit-hero__belts .belt { width: 34px; }
 .belt { display: inline-block; width: 44px; height: 12px; flex: none; border-radius: 4px; border: 1px solid rgba(17, 24, 39, .25); }
-.belt--white { background: #fff; } .belt--yellow { background: #facc15; } .belt--green { background: #16a34a; }
+.belt--white { background: #fff; } .belt--yellow { background: #facc15; } .belt--brown { background: #92400e; }
 .belt--blue { background: #2563eb; } .belt--red { background: #dc2626; } .belt--black { background: #111827; border-color: #4b5563; }
 .qfit-why { display: grid; gap: var(--sp-7); align-items: center; }
 @media (min-width: 900px) { .qfit-why { grid-template-columns: 1.1fr .9fr; } }
@@ -316,3 +317,31 @@
 .qfit-link__dot { position: absolute; top: 1px; right: 1px; width: 10px; height: 10px; border-radius: 50%; background: #ef4444; border: 2px solid var(--c-bg); }
 @media (prefers-reduced-motion: reduce) { .qfit-link, .engage-loop__item { transition: none; } }
 
+
+/* Resource Hub sample resources */
+.sample-note { display: inline-flex; align-items: center; gap: var(--sp-2); margin: var(--sp-3) auto 0; padding: var(--sp-1) var(--sp-4); border-radius: var(--radius-pill); background: var(--c-bg); border: 1px dashed var(--c-border); color: var(--c-muted); font-size: .875rem; }
+.sample-note svg { width: 16px; height: 16px; }
+.resource-jump { display: flex; justify-content: center; margin-bottom: var(--sp-6); }
+.resource-jump ul { justify-content: center; }
+.res-group { margin-top: var(--sp-7); scroll-margin-top: 90px; }
+.res-group__title { display: flex; align-items: center; gap: var(--sp-3); font-size: 1.35rem; margin: 0 0 var(--sp-4); }
+.res-group__icon { display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; background: var(--c-resources); color: #fff; }
+.res-group__icon svg { width: 22px; height: 22px; }
+.res-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--sp-4); grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
+.res-card { display: flex; flex-direction: column; overflow: hidden; border-radius: 18px; background: var(--c-bg); border: 1px solid var(--c-border); box-shadow: 0 1px 2px rgba(17, 24, 39, .06); transition: transform .2s ease, box-shadow .2s ease; }
+.res-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); }
+.res-card__cover { display: grid; place-items: center; height: 110px; color: rgba(255, 255, 255, .92); background: linear-gradient(135deg, #7c3aed, #db2777); }
+.res-card__cover svg { width: 44px; height: 44px; }
+.res-card--eworkbooks .res-card__cover { background: linear-gradient(135deg, #0d9488, #2563eb); }
+.res-card--edtools .res-card__cover { background: linear-gradient(135deg, #f59e0b, #dc2626); }
+.res-card--software .res-card__cover { background: linear-gradient(135deg, #1e3a8a, #0891b2); }
+.res-card__body { display: flex; flex-direction: column; gap: var(--sp-2); padding: var(--sp-4); flex: 1; }
+.res-card__body .badge { align-self: flex-start; }
+.res-card__title { margin: 0; font-size: 1.05rem; line-height: 1.3; }
+.res-card__body p { margin: 0; }
+.res-card__body .res-card__meta { margin-top: auto; color: var(--c-muted); font-size: .85rem; font-weight: 600; }
+.res-card__partner { display: flex; align-items: center; gap: var(--sp-1); color: var(--c-muted); font-size: .8rem; }
+.res-card__partner svg { width: 14px; height: 14px; }
+.res-cta { text-align: center; margin-top: var(--sp-6); }
+#samples .disclosure { margin-top: var(--sp-7); }
+@media (prefers-reduced-motion: reduce) { .res-card, .res-card:hover { transition: none; transform: none; } }

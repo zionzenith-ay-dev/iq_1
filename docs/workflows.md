@@ -129,7 +129,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/register` | public | Create an account: parent, student 13–18, teacher, tutor, school or club |
 | ✅ | `/report` | public (link holder) | Public read-only shared report |
 | ✅ | `/reset-password` | public | Choose a new password from the emailed link |
-| ✅ | `/resource-hub` | public | Resource Hub catalogue: eBooks, eWorkbooks, software, ed-tools and kits — IQSkool's own items and partner picks |
+| ✅ | `/resource-hub` | public | Resource Hub: hero, what you get, "a library that grows with your child", then sample resources (eBooks, eWorkbooks, ed-tools, software — IQSkool's own and partner picks) |
 | ✅ | `/resource-hub/item` | public | Resource Hub item |
 | ✅ | `/roadmap` | public | Platform roadmap: the platforms that follow StudyMate and TechKids (EdNet, Olympiad, MindGames, Resource Hub, ExamPrep), each with its launch date and a link to its product section, and a waitlist card |
 | ✅ | `/schools` | public | EdNet Lab schools page: the audience page and the school demo request form |

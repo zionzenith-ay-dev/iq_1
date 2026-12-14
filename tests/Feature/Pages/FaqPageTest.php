@@ -33,11 +33,12 @@ final class FaqPageTest extends PageTestCase
     public function test_other_pages_link_to_the_faq_instead(): void
     {
         foreach (['/' => 'home', '/pricing' => 'pricing', '/studymate' => 'studymate', '/techkids' => 'techkids', '/examprep' => 'examprep',
-                  '/mindgames' => 'mindgames', '/ednet' => 'ednet', '/resource-hub' => 'resources', '/parents' => 'parents',
+                  '/mindgames' => 'mindgames', '/ednet' => 'ednet', '/parents' => 'parents',
                   '/schools' => 'schools', '/teachers' => 'teachers', '/q-fit-academy' => 'qfit'] as $url => $topic) {
             $html = $this->page($url)['html'];
             $this->assertStringNotContainsString('class="faq__item"', $html, "$url has no questions of its own");
             $this->assertStringContainsString('href="/faq#' . $topic . '"', $html, "$url links to its FAQ topic");
         }
+        $this->assertStringNotContainsString('class="faq__item"', $this->page('/resource-hub')['html'], 'the Resource Hub ends with its samples');
     }
 }

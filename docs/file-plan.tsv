@@ -1821,3 +1821,4 @@ templates/partials/engage-loop.php	template	0	0.6	Why they come back: four habit
 templates/partials/journey.php	template	0	0.6	First-term journey timeline (day 1, week 1, month 1, term 1)
 config/page_photos.php	config	0	0.6	Unsplash photos for the product, EdNet and Q-fit pages (self-hosted by fetch-course-images.php)
 tests/Feature/Pages/FaqPageTest.php	test	0	0.6	Feature test for /faq and the FAQ links on every page
+templates/partials/resource-samples.php	template	0	0.6	Resource Hub sample resources (eBooks, eWorkbooks, ed-tools, software; own and partner)

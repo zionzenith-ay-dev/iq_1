@@ -230,8 +230,9 @@ function band_class(string $role): string
 function page_photo(string $key, string $alt, bool $lazy = true, string $class = ''): array
 {
     $local = "/assets/img/pages/$key.jpg";
-    $src = is_file(IQS_ROOT . '/public' . $local) ? $local : (string) config("page_photos.$key", '');
+    $size = is_file(IQS_ROOT . '/public' . $local) ? getimagesize(IQS_ROOT . '/public' . $local) : false;
+    $src = $size !== false ? $local : (string) config("page_photos.$key", '');
     $fallback = "/assets/img/pages/$key.svg";
-    $photo = ['src' => $src !== '' ? $src : $fallback, 'fallback' => $fallback, 'alt' => $alt, 'width' => 900, 'height' => 650, 'lazy' => $lazy];
+    $photo = ['src' => $src !== '' ? $src : $fallback, 'fallback' => $fallback, 'alt' => $alt, 'width' => $size[0] ?? 900, 'height' => $size[1] ?? 650, 'lazy' => $lazy];
     return $class !== '' ? $photo + ['class' => $class] : $photo;
 }

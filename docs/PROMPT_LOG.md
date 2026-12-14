@@ -316,6 +316,46 @@
 
 ---
 
+#### PL-059 — Q-fit photo from the client, corrected taekwondo belts, and a Resource Hub that ends with sample resources
+
+**Prompt (verbatim):**
+
+> billing is fixed now, re-run the CI. then
+>
+> Also use the following image in the Qfit page
+>
+> remove everything in the resources page after "A library that grows with your child"
+>
+> then add the sample resources available ( eBooks, eWorkbooks, ed-tools from iqskool and also from affiliate marketing links, and software available
+>
+> Correct the Taekwondo track in the Qfit page
+> 	White - Bowing, stances, basic blocks and the front kick.
+> 	Yellow I & II Punches, turning kicks and the first pattern (poomsae).
+> 	Blue I & II Combinations, balance and flexibility.
+> 	Brown I & II Spinning techniques and controlled sparring in full protective gear.
+> 	Red I & II Advanced patterns, self-defence and helping teach beginners.
+> 	Black (1+) The hero level: years of steady training, earned at a formal grading.
+
+*(with an attached image: two polaroid photos, a wooden chess game and young taekwondo students sparring)*
+
+**Interpretation and assumptions:**
+- CI: both workflow runs on `ce060ba` were re-run through the REST API.
+- The attached image is IQSkool's own. The whole collage became the Q-fit hero photo (it shows both tracks). The taekwondo snapshot cropped from it replaced the adult martial-artist stock photo on the taekwondo track card. Both are committed files, not fetched, so they were removed from `config/page_photos.php`.
+- "Everything after" the loop means the catalogue, first-term journey, how it works, FAQ link and closing call to action. The hero, "What you get" and the loop stay. The sample resources section is now the last thing on the page and carries its own waitlist button.
+- The samples are written copy, not database items. They are labelled "Sample titles". Partner picks are generic (no brand names, since no partnerships exist yet) and show no shop link: affiliate links stay on item pages for signed-in adults only, so children never see them.
+- Belt colours follow the new list: White, Yellow, Blue, Brown, Red, Black. Green was removed and brown added.
+
+**What changed:**
+- `public/resource-hub/index.php` renders `sections/module-landing` with the new `endAfterExtra` option and the new `templates/partials/resource-samples.php` (four groups with jump chips: eBooks, eWorkbooks, ed-tools, software; IQSkool and partner cards; the affiliate disclosure).
+- `lang/en/marketing.php`: `resources.samples` added; taekwondo belts and photo alt text updated.
+- `page_photo()` now reads a committed photo's real width and height, so the 16:9 hero collage is not cropped like the 9:6.5 photos.
+- CSS: sample cards, `.belt--brown`, and a 16:9 Q-fit hero photo.
+- Tests: `ResourceHub_IndexPageTest` rewritten (samples after the loop, both sources, nothing after the samples, no outbound shop links); `QFitAcademyPageTest` checks the new belt names and colours and the hero's real size; `FaqPageTest` no longer expects a Resource Hub FAQ link.
+
+**Verification:** PHPUnit 897 tests OK (33 incomplete placeholders); Playwright 17/17; smoke 79 URLs; auth smoke passed; link check 156 URLs (103 pages) all working; accessibility passed (621 page views, axe 4.10.2); architecture, docs-drift (7/7 with the database), lint, php-cs-fixer and PHPStan clean; ideal file set 0 unplanned. Screenshots checked at 1440px and on a 390px phone (no sideways scroll). CI re-run on `ce060ba` was again refused by GitHub billing.
+
+---
+
 #### PL-058 — Q-fit Academy as a chess and taekwondo club, a header icon for it, product and EdNet pages built for coming back, one FAQ page, and a premium footer
 
 **Prompt (verbatim):**

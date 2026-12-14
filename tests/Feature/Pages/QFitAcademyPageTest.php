@@ -21,7 +21,8 @@ final class QFitAcademyPageTest extends PageTestCase
             $this->assertStringContainsString(self::copy("marketing.qfit.$k"), $html, $k);
         }
         $this->assertSame(['Pawn', 'Knight', 'Bishop', 'Rook', 'Queen', 'King'], array_column(t_list('marketing.qfit.chess.levels'), 'name'));
-        $this->assertSame(['white', 'yellow', 'green', 'blue', 'red', 'black'], array_column(t_list('marketing.qfit.taekwondo.belts'), 'colour'));
+        $this->assertSame(['white', 'yellow', 'blue', 'brown', 'red', 'black'], array_column(t_list('marketing.qfit.taekwondo.belts'), 'colour'));
+        $this->assertSame(['White', 'Yellow I & II', 'Blue I & II', 'Brown I & II', 'Red I & II', 'Black (1+)'], array_column(t_list('marketing.qfit.taekwondo.belts'), 'name'));
         foreach (t_list('marketing.qfit.taekwondo.belts') as $b) {
             $this->assertStringContainsString('belt belt--' . $b['colour'], $html);
         }
@@ -41,6 +42,8 @@ final class QFitAcademyPageTest extends PageTestCase
             $this->assertFileExists(dirname(__DIR__, 3) . "/public/assets/img/pages/$key.jpg", "run scripts/fetch-course-images.php for $key");
             $this->assertMatchesRegularExpression('#<img[^>]*src="/assets/img/pages/' . $key . '\.jpg"[^>]*alt="[^"]{10,}"[^>]*data-fallback="/assets/img/pages/' . $key . '\.svg"#', $html, "$key has alt text and a fallback");
         }
+        $this->assertNull(config('page_photos.qfit-hero'), 'the hero collage is IQSkool’s own image, not fetched');
+        $this->assertMatchesRegularExpression('#src="/assets/img/pages/qfit-hero\.jpg"[^>]*width="1200" height="675"#', $html, 'real image size');
     }
 
     public function test_listed_in_the_public_urls(): void

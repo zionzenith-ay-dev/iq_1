@@ -6,6 +6,8 @@
 ## Unreleased
 
 ### Added
+- **Resource Hub sample resources:** after “A library that grows with your child” the page now shows sample eBooks, eWorkbooks, ed-tools and software from IQSkool and partner picks, and ends there. Partner cards have no shop links.
+- **Q-fit Academy photos and belts:** the club’s own chess-and-taekwondo photo leads the page, and the taekwondo track now runs White, Yellow I & II, Blue I & II, Brown I & II, Red I & II, Black (1+).
 - **Q-fit Academy is a chess and taekwondo club for kids, from zero to hero:** chess levels from Pawn to King and taekwondo belts from White to Black, with photos, what members get, how it will work and the waitlist. A round belt icon after the theme switch in the header opens it.
 - **Pages built to keep families coming back:** StudyMate, MindGames, the Resource Hub, EdNet, and the Parents, Schools and Teachers pages each open with a photo and sample app cards, then show why learners (or families, schools, teachers) come back and what the first term looks like.
 - **One FAQ page (`/faq`):** every question from every page, grouped by topic. Pages now link to their topic instead of listing questions. The footer links to it under Company.

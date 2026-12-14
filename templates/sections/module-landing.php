@@ -4,7 +4,8 @@
  * With marketing.<key>.engage (StudyMate, MindGames, Resource Hub, EdNet) the hero gets a photo with sample app cards,
  * and the page gains "why they come back" (after the features) and the first-term journey (before how it works).
  * Vars: $code (module), $copyKey (marketing.<key>), $extra (callable|null) rendered after the features,
- *       $featuresLast? (true: "What you get" comes after $extra instead — TechKids puts it after its courses).
+ *       $featuresLast? (true: "What you get" comes after $extra instead — TechKids puts it after its courses),
+ *       $endAfterExtra? (true: the page ends with $extra — the Resource Hub stops after its loop and sample resources).
  * Ends with a link to the module's questions on /faq (when marketing.<key>.faq exists) and the call to action.
  */
 declare(strict_types=1);
@@ -37,6 +38,7 @@ if (!$featuresLast) { $features(); }
 if ($engage) { view('partials/engage-loop', ['c' => $engage]); }
 if (isset($extra) && is_callable($extra)) { $extra(); }
 if ($featuresLast) { $features(); }
+if (!empty($endAfterExtra)) { return; }
 if ($engage) { view('partials/journey', ['c' => $engage]); } ?>
 <section class="section section--alt"><div class="container grid grid--2">
   <div><?php view('partials/section-head', ['title' => t('marketing.module.how_title')]); view('partials/steps', ['items' => t_list("$k.how")]); ?></div>

@@ -52,11 +52,11 @@
 | Staff API | 6 | 0 | 0 | 6 | 0 | 0% |
 | Support pages | 4 | 4 | 0 | 0 | 0 | 100% |
 | Teacher pages | 24 | 24 | 0 | 0 | 0 | 100% |
-| Templates and emails | 94 | 94 | 0 | 0 | 0 | 100% |
+| Templates and emails | 95 | 95 | 0 | 0 | 0 | 100% |
 | Tests | 193 | 160 | 0 | 33 | 0 | 83% |
 | Translations | 108 | 36 | 0 | 72 | 0 | 33% |
 | Webhooks | 6 | 6 | 0 | 0 | 0 | 100% |
-| **All files** | **1822** | **1524** | **16** | **282** | **0** | **84%** |
+| **All files** | **1823** | **1525** | **16** | **282** | **0** | **84%** |
 
 The learner and tutor rows count their pages. The functions, handlers, templates, content and tests behind those pages are counted in their own areas below.
 
