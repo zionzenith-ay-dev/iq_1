@@ -70,7 +70,8 @@
 | [PL-062](#pl-062) | Use this image in the right place for tech kids and also change the image in the studymate section on the inde | 2026-12-14 15:08 | 4 |
 | [PL-063](#pl-063) | Remove the "The course library" section from the Techkids page. Then each course has a separate cost so remove | 2026-12-14 15:39 | 9 |
 | [PL-064](#pl-064) | In the ednet page - can you merge the tabs to make it easier use ednet page retain all hero sections and what  | 2026-12-14 16:18 | 7 |
-| [PL-065](#pl-065) | Confirm the hourly rates as proposed | 2026-12-14 19:30 | 0 |
+| [PL-065](#pl-065) | Confirm the hourly rates as proposed | 2026-12-14 19:30 | 2 |
+| [PL-066](#pl-066) | ensure the install and schema sql file are up to date and the composer migrate work without error for local or | 2026-12-14 20:06 | 0 |
 
 ---
 
@@ -8341,9 +8342,7 @@ One more CI job failed on [zionzenith-ay-dev/iq_1#1](https://github.com/zionzeni
 > #2 {main}
 > Script @php scripts/db-migrate.php handling the migrate event returned with error code 1
 
-_No finished reply recorded._
-
-### Reply · 2026-12-14 19:34 UTC
+### Reply · 2026-12-14 19:30 UTC
 
 Both are done and pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1).
 
@@ -8375,3 +8374,72 @@ From now on, `composer migrate` prints this explanation and the fix instead of a
 I removed the "proposed" wording from the code, the docs and `/get-a-tutor`. The note under the rate table now says prices are per hour in naira and that you pay only after we confirm the tutor and times. One file still says "proposed": the comment in migration 243. That migration has already been applied, and applied migrations are never edited.
 
 **Checks:** PHPUnit (922 tests), smoke test (81 URLs), architecture check, docs drift, lint, PHP-CS-Fixer and PHPStan all pass. GitHub CI is still blocked by the billing problem.
+
+### Reply after a CI or GitHub notice · 2026-12-14 19:35 UTC
+
+CI failed on the two new commits on [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1), but the code didn't cause it. GitHub never started the jobs. I checked three of them and each says "recent account payments have failed or your spending limit needs to be increased".
+
+I've already commented on the PR about this billing block, so I didn't post again or push anything. All the checks I ran here for these changes still pass.
+
+CI will run again once the payment problem is fixed or the spending limit is raised under Billing & plans in your GitHub settings.
+
+---
+
+## PL-066
+
+**Prompt** (2026-12-14 20:06 UTC):
+
+> ensure the install and schema sql file are up to date and the composer migrate work without error for local or vps setup without errors
+>
+> switch the picure in studymate and techkids on the index page 
+>
+> In ednet. change schol to SPecialist and Teachers to eTurors
+>
+> In the pricing page - add the top clear attractive cature that subscription is for Studymate and mindgames while techkids, resources and edtech are premium addon (pay for any extra service). Then add the "select" button to each row in the  course price section for the cart to be used to finalize the subscription. then ensure the fee for each course is meaning full according to the average fee on other platforms. then add the currency dropdown for dollar, euro, Gh, SA and kenya
+>
+> Then add a new suitable image to the Studymate 
+>
+> Add a clear hr and tab header container bg to ensure visibility of the header
+
+_No finished reply recorded._
+
+### Reply · 2026-12-14 20:45 UTC
+
+All six changes are in. Everything is pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1), and the PR description is updated.
+
+**Install file, schema file and `composer migrate`**
+- I tested both setup routes on MariaDB 10.4 (XAMPP), MariaDB 11.8 and MySQL 8.4 (a typical VPS). Each one ran a fresh `migrate`, a second `migrate`, `--check` and the demo seed. I also imported `install.sql` first and then ran `migrate`.
+- Both routes gave the same 219 tables, with no errors.
+- An upgrade of an existing 10.4 database also worked.
+- Every table has a primary key, so `migrate` also works on hosts that require one. No migration needs extra database privileges.
+- The committed `install.sql`, `upgrade.sql` and `schema.sql` are current. They include this change's new migration (245).
+
+**Home pictures and StudyMate**
+- The StudyMate and TechKids pictures on the home page are swapped. TechKids now has the illustrated child at a laptop, and StudyMate has a new "Love to learn" photo.
+- `/studymate` has a new photo (books, an apple and ABC blocks) beside its four "how it works" steps.
+
+**EdNet:** the tabs now read **Specialists** and **eTutors**. I used the plural to match "Parents"; tell me if you want "Specialist" and "eTutor" instead. Old links to the Schools and Teachers tabs still work.
+
+**Tab headers:** every tab bar (EdNet, the pricing group tabs, MindGames leaderboards, Q-fit media) now has a tinted background, a border and a clear line under it, in light and dark themes.
+
+**Pricing**
+- **Banner at the top:** a "Subscription: StudyMate + MindGames" card, a "+", and a "Premium add-ons: pay only for the extras you choose" card for TechKids, the Resource Hub and EdNet.
+- **Select button and cart:** every course row has a **Select** button (it shows **Selected** once added, and clicking again removes it). A bar shows how many courses are selected and the total. The new `/cart` page lists the courses and can add a Pro, Elite or Genius plan, then pays for everything in one Paystack checkout. A bought course is the learner's to keep, and module 1 of every course stays free.
+- **Course fees:** now a weekly rate × the course's length, rounded to the nearest ₦5,000.
+  - Weekly rates: Pro ₦3,000, Elite ₦3,500, Genius ₦4,500.
+  - Examples: Scratch ₦25,000, Python ₦35,000, Java ₦50,000, AI Engineering ₦70,000.
+  - Nigerian kids' coding classes charge about ₦25,000–₦60,000 a term (for example 9jacodekids, Kidz Tech, earlySTEMer and Sabi Coders), and global apps charge $6–$29 a month.
+  - You can change any fee in the admin price book.
+- **Currency menu:** "Show prices in" offers naira, US dollar, euro, Ghana cedi, South African rand and Kenyan shilling.
+  - Converted prices start with "≈" and show the date of the rates.
+  - I set the rates by hand in `config/currency.php`, and you can override them in `.env`. **Please check them before launch.**
+  - Payment is always in naira.
+
+**Decision for you:** this makes TechKids a true add-on, so **plans no longer include TechKids courses**. Pro, Elite and Genius now cover StudyMate and MindGames only, and the plan features and FAQs say so. There are no real subscribers before launch, so nobody loses access.
+
+**Problems I found and fixed:** a signed-out visitor's **Select** was rejected (the page didn't start a session first), the plan choices in the cart showed each price in a box, and one add-on link was broken.
+
+**Testing:**
+- 932 PHPUnit tests, 658 journey checks (including the full cart purchase), 17 Playwright runs, 648 accessibility page views, the smoke and link checks, and static analysis all pass.
+- I screenshotted the pricing, cart, home, StudyMate and EdNet pages in light and dark themes and checked them.
+- GitHub CI still doesn't start because of the account's billing limit.
