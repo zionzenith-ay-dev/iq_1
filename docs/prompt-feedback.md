@@ -67,7 +67,8 @@
 | [PL-059](#pl-059) | Make the light theme the default for the saas and arrange the nav as Studymate, Mindgames, Techkids Resource,  | 2026-12-14 11:14 | 5 |
 | [PL-060](#pl-060) | billing is fixed, re-run the CI | 2026-12-14 12:03 | 6 |
 | [PL-061](#pl-061) | billing is fixed now, re-run the CI. then  | 2026-12-14 14:38 | 6 |
-| [PL-062](#pl-062) | Use this image in the right place for tech kids and also change the image in the studymate section on the inde | 2026-12-14 15:08 | 1 |
+| [PL-062](#pl-062) | Use this image in the right place for tech kids and also change the image in the studymate section on the inde | 2026-12-14 15:08 | 4 |
+| [PL-063](#pl-063) | Remove the "The course library" section from the Techkids page. Then each course has a separate cost so remove | 2026-12-14 15:39 | 6 |
 
 ---
 
@@ -8047,7 +8048,7 @@ CI failed again on `1c40820`, and the tests never actually ran: GitHub refused t
 
 Accessibility check still running. I'll continue when it finishes.
 
-### Reply · 2026-12-14 15:37 UTC
+### Reply · 2026-12-14 15:08 UTC
 
 Everything on your list is done and pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1) in commit `64644fd`. All checks pass locally. GitHub CI is still blocked by the billing problem; the last re-run was refused with the same message.
 
@@ -8107,3 +8108,120 @@ It's still hidden in production and still asks for the developer key on staging.
 - Accessibility check with 0 violations in 621 page views.
 - Lint, code style and static analysis clean.
 - Screenshots in light and dark mode and on a phone, with no sideways scrolling.
+
+### Reply after a CI or GitHub notice · 2026-12-14 15:38 UTC
+
+CI failed again on the two new commits (`64644fd` and `764e828`), but nothing in the code was actually tested. GitHub refused to start any job, with the same message: "recent account payments have failed or your spending limit needs to be increased."
+
+I already commented on the PR about this, so I haven't posted again. To get CI running, check the payment method and the spending limit in **Settings → Billing & plans**, then re-run the jobs on `764e828`.
+
+### Reply after a CI or GitHub notice · 2026-12-14 15:38 UTC
+
+These are the remaining CI runs for commit `764e828`, and they failed for the same reason: GitHub refused to start the jobs because of a billing problem, so none of the code was tested. I've already commented on the PR about this, so I haven't added another comment. Once the billing is sorted out under **Settings → Billing & plans**, re-run the jobs.
+
+---
+
+## PL-063
+
+**Prompt** (2026-12-14 15:39 UTC):
+
+> Remove the "The course library" section from the Techkids page. Then each course has a separate cost so remove 
+> (Included in
+> Pro (₦4,500), Elite (₦6,500) and Genius (₦9,000) tracks; taster lessons free) - - - Then add the Course fee table in the pricing page aftre the plan section
+>
+> Remove the "Find the right courses" section from the index page 
+>
+> In the studymate page - - - Replace "What you get" section with the Class Categories to Studymate Page (Elementray, Junior High School, Senior High School and A'Level )
+>
+> In mindgames page,  change "Word Grid" to "Scrabble Go" then "The Weekly Cup and leagues"  to "Weekly Challenge" then "Word-tile game" to "Monthly League" - then make "The IQSkool Olympiad" a special card that is unique among others.
+>
+> In mindgames - remove "What each game builds" section and then ensure the leadboard shows top 10 players for the weekly challenge, monthly league and Olympiad in a professional premium way (use tabs )
+>
+> Ensure the Techkids courses have their pricies according to the db content
+
+### Reply after a context continuation · 2026-12-14 15:41 UTC
+
+The accessibility run is still going. I'll finish the checks, commit and push as soon as it reports.
+
+### Reply after a context continuation · 2026-12-14 15:41 UTC
+
+The work is committed as `768d979`. I'll push once the accessibility run reports, so nothing goes out with a check still pending.
+
+### Reply after a CI or GitHub notice · 2026-12-14 16:01 UTC
+
+The clean accessibility rerun is in progress. Once it passes, I'll push and update the PR.
+
+### Reply after a CI or GitHub notice · 2026-12-14 16:01 UTC
+
+`768d979` is pushed. When the clean accessibility rerun finishes, I'll fill in the verification details, update the PR and post the reply.
+
+### Reply after a CI or GitHub notice · 2026-12-14 16:02 UTC
+
+CI on `768d979` is still blocked by the same GitHub billing problem: the jobs never started. I've already commented on that once, so no new comment. Waiting for the accessibility rerun.
+
+### Reply after a CI or GitHub notice · 2026-12-14 16:02 UTC
+
+Same commit, second workflow run, and the same billing block. Nothing to fix in the code. Still waiting for the accessibility rerun.
+
+### Reply · 2026-12-14 16:14 UTC
+
+All six changes are in, with one exception: I didn't rename Word Grid to "Scrabble Go" (reason below). Everything is pushed and PR [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1) is updated. Every check passed on my machine. GitHub CI still hasn't run because of the account billing block.
+
+**TechKids fees — the amounts are placeholders for you to confirm**
+- The database had no prices for TechKids courses, so I added one fee per course for all 23. They are in the price book (`database/seeds/reference/tk_courses_fees.sql`), and every page reads them from there.
+- How I worked them out: the level's monthly price × the course length in months (weeks ÷ 4, rounded up). That gives:
+
+  | Level | Fees |
+  |---|---|
+  | Pro | ₦9,000 or ₦13,500 |
+  | Elite | ₦19,500 or ₦26,000 |
+  | Genius | ₦27,000 or ₦36,000 |
+
+- To change a fee, set it in `scripts/dev/generators/gen_tk_course_fees.py` (`FEES_OVERRIDE`) and re-seed.
+- Each fee now shows on the course cards, the course page and the home course tiles.
+
+**TechKids page**
+- Removed the "The course library" section.
+- Removed the "Included in Pro (₦4,500)…; taster lessons free" line. A short "Course fees" note now links to the fee table.
+- The full course list still works at `/techkids/courses`.
+
+**Pricing page**
+- New "TechKids course fees" table straight after the plans: course, level, ages, length and fee.
+- Plan cards and the FAQ now say each course has its own fee.
+
+**Home page**
+- Removed "Find the right courses".
+- The course links now go to `/techkids/courses`.
+
+**StudyMate page**
+- "What you get" is replaced by Class Categories, one card each for Elementary, Junior High School, Senior High School and A'Level.
+- Each card shows its classes, ages and subjects from the database, with a link to that level.
+
+**MindGames page**
+- "The Weekly Cup and leagues" is now **Weekly Challenge**, and "Weekly Cup" is renamed everywhere in the app too.
+- "Word-tile game" is now **Monthly League**.
+- "What each game builds" is removed.
+- The IQSkool Olympiad is a special flagship card: deep purple with a gold border, a "Flagship competition" badge, a trophy and a "See the Olympiad" button.
+- New premium leaderboard with tabs for Weekly Challenge, Monthly League and Olympiad. Each shows the top 10 from real results, with gold, silver and bronze for the top three.
+- The leaderboard shows first names only and never children aged 5–7, and no players are invented. Right now the demo data gives one Weekly Challenge player and one Monthly League player. The Olympiad tab shows its "no results yet" message: the demo contests with marked results have no public page, so no Olympiad has a final public leaderboard yet.
+
+**Not done: renaming Word Grid to "Scrabble Go"**
+SCRABBLE is a registered trademark, and SCRABBLE GO is an existing commercial game. Naming IQSkool's own word game after it would copy another product's name and could cause a trademark problem. Word Grid keeps its name for now. If you'd like a new name, I can rename it to one that isn't already taken, for example "WordStack Go" or "Q-Words Go".
+
+**For you to decide**
+- **Course fees:** confirm or change the proposed amounts above.
+- **Paying for courses in the app:** inside the learner app, TechKids modules still unlock by plan level. If each course should be bought separately at checkout, that is a separate change I can make next.
+
+**Checks**
+
+| Check | Result |
+|---|---|
+| PHPUnit | 908 tests passed |
+| Playwright | 17/17 |
+| Smoke test | 80 URLs, all passed |
+| Auth smoke test | Passed |
+| Link check | 158 URLs, all working |
+| Accessibility | 621 page views, 0 violations |
+| Lint, code style, PHPStan, architecture, docs | All clean |
+
+I also looked at screenshots on desktop, in dark mode and on an iPhone.
