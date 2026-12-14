@@ -64,7 +64,8 @@
 | [PL-056](#pl-056) | can you now ensure the index page looks like this | 2026-12-13 09:10 | 2 |
 | [PL-057](#pl-057) | keep the current prices, use your photos for now and update all db tables  | 2026-12-14 08:42 | 4 |
 | [PL-058](#pl-058) | billing is fixed, re-run the CI and then ensure the saas app can swich between dark and light theme mode easil | 2026-12-14 10:11 | 2 |
-| [PL-059](#pl-059) | Make the light theme the default for the saas and arrange the nav as Studymate, Mindgames, Techkids Resource,  | 2026-12-14 11:14 | 2 |
+| [PL-059](#pl-059) | Make the light theme the default for the saas and arrange the nav as Studymate, Mindgames, Techkids Resource,  | 2026-12-14 11:14 | 5 |
+| [PL-060](#pl-060) | billing is fixed, re-run the CI | 2026-12-14 12:03 | 4 |
 
 ---
 
@@ -7787,7 +7788,7 @@ Everything else for PL-057 is built and passing so far:
 
 I've committed the changes locally (f9f8874) but haven't pushed yet, because the accessibility check is still running. It's on the school pages now and has found no violations so far. Once it finishes I'll fill in the test results in the PL-057 prompt-log entry, then push. Then I'll update the description of [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1) and send reply 57.
 
-### Reply · 2026-12-14 11:37 UTC
+### Reply after a CI or GitHub notice · 2026-12-14 11:36 UTC
 
 All four changes are done and pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1). Everything passed locally, but GitHub CI still hasn't run: every job was stopped before starting with "recent account payments have failed or your spending limit needs to be increased". The billing block is back, so please check **Settings → Billing & plans** and then re-run CI.
 
@@ -7826,3 +7827,121 @@ All four changes are done and pushed to [zionzenith-ay-dev/iq_1#1](https://githu
 - I also looked at screenshots with the device set to dark mode, and the pages stayed light.
 
 This is logged as PL-057 in `docs/PROMPT_LOG.md` and in the changelog, and the PR description is updated.
+
+### Reply after a CI or GitHub notice · 2026-12-14 11:37 UTC
+
+CI failed again on both new commits, `a68dac0` and `3f33bc6`, but no job actually ran. GitHub refused to start them: "recent account payments have failed or your spending limit needs to be increased."
+
+This isn't caused by the code, so there's nothing for me to fix. Everything passes locally, including PHPUnit, Playwright, the smoke and link checks, accessibility and static analysis. I've already commented on the PR about this billing block, so I haven't posted another comment.
+
+Once the payment issue is fixed under **Settings → Billing & plans**, re-run the jobs on the latest commit and they should start normally.
+
+### Reply after a CI or GitHub notice · 2026-12-14 11:37 UTC
+
+Three more CI jobs failed on the latest commit (3f33bc6): Lint, Static analysis and the MySQL 8.4 check. None of them actually ran; they stopped at the same GitHub billing block as the others. All of these checks pass when run locally.
+
+I already commented on the pull request about the billing block, so I haven't added another comment. CI should start working once the payment issue is fixed under **Settings → Billing & plans** and the jobs are re-run.
+
+---
+
+## PL-060
+
+**Prompt** (2026-12-14 12:03 UTC):
+
+> billing is fixed, re-run the CI
+>
+> Add an icon after the theme icon for the Q-fit 
+>
+> also the studymate, Mindgame and resources pages and the edNet pages are not attractive enough to make students and parent glued to the platform (from visiting to full-time recycled subscribers)
+>
+> Remove all questions from all pages into a faq page (add link in footer (under Company )
+>
+> Remove the main nav links (studymate, techkids, mindgames, ednet) from Products in footer (then merge products and new features links together under products). then bring Contact us content to replace the new features current content - so that the footer section will look premium and professional.
+>
+> then for the q-fit the content is for chess and taekwondo club for kids from zero to hero. ensure you add the ideal pictures and content to the page. 
+>
+> reduce the newsletter section to 1 line
+
+### Reply · 2026-12-14 12:03 UTC
+
+PL-058 is built and every check has passed except the accessibility run, which is still going. I'll push once it finishes.
+
+**Changes:**
+- **CI:** both runs for the latest commit were restarted.
+- **Q-fit icon:** a round belt button now sits right after the theme switch, on desktop and on phones.
+- **Q-fit Academy page:** rewritten as a chess and taekwondo club for kids, from zero to hero.
+  - Chess levels: Pawn, Knight, Bishop, Rook, Queen, King.
+  - Taekwondo belts: White, Yellow, Green, Blue, Red, Black.
+  - It also covers why the two sports go together, what members get, how it will work and who it's for, with 5 photos.
+  - I couldn't find a free photo of children doing taekwondo, so that track shows an adult martial artist at sunset, and the image description says so.
+- **StudyMate, MindGames, Resources, EdNet, Parents, Schools, Teachers:** each page now has:
+  - a photo at the top with three floating cards labelled "Sample view";
+  - a "why they come back" section on daily goals, streaks, XP, leagues and weekly reports;
+  - a "first term" timeline.
+- **One FAQ page (`/faq`):** every question from all 12 pages is there, grouped by topic. Each page now has a "Got questions?" link instead, and the footer links to the FAQ under Company.
+- **Footer:**
+  - Products no longer lists StudyMate, TechKids, MindGames or EdNet. It now holds Q-fit Academy (tagged "New") and the former New Features links.
+  - Contact us replaces the New Features column.
+  - The newsletter is one line.
+
+**Checks so far:** 897 PHPUnit tests and 17/17 Playwright tests pass. The smoke test (79 URLs), sign-in checks and link check (161 URLs) all pass, and lint, code style and PHPStan are clean.
+
+### Reply · 2026-12-14 12:03 UTC
+
+I've committed all the changes locally (15e8d61) but haven't pushed yet. The accessibility check is still running and has passed every page it has reached so far; it's now on the learner pages.
+
+When it finishes, I'll add its result to the prompt log, push, update the PR description and write reply 58.
+
+### Reply after a CI or GitHub notice · 2026-12-14 12:18 UTC
+
+The re-run failed again before any job started. GitHub stopped every job at 12:03 UTC with the same message: "recent account payments have failed or your spending limit needs to be increased."
+
+So GitHub still sees the billing block, even though you said it was fixed. There's nothing to fix in the code; everything passes locally. I've already commented on the PR about this block, so I haven't posted again.
+
+Two things in **Settings → Billing & plans** are worth checking, because either can trigger this message:
+- the payment method actually went through, not just that the card was updated;
+- the Actions spending limit is above $0.
+
+When I push the PL-058 commit (after the accessibility run finishes), it will start a fresh CI run. That run will be the real test of whether billing is working.
+
+### Reply after a CI or GitHub notice · 2026-12-14 12:18 UTC
+
+The PL-058 commit is ready locally but not pushed yet. I'm holding the push until the accessibility check finishes, since I don't push with checks unfinished. It has done about 72 of 621 page views, with no problems so far, and should take about 10 more minutes.
+
+After it finishes I'll push, update the PR, and write the reply. The push also starts a fresh CI run, which will show whether GitHub's billing block is really cleared.
+
+### Reply · 2026-12-14 12:29 UTC
+
+Everything you asked for is built and pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1), and all checks pass locally. **CI still did not run.** I re-ran it, and it also started on the new push, but GitHub again stopped every job before it started: "recent account payments have failed or your spending limit needs to be increased". Please check that the payment actually went through and that the Actions spending limit is above $0 under **Settings → Billing & plans**, then re-run.
+
+**1. Q-fit icon:** a round amber-to-teal belt button now sits right after the theme icon, on desktop and phone, and opens Q-fit Academy.
+
+**2. Q-fit Academy is now a chess and taekwondo club for kids, from zero to hero:**
+- **Chess track:** Pawn → Knight → Bishop → Rook → Queen → King, with what each level teaches.
+- **Taekwondo track:** White → Yellow → Green → Blue → Red → Black belt, earned at gradings run by qualified instructors.
+- It also covers why chess and taekwondo go together, what every member gets (coached club sessions, chess practice at home in MindGames, belts and badges on the profile, tournaments and gradings, the weekly parent report, safety), how it will work, who it is for, and an "Every hero started at zero" banner with the waitlist.
+- It is still marked coming soon, with no prices or dates.
+- **Pictures:** five photos, saved on our own server, each with a matching illustration in case the photo can't load. They show a chess king at sunset, a wooden chess set, a martial artist in a white uniform at sunset, children playing outdoors and trophies.
+- **Please note:** I couldn't find a free photo of *children* doing taekwondo that I could download here, so the taekwondo photo shows an adult. If you have club photos, send them and I'll swap them in.
+
+**3. Pages that keep learners and parents coming back.** StudyMate, MindGames, the Resource Hub, EdNet, and the Parents, Schools and Teachers pages now each have:
+- **A photo hero with three floating app cards**, such as "Daily streak · 5 days in a row" or "Weekly report · 4 topics mastered". They are labelled "Sample view — what the app shows", so nobody takes them for real figures.
+- **"Why they come back":** four features that build a habit, such as daily goals, streaks, XP and badges, weekly leagues, the Olympiad, weekly parent reports, certificates and appraisal. Everything listed is something the platform already has.
+- **A first-term journey** (Day 1 → Week 1 → Month 1 → Term 1) that walks a visitor from the first visit to daily use.
+
+**4. One FAQ page:** all the questions from 12 pages are now on `/faq`, grouped by topic with links at the top. Questions that appeared on two pages show only once. Each page now has a small "Got questions?" card linking to its topic, and the footer links to the FAQ under **Company**.
+
+**5. Footer:**
+- **Products** no longer lists StudyMate, TechKids, MindGames or EdNet. It now holds Q-fit Academy (with a "New" tag), ExamPrep, Resource Hub, All products, Platform roadmap, What's new, Help centre and Service status.
+- **Contact us** (email, phone, address and a "Send us a message" button) replaces the old New Features column.
+- **The newsletter is one line:** the title, the email box and Subscribe.
+
+**Checks (all passed locally)**
+- 897 PHPUnit tests and all 17 Playwright browser tests passed.
+- The smoke test passed on 79 URLs, and the sign-in checks passed.
+- The link check passed on 161 URLs.
+- The accessibility check found no violations across 621 page views.
+- Lint, code style, PHPStan, the architecture check and the generated-doc checks are clean.
+- I also looked at screenshots: desktop, EdNet in dark mode, and phone width with no sideways scrolling.
+
+This is logged as PL-058 in `docs/PROMPT_LOG.md` and in the changelog, and the PR description is updated.
