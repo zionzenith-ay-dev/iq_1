@@ -63,7 +63,8 @@
 | [PL-055](#pl-055) | can you now ensure the index page looks like this | 2026-12-13 09:09 | 0 |
 | [PL-056](#pl-056) | can you now ensure the index page looks like this | 2026-12-13 09:10 | 2 |
 | [PL-057](#pl-057) | keep the current prices, use your photos for now and update all db tables  | 2026-12-14 08:42 | 4 |
-| [PL-058](#pl-058) | billing is fixed, re-run the CI and then ensure the saas app can swich between dark and light theme mode easil | 2026-12-14 10:11 | 0 |
+| [PL-058](#pl-058) | billing is fixed, re-run the CI and then ensure the saas app can swich between dark and light theme mode easil | 2026-12-14 10:11 | 2 |
+| [PL-059](#pl-059) | Make the light theme the default for the saas and arrange the nav as Studymate, Mindgames, Techkids Resource,  | 2026-12-14 11:14 | 2 |
 
 ---
 
@@ -7693,9 +7694,7 @@ This notification only confirms that CI on d281ba5 has finished, and every check
 >
 > Move the product link to the footer away from the nav
 
-_No finished reply recorded._
-
-### Reply · 2026-12-14 10:38 UTC
+### Reply · 2026-12-14 10:11 UTC
 
 Everything is done and pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1) in commit 8ae698c. The PR description is updated. The one thing that didn't work is CI.
 
@@ -7739,3 +7738,91 @@ All copy describes things the platform does, with no invented figures.
 - Link check: 147 URLs, all working.
 - Accessibility: 621 page views with 0 violations, dark mode included.
 - Lint, code style, PHPStan, the architecture check and the docs-drift check all pass.
+
+### Reply after a CI or GitHub notice · 2026-12-14 10:38 UTC
+
+CI is still failing on all three recent commits (da6b9e3 re-runs, 8ae698c and 84832a3) because GitHub won't start the jobs. Every job stops at once with no steps run, and the message is: "recent account payments have failed or your spending limit needs to be increased."
+
+I already explained this in [my comment on the PR](https://github.com/zionzenith-ay-dev/iq_1/pull/1#issuecomment-7693578754), so I didn't post another one or push anything. All the checks pass when run locally.
+
+The billing fix doesn't seem to have reached the account that owns `zionzenith-ay-dev/iq_1` yet. Check its payment method and the Actions spending limit under Settings → Billing & plans, then re-run the workflow.
+
+---
+
+## PL-059
+
+**Prompt** (2026-12-14 11:14 UTC):
+
+> Make the light theme the default for the saas  and arrange the nav as Studymate, Mindgames, Techkids Resource, pricing, EdNet
+>
+> Change "Help" footer header to "New Features " then remove search link but add a link for Q-fit Academy to this new Feature section 
+>
+> Also remove the price section  from the index page since there is pricing Page link in the nav to a complete pricing page 
+>
+> add needed content to the studymate, mindgames, and any other required page
+
+### Reply after a context continuation · 2026-12-14 11:19 UTC
+
+Still waiting on the accessibility run (bbvkaunlp); it's in the teacher pages now. When it finishes I'll fill in PL-057's verification, commit, merge and push, update the description of [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1), check CI, and send reply 57.
+
+Everything else for PL-057 is built and passing so far:
+
+- **Light theme by default:** pages stay light even on a device set to dark. Dark mode now only comes on through the switch.
+- **Menu:** StudyMate, MindGames, TechKids, Resources, Pricing, then the "EdNet" drop-down.
+- **Footer:** "Help" is now "New Features", with Q-fit Academy first. The search link is gone from the footer; search is still in the header.
+- **Q-fit Academy:** there's a new coming-soon page at `/q-fit-academy`. You didn't give a description, so the copy is my own draft; you can change it in `lang/en/marketing.php` under `qfit`.
+- **Home page:** the price heading and all plan cards are gone, and the Pricing link in the menu goes to the full pricing page. I kept the "Find the right courses" box because it finds TechKids courses rather than showing prices.
+- **New content:**
+  - StudyMate now shows how each topic works (learn, practise, prove it, remember) and which curricula it follows.
+  - MindGames now shows what each of its six games trains.
+  - StudyMate, MindGames, ExamPrep, EdNet, Resources and TechKids each end with four common questions.
+- **Checks:**
+  - 894 PHPUnit tests pass (the 33 marked incomplete are old placeholders), and Playwright passed 17 of 17.
+  - Smoke tests cover 78 URLs and the sign-in checks pass.
+  - The link check found 148 URLs, all working.
+  - Lint, the code-style check, PHPStan, the architecture check and all 7 generated-doc checks are clean.
+  - I took screenshots of the menu, footer, course finder and the Q-fit, StudyMate and MindGames pages.
+
+### Reply after a context continuation · 2026-12-14 11:19 UTC
+
+I've committed the changes locally (f9f8874) but haven't pushed yet, because the accessibility check is still running. It's on the school pages now and has found no violations so far. Once it finishes I'll fill in the test results in the PL-057 prompt-log entry, then push. Then I'll update the description of [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1) and send reply 57.
+
+### Reply · 2026-12-14 11:37 UTC
+
+All four changes are done and pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1). Everything passed locally, but GitHub CI still hasn't run: every job was stopped before starting with "recent account payments have failed or your spending limit needs to be increased". The billing block is back, so please check **Settings → Billing & plans** and then re-run CI.
+
+**1. Light theme by default, and the new menu**
+- The site now opens in the light theme on every device, including phones and laptops set to dark mode. Dark mode only comes on when someone picks it with the sun/moon switch, and the site remembers that choice.
+- The menu now reads StudyMate, MindGames, TechKids, Resources, Pricing, then EdNet (the drop-down with Parents, Schools and Teachers). I renamed "EdNet Lab" to "EdNet" because that's how you wrote it.
+
+**2. Footer: "Help" is now "New Features"**
+- Q-fit Academy is the first link in the column. What's new, Help centre and Service status are still there.
+- The search link is gone from the footer. Search is still in the header.
+- **Q-fit Academy is a new page at `/q-fit-academy`.** You asked for a full page but didn't describe it, so I wrote it myself and marked it "New feature · Coming soon": a brain-fitness academy with:
+  - short daily workouts for focus, memory and reasoning;
+  - movement breaks;
+  - study-skills coaching;
+  - a healthy-habit tracker, set up with parents;
+  - levels for every age;
+  - a warm-up before StudyMate that earns MindGames XP.
+
+  It also covers how it will work and who it's for, has three common questions, and a waitlist button. It has no dates, prices or numbers. **Please check this description, because I made it up.** You can change any of it in `lang/en/marketing.php` under `qfit`.
+
+**3. Home page: price section removed**
+- The plan cards and price heading are gone. The Pricing link in the menu goes to the full pricing page, which still shows every plan even when the database is down.
+- I kept the "Find the right courses" box, because it finds TechKids courses rather than showing prices. Tell me if you want it removed too.
+
+**4. More content on StudyMate, MindGames and other pages**
+- **StudyMate:** a new "Inside every topic" section with four steps: learn, practise (15 questions in rounds of 5, with hints), prove it (an 8-question quiz, 80% to pass) and remember (spaced review). There's also a new section listing the curricula topics are mapped to (Nigeria, Ghana, Kenya, Cambridge, England and the US), taken from the database.
+- **MindGames:** a new "What each game builds" section (Chess, Q-Maths Quest, Q-Code Quest, word games, Q-Lang, and Puzzles and the Olympiad), and the "How it works" steps now have proper text.
+- **StudyMate, MindGames, ExamPrep, EdNet, Resources and TechKids** each end with four common questions.
+
+**Checks (all passed locally)**
+- 894 PHPUnit tests and all 17 Playwright browser tests passed.
+- Smoke tests on 78 URLs and the sign-in checks passed.
+- The link check found 148 URLs, all working.
+- The accessibility check passed on 621 page views with no violations.
+- Lint, code style, PHPStan and the architecture and generated-doc checks are clean.
+- I also looked at screenshots with the device set to dark mode, and the pages stayed light.
+
+This is logged as PL-057 in `docs/PROMPT_LOG.md` and in the changelog, and the PR description is updated.
