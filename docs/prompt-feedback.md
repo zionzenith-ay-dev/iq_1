@@ -68,7 +68,8 @@
 | [PL-060](#pl-060) | billing is fixed, re-run the CI | 2026-12-14 12:03 | 6 |
 | [PL-061](#pl-061) | billing is fixed now, re-run the CI. then  | 2026-12-14 14:38 | 6 |
 | [PL-062](#pl-062) | Use this image in the right place for tech kids and also change the image in the studymate section on the inde | 2026-12-14 15:08 | 4 |
-| [PL-063](#pl-063) | Remove the "The course library" section from the Techkids page. Then each course has a separate cost so remove | 2026-12-14 15:39 | 6 |
+| [PL-063](#pl-063) | Remove the "The course library" section from the Techkids page. Then each course has a separate cost so remove | 2026-12-14 15:39 | 9 |
+| [PL-064](#pl-064) | In the ednet page - can you merge the tabs to make it easier use ednet page retain all hero sections and what  | 2026-12-14 16:18 | 4 |
 
 ---
 
@@ -8163,7 +8164,7 @@ CI on `768d979` is still blocked by the same GitHub billing problem: the jobs ne
 
 Same commit, second workflow run, and the same billing block. Nothing to fix in the code. Still waiting for the accessibility rerun.
 
-### Reply · 2026-12-14 16:14 UTC
+### Reply after a CI or GitHub notice · 2026-12-14 16:13 UTC
 
 All six changes are in, with one exception: I didn't rename Word Grid to "Scrabble Go" (reason below). Everything is pushed and PR [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1) is updated. Every check passed on my machine. GitHub CI still hasn't run because of the account billing block.
 
@@ -8225,3 +8226,86 @@ SCRABBLE is a registered trademark, and SCRABBLE GO is an existing commercial ga
 | Lint, code style, PHPStan, architecture, docs | All clean |
 
 I also looked at screenshots on desktop, in dark mode and on an iPhone.
+
+### Reply after a CI or GitHub notice · 2026-12-14 16:14 UTC
+
+CI didn't run on the newest commit (`ce08eed`) either: GitHub refused to start the jobs because of the account's failed payments or spending limit, so nothing in the code failed. I already commented about this on the PR once, so I haven't posted again. CI will only run once the payment or spending-limit problem under Billing & plans in your GitHub settings is fixed.
+
+### Reply after a CI or GitHub notice · 2026-12-14 16:14 UTC
+
+Two more CI failures arrived for the same latest commit, `ce08eed`. They're part of the same blocked run: GitHub didn't start any jobs because of the account's billing problem. There's no code to fix, and I've already commented on the PR about it, so I haven't posted again.
+
+---
+
+## PL-064
+
+**Prompt** (2026-12-14 16:18 UTC):
+
+> In the ednet page - can you merge  the tabs to make it easier use ednet page retain all hero sections and what you get for the tabs in the new single ednet page in a professional premium and attractive way.
+>
+> In q-fit page, can you remove "What every Q-fit member gets" section 
+> and then in an interactive premium format - add the media section (col-6) and then Event Hub: col-6 also(upcoming and Archive links. Ensure the media is for facebook pictures and youtube videos as well as library of sample picture from past events (local on site) ---- then add more button to media to open the qfit media page. Also add a qfit registration page - for 2 physical locations Akobo-ng or UI-ng (separate from the Signup Page ) 
+>
+> Remove the Search Icon from the nav bar and add at as the last icon in the social media floating side bar. then bring ednet link before pricing link in the nav
+>
+> Get a Tutor page (link in footer already) - Now create the page to get a tutor for any student category with special classes sction in English, Yoruba, Mathematics, Science subjects or Commercial Subjects (with per hour billing ) - so add the booking to the db also
+
+### Reply after a context continuation · 2026-12-14 16:21 UTC
+
+The accessibility run is still going. It's the last check before I commit, push, update the PR and send the final reply, and I'll pick up from there when it finishes.
+
+### Reply after a context continuation · 2026-12-14 16:21 UTC
+
+The main work is pushed (`6e1ca7c`). The verification line, PR description and final reply follow once the accessibility run finishes.
+
+### Reply after a CI or GitHub notice · 2026-12-14 16:43 UTC
+
+CI failed for the same account billing block as before, not because of the code. I've already commented about that on the PR, so I won't comment again. Still waiting for the accessibility run.
+
+### Reply after a CI or GitHub notice · 2026-12-14 16:43 UTC
+
+These are the same billing-blocked jobs, and I've already commented about that, so there's nothing to do here. Still waiting for the accessibility run.
+
+### Reply · 2026-12-14 16:55 UTC
+
+All four parts of PL-062 are built and pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1). The PR description is updated. The GitHub CI is still blocked by the account billing problem, so every check below was run here.
+
+**EdNet: one page.** `/ednet` now has one set of tabs: EdNet, For parents, For schools and For teachers. Every tab keeps its own hero section and its "What you get" grid. The tabs work without JavaScript, and a link like `/ednet?tab=schools` opens a tab directly. The school demo form is on the Schools tab, and if it has errors the page reopens on that tab. The old `/parents`, `/schools` and `/teachers` addresses now redirect to their tabs, and all footer, home and pricing links point to the new tabs. I dropped the other sections from the old audience pages and kept only the hero and "What you get", as you asked. Tell me if any of those sections should come back.
+
+**Q-fit page.**
+- The "What every Q-fit member gets" section is gone.
+- A new two-column section sits in its place:
+  - **Media:** a photo grid that opens in a full-screen viewer, Facebook and YouTube panels, and a **More** button to the new `/q-fit-academy/media` page.
+  - **Event Hub:** the next three events, plus links to "All upcoming events" and a "Past events archive" (`/q-fit-academy/events`).
+- YouTube videos show as thumbnails that open on YouTube. The site's security settings block embedded players.
+- **Club registration** is at `/q-fit-academy/register`, separate from the sign-up page. Parents pick the Akobo or UI venue, then fill in child and guardian details. Each registration is saved with a QF- reference.
+
+**Nav.** The search icon has moved from the nav bar to the last spot on the floating social bar. EdNet now comes before Pricing. On phones, the menu still has a Search text link, because the floating bar is hard to reach there.
+
+**Get a Tutor.** `/get-a-tutor` is now live, and the footer link points to it. It covers:
+- all four student levels
+- a Special Classes section for English, Yoruba, Mathematics, Science subjects and Commercial subjects
+- an hourly rate table
+- a booking form that shows an estimate as you choose options
+
+Bookings are saved to the database with a TB- reference. The server works out the total itself and doesn't trust the price shown in the browser.
+
+**What I need from you**
+- **Hourly rates:** these are my proposal and need your confirmation. The base rate is ₦2,500 (Elementary), ₦3,000 (Junior), ₦3,500 (Senior) and ₦5,000 (A-level). Maths and Commercial subjects add ₦500, Science adds ₦1,000, and home visits add ₦1,500. They are in `database/seeds/reference/class_rates.sql`.
+- **Q-fit links and venues:** the real Facebook page, Facebook album links, YouTube channel, video IDs and the exact venue addresses. These go in the `QFIT_*` settings in `.env`.
+- **Photos and events:** the media photos are labelled as samples, and the five events are labelled "(demo)". Send me real event photos when you have them.
+
+**Not built yet**
+- No payment is taken at registration or booking.
+- There are no staff screens yet to view or manage registrations and bookings.
+- The job that deletes old registrations and bookings after their retention period is not written yet.
+
+**Checks.** All of these passed except the three accessibility failures noted below:
+- PHPUnit: 922 tests
+- Playwright: 17/17
+- Smoke test: 81 URLs
+- Sign-in smoke test
+- Link check: 184 URLs across 119 pages
+- Architecture check, docs drift, lint, PHP-CS-Fixer and PHPStan
+
+The accessibility check covered 645 page views and found 3 failures. All three were the Facebook button's colour contrast on the new media page. I darkened the blue and re-checked the three affected pages (light and dark, desktop and phone), and they pass. I didn't re-run the full accessibility check. I also tested a Q-fit registration and a tutor booking in a real browser: both were saved correctly, and the booking total matched the estimate on screen.
