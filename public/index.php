@@ -200,7 +200,7 @@ public_page(['key' => 'home', 'title' => t('marketing.home.meta.title'), 'descri
   </div>
 </section>
 
-<section class="section home-trust" aria-labelledby="h-faq">
+<section class="section home-trust" aria-label="<?= e(t("$h.promises.title")) ?>">
   <div class="container home-trust__grid">
     <div class="promises">
       <h2><?= e(t("$h.promises.title")) ?></h2>
@@ -209,10 +209,7 @@ public_page(['key' => 'home', 'title' => t('marketing.home.meta.title'), 'descri
         <?php foreach (t_list("$h.promises.items") as $p): ?><li><span class="promises__icon" aria-hidden="true"><?= icon($p['icon']) ?></span><span><strong><?= e($p['title']) ?></strong><?= e($p['text']) ?></span></li><?php endforeach; ?>
       </ul>
     </div>
-    <div class="home-faq">
-      <h2 id="h-faq"><?= e(t("$h.faq_title")) ?></h2>
-      <?php view('partials/faq', ['items' => t_list("$h.faq"), 'openFirst' => true]); ?>
-    </div>
+    <div class="home-faq"><?php view('partials/faq-link', ['topic' => 'home']); ?></div>
   </div>
 </section>
 

@@ -30,8 +30,6 @@ public_page(['key' => 'pricing', 'title' => t('marketing.pricing.meta.title'), '
     <div class="price-grid"><?php foreach ($bulk as $plan) { view('partials/price-card', ['plan' => $plan, 'featured' => $plan['code'] === 'bulk.family']); } ?></div>
   <?php endif; ?>
 </div></section>
-<section class="section section--alt"><div class="container prose">
-  <?php view('partials/section-head', ['title' => t('marketing.module.faq_title')]); view('partials/faq', ['items' => t_list('marketing.pricing.faq')]); ?>
-</div></section>
+<section class="section section--alt"><div class="container"><?php view('partials/faq-link', ['topic' => 'pricing']); ?></div></section>
 <?php view('partials/cta', ['title' => t('marketing.home.cta_title'), 'text' => t('marketing.home.cta_text')]);
 });

@@ -221,3 +221,17 @@ function band_class(string $role): string
     $band = (string) (current_learner_profile()['band'] ?? '');
     return in_array($band, ['little', 'junior', 'teen', 'senior'], true) ? 'band-' . $band : '';
 }
+
+/**
+ * A page photo (config/page_photos.php) for partials/photo.php: the self-hosted copy once fetched, else Unsplash;
+ * the illustration (public/assets/img/pages/<key>.svg) if it cannot load.
+ * @return array{src: string, fallback: string, alt: string, width: int, height: int, lazy: bool, class?: string}
+ */
+function page_photo(string $key, string $alt, bool $lazy = true, string $class = ''): array
+{
+    $local = "/assets/img/pages/$key.jpg";
+    $src = is_file(IQS_ROOT . '/public' . $local) ? $local : (string) config("page_photos.$key", '');
+    $fallback = "/assets/img/pages/$key.svg";
+    $photo = ['src' => $src !== '' ? $src : $fallback, 'fallback' => $fallback, 'alt' => $alt, 'width' => 900, 'height' => 650, 'lazy' => $lazy];
+    return $class !== '' ? $photo + ['class' => $class] : $photo;
+}

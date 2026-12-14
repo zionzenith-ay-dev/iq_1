@@ -6,9 +6,13 @@
 ## Unreleased
 
 ### Added
+- **Q-fit Academy is a chess and taekwondo club for kids, from zero to hero:** chess levels from Pawn to King and taekwondo belts from White to Black, with photos, what members get, how it will work and the waitlist. A round belt icon after the theme switch in the header opens it.
+- **Pages built to keep families coming back:** StudyMate, MindGames, the Resource Hub, EdNet, and the Parents, Schools and Teachers pages each open with a photo and sample app cards, then show why learners (or families, schools, teachers) come back and what the first term looks like.
+- **One FAQ page (`/faq`):** every question from every page, grouped by topic. Pages now link to their topic instead of listing questions. The footer links to it under Company.
+- **Premium footer:** a one-line newsletter, Products (with Q-fit Academy and the other new features, without the products already in the main menu), Services, Company and a Contact us column.
 - **Light theme by default:** the site opens in the light theme on every device; dark mode is only used when a visitor picks it with the switch.
 - **New main menu order:** StudyMate, MindGames, TechKids, Resources, Pricing, then the "EdNet" drop-down (Parents, Schools, Teachers).
-- **New Features in the footer:** the "Help" column is now "New Features", with a link to the new **Q-fit Academy** page (coming soon). The footer search link was removed (search stays in the header).
+- **New Features in the footer:** the "Help" column became "New Features", with a link to the new **Q-fit Academy** page (since merged into Products, see above). The footer search link was removed (search stays in the header).
 - **Q-fit Academy page (`/q-fit-academy`):** a coming-soon page for short daily brain workouts, movement breaks and study habits, with what it will include, how it will work, who it is for, questions and the waitlist.
 - **Home page without prices:** the plan cards moved off the home page; the nav's Pricing link goes to the full pricing page. The TechKids course finder stays on the home page.
 - **Fuller StudyMate and MindGames pages:** StudyMate shows how a topic works (learn, practise, prove it, remember) and the curricula it follows; MindGames shows the six thinking skills it trains. StudyMate, MindGames, ExamPrep, EdNet, Resources and TechKids each end with an FAQ.

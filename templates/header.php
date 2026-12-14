@@ -1,7 +1,8 @@
 <?php
 /**
  * IQSkool — public page header: <head>, skip link, top navigation (home icon, StudyMate, MindGames, TechKids,
- * Resources, Pricing, the EdNet menu, search icon), the light/dark theme switch and the floating social bar.
+ * Resources, Pricing, the EdNet menu, search icon), the light/dark theme switch, the Q-fit Academy belt icon and the
+ * floating social bar.
  * Variables: $page = ['title', 'description', 'key', 'canonical'?, 'noindex'?]
  */
 declare(strict_types=1);
@@ -49,6 +50,7 @@ $ctaLabel = $signupOpen ? t('common.nav.start') : t('common.nav.waitlist');
       <?php view('partials/nav-links', ['ctaUrl' => $ctaUrl, 'ctaLabel' => $ctaLabel]); ?>
     </nav>
     <?php view('partials/theme-toggle', ['class' => 'site-header__theme']); ?>
+    <a class="qfit-link" href="/q-fit-academy" title="<?= e(t('common.nav.qfit')) ?>" aria-label="<?= e(t('common.nav.qfit')) ?>"<?= current_path() === '/q-fit-academy' ? ' aria-current="page"' : '' ?>><?= icon('belt') ?><span class="qfit-link__dot" aria-hidden="true"></span></a>
     <details class="nav-toggle">
       <summary class="btn btn--ghost nav-toggle__button"><?= e(t('common.nav.menu')) ?></summary>
       <nav class="site-nav site-nav--mobile" aria-label="<?= e(t('common.nav.label')) ?> (<?= e(t('common.nav.menu')) ?>)">

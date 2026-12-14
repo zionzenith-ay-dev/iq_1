@@ -1,7 +1,8 @@
 <?php
 /**
  * IQSkool — copies the TechKids skill-track photos (config/techkids_tracks.php, from images.unsplash.com) into
- * public/assets/img/courses/<track>.jpg, and the home page photos (config/home_photos.php) into public/assets/img/home/<key>.jpg. Once a copy exists the site serves it instead of the Unsplash URL, so visitors'
+ * public/assets/img/courses/<track>.jpg, the home page photos (config/home_photos.php) into public/assets/img/home/<key>.jpg,
+ * and the product, EdNet and Q-fit page photos (config/page_photos.php) into public/assets/img/pages/<key>.jpg. Once a copy exists the site serves it instead of the Unsplash URL, so visitors'
  * browsers never contact Unsplash. Run it on a machine with internet access, then commit the new .jpg files.
  *
  * Usage: php scripts/fetch-course-images.php [--force]     (--force downloads again even when a copy exists)
@@ -35,6 +36,9 @@ foreach ((array) config('techkids_tracks') as $key => $track) {
 }
 foreach ((array) config('home_photos') as $key => $url) {
     $jobs[] = ["home/$key", (string) $url, IQS_ROOT . "/public/assets/img/home/$key.jpg"];
+}
+foreach ((array) config('page_photos') as $key => $url) {
+    $jobs[] = ["pages/$key", (string) $url, IQS_ROOT . "/public/assets/img/pages/$key.jpg"];
 }
 $failed = 0;
 foreach ($jobs as [$key, $url, $file]) {

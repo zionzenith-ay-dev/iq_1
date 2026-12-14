@@ -1,7 +1,8 @@
 <?php
 /**
- * EdNet audience page body (/parents, /schools, /teachers): hero, problem and solution, what you get, the matching
- * plans from the price book (new price cards and the 3/6/12-month toggle), getting started and questions.
+ * EdNet audience page body (/parents, /schools, /teachers): hero with a photo and sample app cards, problem and solution,
+ * what you get, why they stay (engage loop), the matching plans from the price book (price cards and the 3/6/12-month
+ * toggle), the first-term journey, getting started and a link to the questions on /faq.
  * Vars: $key (parents|schools|teachers), $ctaUrl? (hero button; default: registration for the role, or the waitlist)
  * Copy: lang/en/marketing.php (<key>, audience)
  */
@@ -14,15 +15,18 @@ $byCode = array_column(catalog_plans_safe((string) config('app.region')), null, 
 $plans = array_values(array_filter(array_map(fn ($code) => $byCode[$code] ?? null, t_list("$c.plans"))));
 $monthly = array_filter($plans, fn ($p) => $p['code'] !== 'seat.school') !== [];
 ?>
-<section class="hero hero--audience hero--<?= e($key) ?>">
-  <div class="container">
-    <p class="eyebrow"><?= e(t("$a.eyebrow")) ?> · <?= e(t("common.nav.$key")) ?></p>
-    <h1><?= e(t("$c.title")) ?></h1>
-    <p class="lead"><?= e(t("$c.lead")) ?></p>
-    <div class="hero__actions">
-      <a class="btn btn--primary btn--lg" href="<?= e($ctaUrl) ?>"><?= e(t("$c.cta")) ?></a>
-      <a class="btn btn--secondary btn--lg" href="#plans"><?= e(t("$a.see_plans")) ?></a>
+<section class="hero hero--audience hero--split hero--<?= e($key) ?>">
+  <div class="container hero-split">
+    <div class="hero-split__text">
+      <p class="eyebrow"><?= e(t("$a.eyebrow")) ?> · <?= e(t("common.nav.$key")) ?></p>
+      <h1><?= e(t("$c.title")) ?></h1>
+      <p class="lead"><?= e(t("$c.lead")) ?></p>
+      <div class="hero__actions">
+        <a class="btn btn--primary btn--lg" href="<?= e($ctaUrl) ?>"><?= e(t("$c.cta")) ?></a>
+        <a class="btn btn--secondary btn--lg" href="#plans"><?= e(t("$a.see_plans")) ?></a>
+      </div>
     </div>
+    <div class="hero-split__media"><?php view('partials/hero-media', ['photo' => page_photo($key, t("$c.engage.photo"), false), 'cards' => t_list("$c.engage.cards")]); ?></div>
   </div>
 </section>
 <section class="section"><div class="container">
@@ -35,6 +39,7 @@ $monthly = array_filter($plans, fn ($p) => $p['code'] !== 'seat.school') !== [];
   <?php view('partials/section-head', ['title' => t("$a.features_title")]); ?>
   <?php view('partials/feature-grid', ['items' => t_list("$c.features")]); ?>
 </div></section>
+<?php view('partials/engage-loop', ['c' => "$c.engage"]); ?>
 <section class="section" id="plans" aria-labelledby="h-plans"><div class="container">
   <div class="section-head section-head--center"><h2 id="h-plans"><?= e(t("$c.plans_title")) ?></h2><p class="lead"><?= e(t("$c.plans_note")) ?></p></div>
   <?php if ($monthly): ?>
@@ -49,7 +54,8 @@ $monthly = array_filter($plans, fn ($p) => $p['code'] !== 'seat.school') !== [];
   </div>
   <p class="center"><a class="card__link" href="/pricing"><?= e(t('marketing.home.pricing.all')) ?> <span aria-hidden="true">→</span></a></p>
 </div></section>
+<?php view('partials/journey', ['c' => "$c.engage"]); ?>
 <section class="section section--alt"><div class="container grid grid--2">
   <div><?php view('partials/section-head', ['title' => t("$a.steps_title")]); view('partials/steps', ['items' => t_list("$c.steps")]); ?></div>
-  <div><?php view('partials/section-head', ['title' => t("$a.faq_title")]); view('partials/faq', ['items' => t_list("$c.faq"), 'openFirst' => true]); ?></div>
+  <div class="audience-faq"><?php view('partials/faq-link', ['topic' => $key]); ?></div>
 </div></section>

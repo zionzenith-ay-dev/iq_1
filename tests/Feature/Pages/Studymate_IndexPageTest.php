@@ -1,6 +1,7 @@
 <?php
 /**
- * IQSkool — Feature test for /studymate: the StudyMate landing page shows its hero, features, how a topic works, the curricula, steps, outcomes and FAQ from marketing.studymate, and links to the waitlist and pricing.
+ * IQSkool — Feature test for /studymate: the StudyMate landing page shows its hero, features, a photo hero with sample app cards, why learners come back, how a topic works, the curricula, the first-term
+ * journey, steps, outcomes and a link to its questions on /faq from marketing.studymate, and links to the waitlist and pricing.
  * Renders the real page (tests/Support/PageClient.php) and runs the shared layout checks. Step 0.6
  */
 declare(strict_types=1);
@@ -43,9 +44,12 @@ final class Studymate_IndexPageTest extends PageTestCase
         }
         $this->assertStringContainsString('id="curricula"', $html);
         $this->assertStringContainsString(self::copy('marketing.studymate.curricula_title'), $html);
-        $this->assertStringContainsString('id="faq"', $html);
-        foreach (t_list('marketing.studymate.faq') as $q) {
-            $this->assertStringContainsString(e($q['q']), $html);
+        $this->assertStringContainsString('href="/faq#studymate"', $html, 'questions live on /faq');
+        $this->assertStringContainsString('class="hero-media"', $html);
+        foreach (['loop', 'journey'] as $part) {
+            foreach (t_list("marketing.studymate.engage.$part") as $item) {
+                $this->assertStringContainsString(e($item['title']), $html, $part);
+            }
         }
     }
 }

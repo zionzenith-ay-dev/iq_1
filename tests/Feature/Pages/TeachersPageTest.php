@@ -1,8 +1,9 @@
 <?php
 /**
- * IQSkool — Feature test for /teachers: the EdNet Lab teachers page shows its hero (eyebrow, title, lead, call to action), the
+ * IQSkool — Feature test for /teachers: the EdNet teachers page shows its hero (eyebrow, title, lead, call to action), the
  * problems and solutions, what you get, the matching plans from the price book in the new price cards (#plans),
- * getting started and the FAQ, and ends with the call to action.
+ * why families, schools or teachers stay, the first-term journey, getting started and a link to its questions on /faq,
+ * and ends with the call to action.
  * Renders the real page (tests/Support/PageClient.php) and runs the shared layout checks. Step 0.6
  */
 declare(strict_types=1);
@@ -30,9 +31,18 @@ final class TeachersPageTest extends PageTestCase
         foreach (t_list("$c.features") as $f) {
             $this->assertStringContainsString(e($f['title']), $html);
         }
-        foreach (t_list("$c.faq") as $f) {
-            $this->assertStringContainsString(e($f['q']), $html);
+        $this->assertStringContainsString('class="hero-media"', $html, 'photo hero with sample app cards');
+        $this->assertStringContainsString(self::copy('marketing.module.sample'), $html, 'the app cards are labelled as a sample');
+        foreach (['loop', 'journey'] as $part) {
+            $this->assertCount(4, t_list("$c.engage.$part"));
+            foreach (t_list("$c.engage.$part") as $item) {
+                $this->assertStringContainsString(e($item['title']), $html, $part);
+            }
         }
+        foreach (t_list("$c.faq") as $f) {
+            $this->assertStringNotContainsString(e($f['q']), $html, 'questions live on /faq');
+        }
+        $this->assertStringContainsString('href="/faq#teachers"', $html);
         $this->assertStringContainsString(self::copy('marketing.home.cta_title'), $html);
     }
 

@@ -316,6 +316,76 @@
 
 ---
 
+#### PL-058 — Q-fit Academy as a chess and taekwondo club, a header icon for it, product and EdNet pages built for coming back, one FAQ page, and a premium footer
+
+**Prompt (verbatim):**
+
+> billing is fixed, re-run the CI
+>
+> Add an icon after the theme icon for the Q-fit 
+>
+> also the studymate, Mindgame and resources pages and the edNet pages are not attractive enough to make students and parent glued to the platform (from visiting to full-time recycled subscribers)
+>
+> Remove all questions from all pages into a faq page (add link in footer (under Company )
+>
+> Remove the main nav links (studymate, techkids, mindgames, ednet) from Products in footer (then merge products and new features links together under products). then bring Contact us content to replace the new features current content - so that the footer section will look premium and professional.
+>
+> then for the q-fit the content is for chess and taekwondo club for kids from zero to hero. ensure you add the ideal pictures and content to the page. 
+>
+> reduce the newsletter section to 1 line
+
+**Interpretation and assumptions**
+- **CI:** both workflow runs for the latest commit were re-run.
+- **Q-fit icon:** a round amber-to-teal button with a new belt icon and a small red "new" dot, right after the theme switch on desktop and phone, linking to `/q-fit-academy`.
+- **"Glued to the platform":** StudyMate, MindGames, the Resource Hub, EdNet and the EdNet pages for parents, schools and teachers now each have:
+  - a photo hero with three floating app cards (for example a streak, XP and the next review), clearly labelled "Sample view — what the app shows", so they are not read as real figures;
+  - a "why they come back" band of four habit-forming features the platform has (daily goals, streaks, XP and badges, weekly leagues, the Olympiad, weekly parent reports, certificates, appraisal);
+  - a first-term journey (day 1, week 1, month 1, term 1) from first visit to daily use.
+- **FAQ page:** all 12 question lists (home, pricing, the six products, parents, schools, teachers and Q-fit Academy) moved to one `/faq` page with topic links at the top; a question asked under two topics shows once. Every page that had questions now shows a "Got questions?" card linking to its topic. The footer links to it under Company.
+- **Footer:**
+  - Products no longer lists StudyMate, TechKids, MindGames or EdNet (they are in the main menu). It now holds Q-fit Academy (with a "New" tag), ExamPrep, Resource Hub, All products, Platform roadmap, What's new, Help centre and Service status.
+  - Contact us (email, phone, address and a "Send us a message" button) replaces the New Features column.
+  - The newsletter is a single line beside the brand: title, email box and Subscribe.
+- **Q-fit Academy:** a chess and taekwondo club for kids, from zero to hero, still "coming soon" with a waitlist. Two tracks:
+  - chess levels Pawn, Knight, Bishop, Rook, Queen and King, each with the skills it teaches;
+  - taekwondo belts White, Yellow, Green, Blue, Red and Black, earned at gradings run by qualified instructors.
+  
+  The page also covers why the two go together, what members get (coached club sessions, chess practice at home in MindGames, belts and badges on the profile, tournaments and gradings, the weekly parent report, safety), how it will work, who it is for, an "every hero started at zero" band and five questions (on `/faq`). There are no prices, dates or invented figures.
+- **Pictures:** Unsplash photos (Unsplash License) are self-hosted in `public/assets/img/pages/`, each with its own illustration fallback and alt text that describes what the photo shows. No free photo of children doing taekwondo was reachable from this environment, so the taekwondo track uses a photo of a martial artist in a white uniform holding a stance at sunset; the alt text says exactly that.
+
+**What changed**
+- **New:**
+  - `public/faq.php`
+  - `config/page_photos.php` and 12 photos with SVG fallbacks in `public/assets/img/pages/`
+  - `page_photo()` in `includes/view_functions.php`
+  - partials `faq-link`, `hero-media`, `engage-loop` and `journey`
+  - the `i-belt` icon
+- **Changed:**
+  - `templates/header.php` (Q-fit icon) and `templates/footer.php`
+  - `templates/sections/module-landing.php` and `templates/partials/audience.php`
+  - `public/index.php`, `public/pricing.php` and `public/q-fit-academy.php`
+  - `scripts/fetch-course-images.php` (also fetches the page photos)
+  - `site_public_urls()` (adds `/faq`)
+  - copy in `lang/en/marketing.php` (`faq`, `qfit`, `<page>.engage`) and `lang/en/common.php`
+  - styles in `marketing.css`
+- **Tests:**
+  - New `FaqPageTest`: every question is on `/faq` and no other page has its own questions.
+  - `QFitAcademyPageTest` rewritten: tracks, levels, belts, self-hosted photos with fallbacks.
+  - `HomePageTest`: footer columns, one-line newsletter, FAQ under Company, Q-fit icon after the theme switch.
+  - The parents, schools, teachers, StudyMate, MindGames and pricing tests: photo hero, loop, journey and the FAQ link.
+- **Docs:** changelog, `file-plan.tsv` and the generated docs.
+
+**Verification**
+- **Tests:** PHPUnit 897 tests OK (the 33 incomplete are placeholders for later stages); Playwright 17/17.
+- **Smoke tests:** smoke test 79 URLs; auth smoke passed.
+- **Link check:** 161 URLs (108 pages), all working.
+- **Static checks:** architecture passed; all 7 generated-doc checks pass (with the database); lint, php-cs-fixer and PHPStan clean; ideal file set 1822 planned, 0 unplanned.
+- **Browser check:** Chromium at 1440 px (Q-fit Academy, StudyMate, Parents, FAQ, footer), EdNet in dark mode, and MindGames and Q-fit on an iPhone 13 (no sideways scrolling).
+- **Accessibility:** `npm run a11y` passed (621 page views, axe 4.10.2, 0 violations).
+- **CI:** both runs for the previous commit were re-run, but GitHub again refused to start the jobs ("recent account payments have failed or your spending limit needs to be increased").
+
+---
+
 #### PL-057 — Light theme by default, the new menu order, a New Features footer with Q-fit Academy, no prices on the home page, and fuller StudyMate and MindGames pages
 
 **Prompt (verbatim):**

@@ -2,11 +2,12 @@
 /**
  * IQSkool — Feature test for /: the home page from the second client-approved design shows the typing hero with its
  * illustration, partner strip, numbers band, regions, StudyMate and TechKids spotlights, the course library sample with a
- * level filter and a link to every course on the TechKids page, what's next, the course finder (no price cards: they live on /pricing), promises and FAQ, the why-these-two
+ * level filter and a link to every course on the TechKids page, what's next, the course finder (no price cards: they live on /pricing), promises and a link to the FAQ page, the why-these-two
  * banner, three audiences and the call to action; every home image is self-hosted and exists; the header has the home
  * icon, then StudyMate, MindGames, TechKids, Resources, Pricing and the EdNet menu (Parents, Schools, Teachers; no "Ed-Tech",
  * "For", "Hub" or Products), a search icon, the light/dark theme switch (light by default) and the social bar; the footer has
- * Products, a New Features column with Q-fit Academy (and no search link), the newsletter box and a dialable phone link. Also: the finder's ?slug= jump and the newsletter ?email= prefill.
+ * a one-line newsletter, Products (Q-fit Academy and the other new features, but not the main-menu products), Services,
+ * Company (with the FAQ) and Contact us with a dialable phone link (and no search link); the header has the Q-fit Academy belt icon. Also: the finder's ?slug= jump and the newsletter ?email= prefill.
  * Renders the real page (tests/Support/PageClient.php) and runs the shared layout checks.
  */
 declare(strict_types=1);
@@ -21,7 +22,7 @@ final class HomePageTest extends PageTestCase
     {
         $html = $this->assertHtmlPage($this->page('/'), 200, self::copy('marketing.home.meta.title'));
         foreach (['hero.title', 'hero.subtitle', 'hero.badge', 'partner.cta', 'stats_title', 'regions.lead', 'studymate.title', 'techkids.title',
-                  'courses.title', 'tracks.title', 'pricing.finder_title', 'promises.title', 'faq_title',
+                  'courses.title', 'tracks.title', 'pricing.finder_title', 'promises.title',
                   'why.title', 'audiences.title', 'cta_title'] as $k) {
             $this->assertStringContainsString(self::copy("marketing.home.$k"), $html, $k);
         }
@@ -29,7 +30,7 @@ final class HomePageTest extends PageTestCase
         $this->assertStringContainsString('href="/roadmap"', $html, '"See what\'s next" and the footer go to the roadmap page');
         $this->assertStringNotContainsString('id="whats-next"', $html, 'the roadmap moved to /roadmap');
         foreach (t_list('marketing.home.faq') as $f) {
-            $this->assertStringContainsString(e($f['q']), $html);
+            $this->assertStringNotContainsString(e($f['q']), $html, 'questions live on /faq');
         }
         foreach (t_list('marketing.home.audiences.items') as $a) {
             $this->assertStringContainsString('href="' . $a['url'] . '"', $html);
@@ -62,7 +63,8 @@ final class HomePageTest extends PageTestCase
             $this->assertFileExists(dirname(__DIR__, 3) . "/public/assets/img/home/$key.jpg", "run scripts/fetch-course-images.php for $key");
             $this->assertMatchesRegularExpression('#<img[^>]*src="/assets/img/home/' . $key . '\.jpg"[^>]*data-fallback="/assets/img/home/' . $key . '\.svg"#', $html);
         }
-        $this->assertStringContainsString('<details class="faq__item" open>', $html, 'first FAQ answer shows, as in the design');
+        $this->assertStringNotContainsString('class="faq__item"', $html, 'questions live on /faq');
+        $this->assertStringContainsString('href="/faq#home"', $html);
     }
 
     public function test_twelve_skill_tracks_with_photos(): void
@@ -153,6 +155,8 @@ final class HomePageTest extends PageTestCase
             $this->assertStringNotContainsString($gone, $header, "clean nav: no \"$gone\"");
         }
         $this->assertStringContainsString('data-theme-toggle', $header, 'light/dark switch');
+        $this->assertMatchesRegularExpression('#data-theme-toggle.*?</button>\s*<a class="qfit-link" href="/q-fit-academy"#s', $header, 'Q-fit icon right after the theme switch');
+        $this->assertStringContainsString('#i-belt', $header);
         $this->assertStringContainsString('src="' . e(asset('js/theme.js')) . '"', $html);
         $this->assertStringContainsString('<html lang="en" data-theme="light">', $html, 'light theme by default');
         $this->assertStringContainsString('class="social-bar"', $html);
@@ -172,9 +176,19 @@ final class HomePageTest extends PageTestCase
         $this->assertStringContainsString('href="/contact?topic=tutoring"', $html, 'Get an eTutor goes to a working page');
         $this->assertStringContainsString(e(t('common.footer.powered')), $html);
         $footer = substr($html, (int) strpos($html, '<footer'));
-        $this->assertStringContainsString('>' . e(t('common.footer.help')) . '<', $footer, 'New Features column');
-        $this->assertSame('New Features', t('common.footer.help'));
-        $this->assertStringContainsString('<a href="/q-fit-academy">' . e(t('common.footer.qfit')) . '</a>', $footer);
+        $this->assertSame(1, substr_count($footer, '<form class="site-footer__subscribe"'), 'one-line newsletter');
+        $this->assertStringNotContainsString('site-footer__newsletter', $footer);
+        $products = substr($footer, (int) strpos($footer, 'aria-label="' . e(t('common.footer.products')) . '"'), 1200);
+        $products = substr($products, 0, (int) strpos($products, '</nav>'));
+        foreach (['studymate', 'techkids', 'mindgames', 'ednet'] as $code) {
+            $this->assertStringNotContainsString('/products#' . $code . '"', $products, "$code is in the main menu, not the footer Products");
+        }
+        foreach (['/q-fit-academy', '/products#examprep', '/products#resources', '/products', '/roadmap', '/changelog', '/help', '/status'] as $href) {
+            $this->assertStringContainsString('href="' . $href . '"', $products, "Products (with the new features): $href");
+        }
+        $company = substr($footer, (int) strpos($footer, 'aria-label="' . e(t('common.footer.company')) . '"'));
+        $this->assertStringContainsString('<a href="/faq">' . e(t('common.footer.faq')) . '</a>', substr($company, 0, (int) strpos($company, '</nav>')), 'FAQ under Company');
+        $this->assertStringContainsString('class="site-footer__contact-col"', $footer, 'Contact us is the fourth column');
         $this->assertStringNotContainsString('href="/search"', $footer, 'no search link in the footer');
     }
 

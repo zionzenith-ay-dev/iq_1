@@ -4,13 +4,13 @@
 
 > What every page shows and does, who can open it, and what it is built from — read from each page's header comment and code. Related: [workflows.md](./workflows.md) · [dashboards.csv](./dashboards.csv) · [functionality-summary.md](./functionality-summary.md) · [progress-tracking.md](./progress-tracking.md)
 
-**266 pages:** 244 ✅ built · 16 ◐ working shell (tools coming) · 6 ⬜ placeholder.
+**267 pages:** 245 ✅ built · 16 ◐ working shell (tools coming) · 6 ⬜ placeholder.
 
 Every page uses the layout for its role (public header and footer, the sign-in card, or the dashboard with the role menu), escapes output with `e()`, needs no inline script or style, and has a feature test in `tests/Feature/Pages/` (dashboard pages also in `tests/Feature/DashboardPagesTest.php`). Building blocks are `templates/partials/*` and `templates/sections/*`; see them all at `/admin/ui`.
 
 ## Contents
 
-- [Public, sign-in and checkout](#public-sign-in-and-checkout) (73)
+- [Public, sign-in and checkout](#public-sign-in-and-checkout) (74)
 - [Account](#account) (9)
 - [Learner](#learner) (31)
 - [MindGames](#mindgames) (12)
@@ -28,7 +28,7 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 
 | URL | Status | Shows and does | Who | Layout | Built from | Posts to | Step |
 |---|---|---|---|---|---|---|---|
-| `/` | ✅ | Home page (/), from the client's design (docs/design/home-page-client-approved-v2.html and the later full-page mock-up): hero with typing headline and photo, partner strip, numbers band, regions, StudyMate and TechKids spotlights with photos, course library sample with level filter and a link to every course on the TechKids page, 12 TechKids skill tracks with photos (the roadmap moved to /roadmap), the TechKids course finder (plans and prices live on /pricing), promises and FAQ, why-these-two banner, three audiences, call to action. Photos: config/home_photos.php and config/techkids_tracks.php, self-hosted by scripts/fetch-course-images.php (partials/photo falls back to the illustrations in assets/img/home/) | public | public | empty-state, faq, photo, track-card | — | — |
+| `/` | ✅ | Home page (/), from the client's design (docs/design/home-page-client-approved-v2.html and the later full-page mock-up): hero with typing headline and photo, partner strip, numbers band, regions, StudyMate and TechKids spotlights with photos, course library sample with level filter and a link to every course on the TechKids page, 12 TechKids skill tracks with photos (the roadmap moved to /roadmap), the TechKids course finder (plans and prices live on /pricing), promises and FAQ, why-these-two banner, three audiences, call to action. Photos: config/home_photos.php and config/techkids_tracks.php, self-hosted by scripts/fetch-course-images.php (partials/photo falls back to the illustrations in assets/img/home/) | public | public | empty-state, faq-link, photo, track-card | — | — |
 | `/2fa` | ✅ | Second step at sign-in (/2fa): enter a TOTP code, or set up an authenticator app the first time. Only reachable after a correct password (session has uid but not mfa_ok) | staff, and adults who turned on two-step verification (signed in, 2FA pending) | sign-in | field | `/handlers/logout`, `/handlers/two-factor` | — |
 | `/about` | ✅ | About (/about): mission, values, story | public | public | cta, feature-grid | — | 0.6 |
 | `/auth/oauth` | ✅ | Start social sign-in (/auth/oauth?provider=google\|facebook\|linkedin&intent=login\|register). Stores state, nonce and PKCE verifier in the session and redirects to the provider | public | own | — | — | 0.7 |
@@ -57,6 +57,7 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | `/etutor/join` | ✅ | Join an educator (/etutor/join?code=…): the page an eTutor registration link opens. Shows who the educator is and what the link offers (a plan or a live class). Visitors create a parent or student account (the link's code goes with them) or sign in; signed-in adults choose which child (or themself) joins, then go to checkout for the plan or class. Joining lets the educator see the learner's progress until the family ends it | public | sign-in | — | `/handlers/etutor-join` | 2.4 |
 | `/examprep` | ✅ | ExamPrep landing page (/examprep) with the exams covered | public | public | empty-state, module-landing, section-head | — | 0.6 |
 | `/examprep/exam` | ✅ | Public exam page (/examprep/exam?slug=): format, candidates, level, how ExamPrep helps | public | public | breadcrumbs, cta, feature-grid, section-head | — | 0.6 |
+| `/faq` | ✅ | FAQ (/faq): every question and answer on one page, grouped by topic (getting started, plans and payments, each product, parents, schools, teachers and Q-fit Academy), with topic links at the top. Product pages link here instead of showing their own questions. Linked from the footer (Company) | public | public | faq | — | — |
 | `/forgot-password` | ✅ | Request a password reset link (/forgot-password) | public | sign-in | field | `/handlers/forgot-password` | 0.7 |
 | `/healthz` | ✅ | /healthz: a small JSON answer for load balancers and uptime monitors (200 ok, 503 degraded). It reports only whether the web server, database and cache respond: no versions, hosts or personal data. Human status page: /status | public | own | — | — | — |
 | `/help` | ✅ | Help centre (/help): articles by category from lang/en/help.php | public | public | — | — | 0.6 |
@@ -77,9 +78,9 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | `/olympiad/event` | ✅ | Public Olympiad event (/olympiad/event?slug=): what the contest is, who it is for, when it runs, how it is marked, sponsors, and once results are final the leaderboard (first names only). Sponsor links show only to signed-in adults (SG-09) | public | public | leaderboard | — | 3.1 |
 | `/parent-consent` | ✅ | Guardian approves a teenager's self-registered account (/parent-consent?token=). Explains what IQSkool does, records consent (cns_consents, method guardian_email_link) and creates or confirms the parent account | public (token holder) | sign-in | field | `/handlers/parent-consent` | 0.7 |
 | `/parents` | ✅ | EdNet Lab audience page (/parents): hero, problems and solutions, what you get, plans, getting started, FAQ | public | public | audience, cta | — | 0.6 |
-| `/pricing` | ✅ | Pricing (/pricing). Individual plans (Pro, Elite, Genius per learner) and bulk plans (Family, Family Plus, Teacher Pro, School) read from the price book (cat_prices) — never hard-coded. Tenure toggle: monthly / 6 / 12 months | public | public | cta, empty-state, faq, price-card, section-head | — | 0.6 |
+| `/pricing` | ✅ | Pricing (/pricing). Individual plans (Pro, Elite, Genius per learner) and bulk plans (Family, Family Plus, Teacher Pro, School) read from the price book (cat_prices) — never hard-coded. Tenure toggle: monthly / 6 / 12 months | public | public | cta, empty-state, faq-link, price-card | — | 0.6 |
 | `/products` | ✅ | Products (/products): every product on one page (replaces the Products drop-down menu) | public | public | cta | — | — |
-| `/q-fit-academy` | ✅ | Q-fit Academy (/q-fit-academy): a new feature, coming soon. Daily brain workouts, movement breaks and study habits; what it will include, how it will work, who it is for, questions and the waitlist. Linked from the footer's "New Features" column | public | public | checklist, cta, faq, feature-grid, steps | — | — |
+| `/q-fit-academy` | ✅ | Q-fit Academy (/q-fit-academy): the chess and taekwondo club for kids, from zero to hero (coming soon). Hero with photo and badges, why the two together, the two tracks (chess levels Pawn → King, taekwondo belts White → Black) with photos, what members get, how it will work, who it is for, the "every hero started at zero" band, a link to its questions on /faq and the waitlist. Linked from the header belt icon and the footer (Products) | public | public | checklist, cta, faq-link, feature-grid, photo, section-head, steps | — | — |
 | `/register` | ✅ | Create an account (/register): parent, student 13–18, teacher, tutor, school or club. Email + password (then email verification) or Google / Facebook / LinkedIn. Students under 18 need guardian approval; under-13s are added by a parent or school | public | sign-in | register-fields, social-buttons | `/handlers/register` | 0.7 |
 | `/report` | ✅ | Public read-only shared report (/report?t=…). Opened from a link a guardian created; shows first name and age band only; noindex; expires; can be turned off | public (link holder) | public | report | — | 1.5 |
 | `/reset-password` | ✅ | Choose a new password from the emailed link (/reset-password?token=) | public | sign-in | field | `/handlers/reset-password` | 0.7 |

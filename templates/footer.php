@@ -1,5 +1,6 @@
 <?php
-/** IQSkool — public page footer: newsletter, contact details, link columns, legal links. */
+/** IQSkool — public page footer: brand line and a one-line newsletter sign-up; Products (with the new features), Services, Company
+ * (with the FAQ) and Contact us columns; legal links. The main-menu products (StudyMate, TechKids, MindGames, EdNet) are not repeated here. */
 declare(strict_types=1);
 $phone = (string) config('app.support_phone');
 $tel = preg_replace('/[^+0-9]/', '', str_replace('(0)', '', $phone));   // +234 (0)80… dials as +23480…
@@ -11,32 +12,24 @@ $tel = preg_replace('/[^+0-9]/', '', str_replace('(0)', '', $phone));   // +234 
     <div class="site-footer__about">
       <a class="brand brand--footer" href="/"><span class="brand__mark" aria-hidden="true"><?= icon('brain') ?></span><span class="brand__name"><?= e(t('common.brand')) ?></span></a>
       <p><?= e(t('common.footer.note')) ?></p>
-      <div class="site-footer__newsletter">
-        <h2 class="site-footer__heading"><?= e(t('common.footer.newsletter_title')) ?></h2>
-        <p><?= e(t('common.footer.newsletter_text')) ?></p>
-        <form class="site-footer__subscribe" method="get" action="/newsletter">
-          <label class="visually-hidden" for="footer-email"><?= e(t('common.footer.newsletter_email')) ?></label>
-          <input id="footer-email" type="email" name="email" autocomplete="email" placeholder="<?= e(t('common.footer.newsletter_placeholder')) ?>" required>
-          <button class="btn btn--light" type="submit"><?= e(t('common.footer.newsletter_cta')) ?></button>
-        </form>
-      </div>
     </div>
-    <div>
-      <h2 class="site-footer__heading"><?= e(t('common.footer.contact_title')) ?></h2>
-      <ul class="site-footer__contact">
-        <li><?= icon('inbox') ?><a href="mailto:<?= e(config('app.support_email')) ?>"><?= e(config('app.support_email')) ?></a></li>
-        <li><?= icon('message') ?><a href="tel:<?= e($tel) ?>"><?= e($phone) ?></a></li>
-        <li><?= icon('map') ?><span><?= e(config('app.address')) ?></span></li>
-      </ul>
-    </div>
+    <form class="site-footer__subscribe" method="get" action="/newsletter">
+      <h2 class="site-footer__heading site-footer__news-title"><?= icon('inbox') ?><?= e(t('common.footer.newsletter_title')) ?></h2>
+      <label class="visually-hidden" for="footer-email"><?= e(t('common.footer.newsletter_email')) ?></label>
+      <input id="footer-email" type="email" name="email" autocomplete="email" placeholder="<?= e(t('common.footer.newsletter_placeholder')) ?>" required>
+      <button class="btn btn--light" type="submit"><?= e(t('common.footer.newsletter_cta')) ?></button>
+    </form>
   </div>
   <div class="container site-footer__grid">
     <nav aria-label="<?= e(t('common.footer.products')) ?>">
       <h2 class="site-footer__heading"><?= e(t('common.footer.products')) ?></h2>
       <ul>
-        <?php foreach (site_modules() as $code => $m): ?><li><a href="/products#<?= e($code) ?>"><?= e(t("common.modules.$code.name")) ?></a></li><?php endforeach; ?>
-        <li><a href="/products"><?= e(t('common.footer.all_products')) ?></a></li>
-        <li><a href="/roadmap"><?= e(t('common.footer.roadmap')) ?></a></li>
+        <li><a href="/q-fit-academy"><?= e(t('common.footer.qfit')) ?> <span class="site-footer__new"><?= e(t('common.footer.new')) ?></span></a></li>
+        <li><a href="/products#examprep"><?= e(t('common.modules.examprep.name')) ?></a></li>
+        <li><a href="/products#resources"><?= e(t('common.modules.resources.name')) ?></a></li>
+        <li><a href="/products"><?= e(t('common.footer.all_products')) ?></a></li><li><a href="/roadmap"><?= e(t('common.footer.roadmap')) ?></a></li>
+        <li><a href="/changelog"><?= e(t('common.footer.changelog')) ?></a></li><li><a href="/help"><?= e(t('common.footer.help_centre')) ?></a></li>
+        <li><a href="/status"><?= e(t('common.footer.status')) ?></a></li>
       </ul>
     </nav>
     <nav aria-label="<?= e(t('common.footer.services')) ?>">
@@ -51,17 +44,20 @@ $tel = preg_replace('/[^+0-9]/', '', str_replace('(0)', '', $phone));   // +234 
       <h2 class="site-footer__heading"><?= e(t('common.footer.company')) ?></h2>
       <ul>
         <li><a href="/about"><?= e(t('common.footer.about')) ?></a></li><li><a href="/how-it-works"><?= e(t('common.footer.how')) ?></a></li>
-        <li><a href="/pricing"><?= e(t('common.nav.pricing')) ?></a></li><li><a href="/careers"><?= e(t('common.footer.careers')) ?></a></li>
-        <li><a href="/blog"><?= e(t('common.footer.blog')) ?></a></li><li><a href="/contact"><?= e(t('common.footer.contact')) ?></a></li>
+        <li><a href="/pricing"><?= e(t('common.nav.pricing')) ?></a></li><li><a href="/faq"><?= e(t('common.footer.faq')) ?></a></li>
+        <li><a href="/careers"><?= e(t('common.footer.careers')) ?></a></li><li><a href="/blog"><?= e(t('common.footer.blog')) ?></a></li>
+        <li><a href="/contact"><?= e(t('common.footer.contact')) ?></a></li>
       </ul>
     </nav>
-    <nav aria-label="<?= e(t('common.footer.help')) ?>">
-      <h2 class="site-footer__heading"><?= e(t('common.footer.help')) ?></h2>
-      <ul>
-        <li><a href="/q-fit-academy"><?= e(t('common.footer.qfit')) ?></a></li><li><a href="/changelog"><?= e(t('common.footer.changelog')) ?></a></li>
-        <li><a href="/help"><?= e(t('common.footer.help_centre')) ?></a></li><li><a href="/status"><?= e(t('common.footer.status')) ?></a></li>
+    <div class="site-footer__contact-col">
+      <h2 class="site-footer__heading"><?= e(t('common.footer.contact_title')) ?></h2>
+      <ul class="site-footer__contact">
+        <li><span class="site-footer__contact-icon"><?= icon('inbox') ?></span><a href="mailto:<?= e(config('app.support_email')) ?>"><?= e(config('app.support_email')) ?></a></li>
+        <li><span class="site-footer__contact-icon"><?= icon('message') ?></span><a href="tel:<?= e($tel) ?>"><?= e($phone) ?></a></li>
+        <li><span class="site-footer__contact-icon"><?= icon('map') ?></span><span><?= e(config('app.address')) ?></span></li>
       </ul>
-    </nav>
+      <a class="btn btn--light btn--sm site-footer__contact-cta" href="/contact"><?= e(t('common.footer.contact_cta')) ?></a>
+    </div>
   </div>
   <div class="container site-footer__bottom">
     <p><?= e(t('common.footer.copyright', ['year' => gmdate('Y')])) ?> · <?= e(t('common.footer.powered')) ?></p>

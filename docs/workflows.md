@@ -69,7 +69,7 @@ Report or AI flag → triage → DSL (≤ 1 h for risk of harm) → action → r
 
 Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ planned. Details per page: [page-features.md](./page-features.md).
 
-### Public, sign-in and checkout (73)
+### Public, sign-in and checkout (74)
 
 | | URL | Who | What it is for |
 |---|---|---|---|
@@ -102,6 +102,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/etutor/join` | public | Join an educator: the page an eTutor registration link opens |
 | ✅ | `/examprep` | public | ExamPrep landing page with the exams covered |
 | ✅ | `/examprep/exam` | public | Public exam page: format, candidates, level, how ExamPrep helps |
+| ✅ | `/faq` | public | FAQ: every question and answer on one page, grouped by topic (getting started, plans and payments, each product, parents, schools, teachers and Q-fit Academy), with topic links at the top |
 | ✅ | `/forgot-password` | public | Request a password reset link |
 | ✅ | `/healthz` | public | /healthz: a small JSON answer for load balancers and uptime monitors (200 ok, 503 degraded) |
 | ✅ | `/help` | public | Help centre: articles by category from lang/en/help.php |
@@ -124,7 +125,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/parents` | public | EdNet Lab audience page: hero, problems and solutions, what you get, plans, getting started, FAQ |
 | ✅ | `/pricing` | public | Pricing |
 | ✅ | `/products` | public | Products: every product on one page (replaces the Products drop-down menu) |
-| ✅ | `/q-fit-academy` | public | Q-fit Academy: a new feature, coming soon |
+| ✅ | `/q-fit-academy` | public | Q-fit Academy: the chess and taekwondo club for kids, from zero to hero (coming soon) |
 | ✅ | `/register` | public | Create an account: parent, student 13–18, teacher, tutor, school or club |
 | ✅ | `/report` | public (link holder) | Public read-only shared report |
 | ✅ | `/reset-password` | public | Choose a new password from the emailed link |

@@ -25,12 +25,11 @@ final class PricingPageTest extends PageTestCase
         }
     }
 
-    public function test_faq(): void
+    public function test_questions_link_to_the_faq(): void
     {
         $html = $this->page('/pricing')['html'];
-        foreach (t_list('marketing.pricing.faq') as $q) {
-            $this->assertStringContainsString(e($q['q']), $html);
-        }
+        $this->assertStringNotContainsString('class="faq__item"', $html, 'questions live on /faq');
+        $this->assertStringContainsString('href="/faq#pricing"', $html);
     }
 
     public function test_plans_show_without_the_database(): void
