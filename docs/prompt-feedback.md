@@ -62,7 +62,8 @@
 | [PL-054](#pl-054) | now with 9 courses showing, add the link the More button for the courses to the Tchkids page  | 2026-12-11 09:55 | 2 |
 | [PL-055](#pl-055) | can you now ensure the index page looks like this | 2026-12-13 09:09 | 0 |
 | [PL-056](#pl-056) | can you now ensure the index page looks like this | 2026-12-13 09:10 | 2 |
-| [PL-057](#pl-057) | keep the current prices, use your photos for now and update all db tables  | 2026-12-14 08:42 | 0 |
+| [PL-057](#pl-057) | keep the current prices, use your photos for now and update all db tables  | 2026-12-14 08:42 | 4 |
+| [PL-058](#pl-058) | billing is fixed, re-run the CI and then ensure the saas app can swich between dark and light theme mode easil | 2026-12-14 10:11 | 0 |
 
 ---
 
@@ -7623,9 +7624,7 @@ Two answers from you would let me finish the home page:
 >
 > then move the "Platform roadmap" section to a new page and add the link to the footer - then replace the section with Tech kids Courses with their images (just top 12 courses)
 
-_No finished reply recorded._
-
-### Reply · 2026-12-14 09:19 UTC
+### Reply after a context continuation · 2026-12-14 09:03 UTC
 
 All of PL-055 is done and pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1) in commit d281ba5. CI is green on it, and the PR description is updated.
 
@@ -7659,3 +7658,84 @@ All of PL-055 is done and pushed to [zionzenith-ay-dev/iq_1#1](https://github.co
 - Link check: 145 URLs (105 pages, 797 anchors), all working.
 - Accessibility: 621 page views, 0 violations.
 - Lint, code style, PHPStan, the architecture check and the docs-drift check (with the database) all pass.
+
+### Reply after a CI or GitHub notice · 2026-12-14 09:19 UTC
+
+The five CI failures on [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1) aren't caused by the code. None of the jobs started, because GitHub blocked them with this message: "recent account payments have failed or your spending limit needs to be increased."
+
+They ran on commit da6b9e3, which only adds reply 55 to `docs/prompt-feedback.md`. The commit before it, d281ba5, has the same code and passed every check.
+
+I left [one comment on the PR](https://github.com/zionzenith-ay-dev/iq_1/pull/1#issuecomment-7693578754) explaining this, and pushed nothing. To fix it, update the payment method or spending limit under Settings → Billing & plans on GitHub, then re-run the workflow.
+
+### Reply after a CI or GitHub notice · 2026-12-14 09:19 UTC
+
+These five new failures come from a second CI run on the same commit (da6b9e3). Its jobs never started either, for the same GitHub billing reason. My earlier PR comment already explains this, so I didn't add another one or push anything.
+
+CI will stay red until you update the payment method or spending limit under Settings → Billing & plans on GitHub and re-run the workflow. The commit before it, d281ba5, has the same code and passed all checks.
+
+### Reply after a CI or GitHub notice · 2026-12-14 09:21 UTC
+
+This notification only confirms that CI on d281ba5 has finished, and every check on that commit passed. The newest commit, da6b9e3, is still blocked by the GitHub billing problem I already commented on in [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1). There's nothing new to fix.
+
+---
+
+## PL-058
+
+**Prompt** (2026-12-14 10:11 UTC):
+
+> billing is fixed, re-run the CI and then ensure the saas app can swich between dark and light theme mode easily in a professional way
+>
+> Also the price section on the index page needs to have 3 more plans - as shown in the the image ( free & Standard, Premium Ultimate )
+>
+> in Techkids page - take "What you get" section after the Courses
+>
+> Brint MindGames to the main menu and Studymate - then put in a single dropdown the (parent, school, Teachers ) as EdNet Lab with ideal content for each page 
+>
+> Move the product link to the footer away from the nav
+
+_No finished reply recorded._
+
+### Reply · 2026-12-14 10:38 UTC
+
+Everything is done and pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1) in commit 8ae698c. The PR description is updated. The one thing that didn't work is CI.
+
+**CI is still blocked by GitHub billing.** I re-ran both failed runs, and GitHub refused again (at 10:11 UTC) with "recent account payments have failed or your spending limit needs to be increased". It refused the same way for the new commit. Not one job started, so this isn't a code failure, and every check passes locally. The billing change may not have reached the account that owns the repository yet. Check Settings → Billing & plans (and the spending limit for Actions) on the account or organization that owns the repo, then re-run.
+
+**Why only Free showed on your site:** the paid cards were read only from the database price book. On a host where the database isn't installed, seeded or reachable, only the hard-coded Free card was left.
+- The cards now fall back to a built-in copy of the price book (`config/price_book.php`), so all eight plans always show. A test fails if that copy ever differs from the seeded prices.
+- Checkout still uses only the database.
+- They're redesigned like your image:
+  - a coloured head with the plan name (Free slate, Pro blue, Elite purple, Genius black; Family teal, Family Plus green, Teacher Pro orange, School navy);
+  - a large price per month, then the tagline;
+  - 5–6 ticked features with dividers;
+  - a yellow badge on the corner.
+- Prices are unchanged.
+
+**Light and dark mode:** a sun and moon button sits in the site header (also on phones) and in every dashboard's top bar.
+- Until someone chooses, the site follows the device setting.
+- A click switches with a short colour fade and is remembered for a year.
+- The choice is applied before the page draws, so there's no flash of the wrong theme.
+- The cookie notice now lists this cookie.
+
+**Nav:**
+- The menu is Home, StudyMate, TechKids, MindGames, Resources and Pricing, then an **EdNet Lab** drop-down.
+- The drop-down lists Parents, Schools and Teachers, each with an icon and a one-line description, plus "Explore EdNet".
+- Products is out of the nav and stays in the footer ("All products").
+
+**EdNet Lab pages:** Parents, Schools and Teachers are now full pages. Each has:
+- a hero with its own call to action (parent account, school demo or teacher account);
+- problems and solutions, and six "What you get" features;
+- its plans in the new cards with the 3/6/12-month toggle;
+- getting-started steps and four FAQs.
+
+All copy describes things the platform does, with no invented figures.
+
+**TechKids:** "What you get" now comes after the course list.
+
+**Checks** (all local):
+- PHPUnit: 889 tests OK, including new tests for the price book copy, the theme cookie, the menu, the three pages and the TechKids section order.
+- Playwright: 17/17 passed.
+- Smoke tests: 76 URLs passed, and the sign-in smoke test passed.
+- Link check: 147 URLs, all working.
+- Accessibility: 621 page views with 0 violations, dark mode included.
+- Lint, code style, PHPStan, the architecture check and the docs-drift check all pass.
