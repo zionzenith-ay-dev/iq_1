@@ -36,6 +36,7 @@ $tel = preg_replace('/[^+0-9]/', '', str_replace('(0)', '', $phone));   // +234 
       <ul>
         <?php foreach (site_modules() as $code => $m): ?><li><a href="/products#<?= e($code) ?>"><?= e(t("common.modules.$code.name")) ?></a></li><?php endforeach; ?>
         <li><a href="/products"><?= e(t('common.footer.all_products')) ?></a></li>
+        <li><a href="/roadmap"><?= e(t('common.footer.roadmap')) ?></a></li>
       </ul>
     </nav>
     <nav aria-label="<?= e(t('common.footer.services')) ?>">

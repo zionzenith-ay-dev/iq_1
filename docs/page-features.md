@@ -4,13 +4,13 @@
 
 > What every page shows and does, who can open it, and what it is built from — read from each page's header comment and code. Related: [workflows.md](./workflows.md) · [dashboards.csv](./dashboards.csv) · [functionality-summary.md](./functionality-summary.md) · [progress-tracking.md](./progress-tracking.md)
 
-**264 pages:** 242 ✅ built · 16 ◐ working shell (tools coming) · 6 ⬜ placeholder.
+**265 pages:** 243 ✅ built · 16 ◐ working shell (tools coming) · 6 ⬜ placeholder.
 
 Every page uses the layout for its role (public header and footer, the sign-in card, or the dashboard with the role menu), escapes output with `e()`, needs no inline script or style, and has a feature test in `tests/Feature/Pages/` (dashboard pages also in `tests/Feature/DashboardPagesTest.php`). Building blocks are `templates/partials/*` and `templates/sections/*`; see them all at `/admin/ui`.
 
 ## Contents
 
-- [Public, sign-in and checkout](#public-sign-in-and-checkout) (71)
+- [Public, sign-in and checkout](#public-sign-in-and-checkout) (72)
 - [Account](#account) (9)
 - [Learner](#learner) (31)
 - [MindGames](#mindgames) (12)
@@ -28,7 +28,7 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 
 | URL | Status | Shows and does | Who | Layout | Built from | Posts to | Step |
 |---|---|---|---|---|---|---|---|
-| `/` | ✅ | Home page (/), from the client's design (docs/design/home-page-client-approved-v2.html and the later full-page mock-up): hero with typing headline and photo, partner strip, numbers band, regions, StudyMate and TechKids spotlights with photos, course library sample with level filter and a link to every course on the TechKids page, platform roadmap, pricing with course finder and tenure toggle, promises and FAQ, why-these-two banner, three audiences, call to action. Photos: config/home_photos.php and config/techkids_tracks.php, self-hosted by scripts/fetch-course-images.php (partials/photo falls back to the illustrations in assets/img/home/) | public | public | checklist, empty-state, faq, photo, price-card | — | — |
+| `/` | ✅ | Home page (/), from the client's design (docs/design/home-page-client-approved-v2.html and the later full-page mock-up): hero with typing headline and photo, partner strip, numbers band, regions, StudyMate and TechKids spotlights with photos, course library sample with level filter and a link to every course on the TechKids page, 12 TechKids skill tracks with photos (the roadmap moved to /roadmap), pricing for every plan with course finder and 3/6/12-month toggle, promises and FAQ, why-these-two banner, three audiences, call to action. Photos: config/home_photos.php and config/techkids_tracks.php, self-hosted by scripts/fetch-course-images.php (partials/photo falls back to the illustrations in assets/img/home/) | public | public | checklist, empty-state, faq, photo, price-card, track-card | — | — |
 | `/2fa` | ✅ | Second step at sign-in (/2fa): enter a TOTP code, or set up an authenticator app the first time. Only reachable after a correct password (session has uid but not mfa_ok) | staff, and adults who turned on two-step verification (signed in, 2FA pending) | sign-in | field | `/handlers/logout`, `/handlers/two-factor` | — |
 | `/about` | ✅ | About (/about): mission, values, story | public | public | cta, feature-grid | — | 0.6 |
 | `/auth/oauth` | ✅ | Start social sign-in (/auth/oauth?provider=google\|facebook\|linkedin&intent=login\|register). Stores state, nonce and PKCE verifier in the session and redirects to the provider | public | own | — | — | 0.7 |
@@ -84,6 +84,7 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | `/reset-password` | ✅ | Choose a new password from the emailed link (/reset-password?token=) | public | sign-in | field | `/handlers/reset-password` | 0.7 |
 | `/resource-hub` | ✅ | Resource Hub catalogue (/resource-hub): eBooks, eWorkbooks, software, ed-tools and kits — IQSkool's own items and partner picks. Filters by category and ownership (GET, no JS). Rules: partner (affiliate) links are never shown here; detail pages show them to signed-in adults only | public | public | empty-state, module-landing, resource-card, section-head | — | 0.6 |
 | `/resource-hub/item` | ✅ | Resource Hub item (/resource-hub/item?slug=). Own items: plan inclusion or price. Partner picks: disclosure always; the partner link only for signed-in adults (never learners or visitors), through /api/v1/resource-hub/affiliate-click (step 2.7) so clicks are tracked without personal data | public | public | cta | `/handlers/library-grant`, `/handlers/resource-purchase` | 0.6 |
+| `/roadmap` | ✅ | Platform roadmap (/roadmap): the platforms that follow StudyMate and TechKids (EdNet, Olympiad, MindGames, Resource Hub, ExamPrep), each with its launch date and a link to its product section, and a waitlist card. Moved here from the home page; linked from the footer and the home hero ("See what's next") | public | public | cta | — | — |
 | `/schools` | ✅ | Schools page (/schools) with the school demo request form (posts to /handlers/school-demo-request) | public | public | audience, field | `/handlers/school-demo-request` | 0.6 |
 | `/search` | ✅ | Search (/search?q=): courses, subjects, exams, Resource Hub items | public | public | — | — | 0.6 |
 | `/status` | ✅ | Service status (/status): live checks of web, database and cache. Returns 503 when a dependency is down | public | public | — | — | 0.6 |
@@ -93,7 +94,7 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | `/studymate/high-school` | ✅ | StudyMate level page (/studymate/high-school): classes, ages, subjects and linked exams | public | public | — | — | 0.6 |
 | `/studymate/middle-school` | ✅ | StudyMate level page (/studymate/middle-school): classes, ages, subjects and linked exams | public | public | — | — | 0.6 |
 | `/teachers` | ✅ | Audience page (/teachers): problems, how IQSkool helps, getting started | public | public | audience, cta | — | 0.6 |
-| `/techkids` | ✅ | TechKids landing page (/techkids): the module overview, the 24 skill tracks with their photos and the courses in each (tracks without a course yet show "coming soon"), then every course (#courses, the home page's "View all courses" target) with its photo | public | public | course-card, empty-state, module-landing, photo | — | 0.6 |
+| `/techkids` | ✅ | TechKids landing page (/techkids): the module overview, the 24 skill tracks with their photos and the courses in each (tracks without a course yet show "coming soon"), then every course (#courses, the home page's "View all courses" target) with its photo | public | public | course-card, empty-state, module-landing, track-card | — | 0.6 |
 | `/techkids/course` | ✅ | TechKids course detail (/techkids/course?slug=): ages, plan, duration, outcomes, modules, projects | public | public | badge, breadcrumbs, checklist, cta, photo | — | 0.6 |
 | `/techkids/courses` | ✅ | TechKids course library (/techkids/courses) with filters (plan tier, child's age, category). GET form, no JS | public | public | course-card, empty-state | — | 0.6 |
 | `/verify-certificate` | ✅ | Public certificate verification (/verify-certificate?code=…): checks EdNet course certificates (Ed25519 signature, not revoked or expired) and Olympiad certificates | public | public | field | — | 2.4 |

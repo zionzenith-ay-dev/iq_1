@@ -42,7 +42,7 @@ $ctaLabel = $signupOpen ? t('common.nav.start') : t('common.nav.waitlist');
 <header class="site-header">
   <div class="container site-header__inner">
     <a class="brand" href="/" aria-label="<?= e(t('common.brand')) ?> home">
-      <span class="brand__mark" aria-hidden="true"><?= icon('brain') ?></span><span class="brand__name"><?= e(t('common.brand')) ?></span><span class="brand__tag" aria-hidden="true">Ed-Tech</span>
+      <span class="brand__mark" aria-hidden="true"><?= icon('brain') ?></span><span class="brand__name"><?= e(t('common.brand')) ?></span>
     </a>
     <nav class="site-nav site-nav--desktop" aria-label="<?= e(t('common.nav.label')) ?>">
       <?php view('partials/nav-links', ['ctaUrl' => $ctaUrl, 'ctaLabel' => $ctaLabel]); ?>

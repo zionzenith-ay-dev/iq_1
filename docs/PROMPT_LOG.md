@@ -316,6 +316,79 @@
 
 ---
 
+#### PL-055 — Course photos in the database, a clean classic nav, the diaspora, every plan on the home page, and the roadmap on its own page
+
+**Prompt (verbatim):**
+
+> keep the current prices, use your photos for now and update all db tables 
+>
+> remove the following words   - - -  "Ed-Tech", "For" & "Hub" in the nav to make it look clean. 
+> 	then ensure the nav is classic with premium format for a competitive edtech like this saas
+>
+> in the "Built for families, tutors and schools across" section - - - ensure the Diaspora (US/UK/CA/EU ...) is used to cover wider audience
+>
+> The price section has all the plans not just the free plan for the (duration 3-6-12 months )
+>
+> then move the "Platform roadmap" section to a new page and add the link to the footer - then replace the section with Tech kids Courses with their images (just top 12 courses)
+
+**Interpretation and assumptions**
+- **"Keep the current prices, use your photos for now":** no price change; the stand-in hero and TechKids photos stay.
+- **"Update all db tables":** the course photos and the 24 skill tracks are now database data, not only a config file.
+  - New tables `tk_tracks` and `tk_track_courses` (migration 239) and a new column `tk_courses.photo_url` (migration 240).
+  - All three are filled by the reference seed `tk_tracks.sql`, which the new `TechkidsTracksSeedTest` keeps in step with `config/techkids_tracks.php`.
+  - The pages read the database, and fall back to the config file if it is not reachable.
+  - Migrated and seeded locally; `schema.sql`, `install.sql`, `upgrade.sql` and `data-dictionary.md` regenerated.
+- **Nav:**
+  - Words removed: "Ed-Tech" (beside the logo), "For" (now Parents, Schools, Teachers) and "Hub" (now Resources).
+  - "Classic, premium" means:
+    - a taller white header with the logo in the brand gradient;
+    - quiet slate links with a gradient underline that grows on hover and marks the current page;
+    - a thin divider between the product links and the audience links;
+    - a search icon, an outlined "Log in" and a gradient "Start free" button.
+  - The gradient-text links and the TechKids pill are removed, and the full menu now fits from 1080 px.
+  - The module is still called "Resource Hub" elsewhere on the site; only the nav label is shorter.
+- **Diaspora:** the regions line reads Nigeria, Ghana, Kenya and "Diaspora (US, UK, CA, EU and more)". The separate "UK diaspora" and "US diaspora" are merged into it.
+- **"The price section has all the plans":** the home pricing now has two groups, both driven by the 3, 6 and 12-month toggle:
+  - for one learner: Free, Pro, Elite and Genius;
+  - for families, teachers and schools: Family, Family Plus, Teacher Pro and School (per learner a year).
+- **Roadmap:** the "Platform roadmap" section moved to a new page, `/roadmap`, linked from the footer (Products column) and from the hero's "See what's next" button.
+- **"TechKids courses with their images (just top 12)":** "top 12" is read as the first 12 of the client's list of 24 (PL-053), which the client calls courses. Each card shows the track photo and its courses, with "See all 24 tracks" linking to `/techkids#tracks`.
+
+**What changed**
+- **New files:**
+  - `database/migrations/239_create_tk_tracks.sql` and `240_alter_tk_courses_photo.sql`
+  - `database/seeds/reference/tk_tracks.sql`
+  - `templates/partials/track-card.php`, shared by `/techkids` and the home page
+  - `public/roadmap.php`
+  - `tests/Feature/Pages/RoadmapPageTest.php` and `tests/Unit/TechkidsTracksSeedTest.php`
+- **`includes/techkids_functions.php`:** `techkids_tracks()` reads the database, with the config file as fallback; course photos come from `tk_courses.photo_url`.
+- **Nav:** `templates/header.php`, `templates/partials/nav-links.php`, nav labels in `lang/en/common.php`, and the header styles in `marketing.css`.
+- **Footer:** a "Platform roadmap" link.
+- **Home page (`public/index.php`, `home.css`):**
+  - the 12 track cards;
+  - every plan in two groups ("Best for 2–3 children" badge on Family), with the dark Genius style kept to the learner row;
+  - the diaspora line;
+  - the hero links to `/roadmap`.
+- **Copy:** the roadmap strings moved to `marketing.roadmap`.
+- **Docs:** `DATABASE.md` §5.7 documents the new tables.
+- **Tests:** `HomePageTest` checks:
+  - the clean nav words;
+  - 12 tracks with photos;
+  - the diaspora line;
+  - every plan with 3, 6 and 12-month prices;
+  - the `/roadmap` link.
+
+**Verification**
+- **Tests:** PHPUnit 876 tests OK; Playwright 17/17.
+- **Smoke tests:** smoke test 76 URLs; auth smoke passed.
+- **Link check:** 145 URLs (105 pages), all working, including `/roadmap`.
+- **Static checks:** architecture passed; all 7 generated-doc checks pass (with the database); lint, php-cs-fixer and PHPStan clean.
+- **Database:** 24 tracks, 24 track–course links and 23 course photos.
+- **Browser check:** the header, regions, tracks, pricing and roadmap page were checked in Chromium at 1280 px.
+- **Accessibility:** `npm run a11y` passed (621 page views, axe 4.10.2, 0 violations).
+
+---
+
 #### PL-054 — Home page matched to the client's full-page mock-up
 
 **Prompt (verbatim):**

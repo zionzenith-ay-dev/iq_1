@@ -2,8 +2,8 @@
 /**
  * IQSkool — Home page (/), from the client's design (docs/design/home-page-client-approved-v2.html and the later full-page
  * mock-up): hero with typing headline and photo, partner strip, numbers band, regions, StudyMate and TechKids spotlights
- * with photos, course library sample with level filter and a link to every course on the TechKids page, platform roadmap,
- * pricing with course finder and tenure toggle, promises and FAQ, why-these-two banner, three audiences, call to action.
+ * with photos, course library sample with level filter and a link to every course on the TechKids page, 12 TechKids skill
+ * tracks with photos (the roadmap moved to /roadmap), pricing for every plan with course finder and 3/6/12-month toggle, promises and FAQ, why-these-two banner, three audiences, call to action.
  * Photos: config/home_photos.php and config/techkids_tracks.php, self-hosted by scripts/fetch-course-images.php
  * (partials/photo falls back to the illustrations in assets/img/home/).
  * Roles: public · Copy: lang/en/marketing.php (home) · Styles: assets/css/home.css · Script: assets/js/home.js
@@ -16,11 +16,15 @@ require __DIR__ . '/../includes/bootstrap.php';
 const HOME_FEATURED = ['scratch', 'digital-marketing', 'python', 'computer-literacy', 'mobile-app-development', 'game-development', 'web-design', 'iot-and-robotics', 'data-science'];
 /** The plan tier sets the level filter. */
 const HOME_LEVELS = ['free' => 'beginner', 'pro' => 'beginner', 'elite' => 'intermediate', 'genius' => 'advanced'];
+/** How many skill tracks (in the client's order) the home page shows; /techkids shows all 24. */
+const HOME_TRACKS = 12;
 
 $courses = site_safe(fn () => techkids_courses(), []);
 $bySlug = array_column($courses, null, 'slug');
 $featured = array_values(array_filter(array_map(fn ($s) => $bySlug[$s] ?? null, HOME_FEATURED)));
-$plans = array_column(array_filter(catalog_plans_safe((string) config('app.region')), fn ($p) => $p['kind'] === 'plan'), null, 'tier');
+$allPlans = catalog_plans_safe((string) config('app.region'));
+$plans = array_column(array_filter($allPlans, fn ($p) => $p['kind'] === 'plan'), null, 'tier');
+$groupPlans = array_values(array_filter($allPlans, fn ($p) => $p['kind'] !== 'plan'));
 
 $signupOpen = feature_on('auth.registration');
 $ctaUrl = $signupOpen ? '/register' : '/contact?topic=waitlist';
@@ -35,7 +39,7 @@ function home_photo(string $key, string $alt, bool $lazy = true): array
 }
 
 public_page(['key' => 'home', 'title' => t('marketing.home.meta.title'), 'description' => t('marketing.home.meta.description'), 'css' => ['home'], 'js' => ['home']],
-    function () use ($featured, $courses, $plans, $signupOpen, $ctaUrl): void {
+    function () use ($featured, $courses, $plans, $groupPlans, $signupOpen, $ctaUrl): void {
     $h = 'marketing.home';
     $words = t_list("$h.hero.words"); ?>
 <section class="home-hero" aria-labelledby="home-title">
@@ -50,7 +54,7 @@ public_page(['key' => 'home', 'title' => t('marketing.home.meta.title'), 'descri
       <p class="home-hero__lead"><?= e(t("$h.hero.subtitle")) ?></p>
       <div class="home-hero__actions">
         <a class="btn btn--glass btn--lg" href="<?= e($ctaUrl) ?>"><?= e(t($signupOpen ? "$h.hero.start" : "$h.hero.waitlist")) ?> <?= icon('play') ?></a>
-        <a class="btn btn--sky btn--lg" href="#whats-next"><?= e(t("$h.hero.next")) ?> <span aria-hidden="true">→</span></a>
+        <a class="btn btn--sky btn--lg" href="/roadmap"><?= e(t("$h.hero.next")) ?> <span aria-hidden="true">→</span></a>
       </div>
     </div>
     <div class="home-hero__visual">
@@ -154,30 +158,18 @@ public_page(['key' => 'home', 'title' => t('marketing.home.meta.title'), 'descri
   </div>
 </section>
 
-<section class="section section--alt" id="whats-next" aria-labelledby="h-next">
+<section class="section section--alt" id="tracks" aria-labelledby="h-tracks">
   <div class="container">
     <div class="section-head section-head--center">
-      <p class="home-pill home-pill--dark"><?= icon('layers') ?><?= e(t("$h.next.eyebrow")) ?></p>
-      <h2 id="h-next"><?= e(t("$h.next.title")) ?></h2>
-      <p class="lead"><?= e(t("$h.next.lead")) ?></p>
+      <p class="home-pill home-pill--dark"><?= icon('code') ?><?= e(t("$h.tracks.eyebrow")) ?></p>
+      <h2 id="h-tracks"><?= e(t("$h.tracks.title")) ?></h2>
+      <p class="lead"><?= e(t("$h.tracks.lead")) ?></p>
     </div>
-    <ul class="next-grid">
-      <?php foreach (t_list("$h.next.items") as $item): $m = site_module($item['code']); $name = t('common.modules.' . $item['code'] . '.name'); ?>
-        <li class="next-card">
-          <span class="next-card__ribbon" aria-hidden="true"><?= e(t("$h.next.ribbon")) ?></span>
-          <span class="next-card__dot" aria-hidden="true"><?= e($m['icon']) ?></span>
-          <h3><?= e($name) ?></h3>
-          <p><?= e($item['text']) ?></p>
-          <p class="next-card__when"><?= e(t("$h.next.when", ['when' => t('marketing.' . $item['code'] . '.when')])) ?> · <a href="/products#<?= e($item['code']) ?>"><?= e(t("$h.next.learn")) ?><span class="visually-hidden">: <?= e($name) ?></span></a></p>
-        </li>
-      <?php endforeach; ?>
-      <li class="next-card next-card--waitlist">
-        <span class="next-card__icon" aria-hidden="true"><?= icon('bell') ?></span>
-        <h3><?= e(t("$h.next.waitlist_title")) ?></h3>
-        <p><?= e(t("$h.next.waitlist_text")) ?></p>
-        <a class="btn btn--gradient btn--sm" href="/contact?topic=waitlist"><?= e(t("$h.next.waitlist_cta")) ?></a>
-      </li>
+    <ul class="track-grid">
+      <?php $bySlug = array_column($courses, null, 'slug');
+      foreach (array_slice(techkids_tracks(), 0, HOME_TRACKS, true) as $key => $track) { view('partials/track-card', ['key' => $key, 'track' => $track, 'bySlug' => $bySlug]); } ?>
     </ul>
+    <p class="center home-tracks__all"><a class="btn btn--gradient btn--lg" href="/techkids#tracks"><?= e(t("$h.tracks.all")) ?> <span aria-hidden="true">→</span></a></p>
   </div>
 </section>
 
@@ -219,7 +211,8 @@ public_page(['key' => 'home', 'title' => t('marketing.home.meta.title'), 'descri
       <button type="button" data-tenure="6" aria-pressed="false"><?= e(t('marketing.pricing.tenure.six')) ?></button>
       <button type="button" data-tenure="12" aria-pressed="false"><?= e(t('marketing.pricing.tenure.twelve')) ?></button>
     </div>
-    <div class="price-grid price-grid--home">
+    <h3 class="price-group__title"><?= e(t("$h.pricing.learners_title")) ?></h3>
+    <div class="price-grid price-grid--home price-grid--learners">
       <?php $free = t_list('marketing.pricing.plans')['plan.free'] ?? []; ?>
       <article class="price-card">
         <h3 class="price-card__name"><?= e(t('common.tiers.free')) ?></h3>
@@ -232,6 +225,12 @@ public_page(['key' => 'home', 'title' => t('marketing.home.meta.title'), 'descri
           if (isset($plans[$tier])) { view('partials/price-card', ['plan' => $plans[$tier], 'featured' => $tier === 'pro', 'badge' => $badge !== null ? t($badge) : null]); }
       endforeach; ?>
     </div>
+    <?php if ($groupPlans !== []): ?>
+    <h3 class="price-group__title"><?= e(t("$h.pricing.groups_title")) ?></h3>
+    <div class="price-grid price-grid--home price-grid--groups">
+      <?php foreach ($groupPlans as $plan) { view('partials/price-card', ['plan' => $plan, 'featured' => false, 'badge' => $plan['code'] === 'bulk.family' ? t("$h.pricing.badge_family") : null]); } ?>
+    </div>
+    <?php endif; ?>
     <p class="center"><a class="card__link" href="/pricing"><?= e(t("$h.pricing.all")) ?> <span aria-hidden="true">→</span></a></p>
   </div>
 </section>

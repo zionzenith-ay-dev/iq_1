@@ -14,25 +14,71 @@ const TECHKIDS_ILLUSTRATIONS = [
     'web-design' => 'course-web', 'iot-and-robotics' => 'course-robotics', 'data-science' => 'course-data-science',
 ];
 
-/** Courses that borrow another track's photo, so courses sharing a track still look different side by side. */
+/** Courses that borrow another track's photo, so courses sharing a track still look different side by side (also in the tk_tracks seed). */
 const TECHKIDS_COURSE_PHOTOS = ['game-development' => 'networking'];
 
-/** Photo URL for a skill track (config/techkids_tracks.php): the self-hosted copy once fetched, else the Unsplash URL. */
+/**
+ * The 24 skill tracks in the client's order: code => ['title', 'image', 'status' (live|coming), 'courses' => [slug, ...]].
+ * Read from tk_tracks and tk_track_courses (seeded from config/techkids_tracks.php); the config file is used when the
+ * database is not reachable or not yet seeded.
+ */
+function techkids_tracks(): array
+{
+    static $tracks = null;
+    if ($tracks !== null) {
+        return $tracks;
+    }
+    $rows = site_safe(fn () => db_all('SELECT t.code, t.title, t.photo_url, t.status, c.course_slug FROM tk_tracks t
+        LEFT JOIN tk_track_courses c ON c.track_code = t.code WHERE t.status <> \'retired\' ORDER BY t.sort_order, c.sort_order'), []);
+    $tracks = [];
+    foreach ($rows as $r) {
+        $tracks[$r['code']] ??= ['title' => (string) $r['title'], 'image' => (string) $r['photo_url'], 'status' => (string) $r['status'], 'courses' => []];
+        if ($r['course_slug'] !== null) {
+            $tracks[$r['code']]['courses'][] = (string) $r['course_slug'];
+        }
+    }
+    if ($tracks === []) {
+        $titles = t_list('marketing.techkids.tracks.items');
+        foreach ((array) config('techkids_tracks') as $code => $t) {
+            $tracks[(string) $code] = ['title' => (string) ($titles[$code] ?? $code), 'image' => (string) $t['image'], 'status' => $t['courses'] ? 'live' : 'coming', 'courses' => $t['courses']];
+        }
+    }
+    return $tracks;
+}
+
+/** A usable photo URL: a self-hosted path that exists, or an https URL; else ''. */
+function techkids_photo_url(string $url): string
+{
+    if (str_starts_with($url, '/')) {
+        return is_file(IQS_ROOT . '/public' . $url) ? $url : '';
+    }
+    return str_starts_with($url, 'https://') ? $url : '';
+}
+
+/** Photo URL for a skill track: the self-hosted copy once fetched, else the Unsplash URL from config/techkids_tracks.php. */
 function techkids_track_image(string $key): string
 {
-    $local = '/assets/img/courses/' . $key . '.jpg';
-    return is_file(IQS_ROOT . '/public' . $local) ? $local : (string) config("techkids_tracks.$key.image", '');
+    return techkids_photo_url('/assets/img/courses/' . $key . '.jpg')
+        ?: techkids_photo_url((string) (techkids_tracks()[$key]['image'] ?? ''))
+        ?: (string) config("techkids_tracks.$key.image", '');
 }
 
 /** The skill track whose photo a course uses (the first track that lists it), or null. */
 function techkids_course_track(string $slug): ?string
 {
-    foreach ((array) config('techkids_tracks') as $key => $track) {
+    foreach (techkids_tracks() as $key => $track) {
         if (in_array($slug, $track['courses'], true)) {
             return (string) $key;
         }
     }
     return null;
+}
+
+/** Each published course's stored photo (tk_courses.photo_url), by slug. */
+function techkids_course_photos(): array
+{
+    static $photos = null;
+    return $photos ??= array_column(site_safe(fn () => db_all("SELECT slug, photo_url FROM tk_courses WHERE status = 'published'"), []), 'photo_url', 'slug');
 }
 
 /** Fallback illustration for a course (its own, or the TechKids one). */
@@ -44,15 +90,19 @@ function techkids_course_fallback(string $slug): string
 /** Image for a course card: ['src' => photo or illustration, 'fallback' => illustration]. */
 function techkids_course_image(string $slug): array
 {
-    $track = TECHKIDS_COURSE_PHOTOS[$slug] ?? techkids_course_track($slug);
     $fallback = techkids_course_fallback($slug);
+    $stored = techkids_photo_url((string) (techkids_course_photos()[$slug] ?? ''));
+    if ($stored !== '') {
+        return ['src' => $stored, 'fallback' => $fallback];
+    }
+    $track = TECHKIDS_COURSE_PHOTOS[$slug] ?? techkids_course_track($slug);
     return ['src' => $track !== null ? techkids_track_image($track) : $fallback, 'fallback' => $fallback];
 }
 
 /** Published courses, optionally filtered by tier, age and category. */
 function techkids_courses(?string $tier = null, ?int $age = null, ?string $category = null): array
 {
-    $sql = "SELECT slug, title, summary, category, tier, min_age, max_age, duration_weeks, runtime FROM tk_courses WHERE status = 'published'";
+    $sql = "SELECT slug, title, summary, category, tier, min_age, max_age, duration_weeks, runtime, photo_url FROM tk_courses WHERE status = 'published'";
     $params = [];
     if ($tier !== null && in_array($tier, TECHKIDS_TIERS, true)) {
         $sql .= ' AND tier = ?';

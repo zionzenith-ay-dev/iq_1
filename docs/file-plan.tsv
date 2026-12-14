@@ -1800,3 +1800,10 @@ docs/runbooks/production-access.md	doc	3	3.6	Runbook: production access with nam
 docs/runbooks/repo-protection.md	doc	3	3.6	Runbook: GitHub branch protection, secret scanning, Dependabot
 config/home_photos.php	config	1	1.4	Home page photos (hero, StudyMate, TechKids); self-hosted by fetch-course-images.php
 docs/design/home-page-client-mockup-v3.webp	doc	1	1.4	Client full-page home mock-up (v3) the home page follows
+database/migrations/239_create_tk_tracks.sql	migration	1	1.3	TechKids skill tracks (tk_tracks) and their courses (tk_track_courses)
+database/migrations/240_alter_tk_courses_photo.sql	migration	1	1.3	TechKids course photo (tk_courses.photo_url)
+database/seeds/reference/tk_tracks.sql	seed	1	1.3	The 24 skill tracks, their courses and every course photo
+templates/partials/track-card.php	template	1	1.4	TechKids skill-track card (photo, courses or coming soon)
+public/roadmap.php	page	1	1.4	Platform roadmap: the platforms after StudyMate and TechKids
+tests/Feature/Pages/RoadmapPageTest.php	test	1	1.4	Feature test for /roadmap
+tests/Unit/TechkidsTracksSeedTest.php	test	1	1.3	The tk_tracks seed matches config/techkids_tracks.php

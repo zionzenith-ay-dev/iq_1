@@ -140,7 +140,7 @@
 @media (min-width: 900px) { .next-grid { grid-template-columns: repeat(3, 1fr); } }
 .next-card { position: relative; overflow: hidden; display: flex; flex-direction: column; gap: var(--sp-2); padding: var(--sp-5); background: var(--c-bg);
   border: 1px solid var(--c-border); border-radius: var(--radius); box-shadow: var(--shadow); }
-.next-card h3 { margin: var(--sp-2) 0 0; font-size: var(--fs-md); }
+.next-card h2, .next-card h3 { margin: var(--sp-2) 0 0; font-size: var(--fs-md); }
 .next-card p { color: var(--c-muted); margin: 0; font-size: var(--fs-sm); }
 .next-card > p:nth-of-type(1) { flex: 1; }
 .next-card__ribbon { position: absolute; top: 22px; right: -38px; width: 150px; transform: rotate(45deg); text-align: center; background: #be123c; color: #fff;
@@ -176,13 +176,19 @@
   letter-spacing: .04em; padding: 4px var(--sp-3); border-radius: var(--radius-pill); background: var(--g-btn); color: #fff; }
 .price-grid--home .price-card--featured { border: 2px solid #a78bfa; }
 .price-grid--home .price-card--featured .btn--primary { background: var(--g-btn); border: 0; color: #fff; border-radius: var(--radius-pill); }
-.price-grid--home .price-card:last-child { background: #1e1b3a; color: #fff; border-color: #1e1b3a; }
-.price-grid--home .price-card:last-child .price-card__badge { background: #d4a72c; color: #1e1b3a; }
-.price-grid--home .price-card:last-child .muted, .price-grid--home .price-card:last-child .price-card__price span,
-.price-grid--home .price-card:last-child .price-card__billed { color: #e9d5ff; }
-.price-grid--home .price-card:last-child .checklist li::before { color: #86efac; }
-.price-grid--home .price-card:last-child .btn--secondary { background: #d4a72c; color: #1e1b3a; border-color: #d4a72c; }
-.price-grid--home .price-card:last-child :focus-visible { outline-color: #fff; }
+.price-grid--learners .price-card:last-child { background: #1e1b3a; color: #fff; border-color: #1e1b3a; }
+.price-grid--learners .price-card:last-child .price-card__badge { background: #d4a72c; color: #1e1b3a; }
+.price-grid--learners .price-card:last-child .muted, .price-grid--learners .price-card:last-child .price-card__price span,
+.price-grid--learners .price-card:last-child .price-card__billed { color: #e9d5ff; }
+.price-grid--learners .price-card:last-child .checklist li::before { color: #86efac; }
+.price-grid--learners .price-card:last-child .btn--secondary { background: #d4a72c; color: #1e1b3a; border-color: #d4a72c; }
+.price-grid--learners .price-card:last-child :focus-visible { outline-color: #fff; }
+
+/* Pricing groups (one learner; families, teachers and schools) */
+.price-group__title { text-align: center; font-size: var(--fs-md); text-transform: uppercase; letter-spacing: .08em; color: var(--c-muted); margin: var(--sp-6) 0 var(--sp-5); }
+.price-grid--groups .price-card__badge { background: #15803d; }
+.home-tracks__all { margin-top: var(--sp-6); }
+#whats-next h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); }
 
 /* Promises and FAQ */
 .home-trust__grid { display: grid; gap: var(--sp-6); align-items: start; }

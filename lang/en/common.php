@@ -8,9 +8,9 @@ return [
     'skip_to_content' => 'Skip to main content',
     'nav' => [
         'label' => 'Main navigation', 'menu' => 'Menu', 'products' => 'Products', 'pricing' => 'Pricing',
-        'parents' => 'For parents', 'schools' => 'For schools', 'teachers' => 'For teachers',
+        'parents' => 'Parents', 'schools' => 'Schools', 'teachers' => 'Teachers',
         'login' => 'Log in', 'dashboard' => 'My dashboard', 'start' => 'Start free', 'waitlist' => 'Join the pilot', 'search' => 'Search',
-        'home' => 'Home', 'techkids' => 'TechKids', 'resources' => 'Resource Hub',
+        'home' => 'Home', 'techkids' => 'TechKids', 'resources' => 'Resources',
         'social' => 'Follow IQSkool', 'social_on' => 'IQSkool on {network} (opens a new tab)',
     ],
     'modules' => [
@@ -32,7 +32,7 @@ return [
         'copyright' => '© {year} IQSkool. All rights reserved.',
         'powered' => 'Powered by Bipnnov Dev-Lab', 'contact_title' => 'Contact us', 'services' => 'Services',
         'newsletter_title' => 'IQSkool newsletter', 'newsletter_text' => 'Learning tips, new courses and Olympiad dates for parents and educators — once a month.',
-        'newsletter_cta' => 'Subscribe', 'newsletter_email' => 'Your email address', 'newsletter_placeholder' => 'Your email address', 'all_products' => 'All products', 'etutor' => 'Get an eTutor', 'ednet' => 'EdNet for educators',
+        'newsletter_cta' => 'Subscribe', 'newsletter_email' => 'Your email address', 'newsletter_placeholder' => 'Your email address', 'all_products' => 'All products', 'roadmap' => 'Platform roadmap', 'etutor' => 'Get an eTutor', 'ednet' => 'EdNet for educators',
         'schools' => 'IQSkool for schools', 'parents' => 'For parents', 'developers' => 'Developers',
     ],
     'actions' => ['learn_more' => 'Learn more', 'see_pricing' => 'See pricing', 'contact_us' => 'Contact us', 'send' => 'Send',

@@ -3578,6 +3578,31 @@ CREATE TABLE IF NOT EXISTS sm_quiz_results (
   CONSTRAINT fk_sqr_learner FOREIGN KEY (learner_id) REFERENCES prf_learner_profiles(id) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+-- 239_create_tk_tracks
+CREATE TABLE IF NOT EXISTS tk_tracks (
+  code VARCHAR(40) PRIMARY KEY,
+  title VARCHAR(120) NOT NULL,
+  photo_url VARCHAR(255) NOT NULL DEFAULT '',
+  status VARCHAR(10) NOT NULL DEFAULT 'live' CHECK (status IN ('live','coming','retired')),
+  sort_order SMALLINT NOT NULL DEFAULT 0,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  KEY ix_track_order (status, sort_order)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS tk_track_courses (
+  track_code VARCHAR(40) NOT NULL,
+  course_slug VARCHAR(80) NOT NULL,
+  sort_order SMALLINT NOT NULL DEFAULT 0,
+  PRIMARY KEY (track_code, course_slug),
+  KEY ix_ttc_course (course_slug),
+  CONSTRAINT fk_ttc_track FOREIGN KEY (track_code) REFERENCES tk_tracks(code) ON DELETE CASCADE,
+  CONSTRAINT fk_ttc_course FOREIGN KEY (course_slug) REFERENCES tk_courses(slug) ON DELETE CASCADE ON UPDATE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 240_alter_tk_courses_photo
+ALTER TABLE tk_courses ADD COLUMN photo_url VARCHAR(255) NOT NULL DEFAULT '' AFTER runtime;
+
 -- Mark these migrations as applied
 INSERT INTO sys_migrations (version, name, checksum) VALUES
   ('001', '001_create_sys_migrations', '5abb5fc363557394c78e7a0c7678f5b588d6bd4ff8998f158affb8f20e6258f4'),
@@ -3817,4 +3842,6 @@ INSERT INTO sys_migrations (version, name, checksum) VALUES
   ('235', '235_create_en_payout_kyc', '860e03f1cafd0229dfd8b022c4ac728f59e3e1c9615d5b00630ab4a811f26632'),
   ('236', '236_create_sys_rate_limits', '059fb85440a051aac797472cef8443da18db221e3fd2ed85ce6ce079a9070285'),
   ('237', '237_create_sys_job_heartbeats', '1f41fa5ed186847331d8faadd491248e6ca4352a73e6951f43139114bb4a4b51'),
-  ('238', '238_create_sm_quiz_results', '504fcbf6a5bb3f6948b05eb8b5f55ba2f12ae6c65992fc82296f7e52d74ec284');
+  ('238', '238_create_sm_quiz_results', '504fcbf6a5bb3f6948b05eb8b5f55ba2f12ae6c65992fc82296f7e52d74ec284'),
+  ('239', '239_create_tk_tracks', 'a45299405e511dafc3e4d4a817f3f51100ab088e6290cacf86abafc9a0e1405c'),
+  ('240', '240_alter_tk_courses_photo', '35f9799e26d3e3c9015cdcb6b4162bdc73e7170aa1ecee8c58acee71ee9e1e61');

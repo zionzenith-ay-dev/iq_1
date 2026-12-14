@@ -40,7 +40,7 @@ return [
             ['icon' => 'code', 'n' => '23', 'label' => 'project-based TechKids courses'],
             ['icon' => 'exam', 'n' => '9', 'label' => 'exams in the CBT simulator'],
         ],
-        'regions' => ['lead' => 'Built for families, tutors and schools across', 'items' => ['Nigeria', 'Ghana', 'Kenya', 'UK diaspora', 'US diaspora']],
+        'regions' => ['lead' => 'Built for families, tutors and schools across', 'items' => ['Nigeria', 'Ghana', 'Kenya', 'Diaspora (US, UK, CA, EU and more)']],
         'studymate' => [
             'eyebrow' => 'Primary service 01 · Launching {when}',
             'title' => 'StudyMate — academic mastery, personalised', 'lead' => 'A clear, curriculum-aligned path from Elementary to A-Level, with practice, quizzes and timed exam prep that show exactly where to improve next.',
@@ -79,23 +79,17 @@ return [
                           'mobile-app-development' => 'Build an app', 'game-development' => 'Make your own game', 'web-design' => 'Build a website',
                           'iot-and-robotics' => 'Hands-on', 'data-science' => 'Future skills'], 'empty' => 'The course library is being updated — please check back shortly.',
         ],
-        'next' => [
-            'eyebrow' => 'Platform roadmap', 'title' => 'More is coming — built on the same foundation', 'lead' => 'StudyMate and TechKids come first. These platforms share the same learner profile, parent controls and safety rules — and arrive through 2027.',
-            'ribbon' => 'Coming soon', 'when' => 'Launching {when}', 'learn' => 'Learn more',
-            'items' => [
-                ['code' => 'ednet', 'text' => 'Appraisal, CPD courses, resources and productivity tools for teachers and schools.'],
-                ['code' => 'olympiad', 'text' => 'Timed contests by age division, from daily challenges to school teams and national finals.'],
-                ['code' => 'mindgames', 'text' => 'Chess, word and logic games that build strategy, memory and problem-solving, safely within each age band.'],
-                ['code' => 'resources', 'text' => 'IQSkool eBooks and workbooks, learning software and trusted ed-tools for families and schools.'],
-                ['code' => 'examprep', 'text' => 'A CBT simulator and mock exams for Common Entrance, BECE, WAEC, NECO, JAMB, IGCSE, A-Level and SAT.'],
-            ],
-            'waitlist_title' => 'Want first access?', 'waitlist_text' => 'Join the waitlist and we’ll tell you the moment each platform opens — pilot places are limited.', 'waitlist_cta' => 'Join the waitlist',
+        'tracks' => [
+            'eyebrow' => 'TechKids courses', 'title' => 'Popular TechKids skill tracks',
+            'lead' => '12 of our 24 skill tracks — from first clicks to real careers. Each track has hands-on courses that end in a project for your child’s portfolio.',
+            'all' => 'See all 24 tracks',
         ],
         'pricing' => [
             'eyebrow' => 'Simple, transparent pricing', 'title' => 'Pick a plan that grows with your child', 'lead' => 'Start free, then choose the plan that matches your child’s goals. Longer access periods cost less each month.',
             'finder_title' => 'Find the right courses', 'finder_lead' => 'Tell us your child’s age and the plan you’re considering — we’ll show the matching TechKids courses.',
             'finder_age' => 'Child’s age', 'finder_plan' => 'Plan', 'finder_course' => 'Or go straight to a course', 'finder_any' => 'Any', 'finder_submit' => 'Show courses', 'finder_list' => 'or view the full course list',
-            'badge_pro' => 'Recommended', 'badge_genius' => 'Founding members',
+            'badge_pro' => 'Recommended', 'badge_genius' => 'Founding members', 'badge_family' => 'Best for 2–3 children',
+            'learners_title' => 'For one learner', 'groups_title' => 'For families, teachers and schools',
             'free_price' => '₦0', 'free_period' => 'free forever', 'free_cta' => 'Start free',
             'all' => 'Compare all plans, including family and school plans',
         ],
@@ -129,6 +123,19 @@ return [
         ],
         'cta_title' => 'Ready to unlock your child’s genius?',
         'cta_text' => 'Be among the first IQSkool families and schools. Pilot places are limited — start free or join the waitlist today.',
+    ],
+    'roadmap' => [
+        'meta' => ['title' => 'IQSkool platform roadmap — what’s coming after StudyMate and TechKids', 'description' => 'EdNet, the Olympiad, MindGames, the Resource Hub and ExamPrep: what each platform does and when it launches.'],
+            'eyebrow' => 'Platform roadmap', 'title' => 'More is coming — built on the same foundation', 'lead' => 'StudyMate and TechKids come first. These platforms share the same learner profile, parent controls and safety rules — and arrive through 2027.',
+            'ribbon' => 'Coming soon', 'when' => 'Launching {when}', 'learn' => 'Learn more',
+            'items' => [
+                ['code' => 'ednet', 'text' => 'Appraisal, CPD courses, resources and productivity tools for teachers and schools.'],
+                ['code' => 'olympiad', 'text' => 'Timed contests by age division, from daily challenges to school teams and national finals.'],
+                ['code' => 'mindgames', 'text' => 'Chess, word and logic games that build strategy, memory and problem-solving, safely within each age band.'],
+                ['code' => 'resources', 'text' => 'IQSkool eBooks and workbooks, learning software and trusted ed-tools for families and schools.'],
+                ['code' => 'examprep', 'text' => 'A CBT simulator and mock exams for Common Entrance, BECE, WAEC, NECO, JAMB, IGCSE, A-Level and SAT.'],
+            ],
+            'waitlist_title' => 'Want first access?', 'waitlist_text' => 'Join the waitlist and we’ll tell you the moment each platform opens — pilot places are limited.', 'waitlist_cta' => 'Join the waitlist',
     ],
     'products' => [
         'meta' => ['title' => 'IQSkool products — StudyMate, TechKids, ExamPrep, MindGames, Olympiad, EdNet and the Resource Hub', 'description' => 'Every IQSkool product on one page: what each one does, who it is for, when it launches and which plans include it.'],

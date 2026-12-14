@@ -94,7 +94,7 @@ Every table below also has `created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIME
 | Curriculum | `cur_` | `cur_frameworks`, `cur_subjects`, `cur_skills`, `cur_skill_prerequisites`, `cur_skill_framework_map`, `cur_exam_specs` |
 | Content | `cnt_` | `cnt_lessons`, `cnt_lesson_versions`, `cnt_items`, `cnt_item_versions`, `cnt_item_skills`, `cnt_item_exam_tags`, `cnt_labs`, `cnt_media_assets`, `cnt_content_packs` |
 | StudyMate | `sm_` | `sm_roadmaps`, `sm_roadmap_steps`, `sm_mastery_states`, `sm_practice_sessions`, `sm_attempts` (partitioned), `sm_srs_cards` |
-| TechKids | `tk_` | `tk_courses`, `tk_course_modules`, `tk_enrollments`, `tk_exercises`, `tk_lab_runs`, `tk_projects`, `tk_project_tasks`, `tk_submissions`, `tk_reviews`, `tk_portfolio_items`, `tk_certificates` |
+| TechKids | `tk_` | `tk_courses`, `tk_tracks`, `tk_track_courses`, `tk_course_modules`, `tk_enrollments`, `tk_exercises`, `tk_lab_runs`, `tk_projects`, `tk_project_tasks`, `tk_submissions`, `tk_reviews`, `tk_portfolio_items`, `tk_certificates` |
 | ExamPrep | `ep_` | `ep_exams`, `ep_mock_blueprints`, `ep_cbt_sessions`, `ep_cbt_responses`, `ep_score_predictions` |
 | Olympiad | `ol_` | `ol_seasons`, `ol_contests`, `ol_contest_problems`, `ol_registrations`, `ol_submissions`, `ol_results`, `ol_teams`, `ol_integrity_flags` |
 | MindGames | `mg_` | `mg_ratings`, `mg_games`, `mg_game_participants`, `mg_puzzles`, `mg_puzzle_attempts`, `mg_tournaments`, `mg_tournament_pairings`, `mg_quest_worlds`, `mg_quest_levels`, `mg_quest_progress`, `mg_word_lists` |
@@ -648,7 +648,23 @@ CREATE TABLE tk_courses (
   min_age          TINYINT NOT NULL,
   max_age          TINYINT NOT NULL DEFAULT 18,
   duration_weeks   TINYINT NULL,
+  photo_url        VARCHAR(255) NOT NULL DEFAULT '',   -- migration 240: self-hosted /assets/img/courses/<track>.jpg ('' = first track's photo)
   status           VARCHAR(10) NOT NULL DEFAULT 'published'
+);
+
+CREATE TABLE tk_tracks (                               -- migration 239: the client's 24 skill tracks, in order
+  code             VARCHAR(40) PRIMARY KEY,
+  title            VARCHAR(120) NOT NULL,
+  photo_url        VARCHAR(255) NOT NULL DEFAULT '',
+  status           VARCHAR(10) NOT NULL DEFAULT 'live' CHECK (status IN ('live','coming','retired')),   -- coming = no course yet
+  sort_order       SMALLINT NOT NULL DEFAULT 0
+);
+
+CREATE TABLE tk_track_courses (                        -- migration 239: which courses teach each track (a course can be in several)
+  track_code       VARCHAR(40) NOT NULL REFERENCES tk_tracks(code),
+  course_slug      VARCHAR(80) NOT NULL REFERENCES tk_courses(slug),
+  sort_order       SMALLINT NOT NULL DEFAULT 0,
+  PRIMARY KEY (track_code, course_slug)
 );
 
 CREATE TABLE tk_enrollments (                          -- migration 074 (written 2026-11-18)
