@@ -1,6 +1,6 @@
 <?php
 /**
- * IQSkool — Feature test for /mindgames: the MindGames landing page shows its hero, features, steps and outcomes from marketing.mindgames, and links to the waitlist and pricing.
+ * IQSkool — Feature test for /mindgames: the MindGames landing page shows its hero, features, the six thinking skills, steps, outcomes and FAQ from marketing.mindgames, and links to the waitlist and pricing.
  * Renders the real page (tests/Support/PageClient.php) and runs the shared layout checks. Step 0.6
  */
 declare(strict_types=1);
@@ -23,5 +23,22 @@ final class MindgamesPageTest extends PageTestCase
         }
         $this->assertStringContainsString('href="/contact?topic=waitlist"', $html);
         $this->assertStringContainsString('href="/pricing"', $html);
+    }
+
+    public function test_skills_how_it_works_and_faq(): void
+    {
+        $html = $this->page('/mindgames')['html'];
+        $this->assertStringContainsString('id="skills"', $html);
+        $this->assertCount(6, t_list('marketing.mindgames.skills'));
+        foreach (t_list('marketing.mindgames.skills') as $s) {
+            $this->assertStringContainsString(e($s['title']), $html);
+        }
+        foreach (t_list('marketing.mindgames.how') as $h) {
+            $this->assertNotSame('', trim((string) ($h['text'] ?? '')), 'every step is explained');
+        }
+        $this->assertStringContainsString('id="faq"', $html);
+        foreach (t_list('marketing.mindgames.faq') as $q) {
+            $this->assertStringContainsString(e($q['q']), $html);
+        }
     }
 }

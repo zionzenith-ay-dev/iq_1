@@ -18,6 +18,15 @@ final class CurriculumFunctionsTest extends TestCase
         }
     }
 
+    public function test_frameworks_are_listed_by_name(): void
+    {
+        $names = array_column(curriculum_frameworks(), 'name');
+        $this->assertNotEmpty($names, 'the StudyMate page lists the curricula');
+        $sorted = $names;
+        sort($sorted, SORT_STRING | SORT_FLAG_CASE);
+        $this->assertSame($sorted, $names);
+    }
+
     public function test_levels_in_order_with_ages_and_subjects(): void
     {
         $levels = curriculum_levels();

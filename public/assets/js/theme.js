@@ -1,20 +1,17 @@
 /**
  * IQSkool — light/dark theme switch (templates/partials/theme-toggle.php).
- * With no saved choice the site follows the device (prefers-color-scheme). A click flips <html data-theme>, saves the
+ * Light is the default for everyone; dark only when chosen. A click flips <html data-theme>, saves the
  * choice for a year in the iq_theme cookie (read server-side by theme_attr(), so pages never flash the wrong theme)
  * and updates every switch on the page. The cookie only stores "light" or "dark".
  */
 (function () {
   'use strict';
   var root = document.documentElement;
-  var media = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
   var buttons = Array.prototype.slice.call(document.querySelectorAll('[data-theme-toggle]'));
   if (!buttons.length) { return; }
 
   function current() {
-    var chosen = root.getAttribute('data-theme');
-    if (chosen === 'light' || chosen === 'dark') { return chosen; }
-    return media && media.matches ? 'dark' : 'light';
+    return root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
   }
 
   function sync() {
@@ -39,6 +36,5 @@
     btn.hidden = false;
     btn.addEventListener('click', function () { choose(current() === 'dark' ? 'light' : 'dark'); });
   });
-  if (media && media.addEventListener) { media.addEventListener('change', sync); }
   sync();
 })();

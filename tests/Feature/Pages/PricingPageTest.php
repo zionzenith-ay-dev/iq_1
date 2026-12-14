@@ -1,6 +1,6 @@
 <?php
 /**
- * IQSkool — Feature test for /pricing: prices come from the price book (never hard-coded): each plan shows naira prices for 3, 6 and 12 months, the tenure switch works without JavaScript, and school pricing is offered.
+ * IQSkool — Feature test for /pricing: prices come from the price book (never hard-coded): each plan shows naira prices for 3, 6 and 12 months, the tenure switch works without JavaScript, and school pricing is offered; every plan still shows from the built-in price book when the database is down (the home page no longer has price cards).
  * Renders the real page (tests/Support/PageClient.php) and runs the shared layout checks. Step 0.6
  */
 declare(strict_types=1);
@@ -30,6 +30,14 @@ final class PricingPageTest extends PageTestCase
         $html = $this->page('/pricing')['html'];
         foreach (t_list('marketing.pricing.faq') as $q) {
             $this->assertStringContainsString(e($q['q']), $html);
+        }
+    }
+
+    public function test_plans_show_without_the_database(): void
+    {
+        $html = $this->page('/pricing', [], ['DB_HOST' => '127.0.0.1', 'DB_PORT' => '1'])['html'];
+        foreach (['Free', 'Pro', 'Elite', 'Genius', 'Family', 'Family Plus', 'Teacher Pro', 'School'] as $name) {
+            $this->assertStringContainsString('>' . e($name) . '</h3>', $html, "$name shows from the built-in price book");
         }
     }
 }

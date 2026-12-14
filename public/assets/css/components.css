@@ -25,6 +25,7 @@ a.card:hover { border-color: var(--c-primary); }
 .grid--2 { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
 .grid--3 { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
 .grid--4 { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+@media (min-width: 900px) { .feature-grid--six { grid-template-columns: repeat(3, 1fr); } }
 .badge { display: inline-block; padding: 2px 10px; border-radius: var(--radius-pill); font-size: var(--fs-sm); font-weight: 700; background: var(--c-surface-2); color: var(--c-text); margin: 0 var(--sp-1) var(--sp-2) 0; }
 .badge--free { background: #e5e7eb; color: #111827; } .badge--pro { background: #dbeafe; color: #1e3a8a; }
 .badge--elite { background: #ede9fe; color: #4c1d95; } .badge--genius { background: #fef3c7; color: #78350f; }

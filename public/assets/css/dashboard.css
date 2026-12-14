@@ -4,7 +4,6 @@
  */
 :root { --sidebar-w: 272px; --sidebar-bg: #14111f; --sidebar-ink: #e9e6f2; --sidebar-muted: #a59fb8; --sidebar-hover: rgba(255,255,255,.06);
         --sidebar-active: linear-gradient(90deg, rgba(219,46,154,.28), rgba(219,46,154,.06)); --topbar-h: 68px; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --sidebar-bg: #0b0a12; } }
 :root[data-theme="dark"] { --sidebar-bg: #0b0a12; }
 
 body.dash { background: var(--c-surface); min-height: 100vh; }

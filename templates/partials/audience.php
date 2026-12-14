@@ -1,6 +1,6 @@
 <?php
 /**
- * EdNet Lab audience page body (/parents, /schools, /teachers): hero, problem and solution, what you get, the matching
+ * EdNet audience page body (/parents, /schools, /teachers): hero, problem and solution, what you get, the matching
  * plans from the price book (new price cards and the 3/6/12-month toggle), getting started and questions.
  * Vars: $key (parents|schools|teachers), $ctaUrl? (hero button; default: registration for the role, or the waitlist)
  * Copy: lang/en/marketing.php (<key>, audience)

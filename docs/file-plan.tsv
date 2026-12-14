@@ -1812,3 +1812,5 @@ templates/partials/theme-toggle.php	template	1	1.4	Light/dark theme switch (publ
 public/assets/js/theme.js	js	1	1.4	Light/dark theme switch: data-theme on <html> and the iq_theme cookie
 tests/Unit/PriceBookFallbackTest.php	test	1	0.9	The built-in price book matches the seeded one
 tests/Unit/ThemePrefTest.php	test	1	1.4	Light/dark theme cookie and layout wiring
+public/q-fit-academy.php	page	0	0.6	Q-fit Academy: new feature page (coming soon), linked from the footer New Features column
+tests/Feature/Pages/QFitAcademyPageTest.php	test	0	0.6	Feature test for /q-fit-academy

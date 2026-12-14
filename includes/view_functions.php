@@ -199,18 +199,17 @@ function svg_progress(float $pct, string $label): string
          . '<rect class="chart__track" width="100" height="6" rx="3"/><rect class="chart__bar" width="' . round($pct, 1) . '" height="6" rx="3"/></svg>';
 }
 
-/** The visitor's chosen colour theme ('light' | 'dark') from the iq_theme cookie, or null to follow the device setting. */
+/** The visitor's chosen colour theme ('light' | 'dark') from the iq_theme cookie, or null when none is saved (light is the default). */
 function theme_pref(): ?string
 {
     $t = $_COOKIE['iq_theme'] ?? null;
     return in_array($t, ['light', 'dark'], true) ? $t : null;
 }
 
-/** data-theme attribute for <html>, so a saved choice applies before any CSS paints (no flash, no inline script). */
+/** data-theme attribute for <html>: light by default, dark only when chosen, applied before any CSS paints (no flash, no inline script). */
 function theme_attr(): string
 {
-    $t = theme_pref();
-    return $t === null ? '' : ' data-theme="' . $t . '"';
+    return ' data-theme="' . (theme_pref() ?? 'light') . '"';
 }
 
 /** Age-band theme class for a page body: learners get band-<band> from their profile (docs/brand-and-design-system.md §5). */

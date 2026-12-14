@@ -2,7 +2,6 @@
 
 :root { --home-eyebrow: #86198f; --g-mock: linear-gradient(120deg, #7c3aed 0%, #c026d3 55%, #db2777 100%); --g-btn: linear-gradient(90deg, #7c3aed, #be185d);
   --c-sky: #2563eb; --c-sky-strong: #1d4ed8; --c-navy: #1e293b; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --home-eyebrow: #f5d0fe; --c-sky-strong: #93c5fd; } }
 :root[data-theme="dark"] { --home-eyebrow: #f5d0fe; --c-sky-strong: #93c5fd; }
 
 /* Buttons used on the home page */
@@ -151,11 +150,12 @@
 .next-card--waitlist .btn { align-self: flex-start; }
 .next-card__icon { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 14px; background: var(--g-btn); color: #fff; }
 
-/* Pricing: course finder, tenure toggle and plans */
+/* TechKids course finder (prices are on /pricing) */
+.home-finder .finder { margin-bottom: 0; }
 .finder { padding: var(--sp-5) var(--sp-6); margin: 0 auto var(--sp-6); max-width: 1000px; border-radius: var(--radius); background: var(--c-bg); border: 1px solid var(--c-border); box-shadow: var(--shadow-lg); }
 .finder__intro { text-align: center; margin-bottom: var(--sp-4); }
-.finder__intro h3 { display: inline-flex; align-items: center; gap: var(--sp-2); margin: 0 0 var(--sp-1); }
-.finder__intro h3 .icon { color: #7c3aed; fill: currentColor; }
+.finder__intro h2 { font-size: var(--fs-lg); display: inline-flex; align-items: center; gap: var(--sp-2); margin: 0 0 var(--sp-1); }
+.finder__intro h2 .icon { color: #7c3aed; fill: currentColor; }
 .finder__intro p { margin: 0; color: var(--c-muted); font-size: var(--fs-sm); }
 .finder__fields { display: grid; gap: var(--sp-4); align-items: end; }
 @media (min-width: 760px) { .finder__fields { grid-template-columns: 1fr 1fr 1.6fr auto; } }
@@ -165,11 +165,6 @@
 .finder__list { text-align: center; margin: var(--sp-4) 0 0; font-size: var(--fs-sm); }
 .finder__list a { display: inline-flex; align-items: center; gap: var(--sp-1); color: var(--c-sky-strong); }
 .finder__list .icon { width: 16px; height: 16px; }
-.price-grid--home { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: var(--sp-5); align-items: stretch; }
-.price-grid--home .price-card__badge { top: -13px; }
-
-/* Pricing groups (one learner; families, teachers and schools) */
-.price-group__title { text-align: center; font-size: var(--fs-md); text-transform: uppercase; letter-spacing: .08em; color: var(--c-muted); margin: var(--sp-6) 0 var(--sp-5); }
 .home-tracks__all { margin-top: var(--sp-6); }
 #whats-next h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); }
 

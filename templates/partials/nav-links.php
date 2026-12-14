@@ -1,9 +1,9 @@
 <?php
 /**
  * Navigation links (rendered in the desktop bar and in the phone menu). Vars: $ctaUrl, $ctaLabel
- * Classic layout: home icon · StudyMate · TechKids · MindGames · Resources · Pricing | EdNet Lab ▾ (Parents, Schools,
+ * Classic layout: home icon · StudyMate · MindGames · TechKids · Resources · Pricing | EdNet ▾ (Parents, Schools,
  * Teachers) · search icon · Log in · Start free. The product overview (/products) lives in the footer.
- * The EdNet Lab menu is a <details> (works without JavaScript); app.js closes it on Escape or an outside click.
+ * The EdNet menu is a <details> (works without JavaScript); app.js closes it on Escape or an outside click.
  */
 declare(strict_types=1);
 $here = current_path();
@@ -13,7 +13,7 @@ $lab = ['/parents' => ['parents', 'heart'], '/schools' => ['schools', 'building'
 $inLab = array_filter(array_keys($lab), $isHere) !== [];
 ?>
 <a class="site-nav__icon" href="/"<?= $cur('/') ?> title="<?= e(t('common.nav.home')) ?>"><?= icon('home') ?><span class="visually-hidden"><?= e(t('common.nav.home')) ?></span></a>
-<?php foreach (['/studymate' => 'studymate', '/techkids' => 'techkids', '/mindgames' => 'mindgames', '/resource-hub' => 'resources', '/pricing' => 'pricing'] as $href => $key): ?>
+<?php foreach (['/studymate' => 'studymate', '/mindgames' => 'mindgames', '/techkids' => 'techkids', '/resource-hub' => 'resources', '/pricing' => 'pricing'] as $href => $key): ?>
   <a class="site-nav__link" href="<?= e($href) ?>"<?= $cur($href) ?>><?= e(t("common.nav.$key")) ?></a>
 <?php endforeach; ?>
 <span class="site-nav__sep" aria-hidden="true"></span>

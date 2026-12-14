@@ -40,7 +40,6 @@
   .site-nav--desktop .site-nav__cta { border-radius: var(--radius-pill); background: linear-gradient(90deg, #7c3aed, #be185d); color: #fff; border: 0; box-shadow: 0 6px 18px rgba(124, 58, 237, .28); }
   .site-nav--desktop .site-nav__cta:hover { filter: brightness(1.08); color: #fff; }
 }
-@media (prefers-color-scheme: dark) and (min-width: 1080px) { :root:not([data-theme="light"]) .site-nav--desktop .site-nav__link { color: #e2e8f0; } }
 @media (min-width: 1080px) { :root[data-theme="dark"] .site-nav--desktop .site-nav__link { color: #e2e8f0; } }
 /* EdNet Lab menu (partials/nav-links.php): a <details> dropdown — a panel of cards on desktop, an inline group in the phone menu */
 .nav-menu { position: relative; }
@@ -73,13 +72,11 @@
   .site-nav--desktop .nav-menu > summary:hover, .site-nav--desktop .nav-menu > summary.is-current, .site-nav--desktop .nav-menu[open] > summary { color: var(--nav-ink); }
 }
 @media (min-width: 1080px) { :root[data-theme="dark"] .site-nav--desktop .nav-menu > summary { color: #e2e8f0; } }
-@media (prefers-color-scheme: dark) and (min-width: 1080px) { :root:not([data-theme="light"]) .site-nav--desktop .nav-menu > summary { color: #e2e8f0; } }
 @keyframes nav-menu-in { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .nav-menu__panel { animation: none; } .nav-menu > summary .icon { transition: none; } }
 .site-header__theme { margin-left: auto; }
 @media (min-width: 1080px) { .site-header__theme { margin-left: 0; order: 3; } .site-nav--desktop { margin-left: auto; } }
 :root { --nav-ink: #6d28d9; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --nav-ink: #e9d5ff; } }
 :root[data-theme="dark"] { --nav-ink: #e9d5ff; }
 @media (prefers-reduced-motion: reduce) { .site-nav--desktop .site-nav__link::after { transition: none; } }
 /* Floating social bar (left edge, tablets and up) */
@@ -141,7 +138,6 @@
 .price-card--genius .price-card__head { background: linear-gradient(135deg, #111827, #1f2328 60%, #312e81); }
 .price-card--genius .btn--secondary { background: #1f2328; border-color: #1f2328; color: #fff; }
 :root[data-theme="dark"] .price-card--genius { --plan: #3f3f46; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .price-card--genius { --plan: #3f3f46; } }
 @media (prefers-reduced-motion: reduce) { .price-card, .price-card:hover { transition: none; transform: none; } }
 .tenure-toggle { display: inline-flex; gap: var(--sp-1); padding: var(--sp-1); background: var(--c-surface-2); border-radius: var(--radius); margin-bottom: var(--sp-5); flex-wrap: wrap; }
 .tenure-toggle button { border: 0; background: transparent; padding: var(--sp-2) var(--sp-4); border-radius: var(--radius-pill); font: inherit; font-weight: 700; cursor: pointer; color: var(--c-text); min-height: 44px; }
@@ -186,3 +182,18 @@
 .status-ok { color: var(--c-success); font-weight: 700; } .status-down { color: var(--c-danger); font-weight: 700; }
 .site-header.is-scrolled { box-shadow: 0 6px 24px rgba(15, 23, 42, .08); }
 @media (min-width: 768px) and (max-width: 1259px) { .social-bar ~ main, .social-bar ~ .site-footer { padding-left: 44px; } }
+
+/* StudyMate "Inside every topic" (public/studymate/index.php): four numbered cards joined by a line on wide screens */
+.inside-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--sp-5); grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); counter-reset: none; }
+.inside-steps__item { position: relative; padding: var(--sp-5); border: 1px solid var(--c-border); border-radius: 16px; background: var(--c-bg); box-shadow: var(--shadow); }
+.inside-steps__item h3 { margin: var(--sp-3) 0 var(--sp-2); }
+.inside-steps__item p { margin: 0; color: var(--c-muted); }
+.inside-steps__n { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--c-studymate); color: #fff; font-weight: 800; }
+:root[data-theme="dark"] .inside-steps__n { color: #0f1115; }
+/* Curricula chips */
+.chip-list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: var(--sp-2); }
+.chip-list__item { padding: var(--sp-2) var(--sp-4); border: 1px solid var(--c-border); border-radius: var(--radius-pill); background: var(--c-bg); font-weight: 600; }
+/* Q-fit Academy (public/q-fit-academy.php) */
+.hero--qfit { --mod: #0d9488; }
+.qfit-for { display: grid; gap: var(--sp-6); align-items: start; }
+@media (min-width: 900px) { .qfit-for { grid-template-columns: 1fr 1fr; } }

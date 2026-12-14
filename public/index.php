@@ -3,7 +3,7 @@
  * IQSkool — Home page (/), from the client's design (docs/design/home-page-client-approved-v2.html and the later full-page
  * mock-up): hero with typing headline and photo, partner strip, numbers band, regions, StudyMate and TechKids spotlights
  * with photos, course library sample with level filter and a link to every course on the TechKids page, 12 TechKids skill
- * tracks with photos (the roadmap moved to /roadmap), pricing for every plan with course finder and 3/6/12-month toggle, promises and FAQ, why-these-two banner, three audiences, call to action.
+ * tracks with photos (the roadmap moved to /roadmap), the TechKids course finder (plans and prices live on /pricing), promises and FAQ, why-these-two banner, three audiences, call to action.
  * Photos: config/home_photos.php and config/techkids_tracks.php, self-hosted by scripts/fetch-course-images.php
  * (partials/photo falls back to the illustrations in assets/img/home/).
  * Roles: public · Copy: lang/en/marketing.php (home) · Styles: assets/css/home.css · Script: assets/js/home.js
@@ -22,9 +22,6 @@ const HOME_TRACKS = 12;
 $courses = site_safe(fn () => techkids_courses(), []);
 $bySlug = array_column($courses, null, 'slug');
 $featured = array_values(array_filter(array_map(fn ($s) => $bySlug[$s] ?? null, HOME_FEATURED)));
-$allPlans = catalog_plans_safe((string) config('app.region'));
-$plans = array_column(array_filter($allPlans, fn ($p) => $p['kind'] === 'plan'), null, 'tier');
-$groupPlans = array_values(array_filter($allPlans, fn ($p) => $p['kind'] !== 'plan'));
 
 $signupOpen = feature_on('auth.registration');
 $ctaUrl = $signupOpen ? '/register' : '/contact?topic=waitlist';
@@ -39,7 +36,7 @@ function home_photo(string $key, string $alt, bool $lazy = true): array
 }
 
 public_page(['key' => 'home', 'title' => t('marketing.home.meta.title'), 'description' => t('marketing.home.meta.description'), 'css' => ['home'], 'js' => ['home']],
-    function () use ($featured, $courses, $plans, $groupPlans, $signupOpen, $ctaUrl): void {
+    function () use ($featured, $courses, $signupOpen, $ctaUrl): void {
     $h = 'marketing.home';
     $words = t_list("$h.hero.words"); ?>
 <section class="home-hero" aria-labelledby="home-title">
@@ -173,17 +170,11 @@ public_page(['key' => 'home', 'title' => t('marketing.home.meta.title'), 'descri
   </div>
 </section>
 
-<section class="section" id="pricing" aria-labelledby="h-pricing">
+<section class="section home-finder" id="finder" aria-labelledby="h-finder">
   <div class="container">
-    <div class="section-head section-head--center">
-      <p class="home-pill home-pill--sky"><?= icon('tag') ?><?= e(t("$h.pricing.eyebrow")) ?></p>
-      <h2 id="h-pricing"><?= e(t("$h.pricing.title")) ?></h2>
-      <p class="lead"><?= e(t("$h.pricing.lead")) ?></p>
-    </div>
-
     <form class="finder" method="get" action="/techkids/courses" aria-labelledby="h-finder">
       <div class="finder__intro">
-        <h3 id="h-finder"><?= icon('zap') ?><?= e(t("$h.pricing.finder_title")) ?></h3>
+        <h2 id="h-finder"><?= icon('zap') ?><?= e(t("$h.pricing.finder_title")) ?></h2>
         <p><?= e(t("$h.pricing.finder_lead")) ?></p>
       </div>
       <div class="finder__fields">
@@ -206,24 +197,6 @@ public_page(['key' => 'home', 'title' => t('marketing.home.meta.title'), 'descri
       <p class="finder__list"><a href="/techkids/courses"><?= icon('list') ?><?= e(t("$h.pricing.finder_list")) ?></a></p>
     </form>
 
-    <div class="tenure-toggle tenure-toggle--center" data-tenure-toggle role="group" aria-label="<?= e(t('marketing.pricing.tenure.label')) ?>" hidden>
-      <button type="button" data-tenure="3" aria-pressed="true"><?= e(t('marketing.pricing.tenure.three')) ?></button>
-      <button type="button" data-tenure="6" aria-pressed="false"><?= e(t('marketing.pricing.tenure.six')) ?></button>
-      <button type="button" data-tenure="12" aria-pressed="false"><?= e(t('marketing.pricing.tenure.twelve')) ?></button>
-    </div>
-    <h3 class="price-group__title"><?= e(t("$h.pricing.learners_title")) ?></h3>
-    <div class="price-grid price-grid--home price-grid--learners">
-      <?php foreach (['free' => null, 'pro' => "$h.pricing.badge_pro", 'elite' => null, 'genius' => "$h.pricing.badge_genius"] as $tier => $badge):
-          if (isset($plans[$tier])) { view('partials/price-card', ['plan' => $plans[$tier], 'featured' => $tier === 'pro', 'badge' => $badge !== null ? t($badge) : null]); }
-      endforeach; ?>
-    </div>
-    <?php if ($groupPlans !== []): ?>
-    <h3 class="price-group__title"><?= e(t("$h.pricing.groups_title")) ?></h3>
-    <div class="price-grid price-grid--home price-grid--groups">
-      <?php foreach ($groupPlans as $plan) { view('partials/price-card', ['plan' => $plan, 'featured' => false, 'badge' => $plan['code'] === 'bulk.family' ? t("$h.pricing.badge_family") : null]); } ?>
-    </div>
-    <?php endif; ?>
-    <p class="center"><a class="card__link" href="/pricing"><?= e(t("$h.pricing.all")) ?> <span aria-hidden="true">→</span></a></p>
   </div>
 </section>
 

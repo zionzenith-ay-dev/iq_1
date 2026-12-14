@@ -10,7 +10,7 @@ return [
         'label' => 'Main navigation', 'menu' => 'Menu', 'pricing' => 'Pricing',
         'studymate' => 'StudyMate', 'mindgames' => 'MindGames',
         'parents' => 'Parents', 'schools' => 'Schools', 'teachers' => 'Teachers',
-        'ednet_lab' => 'EdNet Lab', 'ednet_lab_intro' => 'For the adults behind every learner',
+        'ednet_lab' => 'EdNet', 'ednet_lab_intro' => 'For the adults behind every learner',
         'parents_text' => 'Weekly progress, safety controls and family plans',
         'schools_text' => 'Every module for every learner, plus school dashboards',
         'teachers_text' => 'Planning tools, CPD and certificates that save hours',
@@ -30,7 +30,7 @@ return [
         'resources' => ['name' => 'Resource Hub', 'tagline' => 'Books, software and ed-tools', 'description' => 'IQSkool eBooks and workbooks, learning software and trusted partner picks for families and schools.'],
     ],
     'footer' => [
-        'products' => 'Products', 'company' => 'Company', 'help' => 'Help', 'legal' => 'Legal',
+        'products' => 'Products', 'company' => 'Company', 'help' => 'New Features', 'qfit' => 'Q-fit Academy', 'legal' => 'Legal',
         'about' => 'About', 'careers' => 'Careers', 'contact' => 'Contact', 'blog' => 'Blog', 'how' => 'How it works',
         'help_centre' => 'Help centre', 'status' => 'Service status', 'changelog' => "What's new",
         'terms' => 'Terms', 'privacy' => 'Privacy', 'cookies' => 'Cookies', 'children_privacy' => "Children's privacy",

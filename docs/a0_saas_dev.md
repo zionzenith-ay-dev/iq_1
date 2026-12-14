@@ -240,7 +240,7 @@ composer smoke:auth -- http://localhost:8080
 
 | Part | Where | Rules |
 |---|---|---|
-| Tokens | `public/assets/css/tokens.css` | Colours, type, spacing, radius, shadows; dark mode via `prefers-color-scheme`, or the visitor's choice from the theme switch (`data-theme` on `<html>`, cookie `iq_theme`, `theme.js`); higher contrast via `prefers-contrast` |
+| Tokens | `public/assets/css/tokens.css` | Colours, type, spacing, radius, shadows; light by default (the device's dark setting is not followed); dark mode is the visitor's choice from the theme switch (`data-theme` on `<html>`, cookie `iq_theme`, `theme.js`); higher contrast via `prefers-contrast` |
 | Components | `components.css`, `templates/partials/` | Buttons, chips, badges, alerts, fields (`partials/field`), cards, tiles, stats, tables, tabs, quiz questions, topic rows, progress (`svg_progress`), charts (`svg_bar_chart`, `svg_hbar_chart`, `svg_line_chart`) |
 | Layouts | `templates/header.php`, `footer.php`, `auth-layout.php`, `dashboard-layout.php`, `dashboard-sidebar.php`, `dashboard-topbar.php` | `public_page()`, `auth_page()`, `dashboard_page()` wrap every page |
 | Age bands | `bands.css`, `band_class()` | `body.band-little/junior/teen/senior` on learner pages; read-aloud (`partials/band-theme`) for 5–11 |

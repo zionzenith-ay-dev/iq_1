@@ -69,11 +69,11 @@ Report or AI flag → triage → DSL (≤ 1 h for risk of harm) → action → r
 
 Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ planned. Details per page: [page-features.md](./page-features.md).
 
-### Public, sign-in and checkout (72)
+### Public, sign-in and checkout (73)
 
 | | URL | Who | What it is for |
 |---|---|---|---|
-| ✅ | `/` | public | Home page, from the client's design: hero with typing headline and photo, partner strip, numbers band, regions, StudyMate and TechKids spotlights with photos, course library sample with level filter and a link to every course on the TechKids page, 12 TechKids skill tracks with photos, pricing for every plan with course finder and 3/6/12-month toggle, promises and FAQ, why-these-two banner, three audiences, call to action |
+| ✅ | `/` | public | Home page, from the client's design: hero with typing headline and photo, partner strip, numbers band, regions, StudyMate and TechKids spotlights with photos, course library sample with level filter and a link to every course on the TechKids page, 12 TechKids skill tracks with photos, the TechKids course finder, promises and FAQ, why-these-two banner, three audiences, call to action |
 | ✅ | `/2fa` | staff, and adults who turned on two-step verification (signed in, 2FA pending) | Second step at sign-in: enter a TOTP code, or set up an authenticator app the first time |
 | ✅ | `/about` | public | About: mission, values, story |
 | ✅ | `/auth/oauth` | public | Start social sign-in |
@@ -116,7 +116,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/legal/refunds` | public | Legal page |
 | ✅ | `/legal/terms` | public | Legal page |
 | ✅ | `/login` | public | Sign in: email + password, or Google / Facebook / LinkedIn when configured |
-| ✅ | `/mindgames` | public | MindGames landing page, with the IQSkool Olympiad as part of MindGames |
+| ✅ | `/mindgames` | public | MindGames landing page: the games, what each builds, the IQSkool Olympiad as part of MindGames, how it works, safety and questions |
 | ✅ | `/newsletter` | public | Newsletter link page: explains the newsletter and shows a button to confirm the sign-up or to unsubscribe |
 | ✅ | `/olympiad` | public | The IQSkool Olympiad, part of MindGames: contests by age division, event pages and leaderboards |
 | ✅ | `/olympiad/event` | public | Public Olympiad event: what the contest is, who it is for, when it runs, how it is marked, sponsors, and once results are final the leaderboard (first names only) |
@@ -124,6 +124,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/parents` | public | EdNet Lab audience page: hero, problems and solutions, what you get, plans, getting started, FAQ |
 | ✅ | `/pricing` | public | Pricing |
 | ✅ | `/products` | public | Products: every product on one page (replaces the Products drop-down menu) |
+| ✅ | `/q-fit-academy` | public | Q-fit Academy: a new feature, coming soon |
 | ✅ | `/register` | public | Create an account: parent, student 13–18, teacher, tutor, school or club |
 | ✅ | `/report` | public (link holder) | Public read-only shared report |
 | ✅ | `/reset-password` | public | Choose a new password from the emailed link |
@@ -133,7 +134,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/schools` | public | EdNet Lab schools page: the audience page and the school demo request form |
 | ✅ | `/search` | public | Search: courses, subjects, exams, Resource Hub items |
 | ✅ | `/status` | public | Service status: live checks of web, database and cache |
-| ✅ | `/studymate` | public | StudyMate landing page with the four levels from cur_levels |
+| ✅ | `/studymate` | public | StudyMate landing page: what you get, inside every topic (learn, practise, quiz, review), the four levels from cur_levels, the curricula topics map to (cur_frameworks), how it works and questions |
 | ✅ | `/studymate/a-level` | public | StudyMate level page: classes, ages, subjects and linked exams |
 | ✅ | `/studymate/elementary` | public | StudyMate level page: classes, ages, subjects and linked exams |
 | ✅ | `/studymate/high-school` | public | StudyMate level page: classes, ages, subjects and linked exams |

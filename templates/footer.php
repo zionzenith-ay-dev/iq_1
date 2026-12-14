@@ -58,8 +58,8 @@ $tel = preg_replace('/[^+0-9]/', '', str_replace('(0)', '', $phone));   // +234 
     <nav aria-label="<?= e(t('common.footer.help')) ?>">
       <h2 class="site-footer__heading"><?= e(t('common.footer.help')) ?></h2>
       <ul>
+        <li><a href="/q-fit-academy"><?= e(t('common.footer.qfit')) ?></a></li><li><a href="/changelog"><?= e(t('common.footer.changelog')) ?></a></li>
         <li><a href="/help"><?= e(t('common.footer.help_centre')) ?></a></li><li><a href="/status"><?= e(t('common.footer.status')) ?></a></li>
-        <li><a href="/changelog"><?= e(t('common.footer.changelog')) ?></a></li><li><a href="/search"><?= e(t('common.nav.search')) ?></a></li>
       </ul>
     </nav>
   </div>

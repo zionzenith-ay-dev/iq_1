@@ -1,7 +1,7 @@
 /**
  * IQSkool — accessibility check (step 0.5): runs axe-core (WCAG 2.2 A/AA rules) on key public, learner, parent, tutor
  * and staff pages, including the /admin/ui gallery with all four age-band themes, at desktop and phone widths and in
- * dark mode.
+ * dark mode (chosen with the theme switch's iq_theme cookie; light is the default).
  * Exit code 1 if any violation is found. The site must be running with the demo seed loaded.
  *
  * Usage: node scripts/a11y-check.js [base-url]        (default http://localhost:8080)   ·   npm run a11y
@@ -85,6 +85,7 @@ async function signIn(page, group) {
   for (const [viewport, colorScheme] of [[{ width: 1366, height: 900 }, 'light'], [{ width: 390, height: 844 }, 'light'], [{ width: 1366, height: 900 }, 'dark']]) {
     for (const group of groups) {
       const context = await browser.newContext({ viewport, colorScheme, deviceScaleFactor: 1, bypassCSP: true });   // lets the test inject axe; the site's CSP stays strict
+      await context.addCookies([{ name: 'iq_theme', value: colorScheme, url: base }]);   // the site is light unless dark is chosen
       const page = await context.newPage();
       if (group.who) { await signIn(page, group); }
       for (const entry of group.pages) {

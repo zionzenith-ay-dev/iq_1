@@ -3,6 +3,7 @@
  * Module landing page body (StudyMate, TechKids, ExamPrep, MindGames and its Olympiad, EdNet, Resource Hub).
  * Vars: $code (module), $copyKey (marketing.<key>), $extra (callable|null) rendered after the features,
  *       $featuresLast? (true: "What you get" comes after $extra instead — TechKids puts it after its courses).
+ * Ends with the module's questions (marketing.<key>.faq, when present) and the call to action.
  */
 declare(strict_types=1);
 $m = site_module($code);
@@ -37,4 +38,10 @@ if ($featuresLast) { $features(); } ?>
     <?php if (is_string(trans_raw("$k.safety"))): ?><h3><?= e(t('marketing.module.safety_title')) ?></h3><p><?= e(t("$k.safety")) ?></p><?php endif; ?>
   </div>
 </div></section>
+<?php if (t_list("$k.faq") !== []): ?>
+<section class="section" id="faq" aria-labelledby="h-module-faq"><div class="container prose">
+  <h2 id="h-module-faq"><?= e(t('marketing.module.faq_title')) ?></h2>
+  <?php view('partials/faq', ['items' => t_list("$k.faq"), 'openFirst' => true]); ?>
+</div></section>
+<?php endif; ?>
 <?php view('partials/cta', ['title' => t('marketing.home.cta_title'), 'text' => t('marketing.home.cta_text')]); ?>

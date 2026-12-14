@@ -1,7 +1,7 @@
 <?php
 /**
- * IQSkool — public page header: <head>, skip link, top navigation (home icon, StudyMate, TechKids, MindGames,
- * Resources, Pricing, the EdNet Lab menu, search icon), the light/dark theme switch and the floating social bar.
+ * IQSkool — public page header: <head>, skip link, top navigation (home icon, StudyMate, MindGames, TechKids,
+ * Resources, Pricing, the EdNet menu, search icon), the light/dark theme switch and the floating social bar.
  * Variables: $page = ['title', 'description', 'key', 'canonical'?, 'noindex'?]
  */
 declare(strict_types=1);

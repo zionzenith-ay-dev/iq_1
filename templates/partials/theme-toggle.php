@@ -2,7 +2,7 @@
 /**
  * Light/dark theme switch (public header and dashboard top bar). theme.js shows it, flips <html data-theme> and saves
  * the choice in the iq_theme cookie, which the layouts read back (theme_attr()) so the next page opens in that theme.
- * Hidden without JavaScript: the site then simply follows the device setting. Vars: $class? (extra class)
+ * Hidden without JavaScript: the site then stays in the default light theme. Vars: $class? (extra class)
  */
 declare(strict_types=1);
 ?>

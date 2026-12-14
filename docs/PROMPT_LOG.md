@@ -316,6 +316,54 @@
 
 ---
 
+#### PL-057 — Light theme by default, the new menu order, a New Features footer with Q-fit Academy, no prices on the home page, and fuller StudyMate and MindGames pages
+
+**Prompt (verbatim):**
+
+> Make the light theme the default for the saas  and arrange the nav as Studymate, Mindgames, Techkids Resource, pricing, EdNet
+>
+> Change "Help" footer header to "New Features " then remove search link but add a link for Q-fit Academy to this new Feature section 
+>
+> Also remove the price section  from the index page since there is pricing Page link in the nav to a complete pricing page 
+>
+> add needed content to the studymate, mindgames, and any other required page
+
+Asked where the Q-fit Academy link should go, the client answered "Full page (describe it)" but gave no description.
+
+**Interpretation and assumptions**
+- **Light by default:** the site no longer follows the device's dark setting. With no choice saved, every page (public and dashboard) opens light, including on phones set to dark; dark mode is only used when the visitor picks it with the switch (`iq_theme` cookie). Every `prefers-color-scheme` block was removed, so dark styles come only from `data-theme="dark"`.
+- **Menu:** Home icon, then StudyMate, MindGames, TechKids, Resources, Pricing, then the drop-down, renamed from "EdNet Lab" to "EdNet" as written in the prompt (Parents, Schools, Teachers and Explore EdNet).
+- **Footer:** the "Help" column is now "New Features", with Q-fit Academy first; the search link was removed (search stays in the header). What's new, Help centre and Service status stay in that column.
+- **Q-fit Academy:** no description was given, so the page is my draft, marked "New feature · Coming soon": short daily brain workouts for focus, memory and reasoning, movement breaks, study-skills coaching and a healthy-habit tracker, banded by age, as a warm-up before StudyMate that earns MindGames XP. It has how it will work, who it is for, three FAQs and the waitlist. No dates, prices or figures were invented. The copy is in `lang/en/marketing.php` under `qfit`, ready for the client's own wording.
+- **Home pricing:** the price heading and every plan card were removed from the home page; the nav's Pricing link goes to the full `/pricing` page. The TechKids course finder ("Find the right courses") was kept as its own section, since it finds courses rather than showing prices.
+- **"Needed content":**
+  - StudyMate gains "Inside every topic" (learn, practise, prove it, remember, matching how lessons, practice rounds, the end-of-topic quiz and spaced review already work) and the curricula topics map to, read from the database.
+  - MindGames gains "What each game builds" (six games and the skills they train), and its "How it works" steps now have text.
+  - StudyMate, MindGames, ExamPrep, EdNet, Resources and TechKids each end with four FAQs drawn from how the platform works.
+
+**What changed**
+- **Theme:** `tokens.css` (`color-scheme: light`), `dashboard.css`, `marketing.css`, `bands.css` and `home.css` lose their `prefers-color-scheme` blocks; `theme_attr()` defaults to `light`; `theme.js` no longer watches the device setting; `scripts/a11y-check.js` sets the theme cookie for its dark-mode pass.
+- **Nav and footer:** `templates/partials/nav-links.php`, `templates/footer.php` and `lang/en/common.php`.
+- **Home:** `public/index.php` (finder section `#finder`, no plans), `home.css` (unused price styles removed) and the unused home pricing copy.
+- **New page:** `public/q-fit-academy.php`, its copy and styles, and `site_public_urls()` (also adds `/roadmap`).
+- **Module pages:** `templates/sections/module-landing.php` renders an FAQ when the module has one; `public/studymate/index.php` and `public/mindgames.php` get their new sections; `curriculum_frameworks()` in `includes/curriculum_functions.php`; six-card grids sit in two rows of three.
+- **Tests:**
+  - `HomePageTest`: menu order, the finder without price cards, the New Features footer, Q-fit link and no footer search.
+  - New `QFitAcademyPageTest`.
+  - `PricingPageTest` now checks every plan shows with the database down (moved from the home test).
+  - `Studymate_IndexPageTest`, `MindgamesPageTest`, `CurriculumFunctionsTest` and `ThemePrefTest` cover the new content and the light default.
+- **Docs:** changelog, the tokens line in `a0_saas_dev.md`, `file-plan.tsv` and the generated docs.
+
+**Verification**
+- **Tests:** PHPUnit 894 tests OK (the 33 incomplete are placeholders for later stages); Playwright 17/17.
+- **Smoke tests:** smoke test 78 URLs; auth smoke passed.
+- **Link check:** 148 URLs (107 pages, 814 anchors), all working.
+- **Static checks:** architecture passed; all 7 generated-doc checks pass (with the database); lint, php-cs-fixer and PHPStan clean; ideal file set 1815 planned, 0 unplanned.
+- **Browser check:** in Chromium at 1440 px with the device set to dark, pages stay light (`data-theme="light"`); the menu order, the New Features footer, the home course finder without price cards, `/q-fit-academy`, and the new StudyMate and MindGames sections.
+- **Accessibility:** `npm run a11y` passed (621 page views, axe 4.10.2, 0 violations), with the dark pass using the theme cookie.
+
+---
+
 #### PL-056 — Light and dark mode switch, every plan card always shown, TechKids "What you get" after the courses, and the EdNet Lab menu
 
 **Prompt (verbatim):**

@@ -6,7 +6,13 @@
 ## Unreleased
 
 ### Added
-- **Light and dark mode switch:** a sun and moon button in the site header and the dashboard top bar. Without a choice the site follows the device; a chosen theme is remembered (cookie `iq_theme`) and applies before the page paints.
+- **Light theme by default:** the site opens in the light theme on every device; dark mode is only used when a visitor picks it with the switch.
+- **New main menu order:** StudyMate, MindGames, TechKids, Resources, Pricing, then the "EdNet" drop-down (Parents, Schools, Teachers).
+- **New Features in the footer:** the "Help" column is now "New Features", with a link to the new **Q-fit Academy** page (coming soon). The footer search link was removed (search stays in the header).
+- **Q-fit Academy page (`/q-fit-academy`):** a coming-soon page for short daily brain workouts, movement breaks and study habits, with what it will include, how it will work, who it is for, questions and the waitlist.
+- **Home page without prices:** the plan cards moved off the home page; the nav's Pricing link goes to the full pricing page. The TechKids course finder stays on the home page.
+- **Fuller StudyMate and MindGames pages:** StudyMate shows how a topic works (learn, practise, prove it, remember) and the curricula it follows; MindGames shows the six thinking skills it trains. StudyMate, MindGames, ExamPrep, EdNet, Resources and TechKids each end with an FAQ.
+- **Light and dark mode switch:** a sun and moon button in the site header and the dashboard top bar. Without a choice the site uses the light theme; a chosen theme is remembered (cookie `iq_theme`) and applies before the page paints.
 - **Plan cards that always show:** Free, Pro, Elite, Genius, Family, Family Plus, Teacher Pro and School now appear even when the database is not installed, seeded or reachable, from a built-in copy of the price book ([config/price_book.php](../config/price_book.php), checked against the seed by a test). The cards have a coloured head, a large price, the tagline and a ticked feature list.
 - **EdNet Lab menu:** the main menu is StudyMate, TechKids, MindGames, Resources and Pricing, with Parents, Schools and Teachers in an "EdNet Lab" drop-down. Products moved to the footer.
 - **Full Parents, Schools and Teachers pages:** each has a hero, what you get, its plans with the 3/6/12-month toggle, getting started and an FAQ.

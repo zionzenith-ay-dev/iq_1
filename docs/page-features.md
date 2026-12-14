@@ -4,13 +4,13 @@
 
 > What every page shows and does, who can open it, and what it is built from — read from each page's header comment and code. Related: [workflows.md](./workflows.md) · [dashboards.csv](./dashboards.csv) · [functionality-summary.md](./functionality-summary.md) · [progress-tracking.md](./progress-tracking.md)
 
-**265 pages:** 243 ✅ built · 16 ◐ working shell (tools coming) · 6 ⬜ placeholder.
+**266 pages:** 244 ✅ built · 16 ◐ working shell (tools coming) · 6 ⬜ placeholder.
 
 Every page uses the layout for its role (public header and footer, the sign-in card, or the dashboard with the role menu), escapes output with `e()`, needs no inline script or style, and has a feature test in `tests/Feature/Pages/` (dashboard pages also in `tests/Feature/DashboardPagesTest.php`). Building blocks are `templates/partials/*` and `templates/sections/*`; see them all at `/admin/ui`.
 
 ## Contents
 
-- [Public, sign-in and checkout](#public-sign-in-and-checkout) (72)
+- [Public, sign-in and checkout](#public-sign-in-and-checkout) (73)
 - [Account](#account) (9)
 - [Learner](#learner) (31)
 - [MindGames](#mindgames) (12)
@@ -28,7 +28,7 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 
 | URL | Status | Shows and does | Who | Layout | Built from | Posts to | Step |
 |---|---|---|---|---|---|---|---|
-| `/` | ✅ | Home page (/), from the client's design (docs/design/home-page-client-approved-v2.html and the later full-page mock-up): hero with typing headline and photo, partner strip, numbers band, regions, StudyMate and TechKids spotlights with photos, course library sample with level filter and a link to every course on the TechKids page, 12 TechKids skill tracks with photos (the roadmap moved to /roadmap), pricing for every plan with course finder and 3/6/12-month toggle, promises and FAQ, why-these-two banner, three audiences, call to action. Photos: config/home_photos.php and config/techkids_tracks.php, self-hosted by scripts/fetch-course-images.php (partials/photo falls back to the illustrations in assets/img/home/) | public | public | empty-state, faq, photo, price-card, track-card | — | — |
+| `/` | ✅ | Home page (/), from the client's design (docs/design/home-page-client-approved-v2.html and the later full-page mock-up): hero with typing headline and photo, partner strip, numbers band, regions, StudyMate and TechKids spotlights with photos, course library sample with level filter and a link to every course on the TechKids page, 12 TechKids skill tracks with photos (the roadmap moved to /roadmap), the TechKids course finder (plans and prices live on /pricing), promises and FAQ, why-these-two banner, three audiences, call to action. Photos: config/home_photos.php and config/techkids_tracks.php, self-hosted by scripts/fetch-course-images.php (partials/photo falls back to the illustrations in assets/img/home/) | public | public | empty-state, faq, photo, track-card | — | — |
 | `/2fa` | ✅ | Second step at sign-in (/2fa): enter a TOTP code, or set up an authenticator app the first time. Only reachable after a correct password (session has uid but not mfa_ok) | staff, and adults who turned on two-step verification (signed in, 2FA pending) | sign-in | field | `/handlers/logout`, `/handlers/two-factor` | — |
 | `/about` | ✅ | About (/about): mission, values, story | public | public | cta, feature-grid | — | 0.6 |
 | `/auth/oauth` | ✅ | Start social sign-in (/auth/oauth?provider=google\|facebook\|linkedin&intent=login\|register). Stores state, nonce and PKCE verifier in the session and redirects to the provider | public | own | — | — | 0.7 |
@@ -71,7 +71,7 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | `/legal/refunds` | ✅ | Legal page (/legal/refunds). DRAFT pending legal review | public | public | — | — | 0.6 |
 | `/legal/terms` | ✅ | Legal page (/legal/terms). DRAFT pending legal review | public | public | — | — | 0.6 |
 | `/login` | ✅ | Sign in (/login): email + password, or Google / Facebook / LinkedIn when configured | public | sign-in | field, social-buttons | `/handlers/login`, `/handlers/login-phone` | 0.7 |
-| `/mindgames` | ✅ | MindGames landing page (/mindgames), with the IQSkool Olympiad as part of MindGames | public | public | module-landing | — | 0.6 |
+| `/mindgames` | ✅ | MindGames landing page (/mindgames): the games, what each builds, the IQSkool Olympiad as part of MindGames, how it works, safety and questions | public | public | feature-grid, module-landing | — | 0.6 |
 | `/newsletter` | ✅ | Newsletter link page (/newsletter?token=): explains the newsletter and shows a button to confirm the sign-up or to unsubscribe. Opening the link changes nothing; only the button does (posts to /handlers/newsletter-subscribe). Without a token it shows what the newsletter is and how to join from the footer | public | public | alert, checklist, field, form-field | `/handlers/newsletter-subscribe` | 0.6 |
 | `/olympiad` | ✅ | The IQSkool Olympiad (/olympiad), part of MindGames: contests by age division, event pages (/olympiad/event) and leaderboards | public | public | module-landing | — | 0.6 |
 | `/olympiad/event` | ✅ | Public Olympiad event (/olympiad/event?slug=): what the contest is, who it is for, when it runs, how it is marked, sponsors, and once results are final the leaderboard (first names only). Sponsor links show only to signed-in adults (SG-09) | public | public | leaderboard | — | 3.1 |
@@ -79,6 +79,7 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | `/parents` | ✅ | EdNet Lab audience page (/parents): hero, problems and solutions, what you get, plans, getting started, FAQ | public | public | audience, cta | — | 0.6 |
 | `/pricing` | ✅ | Pricing (/pricing). Individual plans (Pro, Elite, Genius per learner) and bulk plans (Family, Family Plus, Teacher Pro, School) read from the price book (cat_prices) — never hard-coded. Tenure toggle: monthly / 6 / 12 months | public | public | cta, empty-state, faq, price-card, section-head | — | 0.6 |
 | `/products` | ✅ | Products (/products): every product on one page (replaces the Products drop-down menu) | public | public | cta | — | — |
+| `/q-fit-academy` | ✅ | Q-fit Academy (/q-fit-academy): a new feature, coming soon. Daily brain workouts, movement breaks and study habits; what it will include, how it will work, who it is for, questions and the waitlist. Linked from the footer's "New Features" column | public | public | checklist, cta, faq, feature-grid, steps | — | — |
 | `/register` | ✅ | Create an account (/register): parent, student 13–18, teacher, tutor, school or club. Email + password (then email verification) or Google / Facebook / LinkedIn. Students under 18 need guardian approval; under-13s are added by a parent or school | public | sign-in | register-fields, social-buttons | `/handlers/register` | 0.7 |
 | `/report` | ✅ | Public read-only shared report (/report?t=…). Opened from a link a guardian created; shows first name and age band only; noindex; expires; can be turned off | public (link holder) | public | report | — | 1.5 |
 | `/reset-password` | ✅ | Choose a new password from the emailed link (/reset-password?token=) | public | sign-in | field | `/handlers/reset-password` | 0.7 |
@@ -88,7 +89,7 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | `/schools` | ✅ | EdNet Lab schools page (/schools): the audience page (partials/audience) and the school demo request form (posts to /handlers/school-demo-request) | public | public | audience, field | `/handlers/school-demo-request` | 0.6 |
 | `/search` | ✅ | Search (/search?q=): courses, subjects, exams, Resource Hub items | public | public | — | — | 0.6 |
 | `/status` | ✅ | Service status (/status): live checks of web, database and cache. Returns 503 when a dependency is down | public | public | — | — | 0.6 |
-| `/studymate` | ✅ | StudyMate landing page (/studymate) with the four levels from cur_levels | public | public | empty-state, level-card, module-landing, section-head | — | 0.6 |
+| `/studymate` | ✅ | StudyMate landing page (/studymate): what you get, inside every topic (learn, practise, quiz, review), the four levels from cur_levels, the curricula topics map to (cur_frameworks), how it works and questions | public | public | empty-state, level-card, module-landing, section-head | — | 0.6 |
 | `/studymate/a-level` | ✅ | StudyMate level page (/studymate/a-level): classes, ages, subjects and linked exams | public | public | — | — | 0.6 |
 | `/studymate/elementary` | ✅ | StudyMate level page (/studymate/elementary): classes, ages, subjects and linked exams | public | public | — | — | 0.6 |
 | `/studymate/high-school` | ✅ | StudyMate level page (/studymate/high-school): classes, ages, subjects and linked exams | public | public | — | — | 0.6 |
