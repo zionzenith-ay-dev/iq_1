@@ -35,8 +35,25 @@ final class PricingPageTest extends PageTestCase
     public function test_plans_show_without_the_database(): void
     {
         $html = $this->page('/pricing', [], ['DB_HOST' => '127.0.0.1', 'DB_PORT' => '1'])['html'];
-        foreach (['Free', 'Pro', 'Elite', 'Genius', 'Family', 'Family Plus', 'Teacher Pro', 'School'] as $name) {
+        foreach (['Pro', 'Elite', 'Genius', 'Family', 'Family Plus', 'Teacher Pro', 'School'] as $name) {
             $this->assertStringContainsString('>' . e($name) . '</h3>', $html, "$name shows from the built-in price book");
+        }
+    }
+
+    public function test_one_row_with_group_tabs_and_no_free_plan(): void
+    {
+        $html = $this->page('/pricing', [], ['DB_HOST' => '127.0.0.1', 'DB_PORT' => '1'])['html'];
+        $this->assertStringNotContainsString('>Free</h3>', $html, 'free users start at /start instead');
+        $this->assertStringContainsString('href="/start"', substr($html, (int) strpos($html, '<main'), (int) strpos($html, '<footer') - (int) strpos($html, '<main')));
+        $order = array_map(fn ($n) => (int) strpos($html, '>' . $n . '</h3>'), ['Pro', 'Elite', 'Genius', 'Family']);
+        $sorted = $order;
+        sort($sorted);
+        $this->assertSame($sorted, $order, 'Family comes right after Genius');
+        $this->assertSame(1, substr_count($html, 'class="price-grid price-grid--row"'), 'one row of plans');
+        foreach (['family', 'family-plus', 'teacher-pro', 'school'] as $i => $v) {
+            $this->assertMatchesRegularExpression('#<input class="plan-tabs__input" type="radio" name="group-plan" id="group-' . $v . '" value="' . $v . '"' . ($i === 0 ? ' checked' : '') . '>#', $html, "mini tab $v");
+            $this->assertStringContainsString('<label class="plan-tabs__tab plan-tabs__tab--' . $v . '" for="group-' . $v . '">', $html);
+            $this->assertStringContainsString('class="plan-tabs__panel plan-tabs__panel--' . $v . '"', $html);
         }
     }
 }

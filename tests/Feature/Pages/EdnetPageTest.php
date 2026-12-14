@@ -24,4 +24,18 @@ final class EdnetPageTest extends PageTestCase
         $this->assertStringContainsString('href="/contact?topic=waitlist"', $html);
         $this->assertStringContainsString('href="/pricing"', $html);
     }
+
+    public function test_ednet_pages_switch_with_tabs(): void
+    {
+        foreach (['/ednet', '/parents', '/schools', '/teachers'] as $url) {
+            $html = $this->page($url)['html'];
+            $nav = substr($html, (int) strpos($html, '<nav class="ednet-tabs"'), 900);
+            $this->assertStringContainsString('aria-label="' . e(self::copy('common.nav.ednet_tabs')) . '"', $nav, $url);
+            foreach (['/ednet', '/parents', '/schools', '/teachers'] as $href) {
+                $this->assertStringContainsString('href="' . $href . '"', $nav, "$url tab $href");
+            }
+            $this->assertStringContainsString('href="' . $url . '" aria-current="page"', $nav, "$url is the current tab");
+        }
+        $this->assertStringContainsString(self::copy('common.nav.ednet_main'), $this->page('/ednet')['html']);
+    }
 }

@@ -35,8 +35,15 @@ final class Dev_IndexPageTest extends PageTestCase
         $this->needsDatabase();
         $html = $this->assertHtmlPage($this->page('/dev', [], ['APP_ENV' => 'testing', 'DEMO_QUICK_LOGIN' => '1']), 200, self::copy('dev.title'));
         $this->assertStringContainsString('IQSkool-Demo-2026', $html);
-        $this->assertStringContainsString(self::copy('dev.env_title'), $html);
         $this->assertStringContainsString('action="/dev/login"', $html, 'the demo role buttons');
+        foreach (['/dev/login', '/dev/environment', '/developers'] as $href) {
+            $this->assertStringContainsString('href="' . $href . '"', $html, "dashboard menu: $href");
+        }
+        foreach (dev_guides() as $slug => $g) {
+            $this->assertStringContainsString('href="/dev/guides?doc=' . $slug . '"', $html, "guide in the menu: $slug");
+        }
+        $env = $this->assertHtmlPage($this->page('/dev/environment', [], ['APP_ENV' => 'testing', 'DEMO_QUICK_LOGIN' => '1']), 200, self::copy('dev.nav.environment'));
+        $this->assertStringContainsString(self::copy('dev.env_title'), $env);
         $login = $this->page('/login', [], ['APP_ENV' => 'testing', 'DEMO_QUICK_LOGIN' => '1'])['html'];
         $this->assertStringContainsString('href="/dev"', $login);
         $this->assertStringNotContainsString('demo-panel', $login, 'no demo buttons on the sign-in page');

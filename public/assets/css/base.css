@@ -12,7 +12,7 @@ a { color: var(--c-primary-strong); text-underline-offset: 3px; }
 a:hover { color: var(--c-primary); }
 :focus-visible { outline: 3px solid var(--c-focus); outline-offset: 2px; border-radius: 4px; }
 ul, ol { padding-left: 1.25rem; }
-.container { width: min(100% - 2 * var(--sp-4), var(--container)); margin-inline: auto; }
+.container { width: min(100% - 2 * var(--gutter), var(--container)); margin-inline: auto; }
 .muted { color: var(--c-muted); }
 .lead { font-size: var(--fs-md); color: var(--c-muted); max-width: 70ch; }
 .skip-link { position: absolute; left: -999px; top: 0; background: var(--c-text); color: var(--c-bg); padding: var(--sp-2) var(--sp-4); z-index: 100; }

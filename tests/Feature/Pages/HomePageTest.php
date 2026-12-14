@@ -140,15 +140,14 @@ final class HomePageTest extends PageTestCase
             $this->assertStringContainsString('<a class="site-nav__link" href="' . $href . '"', $header, "main menu: $href");
             $at[] = (int) strpos($header, '<a class="site-nav__link" href="' . $href . '"');
         }
-        $at[] = (int) strpos($header, '<details class="nav-menu" data-nav-menu>');
+        $at[] = (int) strpos($header, 'href="/ednet"');
         $sorted = $at;
         sort($sorted);
         $this->assertSame($sorted, $at, 'order: StudyMate, MindGames, TechKids, Resources, Pricing, EdNet');
-        $this->assertStringContainsString('<details class="nav-menu" data-nav-menu>', $header, 'EdNet drop-down');
-        $this->assertStringContainsString(e(self::copy('common.nav.ednet_lab')), $header);
-        foreach (['/parents', '/schools', '/teachers', '/ednet'] as $href) {
-            $this->assertStringContainsString('href="' . $href . '"', $header, "EdNet Lab: $href");
-        }
+        $this->assertStringNotContainsString('nav-menu', $header, 'no EdNet drop-down: its pages switch with tabs');
+        $this->assertStringContainsString('href="/ednet">' . e(self::copy('common.nav.ednet_lab')) . '</a>', $header);
+        $this->assertStringContainsString('class="site-nav__icon site-nav__icon--home" href="/"', $header, 'home icon has its own background');
+        $this->assertStringContainsString('class="btn btn--primary site-nav__cta" href="/start">' . e(self::copy('common.nav.start')) . '</a>', $header, 'Start Free opens the free onboarding page');
         $this->assertStringNotContainsString('href="/products"', $header, 'Products moved to the footer');
         $this->assertStringContainsString('<a href="/products">', substr($html, (int) strpos($html, '<footer')), 'the footer links to every product');
         foreach (['Ed-Tech', '>For parents<', '>Resource Hub</a>'] as $gone) {

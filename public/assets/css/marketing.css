@@ -15,6 +15,9 @@
 .site-nav__icon { display: inline-grid !important; place-items: center; min-width: 40px; min-height: 40px; border-radius: var(--radius-pill) !important; color: var(--c-muted) !important; }
 .site-nav__icon:hover { background: var(--c-surface-2); color: var(--nav-ink) !important; }
 .site-nav__icon .icon { width: 20px; height: 20px; }
+.site-nav__icon--home { background: linear-gradient(135deg, #a21caf, #ee22e7 55%, #f472b6); color: #fff !important; box-shadow: 0 6px 16px -6px rgba(238, 34, 231, .6); }
+.site-nav__icon--home:hover, .site-nav__icon--home[aria-current="page"] { background: linear-gradient(135deg, #86198f, #c026d3 55%, #ec4899); color: #fff !important; }
+.site-nav--mobile .site-nav__icon--home { color: #fff !important; padding: var(--sp-2) var(--sp-3); background: linear-gradient(135deg, #701a75, #86198f); }
 .site-nav__sep { display: none; }
 .site-nav--mobile { display: flex; flex-direction: column; gap: var(--sp-1); position: absolute; right: var(--sp-4); top: 72px; width: min(92vw, 360px);
   max-height: calc(100vh - 88px); overflow-y: auto; background: var(--c-bg); border: 1px solid var(--c-border); border-radius: var(--radius); padding: var(--sp-4); box-shadow: var(--shadow-lg); }
@@ -345,3 +348,53 @@
 .res-cta { text-align: center; margin-top: var(--sp-6); }
 #samples .disclosure { margin-top: var(--sp-7); }
 @media (prefers-reduced-motion: reduce) { .res-card, .res-card:hover { transition: none; transform: none; } }
+
+/* Pricing: one row (Pro, Elite, Genius, group card with mini tabs) */
+@media (min-width: 1000px) { .price-grid--row { grid-template-columns: repeat(4, 1fr); align-items: start; } }
+.plan-tabs { margin: 0; padding: var(--sp-3); border: 2px solid var(--c-primary); border-radius: var(--radius-lg, 20px); background: var(--c-surface); min-width: 0; }
+.plan-tabs__legend { float: left; width: 100%; padding: 0 0 var(--sp-2); font-weight: 700; font-size: .85rem; text-transform: uppercase; letter-spacing: .04em; color: var(--c-muted); }
+.plan-tabs__input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
+.plan-tabs__list { clear: both; display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 4px; margin-bottom: var(--sp-3); border-radius: 14px; background: var(--c-surface-2); }
+.plan-tabs__tab { display: block; padding: 6px 8px; border-radius: 10px; text-align: center; font-size: .82rem; font-weight: 700; color: var(--c-text); cursor: pointer; }
+.plan-tabs__tab:hover { background: var(--c-bg); }
+.plan-tabs__panel { display: none; }
+.plan-tabs__panel .price-card { box-shadow: none; }
+#group-family:checked ~ .plan-tabs__panels .plan-tabs__panel--family,
+#group-family-plus:checked ~ .plan-tabs__panels .plan-tabs__panel--family-plus,
+#group-teacher-pro:checked ~ .plan-tabs__panels .plan-tabs__panel--teacher-pro,
+#group-school:checked ~ .plan-tabs__panels .plan-tabs__panel--school { display: block; }
+#group-family:checked ~ .plan-tabs__list .plan-tabs__tab--family,
+#group-family-plus:checked ~ .plan-tabs__list .plan-tabs__tab--family-plus,
+#group-teacher-pro:checked ~ .plan-tabs__list .plan-tabs__tab--teacher-pro,
+#group-school:checked ~ .plan-tabs__list .plan-tabs__tab--school { background: var(--c-primary-strong); color: var(--c-primary-ink); box-shadow: 0 4px 10px -4px rgba(17, 24, 39, .4); }
+.plan-tabs__input:focus-visible ~ .plan-tabs__list { outline: 3px solid var(--c-focus, #2563eb); outline-offset: 2px; }
+.pricing-free { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: var(--sp-2); margin: 0 0 var(--sp-6); font-weight: 600; }
+.pricing-free .icon { width: 20px; height: 20px; color: var(--c-primary); }
+
+/* Start free (/start) */
+.hero--start { background: radial-gradient(800px 380px at 90% 0%, rgba(238, 34, 231, .16), transparent), radial-gradient(700px 360px at 0% 100%, rgba(37, 99, 235, .12), transparent), var(--c-surface); }
+.start-hero { display: grid; gap: var(--sp-6); align-items: center; }
+@media (min-width: 900px) { .start-hero { grid-template-columns: 1.25fr 1fr; } }
+.start-hero__safety { display: flex; align-items: center; gap: var(--sp-2); margin-top: var(--sp-4); color: var(--c-muted); font-size: .9rem; }
+.start-hero__safety .icon { width: 18px; height: 18px; flex: none; }
+.start-offer { position: relative; padding: var(--sp-6); border-radius: 24px; color: #fff; background: linear-gradient(140deg, #6b21a8, #a21caf 55%, #be185d); box-shadow: 0 30px 60px -24px rgba(107, 33, 168, .55); }
+.start-offer h2 { color: #fff; font-size: 1.6rem; margin: var(--sp-2) 0; }
+.start-offer p { color: rgba(255, 255, 255, .92); }
+.start-offer__label { display: inline-flex; align-items: center; gap: var(--sp-2); margin: 0; padding: 4px 12px; border-radius: var(--radius-pill); background: rgba(255, 255, 255, .18); font-weight: 700; font-size: .85rem; }
+.start-offer__label .icon { width: 16px; height: 16px; }
+.start-offer__small { font-size: .8rem; margin: var(--sp-3) 0 0; }
+.start-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--sp-4); grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.start-steps li { padding: var(--sp-5); border-radius: 18px; background: var(--c-bg); border: 1px solid var(--c-border); }
+.start-steps h3 { margin: var(--sp-3) 0 var(--sp-1); font-size: 1.1rem; }
+.start-steps p { margin: 0; color: var(--c-muted); }
+.start-steps__n { display: inline-grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--c-primary-strong); color: var(--c-primary-ink); font-weight: 800; }
+.start-upgrade { align-self: center; }
+
+/* EdNet section tabs (Main EdTech, Parents, Schools, Teachers) */
+.ednet-tabs { background: var(--c-bg); border-bottom: 1px solid var(--c-border); }
+.ednet-tabs__list { list-style: none; margin: 0; padding: var(--sp-2) 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--sp-1); }
+@media (min-width: 640px) { .ednet-tabs__list { display: flex; gap: var(--sp-2); } }
+.ednet-tabs__tab { display: inline-flex; justify-content: center; align-items: center; gap: var(--sp-2); padding: 8px 16px; border-radius: var(--radius-pill); font-weight: 700; font-size: .92rem; white-space: nowrap; text-decoration: none; color: var(--c-text); border: 1px solid transparent; }
+.ednet-tabs__tab .icon { width: 18px; height: 18px; }
+.ednet-tabs__tab:hover { background: var(--c-surface-2); }
+.ednet-tabs__tab[aria-current="page"] { background: var(--c-primary-strong); color: var(--c-primary-ink); box-shadow: 0 6px 14px -8px rgba(17, 24, 39, .5); }

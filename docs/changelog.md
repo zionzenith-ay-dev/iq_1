@@ -6,6 +6,12 @@
 ## Unreleased
 
 ### Added
+- **Start Free and free onboarding:** the header button now says "Start Free" and opens a new `/start` page with a limited launch offer, what the free account includes and the four onboarding steps.
+- **One-row pricing with group tabs:** Pro, Elite, Genius, then a Family card whose mini tabs switch to Family Plus, Teacher Pro and School. The Free plan is no longer listed on the pricing page.
+- **EdNet tabs:** Main EdTech, Parents, Schools and Teachers switch with a tab bar instead of a header drop-down.
+- **Developer dashboard:** `/dev` has a sidebar with demo sign-in, environment and commands, and 14 user guides readable in place.
+- **TechKids looks like the other product pages:** a learner photo hero with sample app cards, "why young makers keep coming back" and a first-term journey. The same photo now leads the home page's StudyMate section.
+- **More breathing room:** pages are a little narrower with wider side margins, and the home icon in the menu has a coloured background.
 - **Resource Hub sample resources:** after “A library that grows with your child” the page now shows sample eBooks, eWorkbooks, ed-tools and software from IQSkool and partner picks, and ends there. Partner cards have no shop links.
 - **Q-fit Academy photos and belts:** the club’s own chess-and-taekwondo photo leads the page, and the taekwondo track now runs White, Yellow I & II, Blue I & II, Brown I & II, Red I & II, Black (1+).
 - **Q-fit Academy is a chess and taekwondo club for kids, from zero to hero:** chess levels from Pawn to King and taekwondo belts from White to Black, with photos, what members get, how it will work and the waitlist. A round belt icon after the theme switch in the header opens it.

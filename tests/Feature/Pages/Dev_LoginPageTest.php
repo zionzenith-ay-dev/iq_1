@@ -30,7 +30,8 @@ final class Dev_LoginPageTest extends PageTestCase
     public function test_lists_demo_accounts_when_on(): void
     {
         $html = $this->assertHtmlPage($this->page('/dev/login', [], ['APP_ENV' => 'testing', 'DEMO_QUICK_LOGIN' => '1']), 200, self::copy('auth.demo.title'));
-        $this->assertStringContainsString(self::copy('auth.demo.warning'), $html);
+        $this->assertStringContainsString(self::copy('dev.warning'), $html);
+        $this->assertStringContainsString('class="sidebar__link is-active" href="/dev/login"', $html, 'inside the developer dashboard');
         $this->assertStringContainsString(self::copy('auth.demo.pay_button'), $html);
         $this->assertStringContainsString('Chioma Okafor', $html);
         $this->assertStringContainsString('paydemo2@demo.iqskool.com', $html);

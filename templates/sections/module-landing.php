@@ -13,6 +13,7 @@ $m = site_module($code);
 $k = 'marketing.' . $copyKey;
 ?>
 <?php $engage = is_array(trans_raw("$k.engage")) ? "$k.engage" : null; ?>
+<?php if ($code === 'ednet') { view('partials/ednet-tabs'); } ?>
 <section class="hero hero--module hero--<?= e($m['color']) ?><?= $engage ? ' hero--split' : '' ?>">
   <div class="container<?= $engage ? ' hero-split' : '' ?>">
     <div class="hero-split__text">

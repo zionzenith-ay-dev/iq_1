@@ -82,4 +82,15 @@ final class Techkids_IndexPageTest extends PageTestCase
         }
         $this->assertSame([], array_values(array_diff($slugs, $used)), 'every course belongs to a track (and so has a photo)');
     }
+
+    public function test_photo_hero_loop_and_journey_like_the_other_product_pages(): void
+    {
+        $html = $this->page('/techkids')['html'];
+        $this->assertMatchesRegularExpression('#<img[^>]*src="/assets/img/pages/techkids\.jpg"[^>]*alt="[^"]{20,}"#', $html, 'the learner-in-headphones photo');
+        $this->assertStringContainsString(self::copy('marketing.module.sample'), $html, 'sample app cards are labelled');
+        foreach (['loop_title', 'journey_title'] as $k) {
+            $this->assertStringContainsString(self::copy("marketing.techkids.engage.$k"), $html, $k);
+        }
+        $this->assertSame(4, substr_count($html, 'class="engage-loop__item'), 'four reasons to come back');
+    }
 }

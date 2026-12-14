@@ -98,7 +98,7 @@ function site_public_urls(): array
 {
     $urls = ['/', '/products', '/studymate', '/techkids', '/techkids/courses', '/examprep', '/olympiad', '/mindgames', '/ednet',
              '/resource-hub', '/pricing', '/how-it-works', '/parents', '/schools', '/teachers', '/about', '/careers',
-             '/contact', '/help', '/blog', '/search', '/status', '/changelog', '/newsletter', '/q-fit-academy', '/faq', '/roadmap',
+             '/contact', '/help', '/blog', '/search', '/status', '/changelog', '/newsletter', '/q-fit-academy', '/faq', '/start', '/roadmap',
              '/legal/terms', '/legal/privacy', '/legal/cookies', '/legal/children-privacy', '/legal/refunds', '/legal/acceptable-use'];
     foreach (site_safe(fn () => curriculum_levels(), []) as $l) {
         $urls[] = '/studymate/' . $l['code'];

@@ -15,6 +15,7 @@ $byCode = array_column(catalog_plans_safe((string) config('app.region')), null, 
 $plans = array_values(array_filter(array_map(fn ($code) => $byCode[$code] ?? null, t_list("$c.plans"))));
 $monthly = array_filter($plans, fn ($p) => $p['code'] !== 'seat.school') !== [];
 ?>
+<?php view('partials/ednet-tabs'); ?>
 <section class="hero hero--audience hero--split hero--<?= e($key) ?>">
   <div class="container hero-split">
     <div class="hero-split__text">

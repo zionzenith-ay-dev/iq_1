@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 return [
     'link' => 'Developers',
-    'title' => 'Developer hub',
+    'title' => 'Developer dashboard',
     'warning' => 'For IQSkool developers and testers only. This page exists on local and staging machines and never in production. Don’t share what is on it.',
     'lead' => 'Demo accounts, one-click sign-in, test payments and quick facts about this machine.',
     // Unlock
@@ -67,6 +67,29 @@ return [
         ['docs/security-qa-checklist.md', 'Security and QA checklist'],
         ['docs/paystack-integration.md', 'Payments, webhooks, transfers, escrow'],
         ['docs/etutor-payouts.md', 'eTutor prices, shares and payouts'],
+    ],
+    // Developer dashboard (sidebar, guides, environment)
+    'dashboard' => 'Developer dashboard', 'sidebar' => 'Developer menu', 'menu' => 'Menu',
+    'nav' => ['overview' => 'Overview', 'login' => 'Demo sign-in', 'environment' => 'Environment and commands', 'guides' => 'User guides',
+        'tools' => 'Tools', 'api' => 'API reference', 'gallery' => 'Component gallery', 'status' => 'Service status', 'site' => 'Back to the site'],
+    'stats' => ['env' => 'Environment', 'migrations' => 'Migrations applied', 'demo_users' => 'Demo accounts', 'paystack' => 'Payments'],
+    'guides_title' => 'User guides', 'guides_lead' => 'The project’s guides from docs/, readable here. Pick one from the menu or below.',
+    'guide_source' => 'Source: {file} in the repository', 'guide_missing' => 'That guide was not found.',
+    'guides' => [
+        ['docs/user-guide.md', 'User guide', 'Start here'],
+        ['docs/local-setup.md', 'Local setup', 'Start here'],
+        ['docs/demo-accounts.md', 'Demo accounts and walkthroughs', 'Start here'],
+        ['docs/api-guide.md', 'API guide', 'Build'],
+        ['docs/auth-guide.md', 'Sign-in and roles', 'Build'],
+        ['docs/content-guide.md', 'Writing content', 'Build'],
+        ['docs/tdd-guide.md', 'Tests first', 'Build'],
+        ['docs/qa-guide.md', 'QA guide', 'Build'],
+        ['docs/paystack-integration.md', 'Payments and Paystack', 'Payments'],
+        ['docs/etutor-payouts.md', 'eTutor payouts', 'Payments'],
+        ['docs/hosting-guide.md', 'Hosting (cPanel, VPS, Azure, AWS)', 'Run'],
+        ['docs/deployment.md', 'Deployment', 'Run'],
+        ['docs/security-qa-checklist.md', 'Security and QA checklist', 'Run'],
+        ['docs/accessibility.md', 'Accessibility', 'Run'],
     ],
     'lock' => 'Close developer access in this browser', 'locked' => 'Developer access is off in this browser.',
 ];

@@ -69,7 +69,7 @@ Report or AI flag → triage → DSL (≤ 1 h for risk of harm) → action → r
 
 Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ planned. Details per page: [page-features.md](./page-features.md).
 
-### Public, sign-in and checkout (74)
+### Public, sign-in and checkout (77)
 
 | | URL | Who | What it is for |
 |---|---|---|---|
@@ -93,8 +93,10 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/courses` | parent, teacher, tutor, school | Course catalogue: EdNet short courses for educators, parents, school leaders, children's homes, special-needs carers and managers, with my progress and CPD hours |
 | ✅ | `/courses/course` | parent, teacher, tutor, school | Course page: outcomes, lessons with progress, enrol or continue, certificate |
 | ✅ | `/courses/lesson` | parent, teacher, tutor, school | Course lesson: content, activity, reflection, practicum (what you did) and a three-question check |
-| ✅ | `/dev` | public | Developer hub: demo accounts, one-click demo sign-in, test payments, walkthroughs and quick facts about this machine, for developers and testers only |
-| ✅ | `/dev/login` | public | DEMO one-click sign-in: local and staging only |
+| ✅ | `/dev` | public | Developer dashboard, overview page: machine facts at a glance, one-click demo sign-in, demo credentials, walkthroughs and the user guides |
+| ✅ | `/dev/environment` | public | Developer dashboard: Environment and commands |
+| ✅ | `/dev/guides` | public | Developer dashboard: user guides |
+| ✅ | `/dev/login` | public | Developer dashboard: DEMO one-click sign-in: local and staging only |
 | ✅ | `/dev/oauth` | public | LOCAL ONLY fake identity provider for testing social sign-in without real keys |
 | ✅ | `/dev/paystack` | public | LOCAL ONLY Paystack test checkout |
 | ✅ | `/developers` | public | Developer portal: how apps and school systems connect to IQSkool: app tokens and scopes, the endpoints available today, errors and limits, signed webhooks (with a verification example) and OneRoster exports |
@@ -134,6 +136,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/roadmap` | public | Platform roadmap: the platforms that follow StudyMate and TechKids (EdNet, Olympiad, MindGames, Resource Hub, ExamPrep), each with its launch date and a link to its product section, and a waitlist card |
 | ✅ | `/schools` | public | EdNet Lab schools page: the audience page and the school demo request form |
 | ✅ | `/search` | public | Search: courses, subjects, exams, Resource Hub items |
+| ✅ | `/start` | public | Start free: onboarding for free users |
 | ✅ | `/status` | public | Service status: live checks of web, database and cache |
 | ✅ | `/studymate` | public | StudyMate landing page: what you get, inside every topic (learn, practise, quiz, review), the four levels from cur_levels, the curricula topics map to (cur_frameworks), how it works and questions |
 | ✅ | `/studymate/a-level` | public | StudyMate level page: classes, ages, subjects and linked exams |

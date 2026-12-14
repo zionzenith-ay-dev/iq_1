@@ -1,6 +1,6 @@
 <?php
 /**
- * IQSkool — DEMO one-click sign-in (/dev/login): local and staging only. Lists every seeded @demo.iqskool.com account
+ * IQSkool — Developer dashboard: DEMO one-click sign-in (/dev/login): local and staging only. Lists every seeded @demo.iqskool.com account
  * (learners, parents, educators, schools, judges, sponsors, authors and staff) and the demo children, and signs in as
  * any of them in one click — the same session, roles and home page as a real sign-in, without the password or the staff
  * 2FA code. Two Paystack demo families go straight to a Pro checkout (mock gateway locally, Paystack test mode when a
@@ -41,9 +41,8 @@ foreach ($accounts['adults'] as $a) {
 }
 $mode = paystack_mode();
 
-auth_page(['key' => 'dev-login', 'title' => t('auth.demo.title') . ' | IQSkool', 'aside' => 'none'], function () use ($accounts, $groups, $families, $mode): void { ?>
+dev_page(['title' => t('dev.nav.login'), 'current' => '/dev/login'], function () use ($accounts, $groups, $families, $mode): void { ?>
   <h1><?= e(t('auth.demo.title')) ?></h1>
-  <p class="alert alert--warning" role="status"><?= e(t('auth.demo.warning')) ?></p>
   <p class="muted"><?= e(t('auth.demo.lead')) ?></p>
 
   <section aria-labelledby="demo-pay"><h2 id="demo-pay"><?= e(t('auth.demo.pay_title')) ?></h2>

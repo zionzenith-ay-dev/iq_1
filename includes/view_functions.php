@@ -236,3 +236,131 @@ function page_photo(string $key, string $alt, bool $lazy = true, string $class =
     $photo = ['src' => $src !== '' ? $src : $fallback, 'fallback' => $fallback, 'alt' => $alt, 'width' => $size[0] ?? 900, 'height' => $size[1] ?? 650, 'lazy' => $lazy];
     return $class !== '' ? $photo + ['class' => $class] : $photo;
 }
+
+/**
+ * Developer dashboard page (/dev, /dev/login, /dev/guides, /dev/environment): the dev-layout sidebar shell.
+ * $page: title, current (path for the active sidebar link). The body is a callable. Always noindex and no-store.
+ */
+function dev_page(array $page, callable $body): void
+{
+    header('X-Robots-Tag: noindex, nofollow');
+    view('dev-layout', ['page' => $page, 'body' => $body]);
+}
+
+/** Developer user guides shown in the dev dashboard: slug => [file under docs/, title, group]. */
+function dev_guides(): array
+{
+    $out = [];
+    foreach (t_list('dev.guides') as $g) {
+        $out[basename($g[0], '.md')] = ['file' => $g[0], 'title' => $g[1], 'group' => $g[2]];
+    }
+    return $out;
+}
+
+/**
+ * Small, safe Markdown → HTML for the repository's own guides: headings (with ids), paragraphs, lists, fenced code,
+ * tables, block quotes, rules, and inline code, bold, italics and links. All text is escaped first; links to other
+ * guides open inside the dev dashboard, other .md links become plain text, and only http(s), / and # links are kept.
+ */
+function md_html(string $md): string
+{
+    $guides = dev_guides();
+    $inline = static function (string $s) use ($guides): string {
+        $codes = [];
+        $s = preg_replace_callback('/`([^`]+)`/', function ($m) use (&$codes) {
+            $codes[] = '<code>' . e($m[1]) . '</code>';
+            return "\x01" . (count($codes) - 1) . "\x01";
+        }, $s) ?? $s;
+        $s = e($s);
+        $s = preg_replace_callback('/\[([^\]]+)\]\(([^)\s]+)\)/', function ($m) use ($guides) {
+            $href = html_entity_decode($m[2], ENT_QUOTES);
+            if (preg_match('#^(?:\./|docs/)?([a-z0-9-]+)\.md(\#[\w-]+)?$#', $href, $g)) {
+                return isset($guides[$g[1]]) ? '<a href="/dev/guides?doc=' . e($g[1]) . e($g[2] ?? '') . '">' . $m[1] . '</a>' : $m[1];
+            }
+            return preg_match('#^(https?://|/|\#)#', $href) ? '<a href="' . e($href) . '"' . (str_starts_with($href, 'http') ? ' rel="noopener noreferrer"' : '') . '>' . $m[1] . '</a>' : $m[1];
+        }, $s) ?? $s;
+        $s = preg_replace('/\*\*(.+?)\*\*/', '<strong>$1</strong>', $s) ?? $s;
+        $s = preg_replace('/(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])/', '<em>$1</em>', $s) ?? $s;
+        return preg_replace_callback("/\x01(\\d+)\x01/", fn ($m) => $codes[(int) $m[1]], $s) ?? $s;
+    };
+    $lines = preg_split('/\R/', $md) ?: [];
+    $html = '';
+    $para = [];
+    $list = null;
+    $flush = static function () use (&$para, &$list, &$html, $inline): void {
+        if ($para !== []) {
+            $html .= '<p>' . $inline(implode(' ', $para)) . "</p>\n";
+            $para = [];
+        }
+        if ($list !== null) {
+            $html .= '<' . $list[0] . '>' . implode('', array_map(fn ($li) => '<li>' . $inline($li) . '</li>', $list[1])) . '</' . $list[0] . ">\n";
+            $list = null;
+        }
+    };
+    $used = [];
+    for ($i = 0, $n = count($lines); $i < $n; $i++) {
+        $line = rtrim($lines[$i]);
+        if (preg_match('/^```/', $line)) {
+            $flush();
+            $code = [];
+            while (++$i < $n && !preg_match('/^```/', rtrim($lines[$i]))) {
+                $code[] = $lines[$i];
+            }
+            $html .= '<pre><code>' . e(implode("\n", $code)) . "</code></pre>\n";
+            continue;
+        }
+        if (preg_match('/^(#{1,6})\s+(.+)$/', $line, $m)) {
+            $flush();
+            $level = min(6, strlen($m[1]) + 1);
+            $id = trim((string) preg_replace('/[^a-z0-9]+/', '-', strtolower(strip_tags($m[2]))), '-') ?: 'section';
+            $id = isset($used[$id]) ? $id . '-' . (++$used[$id]) : $id;
+            $used[$id] ??= 1;
+            $html .= "<h$level id=\"" . e($id) . '">' . $inline($m[2]) . "</h$level>\n";
+            continue;
+        }
+        if (str_starts_with(ltrim($line), '|') && isset($lines[$i + 1]) && preg_match('/^\s*\|?[\s:|-]+\|[\s:|-]*$/', $lines[$i + 1])) {
+            $flush();
+            $cells = fn (string $r): array => array_map('trim', explode('|', trim(trim($r), '|')));
+            $html .= '<div class="table-wrap"><table class="table"><thead><tr>' . implode('', array_map(fn ($c) => '<th scope="col">' . $inline($c) . '</th>', $cells($line))) . '</tr></thead><tbody>';
+            $i++;
+            while ($i + 1 < $n && str_starts_with(ltrim($lines[$i + 1]), '|')) {
+                $html .= '<tr>' . implode('', array_map(fn ($c) => '<td>' . $inline($c) . '</td>', $cells($lines[++$i]))) . '</tr>';
+            }
+            $html .= "</tbody></table></div>\n";
+            continue;
+        }
+        if (preg_match('/^\s*([-*+]|\d+[.)])\s+(.*)$/', $line, $m)) {
+            $tag = ctype_digit($m[1][0]) ? 'ol' : 'ul';
+            if ($para !== [] || ($list !== null && $list[0] !== $tag && !preg_match('/^\s{2,}/', $line))) {
+                $flush();
+            }
+            $list ??= [$tag, []];
+            $list[1][] = $m[2];
+            continue;
+        }
+        if ($line === '') {
+            $flush();
+            continue;
+        }
+        if (preg_match('/^(-{3,}|\*{3,})$/', trim($line))) {
+            $flush();
+            $html .= "<hr>\n";
+            continue;
+        }
+        if (str_starts_with($line, '>')) {
+            $flush();
+            $html .= '<blockquote><p>' . $inline(ltrim(substr($line, 1))) . "</p></blockquote>\n";
+            continue;
+        }
+        if ($list !== null && preg_match('/^\s{2,}\S/', $line)) {
+            $list[1][count($list[1]) - 1] .= ' ' . trim($line);
+            continue;
+        }
+        if ($list !== null) {
+            $flush();
+        }
+        $para[] = trim($line);
+    }
+    $flush();
+    return $html;
+}

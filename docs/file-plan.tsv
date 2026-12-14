@@ -1822,3 +1822,10 @@ templates/partials/journey.php	template	0	0.6	First-term journey timeline (day 1
 config/page_photos.php	config	0	0.6	Unsplash photos for the product, EdNet and Q-fit pages (self-hosted by fetch-course-images.php)
 tests/Feature/Pages/FaqPageTest.php	test	0	0.6	Feature test for /faq and the FAQ links on every page
 templates/partials/resource-samples.php	template	0	0.6	Resource Hub sample resources (eBooks, eWorkbooks, ed-tools, software; own and partner)
+public/start.php	page	0	0.6	Start free: onboarding for free users with the limited launch offer
+templates/partials/ednet-tabs.php	template	0	0.6	EdNet section tabs (Main EdTech, Parents, Schools, Teachers)
+templates/dev-layout.php	template	0	0.7	Developer dashboard layout (sidebar with guides and tools)
+public/dev/guides.php	page	0	0.7	Developer dashboard: user guides from docs/ rendered in place
+public/dev/environment.php	page	0	0.7	Developer dashboard: environment, commands, tools and docs
+tests/Feature/Pages/StartPageTest.php	test	0	0.6	Feature test for /start
+tests/Unit/MarkdownGuideTest.php	test	0	0.7	Unit test for the guide Markdown renderer

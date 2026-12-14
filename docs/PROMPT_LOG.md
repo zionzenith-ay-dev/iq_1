@@ -316,6 +316,45 @@
 
 ---
 
+#### PL-060 — Learner photo on TechKids and StudyMate, a fuller TechKids page, narrower layout, Start Free and onboarding, one-row pricing with group tabs, EdNet tabs, and a developer dashboard
+
+**Prompt (verbatim):**
+
+> Use this image  in the right place for tech kids  and also change the image in the studymate section on the index page
+>
+> make the techkids page also attractive like the other pages that you have upgraded
+>
+> Also give a nice background to the home Icon in the nav bar
+>
+> Now shrink the whole sass app for all pages to have space on both sides of all pages
+>
+> In nav change "Join the Pilot" to "Start Free" - then add an onboarding page for Free Users with limited offer. Then remove free from the pricing page - bring the family plan up after the genuis plan. Then make as internam mini tabs in Family plan to switch between the family plus, Teacher Pro and  Schools,
+>
+> in the Ednet - - - Instead of dropdown - can you make it tabs for the (parents, schools, Teachers and Main Edtech )
+>
+> Also in the for developer login - - - put the developer user guide pages and all other things in the developer dashboard
+
+*(with an attached image: a young learner in yellow headphones working at a laptop)*
+
+**Interpretation and assumptions:**
+- The image is IQSkool's own. It became the TechKids page hero photo and replaced the "Love to learn" sign in the home page's StudyMate section. It is committed (cropped to 900×650), so `studymate` was removed from `config/home_photos.php`.
+- "Attractive like the other pages": TechKids got the same treatment as StudyMate and the rest: a split photo hero with labelled sample app cards, "Why young makers keep coming back" and a first-term journey.
+- "Shrink … space on both sides": the page container is now 1100px (was 1160px) with a side gutter that grows with the screen (16px on phones up to 72px). Dashboards are capped at 1180px with wider side padding.
+- "Start Free": the header button always says "Start Free" and opens the new `/start` page (it used to say "Join the pilot" while sign-up is closed). `/start` sends people to sign-up when registration is open, otherwise to the pilot waitlist.
+- The limited offer (50% off the first 3 months for founding families who upgrade within 30 days of launch) is placeholder wording for the business to confirm. It lives in `lang/en/marketing.php` (`start.offer`) and says terms are confirmed at launch.
+- Pricing: Free is gone from the page (it stays in the price book; free users start at `/start`). Pro, Elite, Genius and a group card sit in one row. The group card's mini tabs (Family, Family Plus, Teacher Pro, School) are radio buttons that CSS switches, so they work without JavaScript.
+- EdNet: the header drop-down is now a plain "EdNet" link. Main EdTech (`/ednet`), Parents, Schools and Teachers share a tab bar at the top of each page.
+- Developer: `/dev` is now a developer dashboard with its own sidebar: Overview, Demo sign-in, Environment and commands, 14 user guides from `docs/` (rendered in place by a small, escaping Markdown renderer), API reference, component gallery and status. The key gate and production 404 are unchanged.
+
+**What changed:**
+- New: `public/start.php`, `templates/partials/ednet-tabs.php`, `templates/dev-layout.php`, `public/dev/guides.php`, `public/dev/environment.php`; `dev_page()`, `dev_guides()` and `md_html()` in `includes/view_functions.php`.
+- Changed: header and nav links, pricing page, module landing and audience templates (EdNet tabs), `/dev` and `/dev/login` (dashboard layout), TechKids copy (`techkids.engage`), tokens, base, marketing and dashboard CSS, and the home and TechKids photos.
+- Tests: new `StartPageTest` and `MarkdownGuideTest`; new cases in PricingPageTest (one row, no Free, tabs), Techkids_IndexPageTest (photo hero, loop, journey) and EdnetPageTest (tabs on all four pages); HomePageTest and the dev page tests updated.
+
+**Verification:** PHPUnit 903 tests OK (33 incomplete placeholders); Playwright 17/17; smoke 80 URLs; auth smoke passed; link check 158 URLs (104 pages) all working; accessibility passed (621 page views, axe 4.10.2); architecture, docs-drift (7/7 with the database), lint, php-cs-fixer and PHPStan clean; ideal file set 0 unplanned. Screenshots checked at 1440px, in dark mode and on an iPhone 13 (no sideways scroll; the EdNet tabs wrap into a 2×2 grid on phones).
+
+---
+
 #### PL-059 — Q-fit photo from the client, corrected taekwondo belts, and a Resource Hub that ends with sample resources
 
 **Prompt (verbatim):**

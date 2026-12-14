@@ -8,9 +8,8 @@
 declare(strict_types=1);
 
 $page ??= [];
-$signupOpen = feature_on('auth.registration');
-$ctaUrl = $signupOpen ? '/register' : '/contact?topic=waitlist';
-$ctaLabel = $signupOpen ? t('common.nav.start') : t('common.nav.waitlist');
+$ctaUrl = '/start';                       // "Start free" always opens the free onboarding page
+$ctaLabel = t('common.nav.start');
 ?><!doctype html>
 <html lang="en"<?= theme_attr() ?>>
 <head>
