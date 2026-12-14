@@ -65,7 +65,8 @@
 | [PL-057](#pl-057) | keep the current prices, use your photos for now and update all db tables  | 2026-12-14 08:42 | 4 |
 | [PL-058](#pl-058) | billing is fixed, re-run the CI and then ensure the saas app can swich between dark and light theme mode easil | 2026-12-14 10:11 | 2 |
 | [PL-059](#pl-059) | Make the light theme the default for the saas and arrange the nav as Studymate, Mindgames, Techkids Resource,  | 2026-12-14 11:14 | 5 |
-| [PL-060](#pl-060) | billing is fixed, re-run the CI | 2026-12-14 12:03 | 4 |
+| [PL-060](#pl-060) | billing is fixed, re-run the CI | 2026-12-14 12:03 | 6 |
+| [PL-061](#pl-061) | billing is fixed now, re-run the CI. then  | 2026-12-14 14:38 | 3 |
 
 ---
 
@@ -7910,7 +7911,7 @@ The PL-058 commit is ready locally but not pushed yet. I'm holding the push unti
 
 After it finishes I'll push, update the PR, and write the reply. The push also starts a fresh CI run, which will show whether GitHub's billing block is really cleared.
 
-### Reply · 2026-12-14 12:29 UTC
+### Reply after a CI or GitHub notice · 2026-12-14 12:28 UTC
 
 Everything you asked for is built and pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1), and all checks pass locally. **CI still did not run.** I re-ran it, and it also started on the new push, but GitHub again stopped every job before it started: "recent account payments have failed or your spending limit needs to be increased". Please check that the payment actually went through and that the Actions spending limit is above $0 under **Settings → Billing & plans**, then re-run.
 
@@ -7945,3 +7946,68 @@ Everything you asked for is built and pushed to [zionzenith-ay-dev/iq_1#1](https
 - I also looked at screenshots: desktop, EdNet in dark mode, and phone width with no sideways scrolling.
 
 This is logged as PL-058 in `docs/PROMPT_LOG.md` and in the changelog, and the PR description is updated.
+
+### Reply after a CI or GitHub notice · 2026-12-14 12:29 UTC
+
+CI failed on both of the new commits (`3497742` and `ce060ba`), but nothing in the code was actually tested. GitHub refused to start every job with the same billing message: "recent account payments have failed or your spending limit needs to be increased." All the checks pass when run locally.
+
+I already commented on the PR about this, so I haven't added another comment. Once the billing is sorted in **Settings → Billing & plans**, re-run the jobs on `ce060ba` and they should start.
+
+---
+
+## PL-061
+
+**Prompt** (2026-12-14 14:38 UTC):
+
+> billing is fixed now, re-run the CI. then 
+>
+> Also use the following image in the Qfit page 
+>
+> remove everything in the resources page after "A library that grows with your child"
+>
+> then add the sample resources available ( eBooks, eWorkbooks, ed-tools from iqskool and also from affiliate marketing links, and software available 
+>
+> Correct the Taekwondo track in the Qfit page 
+> 	White - Bowing, stances, basic blocks and the front kick.
+> 	Yellow I & II Punches, turning kicks and the first pattern (poomsae).
+> 	Blue I & II Combinations, balance and flexibility.
+> 	Brown I & II Spinning techniques and controlled sparring in full protective gear.
+> 	Red I & II Advanced patterns, self-defence and helping teach beginners.
+> 	Black (1+) The hero level: years of steady training, earned at a formal grading.
+
+### Reply after a context continuation · 2026-12-14 14:39 UTC
+
+Waiting for the accessibility run to finish before I commit and push.
+
+### Reply after a context continuation · 2026-12-14 14:39 UTC
+
+The accessibility check is still running. I'll commit and push when it finishes.
+
+### Reply after a CI or GitHub notice · 2026-12-14 14:47 UTC
+
+These are the CI re-runs I already checked, and they failed on GitHub's billing block. I've already commented on the PR about that, so I won't add another comment. The accessibility check is still running, and I'll commit and push once it finishes.
+
+### Reply · 2026-12-14 14:57 UTC
+
+All four changes are pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1). CI still won't run, though. I re-ran both workflows on `ce060ba` at 14:39 UTC today, and GitHub refused every job with the same message as before: "recent account payments have failed or your spending limit needs to be increased." It looks like the fix hasn't reached GitHub yet. Check **Settings → Billing & plans** (the spending limit as well as the payment method), then re-run on the new commit `d0da536`.
+
+**Q-fit Academy page**
+- **Your image:** the whole chess-and-taekwondo collage is now the main photo at the top of the page, shown uncropped.
+- **Taekwondo track photo:** I cut the sparring snapshot out of your image and used it on the taekwondo card. It replaces the stock photo of an adult that I had to use before.
+- **Belts:** now exactly your list: White, Yellow I & II, Blue I & II, Brown I & II, Red I & II, Black (1+), each with your description. Green is gone and brown is added, including on the coloured strip under the top photo.
+
+**Resource Hub page**
+- Everything after "A library that grows with your child" is removed: the catalogue and its filter, the first-term journey, "How it works", the FAQ link and the closing banner.
+- A new "Sample resources" section ends the page. It has four groups (eBooks, eWorkbooks, Ed-tools and Software) with quick-jump buttons, and 16 cards in total. Each group mixes IQSkool's own titles with partner picks, apart from eWorkbooks, which has one partner pick.
+- **Sample labels:** the section says "Sample titles — the catalogue opens with the Resource Hub in mid-2027", because nothing has launched yet.
+- **Partner picks** are generic (such as "Scientific calculator" or "Block-coding studio") rather than real brands, since there are no affiliate deals yet. They also show no shop links, only "Shop link for signed-in adults only", so children never see a shopping link. The affiliate disclosure stays.
+- Individual item pages (`/resource-hub/item`) still exist. Nothing on the main page links to them any more.
+
+**Checks (all passed locally)**
+- 897 PHPUnit tests passed, with 33 placeholders for later stages.
+- All 17 browser tests passed.
+- The smoke test covered 79 pages and the sign-in smoke test passed.
+- The link check found 156 links, all working.
+- The accessibility check passed with 0 violations across 621 page views.
+- Lint and static analysis are clean.
+- On a phone-width screen the pages don't scroll sideways.
