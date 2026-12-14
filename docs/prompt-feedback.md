@@ -66,7 +66,8 @@
 | [PL-058](#pl-058) | billing is fixed, re-run the CI and then ensure the saas app can swich between dark and light theme mode easil | 2026-12-14 10:11 | 2 |
 | [PL-059](#pl-059) | Make the light theme the default for the saas and arrange the nav as Studymate, Mindgames, Techkids Resource,  | 2026-12-14 11:14 | 5 |
 | [PL-060](#pl-060) | billing is fixed, re-run the CI | 2026-12-14 12:03 | 6 |
-| [PL-061](#pl-061) | billing is fixed now, re-run the CI. then  | 2026-12-14 14:38 | 3 |
+| [PL-061](#pl-061) | billing is fixed now, re-run the CI. then  | 2026-12-14 14:38 | 6 |
+| [PL-062](#pl-062) | Use this image in the right place for tech kids and also change the image in the studymate section on the inde | 2026-12-14 15:08 | 1 |
 
 ---
 
@@ -7987,7 +7988,7 @@ The accessibility check is still running. I'll commit and push when it finishes.
 
 These are the CI re-runs I already checked, and they failed on GitHub's billing block. I've already commented on the PR about that, so I won't add another comment. The accessibility check is still running, and I'll commit and push once it finishes.
 
-### Reply · 2026-12-14 14:57 UTC
+### Reply after a CI or GitHub notice · 2026-12-14 14:47 UTC
 
 All four changes are pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1). CI still won't run, though. I re-ran both workflows on `ce060ba` at 14:39 UTC today, and GitHub refused every job with the same message as before: "recent account payments have failed or your spending limit needs to be increased." It looks like the fix hasn't reached GitHub yet. Check **Settings → Billing & plans** (the spending limit as well as the payment method), then re-run on the new commit `d0da536`.
 
@@ -8011,3 +8012,98 @@ All four changes are pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zio
 - The accessibility check passed with 0 violations across 621 page views.
 - Lint and static analysis are clean.
 - On a phone-width screen the pages don't scroll sideways.
+
+### Reply after a CI or GitHub notice · 2026-12-14 14:58 UTC
+
+CI failed again on the two new commits (`d0da536` and `1c40820`), but none of the code was tested. GitHub refused to start any job, with the same message as before: "recent account payments have failed or your spending limit needs to be increased."
+
+I've already commented on the PR about this billing problem, so I haven't added another comment. GitHub still sees the account as blocked. Check the payment method and the spending limit in **Settings → Billing & plans**. Once that's fixed, re-run the jobs on `1c40820`.
+
+### Reply after a CI or GitHub notice · 2026-12-14 14:58 UTC
+
+CI failed again on `1c40820`, and the tests never actually ran: GitHub refused to start any of the jobs because of the account's billing. I've already commented on the PR about this, so I haven't added another comment. Once billing is fixed under **Settings → Billing & plans**, re-run the jobs on `1c40820`.
+
+---
+
+## PL-062
+
+**Prompt** (2026-12-14 15:08 UTC):
+
+> Use this image  in the right place for tech kids  and also change the image in the studymate section on the index page 
+>
+> make the techkids page also attractive like the other pages that you have upgraded 
+>
+> Also give a nice background to the home Icon in the nav bar
+>
+> Now shrink the whole sass app for all pages to have space on both sides of all pages 
+>
+> In nav change "Join the Pilot" to "Start Free" - then add an onboarding page for Free Users with limited offer. Then remove free from the pricing page - bring the family plan up after the genuis plan. Then make as internam mini tabs in Family plan to switch between the family plus, Teacher Pro and  Schools, 
+>
+> in the Ednet - - - Instead of dropdown - can you make it tabs for the (parents, schools, Teachers and Main Edtech )
+>
+> Also in the for developer login - - - put the developer user guide pages and all other things in the developer dashboard
+
+### Reply · 2026-12-14 15:08 UTC
+
+Accessibility check still running. I'll continue when it finishes.
+
+### Reply · 2026-12-14 15:37 UTC
+
+Everything on your list is done and pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1) in commit `64644fd`. All checks pass locally. GitHub CI is still blocked by the billing problem; the last re-run was refused with the same message.
+
+**Your photo**
+- It's the main photo at the top of the TechKids page.
+- It also replaces the "Love to learn" sign in the home page's StudyMate section.
+
+**TechKids page**
+It now has the same layout as the other pages I upgraded:
+- the photo with three sample app cards, labelled "Sample view";
+- a "Why young makers keep coming back" section;
+- a "From first click to first portfolio" journey.
+
+The skill tracks and courses are unchanged.
+
+**Menu, home icon and page width**
+- **Home icon:** now sits on a pink-to-purple gradient circle.
+- **Side space:** every page is a little narrower, from 1,160px to 1,100px. The side margin grows with the screen, from 16px on phones to 72px on wide screens.
+- **Dashboards:** these get wider side padding too.
+
+**Start Free and the onboarding page**
+- The header button always says **Start Free** and opens a new **`/start`** page.
+- That page has:
+  - the limited offer;
+  - what the free account includes;
+  - four onboarding steps: create an account, add your learner, take a placement check, get the first week;
+  - a link to the paid plans.
+- The main button goes to sign-up while registration is open, and to the pilot waitlist until then.
+
+**Please confirm the offer.** I wrote a placeholder: *"Founding families get 50% off their first 3 months"* if they join free before launch and upgrade within 30 days of launch. The page also says "Offer terms are confirmed at launch." Send me the real offer and I'll change it; it's one line in `lang/en/marketing.php`.
+
+**Pricing**
+- The Free card is gone from the pricing page. It links to `/start` instead.
+- Pro, Elite and Genius now sit in one row, followed by a fourth card with mini tabs: **Family, Family Plus, Teacher Pro, School**.
+- The tabs switch the card's price and features. They work even with JavaScript turned off, and the 3/6/12-month toggle still works.
+
+**EdNet**
+- The drop-down is gone. "EdNet" in the menu is now a plain link.
+- Main EdTech, Parents, Schools and Teachers share a tab bar at the top of each of those pages.
+- On phones the tabs show as a 2×2 grid, so all four stay visible.
+
+**Developer dashboard**
+`/dev` is now a dashboard with its own sidebar:
+- Overview: machine facts, one-click demo sign-in, credentials and walkthroughs.
+- Demo sign-in.
+- Environment and commands.
+- 14 user guides from `docs/`, readable in place and grouped into Start here, Build, Payments and Run.
+- Links to the API reference, the component gallery and service status.
+
+It's still hidden in production and still asks for the developer key on staging.
+
+**Checks (all passed locally)**
+- 903 PHPUnit tests, plus 33 placeholders for later stages.
+- All 17 browser tests.
+- Smoke test on 80 pages, and the sign-in smoke test.
+- Link check on 158 links.
+- Accessibility check with 0 violations in 621 page views.
+- Lint, code style and static analysis clean.
+- Screenshots in light and dark mode and on a phone, with no sideways scrolling.
