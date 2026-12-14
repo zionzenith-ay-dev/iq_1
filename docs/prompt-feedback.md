@@ -69,7 +69,8 @@
 | [PL-061](#pl-061) | billing is fixed now, re-run the CI. then  | 2026-12-14 14:38 | 6 |
 | [PL-062](#pl-062) | Use this image in the right place for tech kids and also change the image in the studymate section on the inde | 2026-12-14 15:08 | 4 |
 | [PL-063](#pl-063) | Remove the "The course library" section from the Techkids page. Then each course has a separate cost so remove | 2026-12-14 15:39 | 9 |
-| [PL-064](#pl-064) | In the ednet page - can you merge the tabs to make it easier use ednet page retain all hero sections and what  | 2026-12-14 16:18 | 4 |
+| [PL-064](#pl-064) | In the ednet page - can you merge the tabs to make it easier use ednet page retain all hero sections and what  | 2026-12-14 16:18 | 7 |
+| [PL-065](#pl-065) | Confirm the hourly rates as proposed | 2026-12-14 19:30 | 0 |
 
 ---
 
@@ -8266,7 +8267,7 @@ CI failed for the same account billing block as before, not because of the code.
 
 These are the same billing-blocked jobs, and I've already commented about that, so there's nothing to do here. Still waiting for the accessibility run.
 
-### Reply · 2026-12-14 16:55 UTC
+### Reply after a context continuation · 2026-12-14 16:55 UTC
 
 All four parts of PL-062 are built and pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1). The PR description is updated. The GitHub CI is still blocked by the account billing problem, so every check below was run here.
 
@@ -8309,3 +8310,68 @@ Bookings are saved to the database with a TB- reference. The server works out th
 - Architecture check, docs drift, lint, PHP-CS-Fixer and PHPStan
 
 The accessibility check covered 645 page views and found 3 failures. All three were the Facebook button's colour contrast on the new media page. I darkened the blue and re-checked the three affected pages (light and dark, desktop and phone), and they pass. I didn't re-run the full accessibility check. I also tested a Q-fit registration and a tutor booking in a real browser: both were saved correctly, and the booking total matched the estimate on screen.
+
+### Reply after a CI or GitHub notice · 2026-12-14 16:56 UTC
+
+CI failed again on the last two commits on [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1), but nothing in the code caused it. GitHub never started the jobs. Each one I checked says "recent account payments have failed or your spending limit needs to be increased".
+
+That is the same billing problem I already commented about on the PR, so I didn't comment again or push anything. All the checks I ran here for these changes still stand.
+
+To get CI running again, fix the payment or raise the spending limit under Billing & plans in your GitHub settings. After that, re-run the workflows or push any new commit.
+
+### Reply after a CI or GitHub notice · 2026-12-14 16:56 UTC
+
+One more CI job failed on [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1): the secret scan, in the same workflow run as the jobs I checked, which GitHub didn't start because of the account billing problem. It's that billing problem again, not a leaked secret. I've already commented on the PR about it, so I didn't post again or push anything.
+
+---
+
+## PL-065
+
+**Prompt** (2026-12-14 19:30 UTC):
+
+> Confirm the hourly rates as proposed
+>
+> correct the composer migrate  error 
+> C:\xampp_2a\htdocs\w\2_26_q\2b_iq>composer migrate
+> {"ts":"2026-12-14T12:42:58+00:00","level":"error","msg":"uncaught_exception","request_id":"950ccad5ef870a20","type":"PDOException","message":"SQLSTATE[HY000]: General error: 1030 Got error 194 \"Tablespace is missing for a table\" from storage engine InnoDB","file":"\\includes\\db_functions.php","line":67}
+> PDOException: SQLSTATE[HY000]: General error: 1030 Got error 194 "Tablespace is missing for a table" from storage engine InnoDB in C:\xampp_2a\htdocs\w\2_26_q\2b_iq\includes\db_functions.php:67
+> Stack trace:
+> #0 C:\xampp_2a\htdocs\w\2_26_q\2b_iq\includes\db_functions.php(67): PDO->prepare('SELECT version,...')
+> #1 C:\xampp_2a\htdocs\w\2_26_q\2b_iq\scripts\db-migrate.php(78): db_all('SELECT version,...')
+> #2 {main}
+> Script @php scripts/db-migrate.php handling the migrate event returned with error code 1
+
+_No finished reply recorded._
+
+### Reply · 2026-12-14 19:34 UTC
+
+Both are done and pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1).
+
+**The migrate error is a damaged local database, not a code bug.** MariaDB error 1030 / 194 means it still lists a table, here `sys_migrations`, but that table's data file in `xampp\mysql\data\<your database>` is gone. This usually happens after the XAMPP data folder was copied or restored, or MySQL stopped mid-write. Code can't bring back the missing file, so the fix is to rebuild your local database. Pull the branch and run:
+
+```bash
+composer db:reset -- --yes
+```
+
+```bash
+composer migrate
+```
+
+```bash
+composer seed-demo
+```
+
+`db:reset` is a new command. It deletes every row in your local database and creates it again, empty, so `migrate` and `seed-demo` can rebuild everything, demo accounts included. It runs only when `APP_ENV` is `local` or `testing`, and does nothing without `--yes`.
+
+If `db:reset` can't drop the database, it says so. Then stop MySQL in the XAMPP Control Panel, delete only the `xampp\mysql\data\<your database>` folder, start MySQL and run the three commands again.
+
+From now on, `composer migrate` prints this explanation and the fix instead of a stack trace. I made the same error happen on a throwaway database here by deleting that table's data file. `migrate` showed the new message, and `db:reset`, `migrate` and `seed-demo` rebuilt the database. The steps are also in `docs/local-setup.md` §6.
+
+**Hourly rates are confirmed.** The amounts are unchanged:
+- Online base rate: ₦2,500 (Elementary), ₦3,000 (Junior), ₦3,500 (Senior) and ₦5,000 (A-level).
+- Extra per hour: ₦500 for Maths and Commercial subjects, ₦1,000 for Science.
+- Home visits: ₦1,500 more per hour.
+
+I removed the "proposed" wording from the code, the docs and `/get-a-tutor`. The note under the rate table now says prices are per hour in naira and that you pay only after we confirm the tutor and times. One file still says "proposed": the comment in migration 243. That migration has already been applied, and applied migrations are never edited.
+
+**Checks:** PHPUnit (922 tests), smoke test (81 URLs), architecture check, docs drift, lint, PHP-CS-Fixer and PHPStan all pass. GitHub CI is still blocked by the billing problem.
