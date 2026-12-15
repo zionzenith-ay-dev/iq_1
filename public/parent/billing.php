@@ -22,7 +22,7 @@ dashboard_page('/parent/billing', function (array $user): void {
       <div class="child-card__actions">
         <?php foreach ($plans as $p): $three = catalog_price($p, 'month', 3); ?>
           <a class="btn btn--<?= $p['tier'] === $plan['tier'] ? 'primary' : 'secondary' ?> btn--sm" href="/checkout?type=plan&amp;code=<?= e($p['code']) ?>&amp;months=3&amp;learner[]=<?= e($c['id']) ?>">
-            <?= e(($p['tier'] === $plan['tier'] ? t('billing.renew') . ' ' : '') . $p['name']) ?> · <?= e(t('billing.from', ['amount' => format_money($three['amount_minor'] ?? 0)])) ?></a>
+            <?= e(($p['tier'] === $plan['tier'] ? t('billing.renew') . ' ' : '') . $p['name']) ?> · <?= t_money('billing.from', ['amount' => (int) ($three['amount_minor'] ?? 0)]) ?></a>
         <?php endforeach; ?>
       </div>
     </article>
@@ -32,7 +32,7 @@ dashboard_page('/parent/billing', function (array $user): void {
       <p class="form-actions"><?php foreach ($bundles as $b): $three = catalog_price($b, 'month', 3);
           if (count($children) < (int) $b['min_learners']) { continue; } ?>
         <a class="btn btn--secondary" href="/checkout?type=plan&amp;code=<?= e($b['code']) ?>&amp;months=3<?php foreach (array_slice($children, 0, (int) $b['max_learners']) as $c): ?>&amp;learner[]=<?= e($c['id']) ?><?php endforeach; ?>">
-          <?= e(t('billing.buy_bundle', ['plan' => $b['name']])) ?> · <?= e(t('billing.from', ['amount' => format_money($three['amount_minor'] ?? 0)])) ?></a>
+          <?= e(t('billing.buy_bundle', ['plan' => $b['name']])) ?> · <?= t_money('billing.from', ['amount' => (int) ($three['amount_minor'] ?? 0)]) ?></a>
       <?php endforeach; ?></p></section>
   <?php endif; ?>
 <?php });

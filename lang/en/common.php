@@ -6,6 +6,7 @@ return [
     'brand' => 'IQSkool',
     'tagline' => 'Learn, practise, compete and teach better — in one safe account.',
     'skip_to_content' => 'Skip to main content',
+    'announcements' => ['label' => 'Announcements', 'pause' => 'Pause announcements', 'play' => 'Play announcements', 'next' => 'Next announcement', 'count' => '(announcement {n} of {total})'],
     'nav' => [
         'label' => 'Main navigation', 'menu' => 'Menu', 'pricing' => 'Pricing',
         'studymate' => 'StudyMate', 'mindgames' => 'MindGames',
@@ -18,7 +19,7 @@ return [
         'login' => 'Log in', 'dashboard' => 'My dashboard', 'start' => 'Start Free', 'waitlist' => 'Join the pilot', 'search' => 'Search',
         'theme_dark' => 'Switch to dark mode', 'theme_light' => 'Switch to light mode', 'theme' => 'Colour theme',
         'home' => 'Home', 'techkids' => 'TechKids', 'resources' => 'Resources',
-        'social' => 'Follow IQSkool', 'social_on' => 'IQSkool on {network} (opens a new tab)',
+        'social' => 'Follow IQSkool', 'social_on' => 'IQSkool on {network} (opens a new tab)', 'cart' => 'Your cart', 'cart_count' => 'Your cart, {n} item(s)',
     ],
     'modules' => [
         'studymate' => ['name' => 'StudyMate', 'tagline' => 'Top your class', 'description' => 'Personalised practice for Elementary, Middle School, High School and A-Level.'],

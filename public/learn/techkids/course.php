@@ -60,7 +60,7 @@ dashboard_page('/learn/techkids/course', function (array $user): void {
         return;
     }
     if ($module !== null) {   // locked module
-        echo '<p class="alert alert--warning">' . e(t('learner.tk_locked', ['fee' => $fee])) . '</p>';
+        echo '<p class="alert alert--warning">' . t_money('learner.tk_locked', ['fee' => (int) $c['fee_minor']]) . '</p>';
     }
     $mods = techkids_modules($slug);
     $pct = $content ? (int) round(100 * count($done) / count($content['modules'])) : 0; ?>
@@ -69,7 +69,7 @@ dashboard_page('/learn/techkids/course', function (array $user): void {
       <h2 class="panel__title"><?= e($c['title']) ?></h2><p class="muted"><?= e($c['summary']) ?></p>
       <p><small><?= e(t('learner.runtime')) ?>: <?= e($c['runtime']) ?></small></p></div>
     <div class="hero-stats"><?php if ($content): ?><?= svg_progress($pct, t('learner.progress', ['pct' => $pct])) ?><p><strong><?= e(t('learner.progress', ['pct' => $pct])) ?></strong></p><?php endif; ?>
-      <p><?= e($inc ? t('learner.tk_owned') : t('learner.tk_taster', ['fee' => $fee])) ?></p>
+      <p><?= $inc ? e(t('learner.tk_owned')) : t_money('learner.tk_taster', ['fee' => (int) ($c['fee_minor'] ?? 0)]) ?></p>
       <?php if (!$inc && $canBuy && $fee !== ''): ?><form method="post" action="/handlers/cart"><?= csrf_field() ?><input type="hidden" name="action" value="add"><input type="hidden" name="course" value="<?= e($slug) ?>"><input type="hidden" name="return" value="/cart">
         <button class="btn btn--primary btn--sm" type="submit"><?= icon('cart') ?> <?= e(t('learner.tk_add')) ?></button></form>
       <?php elseif (!$inc): ?><small class="muted"><?= e(t('learner.tk_ask_parent')) ?></small><?php endif; ?></div>
@@ -91,7 +91,7 @@ dashboard_page('/learn/techkids/course', function (array $user): void {
   <section class="panel"><h2 class="panel__title"><?= e(t('learner.price_title')) ?></h2>
     <ul class="feature-list">
       <li class="feature-list__item"><?= icon('gift') ?><span><strong><?= e(t('learner.price_free')) ?></strong> <?= e(t('learner.price_free_course')) ?></span></li>
-      <?php if ($fee !== ''): ?><li class="feature-list__item"><?= icon('tag') ?><span><strong><?= e(t('learner.tk_fee', ['fee' => $fee])) ?></strong> <?= e(t('learner.tk_fee_note')) ?></span></li><?php endif; ?>
+      <?php if ($fee !== ''): ?><li class="feature-list__item"><?= icon('tag') ?><span><strong><?= t_money('learner.tk_fee', ['fee' => (int) $c['fee_minor']]) ?></strong> <?= e(t('learner.tk_fee_note')) ?></span></li><?php endif; ?>
     </ul>
     <?php if ($inc): ?><p class="alert alert--success"><?= e(t('learner.tk_owned')) ?></p><?php endif; ?>
     <?php if (!empty($mods['coming_later'])): ?><h3><?= e(t('learner.coming_later')) ?></h3>

@@ -21,7 +21,7 @@ foreach (CART_PLANS as $code) {
     }
 }
 
-public_page(['key' => 'cart', 'title' => t('marketing.cart.meta.title'), 'description' => t('marketing.cart.meta.description'), 'js' => ['currency'], 'noindex' => true],
+public_page(['key' => 'cart', 'title' => t('marketing.cart.meta.title'), 'description' => t('marketing.cart.meta.description'), 'noindex' => true],
     function () use ($cart, $summary, $plans): void { $k = 'marketing.cart'; $empty = $summary['courses'] === [] && $summary['plan'] === null; ?>
 <section class="section"><div class="container cart-page">
   <div class="pricing-head">

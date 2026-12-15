@@ -24,7 +24,7 @@ public_page(['key' => 'techkids-course', 'title' => $course['title'] . ' — Tec
   <table class="table"><tbody>
     <tr><th scope="row"><?= e(t('marketing.course.ages')) ?></th><td><?= e($course['min_age']) ?>–<?= e($course['max_age']) ?></td></tr>
     <tr><th scope="row"><?= e(t('marketing.course.plan')) ?></th><td><?= e(t('common.tiers.' . $course['tier'])) ?></td></tr>
-    <?php if (($fee = techkids_fee_label($course['fee_minor'] ?? null)) !== ''): ?><tr><th scope="row"><?= e(t('marketing.techkids.fee_label')) ?></th><td><strong><?= e($fee) ?></strong> <span class="muted"><?= e(t('marketing.techkids.fee_note')) ?></span></td></tr><?php endif; ?>
+    <?php if (($fee = techkids_fee_label($course['fee_minor'] ?? null)) !== ''): ?><tr><th scope="row"><?= e(t('marketing.techkids.fee_label')) ?></th><td><strong><?= money_html((int) $course['fee_minor']) ?></strong> <span class="muted"><?= e(t('marketing.techkids.fee_note')) ?></span></td></tr><?php endif; ?>
     <?php if ($course['duration_weeks']): ?><tr><th scope="row"><?= e(t('marketing.course.duration')) ?></th><td><?= e(t('marketing.course.weeks', ['n' => $course['duration_weeks']])) ?></td></tr><?php endif; ?>
     <tr><th scope="row"><?= e(t('marketing.course.runtime')) ?></th><td><?= e($course['runtime']) ?></td></tr>
   </tbody></table>
@@ -37,7 +37,7 @@ public_page(['key' => 'techkids-course', 'title' => $course['title'] . ' — Tec
   <?php endforeach; ?>
   <?php if (($fee = techkids_fee_label($course['fee_minor'] ?? null)) !== ''): ?>
     <div class="card card--feature"><h2 class="card__title"><?= e(t('learner.price_title')) ?></h2>
-      <p class="course-fee"><strong><?= e($fee) ?></strong> <span class="muted"><?= e(t('marketing.techkids.fee_note')) ?></span></p>
+      <p class="course-fee"><strong><?= money_html((int) $course['fee_minor']) ?></strong> <span class="muted"><?= e(t('marketing.techkids.fee_note')) ?></span></p>
       <p><?= e(t('learner.price_free') . ' ' . t('learner.price_free_course')) ?></p>
       <p><a href="/pricing#course-fees"><?= e(t('marketing.techkids.fees.link')) ?></a></p></div>
   <?php endif; ?>

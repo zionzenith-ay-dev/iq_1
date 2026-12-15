@@ -47,7 +47,7 @@ dashboard_page('/school/billing', function (array $user): void {
     $seats = school_seats($org['id']); ?>
   <section class="panel"><h2 class="panel__title"><?= e(t('school.bl_title')) ?> — <?= e($org['name']) ?></h2><p class="muted"><?= e(t('school.bl_lead')) ?></p>
     <div class="grid grid--3 stats">
-      <div class="stat"><span class="stat__value"><?= e($price ? format_money((int) $price['amount_minor']) : '—') ?></span><span class="stat__label"><?= e(t('school.bl_price')) ?></span></div>
+      <div class="stat"><span class="stat__value"><?= $price ? money_html((int) $price['amount_minor']) : '—' ?></span><span class="stat__label"><?= e(t('school.bl_price')) ?></span></div>
       <div class="stat"><span class="stat__value"><?= e((string) $seats['assigned']) ?></span><span class="stat__label"><?= e(t('school.se_assigned')) ?></span></div>
       <div class="stat"><span class="stat__value"><?= e((string) $seats['free']) ?></span><span class="stat__label"><?= e(t('school.se_free')) ?></span></div>
     </div>

@@ -27,7 +27,7 @@ dashboard_page('/parent/mentoring', function (array $user): void {
     <?php foreach ($subs as $s): ?>
       <li class="row-card row-card--block"><p><strong><?= e($s['title']) ?></strong> · <?= e((string) $s['learner_name']) ?> — <?= e($s['tutor_name']) ?>
         <span class="chip"><?= e(t('mentoring.statuses.' . $s['status'])) ?></span></p>
-        <p class="muted"><?= e(t('mentoring.plan_line', ['hours' => $s['hours_per_month'], 'months' => $s['months'], 'rate' => format_money((int) $s['hourly_rate_minor']), 'total' => format_money((int) $s['total_minor'])])) ?>
+        <p class="muted"><?= t_money('mentoring.plan_line', ['rate' => (int) $s['hourly_rate_minor'], 'total' => (int) $s['total_minor']], ['hours' => $s['hours_per_month'], 'months' => $s['months']]) ?>
           <?php if ($s['status'] !== 'pending_payment'): ?> · <?= e(t('mentoring.hours_used', ['used' => round((int) $s['minutes_done'] / 60, 1), 'booked' => round((int) $s['minutes_booked'] / 60, 1), 'of' => (int) $s['hours_per_month'] * (int) $s['months']])) ?><?php endif; ?></p>
         <?php if ($s['status'] === 'pending_payment'): ?><div class="topic-row__actions">
           <a class="btn btn--primary btn--sm" href="/checkout?type=mentoring&amp;booking=<?= e($s['id']) ?>"><?= e(t('market.pay_now')) ?></a>
@@ -53,7 +53,7 @@ dashboard_page('/parent/mentoring', function (array $user): void {
           <span class="chip"><?= e(t('mentoring.audiences.' . $o['audience'])) ?></span></span></div>
         <p><strong><?= e($o['tutor_name']) ?></strong><?= $o['headline'] ? ' — ' . e($o['headline']) : '' ?></p>
         <p class="muted"><?= e(mb_strimwidth((string) $o['description'], 0, 360, '…')) ?></p>
-        <p><strong><?= e(t('mentoring.per_hour', ['amount' => format_money((int) $o['hourly_rate_minor'])])) ?></strong> · <?= e(t('mentoring.session_len', ['n' => $o['session_minutes']])) ?><?= $o['subject'] ? ' · ' . e($o['subject']) : '' ?>
+        <p><strong><?= t_money('mentoring.per_hour', ['amount' => (int) $o['hourly_rate_minor']]) ?></strong> · <?= e(t('mentoring.session_len', ['n' => $o['session_minutes']])) ?><?= $o['subject'] ? ' · ' . e($o['subject']) : '' ?>
           · <?= e(t('mentoring.places', ['n' => max(0, (int) $o['max_mentees'] - (int) $o['mentees'])])) ?></p>
         <?php if (!$full && $children !== []): ?>
         <form class="report-controls" method="post" action="/handlers/mentoring-subscribe"><?= csrf_field() ?><input type="hidden" name="offer" value="<?= e($o['id']) ?>">

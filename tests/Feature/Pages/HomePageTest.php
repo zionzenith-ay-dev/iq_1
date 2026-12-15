@@ -22,7 +22,7 @@ final class HomePageTest extends PageTestCase
     {
         $html = $this->assertHtmlPage($this->page('/'), 200, self::copy('marketing.home.meta.title'));
         foreach (['hero.title', 'hero.subtitle', 'hero.badge', 'partner.cta', 'stats_title', 'regions.lead', 'studymate.title', 'techkids.title',
-                  'courses.title', 'tracks.title', 'promises.title',
+                  'courses.title', 'promises.title',
                   'why.title', 'audiences.title', 'cta_title'] as $k) {
             $this->assertStringContainsString(self::copy("marketing.home.$k"), $html, $k);
         }
@@ -63,20 +63,20 @@ final class HomePageTest extends PageTestCase
             $this->assertFileExists(dirname(__DIR__, 3) . "/public/assets/img/home/$key.jpg", "run scripts/fetch-course-images.php for $key");
             $this->assertMatchesRegularExpression('#<img[^>]*src="/assets/img/home/' . $key . '\.jpg"[^>]*data-fallback="/assets/img/home/' . $key . '\.svg"#', $html);
         }
+        foreach (['studymate', 'techkids'] as $own) {
+            $this->assertNull(config("home_photos.$own"), "the $own photo is IQSkool’s own image, not fetched");
+            $this->assertMatchesRegularExpression('#<img[^>]*src="/assets/img/home/' . $own . '\.jpg"#', $html);
+        }
         $this->assertStringNotContainsString('class="faq__item"', $html, 'questions live on /faq');
         $this->assertStringContainsString('href="/faq#home"', $html);
     }
 
-    public function test_twelve_skill_tracks_with_photos(): void
+    public function test_skill_tracks_section_is_not_on_the_home_page(): void
     {
         $html = $this->page('/')['html'];
-        $section = substr($html, (int) strpos($html, 'id="tracks"'), (int) strpos($html, 'home-trust') - (int) strpos($html, 'id="tracks"'));
-        $this->assertSame(12, substr_count($section, 'class="track-card"'));
-        foreach (array_slice(array_keys(techkids_tracks()), 0, 12) as $key) {
-            $this->assertStringContainsString('id="track-' . $key . '"', $section);
-            $this->assertStringContainsString('src="' . e(techkids_track_image($key)) . '"', $section);
-        }
-        $this->assertStringContainsString('href="/techkids#tracks"', $section);
+        $this->assertStringNotContainsString('id="tracks"', $html, 'the TechKids skill tracks live on /techkids (PL-066)');
+        $this->assertStringNotContainsString('class="track-card"', $html);
+        $this->assertStringNotContainsString('Popular TechKids skill tracks', $html);
     }
 
     public function test_regions_include_the_diaspora(): void
@@ -148,7 +148,8 @@ final class HomePageTest extends PageTestCase
         sort($sorted);
         $this->assertSame($sorted, $at, 'order: StudyMate, MindGames, TechKids, Resources, EdNet, Pricing');
         $bar = substr($html, (int) strpos($html, 'class="social-bar"'), 3000);
-        $this->assertMatchesRegularExpression('#social-bar__link--search" href="/search"[^>]*>.*?</a>\s*</(nav|div|aside)>#s', $bar, 'search is the last icon in the social bar');
+        $this->assertMatchesRegularExpression('#social-bar__link--search" href="/search"[^>]*>.*?</a>\s*<a class="social-bar__link social-bar__link--cart" href="/cart"[^>]*>.*?i-cart.*?</a>\s*</nav>#s', $bar, 'the cart is the last icon in the social bar, right after search');
+        $this->assertStringNotContainsString('social-bar__badge', $bar, 'no count badge while the cart is empty');
         $this->assertStringNotContainsString('nav-menu', $header, 'no EdNet drop-down: its pages switch with tabs');
         $this->assertStringContainsString('href="/ednet">' . e(self::copy('common.nav.ednet_lab')) . '</a>', $header);
         $this->assertStringContainsString('class="site-nav__icon site-nav__icon--home" href="/"', $header, 'home icon has its own background');

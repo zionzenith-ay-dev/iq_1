@@ -69,3 +69,49 @@ function format_date(string $utc, string $format = 'j M Y'): string
     $dt = new DateTimeImmutable($utc, new DateTimeZone('UTC'));
     return $dt->setTimezone(new DateTimeZone((string) config('app.timezone'))) ->format($format);
 }
+
+/**
+ * A naira amount that follows the visitor's currency menu (public/assets/js/currency.js). Without JavaScript, or with
+ * naira chosen, it reads as naira. $keepNaira: the naira stays and "(≈ $12)" is added after it — for checkout,
+ * receipts-to-be and anything that states what will actually be charged. PL-064 · PL-066
+ */
+function money_html(int $minor, bool $keepNaira = false): string
+{
+    return '<span data-money="' . $minor . '"' . ($keepNaira ? ' data-money-keep' : '') . '>' . e(format_money($minor)) . '</span>';
+}
+
+/**
+ * t() for a sentence that contains amounts: the sentence is escaped and each amount in $money (kobo) becomes a
+ * money_html() span, so it follows the currency menu. Example: t_money('billing.from', ['amount' => 1350000]).
+ */
+function t_money(string $key, array $money, array $vars = [], bool $keepNaira = false): string
+{
+    $tokens = [];
+    foreach ($money as $name => $minor) {
+        $tokens["\u{E000}{$name}\u{E000}"] = money_html((int) $minor, $keepNaira);
+        $vars[$name] = "\u{E000}{$name}\u{E000}";
+    }
+    return strtr(e(t($key, $vars)), $tokens);
+}
+
+/**
+ * Escapes copy that states prices in naira ("Pro (₦4,500) …") and wraps each amount in a money_html() span, so
+ * fixed sentences in lang files follow the currency menu too. Only "₦" followed by digits is touched.
+ */
+function money_text(string $text, bool $keepNaira = false): string
+{
+    return (string) preg_replace_callback('/₦(\d{1,3}(?:,\d{3})*|\d+)(?:\.(\d{2}))?/u',
+        fn ($m) => money_html((int) str_replace(',', '', $m[1]) * 100 + (int) ($m[2] ?? 0), $keepNaira), e($text));
+}
+
+/** Currencies for the currency menu: code => [label, naira per unit, locale] (config/currency.php). */
+function display_currencies(): array
+{
+    return (array) config('currency.currencies', []);
+}
+
+/** The menu's rates as JSON for a data attribute: {"USD": [1397, "en-US"], …}. */
+function currency_rates_json(): string
+{
+    return (string) json_encode(array_map(fn ($c) => [(float) $c[1], (string) $c[2]], display_currencies()));
+}

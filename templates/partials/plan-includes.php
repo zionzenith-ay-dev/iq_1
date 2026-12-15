@@ -11,11 +11,11 @@ $tiers = array_slice(['pro', 'elite', 'genius'], array_search($tier, ['pro', 'el
   <ul class="feature-list">
     <li class="feature-list__item"><?= icon('gift') ?><span><strong><?= e(t('learner.price_free')) ?></strong> <?= e(t('learner.price_free_' . $kind)) ?></span></li>
     <?php foreach ($tiers as $tr): $p = plan_price_summary($tr); if ($p === null) { continue; } ?>
-      <li class="feature-list__item"><?= icon('star') ?><span><strong><?= e($p['name']) ?></strong> — <?= e(t('learner.price_monthly', ['amount' => format_money($p['monthly'])])) ?>
-        <small class="muted"><?= e(implode(' · ', array_map(fn ($m, $a) => t('learner.price_term', ['n' => $m, 'amount' => format_money($a)]), array_keys($p['terms']), $p['terms']))) ?></small>
+      <li class="feature-list__item"><?= icon('star') ?><span><strong><?= e($p['name']) ?></strong> — <?= t_money('learner.price_monthly', ['amount' => (int) $p['monthly']]) ?>
+        <small class="muted"><?= implode(' · ', array_map(fn ($m, $a) => t_money('learner.price_term', ['amount' => (int) $a], ['n' => $m]), array_keys($p['terms']), $p['terms'])) ?></small>
         <br><small><?= e(t('learner.price_opens_' . $kind)) ?></small></span></li>
     <?php endforeach; ?>
-    <?php if ($tier === 'pro'): ?><li class="feature-list__item"><?= icon('users') ?><span><?= e(t('learner.price_family')) ?></span></li><?php endif; ?>
+    <?php if ($tier === 'pro'): ?><li class="feature-list__item"><?= icon('users') ?><span><?= money_text(t('learner.price_family')) ?></span></li><?php endif; ?>
   </ul>
   <?php if ($included): ?><p class="alert alert--success"><?= e(t('learner.included')) ?></p>
   <?php elseif ($upgrade): ?><p><a class="btn btn--primary" href="<?= e($upgrade) ?>"><?= e(t('learner.upgrade')) ?></a></p>

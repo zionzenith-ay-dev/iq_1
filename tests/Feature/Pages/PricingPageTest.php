@@ -75,4 +75,24 @@ final class PricingPageTest extends PageTestCase
         $this->assertMatchesRegularExpression('#<div class="fee-table" role="region" aria-labelledby="h-course-fees" tabindex="0">#', $html, 'the scrolling table is keyboard reachable');
         $this->assertStringNotContainsString(e('Each course is included in the matching plan'), $html);
     }
+
+    public function test_tutoring_section_shows_from_prices(): void
+    {
+        $html = $this->page('/pricing')['html'];
+        $at = (int) strpos($html, 'id="tutoring"');
+        $this->assertGreaterThan((int) strpos($html, 'id="course-fees"'), $at, 'after the course fees');
+        $section = substr($html, $at, (int) strpos($html, '</section>', $at) - $at);
+        foreach (t_list('marketing.pricing.support.items') as $code => $it) {
+            $this->assertStringContainsString('support-prices__item--' . $code, $section);
+            $this->assertStringContainsString('href="' . e($it['href']) . '"', $section);
+        }
+        if (db_available()) {
+            $from = tutoring_from_prices();
+            foreach (['tutor_hour', 'group_month', 'private_month', 'special_month', 'mentoring_hour'] as $k) {
+                $this->assertIsInt($from[$k], $k);
+                $this->assertStringContainsString(money_html($from[$k]), $section, "$k follows the currency menu");
+            }
+            $this->assertLessThan($from['private_month'], $from['group_month'], 'a group class costs less than a private one');
+        }
+    }
 }

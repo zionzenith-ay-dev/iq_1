@@ -64,4 +64,13 @@ final class Studymate_IndexPageTest extends PageTestCase
             }
         }
     }
+
+    public function test_studymate_photos_are_iqskools_own(): void
+    {
+        $html = $this->page('/studymate')['html'];
+        foreach (['studymate', 'studymate-inside'] as $key) {
+            $this->assertNull(config("page_photos.$key"), "$key is IQSkool’s own image, not fetched");
+            $this->assertMatchesRegularExpression('#<img[^>]*src="/assets/img/pages/' . $key . '\.jpg"[^>]*data-fallback="/assets/img/pages/' . $key . '\.svg"#', $html);
+        }
+    }
 }

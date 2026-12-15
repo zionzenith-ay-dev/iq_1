@@ -61,6 +61,7 @@ $tel = preg_replace('/[^+0-9]/', '', str_replace('(0)', '', $phone));   // +234 
   </div>
   <div class="container site-footer__bottom">
     <p><?= e(t('common.footer.copyright', ['year' => gmdate('Y')])) ?> · <?= e(t('common.footer.powered')) ?></p>
+    <?php view('partials/currency-picker', ['id' => 'currency-select-footer', 'compact' => true]); ?>
     <nav aria-label="<?= e(t('common.footer.legal')) ?>">
       <ul class="site-footer__legal">
         <li><a href="/legal/terms"><?= e(t('common.footer.terms')) ?></a></li><li><a href="/legal/privacy"><?= e(t('common.footer.privacy')) ?></a></li>

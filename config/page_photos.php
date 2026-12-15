@@ -4,15 +4,14 @@
  * `php scripts/fetch-course-images.php` copies them into public/assets/img/pages/<key>.jpg so visitors' browsers never
  * contact Unsplash; until then the page loads them from images.unsplash.com. If a photo cannot load, the page shows
  * the matching illustration (public/assets/img/pages/<key>.svg). Shown by page_photo() in includes/view_functions.php.
- * qfit-hero and qfit-taekwondo are IQSkool's own images (committed under public/assets/img/pages/), so they are not listed.
+ * qfit-hero, qfit-taekwondo, studymate and studymate-inside are IQSkool's own images (committed under public/assets/img/pages/),
+ * so they are not listed.
  */
 declare(strict_types=1);
 
 $u = static fn (string $id): string => "https://images.unsplash.com/photo-$id?w=900&h=650&fit=crop";
 
 return [
-    'studymate' => $u('1588072432836-e10032774350'),      // children working at their desks in a bright classroom
-    'studymate-inside' => $u('1503676260728-1c00da094a0b'), // an apple on a stack of books beside ABC blocks and pencils
     'mindgames' => $u('1604948501466-4e9c339b9c24'),      // a chess king toppling on the board
     'resources' => $u('1497633762265-9d179a990aa6'),      // a colourful stack of books
     'ednet' => $u('1501504905252-473c47e087f8'),          // a laptop, notebook and coffee on a desk

@@ -3691,6 +3691,23 @@ ALTER TABLE bil_invoice_lines
 ALTER TABLE bil_invoice_lines DROP CONSTRAINT chk_bil_invoice_lines_item_type;
 ALTER TABLE bil_invoice_lines ADD CONSTRAINT chk_bil_invoice_lines_item_type CHECK (item_type IN ('plan','course','resource','tutoring','seat','etutoring','mentoring','techkids'));
 
+-- 246_create_ntf_announcements
+CREATE TABLE IF NOT EXISTS ntf_announcements (
+  id CHAR(36) PRIMARY KEY,
+  message VARCHAR(240) NOT NULL,
+  link_url VARCHAR(300) NOT NULL DEFAULT '',
+  link_text VARCHAR(60) NOT NULL DEFAULT '',
+  tone VARCHAR(10) NOT NULL DEFAULT 'info' CHECK (tone IN ('info','promo','alert')),
+  priority SMALLINT NOT NULL DEFAULT 0,
+  starts_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  ends_at DATETIME(3) NULL,
+  status VARCHAR(10) NOT NULL DEFAULT 'active' CHECK (status IN ('active','archived')),
+  created_by CHAR(36) NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  KEY ix_nan_live (status, starts_at, ends_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 -- Mark these migrations as applied
 INSERT INTO sys_migrations (version, name, checksum) VALUES
   ('001', '001_create_sys_migrations', '5abb5fc363557394c78e7a0c7678f5b588d6bd4ff8998f158affb8f20e6258f4'),
@@ -3937,4 +3954,5 @@ INSERT INTO sys_migrations (version, name, checksum) VALUES
   ('242', '242_create_qf_registrations', 'b94162d8574b952bd6b57fd108b3934ecf12243a9aa6e6278e0b33fb54bc78fb'),
   ('243', '243_create_en_class_rates', '42c17236153d0129814b0e33267a4cc9d7ce662b465c0322993e0310e00ad487'),
   ('244', '244_create_en_class_bookings', 'f3c3273b50d23882e4258ef568904397003601ede12bf10dc06a6457b4a69004'),
-  ('245', '245_alter_bil_invoice_lines_techkids', '19807aaaf4440295b1ea293133399749fc1be10a4532cde6b83ace57acd4df42');
+  ('245', '245_alter_bil_invoice_lines_techkids', '19807aaaf4440295b1ea293133399749fc1be10a4532cde6b83ace57acd4df42'),
+  ('246', '246_create_ntf_announcements', 'aec7603b238eb157ed87339d562bdc11a084449511ecca70d5c8639b01f986b2');

@@ -45,7 +45,7 @@ if ($engage) { view('partials/journey', ['c' => $engage]); } ?>
   <div><?php view('partials/section-head', ['title' => t('marketing.module.how_title')]); view('partials/steps', ['items' => t_list("$k.how")]); ?></div>
   <div>
     <?php view('partials/section-head', ['title' => t('marketing.module.outcomes_title')]); view('partials/checklist', ['items' => t_list("$k.outcomes")]); ?>
-    <?php if (is_string(trans_raw("$k.plans"))): ?><h3><?= e(t('marketing.module.plans_title')) ?></h3><p><?= e(t("$k.plans")) ?></p>
+    <?php if (is_string(trans_raw("$k.plans"))): ?><h3><?= e(t('marketing.module.plans_title')) ?></h3><p><?= money_text(t("$k.plans")) ?></p>
     <?php elseif (is_array(trans_raw("$k.fees"))): ?><h3><?= e(t("$k.fees.title")) ?></h3><p><?= e(t("$k.fees.text")) ?> <a href="<?= e(t("$k.fees.href")) ?>"><?= e(t("$k.fees.link")) ?></a></p><?php endif; ?>
     <?php if (is_string(trans_raw("$k.safety"))): ?><h3><?= e(t('marketing.module.safety_title')) ?></h3><p><?= e(t("$k.safety")) ?></p><?php endif; ?>
   </div>

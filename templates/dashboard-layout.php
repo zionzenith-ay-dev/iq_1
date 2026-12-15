@@ -25,6 +25,7 @@ $title = $item['label'] . ' · ' . dashboard_role_label($role) . ' | IQSkool';
   <script src="<?= e(asset('js/dashboard.js')) ?>" defer></script>
   <script src="<?= e(asset('js/theme.js')) ?>" defer></script>
   <script src="<?= e(asset('js/forms.js')) ?>" defer></script>
+  <script src="<?= e(asset('js/currency.js')) ?>" defer></script>
   <script src="<?= e(asset('js/api.js')) ?>" defer></script>
   <meta name="iqs-i18n" content="<?= e((string) json_encode(t_list('common.js'), JSON_UNESCAPED_UNICODE)) ?>">
   <?php foreach (dashboard_page_scripts((string) ($current ?? '')) as $__js): ?><script src="<?= e(asset('js/' . $__js)) ?>" defer></script>
@@ -34,7 +35,7 @@ $title = $item['label'] . ' · ' . dashboard_role_label($role) . ' | IQSkool';
   <script src="<?= e(asset('js/offline-sync.js')) ?>" defer></script>
   <?php endif; ?>
 </head>
-<body class="dash dash--<?= e($role) ?> <?= e(band_class($role)) ?>">
+<body class="dash dash--<?= e($role) ?> <?= e(band_class($role)) ?>" data-currency-rates="<?= e(currency_rates_json()) ?>">
 <a class="skip-link" href="#main"><?= e(t('common.skip_to_content')) ?></a>
 <div class="dash__shell">
   <?php view('dashboard-sidebar', ['user' => $user, 'role' => $role, 'nav' => $nav, 'current' => $current, 'home' => $home]); ?>

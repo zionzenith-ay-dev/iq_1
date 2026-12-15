@@ -1,7 +1,7 @@
 <?php
 /**
- * IQSkool — EdNet hub (/ednet): one page with tabs for Main EdTech, Parents, Schools and Teachers — each tab keeps its
- * hero and "What you get"; the Schools tab holds the demo request form (posts to /handlers/school-demo-request).
+ * IQSkool — EdNet hub (/ednet): the heroes for Main EdTech, Parents, Specialists and eTutors on the page, then tabs that
+ * hold only each role's "What you get", then the school demo request form (posts to /handlers/school-demo-request).
  * ?tab= opens a tab (the old /parents, /schools and /teachers pages redirect here).
  * Roles: public · Step 0.6 · Copy: lang/en/marketing.php (ednet, ednet.hub, parents, schools, teachers)
  */

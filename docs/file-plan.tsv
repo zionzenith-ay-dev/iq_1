@@ -1866,3 +1866,13 @@ public/cart.php	page	0	0.9	Cart: selected TechKids courses, optional plan, total
 public/handlers/cart.php	handler	0	0.9	POST handler: add or remove a course, choose a plan, empty the cart
 tests/Unit/CartFunctionsTest.php	test	0	0.9	Unit tests for the cart: add/remove, cap, totals, quote lines, currencies
 tests/Feature/Pages/CartPageTest.php	test	0	0.9	Feature test for /cart and the pricing page Select buttons and currency menu
+database/migrations/246_create_ntf_announcements.sql	migration	0	0.6	Table ntf_announcements: the managed announcement bar (schedule, priority, tone, expiry kept on record)
+database/seeds/reference/announcements.sql	seed	0	0.6	The launch announcement for the top bar
+includes/announcement_functions.php	include	0	0.6	Announcement bar: live list, state, validation, save, end, archive
+public/admin/announcements.php	page	0	0.10	Admin: add, schedule, edit, end, archive and restore announcements
+public/handlers/admin-announcement.php	handler	0	0.10	POST handler for the admin announcements page
+templates/partials/announcement-bar.php	template	0	0.6	Top announcement bar with rotation controls
+public/assets/js/announcements.js	js	0	0.6	Rotates live announcements; pause, play and next; respects reduced motion
+scripts/currency-check.php	script	0	0.9	Prints the display exchange rates and warns when they are stale
+tests/Unit/AnnouncementFunctionsTest.php	test	0	0.6	Unit tests for announcement validation and state
+tests/Feature/Pages/Admin_AnnouncementsPageTest.php	test	0	0.10	Feature test for /admin/announcements

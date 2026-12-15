@@ -73,7 +73,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 
 | | URL | Who | What it is for |
 |---|---|---|---|
-| ✅ | `/` | public | Home page, from the client's design: hero with typing headline and photo, partner strip, numbers band, regions, StudyMate and TechKids spotlights with photos, course library sample with level filter, each course's own fee and a link to the course library, 12 TechKids skill tracks with photos, promises and FAQ, why-these-two banner, three audiences, call to action |
+| ✅ | `/` | public | Home page, from the client's design: hero with typing headline and photo, partner strip, numbers band, regions, StudyMate and TechKids spotlights with photos, course library sample with level filter, each course's own fee and a link to the course library, promises, why-these-two banner, three audiences, call to action |
 | ✅ | `/2fa` | staff, and adults who turned on two-step verification (signed in, 2FA pending) | Second step at sign-in: enter a TOTP code, or set up an authenticator app the first time |
 | ✅ | `/about` | public | About: mission, values, story |
 | ✅ | `/auth/oauth` | public | Start social sign-in |
@@ -101,7 +101,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/dev/oauth` | public | LOCAL ONLY fake identity provider for testing social sign-in without real keys |
 | ✅ | `/dev/paystack` | public | LOCAL ONLY Paystack test checkout |
 | ✅ | `/developers` | public | Developer portal: how apps and school systems connect to IQSkool: app tokens and scopes, the endpoints available today, errors and limits, signed webhooks (with a verification example) and OneRoster exports |
-| ✅ | `/ednet` | public | EdNet hub: one page with tabs for Main EdTech, Parents, Schools and Teachers — each tab keeps its hero and "What you get"; the Schools tab holds the demo request form |
+| ✅ | `/ednet` | public | EdNet hub: the heroes for Main EdTech, Parents, Specialists and eTutors on the page, then tabs that hold only each role's "What you get", then the school demo request form |
 | ✅ | `/etutor/join` | public | Join an educator: the page an eTutor registration link opens |
 | ✅ | `/examprep` | public | ExamPrep landing page with the exams covered |
 | ✅ | `/examprep/exam` | public | Public exam page: format, candidates, level, how ExamPrep helps |
@@ -338,12 +338,13 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ◐ | `/sponsor/prizes` | sponsor | Olympiad prizes |
 | ◐ | `/sponsor/seats` | sponsor | Seats you fund and where they go |
 
-### Staff (56)
+### Staff (57)
 
 | | URL | Who | What it is for |
 |---|---|---|---|
 | ✅ | `/admin` | admin | Admin home: accounts, sign-ups, queues by team and health |
 | ✅ | `/admin/ai` | admin | AI models: self-hosted gateway status, model catalogue, prompt versions, eval gate and AI feature switches |
+| ✅ | `/admin/announcements` | admin | Announcement bar: add, schedule, edit, end and archive the announcements shown at the top of public pages (ntf_announcements) |
 | ⬜ | `/admin/api/v1/ai` | public | JSON endpoint: v1/ai |
 | ⬜ | `/admin/api/v1/catalog` | public | JSON endpoint: v1/catalog |
 | ⬜ | `/admin/api/v1/content` | public | JSON endpoint: v1/content |

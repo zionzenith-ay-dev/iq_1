@@ -34,7 +34,7 @@ dashboard_page('/courses/course', function (array $user): void {
         <?php if ($e): ?><p class="alert alert--warning"><?= e(t('billing.access_expired')) ?></p><?php endif; ?>
         <p class="muted"><?= e(t('billing.book_lead')) ?></p>
         <div class="form-actions"><?php foreach (billing_terms() as $m): $pr = billing_price('course.' . $c['slug'], $m); if (!$pr) { continue; } ?>
-          <a class="btn btn--<?= $m === 3 ? 'primary' : 'secondary' ?>" href="/checkout?type=course&amp;slug=<?= e($c['slug']) ?>&amp;months=<?= e($m) ?>"><?= e(t('billing.term_short.' . $m)) ?> · <?= e(format_money((int) $pr['amount_minor'])) ?></a>
+          <a class="btn btn--<?= $m === 3 ? 'primary' : 'secondary' ?>" href="/checkout?type=course&amp;slug=<?= e($c['slug']) ?>&amp;months=<?= e($m) ?>"><?= e(t('billing.term_short.' . $m)) ?> · <?= money_html((int) $pr['amount_minor']) ?></a>
         <?php endforeach; ?></div>
       <?php endif; ?>
     </div>

@@ -34,8 +34,8 @@ dashboard_page('/parent/tutors', function (array $user): void {
           <div class="tutor-card__head"><h3><?= e($tm['display_name']) ?></h3><span><span class="chip chip--<?= e($tm['tier']) ?>"><?= icon('medal') ?> <?= e(t('market.tiers.' . $tm['tier'])) ?></span>
             <?php if ($tm['subject_match']): ?><span class="chip chip--win"><?= e(t('market.subject_match', ['subject' => $subject])) ?></span><?php endif; ?></span></div>
           <p><strong><?= e($tm['headline']) ?></strong></p><p class="muted"><?= e(mb_strimwidth((string) $tm['bio'], 0, 280, '…')) ?></p>
-          <p><?= e(t('market.per_month', ['amount' => format_money((int) $tm['monthly_rate_minor'])])) ?> · <?= e(t('market.sessions_week', ['n' => $tm['sessions_per_week']])) ?> ·
-            <strong><?= e(t('market.total_for', ['amount' => format_money($total), 'n' => $months])) ?></strong></p>
+          <p><?= t_money('market.per_month', ['amount' => (int) $tm['monthly_rate_minor']]) ?> · <?= e(t('market.sessions_week', ['n' => $tm['sessions_per_week']])) ?> ·
+            <strong><?= t_money('market.total_for', ['amount' => (int) $total], ['n' => $months]) ?></strong></p>
           <form method="post" action="/handlers/booking-create"><?= csrf_field() ?>
             <?php foreach (['tutor' => $tm['user_id'], 'learner' => $child, 'exam' => $exam, 'subject' => $subject, 'months' => $months] as $k => $v): ?><input type="hidden" name="<?= e($k) ?>" value="<?= e($v) ?>"><?php endforeach; ?>
             <?php view('partials/field', ['name' => 'notes', 'label' => t('market.notes'), 'errors' => [], 'old' => []]); ?>
@@ -47,7 +47,7 @@ dashboard_page('/parent/tutors', function (array $user): void {
     <section class="panel"><h2 class="panel__title"><?= e(t('market.my_bookings')) ?></h2>
       <ul class="list-plain"><?php foreach ($bookings as $b): ?>
         <li class="row-card"><span><strong><?= e($b['learner_name']) ?> · <?= e(strtoupper($b['exam_code'])) ?></strong> — <?= e($b['tutor_name']) ?><br>
-          <small class="muted"><?= e(t('market.tenures.' . $b['tenure_months'])) ?> · <?= e(format_money((int) $b['total_minor'])) ?><?= $b['ends_on'] ? ' · ' . e(t('market.ends', ['date' => format_date($b['ends_on'])])) : '' ?></small></span>
+          <small class="muted"><?= e(t('market.tenures.' . $b['tenure_months'])) ?> · <?= money_html((int) $b['total_minor']) ?><?= $b['ends_on'] ? ' · ' . e(t('market.ends', ['date' => format_date($b['ends_on'])])) : '' ?></small></span>
           <span><span class="chip"><?= e(t('market.booking_statuses.' . $b['status'])) ?></span>
           <?php if ($b['status'] === 'pending_payment'): ?> <a class="btn btn--primary btn--sm" href="/checkout?type=tutoring&amp;booking=<?= e($b['id']) ?>"><?= e(t('market.pay_now')) ?></a><?php endif; ?></span></li>
       <?php endforeach; ?></ul></section>

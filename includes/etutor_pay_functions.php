@@ -86,6 +86,29 @@ function etutor_band_price(string $band, string $kind): array
     return [$base + $special, $special];
 }
 
+/**
+ * "From" prices for the pricing page's tutoring section (minor units, naira): one-to-one Get a Tutor classes per hour
+ * (en_class_rates), eTutor group and private classes per month, the special-needs class per month (en_etutor_prices)
+ * and special-learner mentoring per hour (config payments.mentoring_rate_min_minor). A price that is not set is null.
+ * @return array{tutor_hour: ?int, group_month: ?int, private_month: ?int, special_month: ?int, mentoring_hour: ?int}
+ */
+function tutoring_from_prices(): array
+{
+    $rates = tutor_class_rates_safe();
+    $hourly = array_filter(array_map(fn ($s) => tutor_class_from_rate($rates, (string) $s), array_keys($rates)), 'is_int');
+    $prices = site_safe(fn () => etutor_prices(), []);
+    $min = static function (string $kind) use ($prices): ?int {
+        if ($prices === []) {
+            return null;
+        }
+        $all = array_filter(array_map(fn ($band) => etutor_band_price($band, $kind)[0], array_keys(ETUTOR_BANDS)), fn ($p) => $p > 0);
+        return $all === [] ? null : min($all);
+    };
+    $mentoring = (int) config('payments.mentoring_rate_min_minor', 0);
+    return ['tutor_hour' => $hourly === [] ? null : min($hourly), 'group_month' => $min('cohort'), 'private_month' => $min('private'),
+            'special_month' => $min('special'), 'mentoring_hour' => $mentoring > 0 ? $mentoring : null];
+}
+
 /** Most learners a class may take: the tier cap for a cohort, one for a private or special class. */
 function etutor_class_cap(string $userId, string $kind): int
 {

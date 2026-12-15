@@ -57,10 +57,10 @@ auth_page(['key' => 'checkout', 'title' => t('billing.checkout') . ' | IQSkool',
     <section class="order" aria-label="<?= e(t('billing.order')) ?>">
       <h2><?= e(t('billing.order')) ?></h2>
       <table class="table"><tbody>
-        <?php foreach ($quote['lines'] as $l): ?><tr><td><?= e($l['description']) ?></td><td class="num"><?= $l['unit'] > 0 ? e(format_money($l['unit'] * $l['quantity'])) : '' ?></td></tr><?php endforeach; ?>
-        <tr class="order__total"><th><?= e(t('billing.total')) ?></th><th class="num"><?= e(format_money($quote['total'])) ?></th></tr>
+        <?php foreach ($quote['lines'] as $l): ?><tr><td><?= e($l['description']) ?></td><td class="num"><?= $l['unit'] > 0 ? money_html($l['unit'] * $l['quantity'], true) : '' ?></td></tr><?php endforeach; ?>
+        <tr class="order__total"><th><?= e(t('billing.total')) ?></th><th class="num"><?= money_html($quote['total'], true) ?></th></tr>
       </tbody></table>
-      <?php if (!in_array($type, ['tutoring', 'etutoring', 'mentoring', 'cart'], true)): ?><p class="muted"><?= e(t('billing.per_month', ['amount' => format_money(intdiv($quote['total'], max(1, $months)))])) ?></p><?php endif; ?>
+      <?php if (!in_array($type, ['tutoring', 'etutoring', 'mentoring', 'cart'], true)): ?><p class="muted"><?= t_money('billing.per_month', ['amount' => intdiv($quote['total'], max(1, $months))], [], true) ?></p><?php endif; ?>
       <p class="field__hint"><?= e(t('billing.no_renew')) ?></p>
       <form method="post" action="/handlers/checkout-create"><?= csrf_field() ?>
         <?php foreach (['type' => $type, 'code' => $item['code'], 'slug' => $item['slug'], 'booking' => $item['booking'], 'months' => $months] as $k => $v): ?><input type="hidden" name="<?= e($k) ?>" value="<?= e($v) ?>"><?php endforeach; ?>

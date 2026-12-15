@@ -316,6 +316,38 @@
 
 ---
 
+#### PL-066 — Announcement bar managed in the database; exchange rates reviewed and the currency menu applied site-wide; StudyMate photos; tutoring prices on /pricing; cart icon; home tracks removed; EdNet heroes on the page
+
+**Prompt (verbatim, with two attached images: a classroom with tablets and a microscope, and a family studying at home):**
+
+> Also ensure the top announcement bar can be managed in the db to  keep track of expired announcements or multiple announcement rollout when needed.
+>
+> Review the currency exchange rates before launch and ensure any currency selected is updated on every part of the price page or index or any other part of the saas.
+>
+> Use the pictures provided for the studymate sections as appropriate
+>
+> ensure the etutor and special kid training also has pricing section in a minimal way on the pricing page - then make the cart icon visible on the social media sidebar as the last icon after the search
+>
+> can you remove the "TechKids courses - Popular TechKids skill tracks" section from the index page
+>
+> bring all the tab hero sections onto the ednet main page and just keep the "whet you get" in the tab section
+
+**Interpretation and assumptions**
+- Announcements: a table (`ntf_announcements`, migration 246) and an admin page. "Keep track of expired" = rows are never deleted; their state (live, scheduled, expired, archived) comes from the dates. "Multiple rollout" = several live at once, shown by priority and rotated, each with its own start and end.
+- Currency: rates reviewed against the CBN official close of 14 Dec 2026 and published cross rates (sources: techeconomy.ng and withinnigeria.com daily rate reports, nairametrics.com, koboterminal.com, nairatoday.com, wise.com and fx-rate.net for GHS, fx.sobeinvest.com for the CBK shilling rate). "Every part of the SaaS" = every customer-facing price, including fixed copy in FAQ answers and help articles; records (receipts, invoices, escrow, payouts, finance and admin pages) stay in naira, and checkout shows naira with the approximate amount beside it.
+- Photos: the classroom picture is the StudyMate page hero; the home-study picture is the home StudyMate spotlight and the "inside StudyMate" photo. Both are IQSkool's own images, committed (not fetched).
+- "eTutor and special kid training" pricing: four compact cards with "from" prices from the price tables — Get a Tutor per hour, eTutor group and private classes per month, special-learner training (special-needs class per month, mentoring per hour by Platinum and Gold tutors).
+- EdNet: the four heroes now sit one after another on the page, each linking to its tab; the tabs hold only "What you get"; the school demo form moved after the tabs so the Specialists hero's button still reaches it.
+
+**Verification**
+- Migration 246 applied on MariaDB 11.8; `scripts/auth-smoke.php` passes, including new checks (several live announcements in priority order, a bad link refused, a scheduled one waits, ended ones listed as expired).
+- PHPUnit (new: AnnouncementFunctionsTest, Admin_AnnouncementsPageTest, money helper tests, pricing tutoring section, EdNet layout, StudyMate photos, cart icon), smoke test, link check, PHPStan, CS fixer, architecture check, accessibility check, and Chromium screenshots of the bar, pricing in US dollars, the social bar with a cart badge, StudyMate and EdNet.
+- `php scripts/currency-check.php` reports the rates as current.
+
+**Outputs:** see the commits after `ed9a734`
+
+---
+
 #### PL-065 — TechKids confirmed as a premium add-on, bought with or without a plan
 
 **Prompt (verbatim):**

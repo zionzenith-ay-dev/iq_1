@@ -30,7 +30,7 @@ final class EdnetPageTest extends PageTestCase
                 $this->assertStringContainsString(e($f['title']), $html, "$key feature");
             }
         }
-        $this->assertSame(4, substr_count($html, 'class="hero-media"'), 'a photo hero in every tab');
+        $this->assertSame(4, substr_count($html, 'class="hero-media"'), 'a photo hero for every role');
         $this->assertSame(4, substr_count($html, 'class="ednet-hub__features-title"'), 'what you get in every tab');
         foreach (t_list('marketing.ednet.outcomes') as $o) {
             $this->assertStringContainsString(e($o), $html);
@@ -38,6 +38,23 @@ final class EdnetPageTest extends PageTestCase
         $this->assertStringContainsString('href="/contact?topic=waitlist"', $html);
         $this->assertStringContainsString('href="/pricing"', $html);
         $this->assertStringNotContainsString('class="ednet-tabs"', $html, 'the old link tabs are gone');
+    }
+
+    public function test_heroes_sit_on_the_page_and_tabs_hold_only_what_you_get(): void
+    {
+        $html = $this->page('/ednet')['html'];
+        $tabsAt = (int) strpos($html, 'id="ednet-tabs"');
+        $this->assertGreaterThan(0, $tabsAt);
+        $heroes = substr($html, 0, $tabsAt);
+        $tabs = substr($html, $tabsAt, (int) strpos($html, 'id="demo"') - $tabsAt);
+        foreach (array_keys(ednet_hub_tabs()) as $key) {
+            $this->assertStringContainsString('id="hero-' . $key . '"', $heroes, "$key hero above the tabs");
+            $this->assertStringContainsString('href="/ednet?tab=' . $key . '#ednet-tabs"', $heroes, "$key hero links to its tab");
+        }
+        $this->assertSame(4, substr_count($heroes, 'class="hero-media"'));
+        $this->assertSame(0, substr_count($tabs, 'class="hero-media"'), 'no hero inside the tabs');
+        $this->assertSame(4, substr_count($tabs, 'class="ednet-hub__features-title"'));
+        $this->assertStringContainsString(self::copy('marketing.ednet.hub.tabs_title'), $tabs);
     }
 
     public function test_tabs_are_radio_buttons_and_tab_query_opens_one(): void

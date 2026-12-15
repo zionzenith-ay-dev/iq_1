@@ -6,12 +6,19 @@
 ## Unreleased
 
 ### Added
+- **Announcement bar managed in the database:** admins add, schedule, edit, end, archive and restore announcements at `/admin/announcements` (migration 246, `ntf_announcements`). Several live announcements rotate in the top bar by priority, with pause and next buttons; expired ones stay on record.
+- **Prices in your currency on every page:** the currency menu now converts prices across the whole site (pricing, home, course pages, Get a Tutor, eTutoring, mentoring, Resource Hub, plan copy, help and FAQ answers) and there is a compact menu in the footer. Exchange rates were reviewed on 15 Dec 2026 and `scripts/currency-check.php` warns when they are more than 30 days old.
+- **Tutoring prices on /pricing:** a short section with "from" prices for Get a Tutor (per hour), eTutor group and private classes (per month) and special-learner training (special-needs class per month, mentoring per hour).
+- **Cart icon** at the end of the floating social bar, after search, with a count badge.
 - **Pricing: subscription vs add-ons, Select buttons and a cart:** the pricing page opens with a clear banner — a plan is the subscription for StudyMate and MindGames; TechKids, Resource Hub and EdTech are premium add-ons you pay for only if you want them. Each TechKids course in the fee table has a **Select** button that puts it in a new `/cart`, where you can add a plan and pay for everything in one checkout. A bought course is the learner's to keep; module 1 of every course stays free.
 - **TechKids course fees set from the market:** a weekly rate × course length (Pro ₦3,000, Elite ₦3,500, Genius ₦4,500 a week, rounded to ₦5,000), in line with Nigerian kids' coding classes; for example Python (12 weeks) is ₦35,000.
 - **Currency menu:** prices on `/pricing` and `/cart` can be shown approximately in US dollars, euros, Ghanaian cedis, South African rand or Kenyan shillings; payment stays in naira.
 - **Pictures and names:** the home StudyMate and TechKids pictures are swapped, StudyMate has a new photo beside its steps, and the EdNet tabs now read Specialists and eTutors. Tab bars have a tinted background and a rule beneath them so they stand out.
 
 ### Changed
+- **StudyMate pictures:** IQSkool's own classroom and home-study photos on the StudyMate page and the home StudyMate spotlight.
+- **EdNet page:** all four heroes (Main EdTech, Parents, Specialists, eTutors) are on the page one after another; the tabs now hold only "What you get", and the school demo form follows the tabs.
+- **Home page:** the "Popular TechKids skill tracks" section is removed; the tracks stay on `/techkids`.
 - **Plans no longer unlock TechKids courses.** Pro, Elite and Genius cover StudyMate and MindGames; each TechKids course is bought on its own (migration 245 allows the new invoice line type).
 
 - **EdNet hub:** one `/ednet` page with Main EdTech, Parents, Schools and Teachers tabs, each with its own hero and "What you get"; the school demo form sits in the Schools tab, and `/parents`, `/schools` and `/teachers` redirect to their tab.

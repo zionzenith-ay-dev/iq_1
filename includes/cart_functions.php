@@ -11,18 +11,6 @@ const CART_MAX_COURSES = 12;
 /** Plans that can go in the cart (one learner each). Group plans and the School plan are bought on their own. */
 const CART_PLANS = ['plan.pro', 'plan.elite', 'plan.genius'];
 
-/** A price in kobo as "₦25,000" wrapped for the currency menu (public/assets/js/currency.js converts data-money). */
-function money_html(int $minor): string
-{
-    return '<span data-money="' . $minor . '">' . e(format_money($minor)) . '</span>';
-}
-
-/** Currencies for the currency menu: code => [label, naira per unit, locale]. */
-function display_currencies(): array
-{
-    return (array) config('currency.currencies', []);
-}
-
 /** The cart as stored in the session: ['courses' => [slug, …], 'plan' => code|null]. */
 function cart(): array
 {

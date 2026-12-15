@@ -51,7 +51,7 @@ return [
                 ['icon' => 'clock', 'title' => 'Exam prep', 'text' => 'Timed, in real formats'],
                 ['icon' => 'trend', 'title' => 'Growth', 'text' => 'Weekly progress reports'],
             ],
-            'image_alt' => 'A pencil-shaped sign reading “Love to learn” on a school wall',
+            'image_alt' => 'Four children and teenagers studying together at a family table at home, with laptops, a tablet, books and a globe',
             'card_label' => 'Sample weekly report', 'card_value' => '+9% growth',
             'primary' => 'Start StudyMate now', 'secondary' => 'See the curriculum',
         ],
@@ -78,11 +78,6 @@ return [
             'ribbons' => ['scratch' => 'Beginner friendly', 'digital-marketing' => 'Business skills', 'python' => 'For kids', 'computer-literacy' => 'Essential skills',
                           'mobile-app-development' => 'Build an app', 'game-development' => 'Make your own game', 'web-design' => 'Build a website',
                           'iot-and-robotics' => 'Hands-on', 'data-science' => 'Future skills'], 'empty' => 'The course library is being updated — please check back shortly.',
-        ],
-        'tracks' => [
-            'eyebrow' => 'TechKids courses', 'title' => 'Popular TechKids skill tracks',
-            'lead' => '12 of our 24 skill tracks — from first clicks to real careers. Each track has hands-on courses that end in a project for your child’s portfolio.',
-            'all' => 'See all 24 tracks',
         ],
         'promises' => [
             'title' => 'Our promise to families', 'lead' => 'What every IQSkool family can count on',
@@ -140,7 +135,7 @@ return [
     'studymate' => [
         'meta' => ['title' => 'StudyMate — personalised practice from Elementary to A-Level', 'description' => 'Diagnostic, personal roadmap, lessons, adaptive practice and spaced review for every school subject.'],
         'engage' => [
-            'photo' => 'Children working at their desks in a bright classroom',
+            'photo' => 'Smiling learners in a bright classroom working with tablets, laptops, a microscope and books',
             'cards' => [['icon' => 'zap', 'label' => 'Daily streak', 'value' => '5 days in a row'], ['icon' => 'star', 'label' => 'XP this week', 'value' => '+240 XP'], ['icon' => 'repeat', 'label' => 'Next review', 'value' => 'Fractions · Thursday']],
             'loop_title' => 'Why learners come back every day', 'loop_lead' => 'StudyMate turns ten minutes a day into a habit children want to keep.',
             'loop' => [
@@ -185,7 +180,7 @@ return [
         'outcomes' => ['Mastery tracked skill by skill', 'Exam gaps fixed automatically from ExamPrep mocks', 'A clear daily habit'],
         'plans' => 'Free (1 subject) · Pro, Elite, Genius, Family, Family Plus and School (all subjects)',
         'inside_title' => 'Inside every topic',
-        'inside_image_alt' => 'A red apple on a stack of books beside ABC blocks and coloured pencils',
+        'inside_image_alt' => 'Brothers and sisters learning together at the dining table, with laptops, workbooks and shape puzzles',
         'inside' => [
             ['title' => 'Learn', 'text' => 'A short lesson with worked examples, a low-data option and read-aloud for younger learners.'],
             ['title' => 'Practise', 'text' => '15 practice questions in rounds of 5, with hints that guide instead of giving the answer.'],
@@ -381,8 +376,9 @@ return [
         'hub' => [
             'eyebrow' => 'EdNet · one home for learning communities',
             'title' => 'EdNet: one home for parents, specialists and eTutors',
-            'lead' => 'Pick who you are. Each tab shows what EdNet does for you and what you get, all on one page.',
+            'lead' => 'See what EdNet does for parents, specialists and eTutors below, then open your tab to see what you get.',
             'label' => 'Choose who EdNet is for',
+            'tabs_title' => 'What you get, by role', 'see_what' => 'What you get: {role}',
             'chips' => ['Fair appraisal', 'Weekly reports', 'School dashboards', 'Certified courses'],
             'shared_title' => 'How EdNet works for everyone',
             'faq_title' => 'Questions by role',
@@ -529,6 +525,17 @@ return [
             'note' => 'Fees are in naira, paid once per learner, and the course is yours to keep. Module 1 of every course is free to try.',
             'select' => 'Select', 'selected' => 'Selected', 'select_label' => 'Add {course} to your cart', 'remove_label' => 'Remove {course} from your cart',
             'bar' => '{n} selected · {total}', 'bar_cta' => 'View cart and check out',
+        ],
+        'support' => [
+            'title' => 'Tutors, eTutors and special-learner support', 'lead' => 'Extra help on top of any plan, Free included. You see the exact price before you pay.',
+            'from' => 'from', 'per_hour' => '/hour', 'per_month' => '/month per learner',
+            'items' => [
+                'tutor' => ['icon' => 'users', 'title' => 'Get a Tutor', 'text' => 'One-to-one classes online or at home, Elementary to A’Level. Pay per hour.', 'price' => 'tutor_hour', 'per' => 'per_hour', 'href' => '/get-a-tutor#rates', 'link' => 'See hourly rates'],
+                'group' => ['icon' => 'video', 'title' => 'eTutor group class', 'text' => 'A live small-group class with a vetted eTutor, priced by level.', 'price' => 'group_month', 'per' => 'per_month', 'href' => '/ednet?tab=etutors#ednet-tabs', 'link' => 'About eTutors'],
+                'private' => ['icon' => 'user', 'title' => 'Private eTutoring', 'text' => 'One learner, one eTutor, live online every week.', 'price' => 'private_month', 'per' => 'per_month', 'href' => '/ednet?tab=etutors#ednet-tabs', 'link' => 'About eTutors'],
+                'special' => ['icon' => 'heart', 'title' => 'Special-learner training', 'text' => 'A private class adapted for learners with special needs, plus one-to-one mentoring by Platinum and Gold tutors.', 'price' => 'special_month', 'per' => 'per_month', 'href' => '/ednet?tab=specialists#ednet-tabs', 'link' => 'About specialists', 'extra' => 'Mentoring {price} an hour'],
+            ],
+            'note' => 'Prices are in naira; other currencies are approximate. Tutors and eTutors are paid from escrow only for lessons delivered.',
         ],
         'plans' => [
             'plan.free' => ['tagline' => 'Try IQSkool', 'features' => ['StudyMate: 1 subject', 'TechKids taster lessons (Module 1 of every course)', '2 mock exams a month', 'Daily puzzles and the daily Olympiad round', '10 guided hints a day']],

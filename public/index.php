@@ -2,9 +2,9 @@
 /**
  * IQSkool — Home page (/), from the client's design (docs/design/home-page-client-approved-v2.html and the later full-page
  * mock-up): hero with typing headline and photo, partner strip, numbers band, regions, StudyMate and TechKids spotlights
- * with photos, course library sample with level filter, each course's own fee and a link to the course library, 12 TechKids
- * skill tracks with photos (the roadmap moved to /roadmap), promises and FAQ, why-these-two banner, three audiences, call to action.
- * Photos: config/home_photos.php and config/techkids_tracks.php, self-hosted by scripts/fetch-course-images.php
+ * with photos, course library sample with level filter, each course's own fee and a link to the course library (the skill
+ * tracks live on /techkids since PL-066; the roadmap moved to /roadmap), promises, why-these-two banner, three audiences,
+ * call to action. Photos: config/home_photos.php, self-hosted by scripts/fetch-course-images.php
  * (partials/photo falls back to the illustrations in assets/img/home/).
  * Roles: public · Copy: lang/en/marketing.php (home) · Styles: assets/css/home.css · Script: assets/js/home.js
  */
@@ -16,8 +16,6 @@ require __DIR__ . '/../includes/bootstrap.php';
 const HOME_FEATURED = ['scratch', 'digital-marketing', 'python', 'computer-literacy', 'mobile-app-development', 'game-development', 'web-design', 'iot-and-robotics', 'data-science'];
 /** The plan tier sets the level filter. */
 const HOME_LEVELS = ['free' => 'beginner', 'pro' => 'beginner', 'elite' => 'intermediate', 'genius' => 'advanced'];
-/** How many skill tracks (in the client's order) the home page shows; /techkids shows all 24. */
-const HOME_TRACKS = 12;
 
 $courses = site_safe(fn () => techkids_courses(), []);
 $bySlug = array_column($courses, null, 'slug');
@@ -36,7 +34,7 @@ function home_photo(string $key, string $alt, bool $lazy = true): array
 }
 
 public_page(['key' => 'home', 'title' => t('marketing.home.meta.title'), 'description' => t('marketing.home.meta.description'), 'css' => ['home'], 'js' => ['home']],
-    function () use ($featured, $courses, $signupOpen, $ctaUrl): void {
+    function () use ($featured, $signupOpen, $ctaUrl): void {
     $h = 'marketing.home';
     $words = t_list("$h.hero.words"); ?>
 <section class="home-hero" aria-labelledby="home-title">
@@ -152,21 +150,6 @@ public_page(['key' => 'home', 'title' => t('marketing.home.meta.title'), 'descri
       <p class="course-grid__also"><?= icon('info') ?><strong><?= e(t("$h.courses.also_label")) ?></strong> <?= e(t("$h.courses.also")) ?></p>
       <p class="center"><a class="btn btn--sky btn--lg" href="/techkids/courses"><?= icon('award') ?><?= e(t("$h.courses.all")) ?></a></p>
     <?php endif; ?>
-  </div>
-</section>
-
-<section class="section section--alt" id="tracks" aria-labelledby="h-tracks">
-  <div class="container">
-    <div class="section-head section-head--center">
-      <p class="home-pill home-pill--dark"><?= icon('code') ?><?= e(t("$h.tracks.eyebrow")) ?></p>
-      <h2 id="h-tracks"><?= e(t("$h.tracks.title")) ?></h2>
-      <p class="lead"><?= e(t("$h.tracks.lead")) ?></p>
-    </div>
-    <ul class="track-grid">
-      <?php $bySlug = array_column($courses, null, 'slug');
-      foreach (array_slice(techkids_tracks(), 0, HOME_TRACKS, true) as $key => $track) { view('partials/track-card', ['key' => $key, 'track' => $track, 'bySlug' => $bySlug]); } ?>
-    </ul>
-    <p class="center home-tracks__all"><a class="btn btn--gradient btn--lg" href="/techkids#tracks"><?= e(t("$h.tracks.all")) ?> <span aria-hidden="true">→</span></a></p>
   </div>
 </section>
 

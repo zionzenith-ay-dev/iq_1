@@ -26,7 +26,7 @@ public_page(['key' => 'olympiad-event', 'title' => $c['name'] . ' — IQSkool Ol
     <tr><th scope="row"><?= e(t('olympiad.ev_for')) ?></th><td><?= e(t('bands.names.' . $c['division'])) ?></td></tr>
     <tr><th scope="row"><?= e(t('olympiad.ev_when')) ?></th><td><?= e(format_date($c['starts_at'], 'j M Y, H:i') . ' – ' . format_date($c['ends_at'], 'j M Y, H:i')) ?> (WAT)</td></tr>
     <tr><th scope="row"><?= e(t('olympiad.ev_format')) ?></th><td><?= e(t('olympiad.ev_format_value', ['n' => $c['problems'], 'minutes' => (int) ($c['rules_data']['minutes'] ?? 30)])) ?></td></tr>
-    <tr><th scope="row"><?= e(t('olympiad.ev_fee')) ?></th><td><?= (int) $c['entry_fee_minor'] === 0 ? e(t('olympiad.ev_free')) : e(format_money((int) $c['entry_fee_minor'])) ?></td></tr>
+    <tr><th scope="row"><?= e(t('olympiad.ev_fee')) ?></th><td><?= (int) $c['entry_fee_minor'] === 0 ? e(t('olympiad.ev_free')) : money_html((int) $c['entry_fee_minor']) ?></td></tr>
     <tr><th scope="row"><?= e(t('olympiad.ev_entries')) ?></th><td><?= e((string) $c['registered']) ?></td></tr>
   </tbody></table>
   <?php if (in_array($state, ['upcoming', 'open'], true)): ?><p><a class="btn btn--primary" href="<?= e(current_user() ? '/learn/olympiad' : '/login') ?>"><?= e(t('olympiad.ev_take_part')) ?></a></p><?php endif; ?>

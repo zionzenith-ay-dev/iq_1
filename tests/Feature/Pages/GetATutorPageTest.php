@@ -46,7 +46,7 @@ final class GetATutorPageTest extends PageTestCase
         $this->assertSame(TUTOR_CLASS_SUBJECTS, array_values(array_intersect(TUTOR_CLASS_SUBJECTS, array_keys($rates))), 'every subject has rates');
         $html = $this->page('/get-a-tutor')['html'];
         foreach (TUTOR_CLASS_SUBJECTS as $s) {
-            $this->assertStringContainsString(e(self::copy('marketing.tutor.from', ['price' => format_money((int) tutor_class_from_rate($rates, $s))])), $html);
+            $this->assertStringContainsString(t_money('marketing.tutor.from', ['price' => (int) tutor_class_from_rate($rates, $s)]), $html);
         }
         $this->assertStringContainsString(self::copy('marketing.tutor.rates_note'), $html, 'the rate table explains how billing works');
         $this->assertArrayNotHasKey('elementary', $rates['commercial'], 'commercial subjects start at Junior High');

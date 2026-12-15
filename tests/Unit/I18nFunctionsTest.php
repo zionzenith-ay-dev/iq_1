@@ -33,4 +33,33 @@ final class I18nFunctionsTest extends TestCase
         $this->assertSame('1 Dec 2026', format_date('2026-12-01 10:00:00'));
         $this->assertSame('01:30', format_date('2026-12-01 00:30:00', 'H:i'));
     }
+
+    public function test_money_html_marks_amounts_for_the_currency_menu(): void
+    {
+        $this->assertSame('<span data-money="450000">₦4,500</span>', money_html(450000));
+        $this->assertSame('<span data-money="450000" data-money-keep>₦4,500</span>', money_html(450000, true));
+    }
+
+    public function test_t_money_escapes_the_sentence_and_keeps_the_spans(): void
+    {
+        $html = t_money('marketing.tutor.from', ['price' => 500000]);
+        $this->assertStringContainsString('<span data-money="500000">₦5,000</span>', $html);
+        $this->assertStringNotContainsString("\u{E000}", $html);
+    }
+
+    public function test_money_text_wraps_naira_amounts_in_fixed_copy(): void
+    {
+        $this->assertSame('Pro (<span data-money="450000">₦4,500</span>) &amp; <span data-money="0">₦0</span>', money_text('Pro (₦4,500) & ₦0'));
+        $this->assertSame('<span data-money="1250050">₦12,500.50</span>', money_text('₦12,500.50'));
+        $this->assertSame('&lt;b&gt;no price&lt;/b&gt;', money_text('<b>no price</b>'), 'text without amounts is only escaped');
+    }
+
+    public function test_currency_rates_are_listed_for_the_menu(): void
+    {
+        $rates = json_decode(currency_rates_json(), true);
+        foreach (['USD', 'EUR', 'GHS', 'ZAR', 'KES'] as $code) {
+            $this->assertArrayHasKey($code, $rates);
+            $this->assertGreaterThan(0, $rates[$code][0]);
+        }
+    }
 }

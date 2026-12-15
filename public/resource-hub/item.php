@@ -31,8 +31,8 @@ public_page(['key' => 'resource-item', 'title' => $item['title'] . ' — Resourc
   </tbody></table>
   <?php if (!$isAffiliate && $item['status'] === 'published'): ?>
     <?php if ($item['included_in_tier']): ?><p><strong><?= e(t('marketing.resources.included', ['tier' => t('common.tiers.' . $item['included_in_tier'])])) ?></strong></p><?php endif; ?>
-    <?php if ($item['price_minor'] !== null): ?><p><strong><?= e(t('marketing.resources.price', ['price' => format_money((int) $item['price_minor'], (string) $item['currency'])])) ?></strong> <span class="muted">(<?= e(t('billing.term_short.3')) ?>)</span></p>
-      <p class="muted"><?= e(t('billing.buy_resource')) ?>: <?php foreach (billing_terms() as $m): ?><?= e(t('billing.term_short.' . $m) . ' ' . format_money(billing_term_amount((int) $item['price_minor'], $m))) ?><?= $m !== 12 ? ' · ' : '' ?><?php endforeach; ?></p>
+    <?php if ($item['price_minor'] !== null): ?><p><strong><?= $item['currency'] === 'NGN' ? t_money('marketing.resources.price', ['price' => (int) $item['price_minor']]) : e(t('marketing.resources.price', ['price' => format_money((int) $item['price_minor'], (string) $item['currency'])])) ?></strong> <span class="muted">(<?= e(t('billing.term_short.3')) ?>)</span></p>
+      <p class="muted"><?= e(t('billing.buy_resource')) ?>: <?php foreach (billing_terms() as $m): ?><?= e(t('billing.term_short.' . $m)) ?> <?= money_html(billing_term_amount((int) $item['price_minor'], $m)) ?><?= $m !== 12 ? ' · ' : '' ?><?php endforeach; ?></p>
       <?php if (current_user()): ?>
       <form class="form form--inline" method="post" action="/handlers/resource-purchase"><?= csrf_field() ?><input type="hidden" name="slug" value="<?= e($item['slug']) ?>">
         <div class="field"><label for="rp-months"><?= e(t('billing.term')) ?></label><select id="rp-months" name="months"><?php foreach (billing_terms() as $m): ?><option value="<?= e((string) $m) ?>"><?= e(t('billing.term_short.' . $m)) ?></option><?php endforeach; ?></select></div>

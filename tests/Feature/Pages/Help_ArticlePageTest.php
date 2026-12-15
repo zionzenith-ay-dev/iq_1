@@ -17,7 +17,7 @@ final class Help_ArticlePageTest extends PageTestCase
             $html = $this->assertHtmlPage($this->page('/help/article', ['slug' => (string) $slug]));
             $this->assertStringContainsString(e($a['title']), $html, (string) $slug);
             foreach ($a['body'] as $p) {
-                $this->assertStringContainsString(e($p), $html);
+                $this->assertStringContainsString(money_text($p), $html);
             }
             $this->assertStringContainsString('href="/help"', $html);
             $this->assertStringContainsString('href="/contact?topic=support"', $html);

@@ -4,7 +4,7 @@
  */
 @page { margin: 14mm; }
 body { background: #fff !important; color: #000 !important; }
-.sidebar, .dash__nav-toggle, .topbar, .dash__footer, .site-header, .site-footer, .prelaunch-bar, .no-print, .skip-link,
+.sidebar, .dash__nav-toggle, .topbar, .dash__footer, .site-header, .site-footer, .announce-bar, .no-print, .skip-link,
 .report-controls, .alert, .btn { display: none !important; }
 .dash__shell { display: block !important; }
 .dash__content { padding: 0 !important; max-width: none !important; }

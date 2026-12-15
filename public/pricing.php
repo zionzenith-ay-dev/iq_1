@@ -9,6 +9,8 @@
  * After the plans: the course fee table (#course-fees) — every TechKids course with its own one-off fee from the price book
  * (cat_products kind course_addon, code techkids.<slug>, via techkids_courses()). Each row has a Select button that puts the
  * course in the cart (/handlers/cart → /cart → /checkout?type=cart); a bar under the table shows what is selected.
+ * Then a short tutoring section (#tutoring): Get a Tutor per hour, eTutor group and private classes per month, and
+ * special-learner training (special-needs class per month, mentoring per hour) — "from" prices via tutoring_from_prices().
  * Roles: public · Step 0.6 · Spec: docs/billing.md §1
  */
 declare(strict_types=1);
@@ -21,9 +23,10 @@ $bulk = array_values(array_filter($plans, fn ($p) => $p['kind'] !== 'plan'));
 $fees = array_values(array_filter(site_safe(fn () => techkids_courses(), []), fn ($c) => techkids_fee_label($c['fee_minor'] ?? null) !== ''));
 csrf_token();   // start the session before any output (the Select buttons post a CSRF token)
 $cart = cart();
+$support = tutoring_from_prices();
 
-public_page(['key' => 'pricing', 'title' => t('marketing.pricing.meta.title'), 'description' => t('marketing.pricing.meta.description'), 'js' => ['currency']],
-    function () use ($individual, $bulk, $fees, $cart): void { $md = 'marketing.pricing.model'; ?>
+public_page(['key' => 'pricing', 'title' => t('marketing.pricing.meta.title'), 'description' => t('marketing.pricing.meta.description')],
+    function () use ($individual, $bulk, $fees, $cart, $support): void { $md = 'marketing.pricing.model'; ?>
 <section class="section"><div class="container">
   <div class="pricing-head">
     <div><h1><?= e(t('marketing.pricing.title')) ?></h1>
@@ -117,6 +120,26 @@ public_page(['key' => 'pricing', 'title' => t('marketing.pricing.meta.title'), '
   <?php endif; ?>
 </div></section>
 <?php endif; ?>
+<?php $sp = 'marketing.pricing.support'; ?>
+<section class="section support-prices" id="tutoring" aria-labelledby="h-tutoring"><div class="container">
+  <div class="section-head section-head--center">
+    <h2 id="h-tutoring"><?= e(t("$sp.title")) ?></h2>
+    <p class="lead"><?= e(t("$sp.lead")) ?></p>
+  </div>
+  <ul class="support-prices__grid">
+    <?php foreach (t_list("$sp.items") as $code => $it): $from = $support[$it['price']] ?? null; ?>
+    <li class="support-prices__item support-prices__item--<?= e($code) ?>">
+      <span class="support-prices__icon" aria-hidden="true"><?= icon($it['icon']) ?></span>
+      <h3><?= e($it['title']) ?></h3>
+      <p class="support-prices__price"><?php if ($from !== null): ?><small><?= e(t("$sp.from")) ?></small> <strong><?= money_html($from) ?></strong><small><?= e(t("$sp." . $it['per'])) ?></small><?php else: ?><small><?= e(t('marketing.pricing.unavailable')) ?></small><?php endif; ?></p>
+      <p class="support-prices__text"><?= e($it['text']) ?></p>
+      <?php if (isset($it['extra']) && $support['mentoring_hour'] !== null): ?><p class="support-prices__extra"><?= icon('star') ?> <?= t_money("$sp.items.$code.extra", ['price' => $support['mentoring_hour']]) ?></p><?php endif; ?>
+      <a class="support-prices__link" href="<?= e($it['href']) ?>"><?= e($it['link']) ?> <span aria-hidden="true">→</span></a>
+    </li>
+    <?php endforeach; ?>
+  </ul>
+  <p class="fee-table__note"><?= icon('info') ?> <?= e(t("$sp.note")) ?></p>
+</div></section>
 <section class="section"><div class="container"><?php view('partials/faq-link', ['topic' => 'pricing']); ?></div></section>
 <?php view('partials/cta', ['title' => t('marketing.home.cta_title'), 'text' => t('marketing.home.cta_text')]);
 });

@@ -42,7 +42,7 @@ public_page(['key' => 'get-a-tutor', 'title' => t("$c.meta.title"), 'description
   </div>
   <ul class="tutor-hero__subjects" aria-label="<?= e(t("$c.special_title")) ?>">
     <?php foreach ($subjects as $code => $s): $from = tutor_class_from_rate($rates, $code); ?>
-      <li class="tutor-chip tutor-chip--<?= e($code) ?>"><span class="tutor-chip__icon" aria-hidden="true"><?= icon($s['icon']) ?></span><span><strong><?= e($s['title']) ?></strong><?php if ($from !== null): ?><small><?= e(t("$c.from", ['price' => format_money($from)])) ?></small><?php endif; ?></span></li>
+      <li class="tutor-chip tutor-chip--<?= e($code) ?>"><span class="tutor-chip__icon" aria-hidden="true"><?= icon($s['icon']) ?></span><span><strong><?= e($s['title']) ?></strong><?php if ($from !== null): ?><small><?= t_money("$c.from", ['price' => $from]) ?></small><?php endif; ?></span></li>
     <?php endforeach; ?>
   </ul>
 </div></section>
@@ -65,7 +65,7 @@ public_page(['key' => 'get-a-tutor', 'title' => t("$c.meta.title"), 'description
         <span class="tutor-subject__icon" aria-hidden="true"><?= icon($s['icon']) ?></span>
         <h3><?= e($s['title']) ?></h3>
         <p><?= e($s['text']) ?></p>
-        <?php if ($from !== null): ?><p class="tutor-subject__price"><?= e(t("$c.from", ['price' => format_money($from)])) ?></p><?php endif; ?>
+        <?php if ($from !== null): ?><p class="tutor-subject__price"><?= t_money("$c.from", ['price' => $from]) ?></p><?php endif; ?>
         <a class="btn btn--secondary" href="/get-a-tutor?subject=<?= e($code) ?>#book"><?= e(t("$c.cta")) ?></a>
       </li>
     <?php endforeach; ?>
@@ -85,7 +85,7 @@ public_page(['key' => 'get-a-tutor', 'title' => t("$c.meta.title"), 'description
           <?php foreach ($subjects as $code => $s): ?>
             <tr><th scope="row"><?= e($s['title']) ?></th>
               <?php foreach (array_keys($cats) as $cat): $r = $rates[$code][$cat] ?? null; ?>
-                <td><?php if ($r === null): ?><span class="muted"><?= e(t("$c.not_offered")) ?></span><?php else: ?><span class="tutor-rate"><small><?= e(t("$c.online")) ?></small><strong><?= e(format_money($r['online'] ?? 0)) ?></strong></span><span class="tutor-rate tutor-rate--home"><small><?= e(t("$c.home")) ?></small><?= e(format_money($r['home'] ?? 0)) ?></span><?php endif; ?></td>
+                <td><?php if ($r === null): ?><span class="muted"><?= e(t("$c.not_offered")) ?></span><?php else: ?><span class="tutor-rate"><small><?= e(t("$c.online")) ?></small><strong><?= money_html((int) ($r['online'] ?? 0)) ?></strong></span><span class="tutor-rate tutor-rate--home"><small><?= e(t("$c.home")) ?></small><?= money_html((int) ($r['home'] ?? 0)) ?></span><?php endif; ?></td>
               <?php endforeach; ?>
             </tr>
           <?php endforeach; ?>
@@ -112,7 +112,7 @@ public_page(['key' => 'get-a-tutor', 'title' => t("$c.meta.title"), 'description
         <p class="qfit-done__ref"><?= e((string) $done['reference']) ?></p>
         <p><?= e(t("$c.done_summary", ['subject' => (string) ($subjects[$done['subject_code']]['title'] ?? ''), 'category' => (string) ($cats[$done['category']]['title'] ?? ''),
             'mode' => t("$c." . $done['mode']), 'hours' => (string) ((int) $done['hours_per_week'] * (int) $done['weeks']), 'per_week' => (string) $done['hours_per_week'], 'weeks' => (string) $done['weeks']])) ?></p>
-        <p><strong><?= e(t("$c.done_total", ['total' => format_money((int) $done['total_minor']), 'rate' => format_money((int) $done['hourly_rate_minor'])])) ?></strong></p>
+        <p><strong><?= t_money("$c.done_total", ['total' => (int) $done['total_minor'], 'rate' => (int) $done['hourly_rate_minor']], [], true) ?></strong></p>
       </div>
     <?php endif; ?>
     <div class="tutor-estimate card" data-estimate aria-live="polite">

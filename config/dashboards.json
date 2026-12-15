@@ -2539,6 +2539,18 @@
        ]
       },
       {
+       "path": "/admin/announcements",
+       "label": "Announcement bar",
+       "icon": "megaphone",
+       "step": "0.6",
+       "summary": "Announcement bar on public pages",
+       "features": [
+        "Several at once",
+        "Start and end dates",
+        "Expired kept on record"
+       ]
+      },
+      {
        "path": "/admin/broadcasts",
        "label": "Broadcasts",
        "icon": "megaphone",

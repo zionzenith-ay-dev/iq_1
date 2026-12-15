@@ -101,7 +101,7 @@ Every table below also has `created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIME
 | EdNet | `en_` | `en_educator_profiles`, `en_appraisal_frameworks`, `en_appraisal_cycles`, `en_appraisals`, `en_observations`, `en_appraisal_evidence`, `en_development_goals`, `en_cpd_courses`, `en_cpd_enrollments`, `en_cpd_log`, `en_credential_definitions`, `en_credentials`, `en_resources`, `en_collections`, `en_communities`, `en_posts`, `en_mentorships`, `en_events`, `en_job_posts`, `en_applications`, `en_tutors`, `en_bookings`, `en_class_rates`, `en_class_bookings`, `en_payouts`, `en_lesson_plans`, `en_report_comments`, `en_time_saved_log` |
 | Gamification | `gm_` | `gm_xp_ledger`, `gm_coin_ledger`, `gm_streaks`, `gm_badges`, `gm_learner_badges`, `gm_leagues`, `gm_league_members`, `gm_rules` |
 | Classroom | `cls_` | `cls_classes`, `cls_class_members`, `cls_assignments`, `cls_assignment_results` |
-| Notifications | `ntf_` | `ntf_templates`, `ntf_preferences`, `ntf_deliveries` (partitioned) |
+| Notifications | `ntf_` | `ntf_templates`, `ntf_preferences`, `ntf_deliveries` (partitioned), `ntf_announcements` (top bar) |
 | Safeguarding | `sg_` | `sg_reports`, `sg_cases`, `sg_case_actions`, `sg_blocks`, `sg_moderation_queue` |
 | Resource Hub | `rs_` | `rs_categories`, `rs_items`, `rs_affiliate_partners`, `rs_affiliate_clicks`, `rs_affiliate_conversions`, `rs_library_items`, `rs_licence_keys`, `rs_reading_progress` |
 | Support | `sup_` | `sup_tickets`, `sup_ticket_messages` |
@@ -1504,3 +1504,26 @@ Every object key that belongs to a learner starts with `{orgId}/{learnerId}`, so
 Placeholder migrations now hold real DDL: 094 `an_learning_events` (partitioned by half-year), 106–108 `mg_ratings`/`mg_games`/`mg_game_participants`, 132–137 Olympiad seasons/contests/registrations/results, 148–153 appraisal frameworks/cycles/appraisals/observations/evidence/goals, 123–127 CPD courses/enrolments/log and credentials. Differences from §5: `en_cpd_courses.audience`, `en_cpd_enrollments.completed_modules` (JSON), `en_appraisals.self_submitted_at`/`manager_signed_at`, `en_appraisal_evidence.title`/`indicator_code`, `en_observations.strengths`/`next_steps`, `ol_results.participants`/`award`, `mg_ratings.peak_rating`. New: 179 `rpt_share_links`, 180 consent method `guardian_account`, 181 wider `ol_results.award`.
 
 Until the generated data dictionary replaces §5 (see [efficiency-and-qa.md](./efficiency-and-qa.md) D-02), this table is the reference for these changes; the DDL is in the migration files.
+
+## Addendum — announcement bar (migration 246, PL-066, 15 Dec 2026)
+
+The bar at the top of every public page is stored in `ntf_announcements` and managed by admins at `/admin/announcements`
+(`includes/announcement_functions.php`, handler `/handlers/admin-announcement`).
+
+| Column | Type | Notes |
+|---|---|---|
+| `id` | CHAR(36) | UUID v7 |
+| `message` | VARCHAR(240) | 5–240 characters |
+| `link_url`, `link_text` | VARCHAR(300), VARCHAR(60) | optional; a same-site `/path` or an `https://` URL, both or neither |
+| `tone` | VARCHAR(10) | `info`, `promo` or `alert` (bar colour) |
+| `priority` | SMALLINT | −100 to 100; the bar shows the highest first |
+| `starts_at`, `ends_at` | DATETIME(3), UTC | live while `starts_at <= now < ends_at`; `ends_at` NULL = no end |
+| `status` | VARCHAR(10) | `active` or `archived` (hidden early by an admin) |
+| `created_by`, `created_at`, `updated_at` | | who and when |
+
+Index `ix_nan_live (status, starts_at, ends_at)`. Rows are never deleted when they expire, so the admin page lists past
+announcements as **Expired** (state is worked out from the dates: live, scheduled, expired, archived). Up to five live
+announcements rotate in the bar (`ANNOUNCEMENT_MAX_LIVE`). Every change is written to the audit log. If the database is
+down the bar falls back to the launch message in `lang/en/marketing.php` (`prelaunch`). The launch message is seeded by
+`database/seeds/reference/announcements.sql`.
+

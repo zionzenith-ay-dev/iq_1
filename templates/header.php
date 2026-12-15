@@ -2,7 +2,7 @@
 /**
  * IQSkool — public page header: <head>, skip link, top navigation (home icon, StudyMate, MindGames, TechKids,
  * Resources, EdNet, Pricing), the light/dark theme switch, the Q-fit Academy belt icon and the floating social bar
- * (social links, then search).
+ * (social links, then search, then the cart).
  * Variables: $page = ['title', 'description', 'key', 'canonical'?, 'noindex'?]
  */
 declare(strict_types=1);
@@ -34,12 +34,14 @@ $ctaLabel = t('common.nav.start');
   <script src="<?= e(asset('js/app.js')) ?>" defer></script>
   <script src="<?= e(asset('js/theme.js')) ?>" defer></script>
   <script src="<?= e(asset('js/forms.js')) ?>" defer></script>
+  <script src="<?= e(asset('js/currency.js')) ?>" defer></script>
+  <?php if (count(announcements_live()) > 1): ?><script src="<?= e(asset('js/announcements.js')) ?>" defer></script><?php endif; ?>
   <?php foreach ((array) ($page['js'] ?? []) as $extraJs): ?><script src="<?= e(asset('js/' . basename((string) $extraJs) . '.js')) ?>" defer></script>
   <?php endforeach; ?>
 </head>
-<body class="page-<?= e($page['key'] ?? 'default') ?>">
+<body class="page-<?= e($page['key'] ?? 'default') ?>" data-currency-rates="<?= e(currency_rates_json()) ?>">
 <a class="skip-link" href="#main"><?= e(t('common.skip_to_content')) ?></a>
-<div class="prelaunch-bar" role="note"><?= e(t('marketing.prelaunch')) ?></div>
+<?php view('partials/announcement-bar', ['items' => announcements_live()]); ?>
 <header class="site-header">
   <div class="container site-header__inner">
     <a class="brand" href="/" aria-label="<?= e(t('common.brand')) ?> home">

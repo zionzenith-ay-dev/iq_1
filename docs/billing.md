@@ -47,6 +47,10 @@ Learner pages declare `requires` in `config/dashboards.json`; `dashboard_page()`
 
 **Display currencies (PL-064):** a **Show prices in** menu on `/pricing` and `/cart` (₦, US$, €, GH₵, R, KSh) shows approximate amounts with `Intl.NumberFormat` (`public/assets/js/currency.js`). Rates are set by hand in `config/currency.php` (env `CURRENCY_RATE_<CODE>`, `CURRENCY_RATES_DATE`) and are shown with their date. **Payment is always in naira** through Paystack; this does not settle decision D-02 (non-NGN prices).
 
+**Currency everywhere (PL-066):** the currency choice now applies across the whole site, not only `/pricing` and `/cart`. Every customer-facing price is printed with `money_html()` (`<span data-money="kobo">`), `t_money()` (a sentence with amounts) or `money_text()` (fixed copy such as FAQ answers and help articles that states "₦4,500"); the rates sit on `<body data-currency-rates>` and `currency.js` converts every such span on every page, public and dashboard. A second, compact menu sits in the footer of every public page; both menus share the saved choice (`localStorage iqs-currency`). Checkout lines and totals show the naira amount followed by "(≈ US$…)" (`data-money-keep`), because payment is in naira. Records stay in naira only: receipts, invoices, escrow, payouts, school invoices, admin and finance pages, the Paystack pay button and `<option>` text.
+
+**Rates review before launch (PL-066):** rates were reviewed on 15 Dec 2026 against the CBN official (NFEM) close of 14 Dec 2026 (₦1,397.53 per US$; the parallel market was about ₦1,525) and published cross rates: US$ ₦1,397, € ₦1,510, GH₵ ₦120, R ₦82, KSh ₦10.75 (CBK KSh 130.1 per US$). The previous rates were 7–25% off. `php scripts/currency-check.php` prints the rates and their age and warns after 30 days (`--strict` exits 1, for a pre-launch checklist or cron); review again in the week before launch (April 2027) and at least monthly after.
+
 ### 1c. Checkout flow
 
 1. `/checkout?type=plan|course|resource|tutoring|cart&…&months=3|6|12` → `billing_quote()` builds the lines (family bundles add one ₦0 line per covered child).

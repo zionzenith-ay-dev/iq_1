@@ -1113,6 +1113,25 @@ if ($localSite) {
     }
     staff_sign_in('admin@demo.iqskool.com');
     check('the admin home shows queues and health', str_contains($ad = get('/admin')['body'], 'Queues by team') && str_contains($ad, 'Health'));
+    // PL-066: the announcement bar is managed in the database (ntf_announcements)
+    $msgA = "Smoke $run: holiday offer";
+    $msgB = "Smoke $run: maintenance on Sunday";
+    submit('/admin/announcements', '/handlers/admin-announcement', ['action' => 'save', 'message' => $msgA, 'link_url' => '/pricing', 'link_text' => 'See prices', 'tone' => 'promo', 'priority' => '50', 'starts_at' => '', 'ends_at' => '']);
+    submit('/admin/announcements', '/handlers/admin-announcement', ['action' => 'save', 'message' => $msgB, 'link_url' => '', 'link_text' => '', 'tone' => 'alert', 'priority' => '40', 'starts_at' => '', 'ends_at' => gmdate('Y-m-d\TH:i', time() + 86400)]);
+    $home = get('/')['body'];
+    check('several live announcements rotate in the bar, highest priority first', strpos($home, e($msgA)) !== false && strpos($home, e($msgA)) < strpos($home, e($msgB))
+        && str_contains($home, 'announce-bar--promo') && str_contains($home, '/assets/js/announcements.js'));
+    submit('/admin/announcements', '/handlers/admin-announcement', ['action' => 'save', 'message' => 'Bad', 'link_url' => 'javascript:alert(1)', 'link_text' => 'x', 'tone' => 'info', 'priority' => '0', 'starts_at' => '', 'ends_at' => '']);
+    check('a bad announcement is refused', db_one("SELECT COUNT(*) AS n FROM ntf_announcements WHERE message = 'Bad'")['n'] == 0);
+    $later = gmdate('Y-m-d\TH:i', time() + 7 * 86400);
+    submit('/admin/announcements', '/handlers/admin-announcement', ['action' => 'save', 'message' => "Smoke $run: next week", 'link_url' => '', 'link_text' => '', 'tone' => 'info', 'priority' => '0', 'starts_at' => $later, 'ends_at' => '']);
+    check('a scheduled announcement waits for its start', !str_contains(get('/')['body'], "Smoke $run: next week") && str_contains(get('/admin/announcements')['body'], 'Scheduled'));
+    foreach ([$msgA, $msgB] as $m) {
+        submit('/admin/announcements', '/handlers/admin-announcement', ['action' => 'end', 'id' => db_one('SELECT id FROM ntf_announcements WHERE message = ?', [$m])['id']]);
+    }
+    $adm = get('/admin/announcements')['body'];
+    check('ended announcements leave the bar but stay on record as expired', !str_contains(get('/')['body'], e($msgA)) && str_contains($adm, e($msgA)) && str_contains($adm, 'Expired'));
+    db_exec('DELETE FROM ntf_announcements WHERE message LIKE ?', ["Smoke $run:%"]);   // local test data only
     if ($paid !== null) {
         submit('/finance/refunds', '/handlers/admin-refund', ['action' => 'approve', 'refund' => $ref['id']]);
         check('a second person approves and the refund is processed', db_one('SELECT status FROM bil_refunds WHERE id = ?', [$ref['id']])['status'] === 'processed');

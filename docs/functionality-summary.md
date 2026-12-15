@@ -73,14 +73,14 @@ Every StudyMate topic and TechKids module — live or described — has a title,
 | Safeguarding dashboard | 6 | 4 | 2 | 0 | 67% | 4 | — |
 | Support dashboard | 4 | 4 | 0 | 0 | 100% | 4 | — |
 | Finance dashboard | 8 | 8 | 0 | 0 | 100% | 8 | — |
-| Admin dashboard | 16 | 16 | 0 | 0 | 100% | 16 | — |
-| **All pages** | **259** | **243** | **16** | **0** | **94%** | **228** |  |
+| Admin dashboard | 17 | 17 | 0 | 0 | 100% | 17 | — |
+| **All pages** | **260** | **244** | **16** | **0** | **94%** | **229** |  |
 
 ### Form handlers, API and webhooks
 
 | Kind | Total | Live | Not built | Live share |
 |---|---|---|---|---|
-| Form handlers (`/handlers/*`) | 167 | 167 | 0 | 100% |
+| Form handlers (`/handlers/*`) | 168 | 168 | 0 | 100% |
 | API endpoints (`/api/*` and staff `/admin/api/*`, step 2.6) | 159 | 7 | 152 | 4% |
 | Webhooks (`/webhooks/*`) | 6 | 6 | 0 | 100% |
 
@@ -100,7 +100,7 @@ Every StudyMate topic and TechKids module — live or described — has a title,
 - **Safeguarding dashboard:** `/safeguarding` · `/safeguarding/consents` · `/safeguarding/incidents` · `/safeguarding/reports`
 - **Support dashboard:** `/support` · `/support/help-articles` · `/support/schools` · `/support/users`
 - **Finance dashboard:** `/finance` · `/finance/affiliates` · `/finance/escrow` · `/finance/invoices` · `/finance/kyc` · `/finance/orders` · `/finance/payouts` · `/finance/refunds`
-- **Admin dashboard:** `/admin` · `/admin/ai` · `/admin/audit` · `/admin/broadcasts` · `/admin/catalog` · `/admin/data-requests` · `/admin/demo-pipeline` · `/admin/ednet` · `/admin/etutor-pricing` · `/admin/features` · `/admin/mentors` · `/admin/orgs` · `/admin/preview` · `/admin/resource-hub` · `/admin/ui` · `/admin/users`
+- **Admin dashboard:** `/admin` · `/admin/ai` · `/admin/announcements` · `/admin/audit` · `/admin/broadcasts` · `/admin/catalog` · `/admin/data-requests` · `/admin/demo-pipeline` · `/admin/ednet` · `/admin/etutor-pricing` · `/admin/features` · `/admin/mentors` · `/admin/orgs` · `/admin/preview` · `/admin/resource-hub` · `/admin/ui` · `/admin/users`
 
 ## 4. Spec coverage (build maps)
 

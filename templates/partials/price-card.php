@@ -21,7 +21,7 @@ $cta = $isFree ? [$signupOpen ? '/register' : '/contact?topic=waitlist', t($sign
   <div class="price-card__head"><h3 class="price-card__name"><?= e($plan['name']) ?></h3></div>
   <div class="price-card__body">
     <?php if ($isFree): ?>
-      <p class="price-card__price"><?= e(t('marketing.pricing.free_price')) ?> <span><?= e(t('marketing.pricing.free_period')) ?></span></p>
+      <p class="price-card__price"><?= money_text(t('marketing.pricing.free_price')) ?> <span><?= e(t('marketing.pricing.free_period')) ?></span></p>
     <?php elseif ($isYearSeat): $p = $plan['prices'][0]; ?>
       <p class="price-card__price"><?= money_html((int) $p['amount_minor']) ?> <span><?= e(t('marketing.pricing.per_learner_year')) ?></span></p>
     <?php else: ?>

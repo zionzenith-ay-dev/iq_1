@@ -5,5 +5,5 @@
   <h3 class="card__title"><?= e($course['title']) ?></h3>
   <p><?= e($course['summary']) ?></p>
   <p class="card__meta muted"><?= e(t('common.ages', ['min' => $course['min_age'], 'max' => $course['max_age']])) ?><?php if ($course['duration_weeks']): ?> · <?= e(t('marketing.course.weeks', ['n' => $course['duration_weeks']])) ?><?php endif; ?></p>
-  <?php if (($fee = techkids_fee_label($course['fee_minor'] ?? null)) !== ''): ?><p class="card__fee"><strong><?= e($fee) ?></strong> <span class="muted"><?= e(t('marketing.techkids.fee_note')) ?></span></p><?php endif; ?>
+  <?php if (($fee = techkids_fee_label($course['fee_minor'] ?? null)) !== ''): ?><p class="card__fee"><strong><?= money_html((int) $course['fee_minor']) ?></strong> <span class="muted"><?= e(t('marketing.techkids.fee_note')) ?></span></p><?php endif; ?>
 </a>
