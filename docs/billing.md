@@ -28,7 +28,7 @@
 | Genius | Full | Full | Full | All, incl. finals | Tutor subjects; **10% off live tutoring**; price lock |
 | Family / Family Plus | Pro level for each covered child | Pro | Pro | Monthly | Family Plus: tutor subjects |
 
-**Subscription vs add-ons (PL-064, 14 Dec 2026):** a plan is the subscription for **StudyMate and MindGames**. TechKids courses, Resource Hub items and EdTech (EdNet courses, tutoring) are **premium add-ons**, paid for separately. Plans no longer open TechKids courses by tier.
+**Subscription vs add-ons (PL-064, 14 Dec 2026; confirmed by the client 15 Dec 2026, decision D-23):** a plan is the subscription for **StudyMate and MindGames**. TechKids courses, Resource Hub items and EdTech (EdNet courses, tutoring) are **premium add-ons**, paid for separately. A TechKids course can be bought on top of a plan or on its own, with no plan. Plans no longer open TechKids courses by tier.
 
 **StudyMate and TechKids inside a page:** on Free, the first topic of every StudyMate subject is open as a taster; Pro, Elite and Genius open every StudyMate topic. Module 1 of every TechKids course is free for everyone; the other modules open only when the course has been bought for that learner (`bil_entitlements.feature = 'techkids:<slug>'`, no end date — see §1b). The lesson, practice and quiz handlers check the same rule (`sm_can_open()`, `techkids_can_open()` → `techkids_owned()`), so a locked topic can't be submitted directly. `/learn/techkids` and `/learn/techkids/course` therefore no longer declare `requires`.
 

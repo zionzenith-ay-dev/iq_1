@@ -316,6 +316,18 @@
 
 ---
 
+#### PL-065 — TechKids confirmed as a premium add-on, bought with or without a plan
+
+**Prompt (verbatim):**
+
+> Keep TechKids add-on or stand alone
+
+**Interpretation:** this answers the question from PL-064. TechKids stays outside the plans. Each course is bought once per learner and kept. It can be added on top of a StudyMate + MindGames plan, or bought on its own with no plan. Module 1 of every course stays free. The site already worked this way: the pricing banner says "on top of a plan, or on their own", the fee table says "with or without a plan", and the cart offers "No plan, just the courses". auth-smoke already pays for a courses-only cart. So no code changed. The decision is recorded as D-23 in CLIENT_REQUIREMENTS.md §19 and in billing.md §1a.
+
+**What changed:** docs only (CLIENT_REQUIREMENTS.md, billing.md, this log, the PR description).
+
+---
+
 #### PL-064 — Install and schema SQL checked on three database engines; swapped home pictures; Specialists and eTutors; pricing banner, course Select buttons with a cart, market-based TechKids fees and a currency menu
 
 **Prompt (verbatim):**

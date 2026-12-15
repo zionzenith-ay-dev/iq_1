@@ -646,6 +646,7 @@ R = Responsible · A = Accountable · C = Consulted · I = Informed.
 | D-20 | Data-sharing basis between the products (graduation hand-over at 18) | Consent at age 18 only | M2 |
 | D-21 | Do advertised consumer prices include VAT (7.5%)? Receipts currently show the VAT included in the price | Yes, VAT-inclusive (simplest for parents); confirm with the accountant | M1 |
 | D-22 | eTutor terms: platform fee on direct eTutoring, educator referral share on plans, and how undelivered lessons are returned to families (refund or credit) | 15% fee; 10% of plans bought within 12 months of signing up through the link; undelivered lessons credited to the family (currently listed for finance as refunds due) | M1 |
+| D-23 | TechKids in the plans, or sold separately | **Decided 2026-12-15:** TechKids is a premium add-on, not part of any plan. Each course is bought once per learner and kept, either on top of a plan or on its own with no plan. Module 1 of every course stays free. Fees are in the price book ([billing.md §1b](./billing.md)) | — |
 
 ---
 
