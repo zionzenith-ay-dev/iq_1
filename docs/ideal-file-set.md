@@ -33,7 +33,7 @@
 | Exam-manager pages | 6 | 6 | 0 | 0 | 0 | 100% |
 | Finance pages | 8 | 8 | 0 | 0 | 0 | 100% |
 | Form handlers | 168 | 168 | 0 | 0 | 0 | 100% |
-| Front-end assets (CSS, JS, images) | 40 | 40 | 0 | 0 | 0 | 100% |
+| Front-end assets (CSS, JS, images) | 41 | 41 | 0 | 0 | 0 | 100% |
 | Game-manager pages | 10 | 0 | 10 | 0 | 0 | 0% |
 | Infrastructure and deployment | 23 | 23 | 0 | 0 | 0 | 100% |
 | Judge pages | 4 | 4 | 0 | 0 | 0 | 100% |
@@ -52,11 +52,11 @@
 | Staff API | 6 | 0 | 0 | 6 | 0 | 0% |
 | Support pages | 4 | 4 | 0 | 0 | 0 | 100% |
 | Teacher pages | 24 | 24 | 0 | 0 | 0 | 100% |
-| Templates and emails | 102 | 102 | 0 | 0 | 0 | 100% |
+| Templates and emails | 106 | 106 | 0 | 0 | 0 | 100% |
 | Tests | 203 | 170 | 0 | 33 | 0 | 84% |
 | Translations | 108 | 36 | 0 | 72 | 0 | 33% |
 | Webhooks | 6 | 6 | 0 | 0 | 0 | 100% |
-| **All files** | **1879** | **1581** | **16** | **282** | **0** | **84%** |
+| **All files** | **1884** | **1586** | **16** | **282** | **0** | **84%** |
 
 The learner and tutor rows count their pages. The functions, handlers, templates, content and tests behind those pages are counted in their own areas below.
 

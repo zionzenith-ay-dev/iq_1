@@ -1,6 +1,6 @@
 <?php
 /**
- * IQSkool — Feature test for /mindgames: the MindGames landing page shows its hero, features, a photo hero with sample app cards, why players come back, the games (the Olympiad as a flagship card),
+ * IQSkool — Feature test for /mindgames: the MindGames landing page shows its hero, a card per game with its own play link (PL-069), a photo hero with sample app cards, why players come back, the Olympiad as a flagship card,
  * the tabbed top-10 leaderboards (Weekly Challenge, Monthly League, Olympiad), the first-term journey, steps,
  * outcomes and a link to its questions on /faq from marketing.mindgames, and links to the waitlist and pricing.
  * Renders the real page (tests/Support/PageClient.php) and runs the shared layout checks. Step 0.6
@@ -17,8 +17,8 @@ final class MindgamesPageTest extends PageTestCase
     {
         $html = $this->assertHtmlPage($this->page('/mindgames'), 200, self::copy('marketing.mindgames.meta.title'));
         $this->assertStringContainsString(self::copy('marketing.mindgames.hero.title'), $html);
-        foreach (t_list('marketing.mindgames.features') as $f) {
-            $this->assertStringContainsString(e($f['title']), $html);
+        foreach (trans_raw('marketing.mindgames.games.items') as $g) {
+            $this->assertStringContainsString(e($g['title']), $html);
         }
         foreach (t_list('marketing.mindgames.outcomes') as $o) {
             $this->assertStringContainsString(e($o), $html);
@@ -44,22 +44,31 @@ final class MindgamesPageTest extends PageTestCase
         }
     }
 
-    public function test_renamed_games_and_the_olympiad_flagship_card(): void
+    public function test_what_you_get_is_a_card_per_game_with_its_own_play_link(): void
     {
         $html = $this->page('/mindgames')['html'];
-        $titles = array_column(t_list('marketing.mindgames.features'), 'title');
-        foreach (['Weekly Challenge', 'Monthly League', 'The IQSkool Olympiad'] as $t) {
-            $this->assertContains($t, $titles);
+        $this->assertNull(trans_raw('marketing.mindgames.features'), 'the plain feature list was replaced (PL-069)');
+        $section = substr($html, (int) strpos($html, 'id="what-you-get"'), 20000);
+        $want = ['chess' => '/play/chess', 'wordduel' => '/play/wordduel', 'ninja' => '/play', 'league' => '/play/leagues'];
+        $items = trans_raw('marketing.mindgames.games.items');
+        $this->assertSame(array_keys($want), array_column($items, 'key'));
+        foreach ($items as $g) {
+            $this->assertStringContainsString('class="game-pick game-pick--' . $g['key'] . '"', $section);
+            $this->assertStringContainsString('href="' . $want[$g['key']] . '"', $section, $g['key'] . ' has its own play link');
+            $this->assertCount(3, $g['points']);
+            foreach ($g['skills'] as $sk) {
+                $this->assertStringContainsString(e($sk), $section);
+            }
         }
-        foreach (['The Weekly Cup and leagues', 'Word-tile game'] as $old) {
-            $this->assertNotContains($old, $titles);
-            $this->assertStringNotContainsString(e($old), $html);
-        }
-        $this->assertSame(1, substr_count($html, 'class="card feature-special"'), 'one special card');
-        $this->assertStringContainsString('feature-grid--special', $html);
-        $special = substr($html, (int) strpos($html, 'class="card feature-special"'), 1500);
+        $this->assertStringContainsString('Word Duel', $section);
+        $this->assertStringNotContainsStringIgnoringCase('scrabble', $html, 'never the trademarked name');
+        $this->assertSame(1, substr_count($html, 'class="card feature-special game-pick--flagship"'), 'one flagship card');
+        $special = substr($html, (int) strpos($html, 'game-pick--flagship'), 1500);
         $this->assertStringContainsString(e('The IQSkool Olympiad'), $special);
         $this->assertStringContainsString('href="/olympiad"', $special);
+        foreach (['The Weekly Cup and leagues', 'Word-tile game'] as $old) {
+            $this->assertStringNotContainsString(e($old), $html);
+        }
     }
 
     public function test_tabbed_top_ten_leaderboards(): void

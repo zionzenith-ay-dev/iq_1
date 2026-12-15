@@ -82,7 +82,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/blog` | public | Blog |
 | ✅ | `/blog/post` | public | Blog post |
 | ✅ | `/careers` | public | Careers |
-| ✅ | `/cart` | public | Cart: the TechKids courses picked with "Select" on /pricing (premium add-ons, one-off fee per learner), an optional plan, the total with the currency menu, and "Continue to checkout" |
+| ✅ | `/cart` | public | Cart: the TechKids courses picked with "Select" on /pricing (premium add-ons, one-off fee per learner), an optional plan, the total, and "Continue to checkout" |
 | ✅ | `/certificate` | public | Printable certificate: shows a signed EdNet course certificate and whether it verifies |
 | ✅ | `/changelog` | public | What's new |
 | ✅ | `/checkout` | signed-in adults (children are asked to involve a parent) | Checkout |
@@ -121,7 +121,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/legal/refunds` | public | Legal page |
 | ✅ | `/legal/terms` | public | Legal page |
 | ✅ | `/login` | public | Sign in: email + password, or Google / Facebook / LinkedIn when configured |
-| ✅ | `/mindgames` | public | MindGames landing page: the games (the IQSkool Olympiad as a special flagship card), then the leaderboards (#leaderboards: tabs for the Weekly Challenge, Monthly League and Olympiad top 10, from the database), how it works, safety and questions |
+| ✅ | `/mindgames` | public | MindGames landing page: "What you get" as one card per game with its own play link, then the leaderboards (#leaderboards: tabs for the Weekly Challenge, Monthly League and Olympiad top 10, from the database), how it works, safety and questions |
 | ✅ | `/newsletter` | public | Newsletter link page: explains the newsletter and shows a button to confirm the sign-up or to unsubscribe |
 | ✅ | `/olympiad` | public | The IQSkool Olympiad, part of MindGames: contests by age division, event pages and leaderboards |
 | ✅ | `/olympiad/event` | public | Public Olympiad event: what the contest is, who it is for, when it runs, how it is marked, sponsors, and once results are final the leaderboard (first names only) |

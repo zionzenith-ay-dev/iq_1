@@ -150,3 +150,20 @@ function rh_library_grant(array $user, string $orgId, string $slug, string $clas
     audit('resourcehub.library_granted', 'user', $user['id'], 'rs_item', $item['id'], ['class' => $classId, 'granted' => $granted], $orgId);
     return ['ok' => true, 'granted' => $granted, 'skipped' => $skipped];
 }
+
+/**
+ * IQSkool's own paid learner resources, for the Resource Hub pop-up on /pricing (PL-069): slug => [title, min_age,
+ * max_age, prices => [3 => kobo, 6 => kobo, 12 => kobo]], priced as checkout prices them (billing_term_amount on the 3-month price).
+ */
+function rh_paid_items(): array
+{
+    $rows = db_all("SELECT slug, title, min_age, max_age, price_minor FROM rs_items
+                    WHERE ownership = 'own' AND status = 'published' AND audience = 'learner' AND price_minor IS NOT NULL AND price_minor > 0
+                    ORDER BY title LIMIT 50");
+    $out = [];
+    foreach ($rows as $r) {
+        $out[$r['slug']] = ['title' => (string) $r['title'], 'min_age' => $r['min_age'], 'max_age' => $r['max_age'],
+                            'prices' => array_combine([3, 6, 12], array_map(fn ($m) => billing_term_amount((int) $r['price_minor'], $m), [3, 6, 12]))];
+    }
+    return $out;
+}

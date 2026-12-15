@@ -1,7 +1,7 @@
 <?php
 /**
  * IQSkool — POST handler: school demo request (/ednet Schools tab) → support ticket kind 'school_demo'.
- * Step 0.6 · CSRF, honeypot, rate limit, validation · Redirects to the EdNet Schools tab (/ednet?tab=schools#demo).
+ * Step 0.6 · CSRF, honeypot, rate limit, validation · Redirects to the EdNet Schools tab: with #demo (the form's pop-up) after a problem, without it after a request is sent.
  */
 declare(strict_types=1);
 
@@ -30,4 +30,4 @@ site_create_ticket('school_demo', [
     'message' => $data['message'] ?? '',
 ]);
 flash('success', t('marketing.contact.success'));
-redirect('/ednet?tab=schools#demo');
+redirect('/ednet?tab=schools');

@@ -147,8 +147,11 @@ final class HomePageTest extends PageTestCase
         $sorted = $at;
         sort($sorted);
         $this->assertSame($sorted, $at, 'order: StudyMate, MindGames, TechKids, Resources, EdNet, Pricing');
-        $bar = substr($html, (int) strpos($html, 'class="social-bar"'), 3000);
-        $this->assertMatchesRegularExpression('#social-bar__link--search" href="/search"[^>]*>.*?</a>\s*<a class="social-bar__link social-bar__link--cart" href="/cart"[^>]*>.*?i-cart.*?</a>\s*</nav>#s', $bar, 'the cart is the last icon in the social bar, right after search');
+        $bar = substr($html, (int) strpos($html, 'class="social-bar"'), 9000);
+        $this->assertMatchesRegularExpression('#social-bar__link--search" href="/search"[^>]*>.*?</a>\s*<details class="social-bar__currency" data-currency-pop hidden>.*?i-dollar.*?</details>\s*<a class="social-bar__link social-bar__link--cart" href="/cart"[^>]*>.*?i-cart.*?</a>\s*</nav>#s', $bar, 'search, then the $ currency pop-up (PL-069), then the cart last');
+        foreach (array_keys(display_currencies()) as $code) {
+            $this->assertStringContainsString('data-currency-choice="' . $code . '"', $bar, "currency chip $code");
+        }
         $this->assertStringNotContainsString('social-bar__badge', $bar, 'no count badge while the cart is empty');
         $this->assertStringNotContainsString('nav-menu', $header, 'no EdNet drop-down: its pages switch with tabs');
         $this->assertStringContainsString('href="/ednet">' . e(self::copy('common.nav.ednet_lab')) . '</a>', $header);

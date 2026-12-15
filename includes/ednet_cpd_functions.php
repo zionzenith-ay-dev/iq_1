@@ -159,3 +159,28 @@ function cpd_staff_progress(string $adminId): array
     }
     return $staff;
 }
+
+/**
+ * Published EdNet courses with their 3-, 6- and 12-month prices from the price book, for the EdNet pop-up on /pricing
+ * (PL-069): slug => [title, hours, category, prices => [3 => kobo, 6 => kobo, 12 => kobo]]. Courses with no price are left out.
+ */
+function cpd_price_list(): array
+{
+    $out = [];
+    foreach (cpd_catalog() as $slug => $c) {
+        if ($c['status'] !== 'published') {
+            continue;
+        }
+        $prices = [];
+        foreach ([3, 6, 12] as $m) {
+            $p = billing_price('course.' . $slug, $m);
+            if ($p !== null) {
+                $prices[$m] = (int) $p['amount_minor'];
+            }
+        }
+        if (isset($prices[3])) {
+            $out[$slug] = ['title' => (string) $c['title'], 'hours' => (int) ($c['hours'] ?? 0), 'category' => (string) ($c['category'] ?? ''), 'prices' => $prices];
+        }
+    }
+    return $out;
+}

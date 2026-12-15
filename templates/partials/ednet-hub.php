@@ -3,7 +3,9 @@
  * EdNet hub body (/ednet): one page for the whole of EdNet. A page heading, then the four heroes one after another on
  * the page — Main EdTech, Parents, Specialists (schools) and eTutors (teachers): title, lead, calls to action and a
  * photo with sample app cards. Then the tabs, which hold only each role's "What you get"; each hero links to its tab
- * (?tab=<role>#ednet-tabs). The school demo request form (#demo) follows the tabs. The tabs are radio buttons (CSS
+ * (?tab=<role>#ednet-tabs). The Specialists hero's "Request a school demo" opens the demo request form in a pop-up
+ * (#demo, partials/school-demo-form; opened again after a failed request). After the tabs: testimonials from parents
+ * and students (partials/testimonials, labelled samples until launch, PL-069). The tabs are radio buttons (CSS
  * shows the chosen panel), so they work without JavaScript; ?tab= picks the open tab (the old /parents, /schools and
  * /teachers pages redirect here). After that: how EdNet works, outcomes, plans and the FAQ links for every role.
  * Vars: $tab (main|parents|schools|teachers), $errors, $old (school demo form state)
@@ -18,7 +20,7 @@ $panels = [
                'photo' => ['ednet', 'marketing.ednet.engage'], 'features' => t_list('marketing.ednet.features')],
     'parents' => ['title' => t('marketing.parents.title'), 'lead' => t('marketing.parents.lead'), 'cta' => [t('marketing.parents.cta'), $register('parent')],
                   'photo' => ['parents', 'marketing.parents.engage'], 'features' => t_list('marketing.parents.features')],
-    'schools' => ['title' => t('marketing.schools.title'), 'lead' => t('marketing.schools.lead'), 'cta' => [t('marketing.schools.cta'), '#demo'],
+    'schools' => ['title' => t('marketing.schools.title'), 'lead' => t('marketing.schools.lead'), 'cta' => [t('marketing.schools.cta'), '#demo'],   // opens the demo request pop-up (#demo)
                   'photo' => ['schools', 'marketing.schools.engage'], 'features' => t_list('marketing.schools.features')],
     'teachers' => ['title' => t('marketing.teachers.title'), 'lead' => t('marketing.teachers.lead'), 'cta' => [t('marketing.teachers.cta'), $register('teacher')],
                    'photo' => ['teachers', 'marketing.teachers.engage'], 'features' => t_list('marketing.teachers.features')],
@@ -39,7 +41,11 @@ $panels = [
         <h2 id="h-hero-<?= e($key) ?>"><?= e($p['title']) ?></h2>
         <p class="lead"><?= e($p['lead']) ?></p>
         <div class="hero__actions">
+          <?php if ($key === 'schools'): view('partials/modal', ['id' => 'demo', 'trigger' => $p['cta'][0], 'title' => t('marketing.schools.form_title'), 'variant' => 'primary',
+              'open' => $errors !== [], 'body' => function () use ($errors, $old, $h): void { view('partials/school-demo-form', ['errors' => $errors, 'old' => $old, 'lead' => t("$h.demo_modal")]); }]);
+          else: ?>
           <a class="btn btn--primary btn--lg" href="<?= e($p['cta'][1]) ?>"><?= e($p['cta'][0]) ?></a>
+          <?php endif; ?>
           <a class="btn btn--secondary btn--lg" href="/pricing"><?= e(t('marketing.audience.see_plans')) ?></a>
         </div>
         <p class="ednet-hub__more"><a href="/ednet?tab=<?= e($key) ?>#ednet-tabs"><?= e(t("$h.see_what", ['role' => t($tabs[$key][0])])) ?> <span aria-hidden="true">→</span></a></p>
@@ -69,25 +75,8 @@ $panels = [
     </div>
     <?php endforeach; ?>
   </fieldset>
-  <?php $f = 'marketing.contact.fields'; ?>
-  <div class="container"><div class="ednet-hub__demo card" id="demo">
-    <h2 class="ednet-hub__demo-title"><?= e(t('marketing.schools.form_title')) ?></h2>
-    <form class="form" method="post" action="/handlers/school-demo-request" novalidate>
-      <?= csrf_field() ?>
-      <div class="hp" aria-hidden="true"><label for="website">Website</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
-      <?php
-        view('partials/field', ['name' => 'name', 'label' => t("$f.name"), 'errors' => $errors, 'old' => $old, 'required' => true, 'autocomplete' => 'name']);
-        view('partials/field', ['name' => 'email', 'label' => t("$f.email"), 'type' => 'email', 'errors' => $errors, 'old' => $old, 'required' => true, 'autocomplete' => 'email']);
-        view('partials/field', ['name' => 'phone', 'label' => t("$f.phone"), 'type' => 'tel', 'errors' => $errors, 'old' => $old, 'autocomplete' => 'tel']);
-        view('partials/field', ['name' => 'organisation', 'label' => t("$f.organisation"), 'errors' => $errors, 'old' => $old, 'required' => true]);
-        view('partials/field', ['name' => 'role', 'label' => t("$f.role"), 'errors' => $errors, 'old' => $old, 'required' => true]);
-        view('partials/field', ['name' => 'learners_count', 'label' => t("$f.learners"), 'type' => 'number', 'errors' => $errors, 'old' => $old]);
-        view('partials/field', ['name' => 'message', 'label' => t("$f.message"), 'type' => 'textarea', 'errors' => $errors, 'old' => $old]);
-      ?>
-      <button class="btn btn--primary btn--lg" type="submit"><?= e(t('common.actions.request_demo')) ?></button>
-    </form>
-  </div></div>
 </section>
+<?php view('partials/testimonials', ['k' => "$h.testimonials"]); ?>
 <section class="section section--alt"><div class="container grid grid--2">
   <div><?php view('partials/section-head', ['title' => t('marketing.module.how_title')]); view('partials/steps', ['items' => t_list('marketing.ednet.how')]); ?></div>
   <div>

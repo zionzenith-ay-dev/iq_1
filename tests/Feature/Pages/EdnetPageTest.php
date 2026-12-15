@@ -82,14 +82,28 @@ final class EdnetPageTest extends PageTestCase
         $this->assertStringContainsString('<span>eTutors</span>', $html);
     }
 
-    public function test_schools_tab_has_the_demo_form(): void
+    public function test_schools_tab_has_the_demo_form_in_a_pop_up(): void
     {
         $html = $this->page('/ednet', ['tab' => 'schools'])['html'];
         $this->assertStringContainsString(self::copy('marketing.schools.form_title'), $html);
-        $this->assertStringContainsString('id="demo"', $html);
-        $this->assertStringContainsString('href="#demo"', $html, 'the schools hero button goes to the form');
+        $this->assertStringContainsString('<details class="modal" id="demo" data-modal>', $html, 'the demo form opens in a pop-up (PL-069); /ednet#demo opens it');
+        $this->assertStringNotContainsString('href="#demo"', $html);
         $this->assertForm($html, '/handlers/school-demo-request', ['name', 'email', 'phone', 'organisation', 'role', 'learners_count', 'message', 'website']);
         $this->assertLabelsMatchFields($html);
+    }
+
+    public function test_labelled_sample_testimonials_from_parents_and_students(): void
+    {
+        $html = $this->page('/ednet')['html'];
+        $items = t_list('marketing.ednet.hub.testimonials.items');
+        $this->assertCount(6, $items);
+        $this->assertSame(['parents' => 3, 'students' => 3], array_count_values(array_column($items, 'group')));
+        foreach ($items as $it) {
+            $this->assertStringContainsString(e($it['quote']), $html);
+        }
+        $this->assertSame(6, substr_count($html, 'class="testimonial__sample"'), 'every card is labelled as a sample until launch');
+        $this->assertStringContainsString(e(self::copy('marketing.ednet.hub.testimonials.note')), $html);
+        $this->assertStringNotContainsString('class="section ednet-hub__demo"', $html, 'the standalone demo section was replaced');
     }
 
     public function test_old_pages_redirect_to_their_tab(): void

@@ -1,7 +1,7 @@
 <?php
 /**
  * IQSkool — Pricing (/pricing). The page heading is for screen readers only (PL-068: no intro or currency menu above the
- * banner). First a banner: the subscription covers StudyMate and MindGames; TechKids, the Resource Hub and EdNet (EdTech)
+ * banner; only a bare currency menu, PL-069). First a banner: the subscription covers StudyMate and MindGames; TechKids, the Resource Hub and EdNet (EdTech)
  * are premium add-ons. The footer's currency menu still converts prices (payment is always in naira). Then one row: Pro, Elite and Genius (per learner), then a group card whose mini tabs switch
  * between Family, Family Plus, Teacher Pro and School. Free is not listed here: free users start at /start.
  * Prices come from the price book (cat_prices) — never hard-coded. Tenure toggle: 3 / 6 / 12 months.
@@ -9,6 +9,9 @@
  * After the plans: the course fee table (#course-fees) — every TechKids course with its own one-off fee from the price book
  * (cat_products kind course_addon, code techkids.<slug>, via techkids_courses()). Each row has a Select button that puts the
  * course in the cart (/handlers/cart → /cart → /checkout?type=cart); a bar under the table shows what is selected.
+ * Under the banner, a "Who is it for?" guide (links; the family and teacher chips also open that group tab, pricing.js).
+ * Then the premium add-ons (#add-ons, PL-069): TechKids (jumps to the fee table), EdNet courses and Resource Hub items,
+ * each with a pop-up order form (partials/offer-form.php in partials/modal.php) that shows the live price and goes to checkout.
  * Then a short tutoring section (#tutoring): Get a Tutor per hour, eTutor group and private classes per month, and
  * special-learner training (special-needs class per month, mentoring per hour) — "from" prices via tutoring_from_prices().
  * Roles: public · Step 0.6 · Spec: docs/billing.md §1
@@ -24,11 +27,15 @@ $fees = array_values(array_filter(site_safe(fn () => techkids_courses(), []), fn
 csrf_token();   // start the session before any output (the Select buttons post a CSRF token)
 $cart = cart();
 $support = tutoring_from_prices();
+$ednet = site_safe(fn () => cpd_price_list(), []);
+$resources = site_safe(fn () => rh_paid_items(), []);
+$courseFrom = $fees !== [] ? min(array_map(fn ($c) => (int) $c['fee_minor'], $fees)) : null;
 
-public_page(['key' => 'pricing', 'title' => t('marketing.pricing.meta.title'), 'description' => t('marketing.pricing.meta.description')],
-    function () use ($individual, $bulk, $fees, $cart, $support): void { $md = 'marketing.pricing.model'; ?>
+public_page(['key' => 'pricing', 'title' => t('marketing.pricing.meta.title'), 'description' => t('marketing.pricing.meta.description'), 'js' => ['pricing']],
+    function () use ($individual, $bulk, $fees, $cart, $support, $ednet, $resources, $courseFrom): void { $md = 'marketing.pricing.model'; ?>
 <section class="section"><div class="container">
   <h1 class="visually-hidden"><?= e(t('marketing.pricing.title')) ?></h1>
+  <div class="pricing-top"><?php view('partials/currency-picker', ['bare' => true, 'id' => 'currency-select-top']); ?></div>
   <section class="pricing-model" aria-label="<?= e(t("$md.label")) ?>">
     <div class="pricing-model__card pricing-model__card--sub">
       <p class="pricing-model__eyebrow"><?= icon('repeat') ?> <?= e(t("$md.sub_eyebrow")) ?></p>
@@ -44,6 +51,12 @@ public_page(['key' => 'pricing', 'title' => t('marketing.pricing.meta.title'), '
       <ul class="pricing-model__chips"><?php foreach (t_list("$md.add_items") as $it): ?><li><a href="<?= e($it['url']) ?>"><?= icon($it['icon']) ?><?= e($it['text']) ?></a></li><?php endforeach; ?></ul>
     </div>
   </section>
+  <nav class="pricing-guide" aria-label="<?= e(t('marketing.pricing.guide.label')) ?>">
+    <span class="pricing-guide__label"><?= e(t('marketing.pricing.guide.label')) ?></span>
+    <?php foreach (t_list('marketing.pricing.guide.items') as $g): ?>
+      <a class="pricing-guide__chip" href="<?= e($g['href']) ?>"<?= isset($g['group']) ? ' data-pick-group="' . e($g['group']) . '"' : '' ?>><?= icon($g['icon']) ?> <?= e($g['text']) ?></a>
+    <?php endforeach; ?>
+  </nav>
   <?php if ($individual === [] && $bulk === []): ?>
     <?php view('partials/empty-state', ['text' => t('marketing.pricing.unavailable')]); ?>
   <?php else: ?>
@@ -53,7 +66,7 @@ public_page(['key' => 'pricing', 'title' => t('marketing.pricing.meta.title'), '
       <button type="button" data-tenure="12" aria-pressed="false"><?= e(t('marketing.pricing.tenure.twelve')) ?></button>
     </div>
     <h2 class="visually-hidden"><?= e(t('marketing.pricing.individual')) ?> · <?= e(t('marketing.pricing.bulk')) ?></h2>
-    <div class="price-grid price-grid--row">
+    <div class="price-grid price-grid--row" id="plans">
       <?php foreach ($individual as $plan) { view('partials/price-card', ['plan' => $plan, 'featured' => $plan['code'] === 'plan.pro']); } ?>
       <?php if ($bulk !== []): ?>
       <fieldset class="plan-tabs">
@@ -77,6 +90,49 @@ public_page(['key' => 'pricing', 'title' => t('marketing.pricing.meta.title'), '
     </div>
     <p class="pricing-free"><?= icon('gift') ?> <?= e(t('marketing.pricing.free_note')) ?> <a href="/start"><?= e(t('marketing.pricing.free_link')) ?></a></p>
   <?php endif; ?>
+</div></section>
+<?php $ad = 'marketing.pricing.addons';
+$ednetFrom = $ednet !== [] ? min(array_map(fn ($c) => $c['prices'][3], $ednet)) : null;
+$resFrom = $resources !== [] ? min(array_map(fn ($r) => $r['prices'][3], $resources)) : null; ?>
+<section class="section addons" id="add-ons" aria-labelledby="h-addons"><div class="container">
+  <div class="section-head section-head--center">
+    <h2 id="h-addons"><?= e(t("$ad.title")) ?></h2>
+    <p class="lead"><?= e(t("$ad.lead")) ?></p>
+  </div>
+  <div class="addons__grid">
+    <article class="addon addon--techkids">
+      <span class="addon__icon" aria-hidden="true"><?= icon('terminal') ?></span>
+      <h3><?= e(t("$ad.techkids.title")) ?></h3>
+      <?php if ($courseFrom !== null): ?><p class="addon__price"><small><?= e(t("$ad.from")) ?></small> <strong><?= money_html($courseFrom) ?></strong> <small><?= e(t("$ad.per_course")) ?></small></p><?php endif; ?>
+      <p class="addon__count"><?= e(t("$ad.count_courses", ['n' => count($fees)])) ?></p>
+      <p><?= e(t("$ad.techkids.text")) ?></p>
+      <div class="addon__actions"><a class="btn btn--primary" href="#course-fees"><?= e(t("$ad.techkids.cta")) ?></a>
+        <a class="addon__more" href="<?= e(t("$ad.techkids.more_href")) ?>"><?= e(t("$ad.techkids.more")) ?> <span aria-hidden="true">→</span></a></div>
+    </article>
+    <article class="addon addon--ednet">
+      <span class="addon__icon" aria-hidden="true"><?= icon('briefcase') ?></span>
+      <h3><?= e(t("$ad.ednet.title")) ?></h3>
+      <?php if ($ednetFrom !== null): ?><p class="addon__price"><small><?= e(t("$ad.from")) ?></small> <strong><?= money_html($ednetFrom) ?></strong> <small><?= e(t("$ad.for_3")) ?></small></p><?php endif; ?>
+      <p class="addon__count"><?= e(t("$ad.count_courses", ['n' => count($ednet)])) ?></p>
+      <p><?= e(t("$ad.ednet.text")) ?></p>
+      <div class="addon__actions">
+        <?php view('partials/modal', ['id' => 'modal-ednet', 'trigger' => t("$ad.ednet.cta"), 'title' => t("$ad.ednet.modal_title"), 'variant' => 'primary',
+            'body' => function () use ($ednet, $ad): void { view('partials/offer-form', ['kind' => 'course', 'items' => $ednet, 'k' => "$ad.ednet", 'ad' => $ad]); }]); ?>
+        <a class="addon__more" href="<?= e(t("$ad.ednet.more_href")) ?>"><?= e(t("$ad.ednet.more")) ?> <span aria-hidden="true">→</span></a></div>
+    </article>
+    <article class="addon addon--resources">
+      <span class="addon__icon" aria-hidden="true"><?= icon('folder') ?></span>
+      <h3><?= e(t("$ad.resources.title")) ?></h3>
+      <?php if ($resFrom !== null): ?><p class="addon__price"><small><?= e(t("$ad.from")) ?></small> <strong><?= money_html($resFrom) ?></strong> <small><?= e(t("$ad.for_3")) ?></small></p><?php endif; ?>
+      <p class="addon__count"><?= e(t("$ad.count_items", ['n' => count($resources)])) ?></p>
+      <p><?= e(t("$ad.resources.text")) ?></p>
+      <div class="addon__actions">
+        <?php view('partials/modal', ['id' => 'modal-resources', 'trigger' => t("$ad.resources.cta"), 'title' => t("$ad.resources.modal_title"), 'variant' => 'primary',
+            'body' => function () use ($resources, $ad): void { view('partials/offer-form', ['kind' => 'resource', 'items' => $resources, 'k' => "$ad.resources", 'ad' => $ad]); }]); ?>
+        <a class="addon__more" href="<?= e(t("$ad.resources.more_href")) ?>"><?= e(t("$ad.resources.more")) ?> <span aria-hidden="true">→</span></a></div>
+    </article>
+  </div>
+  <p class="fee-table__note"><?= icon('info') ?> <?= e(t("$ad.note")) ?></p>
 </div></section>
 <?php if ($fees !== []): $f = 'marketing.pricing.fees'; ?>
 <section class="section section--alt course-fees" id="course-fees" aria-labelledby="h-course-fees"><div class="container">

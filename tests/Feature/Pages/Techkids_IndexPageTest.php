@@ -76,7 +76,17 @@ final class Techkids_IndexPageTest extends PageTestCase
             $this->assertStringContainsString('src="' . e(techkids_track_image($key)) . '"', $html);
         }
         $coming = count(array_filter($tracks, fn ($t) => $t['courses'] === []));
-        $this->assertSame($coming, substr_count($html, 'class="track-card__ribbon"'), 'tracks without a course say "coming soon"');
+        $this->assertSame($coming, substr_count($html, 'class="card__ribbon"'), 'tracks without a course say "coming soon"');
+        $this->assertSame(24, substr_count($html, 'class="card card--course card--track"'), 'track cards use the course library card format (PL-069)');
+    }
+
+    public function test_track_cards_show_course_fees_like_the_library(): void
+    {
+        $this->needsDatabase();
+        $html = $this->page('/techkids')['html'];
+        $live = count(array_filter((array) config('techkids_tracks'), fn ($t) => $t['courses'] !== []));
+        $this->assertSame($live, substr_count($html, 'class="card__fee"'), 'every track with a course shows a fee');
+        $this->assertStringContainsString('href="/techkids/course?slug=python"', $html);
     }
 
     public function test_every_track_course_exists(): void

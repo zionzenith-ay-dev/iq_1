@@ -14,8 +14,14 @@ final class CartPageTest extends PageTestCase
     public function test_empty_cart_links_to_course_fees(): void
     {
         $html = $this->assertHtmlPage($this->page('/cart'), 200, self::copy('marketing.cart.meta.title'));
-        $this->assertStringContainsString(self::copy('marketing.cart.empty'), $html);
+        $this->assertStringContainsString(self::copy('marketing.cart.empty_title'), $html);
+        $this->assertStringContainsString('class="cart-empty"', $html);
+        foreach (t_list('marketing.cart.empty_links') as $l) {
+            $this->assertStringContainsString('href="' . $l['url'] . '"', $html, 'empty cart offers a next step');
+        }
         $this->assertStringContainsString('href="/pricing#course-fees"', $html);
+        $this->assertStringContainsString('id="currency-select-cart"', $html, 'the cart has its own bare currency menu (PL-069)');
+        $this->assertStringNotContainsString('class="cart-summary"', $html, 'no summary while empty');
         $this->assertStringContainsString('name="robots" content="noindex', $html);
     }
 

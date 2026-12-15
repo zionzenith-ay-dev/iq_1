@@ -316,6 +316,40 @@
 
 ---
 
+#### PL-069 — Were all changes pushed; CI alternatives; $ currency pop-up; bare currency menu on pricing; premium cart; EdNet and Resource Hub order pop-ups; TechKids track cards; EdNet testimonials; MindGames game cards
+
+**Prompt (verbatim):**
+
+> if the ci is failing due o github payment failure, were you able to push all latest changes to the repo and hope no change will be lost. then list the options that can be used if this github ci is to be abandoned
+>
+> Add the $ icon (to change the currencies - with horizontal pop up ) to the social media sidebar before the cart icon. also add the currency dropdown at the top of the price page without text around it. then ensure the cart page is clean and professional with premium design format for easy and friendly usage.
+>
+> ensure the price page has the modal form for the ednet and any resource offers ( ensure the pricing page is complete and also interactive and very easy to use for any level of user coming onto the platform.
+>
+> Use the course card format in the http://localhost:8080/techkids/courses for the couse cards in the http://localhost:8080/techkids also
+>
+> in the ednet page - replace "Request a school demo" with the testimonials of parent and students
+>
+> Also in the mindgames page - make the "What you get" section more premium and attractive ( for instant conversion to chess player, scrabble player or any of the other games in this section )
+
+**Interpretation and assumptions**
+- Pushes: the CI block stops jobs from running, not pushes. The local branch matched `origin/claude/pensive-mayer-a0ncva` (`fb6ecbb`) before this work, so nothing was lost. The options if GitHub Actions is dropped are listed in the reply (docs/prompt-feedback.md, reply 68).
+- $ pop-up: a `$` button sits in the social bar between search and the cart. It opens a row of currency chips (₦ NGN, $ USD, € EUR, GH₵ GHS, R ZAR, KSh KES) to the side; the code of the chosen currency shows under the icon. It is hidden without JavaScript (prices stay in naira).
+- "Currency dropdown at the top of the price page without text around it": only the select, with a label for screen readers and no note. The cart has the same bare menu.
+- Cart: a header with an item count and the currency menu, three steps (cart → sign in → pay), item cards with thumbnails and remove buttons, plans as radio cards that update the cart on change, and a sticky summary with the total, checkout, trust notes and "continue free". An empty cart offers three next steps.
+- "Modal form for EdNet and any resource offers": an add-ons section on /pricing with three cards. TechKids goes to the course fee table; EdNet courses and paid Resource Hub items open pop-up order forms (choose the item and 3, 6 or 12 months, see the price in the chosen currency, then go to checkout). A "Who is it for?" guide under the banner sends each kind of visitor to the right place.
+- TechKids: the /techkids track cards now use the course-card format from /techkids/courses (photo, tier badges, summary, meta, fee). "Coming soon" shows only for tracks without courses.
+- EdNet: the standalone "Request a school demo" section is replaced with parent and student testimonials. Before launch these are **labelled samples** (honesty policy: no invented testimonials presented as real); real words from pilot families replace them with permission. The school demo form is still reachable: the Specialists hero button opens it in a pop-up (and `/ednet#demo` opens it too).
+- MindGames: "What you get" is now one premium card per game, each with an identity title ("Become a chess player", "Become a word master"…), what you get, the skills it builds and its own play button (Chess, Word Duel, IQ Ninja, League), then the Olympiad as the flagship card. "Scrabble" is a trademark, so the word board game is IQSkool's own **Word Duel**.
+
+**Verification**
+- Full PHPUnit, smoke test, `auth-smoke.php`, link check, Playwright, PHPStan, CS fixer, lint, architecture check, docs drift, and an axe check; screenshots of /pricing, /cart (full, empty, phone), /techkids, /ednet and /mindgames at desktop and phone width.
+- New tests: social-bar currency chips before the cart; the bare currency menu above the pricing banner; the add-ons section and both order pop-ups; offer forms post to checkout with 3/6/12-month prices (discounted); the empty cart; track cards in the course-card format with fees; labelled sample testimonials and the demo pop-up; one MindGames card per game with its own play link and no trademarked name.
+
+**Outputs:** see the commits after `fb6ecbb`
+
+---
+
 #### PL-068 — WhatsApp number; pricing page starts with the plans; why CI fails
 
 **Prompt (verbatim):**

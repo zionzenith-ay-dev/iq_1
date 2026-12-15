@@ -6,6 +6,9 @@
 ## Unreleased
 
 ### Added
+- **Currency button in the social bar:** a `$` button between search and the cart opens a row of currencies to the side; prices across the page switch at once.
+- **Order pop-ups on /pricing:** an add-ons section shows TechKids, EdNet and the Resource Hub side by side. EdNet courses and Resource Hub items open order forms in a pop-up (pick the item and 3, 6 or 12 months, see the price, go to checkout), and a "Who is it for?" guide points families, schools, teachers and coders to the right place.
+- **Testimonials on /ednet:** parent and student testimonials replace the school demo section. They are labelled samples until launch; the demo request form now opens in a pop-up from the Specialists hero.
 - **Architecture and live-development guide** for the dev team: `docs/architecture-guide.md` (also at `/dev/guides`) — what the front end and back end are built with (a modular PHP monolith with server-rendered pages and small JavaScript modules, not microservices), module boundaries, safe changes on the live site (feature switches, expand-only migrations, canary deploys, rollback, freeze windows), quality gates and the upgrade path.
 - **Choose a plan adds it to the cart:** every plan card's "Choose this plan" puts the plan (Pro, Elite, Genius, Family or Family Plus) in the cart; checkout then asks the visitor to sign in or sign up and returns them to checkout to pay, or they can continue free. Family plans in the cart cover the children you tick.
 - **Announcement bar managed in the database:** admins add, schedule, edit, end, archive and restore announcements at `/admin/announcements` (migration 246, `ntf_announcements`). Several live announcements rotate in the top bar by priority, with pause and next buttons; expired ones stay on record.
@@ -18,6 +21,10 @@
 - **Pictures and names:** the home StudyMate and TechKids pictures are swapped, StudyMate has a new photo beside its steps, and the EdNet tabs now read Specialists and eTutors. Tab bars have a tinted background and a rule beneath them so they stand out.
 
 ### Changed
+- **Premium cart:** item count, steps to checkout, item cards with pictures, plans as cards that update the cart straight away, a summary card with trust notes, and an empty state with three next steps.
+- **Pricing top:** only a currency menu sits above the plan banner, with no text around it.
+- **TechKids track cards** on /techkids use the same card format as the course library (photo, tier badges, fee).
+- **MindGames "What you get":** a premium card per game (Chess, Word Duel, IQ Ninja, League) with the skills it builds and its own play button, then the Olympiad.
 - **Pricing page starts with the plans:** the heading, intro line and currency menu above the subscription and add-ons banner are gone, so the two banner cards sit at the top. Prices can still be shown in another currency from the menu at the foot of every page; the 6- and 12-month discounts show on the period switch.
 - **WhatsApp support number:** now +234 803 066 0006, the same as the phone line.
 - **CI runs once per push:** a push to a branch with an open pull request used to start CI twice (once for the push, once for the pull request), about 40 Actions minutes each time. CI now runs on pull requests and pushes to `main`, and can be started by hand for other branches.

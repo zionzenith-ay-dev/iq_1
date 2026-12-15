@@ -3,13 +3,25 @@
  *  - stops double submits: the clicked submit button is disabled and marked busy until the page changes
  *  - after a failed form, moves focus to the first field with an error so screen-reader users hear it
  *  - character counters for textareas with maxlength (announced politely, not on every key)
- *  - modals (templates/partials/modal.php): Escape or the backdrop closes; focus goes into the panel and back
+ *  - modals (templates/partials/modal.php): Escape or the backdrop closes; focus goes into the panel and back;
+ *    a link to a modal's #id opens it
  *  - one-time messages (partials/toast.php): adds a close button (messages never vanish on a timer)
  *  - cookie notice (templates/cookie-notice.php): OK hides it and remembers that for a year
+ *  - forms marked data-submit-on-change save as soon as a choice is picked
  * Loaded with defer on public and dashboard pages. Step 0.5 · docs/accessibility.md
  */
 (function () {
   'use strict';
+
+  /* Choice forms that save on change (the cart's plan cards, PL-069): picking a radio submits the form, and the
+   * fallback submit button is hidden. Without JavaScript the button stays. Opt in with data-submit-on-change. */
+  document.querySelectorAll('form[data-submit-on-change]').forEach(function (f) {
+    f.querySelectorAll('input[type="radio"], select').forEach(function (el) {
+      el.addEventListener('change', function () { if (f.requestSubmit) { f.requestSubmit(); } else { f.submit(); } });
+    });
+    var btn = f.querySelector('[data-submit-fallback]');
+    if (btn) { btn.hidden = true; }
+  });
 
   /* Double-submit guard. Forms can opt out with data-allow-resubmit. */
   document.addEventListener('submit', function (e) {
@@ -60,6 +72,13 @@
   });
 
   /* Modals built on <details>. */
+  // A link to a pop-up's id (e.g. /ednet?tab=schools#demo) opens it (PL-069).
+  function openFromHash() {
+    var id = window.location.hash.slice(1);
+    var target = id ? document.getElementById(id) : null;
+    if (target && target.matches('details[data-modal]')) { target.open = true; }
+  }
+  window.addEventListener('hashchange', openFromHash);
   document.querySelectorAll('details[data-modal]').forEach(function (modal) {
     var summary = modal.querySelector('summary');
     var panel = modal.querySelector('.modal__panel');
@@ -94,4 +113,5 @@
       notice.remove();
     });
   });
+  openFromHash();
 })();

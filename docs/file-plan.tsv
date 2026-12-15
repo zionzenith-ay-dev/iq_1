@@ -1878,3 +1878,8 @@ tests/Unit/AnnouncementFunctionsTest.php	test	0	0.6	Unit tests for announcement 
 tests/Feature/Pages/Admin_AnnouncementsPageTest.php	test	0	0.10	Feature test for /admin/announcements
 docs/architecture-guide.md	doc	0	0.1	Architecture and live-development guide for the dev team (PL-067)
 database/migrations/247_update_launch_announcement.sql	migration	0	0.6	Launch announcement says 1 January 2027 (PL-067)
+templates/partials/offer-form.php	template	0	0.9	Order form in the /pricing pop-ups: pick an EdNet course or Resource Hub item and a term, see the price, go to checkout
+public/assets/js/pricing.js	js	0	0.9	Pricing page: "Who is it for?" chips open a plan group; offer forms update the price for the chosen item and term
+templates/partials/school-demo-form.php	template	0	0.6	School demo request form (in the /ednet Specialists pop-up)
+templates/partials/testimonials.php	template	0	0.6	Grouped testimonials (labelled samples before launch) with a note and call to action
+templates/partials/game-picks.php	template	0	0.6	MindGames "What you get": a card per game with its own play link, then the Olympiad flagship card

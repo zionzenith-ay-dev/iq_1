@@ -27,11 +27,16 @@ final class PricingPageTest extends PageTestCase
 
     public function test_the_plan_banner_comes_first(): void
     {
-        // PL-068: no intro text or currency menu above the two banner cards; the heading is for screen readers only
+        // PL-068: no intro text above the two banner cards; the heading is for screen readers only.
+        // PL-069: just the currency menu sits at the top, with no text around it (its label is for screen readers).
         $html = $this->page('/pricing')['html'];
         $this->assertStringContainsString('<h1 class="visually-hidden">', $html);
         $this->assertStringNotContainsString('class="pricing-head"', $html);
-        $this->assertStringNotContainsString('id="currency-select"', $html, 'only the footer currency menu remains');
+        $top = substr($html, (int) strpos($html, 'class="pricing-top"'), 1500);
+        $this->assertStringContainsString('class="currency-picker currency-picker--bare"', $top);
+        $this->assertStringContainsString('<label class="visually-hidden" for="currency-select-top">', $top);
+        $this->assertStringNotContainsString('currency-picker__note', $top, 'no note around it');
+        $this->assertLessThan((int) strpos($html, 'class="pricing-model"'), (int) strpos($html, 'class="pricing-top"'), 'menu comes before the banner');
         $this->assertStringContainsString('id="currency-select-footer"', $html);
     }
 
@@ -114,6 +119,52 @@ final class PricingPageTest extends PageTestCase
                 $this->assertStringContainsString(money_html($from[$k]), $section, "$k follows the currency menu");
             }
             $this->assertLessThan($from['private_month'], $from['group_month'], 'a group class costs less than a private one');
+        }
+    }
+
+    public function test_add_ons_with_ednet_and_resource_hub_order_pop_ups(): void
+    {
+        // PL-069: every offer can be bought from /pricing — TechKids by course fees, EdNet and Resource Hub in pop-ups
+        $html = $this->page('/pricing')['html'];
+        $this->assertStringContainsString('id="add-ons"', $html);
+        $this->assertSame(3, substr_count($html, '<article class="addon'), 'TechKids, EdNet and the Resource Hub');
+        foreach (['modal-ednet', 'modal-resources'] as $id) {
+            $this->assertStringContainsString('<details class="modal" id="' . $id . '" data-modal>', $html, $id);
+        }
+        $this->assertStringContainsString('href="#course-fees"', substr($html, (int) strpos($html, 'id="add-ons"'), 6000));
+        $this->assertStringContainsString('src="/assets/js/pricing.js', $html);
+        $this->assertStringContainsString('class="pricing-guide"', $html, 'a "who is it for" guide for first-time visitors');
+        $this->assertStringContainsString('id="plans"', $html);
+        $this->assertLabelsMatchFields($html);
+    }
+
+    public function test_offer_forms_go_to_checkout_with_term_prices(): void
+    {
+        $this->needsDatabase();
+        $courses = cpd_price_list();
+        $items = rh_paid_items();
+        foreach (['course' => $courses, 'resource' => $items] as $kind => $list) {
+            foreach ($list as $slug => $it) {
+                $this->assertSame([3, 6, 12], array_keys($it['prices']), "$kind $slug has every term");
+                $this->assertGreaterThan(0, $it['prices'][3]);
+                $this->assertLessThan($it['prices'][3] * 2, $it['prices'][6], "$kind $slug: 6 months is discounted");
+                $this->assertLessThan($it['prices'][3] * 4, $it['prices'][12], "$kind $slug: 12 months is discounted");
+            }
+        }
+        $this->assertNotSame([], $courses, 'published EdNet courses have prices');
+        $html = $this->page('/pricing')['html'];
+        foreach (['course' => $courses, 'resource' => $items] as $kind => $list) {
+            if ($list === []) {
+                continue;
+            }
+            $form = substr($html, (int) strpos($html, '<input type="hidden" name="type" value="' . $kind . '">') - 120, 6000);
+            $this->assertStringContainsString('<form class="offer-form" method="get" action="/checkout" data-offer>', $form, $kind);
+            $first = array_key_first($list);
+            $this->assertStringContainsString('value="' . e($first) . '" data-prices="' . e((string) json_encode($list[$first]['prices'])) . '"', $form);
+            foreach ([3, 6, 12] as $m) {
+                $this->assertStringContainsString('name="months" value="' . $m . '"', $form);
+            }
+            $this->assertStringContainsString('data-money="' . $list[$first]['prices'][3] . '"', $form, 'shows the 3-month price first');
         }
     }
 }

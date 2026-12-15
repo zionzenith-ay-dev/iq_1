@@ -19,7 +19,7 @@ return [
         'login' => 'Log in', 'dashboard' => 'My dashboard', 'start' => 'Start Free', 'waitlist' => 'Join the pilot', 'search' => 'Search',
         'theme_dark' => 'Switch to dark mode', 'theme_light' => 'Switch to light mode', 'theme' => 'Colour theme',
         'home' => 'Home', 'techkids' => 'TechKids', 'resources' => 'Resources',
-        'social' => 'Follow IQSkool', 'social_on' => 'IQSkool on {network} (opens a new tab)', 'cart' => 'Your cart', 'cart_count' => 'Your cart, {n} item(s)',
+        'social' => 'Follow IQSkool', 'social_on' => 'IQSkool on {network} (opens a new tab)', 'cart' => 'Your cart', 'cart_count' => 'Your cart, {n} item(s)', 'currency' => 'Show prices in another currency', 'currency_title' => 'Currency', 'currency_note' => 'Approximate; you always pay in naira (₦).',
     ],
     'modules' => [
         'studymate' => ['name' => 'StudyMate', 'tagline' => 'Top your class', 'description' => 'Personalised practice for Elementary, Middle School, High School and A-Level.'],
