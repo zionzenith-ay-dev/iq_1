@@ -74,7 +74,8 @@
 | [PL-066](#pl-066) | ensure the install and schema sql file are up to date and the composer migrate work without error for local or | 2026-12-14 20:06 | 2 |
 | [PL-067](#pl-067) | Keep TechKids add-on or stand alone | 2026-12-15 08:04 | 3 |
 | [PL-068](#pl-068) | Also ensure the top announcement bar can be managed in the db to keep track of expired announcements or multip | 2026-12-15 08:36 | 5 |
-| [PL-069](#pl-069) | now add the doc for the arch and the modular or microservice or what has been used for the frontend and backen | 2026-12-15 09:10 | 0 |
+| [PL-069](#pl-069) | now add the doc for the arch and the modular or microservice or what has been used for the frontend and backen | 2026-12-15 09:10 | 4 |
+| [PL-070](#pl-070) | Change WhatsApp too  | 2026-12-15 17:06 | 0 |
 
 ---
 
@@ -8543,9 +8544,7 @@ The accessibility check is running in the background (about 15 minutes). Once it
 >
 > change all email reference from - [email redacted] to info@iqskool.com and the phone no to 08030660006
 
-_No finished reply recorded._
-
-### Reply · 2026-12-15 09:26 UTC
+### Reply after a context continuation · 2026-12-15 09:15 UTC
 
 Both requests are done and pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1), and the PR description is updated.
 
@@ -8599,3 +8598,71 @@ GitHub Actions still isn't running on the PR because of the account billing bloc
 - Create the **info@iqskool.com** mailbox before launch.
 - Re-check the exchange rates in the last week of December: `php scripts/currency-check.php`.
 - Decide about the WhatsApp number. You didn't mention it, so it's unchanged (2349041288005). Should it become 08030660006 too?
+
+### Reply after a CI or GitHub notice · 2026-12-15 09:26 UTC
+
+All 15 failed checks on the two new commits (724932b and 745324d) are the same GitHub billing block as before, not problems in the code. Each one says "The job was not started because recent account payments have failed or your spending limit needs to be increased." I checked every one. Nothing ran, so there is nothing to fix, and I didn't add a second PR comment because the earlier one already explains this. The checks will run once billing is sorted under GitHub Settings → Billing & plans. Until then, the local checks that all passed are the only test results.
+
+The open question from my last reply still stands: the WhatsApp number is still 2349041288005. Should it change to 08030660006 as well?
+
+### Reply after a CI or GitHub notice · 2026-12-15 09:26 UTC
+
+Five more checks failed on 745324d, all with the same GitHub billing message, so none of them ran. There's nothing to fix in the code, and the earlier PR comment already covers it.
+
+Should the WhatsApp number change to 08030660006 too?
+
+### Reply after a context continuation · 2026-12-15 10:21 UTC
+
+The background Docker daemon hit its time limit and has stopped, so the test database container (iqs-dbtest) is down as well. Nothing is running right now, so I haven't restarted it. I'll start it again the next time the database tests or checks need to run.
+
+Should the WhatsApp number change to 08030660006 too? It's still 2349041288005.
+
+---
+
+## PL-070
+
+**Prompt** (2026-12-15 17:06 UTC):
+
+> Change WhatsApp too 
+>
+>
+> remove all the following text from the pricing page to reduce the space above the 2 cards 
+> (
+> 	 Simple prices in naira
+> 	One subscription for StudyMate and MindGames. Save 10% on 6 months and 20% on 12 months, with no automatic renewal.
+>
+> 	Show prices in
+> 	 Approximate amounts at rates set on 14 Dec 2026. You always pay in naira (₦) through Paystack.
+>  )
+>
+>
+> Then ensure you find out the reason why the CI is failing as well as any other thing in the checks or push or any concern
+
+_No finished reply recorded._
+
+### Reply · 2026-12-15 17:21 UTC
+
+All three are done and pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1). CI is failing because of GitHub billing, not the code, and you'll need to fix that in your GitHub settings.
+
+**Why CI is failing**
+- Every run since 14 Dec 2026 at 09:19 UTC has stopped after about 3 seconds without running a step. Each job says: "The job was not started because recent account payments have failed or your spending limit needs to be increased."
+- The last run that actually ran was green (`d281ba5`), and every check passes locally on today's code.
+- The repository is private, so CI uses the account's monthly Actions minutes. From 1 to 14 December the runs used about 1,370 minutes. Part of the reason: each push ran CI twice, once for the push and once for the pull request.
+
+**To get CI running again (in your GitHub account)**
+1. Open Settings → Billing and plans.
+2. Fix the failed payment, or raise the Actions spending limit above $0.
+3. Re-run the latest workflow from the Actions tab, or just push again.
+
+**What I changed**
+- **WhatsApp:** now 08030660006 (+234 803 066 0006). If a live server's `.env` sets `SUPPORT_WHATSAPP`, change that line there too.
+- **Pricing page:** "Simple prices in naira", its intro line and the "Show prices in" menu with its rates note are gone, so the two banner cards now sit at the top.
+  - The currency menu at the foot of every page still converts prices.
+  - The 6- and 12-month discounts still show on the period buttons.
+  - A heading remains for screen readers only, so the page stays accessible.
+- **CI cost:** CI now runs once per push, through the pull request, and on pushes to `main`. That roughly halves the minutes used. You can also start it by hand from the Actions tab.
+
+**Other things the checks turned up**
+- One sign-in check started failing locally. The test itself caused it: every run left 4 payment holds on the demo parent, and after about 28 runs the demo booking dropped off that page's 100-item list. The test now cleans up after itself. CI uses a fresh database each run, so it was never affected there.
+- Nothing else came up. PHPUnit (952 tests), the sign-in journeys, smoke test (81 pages), link check (185 URLs), Playwright (17), PHPStan, code style, lint, the architecture check, the docs check and an accessibility check of pricing, cart, checkout and the footer all pass.
+- I didn't add another PR comment, because the earlier one already explains the billing block.
