@@ -72,7 +72,9 @@
 | [PL-064](#pl-064) | In the ednet page - can you merge the tabs to make it easier use ednet page retain all hero sections and what  | 2026-12-14 16:18 | 7 |
 | [PL-065](#pl-065) | Confirm the hourly rates as proposed | 2026-12-14 19:30 | 2 |
 | [PL-066](#pl-066) | ensure the install and schema sql file are up to date and the composer migrate work without error for local or | 2026-12-14 20:06 | 2 |
-| [PL-067](#pl-067) | Keep TechKids add-on or stand alone | 2026-12-15 08:04 | 0 |
+| [PL-067](#pl-067) | Keep TechKids add-on or stand alone | 2026-12-15 08:04 | 3 |
+| [PL-068](#pl-068) | Also ensure the top announcement bar can be managed in the db to keep track of expired announcements or multip | 2026-12-15 08:36 | 5 |
+| [PL-069](#pl-069) | now add the doc for the arch and the modular or microservice or what has been used for the frontend and backen | 2026-12-15 09:10 | 0 |
 
 ---
 
@@ -8461,9 +8463,7 @@ I still need your answer from my last message: should TechKids stay a paid add-o
 
 > Keep TechKids add-on or stand alone
 
-_No finished reply recorded._
-
-### Reply · 2026-12-15 08:07 UTC
+### Reply · 2026-12-15 08:04 UTC
 
 TechKids stays a premium add-on. A family can buy a course on top of a StudyMate + MindGames plan, or on its own with no plan.
 
@@ -8475,3 +8475,127 @@ The site already works this way, so no code changed:
 - **Tests:** the journey test already pays for a cart with only a course in it.
 
 I recorded your answer as decision **D-23** in `docs/CLIENT_REQUIREMENTS.md` §19 and in `docs/billing.md`, and updated the prompt log and the description of [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1). All 932 PHPUnit tests and the docs checks still pass. GitHub CI still doesn't start because of the account's billing limit.
+
+### Reply after a CI or GitHub notice · 2026-12-15 08:08 UTC
+
+The 13 new GitHub notifications are all CI checks that failed on [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1) after this morning's two pushes. Every one failed for the same reason: GitHub didn't start the job because the account's payments failed or its spending limit is reached. None of the tests actually ran, so there's nothing to fix in the code.
+
+I already commented on the PR about this billing block, so I didn't post again. CI will run once the account's billing settings in GitHub are fixed.
+
+### Reply after a CI or GitHub notice · 2026-12-15 08:08 UTC
+
+These 7 notifications are more failed CI checks on [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1), the rest from this morning's last push. All 7 never ran: GitHub refused to start them because the account's payments failed or its spending limit is reached.
+
+There's nothing to fix in the code, and I already commented on the PR about the billing block, so I didn't post again. CI will run once the billing is fixed in the GitHub account settings.
+
+---
+
+## PL-068
+
+**Prompt** (2026-12-15 08:36 UTC):
+
+> Also ensure the top announcement bar can be managed in the db to  keep track of expired announcements or multiple announcement rollout when needed.
+>
+> Review the currency exchange rates before launch and ensure any currency selected is updated on every part of the price page or index or any other part of the saas.
+>
+> Use the pictures provided for the studymate sections as appropriate 
+>
+> ensure the etutor and special kid training also has pricing section in a minimal way on the pricing page - then make the cart icon visible on the social media sidebar as the last icon after the search
+>
+> can you remove the "TechKids courses - Popular TechKids skill tracks" section from the index page 
+>
+> bring all the tab hero sections onto the ednet main page and just keep the "whet you get" in the tab section
+
+### Reply after a context continuation · 2026-12-15 08:42 UTC
+
+The accessibility run is still going (all pages so far pass); I'll finish the remaining test runs, commit and push once it completes.
+
+### Reply after a context continuation · 2026-12-15 08:42 UTC
+
+Work is committed and pushed (ccf30cd), and the PR description is updated. Still running: the accessibility check. After it finishes I'll run the Playwright suite and record reply 66.
+
+### Reply after a CI or GitHub notice · 2026-12-15 08:57 UTC
+
+All four failures are the same GitHub Actions billing block I already commented on, so I'm not posting again. Waiting for the accessibility run to finish.
+
+### Reply after a CI or GitHub notice · 2026-12-15 08:57 UTC
+
+These are all the same billing block too (none of the jobs ran), so no new comment. Still waiting for the accessibility run.
+
+### Reply after a CI or GitHub notice · 2026-12-15 08:57 UTC
+
+The accessibility check is running in the background (about 15 minutes). Once it reports, I'll record reply 66 and push.
+
+---
+
+## PL-069
+
+**Prompt** (2026-12-15 09:10 UTC):
+
+> now add the doc for the arch and the modular or microservice or what has been used for the frontend and backend - for the dev team effective mgt and upgrade purpose to keed this saas competitive and very active and user friendly (the best meand to work on the saas even in live mode ) 
+>
+> then change the launch date to Jan 1st 2027
+>
+>
+> Choose a plan should also be added to the cart before checkout button then continue  to signin (or signup or dashboard - billing section or the next required page ) to make payment or continue for free.
+>
+> remove from the footer product section - - - - the Resource Hub, Service Status and what's new links into the dev dashboard 
+>
+> change all email reference from - [email redacted] to info@iqskool.com and the phone no to 08030660006
+
+_No finished reply recorded._
+
+### Reply · 2026-12-15 09:26 UTC
+
+Both requests are done and pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1), and the PR description is updated.
+
+**Architecture guide for the dev team (new)**
+- `docs/architecture-guide.md` is also readable in the developer dashboard under `/dev/guides`.
+- **What we use:** a **modular monolith**, not microservices. It is one PHP 8.3 app. Pages are built on the server, with small plain JavaScript modules on top. It runs on MariaDB, and each module owns its own tables.
+- **Separate processes:** only the workers, the realtime game server, the code runner and the self-hosted AI run on their own.
+- **Working on the live site:**
+  - New features ship switched off and are turned on for pilot schools first.
+  - Prices, announcements and settings change without a deploy.
+  - Database changes only ever add, never break, so any release can be rolled back in seconds.
+  - Deploys go to one server first, then the rest. No releases during exam freeze windows.
+- **Also covered:** the checks to run before every push, team practice, the upgrade path, and when it would make sense to split a module into its own service.
+
+**Launch date**
+- **1 January 2027** is now used everywhere: the announcement bar, FAQ, help, dashboard, README and planning docs.
+- Databases set up before this change get the new announcement text automatically.
+- The later dates for modules after launch (mid-2027 and late 2027) are unchanged.
+
+**Choose a plan → cart → sign in → pay, or continue free**
+- "Choose this plan" now puts Pro, Elite, Genius, Family or Family Plus in the cart. School plans are still by quote.
+- At checkout, a visitor who isn't signed in goes to sign in or sign up, then comes straight back to checkout.
+- For Family plans, you tick which children the plan covers.
+- The cart and the "no children yet" screen both offer **Continue free**.
+- **Bug fixed along the way:** signing in used to empty the cart and lose the page you were heading to. Both are now kept, and the session is still renewed at sign-in for security.
+
+**Footer and contact details**
+- Resource Hub, Service status and What's new are out of the footer's Product list and now sit in the developer dashboard's Tools menu. Resource Hub is still in the main menu.
+- The email is now **info@iqskool.com** and the phone **08030660006** everywhere. The phone link dials +234 803 066 0006.
+
+**From your previous request (also in this push)**
+- Announcements are managed at `/admin/announcements`. Several can run at once, and expired ones stay on record.
+- Exchange rates were reviewed, and the currency you choose now applies to prices on every page.
+- Your two StudyMate photos are in place.
+- /pricing has a short tutoring prices section.
+- The cart icon is last on the social bar.
+- The skill-tracks section is gone from the home page.
+- The EdNet heroes are on the main page, with only "What you get" in the tabs.
+
+**Checks run locally (all passed):**
+- 951 unit and page tests
+- The sign-in and payment run, including a new check for "choose a plan → sign in → back at checkout"
+- Page loads (81 URLs) and links (185 URLs)
+- Accessibility: the full run, plus the changed pages again after this work
+- 17 browser tests
+- Static analysis and the code-style and architecture checks
+
+GitHub Actions still isn't running on the PR because of the account billing block, so nothing has run there.
+
+**For you to do:**
+- Create the **info@iqskool.com** mailbox before launch.
+- Re-check the exchange rates in the last week of December: `php scripts/currency-check.php`.
+- Decide about the WhatsApp number. You didn't mention it, so it's unchanged (2349041288005). Should it become 08030660006 too?
