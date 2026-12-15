@@ -1,6 +1,6 @@
 /**
  * IQSkool — display currency, on every page. Every price marked data-money="<kobo>" (money_html() / t_money()) is
- * shown in the currency chosen in a currency menu (templates/partials/currency-picker.php: pricing, cart and every
+ * shown in the currency chosen in a currency menu (templates/partials/currency-picker.php: the cart and every
  * public footer), converted at the rates on <body data-currency-rates> (naira per unit, config/currency.php).
  * Naira is the real price; other currencies are approximate and marked "≈". Prices marked data-money-keep (checkout)
  * keep the naira and add "(≈ $12)" after it. The choice is remembered in this browser (localStorage), so it follows

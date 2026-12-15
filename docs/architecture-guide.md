@@ -226,6 +226,8 @@ Branch from `main`, fix with a test that reproduces the bug, run the quality gat
 
 CI runs the same list; a red check blocks the merge.
 
+CI (`.github/workflows/ci.yml`) runs on every pull request and every push to `main`. A push to a branch with an open pull request runs once, through the pull request; a branch without one can be run by hand from the Actions tab (*Run workflow*). One run takes about 20 Actions minutes, most of it the accessibility sweep, so batch small fixes into one push.
+
 | Check | Command |
 |---|---|
 | PHP syntax | `composer lint` |

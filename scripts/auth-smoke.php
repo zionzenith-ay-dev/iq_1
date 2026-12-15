@@ -215,6 +215,14 @@ foreach ($demo as $who => $home) {
 $staff = ['admin' => '/admin', 'gamemgr' => '/game-manager', 'exammgr' => '/exam-manager', 'safeguarding' => '/safeguarding',
           'support' => '/support', 'finance' => '/finance'];
 $localSite = config('app.env') === 'local';   // 2FA codes are computed from the database, so only on local stacks
+if ($localSite) {
+    // Earlier runs left their tutoring and mentoring holds on parent@demo; after about 28 runs the seeded demo hold
+    // fell off /parent/escrow (it lists the latest 100). Keep only the seeded hold before this run starts (PL-068).
+    $leftover = "SELECT id FROM bil_escrow_holds WHERE payer_user_id = (SELECT id FROM acc_users WHERE email = 'parent@demo.iqskool.com') AND id <> 'b5b1c18f-8937-5bdd-8421-e8c6dea4024b'";
+    db_exec("DELETE FROM en_payouts WHERE source_type = 'escrow' AND source_id IN (SELECT id FROM bil_escrow_entries WHERE hold_id IN (SELECT id FROM ($leftover) x))");
+    db_exec("DELETE FROM bil_escrow_entries WHERE hold_id IN (SELECT id FROM ($leftover) x)");
+    db_exec("DELETE FROM bil_escrow_holds WHERE id IN (SELECT id FROM ($leftover) x)");
+}
 foreach ($staff as $who => $home) {
     fresh_session();
     $r = submit('/login', '/handlers/login', ['email' => "$who@demo.iqskool.com", 'password' => 'IQSkool-Demo-2026']);

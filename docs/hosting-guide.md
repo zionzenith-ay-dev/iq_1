@@ -319,7 +319,7 @@ Cloudflare → Application Gateway (WAF, /healthz probe) → VM Scale Set app se
 
 | Part | Tested here | How |
 |---|---|---|
-| Migrations and seeds on MySQL 8.4 and MariaDB 10.4, 10.6, 11.8 | ✅ | Run twice each; CI job `mysql` runs MySQL 8.4 on every push |
+| Migrations and seeds on MySQL 8.4 and MariaDB 10.4, 10.6, 11.8 | ✅ | Run twice each; CI job `mysql` runs MySQL 8.4 on every pull request and push to main |
 | `install.sql` + reference seeds through an import (phpMyAdmin route) | ✅ | Imported into MySQL 8.4, then migrate reported nothing to run |
 | Whole site on MySQL 8.4 (pages, 41 sign-in journeys, cron jobs) | ✅ | Smoke test (75 pages), auth-smoke (645 checks), every cron job |
 | Database TLS with `DB_SSL_CA` | ✅ | MySQL 8.4 with its own CA: connection encrypted, certificate checked |

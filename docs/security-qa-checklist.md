@@ -55,7 +55,7 @@
 | SQ-C16 | Migrations are append-only (never edit an applied one); run twice in CI to prove they are idempotent | CI "Migrate a fresh database (twice)" | ✅ |
 | SQ-C17 | Static analysis and code style | PHPStan and php-cs-fixer in CI, blocking (job `static`) | ✅ |
 | SQ-C18 | Dependency vulnerabilities | `composer audit` in CI | ✅ |
-| SQ-C19 | Secret scanning on every push (gitleaks or GitHub secret scanning) | gitleaks over the whole history on every push (job `secrets`, `.gitleaks.toml`) | ✅ |
+| SQ-C19 | Secret scanning on every push (gitleaks or GitHub secret scanning) | gitleaks over the whole history on every pull request and push to main (job `secrets`, `.gitleaks.toml`) | ✅ |
 | SQ-C20 | Two-person review for high-risk PRs (auth, money, children, personal data, uploads, code runner) | Branch protection plus [security.md §6](security.md) | ◐ |
 | SQ-C21 | No third-party AI APIs; children never see shopping or affiliate links | Review; AI guard tests | ✅ |
 
@@ -185,7 +185,7 @@ For **each role**, test both the allowed and the **denied** cases, including ano
 | ID | Check | How to verify | Status |
 |---|---|---|---|
 | SQ-V01 | `main` protected: PRs only, CI green, review required, no force-push | Settings listed in `docs/runbooks/repo-protection.md` | ◐ (a repository admin turns them on) |
-| SQ-V02 | CI runs lint, architecture, PHPUnit, smoke, auth journeys, Playwright, accessibility, dependency audit and doc checks on every push | `.github/workflows/ci.yml` | ✅ |
+| SQ-V02 | CI runs lint, architecture, PHPUnit, smoke, auth journeys, Playwright, accessibility, dependency audit and doc checks on every pull request and every push to main | `.github/workflows/ci.yml` | ✅ |
 | SQ-V03 | Static analysis and code style block merges | Job `static` has no `continue-on-error`; listed as a required check in the runbook | ✅ |
 | SQ-V04 | Secret scanning and push protection on | gitleaks in CI (✅); GitHub secret scanning and push protection in `docs/runbooks/repo-protection.md` | ◐ (turn on push protection) |
 | SQ-V05 | Dependabot (or Renovate) for Composer, npm, GitHub Actions and Docker images | `.github/dependabot.yml`: Composer, npm, GitHub Actions and the PHP image, weekly, grouped | ✅ |

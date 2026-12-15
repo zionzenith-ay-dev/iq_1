@@ -1,8 +1,8 @@
 <?php
 /**
- * IQSkool — Pricing (/pricing). First a banner: the subscription covers StudyMate and MindGames; TechKids, the Resource
- * Hub and EdNet (EdTech) are premium add-ons. A currency menu shows approximate prices in USD, EUR, GHS, ZAR or KES
- * (templates/partials/currency-picker.php; payment is always in naira). Then one row: Pro, Elite and Genius (per learner), then a group card whose mini tabs switch
+ * IQSkool — Pricing (/pricing). The page heading is for screen readers only (PL-068: no intro or currency menu above the
+ * banner). First a banner: the subscription covers StudyMate and MindGames; TechKids, the Resource Hub and EdNet (EdTech)
+ * are premium add-ons. The footer's currency menu still converts prices (payment is always in naira). Then one row: Pro, Elite and Genius (per learner), then a group card whose mini tabs switch
  * between Family, Family Plus, Teacher Pro and School. Free is not listed here: free users start at /start.
  * Prices come from the price book (cat_prices) — never hard-coded. Tenure toggle: 3 / 6 / 12 months.
  * The mini tabs are radio buttons (CSS shows the chosen panel), so they work without JavaScript.
@@ -28,11 +28,7 @@ $support = tutoring_from_prices();
 public_page(['key' => 'pricing', 'title' => t('marketing.pricing.meta.title'), 'description' => t('marketing.pricing.meta.description')],
     function () use ($individual, $bulk, $fees, $cart, $support): void { $md = 'marketing.pricing.model'; ?>
 <section class="section"><div class="container">
-  <div class="pricing-head">
-    <div><h1><?= e(t('marketing.pricing.title')) ?></h1>
-      <p class="lead"><?= e(t('marketing.pricing.intro')) ?></p></div>
-    <?php view('partials/currency-picker'); ?>
-  </div>
+  <h1 class="visually-hidden"><?= e(t('marketing.pricing.title')) ?></h1>
   <section class="pricing-model" aria-label="<?= e(t("$md.label")) ?>">
     <div class="pricing-model__card pricing-model__card--sub">
       <p class="pricing-model__eyebrow"><?= icon('repeat') ?> <?= e(t("$md.sub_eyebrow")) ?></p>

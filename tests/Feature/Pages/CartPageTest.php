@@ -44,7 +44,7 @@ final class CartPageTest extends PageTestCase
         $section = substr($html, (int) strpos($html, 'id="course-fees"'));
         $this->assertSame(count(techkids_courses()), substr_count($section, 'action="/handlers/cart"'), 'one Select form per course');
         $this->assertStringContainsString('aria-label="' . self::copy('marketing.pricing.fees.select_label', ['course' => 'Python Programming']) . '"', $section);
-        $this->assertMatchesRegularExpression('#<select[^>]+id="currency-select"#', $html);
+        $this->assertMatchesRegularExpression('#<select[^>]+id="currency-select-footer"#', $html, 'the footer currency menu (PL-068: none above the banner)');
         foreach (['USD', 'EUR', 'GHS', 'ZAR', 'KES'] as $code) {
             $this->assertStringContainsString('value="' . $code . '"', $html, "$code in the currency menu");
         }

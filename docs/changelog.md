@@ -18,6 +18,9 @@
 - **Pictures and names:** the home StudyMate and TechKids pictures are swapped, StudyMate has a new photo beside its steps, and the EdNet tabs now read Specialists and eTutors. Tab bars have a tinted background and a rule beneath them so they stand out.
 
 ### Changed
+- **Pricing page starts with the plans:** the heading, intro line and currency menu above the subscription and add-ons banner are gone, so the two banner cards sit at the top. Prices can still be shown in another currency from the menu at the foot of every page; the 6- and 12-month discounts show on the period switch.
+- **WhatsApp support number:** now +234 803 066 0006, the same as the phone line.
+- **CI runs once per push:** a push to a branch with an open pull request used to start CI twice (once for the push, once for the pull request), about 40 Actions minutes each time. CI now runs on pull requests and pushes to `main`, and can be started by hand for other branches.
 - **Launch date:** IQSkool now launches in Nigeria on **1 January 2027** (was April 2027); the announcement bar, FAQ, help and planning docs are updated (migration 247 updates the stored announcement).
 - **Contact details:** support email is now info@iqskool.com and the phone number 0803 066 0006, everywhere on the site and in the docs.
 - **Signing in keeps your cart and brings you back:** signing in (or signing up) used to start an empty session, so the cart and the page you were heading to were lost; both are now kept.

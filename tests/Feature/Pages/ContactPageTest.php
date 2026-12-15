@@ -20,6 +20,7 @@ final class ContactPageTest extends PageTestCase
             $this->assertStringContainsString('value="' . e($topic) . '"', $html, "topic $topic");
         }
         $this->assertStringContainsString(e((string) config('app.support_email')), $html, 'contact mailbox (D-13)');
+        $this->assertStringContainsString('href="https://wa.me/2348030660006"', $html, 'WhatsApp is the support line 08030660006 (PL-068)');
     }
 
     public function test_topic_from_the_link_is_selected(): void

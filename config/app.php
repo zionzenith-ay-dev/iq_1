@@ -16,7 +16,7 @@ return [
     // Realtime server (step 2.2) for games between learners and live contests, e.g. wss://rt.iqskool.com; empty = off.
     'realtime_url' => env('REALTIME_URL', ''),
     'support_phone' => env('SUPPORT_PHONE', '08030660006'),
-    'whatsapp' => env('SUPPORT_WHATSAPP', '2349041288005'),
+    'whatsapp' => env('SUPPORT_WHATSAPP', '2348030660006'),
     'address' => env('SUPPORT_ADDRESS', '1 Surulere Street, Gospel Road, Ojoo, Ibadan, Nigeria'),
     // Social pages for the floating social bar on public pages (hidden in child sessions). Set each to the IQSkool page;
     // until then the platform's home page is used, as in the approved design. Empty = that network is not shown.

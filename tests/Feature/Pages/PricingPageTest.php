@@ -25,6 +25,16 @@ final class PricingPageTest extends PageTestCase
         }
     }
 
+    public function test_the_plan_banner_comes_first(): void
+    {
+        // PL-068: no intro text or currency menu above the two banner cards; the heading is for screen readers only
+        $html = $this->page('/pricing')['html'];
+        $this->assertStringContainsString('<h1 class="visually-hidden">', $html);
+        $this->assertStringNotContainsString('class="pricing-head"', $html);
+        $this->assertStringNotContainsString('id="currency-select"', $html, 'only the footer currency menu remains');
+        $this->assertStringContainsString('id="currency-select-footer"', $html);
+    }
+
     public function test_questions_link_to_the_faq(): void
     {
         $html = $this->page('/pricing')['html'];

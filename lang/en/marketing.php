@@ -502,7 +502,7 @@ return [
     ],
     'pricing' => [
         'meta' => ['title' => 'Pricing — IQSkool plans in naira', 'description' => 'Pro ₦4,500, Elite ₦6,500 and Genius ₦9,000 per learner; Family ₦7,500; Family Plus ₦12,500; Teacher Pro ₦5,000; School ₦3,500 per learner per year.'],
-        'title' => 'Simple prices in naira', 'intro' => 'One subscription for StudyMate and MindGames. Save 10% on 6 months and 20% on 12 months, with no automatic renewal.',
+        'title' => 'IQSkool pricing',
         'model' => [
             'label' => 'How IQSkool pricing works',
             'sub_eyebrow' => 'Subscription', 'sub_title' => 'StudyMate + MindGames', 'sub_text' => 'Every plan covers StudyMate (all subjects, ExamPrep mocks) and MindGames (games, leagues and the Olympiad).',
@@ -552,7 +552,7 @@ return [
             ['q' => 'Can I change or cancel my plan?', 'a' => 'Yes, from your billing settings. Your child’s progress is always kept.'],
             ['q' => 'What does a plan include?', 'a' => 'StudyMate (every subject and ExamPrep mocks) and MindGames (games, leagues and the Olympiad). TechKids, the Resource Hub and EdNet are premium add-ons you pay for only if you want them.'],
             ['q' => 'Are TechKids courses extra?', 'a' => 'Yes. Each TechKids course has its own one-off fee per learner, listed in the course fee table on the pricing page. Select the courses you want and pay for them in your cart. Module 1 of every course is free.'],
-            ['q' => 'Can I see prices in my currency?', 'a' => 'Yes. Use the currency menu on the pricing page to see approximate prices in US dollars, euros, Ghanaian cedis, South African rand or Kenyan shillings. You always pay in naira through Paystack.'],
+            ['q' => 'Can I see prices in my currency?', 'a' => 'Yes. Use the currency menu at the foot of any page to see approximate prices in US dollars, euros, Ghanaian cedis, South African rand or Kenyan shillings. You always pay in naira through Paystack.'],
         ],
     ],
     'how' => [

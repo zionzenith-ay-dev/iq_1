@@ -1,4 +1,6 @@
-# IQSkool — CI (docs/a0_dev.md step 0.2 · docs/OPERATIONS.md P2). Runs on every pull request and every push.
+# IQSkool — CI (docs/a0_dev.md step 0.2 · docs/OPERATIONS.md P2). Runs on every pull request and on pushes to main.
+# Pushes to other branches are not run on their own: their pull request runs the same jobs, and running both doubled
+# the Actions minutes for each push (PL-068). A branch with no pull request yet can be run by hand (workflow_dispatch).
 # Job "checks": syntax, module rules (SQL placement, table prefixes, placeholders, applied migrations unchanged),
 #               file plan and dependency audit. Job "tests": fresh MariaDB 11.8 → migrate → seed → PHPUnit →
 #               smoke and end-to-end journeys against the PHP built-in server with the dev router, accessibility,
@@ -10,7 +12,8 @@ name: CI
 on:
   pull_request:
   push:
-    branches: [main, 'claude/**']
+    branches: [main]
+  workflow_dispatch:
 
 concurrency:
   group: ci-${{ github.ref }}

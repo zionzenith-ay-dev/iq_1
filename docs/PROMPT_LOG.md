@@ -316,6 +316,37 @@
 
 ---
 
+#### PL-068 — WhatsApp number; pricing page starts with the plans; why CI fails
+
+**Prompt (verbatim):**
+
+> Change WhatsApp too
+>
+> remove all the following text from the pricing page to reduce the space above the 2 cards
+> (
+> 	 Simple prices in naira
+> 	One subscription for StudyMate and MindGames. Save 10% on 6 months and 20% on 12 months, with no automatic renewal.
+>
+> 	Show prices in
+> 	 Approximate amounts at rates set on 14 Dec 2026. You always pay in naira (₦) through Paystack.
+>  )
+>
+> Then ensure you find out the reason why the CI is failing as well as any other thing in the checks or push or any concern
+
+**Interpretation and assumptions**
+- WhatsApp: `SUPPORT_WHATSAPP` defaults to 2348030660006 (08030660006 in international form, as wa.me needs) in `config/app.php` and `.env.example`. A server whose `.env` sets its own value keeps it until that line is changed.
+- Pricing: the visible heading, intro and currency menu above the two banner cards are removed. The page keeps one heading for screen readers (every page needs an `h1`), and the footer's currency menu still converts prices. The FAQ answer now points to that footer menu. The cart keeps its own currency menu.
+- CI: every run since 14 Dec 2026 09:19 UTC (`da6b9e3` onward) ended in about 3 seconds with no steps run, each job annotated "The job was not started because recent account payments have failed or your spending limit needs to be increased". The last green run was `d281ba5`. The repository is private, so Actions minutes come from the account's monthly allowance; the runs from 1 to 14 December used about 1,370 job-minutes, and each push ran CI twice (push and pull_request events). The block is lifted in the GitHub account's Billing and plans settings, not in code. To halve the cost, `ci.yml` now runs on pull requests and pushes to `main` only, plus a manual "Run workflow" button.
+- Other concern found: `scripts/auth-smoke.php` left 4 escrow holds on parent@demo per run; after about 28 local runs the seeded hold fell off `/parent/escrow` (latest 100) and one check failed. The script now removes earlier runs' holds before it starts (local stacks only). CI starts from an empty database, so CI was not affected.
+
+**Verification**
+- Full PHPUnit (952 tests), `auth-smoke.php` (all pass), smoke test (81 URLs), link check (185 URLs), Playwright (17 passed), PHPStan, CS fixer, lint, architecture check, docs drift, and an axe check of /pricing, /cart, /checkout and the footer.
+- New tests: the pricing banner comes first with no intro or top currency menu; the contact page links WhatsApp to 2348030660006.
+
+**Outputs:** see the commits after `745324d`
+
+---
+
 #### PL-067 — Architecture and live-development guide; launch on 1 January 2027; Choose a plan goes to the cart; footer links moved to the developer dashboard; new contact email and phone
 
 **Prompt (verbatim):**

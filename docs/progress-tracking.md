@@ -22,7 +22,7 @@
 | 12 | [PROMPT_LOG.md](./PROMPT_LOG.md) · [prompt-feedback.md](./prompt-feedback.md) | Every request made to the build team (log: interpretation and verification) and every reply written after it, word for word (feedback), to trace and review any output. | Log hand-written with each request; feedback rebuilt after each prompt from the session transcript | `python3 scripts/prompt-feedback-sync.py <transcript.jsonl>` |
 | 13 | [efficiency-and-qa.md](./efficiency-and-qa.md) | Duplicates and overlaps found, and what was merged or reworked. | Hand-written | — |
 | 14 | [progress.md](./progress.md) | Each module in brief: core features, content done today and the target for full content. | Hand-written from content-tracker.md | — |
-| 14 | CI (`.github/workflows/ci.yml`) and the pull request | Whether the current code passes every check: tests, architecture, lint, generated docs, smoke, sign-in journeys, accessibility. | Runs on every push | — |
+| 14 | CI (`.github/workflows/ci.yml`) and the pull request | Whether the current code passes every check: tests, architecture, lint, generated docs, smoke, sign-in journeys, accessibility. | Runs on every pull request and every push to main | — |
 
 ## 2. Which doc for which question
 
