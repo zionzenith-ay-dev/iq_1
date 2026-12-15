@@ -20,19 +20,19 @@
 | **Learner pages** | 42 | 42 | 0 | 0 | 0 | 100% |
 | **Tutor pages** | 9 | 9 | 0 | 0 | 0 | 100% |
 | Account pages (all adults) | 9 | 9 | 0 | 0 | 0 | 100% |
-| Admin pages | 17 | 17 | 0 | 0 | 0 | 100% |
+| Admin pages | 18 | 18 | 0 | 0 | 0 | 100% |
 | App and partner API | 153 | 7 | 0 | 146 | 0 | 5% |
 | Author pages | 11 | 11 | 0 | 0 | 0 | 100% |
-| Back-end functions (includes) | 73 | 73 | 0 | 0 | 0 | 100% |
+| Back-end functions (includes) | 74 | 74 | 0 | 0 | 0 | 100% |
 | CI | 1 | 1 | 0 | 0 | 0 | 100% |
 | Configuration | 21 | 21 | 0 | 0 | 0 | 100% |
 | Database (generated SQL) | 7 | 7 | 0 | 0 | 0 | 100% |
-| Database migrations | 247 | 247 | 0 | 0 | 0 | 100% |
+| Database migrations | 248 | 248 | 0 | 0 | 0 | 100% |
 | Documentation | 81 | 81 | 0 | 0 | 0 | 100% |
 | Error pages | 6 | 6 | 0 | 0 | 0 | 100% |
 | Exam-manager pages | 6 | 6 | 0 | 0 | 0 | 100% |
 | Finance pages | 8 | 8 | 0 | 0 | 0 | 100% |
-| Form handlers | 168 | 168 | 0 | 0 | 0 | 100% |
+| Form handlers | 169 | 169 | 0 | 0 | 0 | 100% |
 | Front-end assets (CSS, JS, images) | 41 | 41 | 0 | 0 | 0 | 100% |
 | Game-manager pages | 10 | 0 | 10 | 0 | 0 | 0% |
 | Infrastructure and deployment | 23 | 23 | 0 | 0 | 0 | 100% |
@@ -52,11 +52,11 @@
 | Staff API | 6 | 0 | 0 | 6 | 0 | 0% |
 | Support pages | 4 | 4 | 0 | 0 | 0 | 100% |
 | Teacher pages | 24 | 24 | 0 | 0 | 0 | 100% |
-| Templates and emails | 106 | 106 | 0 | 0 | 0 | 100% |
-| Tests | 203 | 170 | 0 | 33 | 0 | 84% |
+| Templates and emails | 108 | 108 | 0 | 0 | 0 | 100% |
+| Tests | 205 | 172 | 0 | 33 | 0 | 84% |
 | Translations | 108 | 36 | 0 | 72 | 0 | 33% |
 | Webhooks | 6 | 6 | 0 | 0 | 0 | 100% |
-| **All files** | **1884** | **1586** | **16** | **282** | **0** | **84%** |
+| **All files** | **1892** | **1594** | **16** | **282** | **0** | **84%** |
 
 The learner and tutor rows count their pages. The functions, handlers, templates, content and tests behind those pages are counted in their own areas below.
 
@@ -686,7 +686,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Tests</b> — 33 still needed of 203</summary>
+<details><summary><b>Tests</b> — 33 still needed of 205</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|

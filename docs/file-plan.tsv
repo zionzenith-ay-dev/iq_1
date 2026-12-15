@@ -1859,7 +1859,7 @@ tests/Feature/Pages/TeachersPageTest.php	test	0	0.6	Feature test for /teachers (
 database/migrations/245_alter_bil_invoice_lines_techkids.sql	migration	0	0.9	Invoice lines can carry a TechKids course add-on (item_type techkids)
 database/seeds/demo/techkids_addons.sql	seed	0	0.9	Demo: TechKids course add-ons owned by the demo learner (never in production)
 config/currency.php	config	0	0.9	Display currencies for prices (NGN base; USD, EUR, GHS, ZAR, KES at rates set by hand)
-includes/cart_functions.php	include	0	0.9	TechKids add-on cart (session), totals and invoice lines; money_html() for the currency menu
+includes/cart_functions.php	include	0	0.9	Cart (session): TechKids courses, a plan, EdNet courses, resources and specialist programmes; totals and invoice lines; money_html() for the currency menu
 public/assets/js/currency.js	js	0	0.9	Currency menu: shows approximate prices in the chosen currency (payment stays in naira)
 templates/partials/currency-picker.php	template	0	0.9	Currency menu used on the pricing and cart pages
 public/cart.php	page	0	0.9	Cart: selected TechKids courses, optional plan, total and checkout
@@ -1883,3 +1883,11 @@ public/assets/js/pricing.js	js	0	0.9	Pricing page: "Who is it for?" chips open a
 templates/partials/school-demo-form.php	template	0	0.6	School demo request form (in the /ednet Specialists pop-up)
 templates/partials/testimonials.php	template	0	0.6	Grouped testimonials (labelled samples before launch) with a note and call to action
 templates/partials/game-picks.php	template	0	0.6	MindGames "What you get": a card per game with its own play link, then the Olympiad flagship card
+database/migrations/248_create_mkt_testimonials.sql	migration	0	0.6	Table mkt_testimonials (samples labelled, consent date for real ones) with the six EdNet samples
+includes/testimonial_functions.php	include	0	0.6	Testimonials: list for a page, validate and save (real ones need consent), archive and restore
+public/admin/testimonials.php	page	0	0.10	Admin: add, edit, archive and restore testimonials
+public/handlers/admin-testimonial.php	handler	0	0.10	POST handler for the admin testimonials page
+tests/Feature/Pages/Admin_TestimonialsPageTest.php	test	0	0.10	Feature test for the admin testimonials page
+templates/partials/buy-box.php	template	0	0.9	Add-to-cart box for a TechKids course, EdNet course, resource or specialist programme (term or hours, price, In your cart)
+templates/partials/specialist-programmes.php	template	0	0.9	EdNet Specialists: open hourly programmes with a buy box each
+tests/Feature/Pages/BuyBoxPagesTest.php	test	0	0.9	Feature test: Add to cart on each offer's page and the specialists list

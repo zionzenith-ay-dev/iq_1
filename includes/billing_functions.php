@@ -139,11 +139,15 @@ function billing_quote(array $user, array $item): array
         case 'cart':
             // TechKids courses (one-off fees) and an optional plan from the cart (includes/cart_functions.php). The courses and a
             // single-learner plan are for one learner; a Family plan covers the chosen children ($item['plan_learners']).
+            // PL-070: also EdNet courses (for the buyer), Resource Hub items (for the chosen child, or the buyer) and specialist sessions (for a child).
             $cartItem = (array) ($item['cart'] ?? []);
             $family = in_array($cartItem['plan'] ?? null, CART_FAMILY_PLANS, true);
             $planLearners = $family ? array_values(array_unique(array_filter((array) ($item['plan_learners'] ?? []), 'is_string'))) : [];
-            $hasCourses = (array) ($cartItem['courses'] ?? []) !== [];
-            if ((!$family || $hasCourses) && count($learners) !== 1) {
+            $needsLearner = cart_needs_learner($cartItem);
+            if (!empty($user['is_child'])) {
+                return ['ok' => false, 'error' => t('billing.ask_parent')];
+            }
+            if (($needsLearner && count($learners) !== 1) || count($learners) > 1) {
                 return ['ok' => false, 'error' => t($family ? 'billing.choose_course_learner' : 'billing.choose_learner')];
             }
             foreach (array_merge($learners, $planLearners) as $lid) {
@@ -151,7 +155,7 @@ function billing_quote(array $user, array $item): array
                     return ['ok' => false, 'error' => t('billing.not_your_child')];
                 }
             }
-            $built = cart_quote_lines($cartItem, $hasCourses || !$family ? (string) $learners[0] : '', $months, $planLearners);
+            $built = cart_quote_lines($cartItem, (string) ($learners[0] ?? ''), $months, $planLearners, $user);
             if (isset($built['error'])) {
                 return ['ok' => false, 'error' => $built['error']];
             }

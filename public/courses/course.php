@@ -1,5 +1,5 @@
 <?php
-/** IQSkool — course page (/courses/course?slug=…): outcomes, lessons with progress, enrol or continue, certificate. Step 2.4 */
+/** IQSkool — course page (/courses/course?slug=…): outcomes, lessons with progress, enrol or continue, certificate; without access, an "Add to cart" box (3, 6 or 12 months, PL-070). Step 2.4 */
 declare(strict_types=1);
 
 require __DIR__ . '/../../includes/bootstrap.php';
@@ -33,9 +33,9 @@ dashboard_page('/courses/course', function (array $user): void {
       <?php else: ?>
         <?php if ($e): ?><p class="alert alert--warning"><?= e(t('billing.access_expired')) ?></p><?php endif; ?>
         <p class="muted"><?= e(t('billing.book_lead')) ?></p>
-        <div class="form-actions"><?php foreach (billing_terms() as $m): $pr = billing_price('course.' . $c['slug'], $m); if (!$pr) { continue; } ?>
-          <a class="btn btn--<?= $m === 3 ? 'primary' : 'secondary' ?>" href="/checkout?type=course&amp;slug=<?= e($c['slug']) ?>&amp;months=<?= e($m) ?>"><?= e(t('billing.term_short.' . $m)) ?> · <?= money_html((int) $pr['amount_minor']) ?></a>
-        <?php endforeach; ?></div>
+        <?php $prices = cpd_price_list()[$c['slug']]['prices'] ?? []; if ($prices !== []):   // PL-070: into the cart, with anything else being bought
+          view('partials/buy-box', ['kind' => 'ednet', 'ref' => $c['slug'], 'title' => $c['title'], 'prices' => $prices, 'return' => '/courses/course?slug=' . $c['slug'], 'compact' => true]);
+        endif; ?>
       <?php endif; ?>
     </div>
   </section>

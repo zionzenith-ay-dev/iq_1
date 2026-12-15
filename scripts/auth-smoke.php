@@ -507,6 +507,22 @@ if (paystack_mode() === 'mock') {
     check('paying the cart gives Ada the Java course to keep', techkids_owned($ada, 'java') && db_one("SELECT expires_at FROM bil_entitlements WHERE learner_id = ? AND feature = 'techkids:java'", [$ada])['expires_at'] === null);
     check('the cart is empty after paying', str_contains(get('/cart')['body'], 'Your cart is empty'));
     db_exec("DELETE FROM bil_entitlements WHERE learner_id = ? AND feature = 'techkids:java'", [$ada]);   // keep the demo as seeded (local test data only)
+    // PL-070: add to cart from each offer's own page: a Resource Hub item (for Ada) and an EdNet course (for the parent), one checkout
+    $parent70 = auth_find_user_by_email('parent@demo.iqskool.com');
+    $r = submit('/resource-hub/item?slug=sample-jss1-maths-workbook', '/handlers/cart', ['action' => 'add_item', 'kind' => 'resource', 'ref' => 'sample-jss1-maths-workbook', 'months' => 12, 'return' => '/resource-hub/item?slug=sample-jss1-maths-workbook']);
+    check('Add to cart on a Resource Hub item goes back to the item, now marked in the cart', (string) $r['location'] === '/resource-hub/item?slug=sample-jss1-maths-workbook' && str_contains(get('/resource-hub/item?slug=sample-jss1-maths-workbook')['body'], 'buy-box--in-cart'));
+    $r = submit('/pricing', '/handlers/cart', ['action' => 'add_item', 'kind' => 'ednet', 'ref' => 'classroom-management', 'months' => 3, 'return' => '/cart']);
+    $cart70 = get('/cart')['body'];
+    check('the cart holds the resource and the EdNet course, at price-book prices', str_contains($cart70, 'JSS 1 Mathematics') && str_contains($cart70, 'Classroom Management Essentials') && str_contains($cart70, '₦4,800') && str_contains($cart70, '₦5,000'));
+    $r = submit("/checkout?type=cart&learner[]=$ada", '/handlers/checkout-create', ['type' => 'cart', 'months' => 3, 'learner' => [$ada]]);
+    pay_redirect($r['location']);
+    check('paying gives Ada the workbook and the parent the EdNet course', course_access_until($parent70['id'], 'classroom-management') !== null
+        && db_one("SELECT 1 FROM rs_library_items li JOIN rs_items i ON i.id = li.item_id WHERE i.slug = 'sample-jss1-maths-workbook' AND li.learner_id = ?", [$ada]) !== null);
+    $r = submit('/pricing', '/handlers/cart', ['action' => 'add_item', 'kind' => 'toy', 'ref' => 'x', 'months' => 3, 'return' => '/cart']);
+    $cart70 = get('/cart')['body'];
+    check('unknown offers are refused', (string) $r['location'] === '/cart' && str_contains($cart70, 'Your cart is empty'), 'location ' . $r['location'] . (str_contains($cart70, 'slow down') ? ' (rate limited)' : ''));
+    db_exec("DELETE li FROM rs_library_items li JOIN rs_items i ON i.id = li.item_id WHERE i.slug = 'sample-jss1-maths-workbook' AND li.learner_id = ?", [$ada]);   // local test data only
+    db_exec("DELETE FROM bil_entitlements WHERE educator_id = ? AND feature = 'course:classroom-management'", [$parent70['id']]);
     $wh = http('POST', "$base/webhooks/paystack", ['event' => 'charge.success']);
     check('webhook without a valid signature is rejected', $wh['status'] === 401);
     fresh_session();
@@ -1148,6 +1164,17 @@ if ($localSite) {
     $adm = get('/admin/announcements')['body'];
     check('ended announcements leave the bar but stay on record as expired', !str_contains(get('/')['body'], e($msgA)) && str_contains($adm, e($msgA)) && str_contains($adm, 'Expired'));
     db_exec('DELETE FROM ntf_announcements WHERE message LIKE ?', ["Smoke $run:%"]);   // local test data only
+    // PL-070: testimonials are managed in the database (mkt_testimonials); real ones need consent
+    $tq = "Smoke $run: my child loves the weekly report.";
+    submit('/admin/testimonials', '/handlers/admin-testimonial', ['action' => 'save', 'quote' => $tq, 'who' => 'Parent of a smoke learner', 'place' => 'Lagos', 'audience' => 'parents', 'page' => 'ednet', 'sort_order' => '5']);
+    check('a real testimonial without consent is refused', db_one('SELECT COUNT(*) AS n FROM mkt_testimonials WHERE quote = ?', [$tq])['n'] == 0);
+    submit('/admin/testimonials', '/handlers/admin-testimonial', ['action' => 'save', 'quote' => $tq, 'who' => 'Parent of a smoke learner', 'place' => 'Lagos', 'audience' => 'parents', 'page' => 'ednet', 'sort_order' => '5', 'is_sample' => '1']);
+    $ts = db_one('SELECT id FROM mkt_testimonials WHERE quote = ?', [$tq]);
+    check('an admin adds a sample testimonial and /ednet shows it labelled', $ts !== null && str_contains($ed = get('/ednet')['body'], e($tq)) && str_contains($ed, 'testimonial__sample')
+        && str_contains(get('/admin/testimonials')['body'], e($tq)));
+    submit('/admin/testimonials', '/handlers/admin-testimonial', ['action' => 'archive', 'id' => $ts['id'] ?? '']);
+    check('an archived testimonial leaves /ednet', !str_contains(get('/ednet')['body'], e($tq)));
+    db_exec('DELETE FROM mkt_testimonials WHERE quote LIKE ?', ["Smoke $run:%"]);   // local test data only
     if ($paid !== null) {
         submit('/finance/refunds', '/handlers/admin-refund', ['action' => 'approve', 'refund' => $ref['id']]);
         check('a second person approves and the refund is processed', db_one('SELECT status FROM bil_refunds WHERE id = ?', [$ref['id']])['status'] === 'processed');
@@ -2281,14 +2308,14 @@ check('each class group lists every Elementary subject with its topics and a gap
     && str_contains($grp, 'Sorting and matching') && str_contains($grp, 'Alphabetical order') && str_contains($grp, 'of 8 mastered'));
 check('the whole-subject view is one tab away', str_contains(get('/learn/studymate?level=elementary&stage=all')['body'], 'Full lessons'));
 
-// 38. MindGames sections, Word Duel against the computer, and the Olympiad's annual and special competitions (step 2.2)
-echo "Word Duel and the MindGames sections\n";
+// 38. MindGames sections, Q-Word against the computer, and the Olympiad's annual and special competitions (step 2.2)
+echo "Q-Word and the MindGames sections\n";
 fresh_session();
 submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
 $wdLearner = db_one('SELECT * FROM prf_learner_profiles WHERE user_id = ?', [auth_find_user_by_email('learner@demo.iqskool.com')['id']]);
 $hub38 = get('/play')['body'];
 $order = array_map(fn ($id) => strpos($hub38, 'id="' . $id . '"'), ['mg-chess', 'mg-duel', 'mg-ninja', 'mg-league', 'mg-olympiad']);
-check('the hub has Chess, Word Duel, IQ Ninja, League and Olympiad sections in that order', !in_array(false, $order, true) && $order[0] < $order[1] && $order[1] < $order[2] && $order[2] < $order[3] && $order[3] < $order[4]);
+check('the hub has Chess, Q-Word, IQ Ninja, League and Olympiad sections in that order', !in_array(false, $order, true) && $order[0] < $order[1] && $order[1] < $order[2] && $order[2] < $order[3] && $order[3] < $order[4]);
 check('IQ Ninja holds Q-Maths Quest, Q-Code Quest, word tiles, Word Grid and Q-Lang', (bool) preg_match('/id="mg-ninja".*href="\/play\/qmaths".*href="\/play\/qcode".*href="\/play\/words".*href="\/play\/wordgrid".*href="\/play\/qlang".*id="mg-league"/s', $hub38));
 check('League holds the Weekly Cup and the leagues; the Olympiad names annual and special competitions', (bool) preg_match('/id="mg-league".*href="\/play\/tournaments".*href="\/play\/leagues".*id="mg-olympiad".*annual Olympiad.*Special competitions.*href="\/learn\/olympiad"/s', $hub38));
 $r = submit('/play/wordduel', '/handlers/wordduel-play', ['action' => 'new', 'level' => 'hard']);

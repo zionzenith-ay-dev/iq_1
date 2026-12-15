@@ -1,6 +1,7 @@
 <?php
 /**
- * IQSkool — Resource Hub item (/resource-hub/item?slug=). Own items: plan inclusion or price.
+ * IQSkool — Resource Hub item (/resource-hub/item?slug=). Own items: plan inclusion or price; a paid learner item has
+ * an "Add to cart" box with 3, 6 or 12 months (PL-070).
  * Partner picks: disclosure always; the partner link only for signed-in adults (never learners or visitors),
  * through /api/v1/resource-hub/affiliate-click (step 2.7) so clicks are tracked without personal data.
  * Roles: public · Step 0.6 · Spec: docs/resource-hub.md §4
@@ -16,6 +17,7 @@ if ($item === null) {
     require IQS_ROOT . '/public/errors/404.php';
     exit;
 }
+csrf_token();   // start the session before any output (the "Add to cart" box posts a CSRF token, PL-070)
 public_page(['key' => 'resource-item', 'title' => $item['title'] . ' — Resource Hub | IQSkool', 'description' => $item['summary']], function () use ($item): void {
     $isAffiliate = $item['ownership'] === 'affiliate'; ?>
 <section class="hero hero--module hero--resources"><div class="container">
@@ -33,7 +35,10 @@ public_page(['key' => 'resource-item', 'title' => $item['title'] . ' — Resourc
     <?php if ($item['included_in_tier']): ?><p><strong><?= e(t('marketing.resources.included', ['tier' => t('common.tiers.' . $item['included_in_tier'])])) ?></strong></p><?php endif; ?>
     <?php if ($item['price_minor'] !== null): ?><p><strong><?= $item['currency'] === 'NGN' ? t_money('marketing.resources.price', ['price' => (int) $item['price_minor']]) : e(t('marketing.resources.price', ['price' => format_money((int) $item['price_minor'], (string) $item['currency'])])) ?></strong> <span class="muted">(<?= e(t('billing.term_short.3')) ?>)</span></p>
       <p class="muted"><?= e(t('billing.buy_resource')) ?>: <?php foreach (billing_terms() as $m): ?><?= e(t('billing.term_short.' . $m)) ?> <?= money_html(billing_term_amount((int) $item['price_minor'], $m)) ?><?= $m !== 12 ? ' · ' : '' ?><?php endforeach; ?></p>
-      <?php if (current_user()): ?>
+      <?php $paid = site_safe(fn () => rh_paid_items(), [])[$item['slug']] ?? null;
+      if ($paid !== null):   // PL-070: into the cart from the item's own page (children get an "ask a parent" note instead)
+        view('partials/buy-box', ['kind' => 'resource', 'ref' => $item['slug'], 'title' => $item['title'], 'prices' => $paid['prices'], 'return' => '/resource-hub/item?slug=' . $item['slug']]);
+      elseif (current_user()): ?>
       <form class="form form--inline" method="post" action="/handlers/resource-purchase"><?= csrf_field() ?><input type="hidden" name="slug" value="<?= e($item['slug']) ?>">
         <div class="field"><label for="rp-months"><?= e(t('billing.term')) ?></label><select id="rp-months" name="months"><?php foreach (billing_terms() as $m): ?><option value="<?= e((string) $m) ?>"><?= e(t('billing.term_short.' . $m)) ?></option><?php endforeach; ?></select></div>
         <div class="form-actions"><button class="btn btn--primary" type="submit"><?= e(t('billing.buy')) ?></button></div></form>

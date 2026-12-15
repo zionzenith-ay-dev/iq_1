@@ -1,6 +1,6 @@
 <?php
 /**
- * IQSkool — Word Duel (/play/wordduel?game=…): IQSkool's own word board game against the computer (easy, medium or
+ * IQSkool — Q-Word (/play/wordduel?game=…): IQSkool's own word board game against the computer (easy, medium or
  * hard). Take turns placing words across or down from a rack of seven tiles, crossing words already on the board; bonus
  * squares double a letter or a word. Every word is checked on the server against the reviewed word list. Works without
  * JavaScript: the board is a table and a move is a short form (word, row, column, direction).

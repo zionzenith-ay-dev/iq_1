@@ -6,6 +6,9 @@
 ## Unreleased
 
 ### Added
+- **Add to cart from every offer's own page:** a TechKids course, a paid Resource Hub item, an EdNet course and each specialist programme now have one clean "buy box" (price in your currency, term or hours, Add to cart, then "In your cart"). The /pricing pop-ups add to the cart too, and the cart pays for everything in one checkout. Children never see it.
+- **Specialists on /ednet:** Ed-specialists work with a child one to one, by the hour, for academic, skill or ability development. Open programmes are listed with hours a month and 1 or 3 months, ready to add to the cart.
+- **Testimonials in the database:** `mkt_testimonials` and an admin page (`/admin/testimonials`). The six samples stay labelled; a real testimonial needs the person's consent.
 - **Currency button in the social bar:** a `$` button between search and the cart opens a row of currencies to the side; prices across the page switch at once.
 - **Order pop-ups on /pricing:** an add-ons section shows TechKids, EdNet and the Resource Hub side by side. EdNet courses and Resource Hub items open order forms in a pop-up (pick the item and 3, 6 or 12 months, see the price, go to checkout), and a "Who is it for?" guide points families, schools, teachers and coders to the right place.
 - **Testimonials on /ednet:** parent and student testimonials replace the school demo section. They are labelled samples until launch; the demo request form now opens in a pop-up from the Specialists hero.
@@ -21,6 +24,7 @@
 - **Pictures and names:** the home StudyMate and TechKids pictures are swapped, StudyMate has a new photo beside its steps, and the EdNet tabs now read Specialists and eTutors. Tab bars have a tinted background and a rule beneath them so they stand out.
 
 ### Changed
+- **Q-Word:** the word board game is now called Q-Word (the classic crossword-style tile word game), alongside Q-Maths, Q-Code and Q-Lang.
 - **Premium cart:** item count, steps to checkout, item cards with pictures, plans as cards that update the cart straight away, a summary card with trust notes, and an empty state with three next steps.
 - **Pricing top:** only a currency menu sits above the plan banner, with no text around it.
 - **TechKids track cards** on /techkids use the same card format as the course library (photo, tier badges, fee).
@@ -165,6 +169,7 @@
   - **Exam mocks:** WAEC, NECO and JAMB mocks now work, built from the High School subjects. BECE mocks cover all 9 Middle School subjects.
 
 ### Fixed
+- Paying for a cart now empties it whatever it held (before, only carts with a TechKids course were emptied).
 - **"Get an eTutor"** in the footer went to a page that does not exist; it now opens the contact form with a new "Find an eTutor for my child" topic.
 - **Canonical URLs** for course, exam, help article, Olympiad event and Resource Hub item pages now keep `?slug=`, so search engines see each one as its own page.
 - High School mocks were never offered: exam names such as "WAEC WASSCE" did not match subject labels such as "WAEC (WASSCE)". They now match whatever the punctuation.

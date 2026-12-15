@@ -310,10 +310,10 @@ return [
                  'text' => 'Learn from your first moves, solve a puzzle a day and play rated games against the computer.',
                  'points' => ['Lessons from the very first moves', 'Daily puzzles with hints', 'Rated games, easy to hard'],
                  'skills' => ['Strategy', 'Focus', 'Patience'], 'cta' => 'Play chess', 'href' => '/play/chess'],
-                ['key' => 'wordduel', 'icon' => 'type', 'game' => 'Word Duel', 'title' => 'Become a word master',
-                 'text' => 'IQSkool’s own word board game: build words across and down from seven tiles and beat the computer.',
+                ['key' => 'wordduel', 'icon' => 'type', 'game' => 'Q-Word', 'title' => 'Become a word master',
+                 'text' => 'The classic crossword-style tile word game, IQSkool style: build words across and down from seven tiles, land on bonus squares and beat the computer.',
                  'points' => ['Seven tiles and bonus squares', 'Every word checked against a reviewed list', 'Easy, medium and hard opponents'],
-                 'skills' => ['Spelling', 'Vocabulary', 'Planning'], 'cta' => 'Play Word Duel', 'href' => '/play/wordduel'],
+                 'skills' => ['Spelling', 'Vocabulary', 'Planning'], 'cta' => 'Play Q-Word', 'href' => '/play/wordduel'],
                 ['key' => 'ninja', 'icon' => 'zap', 'game' => 'IQ Ninja', 'title' => 'Become an IQ Ninja',
                  'text' => 'Quick games that sharpen school skills, from maths duels to coding quests and languages.',
                  'points' => ['Q-Maths Quest and Q-Code Quest', 'Q-Lang: phonics, Yoruba, Igbo, Hausa and French', 'Word Grid and word tiles'],
@@ -394,19 +394,12 @@ return [
             'label' => 'Choose who EdNet is for',
             'tabs_title' => 'What you get, by role', 'see_what' => 'What you get: {role}',
             // PL-069: testimonials from parents and students in place of the school demo section. IQSkool has not launched yet,
-            // so every entry is a labelled sample until pilot families give real feedback (with consent) after 1 January 2027.
+            // so every testimonial is a labelled sample until pilot families give real feedback (with consent) after 1 January 2027.
             'testimonials' => [
                 'title' => 'What parents and students say', 'lead' => 'The kind of feedback we are building IQSkool to earn.',
                 'sample' => 'Sample', 'note' => 'These are sample testimonials. IQSkool launches on 1 January 2027; real words from pilot families and learners will replace them, shared only with their permission.',
                 'parents' => 'Parents', 'students' => 'Students', 'share' => 'Join the pilot and tell us how it goes', 'share_href' => '/contact?topic=waitlist',
-                'items' => [
-                    ['group' => 'parents', 'quote' => 'I finally see what my son practised each week, not just his test score. The weekly report tells me where to help.', 'who' => 'Parent of a JSS 2 learner', 'where' => 'Lagos'],
-                    ['group' => 'parents', 'quote' => 'Approving everything before my daughter joins a class gives me peace of mind. There are no adverts and no shopping links for her.', 'who' => 'Parent of a Primary 5 learner', 'where' => 'Abuja'],
-                    ['group' => 'parents', 'quote' => 'One plan covers both of my children, and each of them gets their own roadmap.', 'who' => 'Parent of two learners', 'where' => 'Ibadan'],
-                    ['group' => 'students', 'quote' => 'The mocks feel like the real CBT. After each one I know which topics to fix first.', 'who' => 'SS 3 student preparing for WAEC', 'where' => 'Port Harcourt'],
-                    ['group' => 'students', 'quote' => 'I built my first game in Scratch and showed it to my class. Now I am starting Python.', 'who' => 'Primary 6 TechKids learner', 'where' => 'Enugu'],
-                    ['group' => 'students', 'quote' => 'Daily puzzles and chess with friends make revision feel like a game.', 'who' => 'JSS 3 MindGames player', 'where' => 'Kano'],
-                ],
+                // The testimonials themselves live in the database (mkt_testimonials, /admin/testimonials, PL-070).
             ],
             'demo_modal' => 'Tell us about your school and we will arrange a 30-minute demo.',
             'chips' => ['Fair appraisal', 'Weekly reports', 'School dashboards', 'Certified courses'],
@@ -575,13 +568,13 @@ return [
                            'cta' => 'See course fees', 'more' => 'Explore TechKids', 'more_href' => '/techkids'],
             'ednet' => ['title' => 'EdNet courses for educators', 'text' => 'Short CPD courses for teachers, school leaders and parents, with a certificate when you finish.',
                         'cta' => 'Choose an EdNet course', 'more' => 'Explore EdNet', 'more_href' => '/ednet',
-                        'modal_title' => 'Choose an EdNet course', 'course' => 'Course', 'hours' => '{n} hours', 'term' => 'Access for', 'pay' => 'Continue to checkout',
+                        'modal_title' => 'Choose an EdNet course', 'course' => 'Course', 'hours' => '{n} hours', 'term' => 'Access for', 'pay' => 'Add to cart',
                         'none' => 'EdNet courses are being added. Explore EdNet to see what is coming.'],
             'resources' => ['title' => 'Resource Hub', 'text' => 'eBooks, workbooks and kits. Many are included in Pro, Elite and Genius; some can be bought on their own.',
                             'cta' => 'Buy a resource', 'more' => 'Browse the Resource Hub', 'more_href' => '/resource-hub',
-                            'modal_title' => 'Buy a Resource Hub item', 'item' => 'Item', 'ages' => 'ages {min}–{max}', 'term' => 'Access for', 'pay' => 'Continue to checkout',
+                            'modal_title' => 'Buy a Resource Hub item', 'item' => 'Item', 'ages' => 'ages {min}–{max}', 'term' => 'Access for', 'pay' => 'Add to cart',
                             'none' => 'There is nothing to buy on its own yet: Resource Hub books come with Pro, Elite and Genius plans.'],
-            'price_now' => 'Price', 'note' => 'You sign in or create a free account at checkout, then pay securely with Paystack. You always pay in naira.',
+            'price_now' => 'Price', 'note' => 'It goes in your cart with anything else you pick. At checkout you sign in or create a free account, then pay securely with Paystack in naira.',
         ],
         'support' => [
             'title' => 'Tutors, eTutors and special-learner support', 'lead' => 'Extra help on top of any plan, Free included. You see the exact price before you pay.',
@@ -665,6 +658,30 @@ return [
             ['q' => 'How do I see my child’s progress?', 'a' => 'Your parent dashboard shows each child’s plan and results, and a weekly summary arrives by email or WhatsApp.'],
             ['q' => 'Is it safe for my child?', 'a' => 'Children have no public profile, no free chat under 13 and no adverts. Our safeguarding team reviews every report.'],
             ['q' => 'Can I change plans later?', 'a' => 'Yes. Change or cancel from your billing settings; your children’s progress is always kept.'],
+        ],
+    ],
+    // PL-070: the EdNet "Specialists" tab — Ed-specialists who work with children one to one, by the hour, to train,
+    // mentor and help with any cognitive task, for academic, skill or ability development (sold as mentoring programmes).
+    'specialists' => [
+        'engage' => [
+            'photo' => 'A class sitting on the carpet with their teacher',
+            'cards' => [['icon' => 'heart', 'label' => 'Next session', 'value' => 'Thursday 4pm · memory and focus'], ['icon' => 'chart', 'label' => 'Reading fluency', 'value' => 'Up two levels this term'], ['icon' => 'clipboard', 'label' => 'Session notes', 'value' => 'Shared with you after each hour']],
+        ],
+        'title' => 'An Ed-specialist for your child, by the hour',
+        'lead' => 'Book one-to-one hourly sessions with an Ed-specialist who trains, mentors and supports your child through any cognitive task — for academic progress, a new skill or a growing ability.',
+        'cta' => 'Book a specialist',
+        'features' => [
+            ['title' => 'One-to-one, by the hour', 'text' => 'Choose 2 to 12 hours a month with the same specialist, online, at times that suit your family.'],
+            ['title' => 'Thinking skills', 'text' => 'Attention, memory, reasoning and problem-solving, practised in short tasks planned around your child.'],
+            ['title' => 'Academic support', 'text' => 'Targeted help with reading, maths and study skills, alongside school work and StudyMate.'],
+            ['title' => 'Skills and abilities', 'text' => 'Confident speaking, creative work, coding and more, at your child’s own pace.'],
+            ['title' => 'Special needs and gifted learners', 'text' => 'Specialists for dyslexia, dyscalculia and attention needs, and real stretch for gifted children.'],
+            ['title' => 'Notes after every session', 'text' => 'See what was covered and what to practise next. Hours you don’t use by the end come back to you.'],
+        ],
+        'book' => [
+            'title' => 'Book a specialist programme', 'lead' => 'Only top-rated EdNet educators approved by IQSkool offer programmes. Pick the hours, add it to your cart, then choose your child at checkout.',
+            'by' => 'with {name}', 'session' => '{n}-minute sessions', 'seats' => '{n} place(s) left',
+            'none' => 'Specialist programmes open with EdNet. Join the waitlist and we will tell you when the first specialists are taking families.', 'none_cta' => 'Join the waitlist',
         ],
     ],
     'schools' => [
@@ -777,6 +794,18 @@ return [
                           ['icon' => 'terminal', 'title' => 'TechKids courses', 'text' => 'One-off fee per course, yours to keep.', 'url' => '/pricing#course-fees'],
                           ['icon' => 'sparkle', 'title' => 'Start free', 'text' => 'One StudyMate subject, TechKids tasters and daily puzzles.', 'url' => '/start']],
         'more' => 'Add more courses',
+        // PL-070: EdNet courses, Resource Hub items and specialist sessions in the cart, added from their own pages
+        'term' => '{months} months’ access', 'sessions' => '{hours} hours a month for {months} months', 'sessions_one' => '{hours} hours a month for 1 month', 'removed_item' => 'Removed from your cart.',
+        'groups' => ['ednet' => 'EdNet courses', 'resource' => 'Resource Hub', 'specialist' => 'Specialist sessions'],
+        'badges' => ['ednet' => 'EdNet', 'resource' => 'Resource', 'specialist' => 'Specialist'],
+        'icons' => ['ednet' => 'award', 'resource' => 'book', 'specialist' => 'heart'],
+        'remove_item' => 'Remove {item} from the cart',
+        'buy' => [
+            'eyebrow' => 'Buy', 'price' => 'Price', 'term' => 'Access for', 'hours' => 'Hours a month', 'months' => 'For', 'months_opt' => '{n} months', 'months_one' => '1 month',
+            'save' => 'Save {pct}%', 'add' => 'Add to cart', 'update' => 'Update in cart', 'in_cart' => 'In your cart', 'view' => 'View cart',
+            'once' => 'One-off fee · yours to keep', 'per_hour' => '{rate} an hour',
+            'trust' => 'Pay securely with Paystack · no automatic renewal', 'child' => 'Ask a parent or guardian to buy this for you.',
+        ],
     ],
     'faq' => [
         'meta' => ['title' => 'Frequently asked questions | IQSkool', 'description' => 'Answers about IQSkool plans and prices, StudyMate, TechKids, ExamPrep, MindGames, EdNet, the Resource Hub, Q-fit Academy, and IQSkool for parents, schools and teachers.'],

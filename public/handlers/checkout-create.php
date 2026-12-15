@@ -15,13 +15,16 @@ $item = ['type' => (string) ($_POST['type'] ?? ''), 'code' => (string) ($_POST['
          'booking' => (string) ($_POST['booking'] ?? ''), 'months' => (int) ($_POST['months'] ?? 3),
          'learners' => array_values(array_filter((array) ($_POST['learner'] ?? []), fn ($v) => is_string($v) && $v !== ''))];
 if ($item['type'] === 'cart') {
-    $item['cart'] = cart();   // the cart in this session (TechKids course add-ons and an optional plan)
+    $item['cart'] = cart();   // the cart in this session (TechKids courses, EdNet courses, Resource Hub items, specialist programmes and an optional plan)
     $item['plan_learners'] = array_values(array_filter((array) ($_POST['plan_learner'] ?? []), fn ($v) => is_string($v) && $v !== ''));
 }
 $result = checkout_create($user, $item);
 if (!$result['ok']) {
     flash('error', $result['error']);
     redirect('/checkout?' . http_build_query(['type' => $item['type'], 'code' => $item['code'], 'slug' => $item['slug'], 'booking' => $item['booking'], 'months' => $item['months'], 'learner' => $item['learners'], 'plan_learner' => $item['plan_learners'] ?? []]));
+}
+if ($item['type'] === 'cart') {
+    $_SESSION['cart_checkout_ref'] = $result['reference'];   // checkout/return empties the cart once this invoice is paid
 }
 if (str_starts_with($result['redirect'], '/')) {
     redirect($result['redirect']);

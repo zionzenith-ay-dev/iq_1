@@ -5,7 +5,7 @@
 
 > **Scope:** End-to-end product, frontend, backend, data, AI, infrastructure, security and delivery architecture for IQSkool, a learning SaaS for Nigerian, African and diaspora students aged **5–18**, and for the educators who teach them.
 >
-> **Core modules:** **TechKids** · **StudyMate** · **ExamPrep** · **Olympiad** · **MindGames** (Chess, Word Duel — IQSkool's own word board game in place of Scrabble, the IQ Ninja games, the League and the Olympiad) · **EdNet** (educator appraisal, short courses, certification, resources, Ed-Connect, growth and productivity) · **Resource Hub** (eBooks, software and ed-tools — own and affiliate)
+> **Core modules:** **TechKids** · **StudyMate** · **ExamPrep** · **Olympiad** · **MindGames** (Chess, Q-Word — IQSkool's own crossword-style tile word game, the IQ Ninja games, the League and the Olympiad) · **EdNet** (educator appraisal, short courses, certification, resources, Ed-Connect, growth and productivity) · **Resource Hub** (eBooks, software and ed-tools — own and affiliate)
 >
 > **Brand:** the SaaS is named **IQSkool** (renamed from IQBoom).
 >
@@ -560,7 +560,7 @@ flowchart LR
 - Dictionary as a **GADDAG/DAWG** in the engine package for move validation and the AI opponent.
 - **Kid-safe lexicon:** offensive words are filtered from play and display by age band.
 - Modes: vs AI (easy → expert), async play (good for patchy networks), timed rated play, classroom spelling/vocabulary modes linked to Q-Lang word lists.
-- **Built (step 2.2):** two original games share one rules engine (`includes/games/wordgrid_functions.php`, 11 × 11 board, IQSkool's own tile values). **Word Grid** is solo, with practice games and the Weekly Cup board. **Word Duel** (`includes/games/wordduel_functions.php`) is two-player against the computer. It adds IQSkool's own bonus squares, and the computer finds every legal move on the server and picks the best one (hard), the middle one (medium) or the lowest one (easy). The computer's rack and the bag never reach the browser.
+- **Built (step 2.2):** two original games share one rules engine (`includes/games/wordgrid_functions.php`, 11 × 11 board, IQSkool's own tile values). **Word Grid** is solo, with practice games and the Weekly Cup board. **Q-Word** (`includes/games/wordduel_functions.php`) is two-player against the computer. It adds IQSkool's own bonus squares, and the computer finds every legal move on the server and picks the best one (hard), the middle one (medium) or the lowest one (easy). The computer's rack and the bag never reach the browser.
 
 #### 8.5.3 Q-Code Quest
 - A story-driven coding adventure. Learners guide a character through African-themed worlds (for example "Lagos Lagoon", "Sahel Skies", "Kilimanjaro Climb") by writing programs.

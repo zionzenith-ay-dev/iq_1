@@ -1,9 +1,10 @@
 <?php
 /**
  * IQSkool — POST /handlers/cart: change the cart (includes/cart_functions.php).
- * action=add|remove (course=<slug>), plan (plan=plan.pro|plan.elite|plan.genius, or empty to remove), clear.
- * Goes back to /pricing#course-fees, /cart or a TechKids course page (return=…), with a short message.
- * Roles: anyone (the cart is in the session) · Step 1.3
+ * action=add|remove (course=<slug>), plan (plan=plan.pro|plan.elite|plan.genius, or empty to remove), clear,
+ * add_item|remove_item (kind=ednet|resource|specialist, ref=<slug or offer id>, months=…, hours=… for specialist; PL-070).
+ * Goes back to /pricing, /cart or the page the item was added from (return=…), with a short message.
+ * Roles: anyone except a child's session (the cart is in the session) · Step 1.3
  */
 declare(strict_types=1);
 
@@ -11,8 +12,12 @@ require __DIR__ . '/../../includes/bootstrap.php';
 
 require_post();
 $return = (string) ($_POST['return'] ?? '/cart');
-if (!preg_match('#^/(cart|pricing|learn/techkids/course\?slug=[a-z0-9-]+)(\#[a-z-]+)?$#', $return)) {
+if (!preg_match('#^/(cart|pricing|ednet(\?tab=[a-z]+)?|(learn/techkids|techkids|courses)/course\?slug=[a-z0-9-]+|resource-hub/item\?slug=[a-z0-9-]+)(\#[a-z-]+)?$#', $return)) {
     $return = '/cart';
+}
+if (!cart_can_shop()) {   // children never shop: a child's session cannot change a cart
+    flash('error', t('billing.ask_parent'));
+    redirect('/');
 }
 if (!rate_limit('cart:' . client_ip_hash(), 120, 3600)) {
     flash('error', t('marketing.cart.slow_down'));
@@ -42,6 +47,24 @@ switch ((string) ($_POST['action'] ?? '')) {
         break;
     case 'clear':
         cart_clear();
+        break;
+    case 'add_item':
+        $kind = (string) ($_POST['kind'] ?? '');
+        $ok = in_array($kind, CART_ITEM_KINDS, true)
+            && cart_add_item($kind, (string) ($_POST['ref'] ?? ''), (int) ($_POST['months'] ?? 3), isset($_POST['hours']) ? (int) $_POST['hours'] : null);
+        $info = $ok ? cart_item_info(['kind' => $kind, 'ref' => (string) $_POST['ref'], 'months' => (int) ($_POST['months'] ?? 3), 'hours' => isset($_POST['hours']) ? (int) $_POST['hours'] : null]) : null;
+        if ($info !== null) {
+            flash('success', t('marketing.cart.added', ['course' => $info['title']]));
+        } else {
+            flash('error', t(count(cart()['items']) >= CART_MAX_ITEMS ? 'marketing.cart.full' : 'marketing.cart.not_for_sale', ['n' => CART_MAX_ITEMS]));
+        }
+        break;
+    case 'remove_item':
+        $kind = (string) ($_POST['kind'] ?? '');
+        if (in_array($kind, CART_ITEM_KINDS, true)) {
+            cart_remove_item($kind, (string) ($_POST['ref'] ?? ''));
+            flash('success', t('marketing.cart.removed_item'));
+        }
         break;
 }
 redirect($return);

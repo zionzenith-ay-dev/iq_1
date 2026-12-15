@@ -92,7 +92,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/class-login` | public | Class sign-in: learners type their class code, tap their name, then tap their picture password |
 | ✅ | `/contact` | public | Contact page: waitlist/pilot, partnerships, questions, privacy requests |
 | ✅ | `/courses` | parent, teacher, tutor, school | Course catalogue: EdNet short courses for educators, parents, school leaders, children's homes, special-needs carers and managers, with my progress and CPD hours |
-| ✅ | `/courses/course` | parent, teacher, tutor, school | Course page: outcomes, lessons with progress, enrol or continue, certificate |
+| ✅ | `/courses/course` | parent, teacher, tutor, school | Course page: outcomes, lessons with progress, enrol or continue, certificate; without access, an "Add to cart" box (3, 6 or 12 months, PL-070) |
 | ✅ | `/courses/lesson` | parent, teacher, tutor, school | Course lesson: content, activity, reflection, practicum (what you did) and a three-question check |
 | ✅ | `/dev` | public | Developer dashboard, overview page: machine facts at a glance, one-click demo sign-in, demo credentials, walkthroughs and the user guides |
 | ✅ | `/dev/environment` | public | Developer dashboard: Environment and commands |
@@ -101,7 +101,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/dev/oauth` | public | LOCAL ONLY fake identity provider for testing social sign-in without real keys |
 | ✅ | `/dev/paystack` | public | LOCAL ONLY Paystack test checkout |
 | ✅ | `/developers` | public | Developer portal: how apps and school systems connect to IQSkool: app tokens and scopes, the endpoints available today, errors and limits, signed webhooks (with a verification example) and OneRoster exports |
-| ✅ | `/ednet` | public | EdNet hub: the heroes for Main EdTech, Parents, Specialists and eTutors on the page, then tabs that hold only each role's "What you get", then the school demo request form |
+| ✅ | `/ednet` | public | EdNet hub: the heroes for Main EdTech, Parents, Specialists and eTutors on the page, then tabs that hold only each role's "What you get" (the Specialists tab also lists open Ed-specialist programmes with "Add to cart", PL-070), then testimonials |
 | ✅ | `/etutor/join` | public | Join an educator: the page an eTutor registration link opens |
 | ✅ | `/examprep` | public | ExamPrep landing page with the exams covered |
 | ✅ | `/examprep/exam` | public | Public exam page: format, candidates, level, how ExamPrep helps |
@@ -150,7 +150,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/studymate/middle-school` | public | StudyMate level page: classes, ages, subjects and linked exams |
 | ✅ | `/teachers` | public | Old EdNet teachers page: moved into the EdNet hub |
 | ✅ | `/techkids` | public | TechKids landing page: the module overview, the 24 skill tracks with their photos and the courses in each (tracks without a course yet show "coming soon"), then "What you get" (#what-you-get) |
-| ✅ | `/techkids/course` | public | TechKids course detail: ages, level, the course's own fee, duration, outcomes, modules, projects |
+| ✅ | `/techkids/course` | public | TechKids course detail: ages, level, the course's own fee with "Add to cart" (PL-070), duration, outcomes, modules, projects |
 | ✅ | `/techkids/courses` | public | TechKids course library with filters (plan tier, child's age, category) |
 | ✅ | `/verify-certificate` | public | Public certificate verification: checks EdNet course certificates (Ed25519 signature, not revoked or expired) and Olympiad certificates |
 | ✅ | `/verify-email` | public | Confirm an email address |
@@ -210,7 +210,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 
 | | URL | Who | What it is for |
 |---|---|---|---|
-| ✅ | `/play` | learner | MindGames hub, in five sections: Chess (games and puzzles), Word Duel (IQSkool's own word board game against the computer), IQ Ninja (Q-Maths Quest, Q-Code Quest, word tiles, Word Grid, Q-Lang), League (the Weekly Cup tournament and weekly XP leagues) and the Olympiad (the annual Olympiad and special competitions, plus the daily challenge and practice rounds) |
+| ✅ | `/play` | learner | MindGames hub, in five sections: Chess (games and puzzles), Q-Word (IQSkool's own word board game against the computer), IQ Ninja (Q-Maths Quest, Q-Code Quest, word tiles, Word Grid, Q-Lang), League (the Weekly Cup tournament and weekly XP leagues) and the Olympiad (the annual Olympiad and special competitions, plus the daily challenge and practice rounds) |
 | ✅ | `/play/chess` | learner | Chess: start a game against the computer (three levels, either colour), continue or review games, rating against the computer |
 | ✅ | `/play/chess/game` | learner | Chess game against the computer: the board from the learner's side, legal moves only (checked on the server), the move list and resign |
 | ✅ | `/play/chess/puzzles` | learner | Chess puzzles: checkmate in one; any mating move solves it |
@@ -219,7 +219,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/play/qlang` | learner | Q-Lang: language decks for the learner's band, eight-question rounds checked on the server |
 | ✅ | `/play/qmaths` | learner | Q-Maths Quest: five worlds × five levels of mental maths sized to the learner's age band; ten typed answers a round, stars open the next level |
 | ✅ | `/play/tournaments` | learner | The Weekly Cup: MindGames' weekly tournament for the learner's age group |
-| ✅ | `/play/wordduel` | learner | Word Duel: IQSkool's own word board game against the computer (easy, medium or hard) |
+| ✅ | `/play/wordduel` | learner | Q-Word: IQSkool's own word board game against the computer (easy, medium or hard) |
 | ✅ | `/play/wordgrid` | learner | Word Grid: IQSkool's own word board game |
 | ✅ | `/play/words` | learner | Word tiles: today's seven tiles, make words, server-checked against the reviewed word list |
 
@@ -338,7 +338,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ◐ | `/sponsor/prizes` | sponsor | Olympiad prizes |
 | ◐ | `/sponsor/seats` | sponsor | Seats you fund and where they go |
 
-### Staff (57)
+### Staff (58)
 
 | | URL | Who | What it is for |
 |---|---|---|---|
@@ -363,6 +363,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/admin/orgs` | admin | Organisations: find schools, clubs and tutor organisations and verify them |
 | ✅ | `/admin/preview` | admin | Preview a role: read-only view of a role's dashboard groups and pages, and which are built |
 | ✅ | `/admin/resource-hub` | admin | Resource Hub catalogue: items, safety and privacy review, licence keys |
+| ✅ | `/admin/testimonials` | admin | Testimonials: add, edit, order, archive and restore the parent and student testimonials on public pages |
 | ✅ | `/admin/ui` | admin | Design-system gallery: tokens, every component, and the same learner sample in each of the four age-band themes |
 | ✅ | `/admin/users` | admin | Users and staff roles: search, lock/unlock, grant or remove staff roles |
 | ✅ | `/exam-manager` | exam-manager | ExamPrep console home: exams offered and mock-ready, questions in the bank, sittings and the average score in the last 30 days, items flagged too hard or too easy, and upcoming national mocks |

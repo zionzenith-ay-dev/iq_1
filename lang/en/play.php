@@ -49,11 +49,11 @@ return [
         'clash' => 'A letter on the board doesn’t match your word.', 'no_tiles' => 'You don’t have the tiles for that word (and it must use at least one of yours).',
         'not_connected' => 'Your word must touch or cross a word already on the board.', 'extends' => 'Your word runs into letters before or after it — try the whole word.',
         'cross_word' => 'That would also make “{cross}”, which isn’t a word.', 'finished' => 'This game has finished.'],
-    // Word Duel (an original IQSkool word board game against the computer)
-    'wd_title' => 'Word Duel', 'wd_lead' => 'Play the computer on the word board. Take turns to build words across and down from your seven tiles, crossing the words already there. Gold squares (2×W) double a word; blue squares (2×L) double a letter — but only for tiles you place this turn. Using all seven tiles adds {bonus}. A duel lasts {rounds} rounds; the higher score wins.',
+    // Q-Word (shown as "Q-Word"; code name wordduel): the classic crossword-style tile word game, IQSkool's own board and tile values
+    'wd_title' => 'Q-Word', 'wd_lead' => 'Play the computer on the word board. Take turns to build words across and down from your seven tiles, crossing the words already there. Gold squares (2×W) double a word; blue squares (2×L) double a letter — but only for tiles you place this turn. Using all seven tiles adds {bonus}. A duel lasts {rounds} rounds; the higher score wins.',
     'wd_level' => 'Computer level', 'wd_levels' => ['easy' => 'Easy', 'medium' => 'Medium', 'hard' => 'Hard'], 'wd_new' => 'Start a new duel', 'wd_continue' => 'Continue your duel',
     'wd_record' => 'Your record: {won} won · {lost} lost · {drawn} drawn', 'wd_board' => 'Board', 'wd_you' => 'You: {n}', 'wd_cpu' => 'Computer: {n}', 'wd_round' => 'Round {n} of {max}',
-    'wd_caption' => 'Word Duel board: rows 1 to 11 down the side, columns 1 to 11 across the top. Bonus squares are marked 2×W (double word) and 2×L (double letter).',
+    'wd_caption' => 'Q-Word board: rows 1 to 11 down the side, columns 1 to 11 across the top. Bonus squares are marked 2×W (double word) and 2×L (double letter).',
     'wd_dw' => '2×W', 'wd_dl' => '2×L', 'wd_dw_long' => 'double word', 'wd_dl_long' => 'double letter',
     'wd_rack' => 'Your tiles', 'wd_cpu_tiles' => 'The computer has {n} tiles', 'wd_swap' => 'Swap all tiles (uses your turn)', 'wd_resign' => 'Resign', 'wd_resign_confirm' => 'Resign this duel? It counts as a loss.',
     'wd_ok' => '{words} — {n} points!', 'wd_swap_ok' => 'You swapped your tiles.', 'wd_cpu_play' => 'The computer played {word} for {n} points.', 'wd_cpu_swap' => 'The computer swapped its tiles.', 'wd_cpu_pass' => 'The computer passed.',

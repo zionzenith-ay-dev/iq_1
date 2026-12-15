@@ -1,6 +1,6 @@
 <?php
 /**
- * IQSkool — TechKids course detail (/techkids/course?slug=): ages, level, the course's own fee, duration, outcomes, modules, projects.
+ * IQSkool — TechKids course detail (/techkids/course?slug=): ages, level, the course's own fee with "Add to cart" (PL-070), duration, outcomes, modules, projects.
  * Roles: public · Step 0.6 · Data: tk_courses, its fee in the price book (cat_products techkids.<slug>) + content/techkids/<slug>/README.md outline
  */
 declare(strict_types=1);
@@ -14,6 +14,7 @@ if ($course === null) {
     require IQS_ROOT . '/public/errors/404.php';
     exit;
 }
+csrf_token();   // start the session before any output (the "Add to cart" box posts a CSRF token, PL-070)
 $outline = techkids_outline($course['slug']);
 public_page(['key' => 'techkids-course', 'title' => $course['title'] . ' — TechKids | IQSkool', 'description' => $course['summary']], function () use ($course, $outline): void { ?>
 <section class="hero hero--module hero--techkids"><div class="container course-hero"><div>
@@ -36,9 +37,11 @@ public_page(['key' => 'techkids-course', 'title' => $course['title'] . ' — Tec
     <div class="card card--feature"><h2 class="card__title"><?= e($section) ?></h2><?php view('partials/checklist', ['items' => $outline[$section]]); ?></div>
   <?php endforeach; ?>
   <?php if (($fee = techkids_fee_label($course['fee_minor'] ?? null)) !== ''): ?>
-    <div class="card card--feature"><h2 class="card__title"><?= e(t('learner.price_title')) ?></h2>
-      <p class="course-fee"><strong><?= money_html((int) $course['fee_minor']) ?></strong> <span class="muted"><?= e(t('marketing.techkids.fee_note')) ?></span></p>
-      <p><?= e(t('learner.price_free') . ' ' . t('learner.price_free_course')) ?></p>
+    <div class="card card--feature card--buy"><h2 class="card__title"><?= e(t('learner.price_title')) ?></h2>
+      <?php if (isset(cart_course_catalogue()[$course['slug']])):   // PL-070: straight into the cart from the course's own page
+        view('partials/buy-box', ['kind' => 'techkids', 'ref' => $course['slug'], 'title' => $course['title'], 'amount' => (int) $course['fee_minor'], 'return' => '/techkids/course?slug=' . $course['slug'], 'compact' => true]);
+      else: ?><p class="course-fee"><strong><?= money_html((int) $course['fee_minor']) ?></strong> <span class="muted"><?= e(t('marketing.techkids.fee_note')) ?></span></p><?php endif; ?>
+      <p class="muted"><?= e(t('learner.price_free') . ' ' . t('learner.price_free_course')) ?></p>
       <p><a href="/pricing#course-fees"><?= e(t('marketing.techkids.fees.link')) ?></a></p></div>
   <?php endif; ?>
 </div></section>

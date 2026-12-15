@@ -316,6 +316,33 @@
 
 ---
 
+#### PL-070 — Testimonials in the database; Specialists = Ed-specialist hourly sessions; Q-Word; add to cart from every offer's page
+
+**Prompt (verbatim):**
+
+> keep the sample testimonials for now in a DB that can be updated later as DB will be used to manage testimonials
+>
+> The specialist in ednet is for Ed-specialist hourly session with kids to train mentor and help in any cognitive task and development in the kids for academic or skill or ability development
+>
+> Q-word is meant to be scrabble as a well known game
+>
+> Ensure  any course or resource or ednet offer can be added to the cart also from their respective pages in a premium professional way without distractionn
+
+**Interpretation and assumptions**
+- Testimonials: a new table `mkt_testimonials` (migration 248) holds the six samples, still marked `is_sample` and labelled "Sample" on /ednet. Staff manage them at `/admin/testimonials` (add, edit, archive, restore). A real testimonial (not a sample) can only be saved with the person's consent recorded (`consent_at`), following the honesty policy.
+- Specialists: the EdNet "Specialists" tab (key `schools`) now means Ed-specialists who work one to one with a child by the hour — mentoring for academic, skill or ability development, including special educational needs and gifted learners. It lists the open specialist programmes (the existing mentoring offers, from Platinum or Gold educators) with hours a month (2–12) and 1 or 3 months, and "Add to cart". The school demo request moved to a pop-up from the Main EdTech hero.
+- Q-Word: the word board game is now called **Q-Word** on the site, matching Q-Maths, Q-Code and Q-Lang. It is described as "the classic crossword-style tile word game". The name "Scrabble" is a registered trademark (Hasbro/Mattel), so it is not used in site copy; URLs and code names (`/play/wordduel`) stay the same.
+- Add to cart: one shared "buy box" (`templates/partials/buy-box.php`) on a TechKids course page, a paid Resource Hub item, a signed-in EdNet course page and each specialist programme. It shows the price in the chosen currency, the term (3, 6 or 12 months with the saving) or hours and months, one "Add to cart" button and a trust line — no other links. It changes to "In your cart" once added. The /pricing pop-ups also add to the cart now instead of going straight to checkout. Children's sessions never see a buy box and the cart handler refuses them.
+- The cart holds TechKids courses, a plan and up to 12 other items (EdNet courses, resources, specialist programmes) and checks out in one payment. EdNet courses go to the payer; resources can be for the payer or a child; a specialist programme needs one child.
+
+**Verification**
+- Full PHPUnit, smoke test, `auth-smoke.php` (new: testimonials flow; resource and EdNet course from their pages, one checkout, the cart emptied after paying, unknown offers refused), link check, Playwright, PHPStan, CS fixer, lint, architecture check, docs drift and axe; a browser run added a TechKids course, a resource, an 8-hour × 3-month specialist programme and an EdNet course and checked the checkout lines and total.
+- Fixed on the way: the paid return page only emptied the cart when it held a TechKids course.
+
+**Outputs:** see the commits after `4d0b0d7`
+
+---
+
 #### PL-069 — Were all changes pushed; CI alternatives; $ currency pop-up; bare currency menu on pricing; premium cart; EdNet and Resource Hub order pop-ups; TechKids track cards; EdNet testimonials; MindGames game cards
 
 **Prompt (verbatim):**

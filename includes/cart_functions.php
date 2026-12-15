@@ -3,42 +3,129 @@
  * IQSkool — the cart (/cart). Visitors pick TechKids courses (premium add-ons, one fee per course) with "Select" on
  * /pricing, may add one StudyMate + MindGames plan (Pro, Elite or Genius), then pay everything in one checkout
  * (/checkout?type=cart). The cart lives in the session, so it works before sign-in; checkout asks who it is for.
+ * PL-070: the cart also holds EdNet courses (3, 6 or 12 months, for the adult buying them), Resource Hub items
+ * (3, 6 or 12 months, for a child or the buyer) and specialist sessions (an Ed-specialist's hourly programme: hours a
+ * month × 1 or 3 months, for a child), each added from its own page. Children never shop (cart_can_shop()).
  * Spec: docs/billing.md §1b · Step 1.3
  */
 declare(strict_types=1);
 
 const CART_MAX_COURSES = 12;
+/** Other things the cart can hold (PL-070): EdNet courses, Resource Hub items and specialist (mentoring) programmes. */
+const CART_ITEM_KINDS = ['ednet', 'resource', 'specialist'];
+const CART_MAX_ITEMS = 12;
 /** Plans that can go in the cart: the single-learner plans and the Family plans (2 and 3–5 children). The School plan is quoted. */
 const CART_PLANS = ['plan.pro', 'plan.elite', 'plan.genius', 'bulk.family', 'bulk.family_plus'];
 /** Cart plans that cover several children (checkout asks which children, and which child the TechKids courses are for). */
 const CART_FAMILY_PLANS = ['bulk.family', 'bulk.family_plus'];
 
-/** The cart as stored in the session: ['courses' => [slug, …], 'plan' => code|null]. */
+/**
+ * The cart as stored in the session: ['courses' => [slug, …], 'plan' => code|null,
+ * 'items' => [['kind' => ednet|resource|specialist, 'ref' => slug or offer id, 'months' => int, 'hours' => int|null], …]].
+ */
 function cart(): array
 {
     if (session_status() !== PHP_SESSION_ACTIVE) {
         if (!isset($_COOKIE[(string) config('security.session_name')])) {
-            return ['courses' => [], 'plan' => null];   // no session yet: an empty cart (and no session is started)
+            return ['courses' => [], 'plan' => null, 'items' => []];   // no session yet: an empty cart (and no session is started)
         }
         session_boot();
     }
     $c = is_array($_SESSION['cart'] ?? null) ? $_SESSION['cart'] : [];
     $courses = array_values(array_unique(array_filter((array) ($c['courses'] ?? []), 'is_string')));
     $plan = is_string($c['plan'] ?? null) && in_array($c['plan'], CART_PLANS, true) ? $c['plan'] : null;
-    return ['courses' => $courses, 'plan' => $plan];
+    $items = [];
+    foreach ((array) ($c['items'] ?? []) as $it) {
+        if (is_array($it) && in_array($it['kind'] ?? null, CART_ITEM_KINDS, true) && is_string($it['ref'] ?? null)) {
+            $items[$it['kind'] . ':' . $it['ref']] = ['kind' => $it['kind'], 'ref' => $it['ref'], 'months' => (int) ($it['months'] ?? 3),
+                                                      'hours' => isset($it['hours']) ? (int) $it['hours'] : null];
+        }
+    }
+    return ['courses' => $courses, 'plan' => $plan, 'items' => array_values($items)];
 }
 
 function cart_save(array $cart): void
 {
     session_boot();
-    $_SESSION['cart'] = ['courses' => array_values($cart['courses']), 'plan' => $cart['plan']];
+    $_SESSION['cart'] = ['courses' => array_values($cart['courses']), 'plan' => $cart['plan'], 'items' => array_values($cart['items'] ?? [])];
 }
 
-/** Number of things in the cart (courses plus the plan). */
+/** Number of things in the cart (courses, other items and the plan). */
 function cart_count(): int
 {
     $c = cart();
-    return count($c['courses']) + ($c['plan'] !== null ? 1 : 0);
+    return count($c['courses']) + count($c['items']) + ($c['plan'] !== null ? 1 : 0);
+}
+
+/** Whoever is browsing may shop: visitors and adults, never a child's session (children never see shopping). */
+function cart_can_shop(): bool
+{
+    return empty(current_user()['is_child']);
+}
+
+/**
+ * What one non-TechKids cart item is and costs, or null when it is not (or no longer) for sale with that term.
+ * @return ?array{kind: string, ref: string, months: int, hours: ?int, title: string, url: string, amount: int, note: string}
+ */
+function cart_item_info(array $it): ?array
+{
+    $kind = (string) ($it['kind'] ?? '');
+    $ref = (string) ($it['ref'] ?? '');
+    $months = (int) ($it['months'] ?? 0);
+    $hours = isset($it['hours']) ? (int) $it['hours'] : null;
+    switch ($kind) {
+        case 'ednet':
+            $c = in_array($months, billing_terms(), true) ? cpd_course($ref) : null;
+            $p = $c && $c['status'] === 'published' ? billing_price('course.' . $ref, $months) : null;
+            return $p === null ? null : ['kind' => $kind, 'ref' => $ref, 'months' => $months, 'hours' => null, 'title' => (string) $c['title'],
+                'url' => '/courses/course?slug=' . rawurlencode($ref), 'amount' => (int) $p['amount_minor'], 'note' => t('marketing.cart.term', ['months' => $months])];
+        case 'resource':
+            $r = in_array($months, billing_terms(), true) ? rh_paid_items()[$ref] ?? null : null;
+            return $r === null ? null : ['kind' => $kind, 'ref' => $ref, 'months' => $months, 'hours' => null, 'title' => $r['title'],
+                'url' => '/resource-hub/item?slug=' . rawurlencode($ref), 'amount' => (int) $r['prices'][$months], 'note' => t('marketing.cart.term', ['months' => $months])];
+        case 'specialist':
+            $o = preg_match('/^[0-9a-f-]{36}$/', $ref) ? mentoring_offer($ref) : null;
+            if ($o === null || $o['status'] !== 'open' || !mentoring_can_offer($o['tutor_user_id'])
+                || !in_array($hours, (array) config('payments.mentoring_hours'), true) || !in_array($months, (array) config('payments.mentoring_months'), true)) {
+                return null;
+            }
+            return ['kind' => $kind, 'ref' => $ref, 'months' => $months, 'hours' => $hours, 'title' => (string) $o['title'],
+                'url' => '/ednet?tab=schools#specialists', 'amount' => (int) $o['hourly_rate_minor'] * $hours * $months,
+                'note' => t($months === 1 ? 'marketing.cart.sessions_one' : 'marketing.cart.sessions', ['hours' => $hours, 'months' => $months])];
+    }
+    return null;
+}
+
+/** Add (or change the term of) an EdNet course, Resource Hub item or specialist programme. False when not for sale or full. */
+function cart_add_item(string $kind, string $ref, int $months, ?int $hours = null): bool
+{
+    $it = ['kind' => $kind, 'ref' => $ref, 'months' => $months, 'hours' => $kind === 'specialist' ? $hours : null];
+    if (cart_item_info($it) === null) {
+        return false;
+    }
+    $c = cart();
+    $kept = array_values(array_filter($c['items'], fn ($x) => !($x['kind'] === $kind && $x['ref'] === $ref)));
+    if (count($kept) >= CART_MAX_ITEMS) {
+        return false;
+    }
+    $kept[] = $it;
+    $c['items'] = $kept;
+    cart_save($c);
+    return true;
+}
+
+function cart_remove_item(string $kind, string $ref): void
+{
+    $c = cart();
+    $c['items'] = array_values(array_filter($c['items'], fn ($x) => !($x['kind'] === $kind && $x['ref'] === $ref)));
+    cart_save($c);
+}
+
+/** Whether checkout must ask which child the cart is for (TechKids courses, a single-learner plan or specialist sessions). */
+function cart_needs_learner(array $cart): bool
+{
+    $single = ($cart['plan'] ?? null) !== null && !in_array($cart['plan'], CART_FAMILY_PLANS, true);
+    return (array) ($cart['courses'] ?? []) !== [] || $single || in_array('specialist', array_column((array) ($cart['items'] ?? []), 'kind'), true);
 }
 
 /** Published TechKids courses that have a fee, keyed by slug. */
@@ -100,8 +187,8 @@ function cart_clear(): void
 }
 
 /**
- * What the cart costs for a plan term of $months: courses (one-off fees) and the plan (if any).
- * @return array{courses: list<array>, plan: ?array, total: int}
+ * What the cart costs for a plan term of $months: courses (one-off fees), other items (each with its own term) and the plan (if any).
+ * @return array{courses: list<array>, items: list<array>, plan: ?array, total: int}
  */
 function cart_summary(int $months = 3): array
 {
@@ -118,17 +205,20 @@ function cart_summary(int $months = 3): array
         $p = billing_price($c['plan'], $months);
         $plan = $p ? ['code' => $c['plan'], 'name' => (string) $p['name'], 'months' => $months, 'amount' => (int) $p['amount_minor']] : null;
     }
-    $total = array_sum(array_column($courses, 'amount')) + (int) ($plan['amount'] ?? 0);
-    return ['courses' => $courses, 'plan' => $plan, 'total' => $total];
+    $items = array_values(array_filter(array_map('cart_item_info', $c['items'])));
+    $total = array_sum(array_column($courses, 'amount')) + array_sum(array_column($items, 'amount')) + (int) ($plan['amount'] ?? 0);
+    return ['courses' => $courses, 'items' => $items, 'plan' => $plan, 'total' => $total];
 }
 
 /**
  * The cart's invoice lines (billing_quote type "cart"). $courseLearner gets the TechKids courses (courses the learner
  * already owns are refused). A single-learner plan is for $courseLearner too; a Family plan covers $planLearners
  * (between the plan's min and max children), like billing_quote type "plan". $planLearners is ignored otherwise.
+ * Other items (PL-070): EdNet courses are for the buyer; Resource Hub items for $courseLearner, or the buyer when it is
+ * ''; specialist sessions for $courseLearner (a waiting mentoring subscription is made for $user, so $user is needed).
  * @param list<string> $planLearners
  */
-function cart_quote_lines(array $cart, string $courseLearner, int $months, array $planLearners = []): array
+function cart_quote_lines(array $cart, string $courseLearner, int $months, array $planLearners = [], ?array $user = null): array
 {
     $catalogue = cart_course_catalogue();
     $name = $courseLearner !== '' ? billing_learner_name($courseLearner) : '';
@@ -174,6 +264,30 @@ function cart_quote_lines(array $cart, string $courseLearner, int $months, array
         }
         $lines[] = ['description' => t('billing.techkids_line', ['course' => $course['title']]) . ' — ' . $name, 'price_id' => null, 'quantity' => 1,
                     'unit' => (int) $course['fee_minor'], 'item_type' => 'techkids', 'item_ref' => $slug, 'learner_id' => $courseLearner, 'term_months' => null];
+    }
+    foreach ((array) ($cart['items'] ?? []) as $raw) {
+        $it = cart_item_info((array) $raw);
+        if ($it === null) {
+            return ['error' => t('billing.not_for_sale')];
+        }
+        if ($it['kind'] === 'ednet') {
+            $p = billing_price('course.' . $it['ref'], $it['months']);
+            $lines[] = ['description' => t('billing.course_line', ['course' => $it['title'], 'months' => $it['months']]), 'price_id' => $p['price_id'] ?? null, 'quantity' => 1,
+                        'unit' => $it['amount'], 'item_type' => 'course', 'item_ref' => $it['ref'], 'learner_id' => null, 'term_months' => $it['months']];
+        } elseif ($it['kind'] === 'resource') {
+            $lines[] = ['description' => t('billing.resource_line', ['item' => $it['title'], 'months' => $it['months']]) . ($courseLearner !== '' ? ' — ' . $name : ''), 'price_id' => null,
+                        'quantity' => 1, 'unit' => $it['amount'], 'item_type' => 'resource', 'item_ref' => $it['ref'], 'learner_id' => $courseLearner !== '' ? $courseLearner : null, 'term_months' => $it['months']];
+        } else {
+            if ($courseLearner === '' || $user === null) {
+                return ['error' => t('billing.choose_learner')];
+            }
+            $sub = mentoring_subscribe($user, $it['ref'], $courseLearner, (int) $it['hours'], $it['months']);
+            $line = $sub['ok'] ? mentoring_quote_line($user, (string) $sub['id']) : null;
+            if ($line === null) {
+                return ['error' => $sub['error'] ?? t('billing.not_for_sale')];
+            }
+            $lines[] = $line;
+        }
     }
     return $lines === [] ? ['error' => t('billing.cart_empty')] : ['lines' => $lines];
 }

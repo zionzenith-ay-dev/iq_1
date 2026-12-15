@@ -3715,6 +3715,32 @@ UPDATE ntf_announcements
  WHERE id = '5b0c7a2e-0d1f-5e64-9a37-2f6c1e8d4a01'
    AND message = 'IQSkool launches in Nigeria in April 2027. Pilot schools and families are joining now.';
 
+-- 248_create_mkt_testimonials
+CREATE TABLE IF NOT EXISTS mkt_testimonials (
+  id CHAR(36) PRIMARY KEY,
+  page VARCHAR(30) NOT NULL DEFAULT 'ednet',
+  audience VARCHAR(10) NOT NULL CHECK (audience IN ('parents','students')),
+  quote VARCHAR(400) NOT NULL,
+  who VARCHAR(80) NOT NULL,
+  place VARCHAR(60) NOT NULL DEFAULT '',
+  is_sample TINYINT(1) NOT NULL DEFAULT 1,
+  consent_at DATETIME(3) NULL,
+  sort_order SMALLINT NOT NULL DEFAULT 0,
+  status VARCHAR(10) NOT NULL DEFAULT 'active' CHECK (status IN ('active','archived')),
+  created_by CHAR(36) NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  KEY ix_mts_page (page, status, audience, sort_order)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+INSERT IGNORE INTO mkt_testimonials (id, page, audience, quote, who, place, is_sample, sort_order) VALUES
+('6a1d0c4e-2b7f-5c31-8e90-1f4a7b2c3d01', 'ednet', 'parents', 'I finally see what my son practised each week, not just his test score. The weekly report tells me where to help.', 'Parent of a JSS 2 learner', 'Lagos', 1, 10),
+('6a1d0c4e-2b7f-5c31-8e90-1f4a7b2c3d02', 'ednet', 'parents', 'Approving everything before my daughter joins a class gives me peace of mind. There are no adverts and no shopping links for her.', 'Parent of a Primary 5 learner', 'Abuja', 1, 20),
+('6a1d0c4e-2b7f-5c31-8e90-1f4a7b2c3d03', 'ednet', 'parents', 'One plan covers both of my children, and each of them gets their own roadmap.', 'Parent of two learners', 'Ibadan', 1, 30),
+('6a1d0c4e-2b7f-5c31-8e90-1f4a7b2c3d04', 'ednet', 'students', 'The mocks feel like the real CBT. After each one I know which topics to fix first.', 'SS 3 student preparing for WAEC', 'Port Harcourt', 1, 10),
+('6a1d0c4e-2b7f-5c31-8e90-1f4a7b2c3d05', 'ednet', 'students', 'I built my first game in Scratch and showed it to my class. Now I am starting Python.', 'Primary 6 TechKids learner', 'Enugu', 1, 20),
+('6a1d0c4e-2b7f-5c31-8e90-1f4a7b2c3d06', 'ednet', 'students', 'Daily puzzles and chess with friends make revision feel like a game.', 'JSS 3 MindGames player', 'Kano', 1, 30);
+
 -- Mark these migrations as applied
 INSERT INTO sys_migrations (version, name, checksum) VALUES
   ('001', '001_create_sys_migrations', '5abb5fc363557394c78e7a0c7678f5b588d6bd4ff8998f158affb8f20e6258f4'),
@@ -3963,4 +3989,5 @@ INSERT INTO sys_migrations (version, name, checksum) VALUES
   ('244', '244_create_en_class_bookings', 'f3c3273b50d23882e4258ef568904397003601ede12bf10dc06a6457b4a69004'),
   ('245', '245_alter_bil_invoice_lines_techkids', '19807aaaf4440295b1ea293133399749fc1be10a4532cde6b83ace57acd4df42'),
   ('246', '246_create_ntf_announcements', 'aec7603b238eb157ed87339d562bdc11a084449511ecca70d5c8639b01f986b2'),
-  ('247', '247_update_launch_announcement', 'b22f9a6d562d185cb56965654ea9c1aecf326dbe7972b22d995c9e8bc67f5203');
+  ('247', '247_update_launch_announcement', 'b22f9a6d562d185cb56965654ea9c1aecf326dbe7972b22d995c9e8bc67f5203'),
+  ('248', '248_create_mkt_testimonials', '54a38e05ca468261c112d3348977d102de05e47edda4ea0f40d9ed3643791a5e');

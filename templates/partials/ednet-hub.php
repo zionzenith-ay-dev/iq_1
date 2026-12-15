@@ -1,27 +1,30 @@
 <?php
 /**
  * EdNet hub body (/ednet): one page for the whole of EdNet. A page heading, then the four heroes one after another on
- * the page — Main EdTech, Parents, Specialists (schools) and eTutors (teachers): title, lead, calls to action and a
- * photo with sample app cards. Then the tabs, which hold only each role's "What you get"; each hero links to its tab
- * (?tab=<role>#ednet-tabs). The Specialists hero's "Request a school demo" opens the demo request form in a pop-up
- * (#demo, partials/school-demo-form; opened again after a failed request). After the tabs: testimonials from parents
- * and students (partials/testimonials, labelled samples until launch, PL-069). The tabs are radio buttons (CSS
+ * the page — Main EdTech, Parents, Specialists and eTutors (teachers): title, lead, calls to action and a photo with
+ * sample app cards. Then the tabs, which hold only each role's "What you get"; each hero links to its tab
+ * (?tab=<role>#ednet-tabs). Specialists (PL-070; tab key "schools") are Ed-specialists who work with a child one to
+ * one by the hour — training, mentoring and support with any cognitive task — and their tab lists the open specialist
+ * programmes (#specialists) with "Add to cart" (partials/buy-box). The Main EdTech hero's "Request a school demo" opens
+ * the demo request form in a pop-up (#demo, partials/school-demo-form; opened again after a failed request). After
+ * the tabs: testimonials from parents and students (partials/testimonials, from mkt_testimonials, samples labelled,
+ * PL-069/070). The tabs are radio buttons (CSS
  * shows the chosen panel), so they work without JavaScript; ?tab= picks the open tab (the old /parents, /schools and
  * /teachers pages redirect here). After that: how EdNet works, outcomes, plans and the FAQ links for every role.
- * Vars: $tab (main|parents|schools|teachers), $errors, $old (school demo form state)
- * Copy: lang/en/marketing.php (ednet, ednet.hub, parents, schools, teachers, audience)
+ * Vars: $tab (main|parents|schools|teachers), $errors, $old (school demo form state), $specialists (open programmes, mentoring_browse())
+ * Copy: lang/en/marketing.php (ednet, ednet.hub, parents, specialists, schools (demo form), teachers, audience)
  */
 declare(strict_types=1);
 $h = 'marketing.ednet.hub';
 $tabs = ednet_hub_tabs();
 $register = fn (string $role): string => feature_on('auth.registration') ? '/register?role=' . $role : '/contact?topic=waitlist';
 $panels = [
-    'main' => ['title' => t('marketing.ednet.hero.title'), 'lead' => t('marketing.ednet.hero.subtitle'), 'cta' => [t('marketing.module.cta'), '/contact?topic=waitlist'],
+    'main' => ['title' => t('marketing.ednet.hero.title'), 'lead' => t('marketing.ednet.hero.subtitle'), 'cta' => [t('marketing.schools.cta'), '#demo'],   // opens the demo request pop-up (#demo)
                'photo' => ['ednet', 'marketing.ednet.engage'], 'features' => t_list('marketing.ednet.features')],
     'parents' => ['title' => t('marketing.parents.title'), 'lead' => t('marketing.parents.lead'), 'cta' => [t('marketing.parents.cta'), $register('parent')],
                   'photo' => ['parents', 'marketing.parents.engage'], 'features' => t_list('marketing.parents.features')],
-    'schools' => ['title' => t('marketing.schools.title'), 'lead' => t('marketing.schools.lead'), 'cta' => [t('marketing.schools.cta'), '#demo'],   // opens the demo request pop-up (#demo)
-                  'photo' => ['schools', 'marketing.schools.engage'], 'features' => t_list('marketing.schools.features')],
+    'schools' => ['title' => t('marketing.specialists.title'), 'lead' => t('marketing.specialists.lead'), 'cta' => [t('marketing.specialists.cta'), '/ednet?tab=schools#specialists'],
+                  'photo' => ['schools', 'marketing.specialists.engage'], 'features' => t_list('marketing.specialists.features')],
     'teachers' => ['title' => t('marketing.teachers.title'), 'lead' => t('marketing.teachers.lead'), 'cta' => [t('marketing.teachers.cta'), $register('teacher')],
                    'photo' => ['teachers', 'marketing.teachers.engage'], 'features' => t_list('marketing.teachers.features')],
 ];
@@ -41,7 +44,7 @@ $panels = [
         <h2 id="h-hero-<?= e($key) ?>"><?= e($p['title']) ?></h2>
         <p class="lead"><?= e($p['lead']) ?></p>
         <div class="hero__actions">
-          <?php if ($key === 'schools'): view('partials/modal', ['id' => 'demo', 'trigger' => $p['cta'][0], 'title' => t('marketing.schools.form_title'), 'variant' => 'primary',
+          <?php if ($key === 'main'): view('partials/modal', ['id' => 'demo', 'trigger' => $p['cta'][0], 'title' => t('marketing.schools.form_title'), 'variant' => 'primary',
               'open' => $errors !== [], 'body' => function () use ($errors, $old, $h): void { view('partials/school-demo-form', ['errors' => $errors, 'old' => $old, 'lead' => t("$h.demo_modal")]); }]);
           else: ?>
           <a class="btn btn--primary btn--lg" href="<?= e($p['cta'][1]) ?>"><?= e($p['cta'][0]) ?></a>
@@ -72,11 +75,12 @@ $panels = [
         <h3 class="ednet-hub__features-title"><?= e(t('marketing.module.features_title')) ?> · <?= e(t($tabs[$key][0])) ?></h3>
         <?php view('partials/feature-grid', ['items' => $p['features']]); ?>
       </div>
+      <?php if ($key === 'schools') { view('partials/specialist-programmes', ['items' => $specialists ?? []]); } ?>
     </div>
     <?php endforeach; ?>
   </fieldset>
 </section>
-<?php view('partials/testimonials', ['k' => "$h.testimonials"]); ?>
+<?php view('partials/testimonials', ['k' => "$h.testimonials", 'page' => 'ednet']); ?>
 <section class="section section--alt"><div class="container grid grid--2">
   <div><?php view('partials/section-head', ['title' => t('marketing.module.how_title')]); view('partials/steps', ['items' => t_list('marketing.ednet.how')]); ?></div>
   <div>

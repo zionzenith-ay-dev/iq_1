@@ -16,7 +16,7 @@ $signupOpen = feature_on('auth.registration');
 $buyable = in_array($plan['code'], billing_plan_codes(), true) && in_array($plan['code'], CART_PLANS, true) && $signupOpen;
 $inCart = $buyable && cart()['plan'] === $plan['code'];
 $cta = $isFree ? [$signupOpen ? '/register' : '/contact?topic=waitlist', t($signupOpen ? 'marketing.pricing.free_cta' : 'marketing.pricing.cta')]
-    : ($isYearSeat ? ['/ednet?tab=schools#demo', t('marketing.pricing.school_cta')]
+    : ($isYearSeat ? ['/ednet#demo', t('marketing.pricing.school_cta')]
     : ($buyable ? ['/cart', t('marketing.pricing.buy_cta')]
     : ($plan['code'] === 'bulk.teacher_pro' ? ['/register?role=teacher', t('marketing.pricing.cta')] : ['/contact?topic=waitlist', t('marketing.pricing.cta')])));
 ?>

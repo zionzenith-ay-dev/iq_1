@@ -1034,3 +1034,34 @@
 .game-pick--flagship { margin: 0; }
 @media (min-width: 720px) { .game-pick--flagship .btn { align-self: flex-start; } }
 @media (prefers-reduced-motion: reduce) { .game-pick { transition: none; } .game-pick:hover, .game-pick:focus-within { transform: none; } }
+
+/* ---- PL-070: cart groups for EdNet courses, Resource Hub items and specialist sessions ---- */
+.cart-item__thumb--ednet { background: linear-gradient(135deg, #9333ea, #6d28d9); }
+.cart-item__thumb--resource { background: linear-gradient(135deg, #0e7490, #155e75); }
+.cart-item__thumb--specialist { background: linear-gradient(135deg, #c2187f, #9d174d); }
+.cart-summary__tag--ednet { background: rgba(147, 51, 234, .12); color: #6d28d9; }
+.cart-summary__tag--resource { background: rgba(14, 116, 144, .12); color: #155e75; }
+.cart-summary__tag--specialist { background: rgba(194, 24, 127, .12); color: #a3126a; }
+.card--buy .buy-box { margin-top: 0; }
+
+/* ---- EdNet Specialists tab: open Ed-specialist programmes with "Add to cart" (PL-070) ---- */
+.specialists { margin-top: var(--sp-6); scroll-margin-top: 96px; }
+.specialists__title { display: flex; align-items: center; gap: 10px; margin: 0 0 var(--sp-2); font-size: 1.3rem; }
+.specialists__title .icon { width: 24px; height: 24px; color: #c2187f; }
+.specialists__lead { margin: 0 0 var(--sp-4); max-width: 760px; }
+.specialists__grid { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--sp-5); }
+@media (min-width: 980px) { .specialists__grid { grid-template-columns: repeat(2, 1fr); } }
+.specialist-card { display: grid; gap: var(--sp-4); padding: var(--sp-5); border-radius: calc(var(--radius) * 1.75); background: var(--c-bg); border: 1px solid var(--c-border);
+  border-top: 5px solid #c2187f; box-shadow: 0 22px 44px -32px rgba(157, 23, 77, .6); }
+.specialist-card__info { display: grid; gap: var(--sp-2); align-content: start; }
+.specialist-card__aud { margin: 0; font-size: .78rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: #a3126a; }
+.specialist-card__title { margin: 0; font-size: 1.2rem; }
+.specialist-card__by { display: flex; align-items: center; gap: 8px; margin: 0; font-weight: 600; }
+.specialist-card__avatar { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; color: #fff; background: linear-gradient(135deg, #c2187f, #9333ea); }
+.specialist-card__avatar .icon { width: 16px; height: 16px; }
+.specialist-card__text { margin: 0; color: var(--c-muted); }
+.specialist-card__meta { display: flex; flex-wrap: wrap; gap: var(--sp-3); margin: 0; font-size: .85rem; color: var(--c-muted); }
+.specialist-card__meta span { display: inline-flex; align-items: center; gap: 4px; }
+.specialist-card__meta .icon { width: 14px; height: 14px; }
+.specialist-card .buy-box { margin: 0; background: var(--c-surface-2, var(--c-bg)); }
+.specialists__none { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-3); padding: var(--sp-4); border-radius: var(--radius); border: 1px dashed var(--c-border); }

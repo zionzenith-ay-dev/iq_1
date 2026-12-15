@@ -138,7 +138,7 @@ final class PricingPageTest extends PageTestCase
         $this->assertLabelsMatchFields($html);
     }
 
-    public function test_offer_forms_go_to_checkout_with_term_prices(): void
+    public function test_offer_forms_add_to_the_cart_with_term_prices(): void
     {
         $this->needsDatabase();
         $courses = cpd_price_list();
@@ -157,8 +157,11 @@ final class PricingPageTest extends PageTestCase
             if ($list === []) {
                 continue;
             }
-            $form = substr($html, (int) strpos($html, '<input type="hidden" name="type" value="' . $kind . '">') - 120, 6000);
-            $this->assertStringContainsString('<form class="offer-form" method="get" action="/checkout" data-offer>', $form, $kind);
+            $cartKind = $kind === 'course' ? 'ednet' : 'resource';
+            $form = substr($html, (int) strpos($html, '<input type="hidden" name="kind" value="' . $cartKind . '">') - 400, 6000);
+            $this->assertStringContainsString('<form class="offer-form" method="post" action="/handlers/cart" data-offer>', $form, $kind);
+            $this->assertStringContainsString('<input type="hidden" name="action" value="add_item">', $form, 'the pop-up adds to the cart');
+            $this->assertStringContainsString('name="ref"', $form);
             $first = array_key_first($list);
             $this->assertStringContainsString('value="' . e($first) . '" data-prices="' . e((string) json_encode($list[$first]['prices'])) . '"', $form);
             foreach ([3, 6, 12] as $m) {

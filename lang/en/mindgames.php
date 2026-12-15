@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 return [
-    'hub_title' => 'MindGames', 'hub_lead' => 'Chess, Word Duel, the IQ Ninja games, the League and the IQSkool Olympiad: brain games that build real skills — no chat, no strangers.',
+    'hub_title' => 'MindGames', 'hub_lead' => 'Chess, Q-Word, the IQ Ninja games, the League and the IQSkool Olympiad: brain games that build real skills — no chat, no strangers.',
     'sections' => 'MindGames sections', 'ninja' => 'IQ Ninja', 'ninja_lead' => 'Quick skill games for maths, coding, spelling, words and languages.',
     'league' => 'League', 'league_lead' => 'Compete every week with learners your age: the Weekly Challenge tournament and weekly XP leagues.', 'leagues_open' => 'Go to the leagues',
     'wordduel_lead' => 'IQSkool’s own word board game: take turns with the computer to build words, using bonus squares to score big.',

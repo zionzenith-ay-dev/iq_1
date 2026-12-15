@@ -2,7 +2,8 @@
 /**
  * IQSkool — checkout (/checkout?type=plan|course|resource|cart|tutoring|etutoring|mentoring&code=…|slug=…|booking=…&months=3|6|12&learner=…).
  * type=cart pays the cart (/cart): TechKids course add-ons and an optional plan. Courses and a single-learner plan are for one
- * learner (learner[]); a Family plan in the cart covers the ticked children (plan_learner[]).
+ * learner (learner[]); a Family plan in the cart covers the ticked children (plan_learner[]). PL-070: EdNet courses in the
+ * cart are for the buyer; Resource Hub items for the chosen child or "Myself"; specialist sessions for the chosen child.
  * Shows the order with term and learner choices; "Pay" posts to /handlers/checkout-create, which sends the payer to
  * Paystack. Roles: signed-in adults (children are asked to involve a parent) · Step 0.9 · docs/billing.md
  */
@@ -14,9 +15,9 @@ $user = require_login();
 csrf_token();
 $type = (string) ($_GET['type'] ?? 'plan');
 $months = (int) ($_GET['months'] ?? 3);
-$learnersChosen = array_values(array_filter((array) ($_GET['learner'] ?? []), 'is_string'));
+$learnersChosen = array_values(array_filter((array) ($_GET['learner'] ?? []), fn ($v) => is_string($v) && $v !== ''));   // "" = Myself
 $payable = empty($user['is_child']) ? billing_payable_learners($user) : [];
-if ($learnersChosen === [] && in_array($type, ['plan', 'cart'], true) && count($payable) >= 1) {
+if (!isset($_GET['learner']) && $learnersChosen === [] && in_array($type, ['plan', 'cart'], true) && count($payable) >= 1) {   // first visit: the first child
     $learnersChosen = [array_key_first($payable)];
 }
 $item = ['type' => $type, 'code' => (string) ($_GET['code'] ?? ''), 'slug' => (string) ($_GET['slug'] ?? ''), 'booking' => (string) ($_GET['booking'] ?? ''),
@@ -53,10 +54,12 @@ auth_page(['key' => 'checkout', 'title' => t('billing.checkout') . ' | IQSkool',
         <?php endforeach; ?>
       </fieldset>
     <?php endif; ?>
-    <?php if (in_array($type, ['plan', 'resource', 'cart'], true) && $payable !== [] && !($cartFamily && $item['cart']['courses'] === [])):
+    <?php $cartAsk = $type === 'cart' && (cart_needs_learner($item['cart']) || in_array('resource', array_column($item['cart']['items'], 'kind'), true));
+      $cartSelf = $type === 'cart' && !cart_needs_learner($item['cart']);   // only Resource Hub items need a "who for": the buyer may keep them
+      if ((in_array($type, ['plan', 'resource'], true) || $cartAsk) && $payable !== []):
         $bulk = $type === 'plan' && str_starts_with($item['code'], 'bulk.'); ?>
       <fieldset class="role-picker"><legend><?= e(t($bulk ? 'billing.learners' : ($type === 'cart' ? ($cartFamily ? 'billing.cart_course_learner' : 'billing.cart_learner') : 'billing.learner'))) ?></legend>
-        <?php if ($type === 'resource'): ?><label class="role-option"><input type="radio" name="learner[]" value=""<?= $learnersChosen === [] ? ' checked' : '' ?>><span><strong><?= e(t('billing.myself')) ?></strong></span></label><?php endif; ?>
+        <?php if ($type === 'resource' || $cartSelf): ?><label class="role-option"><input type="radio" name="learner[]" value=""<?= $learnersChosen === [] ? ' checked' : '' ?>><span><strong><?= e(t('billing.myself')) ?></strong></span></label><?php endif; ?>
         <?php foreach ($payable as $id => $name): ?>
           <label class="role-option"><input type="<?= $bulk ? 'checkbox' : 'radio' ?>" name="learner[]" value="<?= e($id) ?>"<?= in_array($id, $learnersChosen, true) ? ' checked' : '' ?>><span><strong><?= e($name) ?></strong><small><?= e(learner_plan($id)['name']) ?></small></span></label>
         <?php endforeach; ?>

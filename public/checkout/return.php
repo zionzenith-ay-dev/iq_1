@@ -12,8 +12,10 @@ $reference = (string) ($_GET['reference'] ?? $_GET['trxref'] ?? '');
 $invoice = billing_invoice_by_ref($user['id'], $reference);
 $status = $invoice ? billing_confirm($reference) : 'unknown';
 $status = $status === 'already_paid' ? 'paid' : $status;
-if ($status === 'paid' && in_array('techkids', array_column(billing_invoice_lines((string) $invoice['id']), 'item_type'), true)) {
-    cart_clear();   // the cart's courses are paid for
+if ($status === 'paid' && (($_SESSION['cart_checkout_ref'] ?? null) === $reference
+        || in_array('techkids', array_column(billing_invoice_lines((string) $invoice['id']), 'item_type'), true))) {
+    cart_clear();   // the cart was paid for (PL-070: whatever it held, not only TechKids courses)
+    unset($_SESSION['cart_checkout_ref']);
 }
 $invoice = $invoice ? billing_invoice_by_id($invoice['id']) : null;
 auth_page(['key' => 'checkout-return', 'title' => t('billing.checkout') . ' | IQSkool', 'aside' => 'none'], function () use ($status, $invoice): void { ?>

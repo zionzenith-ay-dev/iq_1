@@ -20,12 +20,12 @@ final class EdnetPageTest extends PageTestCase
         $this->assertSame(1, substr_count($html, '<h1'), 'one page heading');
         $this->assertStringContainsString(self::copy('marketing.ednet.hub.title'), $html);
         $this->assertStringContainsString(self::copy('marketing.ednet.hero.title'), $html, 'main hero');
-        foreach (['parents', 'schools', 'teachers'] as $key) {
+        foreach (['parents', 'specialists', 'teachers'] as $key) {
             foreach (['title', 'lead', 'cta'] as $k) {
                 $this->assertStringContainsString(self::copy("marketing.$key.$k"), $html, "$key $k");
             }
         }
-        foreach (['ednet', 'parents', 'schools', 'teachers'] as $key) {
+        foreach (['ednet', 'parents', 'specialists', 'teachers'] as $key) {
             foreach (t_list("marketing.$key.features") as $f) {
                 $this->assertStringContainsString(e($f['title']), $html, "$key feature");
             }
@@ -92,18 +92,46 @@ final class EdnetPageTest extends PageTestCase
         $this->assertLabelsMatchFields($html);
     }
 
-    public function test_labelled_sample_testimonials_from_parents_and_students(): void
+    public function test_labelled_sample_testimonials_from_the_database(): void
     {
+        // PL-070: testimonials live in mkt_testimonials (managed at /admin/testimonials); samples are labelled
+        $this->needsDatabase();
+        $items = testimonials_for('ednet');
+        $this->assertGreaterThanOrEqual(6, count($items));
+        $this->assertSame(['parents', 'students'], array_values(array_unique(array_column($items, 'audience'))), 'parents first, then students');
         $html = $this->page('/ednet')['html'];
-        $items = t_list('marketing.ednet.hub.testimonials.items');
-        $this->assertCount(6, $items);
-        $this->assertSame(['parents' => 3, 'students' => 3], array_count_values(array_column($items, 'group')));
         foreach ($items as $it) {
             $this->assertStringContainsString(e($it['quote']), $html);
         }
-        $this->assertSame(6, substr_count($html, 'class="testimonial__sample"'), 'every card is labelled as a sample until launch');
-        $this->assertStringContainsString(e(self::copy('marketing.ednet.hub.testimonials.note')), $html);
+        $samples = count(array_filter($items, fn ($i) => $i['is_sample'] === 1));
+        $this->assertSame($samples, substr_count($html, 'class="testimonial__sample"'), 'every sample is labelled');
+        if ($samples > 0) {
+            $this->assertStringContainsString(e(self::copy('marketing.ednet.hub.testimonials.note')), $html);
+        }
+        $this->assertNull(trans_raw('marketing.ednet.hub.testimonials.items'), 'no copies of the testimonials in the language file');
         $this->assertStringNotContainsString('class="section ednet-hub__demo"', $html, 'the standalone demo section was replaced');
+    }
+
+    public function test_real_testimonials_need_consent(): void
+    {
+        $this->needsDatabase();
+        $staff = ['id' => db_one("SELECT user_id AS id FROM acc_staff_roles WHERE role = 'admin' LIMIT 1")['id'] ?? ''];
+        if ($staff['id'] === '') {
+            $this->markTestIncomplete('no admin user in this database');
+        }
+        $base = ['quote' => 'A real test testimonial with enough words.', 'who' => 'Parent of a test learner', 'audience' => 'parents', 'page' => 'ednet', 'sort_order' => '99'];
+        $r = testimonial_save($staff, $base);
+        $this->assertFalse($r['ok'], 'not a sample and no consent');
+        $this->assertArrayHasKey('consent', $r['errors']);
+        $r = testimonial_save($staff, $base + ['consent' => '1']);
+        $this->assertTrue($r['ok']);
+        $row = db_one('SELECT is_sample, consent_at FROM mkt_testimonials WHERE id = ?', [$r['id']]);
+        $this->assertSame(0, (int) $row['is_sample']);
+        $this->assertNotNull($row['consent_at']);
+        $this->assertStringContainsString(e($base['quote']), $this->page('/ednet')['html']);
+        $this->assertTrue(testimonial_set_archived($staff, $r['id'], true));
+        $this->assertStringNotContainsString(e($base['quote']), $this->page('/ednet')['html'], 'archived ones are hidden');
+        db_exec('DELETE FROM mkt_testimonials WHERE id = ?', [$r['id']]);   // test clean-up only; the app never deletes
     }
 
     public function test_old_pages_redirect_to_their_tab(): void

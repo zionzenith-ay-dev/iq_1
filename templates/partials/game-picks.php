@@ -1,6 +1,6 @@
 <?php
 /**
- * MindGames "What you get" (PL-069): one premium card per game (Chess, Word Duel, IQ Ninja, League), each with what you
+ * MindGames "What you get" (PL-069): one premium card per game (Chess, Q-Word, IQ Ninja, League), each with what you
  * get, the skills it builds and its own play link, then the IQSkool Olympiad as a wide flagship card. Play links go to
  * /play/…; signed-out visitors sign in first and come back to the game. Copy: marketing.mindgames.games ($k).
  */

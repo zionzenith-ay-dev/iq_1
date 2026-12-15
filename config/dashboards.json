@@ -465,11 +465,11 @@
       },
       {
        "path": "/play/wordduel",
-       "label": "Word Duel",
+       "label": "Q-Word",
        "icon": "grid",
        "step": "2.2",
        "requires": "pro",
-       "summary": "Word Duel: IQSkool's own two-player word board game against the computer — take turns building words, bonus squares, three levels",
+       "summary": "Q-Word: IQSkool's own two-player word board game against the computer — take turns building words, bonus squares, three levels",
        "features": [
         "11 × 11 board with bonus squares",
         "Computer opponent at three levels",
@@ -2548,6 +2548,18 @@
         "Several at once",
         "Start and end dates",
         "Expired kept on record"
+       ]
+      },
+      {
+       "path": "/admin/testimonials",
+       "label": "Testimonials",
+       "icon": "message",
+       "step": "0.6",
+       "summary": "Parent and student testimonials on public pages",
+       "features": [
+        "Samples labelled",
+        "Consent for real ones",
+        "Archive and restore"
        ]
       },
       {

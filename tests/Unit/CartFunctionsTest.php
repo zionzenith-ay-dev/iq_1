@@ -1,6 +1,6 @@
 <?php
 /**
- * IQSkool — Unit tests for includes/cart_functions.php: the TechKids add-on cart (session-based), its totals from the
+ * IQSkool — Unit tests for includes/cart_functions.php: the cart (session-based): TechKids courses, a plan and, since PL-070, EdNet courses, Resource Hub items and specialist programmes, its totals from the
  * price book, and the invoice lines it gives billing_quote(). Courses the learner already owns are refused. PL-064
  */
 declare(strict_types=1);
@@ -32,7 +32,7 @@ final class CartFunctionsTest extends TestCase
     public function test_no_session_cookie_means_an_empty_cart(): void
     {
         unset($_COOKIE[(string) config('security.session_name')]);
-        $this->assertSame(['courses' => [], 'plan' => null], cart());
+        $this->assertSame(['courses' => [], 'plan' => null, 'items' => []], cart());
         $this->assertSame(0, cart_count());
     }
 
@@ -105,6 +105,62 @@ final class CartFunctionsTest extends TestCase
         $this->assertArrayHasKey('error', cart_quote_lines(['courses' => ['java'], 'plan' => 'bulk.family'], '', 3, [self::TOLU, self::ADA]));
         $ok = cart_quote_lines(['courses' => ['java'], 'plan' => 'bulk.family'], self::TOLU, 3, [self::TOLU, self::ADA]);
         $this->assertSame(['plan', 'plan', 'plan', 'techkids'], array_column($ok['lines'], 'item_type'));
+    }
+
+    public function test_items_for_ednet_courses_resources_and_specialists(): void
+    {
+        $course = (string) array_key_first(cpd_price_list());
+        $this->assertNotSame('', $course, 'published EdNet courses have prices');
+        $this->assertTrue(cart_add_item('ednet', $course, 6));
+        $this->assertFalse(cart_add_item('ednet', $course, 5), 'only the 3, 6 and 12-month terms');
+        $this->assertFalse(cart_add_item('ednet', 'no-such-course', 3));
+        $this->assertTrue(cart_add_item('resource', 'sample-jss1-maths-workbook', 12));
+        $this->assertFalse(cart_add_item('resource', 'no-such-item', 3));
+        $this->assertFalse(cart_add_item('toy', 'x', 3), 'unknown kinds are refused');
+        $this->assertTrue(cart_add_item('ednet', $course, 12), 'adding again updates the term');
+        $this->assertCount(2, cart()['items']);
+        $this->assertSame([12, 12], array_column(cart()['items'], 'months'));
+        $this->assertSame(2, cart_count());
+        $s = cart_summary(3);
+        $amounts = array_column($s['items'], 'amount', 'kind');
+        $this->assertSame((int) billing_price('course.' . $course, 12)['amount_minor'], $amounts['ednet']);
+        $this->assertSame((int) rh_paid_items()['sample-jss1-maths-workbook']['prices'][12], $amounts['resource']);
+        $this->assertSame($amounts['ednet'] + $amounts['resource'], $s['total']);
+        $this->assertFalse(cart_needs_learner(cart()), 'EdNet courses and resources can be for the parent');
+        cart_remove_item('ednet', $course);
+        $this->assertSame(['resource'], array_column(cart()['items'], 'kind'));
+    }
+
+    public function test_specialist_items_need_valid_hours_and_a_learner(): void
+    {
+        $offers = array_values(array_filter(mentoring_browse(), fn ($o) => $o['status'] === 'open'));
+        if ($offers === []) {
+            $this->markTestSkipped('No open specialist programme in the demo seed');
+        }
+        $id = (string) $offers[0]['id'];
+        $this->assertFalse(cart_add_item('specialist', $id, 1, 5), 'hours come from payments.mentoring_hours');
+        $this->assertFalse(cart_add_item('specialist', $id, 2, 4), 'months come from payments.mentoring_months');
+        $this->assertFalse(cart_add_item('specialist', 'not-a-uuid', 1, 4));
+        $this->assertTrue(cart_add_item('specialist', $id, 3, 4));
+        $info = cart_item_info(cart()['items'][0]);
+        $this->assertSame((int) $offers[0]['hourly_rate_minor'] * 4 * 3, $info['amount'], 'rate × hours × months');
+        $this->assertTrue(cart_needs_learner(cart()));
+        $this->assertArrayHasKey('error', cart_quote_lines(cart(), '', 3), 'a specialist programme is for a child');
+    }
+
+    public function test_quote_lines_for_items(): void
+    {
+        $course = (string) array_key_first(cpd_price_list());
+        $cart = ['courses' => [], 'plan' => null, 'items' => [
+            ['kind' => 'ednet', 'ref' => $course, 'months' => 3, 'hours' => null],
+            ['kind' => 'resource', 'ref' => 'sample-jss1-maths-workbook', 'months' => 6, 'hours' => null],
+        ]];
+        $ok = cart_quote_lines($cart, '', 3);
+        $this->assertArrayHasKey('lines', $ok, 'no learner is needed: the parent can take them');
+        $this->assertSame(['course', 'resource'], array_column($ok['lines'], 'item_type'));
+        $this->assertSame([3, 6], array_column($ok['lines'], 'term_months'));
+        $this->assertNull($ok['lines'][0]['learner_id']);
+        $this->assertSame(self::TOLU, cart_quote_lines($cart, self::TOLU, 3)['lines'][1]['learner_id'], 'a resource can be for a child');
     }
 
     public function test_display_currencies(): void

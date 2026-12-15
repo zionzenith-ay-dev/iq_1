@@ -8,6 +8,7 @@
  *  - one-time messages (partials/toast.php): adds a close button (messages never vanish on a timer)
  *  - cookie notice (templates/cookie-notice.php): OK hides it and remembers that for a year
  *  - forms marked data-submit-on-change save as soon as a choice is picked
+ *  - order and add-to-cart forms (form[data-offer], PL-069/070): the price follows the chosen item, term and hours
  * Loaded with defer on public and dashboard pages. Step 0.5 · docs/accessibility.md
  */
 (function () {
@@ -113,5 +114,35 @@
       notice.remove();
     });
   });
+  /* Order and add-to-cart forms (partials/offer-form.php and partials/buy-box.php): the shown price follows the choice.
+   * Prices come from the chosen <option data-prices> or the form's data-prices ({months: kobo}); a specialist form has
+   * data-rate (kobo an hour) × hours × months. currency.js then converts it (iqs:money-changed). */
+  var naira = window.Intl ? new Intl.NumberFormat('en-NG', { maximumFractionDigits: 0 }) : null;
+  document.querySelectorAll('form[data-offer]').forEach(function (form) {
+    var select = form.querySelector('[data-offer-item]');
+    var out = form.querySelector('[data-offer-price] [data-money]');
+    if (!out) { return; }
+    function checked(sel) { var el = form.querySelector(sel + ':checked'); return el ? el.value : null; }
+    function update() {
+      var months = checked('[data-offer-term]') || '3';
+      var kobo;
+      if (form.hasAttribute('data-rate')) {
+        kobo = Number(form.getAttribute('data-rate')) * Number(checked('[data-offer-hours]') || 0) * Number(months);
+      } else {
+        var raw = select ? select.options[select.selectedIndex].getAttribute('data-prices') : form.getAttribute('data-prices');
+        var prices = {};
+        try { prices = JSON.parse(raw || '{}'); } catch (e) { prices = {}; }
+        kobo = prices[months];
+      }
+      if (typeof kobo !== 'number' || isNaN(kobo)) { return; }
+      out.setAttribute('data-money', String(kobo));
+      out.removeAttribute('data-ngn');
+      out.textContent = '₦' + (naira ? naira.format(kobo / 100) : String(kobo / 100));
+      document.dispatchEvent(new CustomEvent('iqs:money-changed'));
+    }
+    form.addEventListener('change', update);
+    update();
+  });
+
   openFromHash();
 })();

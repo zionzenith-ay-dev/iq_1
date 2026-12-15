@@ -1,6 +1,6 @@
 <?php
 /**
- * IQSkool — MindGames hub (/play), in five sections: Chess (games and puzzles), Word Duel (IQSkool's own word board
+ * IQSkool — MindGames hub (/play), in five sections: Chess (games and puzzles), Q-Word (IQSkool's own word board
  * game against the computer), IQ Ninja (Q-Maths Quest, Q-Code Quest, word tiles, Word Grid, Q-Lang), League (the Weekly
  * Cup tournament and weekly XP leagues) and the Olympiad (the annual Olympiad and special competitions, plus the daily
  * challenge and practice rounds). No chat and no strangers (SG-05, SG-06).
