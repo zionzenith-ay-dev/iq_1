@@ -64,7 +64,7 @@ Free, Pro, Elite and Genius per learner; Family (2 children) and Family Plus (3�
 
 ## 9. Launch waves
 
-Phase 0 foundation → Phase 1 MVP (StudyMate, TechKids, parents) → GA 19 April 2027 → Phase 2 (ExamPrep, Chess, Q-Maths, AI tutor, EdNet v1) → Phase 3 (Olympiad, quests, EdNet v2) → Phase 4 (marketplaces). Hidden features use feature switches with early access for pilot schools. Detail: [a0_dev.md](./a0_dev.md).
+Phase 0 foundation → Phase 1 MVP (StudyMate, TechKids, parents) → GA 1 January 2027 → Phase 2 (ExamPrep, Chess, Q-Maths, AI tutor, EdNet v1) → Phase 3 (Olympiad, quests, EdNet v2) → Phase 4 (marketplaces). Hidden features use feature switches with early access for pilot schools. Detail: [a0_dev.md](./a0_dev.md).
 
 ## 10. Success metrics
 

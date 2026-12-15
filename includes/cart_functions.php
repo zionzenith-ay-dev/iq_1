@@ -8,8 +8,10 @@
 declare(strict_types=1);
 
 const CART_MAX_COURSES = 12;
-/** Plans that can go in the cart (one learner each). Group plans and the School plan are bought on their own. */
-const CART_PLANS = ['plan.pro', 'plan.elite', 'plan.genius'];
+/** Plans that can go in the cart: the single-learner plans and the Family plans (2 and 3–5 children). The School plan is quoted. */
+const CART_PLANS = ['plan.pro', 'plan.elite', 'plan.genius', 'bulk.family', 'bulk.family_plus'];
+/** Cart plans that cover several children (checkout asks which children, and which child the TechKids courses are for). */
+const CART_FAMILY_PLANS = ['bulk.family', 'bulk.family_plus'];
 
 /** The cart as stored in the session: ['courses' => [slug, …], 'plan' => code|null]. */
 function cart(): array
@@ -120,11 +122,16 @@ function cart_summary(int $months = 3): array
     return ['courses' => $courses, 'plan' => $plan, 'total' => $total];
 }
 
-/** The cart's invoice lines for one learner (billing_quote type "cart"). Courses the learner already owns are refused. */
-function cart_quote_lines(array $cart, string $learnerId, int $months): array
+/**
+ * The cart's invoice lines (billing_quote type "cart"). $courseLearner gets the TechKids courses (courses the learner
+ * already owns are refused). A single-learner plan is for $courseLearner too; a Family plan covers $planLearners
+ * (between the plan's min and max children), like billing_quote type "plan". $planLearners is ignored otherwise.
+ * @param list<string> $planLearners
+ */
+function cart_quote_lines(array $cart, string $courseLearner, int $months, array $planLearners = []): array
 {
     $catalogue = cart_course_catalogue();
-    $name = billing_learner_name($learnerId);
+    $name = $courseLearner !== '' ? billing_learner_name($courseLearner) : '';
     $lines = [];
     $plan = $cart['plan'] ?? null;
     if (is_string($plan) && in_array($plan, CART_PLANS, true)) {
@@ -132,19 +139,41 @@ function cart_quote_lines(array $cart, string $learnerId, int $months): array
         if ($price === null) {
             return ['error' => t('billing.not_for_sale')];
         }
-        $lines[] = ['description' => t('billing.plan_line', ['plan' => $price['name'], 'months' => $months]) . ' — ' . $name, 'price_id' => $price['price_id'],
-                    'quantity' => 1, 'unit' => (int) $price['amount_minor'], 'item_type' => 'plan', 'item_ref' => $plan, 'learner_id' => $learnerId, 'term_months' => $months];
+        $title = t('billing.plan_line', ['plan' => $price['name'], 'months' => $months]);
+        if (in_array($plan, CART_FAMILY_PLANS, true)) {
+            $min = (int) ($price['min_learners'] ?? 2);
+            $max = (int) ($price['max_learners'] ?? 5);
+            $planLearners = array_values(array_unique($planLearners));
+            if (count($planLearners) < $min || count($planLearners) > $max) {
+                return ['error' => t('billing.bulk_children', ['min' => $min, 'max' => $max])];
+            }
+            $lines[] = ['description' => $title, 'price_id' => $price['price_id'], 'quantity' => 1, 'unit' => (int) $price['amount_minor'],
+                        'item_type' => 'plan', 'item_ref' => $plan, 'learner_id' => null, 'term_months' => $months];
+            foreach ($planLearners as $lid) {
+                $lines[] = ['description' => t('billing.covers', ['name' => billing_learner_name($lid)]), 'price_id' => $price['price_id'], 'quantity' => 1, 'unit' => 0,
+                            'item_type' => 'plan', 'item_ref' => $plan, 'learner_id' => $lid, 'term_months' => $months];
+            }
+        } else {
+            if ($courseLearner === '') {
+                return ['error' => t('billing.choose_learner')];
+            }
+            $lines[] = ['description' => $title . ' — ' . $name, 'price_id' => $price['price_id'],
+                        'quantity' => 1, 'unit' => (int) $price['amount_minor'], 'item_type' => 'plan', 'item_ref' => $plan, 'learner_id' => $courseLearner, 'term_months' => $months];
+        }
     }
     foreach ((array) ($cart['courses'] ?? []) as $slug) {
         $course = is_string($slug) ? ($catalogue[$slug] ?? null) : null;
         if ($course === null) {
             return ['error' => t('billing.not_for_sale')];
         }
-        if (techkids_owned($learnerId, $slug)) {
+        if ($courseLearner === '') {
+            return ['error' => t('billing.choose_course_learner')];
+        }
+        if (techkids_owned($courseLearner, $slug)) {
             return ['error' => t('billing.course_owned', ['course' => $course['title'], 'name' => $name])];
         }
         $lines[] = ['description' => t('billing.techkids_line', ['course' => $course['title']]) . ' — ' . $name, 'price_id' => null, 'quantity' => 1,
-                    'unit' => (int) $course['fee_minor'], 'item_type' => 'techkids', 'item_ref' => $slug, 'learner_id' => $learnerId, 'term_months' => null];
+                    'unit' => (int) $course['fee_minor'], 'item_type' => 'techkids', 'item_ref' => $slug, 'learner_id' => $courseLearner, 'term_months' => null];
     }
     return $lines === [] ? ['error' => t('billing.cart_empty')] : ['lines' => $lines];
 }

@@ -1,7 +1,8 @@
 <?php
 /**
  * IQSkool — cart (/cart): the TechKids courses picked with "Select" on /pricing (premium add-ons, one-off fee per
- * learner), an optional StudyMate + MindGames plan (Pro, Elite or Genius; 3-month price shown, term chosen at checkout),
+ * learner), an optional plan (Pro, Elite, Genius, Family or Family Plus — "Choose this plan" on /pricing puts it here; 3-month
+ * price shown, term chosen at checkout),
  * the total with the currency menu, and "Continue to checkout" (/checkout?type=cart, which asks who it is for).
  * The cart lives in the session (includes/cart_functions.php), so visitors can fill it before signing in.
  * Roles: public · Step 1.3 · Spec: docs/billing.md §1b
@@ -75,6 +76,7 @@ public_page(['key' => 'cart', 'title' => t('marketing.cart.meta.title'), 'descri
       <p class="cart-summary__total"><span><?= e(t("$k.total")) ?></span><strong><?= money_html($summary['total']) ?></strong></p>
       <a class="btn btn--primary btn--lg btn--block" href="/checkout?type=cart"><?= icon('lock') ?> <?= e(t("$k.checkout")) ?></a>
       <p class="field__hint"><?= e(t("$k.checkout_note")) ?></p>
+      <div class="cart-summary__free"><strong><?= e(t("$k.free_title")) ?></strong><p class="muted"><?= e(t("$k.free_text")) ?></p><a class="btn btn--secondary btn--sm" href="/start"><?= e(t("$k.free_cta")) ?></a></div>
       <form method="post" action="/handlers/cart"><?= csrf_field() ?><input type="hidden" name="action" value="clear">
         <button class="btn btn--ghost btn--sm" type="submit"><?= e(t("$k.clear")) ?></button></form>
     </aside>

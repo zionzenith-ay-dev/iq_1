@@ -13,7 +13,7 @@
 | **Generate** | The same data is typed in several places. Keep one source and generate the rest. |
 | **Keep** | Looks like a duplicate, but isn't. Reason given. |
 
-Priority: **P1** = do in the current phase (it causes bugs or wrong numbers), **P2** = do before launch (19 Apr 2027),
+Priority: **P1** = do in the current phase (it causes bugs or wrong numbers), **P2** = do before launch (1 Jan 2027),
 **P3** = nice to have. Status: ✅ done in this change · ◐ partly done · ☐ to do.
 
 ## 2. Done in this change (quick wins)

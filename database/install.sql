@@ -3708,6 +3708,13 @@ CREATE TABLE IF NOT EXISTS ntf_announcements (
   KEY ix_nan_live (status, starts_at, ends_at)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+-- 247_update_launch_announcement
+UPDATE ntf_announcements
+   SET message = 'IQSkool launches in Nigeria on 1 January 2027. Pilot schools and families are joining now.',
+       ends_at = '2026-12-31 23:00:00'
+ WHERE id = '5b0c7a2e-0d1f-5e64-9a37-2f6c1e8d4a01'
+   AND message = 'IQSkool launches in Nigeria in April 2027. Pilot schools and families are joining now.';
+
 -- Mark these migrations as applied
 INSERT INTO sys_migrations (version, name, checksum) VALUES
   ('001', '001_create_sys_migrations', '5abb5fc363557394c78e7a0c7678f5b588d6bd4ff8998f158affb8f20e6258f4'),
@@ -3955,4 +3962,5 @@ INSERT INTO sys_migrations (version, name, checksum) VALUES
   ('243', '243_create_en_class_rates', '42c17236153d0129814b0e33267a4cc9d7ce662b465c0322993e0310e00ad487'),
   ('244', '244_create_en_class_bookings', 'f3c3273b50d23882e4258ef568904397003601ede12bf10dc06a6457b4a69004'),
   ('245', '245_alter_bil_invoice_lines_techkids', '19807aaaf4440295b1ea293133399749fc1be10a4532cde6b83ace57acd4df42'),
-  ('246', '246_create_ntf_announcements', 'aec7603b238eb157ed87339d562bdc11a084449511ecca70d5c8639b01f986b2');
+  ('246', '246_create_ntf_announcements', 'aec7603b238eb157ed87339d562bdc11a084449511ecca70d5c8639b01f986b2'),
+  ('247', '247_update_launch_announcement', 'b22f9a6d562d185cb56965654ea9c1aecf326dbe7972b22d995c9e8bc67f5203');

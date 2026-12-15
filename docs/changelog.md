@@ -6,6 +6,8 @@
 ## Unreleased
 
 ### Added
+- **Architecture and live-development guide** for the dev team: `docs/architecture-guide.md` (also at `/dev/guides`) — what the front end and back end are built with (a modular PHP monolith with server-rendered pages and small JavaScript modules, not microservices), module boundaries, safe changes on the live site (feature switches, expand-only migrations, canary deploys, rollback, freeze windows), quality gates and the upgrade path.
+- **Choose a plan adds it to the cart:** every plan card's "Choose this plan" puts the plan (Pro, Elite, Genius, Family or Family Plus) in the cart; checkout then asks the visitor to sign in or sign up and returns them to checkout to pay, or they can continue free. Family plans in the cart cover the children you tick.
 - **Announcement bar managed in the database:** admins add, schedule, edit, end, archive and restore announcements at `/admin/announcements` (migration 246, `ntf_announcements`). Several live announcements rotate in the top bar by priority, with pause and next buttons; expired ones stay on record.
 - **Prices in your currency on every page:** the currency menu now converts prices across the whole site (pricing, home, course pages, Get a Tutor, eTutoring, mentoring, Resource Hub, plan copy, help and FAQ answers) and there is a compact menu in the footer. Exchange rates were reviewed on 15 Dec 2026 and `scripts/currency-check.php` warns when they are more than 30 days old.
 - **Tutoring prices on /pricing:** a short section with "from" prices for Get a Tutor (per hour), eTutor group and private classes (per month) and special-learner training (special-needs class per month, mentoring per hour).
@@ -16,6 +18,10 @@
 - **Pictures and names:** the home StudyMate and TechKids pictures are swapped, StudyMate has a new photo beside its steps, and the EdNet tabs now read Specialists and eTutors. Tab bars have a tinted background and a rule beneath them so they stand out.
 
 ### Changed
+- **Launch date:** IQSkool now launches in Nigeria on **1 January 2027** (was April 2027); the announcement bar, FAQ, help and planning docs are updated (migration 247 updates the stored announcement).
+- **Contact details:** support email is now info@iqskool.com and the phone number 0803 066 0006, everywhere on the site and in the docs.
+- **Signing in keeps your cart and brings you back:** signing in (or signing up) used to start an empty session, so the cart and the page you were heading to were lost; both are now kept.
+- **Footer:** Resource Hub, Service status and What's new moved from the footer's Product list into the developer dashboard (`/dev`) Tools menu.
 - **StudyMate pictures:** IQSkool's own classroom and home-study photos on the StudyMate page and the home StudyMate spotlight.
 - **EdNet page:** all four heroes (Main EdTech, Parents, Specialists, eTutors) are on the page one after another; the tabs now hold only "What you get", and the school demo form follows the tabs.
 - **Home page:** the "Popular TechKids skill tracks" section is removed; the tracks stay on `/techkids`.

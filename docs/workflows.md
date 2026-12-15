@@ -82,7 +82,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/blog` | public | Blog |
 | ✅ | `/blog/post` | public | Blog post |
 | ✅ | `/careers` | public | Careers |
-| ✅ | `/cart` | public | Cart: the TechKids courses picked with "Select" on /pricing (premium add-ons, one-off fee per learner), an optional StudyMate + MindGames plan (Pro, Elite or Genius; 3-month price shown, term chosen at checkout), the total with the currency menu, and "Continue to checkout" |
+| ✅ | `/cart` | public | Cart: the TechKids courses picked with "Select" on /pricing (premium add-ons, one-off fee per learner), an optional plan, the total with the currency menu, and "Continue to checkout" |
 | ✅ | `/certificate` | public | Printable certificate: shows a signed EdNet course certificate and whether it verifies |
 | ✅ | `/changelog` | public | What's new |
 | ✅ | `/checkout` | signed-in adults (children are asked to involve a parent) | Checkout |

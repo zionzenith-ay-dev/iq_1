@@ -6,7 +6,7 @@
 | # | Item | Owner | Priority | Status |
 |---|---|---|---|---|
 | 1 | New IQSkool logo and identity (D-12) | Client / design | P0 | Open |
-| 2 | Create the `support@iqskool.com` and `no-reply@iqskool.com` mailboxes (D-13: every address is on iqskool.com) | Client | P0 | Open (the site already uses support@iqskool.com) |
+| 2 | Create the `info@iqskool.com` and `no-reply@iqskool.com` mailboxes (D-13: every address is on iqskool.com) | Client | P0 | Open (the site already uses info@iqskool.com) |
 | 3 | Pilot schools list (D-08) | Sales | P0 | Open |
 | 4 | DPO and DSL appointed; DPIA | Client | P0 | Open |
 | 5 | Paystack business account, settlement account, live keys | Finance | P0 | Open (checkout built and tested in mock mode) |

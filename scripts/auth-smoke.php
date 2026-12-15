@@ -442,6 +442,14 @@ if (paystack_mode() === 'mock') {
     fresh_session();
     $r = submit('/pricing', '/handlers/cart', ['action' => 'add', 'course' => 'scratch', 'return' => '/pricing#course-fees']);
     check('a signed-out visitor can Select a course (session and CSRF from /pricing)', $r['status'] === 303 && str_contains(get('/cart')['body'], 'Scratch Programming'));
+    // PL-067: "Choose this plan" puts the plan in the cart; checkout asks for sign-in and comes back to checkout afterwards
+    $r = submit('/pricing', '/handlers/cart', ['action' => 'plan', 'plan' => 'plan.pro', 'return' => '/cart']);
+    $cartPage = get('/cart')['body'];
+    check('Choose this plan adds the plan to the cart', (string) $r['location'] === '/cart' && str_contains($cartPage, 'Pro') && str_contains($cartPage, 'href="/start"'));
+    $r = get('/checkout?type=cart');
+    check('checkout sends a signed-out visitor to sign in', str_starts_with((string) $r['location'], '/login'));
+    $r = submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+    check('after signing in the visitor is back on checkout with the cart', str_starts_with((string) $r['location'], '/checkout') && str_contains(get('/checkout?type=cart')['body'], 'Pro'));
     fresh_session();
     submit('/login', '/handlers/login', ['email' => $student, 'password' => $pw]);
     check('Free learner sees a plan gate on Pro pages', str_contains(get('/learn/examprep/mocks')['body'], 'This needs the Pro plan'));

@@ -1,9 +1,11 @@
 <?php
 /** IQSkool — public page footer: brand line and a one-line newsletter sign-up; Products (with the new features), Services, Company
- * (with the FAQ) and Contact us columns; legal links. The main-menu products (StudyMate, TechKids, MindGames, EdNet) are not repeated here. */
+ * (with the FAQ) and Contact us columns; legal links. The main-menu products (StudyMate, TechKids, MindGames, EdNet) are not repeated here.
+ * Resource Hub, Service status and What's new are linked from the developer dashboard (/dev), not the footer (PL-067). */
 declare(strict_types=1);
 $phone = (string) config('app.support_phone');
-$tel = preg_replace('/[^+0-9]/', '', str_replace('(0)', '', $phone));   // +234 (0)80… dials as +23480…
+$digits = preg_replace('/[^+0-9]/', '', str_replace('(0)', '', $phone));
+$tel = str_starts_with($digits, '0') ? '+234' . substr($digits, 1) : $digits;   // 0803… and +234 (0)80… both dial as +234803…
 ?>
 </main>
 <?php view('cookie-notice'); ?>
@@ -26,10 +28,8 @@ $tel = preg_replace('/[^+0-9]/', '', str_replace('(0)', '', $phone));   // +234 
       <ul>
         <li><a href="/q-fit-academy"><?= e(t('common.footer.qfit')) ?> <span class="site-footer__new"><?= e(t('common.footer.new')) ?></span></a></li>
         <li><a href="/products#examprep"><?= e(t('common.modules.examprep.name')) ?></a></li>
-        <li><a href="/products#resources"><?= e(t('common.modules.resources.name')) ?></a></li>
         <li><a href="/products"><?= e(t('common.footer.all_products')) ?></a></li><li><a href="/roadmap"><?= e(t('common.footer.roadmap')) ?></a></li>
-        <li><a href="/changelog"><?= e(t('common.footer.changelog')) ?></a></li><li><a href="/help"><?= e(t('common.footer.help_centre')) ?></a></li>
-        <li><a href="/status"><?= e(t('common.footer.status')) ?></a></li>
+        <li><a href="/help"><?= e(t('common.footer.help_centre')) ?></a></li>
       </ul>
     </nav>
     <nav aria-label="<?= e(t('common.footer.services')) ?>">

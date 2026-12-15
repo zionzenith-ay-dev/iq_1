@@ -316,6 +316,36 @@
 
 ---
 
+#### PL-067 — Architecture and live-development guide; launch on 1 January 2027; Choose a plan goes to the cart; footer links moved to the developer dashboard; new contact email and phone
+
+**Prompt (verbatim):**
+
+> now add the doc for the arch and the modular or microservice or what has been used for the frontend and backend - for the dev team effective mgt and upgrade purpose to keed this saas competitive and very active and user friendly (the best meand to work on the saas even in live mode )
+>
+> then change the launch date to Jan 1st 2027
+>
+> Choose a plan should also be added to the cart before checkout button then continue  to signin (or signup or dashboard - billing section or the next required page ) to make payment or continue for free.
+>
+> remove from the footer product section - - - - the Resource Hub, Service Status and what's new links into the dev dashboard
+>
+> change all email reference from - iqboom@bipnnov.com to info@iqskool.com and the phone no to 08030660006
+
+**Interpretation and assumptions**
+- Architecture doc: a new working guide, `docs/architecture-guide.md`, for the dev team (also listed at `/dev/guides`). It says plainly that IQSkool is a modular monolith (plain PHP 8.3, server-rendered pages, small vanilla JS modules, MariaDB), not microservices, with separate processes only for workers, realtime, the code runner and self-hosted AI; then module boundaries, how to add a module, migrations, how to work on the live SaaS (feature switches, content changed without deploys, canary deploys, rollback, hotfixes, freeze windows, monitoring), quality gates, team practice, the upgrade path and when to split out a service. ARCHITECTURE.md stays the deep reference.
+- Launch date: general availability in Nigeria on 1 January 2027 everywhere it was stated (announcement bar, FAQ, help, dashboard, README and planning docs). Dates for modules that come later (mid- and late-2027) are unchanged. Migration 247 updates the announcement already stored in existing databases.
+- "Choose a plan … added to the cart": the plan card button now puts Pro, Elite, Genius, Family or Family Plus in the cart and opens `/cart`; checkout asks for sign-in or sign-up and comes back to checkout to pay. "Continue for free" is offered on the cart and when a payer has no children yet. School plans stay quote-only.
+- Footer: Resource Hub, Service status and What's new removed from the footer's Product list and added to the developer dashboard Tools menu (Resource Hub stays in the main navigation).
+- Contact: every support email reference is info@iqskool.com and the phone number 08030660006 (dialled as +234 803 066 0006). The WhatsApp number was not mentioned and is unchanged.
+
+**Verification**
+- Migration 247 applied on MariaDB 11.8; unit tests for Family plans in the cart, a pricing test for the plan card cart form, footer and dev-menu tests, and new `scripts/auth-smoke.php` checks (Choose this plan → cart → checkout sends a signed-out visitor to sign in → back on checkout after sign-in).
+- The new smoke check found that signing in started an empty session, losing the cart and the return path; `auth_login_user()` now keeps those two session keys (the session ID is still regenerated).
+- Full PHPUnit (951 tests), `auth-smoke.php` (all pass), smoke test (81 URLs), link check (185 URLs), PHPStan, CS fixer, architecture check, docs drift, Playwright (17 passed) and an axe check of /pricing, /cart, /checkout and the footer.
+
+**Outputs:** see the commits after `ccf30cd`
+
+---
+
 #### PL-066 — Announcement bar managed in the database; exchange rates reviewed and the currency menu applied site-wide; StudyMate photos; tutoring prices on /pricing; cart icon; home tracks removed; EdNet heroes on the page
 
 **Prompt (verbatim, with two attached images: a classroom with tablets and a microscope, and a family studying at home):**

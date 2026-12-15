@@ -174,8 +174,20 @@ final class HomePageTest extends PageTestCase
         $phone = (string) config('app.support_phone');
         $this->assertStringContainsString(e($phone), $html);
         $this->assertMatchesRegularExpression('#href="tel:\+\d{8,15}"#', $html, 'dialable number without "(0)", spaces or brackets');
-        if ($phone === '+234 (0)80 3066 0006') {
-            $this->assertStringContainsString('href="tel:+2348030660006"', $html);
+        if ($phone === '08030660006') {
+            $this->assertStringContainsString('href="tel:+2348030660006"', $html, 'a local 0803… number dials with the country code');
+        }
+        if (config('app.support_email') === 'info@iqskool.com') {
+            $this->assertStringContainsString('href="mailto:info@iqskool.com"', $html);
+        }
+        $this->assertStringNotContainsString('bipnnov.com', $html);
+        $footer = substr($html, (int) strpos($html, '<footer'));
+        foreach (['href="/status"', 'href="/changelog"', 'href="/products#resources"'] as $moved) {
+            $this->assertStringNotContainsString($moved, $footer, "$moved moved to the developer dashboard");
+        }
+        $dev = (string) file_get_contents(IQS_ROOT . '/templates/dev-layout.php');
+        foreach (["'/status'", "'/changelog'", "'/resource-hub'"] as $link) {
+            $this->assertStringContainsString($link, $dev, "the developer sidebar links to $link");
         }
         $this->assertForm($html, '/newsletter', ['email'], 'get');
         $this->assertStringContainsString('<a href="/get-a-tutor">', $html, 'Get a Tutor opens its booking page');
@@ -188,7 +200,7 @@ final class HomePageTest extends PageTestCase
         foreach (['studymate', 'techkids', 'mindgames', 'ednet'] as $code) {
             $this->assertStringNotContainsString('/products#' . $code . '"', $products, "$code is in the main menu, not the footer Products");
         }
-        foreach (['/q-fit-academy', '/products#examprep', '/products#resources', '/products', '/roadmap', '/changelog', '/help', '/status'] as $href) {
+        foreach (['/q-fit-academy', '/products#examprep', '/products', '/roadmap', '/help'] as $href) {
             $this->assertStringContainsString('href="' . $href . '"', $products, "Products (with the new features): $href");
         }
         $company = substr($footer, (int) strpos($footer, 'aria-label="' . e(t('common.footer.company')) . '"'));

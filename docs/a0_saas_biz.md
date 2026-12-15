@@ -39,7 +39,7 @@
 | `{{SEGMENTS}}` | Customer segments | Families (B2C), schools and clubs (B2B), teachers and tutors (prosumer), sponsors and partners (B2B2C) |
 | `{{ICP}}` | Ideal first customer | Private school in Lagos, Abuja or Port Harcourt, 300–1,500 learners, owner-led |
 | `{{MODEL}}` | Revenue model | Prepaid plans per learner and per family, school licences per learner per year, Teacher Pro, EdNet courses per term, Resource Hub one-offs, live-tutoring commission, Olympiad entries and sponsorship |
-| `{{STAGE}}` | Company stage | Stage 2: MVP and pilots (Part 14) — GA planned 19 April 2027 |
+| `{{STAGE}}` | Company stage | Stage 2: MVP and pilots (Part 14) — GA planned 1 January 2027 |
 | `{{NORTH_STAR}}` | North Star metric | Weekly active learners who complete at least 3 learning activities |
 | `{{CURRENCY}}` | Reporting currency | NGN (USD for investors) |
 
@@ -142,7 +142,7 @@ All business docs live in `docs/business/` (index: [business/README.md](./busine
 | 11 | Unit economics targets | [business-plan.md §3](./business-plan.md) (gross margin, CAC, LTV:CAC, payback, churn targets). |
 | 12 | Team and hiring | [CLIENT_REQUIREMENTS.md §15](./CLIENT_REQUIREMENTS.md) and the hiring triggers in [ceo-roadmap.md §5](./ceo-roadmap.md). |
 | 13 | Funding and runway | Finance records actuals in `finance/financial-model` (BZ31); the board pack reports them. |
-| 14 | Milestones | Build and launch steps: [a0_dev.md §2](./a0_dev.md) (GA 19 April 2027). Commercial: base case month 12 after GA in business-plan.md §3. |
+| 14 | Milestones | Build and launch steps: [a0_dev.md §2](./a0_dev.md) (GA 1 January 2027). Commercial: base case month 12 after GA in business-plan.md §3. |
 | 15 | Risks | School sales cycles (sell in term breaks; pilots before term); a child-safety incident (SG rules, DSL, Part 5.12); collecting school payments (termly prepay, invoices, Paystack); content quality (subject-expert review — remaining-work.md #8); key-person risk (documented processes). Full register: BZ41. |
 | 16 | Legal and compliance | Company and tax registration; NDPA 2023 (and NDPC registration if thresholds apply); parental consent for minors; Terms, Privacy, Children's Privacy, Refunds and Acceptable Use (`/legal/*`, legal review pending); school data-processing agreement; trademark; competition rules. |
 | 17 | North Star and KPIs | North Star above. Drivers: activation in 7 days, weekly report opens, school seat use, paid conversion, term renewal rate, net revenue retention. |
@@ -773,8 +773,8 @@ Waves follow the build plan in [a0_dev.md §2](./a0_dev.md); a wave starts only 
 
 | Wave | When | What is sold | Segments | Main channel |
 |---|---|---|---|---|
-| Closed beta | Weeks 17–20 (Mar–Apr 2027) | StudyMate and TechKids for the subjects and courses that are live; parent reports; class sign-in; EdNet courses | 5 pilot schools and their families (≥ 500 learners) | Founder-led, school owner events |
-| GA Nigeria | 19 April 2027 | Full NGN price book; Family plans; tutor marketplace | Families, paying schools, tutors | Referrals, WhatsApp communities, exam-season campaigns |
+| Closed beta (pilot) | December 2026, before GA | StudyMate and TechKids for the subjects and courses that are live; parent reports; class sign-in; EdNet courses | 5 pilot schools and their families (≥ 500 learners) | Founder-led, school owner events |
+| GA Nigeria | 1 January 2027 | Full NGN price book; Family plans; tutor marketplace | Families, paying schools, tutors | Referrals, WhatsApp communities, exam-season campaigns |
 | Phase 2 | Apr–Jul 2027 | ExamPrep mocks, MindGames (chess, Q-Maths), AI study helper, EdNet v1, school seats | National; schools at scale | Field sales, school associations |
 | Phase 3 | Jul–Nov 2027 | Olympiad season 1, Q-Code, word game, Q-Lang, EdNet v2 | National; sponsors | Sponsors, media, partners |
 

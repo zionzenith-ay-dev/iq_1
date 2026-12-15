@@ -825,3 +825,6 @@
 .support-prices__extra { margin: 0; font-size: var(--fs-sm); font-weight: 600; display: flex; align-items: center; gap: 6px; }
 .support-prices__extra .icon { width: 14px; height: 14px; color: var(--c-accent); }
 .support-prices__link { font-weight: 700; }
+.cart-summary__free { margin: var(--sp-4) 0 var(--sp-3); padding: var(--sp-3); border-radius: var(--radius); background: var(--c-surface); border: 1px dashed var(--c-border); }
+.cart-summary__free p { margin: 4px 0 var(--sp-2); font-size: var(--fs-sm); }
+.price-card__form { margin: 0; }

@@ -71,7 +71,7 @@ return [
     // Developer dashboard (sidebar, guides, environment)
     'dashboard' => 'Developer dashboard', 'sidebar' => 'Developer menu', 'menu' => 'Menu',
     'nav' => ['overview' => 'Overview', 'login' => 'Demo sign-in', 'environment' => 'Environment and commands', 'guides' => 'User guides',
-        'tools' => 'Tools', 'api' => 'API reference', 'gallery' => 'Component gallery', 'status' => 'Service status', 'site' => 'Back to the site'],
+        'tools' => 'Tools', 'api' => 'API reference', 'gallery' => 'Component gallery', 'status' => 'Service status', 'whats_new' => 'What’s new', 'resources' => 'Resource Hub', 'site' => 'Back to the site'],
     'stats' => ['env' => 'Environment', 'migrations' => 'Migrations applied', 'demo_users' => 'Demo accounts', 'paystack' => 'Payments'],
     'guides_title' => 'User guides', 'guides_lead' => 'The project’s guides from docs/, readable here. Pick one from the menu or below.',
     'guide_source' => 'Source: {file} in the repository', 'guide_missing' => 'That guide was not found.',
@@ -79,6 +79,7 @@ return [
         ['docs/user-guide.md', 'User guide', 'Start here'],
         ['docs/local-setup.md', 'Local setup', 'Start here'],
         ['docs/demo-accounts.md', 'Demo accounts and walkthroughs', 'Start here'],
+        ['docs/architecture-guide.md', 'Architecture and working live', 'Build'],
         ['docs/api-guide.md', 'API guide', 'Build'],
         ['docs/auth-guide.md', 'Sign-in and roles', 'Build'],
         ['docs/content-guide.md', 'Writing content', 'Build'],

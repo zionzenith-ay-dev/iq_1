@@ -445,7 +445,9 @@ function auth_login_user(array $user, string $method = 'password'): string
 {
     session_boot();
     session_regenerate_id(true);
-    $_SESSION = ['csrf' => bin2hex(random_bytes(32))];
+    // A fresh session, keeping only what a visitor did before signing in: the cart and the page to return to (PL-067)
+    $carry = array_intersect_key($_SESSION, ['cart' => true, 'after_login' => true]);
+    $_SESSION = ['csrf' => bin2hex(random_bytes(32))] + $carry;
     $roles = auth_user_roles($user['id']);
     $isStaff = auth_is_staff($user['id']);
     $_SESSION['uid'] = $user['id'];

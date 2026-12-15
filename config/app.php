@@ -12,10 +12,10 @@ return [
     'url' => rtrim((string) env('APP_URL', 'http://localhost:8080'), '/'),
     'locale' => env('APP_LOCALE', 'en'),
     'timezone' => 'Africa/Lagos',                     // display time zone; storage is UTC
-    'support_email' => env('SUPPORT_EMAIL', 'support@iqskool.com'),   // D-13: every address is on iqskool.com
+    'support_email' => env('SUPPORT_EMAIL', 'info@iqskool.com'),   // D-13: every address is on iqskool.com; contact mailbox info@ (PL-067)
     // Realtime server (step 2.2) for games between learners and live contests, e.g. wss://rt.iqskool.com; empty = off.
     'realtime_url' => env('REALTIME_URL', ''),
-    'support_phone' => env('SUPPORT_PHONE', '+234 (0)80 3066 0006'),
+    'support_phone' => env('SUPPORT_PHONE', '08030660006'),
     'whatsapp' => env('SUPPORT_WHATSAPP', '2349041288005'),
     'address' => env('SUPPORT_ADDRESS', '1 Surulere Street, Gospel Road, Ojoo, Ibadan, Nigeria'),
     // Social pages for the floating social bar on public pages (hidden in child sessions). Set each to the IQSkool page;

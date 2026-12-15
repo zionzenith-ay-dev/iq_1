@@ -26,7 +26,7 @@
 
 - **Currency:** Nigerian naira, **₦ millions** unless stated. US-dollar figures use a planning rate of **₦1,550 = $1**.
 - **Years:** Year 1 = the first 12 months from **1 December 2026**.
-  - **IQSkool:** Year 1 includes about 5 months of build before general availability on **19 April 2027**, then 7 live months.
+  - **IQSkool:** Year 1 includes about 5 months of build before general availability on **1 January 2027**, then 7 live months.
   - **Bipnov:** built through Stage 10, so the model assumes it **trades for the full 12 months** of Year 1.
 - **What "development cost" means:** product, engineering, design, QA, DevOps and content/curriculum people, plus content licences and production.
 - **What "operating cost" means:**
@@ -43,7 +43,7 @@
 | | **Bipnov** | **IQSkool** |
 |---|---|---|
 | What it is | Applied-skills learning, Prokathon challenges, mentoring, advisory, outsourcing and TaaS for **African professionals** | Learning, exam prep, coding, brain games, competitions and teacher growth for **learners aged 5–18, their parents, schools and educators** |
-| Stage today | Built through **Stage 10**: 201 tables in 69 migrations, ~670 automated tests, Phase 3–4 revenue lines live | Built through **step 0.9 + parts of phases 1–4**: 91 tables built (184 migrations planned), 526 PHPUnit tests + 124-check end-to-end smoke, launch 19 Apr 2027 |
+| Stage today | Built through **Stage 10**: 201 tables in 69 migrations, ~670 automated tests, Phase 3–4 revenue lines live | Built through **step 0.9 + parts of phases 1–4**: 91 tables built (184 migrations planned), 526 PHPUnit tests + 124-check end-to-end smoke, launch 1 Jan 2027 |
 | Core stack | Plain procedural PHP 8.2+, MySQL 8 / MariaDB 10.6+, server-rendered, no Redis, cron queue, Paystack (NGN + USD) | Plain PHP 8.3, MariaDB 11.8, server-rendered, Redis, PWA/offline, **self-hosted open-weight AI**, Paystack (NGN) |
 | Main customers | Individuals (B2C), employers and organisations (B2B), professional bodies | Families (B2C), schools (B2B), educators (B2C/B2B), sponsors |
 | Revenue engine | Memberships + courses/tracks + accelerators/advisory + **outsourcing and TaaS take rate** | **Subscriptions (3/6/12 months)** + school seats + EdNet courses + tutoring commission + Olympiad/sponsorship |
@@ -260,7 +260,7 @@ IQSkool's economics improve sharply once schools and families renew, because sub
 
 | Criterion (1–5) | Bipnov | IQSkool | Note |
 |---|---|---|---|
-| Speed to revenue | **5** | 2 | Bipnov is built and trading; IQSkool launches April 2027 |
+| Speed to revenue | **5** | 2 | Bipnov is built and trading; IQSkool launches 1 January 2027 |
 | 3-year profitability | **5** | 2 → 3 with lean AI | |
 | Market size (Nigeria → Africa → diaspora) | 4 | **5** | 20m+ school-age learners in Nigeria alone |
 | Defensibility | 4 (network: talent + employers) | **5** (schools, families, content, curriculum fit, child trust) | |

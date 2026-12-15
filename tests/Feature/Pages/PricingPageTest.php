@@ -40,6 +40,17 @@ final class PricingPageTest extends PageTestCase
         }
     }
 
+    public function test_choose_a_plan_adds_it_to_the_cart(): void
+    {
+        $this->needsDatabase();
+        $html = $this->page('/pricing')['html'];
+        foreach (['plan.pro', 'plan.elite', 'plan.genius', 'bulk.family', 'bulk.family_plus'] as $code) {
+            $this->assertMatchesRegularExpression('#<form class="price-card__form" method="post" action="/handlers/cart">.*?name="action" value="plan"><input type="hidden" name="plan" value="' . preg_quote($code, '#') . '"><input type="hidden" name="return" value="/cart">#s', $html, "$code goes in the cart (PL-067)");
+        }
+        $this->assertStringNotContainsString('value="bulk.school"', $html, 'school plans are quoted, not carted');
+        $this->assertStringNotContainsString('href="/checkout?type=plan', $html, 'plans reach checkout through the cart');
+    }
+
     public function test_one_row_with_group_tabs_and_no_free_plan(): void
     {
         $html = $this->page('/pricing', [], ['DB_HOST' => '127.0.0.1', 'DB_PORT' => '1'])['html'];

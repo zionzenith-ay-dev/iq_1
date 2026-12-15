@@ -42,7 +42,7 @@ return [
                            ['h' => 'Breaches', 'p' => 'We tell the school without undue delay, and within 72 hours of becoming aware of a breach affecting its data, with what we know and what we are doing.'],
                            ['h' => 'Rights requests and exports', 'p' => 'We help the school answer access, correction and deletion requests. Administrators can export learners, classes, results and OneRoster files at any time from the Data page.'],
                            ['h' => 'Ending', 'p' => 'When the school’s contract ends, we delete or return its data within 90 days, keeping only what the law requires (for example invoices).'],
-                           ['h' => 'Law', 'p' => 'The Nigeria Data Protection Act 2023 and, where it applies, the UK GDPR. A signed copy is available from support@iqskool.com.']]],
+                           ['h' => 'Law', 'p' => 'The Nigeria Data Protection Act 2023 and, where it applies, the UK GDPR. A signed copy is available from info@iqskool.com.']]],
         'acceptable-use' => ['title' => 'Acceptable use policy', 'summary' => ['Be kind, honest and safe.', 'No cheating in contests, no sharing others’ data, no harmful content.'],
             'sections' => [['h' => 'Do', 'p' => 'Use IQSkool to learn, teach and compete fairly. Report anything unsafe.'],
                            ['h' => 'Don’t', 'p' => 'Harass anyone, share personal details, upload harmful content, cheat in contests, attack the service or misuse others’ accounts.'],

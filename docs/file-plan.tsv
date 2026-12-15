@@ -1876,3 +1876,5 @@ public/assets/js/announcements.js	js	0	0.6	Rotates live announcements; pause, pl
 scripts/currency-check.php	script	0	0.9	Prints the display exchange rates and warns when they are stale
 tests/Unit/AnnouncementFunctionsTest.php	test	0	0.6	Unit tests for announcement validation and state
 tests/Feature/Pages/Admin_AnnouncementsPageTest.php	test	0	0.10	Feature test for /admin/announcements
+docs/architecture-guide.md	doc	0	0.1	Architecture and live-development guide for the dev team (PL-067)
+database/migrations/247_update_launch_announcement.sql	migration	0	0.6	Launch announcement says 1 January 2027 (PL-067)

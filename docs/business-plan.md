@@ -10,7 +10,7 @@
 | Mission | Every African child, at home or abroad, has a personal path to academic mastery, real tech skill and confident competition, in one safe app — and every educator can grow and save time |
 | Customers | Families (B2C), schools (B2B), individual educators (EdNet), sponsors |
 | Products | Six modules: StudyMate, TechKids, ExamPrep, MindGames, Olympiad, EdNet |
-| Launch | Nigeria first (GA 19 April 2027), then Ghana, Kenya and the diaspora |
+| Launch | Nigeria first (GA 1 January 2027), then Ghana, Kenya and the diaspora |
 | Edge | One safe account across learning, exams, games, competition and teacher growth; local curricula, prices and payments; offline-first; self-hosted AI |
 | Team | See CLIENT_REQUIREMENTS.md §15 (≈ 12 core roles + curriculum team) |
 

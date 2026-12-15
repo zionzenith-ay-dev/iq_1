@@ -34,7 +34,12 @@ if ($etutor !== '') {
     etutor_note_signup((string) ($_POST['email'] ?? ''), $etutor);   // sign-up through an educator's eTutor link
 }
 if (!empty($result['signed_in']) && ($user = auth_find_user((string) $result['user_id'])) !== null) {
+    $after = (string) ($_SESSION['after_login'] ?? '');   // e.g. /checkout?type=cart when sign-up started from the cart
     $next = auth_login_user($user, 'register');   // straight in: the email is confirmed later from the banner
+    if ($after !== '' && str_starts_with($after, '/') && !str_starts_with($after, '//')) {
+        unset($_SESSION['after_login']);
+        $next = $after;
+    }
     flash('success', t('auth.register.welcome', ['name' => explode(' ', (string) $user['display_name'])[0]]));
     redirect($next);
 }

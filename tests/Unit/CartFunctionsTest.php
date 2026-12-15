@@ -12,6 +12,7 @@ use PHPUnit\Framework\TestCase;
 final class CartFunctionsTest extends TestCase
 {
     private const TOLU = '2461c84f-ba83-566a-882b-0a9db2d7a100';
+    private const ADA = 'a76c91a4-d21e-50cb-86f7-7015496d4949';
 
     protected function setUp(): void
     {
@@ -43,7 +44,7 @@ final class CartFunctionsTest extends TestCase
         $this->assertFalse(cart_add_course('not-a-course'));
         $this->assertSame(['python', 'java'], cart()['courses']);
         $this->assertTrue(cart_set_plan('plan.elite'));
-        $this->assertFalse(cart_set_plan('plan.school'), 'only single-learner plans go in the cart');
+        $this->assertFalse(cart_set_plan('plan.school'), 'school plans are quoted, not carted');
         $this->assertSame(3, cart_count());
         cart_remove_course('python');
         $this->assertSame(['java'], cart()['courses']);
@@ -82,6 +83,28 @@ final class CartFunctionsTest extends TestCase
         $this->assertNull($ok['lines'][1]['term_months'], 'a course is paid once, not per term');
         $this->assertArrayHasKey('error', cart_quote_lines(['courses' => ['web-design'], 'plan' => null], self::TOLU, 3), 'Tolu already owns Web Design (demo seed)');
         $this->assertArrayHasKey('error', cart_quote_lines(['courses' => [], 'plan' => null], self::TOLU, 3), 'an empty cart has nothing to pay');
+    }
+
+    public function test_family_plan_covers_the_chosen_children(): void
+    {
+        $this->assertTrue(cart_set_plan('bulk.family'), 'Family plans can go in the cart (PL-067)');
+        $cart = ['courses' => [], 'plan' => 'bulk.family'];
+        $this->assertArrayHasKey('error', cart_quote_lines($cart, '', 3, [self::TOLU]), 'one child is below the Family minimum');
+        $ok = cart_quote_lines($cart, '', 3, [self::TOLU, self::ADA, self::TOLU]);
+        $this->assertArrayHasKey('lines', $ok, 'no course learner is needed for a plan-only Family cart');
+        $this->assertCount(3, $ok['lines'], 'one header line and one line per child, duplicates dropped');
+        $this->assertNull($ok['lines'][0]['learner_id']);
+        $this->assertGreaterThan(0, $ok['lines'][0]['unit']);
+        $this->assertSame([self::TOLU, self::ADA], array_column(array_slice($ok['lines'], 1), 'learner_id'));
+        $this->assertSame([0, 0], array_column(array_slice($ok['lines'], 1), 'unit'));
+    }
+
+    public function test_courses_and_single_plans_need_a_learner(): void
+    {
+        $this->assertArrayHasKey('error', cart_quote_lines(['courses' => [], 'plan' => 'plan.pro'], '', 3));
+        $this->assertArrayHasKey('error', cart_quote_lines(['courses' => ['java'], 'plan' => 'bulk.family'], '', 3, [self::TOLU, self::ADA]));
+        $ok = cart_quote_lines(['courses' => ['java'], 'plan' => 'bulk.family'], self::TOLU, 3, [self::TOLU, self::ADA]);
+        $this->assertSame(['plan', 'plan', 'plan', 'techkids'], array_column($ok['lines'], 'item_type'));
     }
 
     public function test_display_currencies(): void

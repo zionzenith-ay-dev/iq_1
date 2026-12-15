@@ -63,6 +63,8 @@ foreach (dev_guides() as $slug => $g) {
           <?= $link('/developers', t('dev.nav.api'), 'code') ?>
           <?= $link('/admin/ui', t('dev.nav.gallery'), 'palette') ?>
           <?= $link('/status', t('dev.nav.status'), 'activity') ?>
+          <?= $link('/changelog', t('dev.nav.whats_new'), 'sparkle') ?>
+          <?= $link('/resource-hub', t('dev.nav.resources'), 'book') ?>
           <?= $link('/', t('dev.nav.site'), 'home') ?>
         </ul>
       </nav>

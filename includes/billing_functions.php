@@ -137,14 +137,21 @@ function billing_quote(array $user, array $item): array
                        'item_ref' => $b['id'], 'learner_id' => $b['learner_id'], 'term_months' => (int) $b['tenure_months']]];
             break;
         case 'cart':
-            // TechKids courses (one-off fees) and an optional plan from the cart, all for one learner (includes/cart_functions.php).
-            if (count($learners) !== 1) {
-                return ['ok' => false, 'error' => t('billing.choose_learner', ['min' => 1, 'max' => 1])];
+            // TechKids courses (one-off fees) and an optional plan from the cart (includes/cart_functions.php). The courses and a
+            // single-learner plan are for one learner; a Family plan covers the chosen children ($item['plan_learners']).
+            $cartItem = (array) ($item['cart'] ?? []);
+            $family = in_array($cartItem['plan'] ?? null, CART_FAMILY_PLANS, true);
+            $planLearners = $family ? array_values(array_unique(array_filter((array) ($item['plan_learners'] ?? []), 'is_string'))) : [];
+            $hasCourses = (array) ($cartItem['courses'] ?? []) !== [];
+            if ((!$family || $hasCourses) && count($learners) !== 1) {
+                return ['ok' => false, 'error' => t($family ? 'billing.choose_course_learner' : 'billing.choose_learner')];
             }
-            if (!billing_can_pay_for($user, $learners[0])) {
-                return ['ok' => false, 'error' => t('billing.not_your_child')];
+            foreach (array_merge($learners, $planLearners) as $lid) {
+                if (!billing_can_pay_for($user, $lid)) {
+                    return ['ok' => false, 'error' => t('billing.not_your_child')];
+                }
             }
-            $built = cart_quote_lines((array) ($item['cart'] ?? []), $learners[0], $months);
+            $built = cart_quote_lines($cartItem, $hasCourses || !$family ? (string) $learners[0] : '', $months, $planLearners);
             if (isset($built['error'])) {
                 return ['ok' => false, 'error' => $built['error']];
             }

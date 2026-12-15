@@ -52,7 +52,7 @@ def bp_infra(y):
 def ramp(a, b, months=12):
     return sum(a + (b - a) * i / (months - 1) for i in range(months))
 iq_rev = {}
-# Y1: live 7 months after GA (Apr 2027): MRR 0.5 → 8.0; Y2: 8 → 20; Y3: 20 → 40 (Ghana, Kenya, diaspora)
+# Y1: live 7 months after GA (Jan 2027): MRR 0.5 → 8.0; Y2: 8 → 20; Y3: 20 → 40 (Ghana, Kenya, diaspora)
 iq_rev[1] = {"Subscriptions (plans, Family, Teacher Pro, schools)": ramp(0.5, 8.0, 7),
              "EdNet courses (booked per course)": 6.0, "Resource Hub one-off items": 2.0,
              "Live tutoring commission (≈20% of bookings)": 1.5, "Olympiad entries + sponsorships": 4.0}

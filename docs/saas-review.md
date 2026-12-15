@@ -59,4 +59,4 @@ Scale: 0 not started · 1 planned · 2 designed · 3 built · 4 tested · 5 prov
 
 **Overall today: 2.8 / 5 — "core built and tested, not yet proven".** Target at GA: ≥ 4 on every launch-critical layer (frontend, backend, database, security, safety, content, operations).
 
-**Launch phases:** closed beta (weeks 17–20) → GA Nigeria (19 April 2027) → phase 2 and 3 expansions per [a0_dev.md](./a0_dev.md).
+**Launch phases:** closed beta (weeks 17–20) → GA Nigeria (1 January 2027) → phase 2 and 3 expansions per [a0_dev.md](./a0_dev.md).

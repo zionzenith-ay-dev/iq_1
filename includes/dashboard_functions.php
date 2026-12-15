@@ -119,7 +119,7 @@ function dashboard_step_label(string $step): string
 {
     $phase = match (true) {
         str_starts_with($step, '0.') => 'phase 0 (foundation)',
-        str_starts_with($step, '1.') || $step === 'L.1' => 'phase 1 (core learning, launch 19 April 2027)',
+        str_starts_with($step, '1.') || $step === 'L.1' => 'phase 1 (core learning, launch 1 January 2027)',
         str_starts_with($step, '2.') => 'phase 2 (Q2–Q3 2027)',
         str_starts_with($step, '3.') => 'phase 3 (Q3–Q4 2027)',
         default => 'phase 4 (2028)',

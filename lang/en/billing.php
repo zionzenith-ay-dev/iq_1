@@ -9,7 +9,7 @@ return [
     'tutoring_line' => 'Live tutoring with {tutor}: {exam}, {months} months', 'covers' => 'Covers {name}',
     'techkids_line' => 'TechKids course: {course} (one-off fee, yours to keep)', 'cart_title' => 'Your cart ({n} items)',
     'cart_empty' => 'Your cart is empty. Pick TechKids courses on the pricing page first.',
-    'course_owned' => '{name} already has {course}. Remove it from your cart and try again.', 'cart_learner' => 'Who is it for?', 'yours_to_keep' => 'paid once — yours to keep',
+    'course_owned' => '{name} already has {course}. Remove it from your cart and try again.', 'cart_learner' => 'Who is it for?', 'cart_course_learner' => 'Which child are the TechKids courses for?', 'choose_course_learner' => 'Choose which child the TechKids courses are for.', 'cart_family' => 'Which children does the Family plan cover?', 'no_children' => 'Add your child first — your cart is kept while you do.', 'add_child' => 'Add a child', 'continue_free' => 'Continue free instead', 'yours_to_keep' => 'paid once — yours to keep',
     'bad_term' => 'Choose 3, 6 or 12 months.', 'not_for_sale' => 'This item can’t be bought right now.', 'choose_learner' => 'Choose which child this plan is for.',
     'bulk_children' => 'Choose between {min} and {max} children for this plan.', 'not_your_child' => 'You can only pay for your own children (or yourself if you are 18).',
     'ask_parent' => 'Ask your parent or guardian to buy this for you.', 'payments_off' => 'Payments are not switched on for this server yet.',

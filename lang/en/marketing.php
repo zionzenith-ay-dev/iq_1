@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 return [
-    'prelaunch' => 'IQSkool launches in Nigeria in April 2027. Pilot schools and families are joining now.',
+    'prelaunch' => 'IQSkool launches in Nigeria on 1 January 2027. Pilot schools and families are joining now.',
     'developers' => [
         'meta' => ['title' => 'Developers | IQSkool', 'description' => 'Connect apps and school systems to IQSkool: app tokens, endpoints, signed webhooks and OneRoster.'],
         'title' => 'Build with IQSkool', 'lead' => 'Connect your app or your school’s systems to IQSkool. Children’s data stays protected: tokens are for adults, and payloads carry ids, not names.',
@@ -90,7 +90,7 @@ return [
         'faq' => [
             ['q' => 'What ages is IQSkool for?', 'a' => 'Learners aged 5 to 18. StudyMate covers Elementary to A-Level, and each TechKids course lists the ages it suits.'],
             ['q' => 'Can I add more than one child?', 'a' => 'Yes. One parent account manages several children, and the Family and Family Plus plans cover 2 to 5 learners for less.'],
-            ['q' => 'What is available now, and what is coming?', 'a' => 'StudyMate and TechKids launch in April 2027. ExamPrep, MindGames, the Olympiad, EdNet and the Resource Hub follow through 2027 — join the waitlist to hear first.'],
+            ['q' => 'What is available now, and what is coming?', 'a' => 'StudyMate and TechKids launch on 1 January 2027. ExamPrep, MindGames, the Olympiad, EdNet and the Resource Hub follow through 2027 — join the waitlist to hear first.'],
             ['q' => 'Can I change or cancel my plan?', 'a' => 'Yes, at any time from your billing settings. Your child’s progress and portfolio are always kept.'],
         ],
         'why' => [
@@ -153,7 +153,7 @@ return [
             ],
         ],
         'hero' => ['title' => 'StudyMate: top your class, one day at a time', 'subtitle' => 'A personal study companion for every school subject — Elementary, Middle School, High School and A-Level.'],
-        'when' => 'April 2027',
+        'when' => '1 January 2027',
         'features' => [
             ['title' => 'Diagnostic and roadmap', 'text' => 'Find each child’s level and build a plan around their term and exams.'],
             ['title' => 'Short lessons', 'text' => 'Five-minute videos with a low-data option, worked examples and read-aloud for younger learners.'],
@@ -217,7 +217,7 @@ return [
             ],
         ],
         'hero' => ['title' => 'TechKids: build real tech skills by doing', 'subtitle' => 'From Scratch at age 5 to AI engineering, cybersecurity and business intelligence at 18 — with real projects and a portfolio.'],
-        'when' => 'April 2027',
+        'when' => '1 January 2027',
         'features' => [
             ['title' => 'In-browser labs', 'text' => 'Code with blocks, Python and web tools — many labs work offline.'],
             ['title' => 'Real projects', 'text' => 'Plan and build projects on a Kanban board, reviewed by mentors.'],
@@ -487,7 +487,7 @@ return [
         'lead' => 'Set up your child’s free IQSkool account, take a short placement check and get a first week of lessons that fit.',
         'cta_open' => 'Create my free account', 'cta_closed' => 'Join the pilot free', 'secondary' => 'Compare paid plans',
         'offer' => ['label' => 'Limited launch offer', 'title' => 'Founding families get 50% off their first 3 months',
-            'text' => 'Join free before launch in April 2027, then upgrade to Pro, Elite or Genius within 30 days of launch to pay half for your first 3 months.',
+            'text' => 'Join free before launch on 1 January 2027, then upgrade to Pro, Elite or Genius within 30 days of launch to pay half for your first 3 months.',
             'small' => 'One offer per family. Offer terms are confirmed at launch.'],
         'free_title' => 'What your free account includes',
         'steps_title' => 'How onboarding works',
@@ -517,7 +517,7 @@ return [
         'compare' => 'Compare all plans, including family and school plans',
         'free_note' => 'Just want to try IQSkool first?', 'free_link' => 'Start free, with a limited launch offer →',
         'per_month' => '/month', 'free_price' => '₦0', 'free_period' => 'free forever', 'free_cta' => 'Start free', 'per_learner_year' => 'per learner / year', 'billed' => '{total} for {n} months · no auto-renewal', 'unavailable' => 'Prices are temporarily unavailable. Please try again shortly.',
-        'cta' => 'Join the pilot', 'buy_cta' => 'Choose this plan', 'school_cta' => 'Request a school quote',
+        'cta' => 'Join the pilot', 'buy_cta' => 'Choose this plan', 'buy_label' => 'Add the {plan} plan to your cart', 'in_cart' => 'In your cart', 'school_cta' => 'Request a school quote',
         'fees' => [
             'title' => 'TechKids course fees', 'lead' => 'TechKids courses are premium add-ons with a one-off fee per learner. Select the courses you want, then finish in your cart — with or without a plan.',
             'caption' => 'Fees for all {n} TechKids courses',
@@ -707,7 +707,7 @@ return [
         'plan_title' => 'Add a plan (optional)', 'plan_lead' => 'A plan covers StudyMate and MindGames. Prices below are for 3 months; choose 3, 6 or 12 months at checkout.',
         'plan_none' => 'No plan, just the courses', 'plan_save' => 'Update plan', 'plan_in_cart' => '{plan} plan, 3 months',
         'summary' => 'Summary', 'total' => 'Total', 'checkout' => 'Continue to checkout', 'clear' => 'Empty cart',
-        'checkout_note' => 'At checkout you choose who it is for and pay securely with Paystack. Sign in or create a parent account first.',
+        'checkout_note' => 'Next: sign in or create a free parent account, add your child, choose who it is for, then pay securely with Paystack. You come straight back to checkout.', 'free_title' => 'Not ready to pay?', 'free_text' => 'Start free: one StudyMate subject, TechKids taster lessons and daily puzzles. Your cart is kept.', 'free_cta' => 'Continue free',
         'edit' => 'Edit cart', 'added' => '{course} is in your cart.', 'removed' => '{course} was removed from your cart.',
         'full' => 'Your cart can hold up to {n} courses.', 'not_for_sale' => 'That can’t be added to the cart.', 'slow_down' => 'Too many changes — please wait a moment.',
         'nav' => 'Cart ({n})',

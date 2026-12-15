@@ -46,6 +46,8 @@
 
 ## 2. Timeline at a glance
 
+> **Launch date moved (PL-067, 15 Dec 2026):** general availability in Nigeria is now **1 January 2027** (it was 19 April 2027). Launch covers the public site, sign-up, plans, checkout and the StudyMate and TechKids content already built; the phase 1–2 steps still open in the chart below continue after launch as live releases, behind feature switches (see [architecture-guide.md](./architecture-guide.md) §7).
+
 ```mermaid
 gantt
   title IQSkool build timeline (week 1 = 23 Nov 2026)
@@ -62,7 +64,7 @@ gantt
   Parent, learner home, PWA, classroom basics :p1d, 2027-02-22, 7w
   section Launch
   Hardening, closed beta                      :l1, 2027-03-15, 4w
-  General availability (NG)                   :milestone, 2027-04-19, 0d
+  General availability (NG)                   :milestone, 2027-01-01, 0d
   section Phase 2
   ExamPrep                                    :p2a, 2027-04-12, 7w
   MindGames: Chess + Q-Maths, realtime        :p2b, 2027-05-10, 7w
@@ -79,7 +81,7 @@ gantt
 |---|---|---|---|
 | 0 Foundation | 1–8 | 23 Nov 2026 – 17 Jan 2027 | Sign up → add child → consent → pay → entitlement works end to end on staging; security review passed |
 | 1 MVP | 9–20 | 18 Jan – 11 Apr 2027 | StudyMate + TechKids + parent dashboard complete; closed beta with ≥ 500 learners and ≥ 5 schools; D30 retention ≥ 25% |
-| Launch (GA) | 17–22 | 15 Mar – 2 May 2027 | Launch checklist 100%; two weeks of GA with SLOs met and payment success ≥ 95% |
+| Launch (GA) | 6 | 1 Jan 2027 (moved forward by PL-067; open steps continue as live releases) | Launch checklist 100%; two weeks of GA with SLOs met and payment success ≥ 95% |
 | 2 Exams, games, AI, EdNet v1 | 21–34 | 12 Apr – 18 Jul 2027 | ExamPrep mock improvement measurable; AI tutor passes the eval gate; EdNet v1 used by pilot schools |
 | 3 Compete and expand | 35–52 | 19 Jul – 21 Nov 2027 | Olympiad season 1 completed with integrity review; ≥ 5 schools complete an EdNet appraisal cycle |
 | 4 Ecosystem | Year 2 | From Nov 2027 | Per-feature gates |
@@ -107,7 +109,7 @@ Content and page counts (live, described, shell, not built) are generated in [fu
 | 15 | 1.5 Parent dashboard and weekly report | ✅ Done | Children, devices, reports with share links, billing, find-a-tutor and sessions; **child page** (plan, week, subjects, courses, mocks, Olympiad with appeals, rewards), **class approvals**, **consents** (withdraw), **wellbeing** limits and bedtime, AI helper switch, **weekly report** email (once a week, `scripts/weekly-parent-report.php`) | — |
 | 16 | 1.6 PWA, offline, Android | ◐ Mostly done | **Service worker** (static cache, learn pages network-first, offline page, cleared at sign-out), **signed offline content packs** (`/api/v1/content-packs`, ETag), **offline practice queue** in IndexedDB that syncs when back online (`/api/v1/sync/batches`, duplicates ignored) | Android wrapper (TWA) |
 | 17 | 1.7 Classroom basics | ✅ Done | Teacher classes, join codes and class-code sign-in; **assignments** with automatic scores; **school home**, classes, staff invitations and removal, **CSV roster import** with printable picture passwords **IQSkool Academy default classes** (one per plan tier and level, taught by the IQSkool lead tutor) for every learner not taught by a school class or an eTutor educator; | — |
-| 18 | L.1–L.4 Launch (closed beta → GA, 19 Apr 2027) | ☐ Not started | — | Hardening and pen test, closed beta, launch checklist, general availability |
+| 18 | L.1–L.4 Launch (closed beta → GA, 1 Jan 2027) | ☐ Not started | — | Hardening and pen test, closed beta, launch checklist, general availability |
 | 19 | 2.1 ExamPrep | ◐ Mostly done | Public exam pages; **mocks** from reviewed questions; **CBT simulator** (navigator, flags, server deadline, autosave, resume, expiry); **mock report**; **ExamPrep console** (exams, item bank with item analysis, **blueprints**, national mocks, results); **class mocks** for teachers; **predicted score** (last three mocks, 3:2:1) | WAEC and JAMB mocks need High School content; essay feedback (needs 2.3) |
 | 20 | 2.2 Realtime and MindGames v1 | ◐ Mostly done | Game and rating tables; MindGames reports; **chess against the computer** (server-side rules engine verified by perft, three levels, works without JavaScript and by keyboard), **10 checkmate puzzles** (each verified by the engine), **Q-Maths Quest** (5 worlds × 5 levels sized to the age band, stars unlock levels), rating against the computer; **weekly tournaments** (a Q-Maths sprint per age band, ranked by score and time) the **Olympiad is part of MindGames** (hub, landing page and learner menu); **Word Grid** (IQSkool’s own word board game: practice and a weekly Cup board) and the **Weekly Cup** (weekly tournament per age group: Q-Maths sprint, Word Grid, chess puzzles; gold, silver and bronze with bonus XP; closes nightly); **Word Duel** (IQSkool’s own word board game against the computer: bonus squares, three levels, migrations 216–217); the hub in five sections (Chess, Word Duel, IQ Ninja, League, Olympiad); Olympiad **annual and special competitions** (migration 218) | Realtime server, games between learners, live chess tournaments |
 | 21 | 2.3 Self-hosted AI platform | ◐ Started | App side: **study helper** (Socratic hints, never answers; questions for 12–17 with a guardian's switch; safety check with escalation of disclosures; personal details removed; 30-day retention); `config/ai.php` (gateway, model catalogue with licences, prompt versions, eval gate); `/admin/ai`; AI feature switches (off) | GPU servers, vLLM, the gateway itself, safety classifier, retrieval, evals |
@@ -310,7 +312,7 @@ Build in this order (prompts F02–F25). Every page: server-rendered, design sys
 | L.1 Hardening | 17–19 | Full regression; accessibility audit; **pen test**; load test at 3× expected peak; DR restore drill; privacy review (DPIA); content QA | No open Sev-1/Sev-2; pen-test highs fixed; restore within RPO/RTO |
 | L.2 Closed beta | 17–20 | 500 learners, 5 pilot schools, onboarding calls, in-app feedback, weekly beta review, support and safeguarding processes live | D30 retention ≥ 25%; no Sev-1 safety incident |
 | L.3 Launch readiness | 20 | OPERATIONS.md §6.3 launch checklist; status page; help centre; Paystack live; app listing approved; marketing claims checked (BZ35–BZ36) | Checklist 100% signed |
-| **L.4 General availability (Nigeria)** | **22 (Monday 19 April 2027)** | Public launch with the full NGN price book | Two weeks with SLOs met and payment success ≥ 95% |
+| **L.4 General availability (Nigeria)** | **Friday 1 January 2027** (moved forward from week 22, PL-067) | Public launch with the full NGN price book | Two weeks with SLOs met and payment success ≥ 95% |
 
 ---
 

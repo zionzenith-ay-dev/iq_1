@@ -1,7 +1,7 @@
 # IQSkool — Launch Checklist
 
 > Owner: Lead Product Developer · Last reviewed: 2026-11-18 · Status: Current
-> Purpose: everything that must be true before charging customers (general availability, Monday 19 April 2027). Related: [release-management.md §8](./release-management.md) (every release) · [remaining-work.md](./remaining-work.md)
+> Purpose: everything that must be true before charging customers (general availability, Friday 1 January 2027). Related: [release-management.md §8](./release-management.md) (every release) · [remaining-work.md](./remaining-work.md)
 
 ## Product
 
