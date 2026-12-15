@@ -76,7 +76,8 @@
 | [PL-068](#pl-068) | Also ensure the top announcement bar can be managed in the db to keep track of expired announcements or multip | 2026-12-15 08:36 | 5 |
 | [PL-069](#pl-069) | now add the doc for the arch and the modular or microservice or what has been used for the frontend and backen | 2026-12-15 09:10 | 4 |
 | [PL-070](#pl-070) | Change WhatsApp too  | 2026-12-15 17:06 | 3 |
-| [PL-071](#pl-071) | if the ci is failing due o github payment failure, were you able to push all latest changes to the repo and ho | 2026-12-15 18:17 | 0 |
+| [PL-071](#pl-071) | if the ci is failing due o github payment failure, were you able to push all latest changes to the repo and ho | 2026-12-15 18:17 | 2 |
+| [PL-072](#pl-072) | keep the sample testimonials for now in a DB that can be updated later as DB will be used to manage testimonia | 2026-12-15 18:53 | 0 |
 
 ---
 
@@ -8696,9 +8697,7 @@ Five more checks failed on fb6ecbb, which only adds the reply to the prompt feed
 >
 > Also in the mindgames page - make the "What you get" section more premium and attractive ( for instant conversion to chess player, scrabble player or any of the other games in this section )
 
-_No finished reply recorded._
-
-### Reply · 2026-12-15 18:38 UTC
+### Reply after a context continuation · 2026-12-15 18:29 UTC
 
 Nothing is lost, and everything from this request is now pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1) (`85a75b1`). The GitHub payment problem stops CI jobs from running, but it does not stop pushes.
 
@@ -8741,3 +8740,77 @@ My recommendation: fix billing if you can. Otherwise use a self-hosted runner, b
 - **Testimonials are labelled "Sample".** IQSkool hasn't launched, so presenting invented quotes as real would break the honesty policy. A note says real words from pilot families will replace them, with permission. Send me real quotes and I'll swap them in.
 - **The school demo form still exists.** It now opens as a pop-up from the "Request a school demo" button in the Specialists section, and `/ednet#demo` opens it directly.
 - **Contrast fix:** the gold "Flagship competition" label on the Olympiad card had text that was too pale to read. The accessibility check caught it and it's fixed.
+
+Do you have real parent or student quotes to replace the sample testimonials?
+
+### Reply after a CI or GitHub notice · 2026-12-15 18:38 UTC
+
+The 10 new CI failures on PR #1 come from the GitHub billing block, not from the code. They cover both of today's pushes, `85a75b1` (the site changes) and `4d0b0d7` (the reply record).
+
+- Every job stopped after about 3 seconds without running any steps.
+- GitHub's message on each job is the same as before: "The job was not started because recent account payments have failed or your spending limit needs to be increased."
+- The same checks all passed when I ran them locally before pushing, so nothing needs fixing.
+
+I didn't comment on the PR again, since the billing comment is already there. CI will go green once the payment or spending limit is sorted in the GitHub account's *Billing and plans* settings.
+
+My earlier question still stands: do you have real parent or student quotes to replace the sample testimonials on /ednet?
+
+---
+
+## PL-072
+
+**Prompt** (2026-12-15 18:53 UTC):
+
+> keep the sample testimonials for now in a DB that can be updated later as DB will be used to manage testimonials 
+>
+> The specialist in ednet is for Ed-specialist hourly session with kids to train mentor and help in any cognitive task and development in the kids for academic or skill or ability development 
+>
+> Q-word is meant to be scrabble as a well known game 
+>
+> Ensure  any course or resource or ednet offer can be added to the cart also from their respective pages in a premium professional way without distractionn
+
+_No finished reply recorded._
+
+### Reply · 2026-12-15 19:19 UTC
+
+All four changes are pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1) in commit `974b226`, and the PR description is updated. Every check passes.
+
+**1. Testimonials are now stored in the database**
+- The six sample testimonials (parents and students) are in a new `mkt_testimonials` table, and /ednet reads them from there. Each one still shows a "Sample" label.
+- Staff can manage them at **/admin/testimonials**: add, edit, archive and restore.
+- A real testimonial can only be saved once the person's consent is recorded, so you can't publish someone's words by accident. When real quotes come in, add them and archive the samples. No code change is needed.
+
+**2. Specialists are now Ed-specialist hourly sessions**
+- The EdNet Specialists tab now means Ed-specialists who work one to one with a child by the hour. They train, mentor and help with thinking skills, for academic, skill or ability development. This includes children with special educational needs and gifted children.
+- The tab lists the open specialist programmes. Each card shows the specialist, their tier, session length and places left.
+- A parent picks hours a month (2–12) and 1 or 3 months, sees the price, and adds it to the cart. They choose which child it's for at checkout.
+- The school demo request form now opens from the Main EdTech hero.
+
+**3. The word game is now called Q-Word**
+- Q-Word is the word board game (your Scrabble-style game). The new name matches Q-Maths, Q-Code and Q-Lang.
+- The site calls it "the classic crossword-style tile word game".
+- The site copy doesn't say "Scrabble" because Scrabble is a registered trademark (Hasbro in the US and Canada, Mattel elsewhere). Using the name without a licence could cause legal trouble.
+- The web address (`/play/wordduel`) is the same as before.
+
+**4. You can add to the cart from each offer's own page**
+- One clean "buy box" now appears on:
+  - TechKids course pages
+  - paid Resource Hub item pages
+  - EdNet course pages
+  - each specialist programme
+- The box shows the price in the visitor's currency, the access length (3, 6 or 12 months, with the saving shown) or the hours, one "Add to cart" button and a short "pay securely" line. There are no other links to distract.
+- After adding, the box changes to "In your cart".
+- The pop-ups on /pricing now add to the cart too.
+- The cart holds everything (courses, a plan, EdNet courses, resources and specialist sessions) and is paid for in one checkout. Prices always come from the server, never from the form.
+- Children never see a buy box, and the cart refuses changes from a child's account.
+
+**A bug I found and fixed while testing:** after payment, the cart was only emptied if it held a TechKids course. It is now emptied whatever it held.
+
+**Checks:** all of these pass:
+- unit and page tests, including new tests for the buy boxes and cart items
+- the smoke test and the sign-in test, which now also buy a resource and an EdNet course from their own pages
+- the link check, browser tests, accessibility check on the new pages, and code-style and static analysis
+
+In a browser, I added a TechKids course, a workbook, an 8-hours × 3-months specialist programme and an EdNet course. The checkout showed the right lines and a total of ₦519,800.
+
+CI still doesn't run because of the GitHub billing block. That doesn't stop pushes, and nothing was lost.
