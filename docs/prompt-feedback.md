@@ -75,7 +75,8 @@
 | [PL-067](#pl-067) | Keep TechKids add-on or stand alone | 2026-12-15 08:04 | 3 |
 | [PL-068](#pl-068) | Also ensure the top announcement bar can be managed in the db to keep track of expired announcements or multip | 2026-12-15 08:36 | 5 |
 | [PL-069](#pl-069) | now add the doc for the arch and the modular or microservice or what has been used for the frontend and backen | 2026-12-15 09:10 | 4 |
-| [PL-070](#pl-070) | Change WhatsApp too  | 2026-12-15 17:06 | 0 |
+| [PL-070](#pl-070) | Change WhatsApp too  | 2026-12-15 17:06 | 3 |
+| [PL-071](#pl-071) | if the ci is failing due o github payment failure, were you able to push all latest changes to the repo and ho | 2026-12-15 18:17 | 0 |
 
 ---
 
@@ -8638,9 +8639,7 @@ Should the WhatsApp number change to 08030660006 too? It's still 2349041288005.
 >
 > Then ensure you find out the reason why the CI is failing as well as any other thing in the checks or push or any concern
 
-_No finished reply recorded._
-
-### Reply · 2026-12-15 17:21 UTC
+### Reply · 2026-12-15 17:06 UTC
 
 All three are done and pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1). CI is failing because of GitHub billing, not the code, and you'll need to fix that in your GitHub settings.
 
@@ -8666,3 +8665,79 @@ All three are done and pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/z
 - One sign-in check started failing locally. The test itself caused it: every run left 4 payment holds on the demo parent, and after about 28 runs the demo booking dropped off that page's 100-item list. The test now cleans up after itself. CI uses a fresh database each run, so it was never affected there.
 - Nothing else came up. PHPUnit (952 tests), the sign-in journeys, smoke test (81 pages), link check (185 URLs), Playwright (17), PHPStan, code style, lint, the architecture check, the docs check and an accessibility check of pricing, cart, checkout and the footer all pass.
 - I didn't add another PR comment, because the earlier one already explains the billing block.
+
+### Reply after a CI or GitHub notice · 2026-12-15 17:22 UTC
+
+Five more checks failed on a028363. They hit the same GitHub billing block: each one says "The job was not started because recent account payments have failed or your spending limit needs to be increased". None of them ran, so there's nothing to fix in the code. The earlier PR comment already covers this, so I didn't post another.
+
+This push started CI once (through the pull request) instead of twice, so the change to `ci.yml` is working. CI will run again once the payment or spending limit is sorted in your GitHub account under Settings → Billing and plans.
+
+### Reply after a CI or GitHub notice · 2026-12-15 17:22 UTC
+
+Five more checks failed on fb6ecbb, which only adds the reply to the prompt feedback. They hit the same GitHub billing block, so none of them ran and there's nothing to fix in the code. The earlier PR comment already covers this, so I didn't post another. CI will run again once the payment or spending limit is sorted in your GitHub account under Settings → Billing and plans.
+
+---
+
+## PL-071
+
+**Prompt** (2026-12-15 18:17 UTC):
+
+> if the ci is failing due o github payment failure, were you able to push all latest changes to the repo and hope no change will be lost. then list the options that can be used if this github ci is to be abandoned
+>
+> Add the $ icon (to change the currencies - with horizontal pop up ) to the social media sidebar before the cart icon. also add the currency dropdown at the top of the price page without text around it. then ensure the cart page is clean and professional with premium design format for easy and friendly usage.
+>
+> ensure the price page has the modal form for the ednet and any resource offers ( ensure the pricing page is complete and also interactive and very easy to use for any level of user coming onto the platform.
+>
+> Use the course card format in the http://localhost:8080/techkids/courses for the couse cards in the http://localhost:8080/techkids also 
+>
+> in the ednet page - replace "Request a school demo" with the testimonials of parent and students 
+>
+>
+>
+> Also in the mindgames page - make the "What you get" section more premium and attractive ( for instant conversion to chess player, scrabble player or any of the other games in this section )
+
+_No finished reply recorded._
+
+### Reply · 2026-12-15 18:38 UTC
+
+Nothing is lost, and everything from this request is now pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1) (`85a75b1`). The GitHub payment problem stops CI jobs from running, but it does not stop pushes.
+
+Before I started, the local branch matched GitHub exactly (`fb6ecbb`), and it matches again after this push. CI will stay red until the billing problem is sorted in GitHub's *Billing and plans* settings. I ran every check here instead, and all pass: 956 PHPUnit tests, 17 Playwright tests, the auth and smoke checks, the link check (191 URLs), PHPStan, the code-style and lint checks, the architecture and docs checks, and an accessibility (axe) check of every changed page.
+
+## If you stop using GitHub CI
+1. **Fix billing or the spending limit.** This is the quickest route, and nothing in the code changes.
+2. **Make the repository public.** GitHub Actions is free for public repositories, but anyone could then read the code.
+3. **Use a self-hosted runner.** Install GitHub's runner on a small VPS or office PC and change `runs-on` to `self-hosted`. The same `ci.yml` keeps working, and runs on your own machine don't use paid GitHub minutes.
+4. **GitLab CI.** Mirror the repository to GitLab and translate `ci.yml` to `.gitlab-ci.yml`. GitLab has free minutes, or you can use your own runner.
+5. **Another hosted CI:** Bitbucket Pipelines, CircleCI, Buildkite (with your own agents), or Google Cloud Build. Each reads the repository and runs the same commands.
+6. **A self-hosted CI server:** Woodpecker, Drone or Jenkins on your own server.
+7. **A local gate before every push:** a git pre-push hook, or a `composer check` script, that runs the same checks. It costs nothing and works today, but it relies on each developer's machine.
+
+My recommendation: fix billing if you can. Otherwise use a self-hosted runner, because it changes the least.
+
+## What changed on the site
+- **`$` button in the social bar:** it sits between search and the cart. Clicking it opens a row of currencies to the side (₦, $, €, GH₵, R, KSh), and every price on the page switches at once. The chosen currency's code shows under the icon.
+- **Top of /pricing:** only the currency dropdown, with no text around it.
+- **Cart:**
+  - a header with the item count and the currency menu
+  - three steps (cart, sign in, pay)
+  - item cards with pictures and remove buttons
+  - plans shown as cards that update the cart as soon as one is picked
+  - a summary card with the total, checkout button, trust notes and "Continue free"
+  - an empty cart offers three next steps
+- **/pricing:**
+  - a "Who is it for?" guide under the banner for families, schools, teachers and coders
+  - an add-ons section with three cards: TechKids goes to the course fees; EdNet and the Resource Hub each open an order pop-up
+  - in each pop-up you pick the course or item and 3, 6 or 12 months, the price updates in your currency, and the button goes to checkout. Signed-out visitors sign in and come back.
+- **/techkids:** the track cards now use the same card format as /techkids/courses (photo, tier badges, summary, ages and weeks, fee). "Coming soon" shows only on tracks that don't have courses yet.
+- **/ednet:** the "Request a school demo" section is replaced with testimonials from three parents and three students.
+- **/mindgames "What you get":**
+  - a premium card for each game: Chess ("Become a chess player"), Word Duel ("Become a word master"), IQ Ninja and League
+  - each card lists what you get, the skills it builds, and its own play button (/play/chess, /play/wordduel and so on)
+  - the Olympiad follows as the flagship card
+  - I used **Word Duel**, our own word board game, instead of "Scrabble", because that name is a trademark.
+
+## Please note
+- **Testimonials are labelled "Sample".** IQSkool hasn't launched, so presenting invented quotes as real would break the honesty policy. A note says real words from pilot families will replace them, with permission. Send me real quotes and I'll swap them in.
+- **The school demo form still exists.** It now opens as a pop-up from the "Request a school demo" button in the Specialists section, and `/ednet#demo` opens it directly.
+- **Contrast fix:** the gold "Flagship competition" label on the Olympiad card had text that was too pale to read. The accessibility check caught it and it's fixed.
