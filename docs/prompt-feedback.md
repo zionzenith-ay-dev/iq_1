@@ -77,7 +77,10 @@
 | [PL-069](#pl-069) | now add the doc for the arch and the modular or microservice or what has been used for the frontend and backen | 2026-12-15 09:10 | 4 |
 | [PL-070](#pl-070) | Change WhatsApp too  | 2026-12-15 17:06 | 3 |
 | [PL-071](#pl-071) | if the ci is failing due o github payment failure, were you able to push all latest changes to the repo and ho | 2026-12-15 18:17 | 2 |
-| [PL-072](#pl-072) | keep the sample testimonials for now in a DB that can be updated later as DB will be used to manage testimonia | 2026-12-15 18:53 | 0 |
+| [PL-072](#pl-072) | keep the sample testimonials for now in a DB that can be updated later as DB will be used to manage testimonia | 2026-12-15 18:53 | 3 |
+| [PL-073](#pl-073) | show me screenshots of the specialists tab and buy boxes | 2026-12-15 19:26 | 1 |
+| [PL-074](#pl-074) | Fix place plurals | 2026-12-15 20:14 | 4 |
+| [PL-075](#pl-075) | Now ensure the demo pages and dashboards have some good content enough to show how most features work for the  | 2026-12-15 21:25 | 0 |
 
 ---
 
@@ -8769,9 +8772,7 @@ My earlier question still stands: do you have real parent or student quotes to r
 >
 > Ensure  any course or resource or ednet offer can be added to the cart also from their respective pages in a premium professional way without distractionn
 
-_No finished reply recorded._
-
-### Reply · 2026-12-15 19:19 UTC
+### Reply after a context continuation · 2026-12-15 19:03 UTC
 
 All four changes are pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1) in commit `974b226`, and the PR description is updated. Every check passes.
 
@@ -8814,3 +8815,149 @@ All four changes are pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zio
 In a browser, I added a TechKids course, a workbook, an 8-hours × 3-months specialist programme and an EdNet course. The checkout showed the right lines and a total of ₦519,800.
 
 CI still doesn't run because of the GitHub billing block. That doesn't stop pushes, and nothing was lost.
+
+### Reply after a CI or GitHub notice · 2026-12-15 19:19 UTC
+
+GitHub reported five failed CI checks on the PR for commit `974b226`. None of them actually ran: GitHub refused to start each job with "recent account payments have failed or your spending limit needs to be increased." That's the same billing block as before, not a problem with the code.
+
+I already left a comment on the PR about this block, so I haven't posted another and haven't pushed anything new. The same checks all pass locally (PHPUnit, smoke, sign-in, link check, Playwright, PHPStan, CS fixer, lint, architecture, docs drift, axe).
+
+To get CI running again, someone needs to fix the payment or raise the spending limit under **Settings → Billing and plans** on GitHub.
+
+### Reply after a CI or GitHub notice · 2026-12-15 19:19 UTC
+
+Five more CI checks failed on the PR, this time on commit `5336ff2` (the commit that records reply 69 in `docs/prompt-feedback.md`). As before, none of them ran: GitHub refused to start each one because of the same payment and spending-limit problem.
+
+I haven't commented again, since the PR already has a comment about this, and there's nothing to fix in the code. CI will keep failing on every push until the payment or spending limit is sorted under **Settings → Billing and plans** on GitHub.
+
+---
+
+## PL-073
+
+**Prompt** (2026-12-15 19:26 UTC):
+
+> show me screenshots of the specialists tab and buy boxes
+
+### Reply · 2026-12-15 19:26 UTC
+
+Here are five screenshots from the running site, with the price for each in its default choice:
+
+1. **Specialists tab (desktop):** the six "What you get" cards, then "Book a specialist programme" with two programmes. Both default to 4 hours × 1 month: the dyscalculia one is ₦15,000 an hour, so ₦60,000, and the Olympiad and gifted maths one is ₦20,000 an hour, so ₦80,000. Each card shows the hour buttons (2–12), 1 or 3 months, and "Add to cart".
+2. **Specialists on a phone:** the same card stacked in one column.
+3. **TechKids course (App Design):** a ₦30,000 one-off fee ("yours to keep") with "Add to cart", inside the "Price and access" card.
+4. **Resource Hub item (JSS 1 Maths eWorkbook):** 3, 6 or 12 months at ₦1,500, ₦2,700 (save 10%) and ₦4,800 (save 20%).
+5. **EdNet course (Assessment for Learning), for a signed-in teacher without access:** a compact box with 3, 6 or 12 months at ₦5,000, ₦9,000 and ₦16,000.
+
+In each box, the price changes as soon as you pick an option, and it follows the currency menu.
+
+One small thing I noticed: the cards say "3 place(s) left". Shall I change that to proper plurals ("1 place left", "3 places left")?
+
+---
+
+## PL-074
+
+**Prompt** (2026-12-15 20:14 UTC):
+
+> Fix place plurals
+
+### Reply · 2026-12-15 20:14 UTC
+
+The specialist cards now say "3 places left", or "1 place left" when there's only one. This is pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1) in commit `456f403`.
+
+I removed the same "(s)" wording in a few other places customers see:
+- **Cart heading:** "4 items" or "1 item"
+- **Cart icon in the social bar:** the screen-reader label now says "Your cart, 1 item" or "Your cart, 4 items"
+- **Resource Hub card on /pricing:** "1 item to buy on its own" or "N items…"
+- **eTutor and mentoring month menus:** "1 month" or "3 months"
+- **TechKids track cards:** "N courses" (this only shows when a track has more than one course)
+
+To do this I added a small `t_count()` helper, so any future count label can have a one-item wording too.
+
+Unit tests, the smoke test, the sign-in test, PHPStan, lint, the code-style check and the architecture check all pass.
+
+I left one "(s)" as it is: the description on mentoring invoices ("4 h/month × 1 month(s) at …"). It's part of the receipt record rather than shop copy, and changing it would only affect new invoices.
+
+### Reply after a CI or GitHub notice · 2026-12-15 20:18 UTC
+
+The MySQL 8.4 compatibility check failed on the PR for commit `456f403`, but it never ran. GitHub refused to start the job because of the same payment and spending-limit problem as before.
+
+There's nothing to fix in the code, and the PR already has a comment about this, so I haven't commented again. CI will keep failing on every push until the payment or spending limit is sorted under **Settings → Billing and plans** on GitHub.
+
+### Reply after a CI or GitHub notice · 2026-12-15 20:18 UTC
+
+The other four CI checks for commit `456f403` also failed without running: static analysis, PHPUnit, lint and the secret scan. GitHub refused to start each one because of the same payment and spending-limit problem.
+
+All of them passed when I ran them locally before pushing, so there's nothing to fix in the code. The PR already has a comment about this, so I haven't commented again.
+
+### Reply after a CI or GitHub notice · 2026-12-15 21:09 UTC
+
+The local Docker daemon was stopped after two hours, the longest a background task can run here. That means the local test database is down. It already had the maximum time limit, so I haven't restarted it.
+
+All the work is committed and pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1), so nothing is lost. If you need more local checks or screenshots, I'll start Docker and the database again first.
+
+---
+
+## PL-075
+
+**Prompt** (2026-12-15 21:25 UTC):
+
+> Now ensure the demo pages and dashboards have some good content enough to show how most features work for the various users.
+>
+> Then for the mentoring of students ensure it covers topics on skill, talent, career choices, course or field selection and other developmental areas ( with strength discovery, planning the needed training, opportunities and so on. 
+>
+> Now ensure the lessons start from subject diary
+
+_No finished reply recorded._
+
+### Reply · 2026-12-15 23:27 UTC
+
+All three parts are built, tested and pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1), and the PR description is updated.
+
+**1. Demo content for every role**
+- **Game manager, sponsor and safeguarding** had 16 placeholder pages. They now show real data with working actions:
+  - Game manager: puzzles (switch on and off), quests, words, leagues, tournaments, seasons, contests, integrity flags (clear or disqualify) and ratings.
+  - Sponsor: overview, seats, prizes, and an impact report with a CSV download. Any count under 5 shows as "fewer than 5".
+  - Safeguarding: a moderation queue (approve or remove) and AI review of flagged conversations.
+- **New sample data**, all labelled "(demo)" or "Sample":
+  - Teacher and tutor: lesson plans and assignments.
+  - Author: drafts and items in review.
+  - Sponsor: a sample sponsor with seats at the Academy and the Club, plus 5 prizes.
+  - Safeguarding: 2 posts waiting for moderation and one flagged AI conversation.
+  - Mentoring: an active subscription with a full growth plan.
+- **What stays empty:** queues that should be empty in a clean demo, such as disputes, identity checks and refunds.
+- **Where to look:** `docs/demo-accounts.md` lists what each account now shows, with new walkthroughs D16–D19.
+
+**2. Mentoring for development**
+- **Development areas:** a programme now names the areas it covers, and each area lists its topics. The areas are:
+  - strengths and talent
+  - skills
+  - career choices
+  - course or field selection
+  - study and learning
+  - confidence and wellbeing
+  - leadership
+- **Growth plan for each mentee:** the mentor opens it from Tutor → Mentoring → **Open growth plan**. It holds:
+  - **Strength discovery:** eight strength areas, each rated 1–5 with evidence.
+  - The mentee's interests and aspirations, and the areas to focus on.
+  - **Steps:** training, opportunities, activities, reading and milestones, each with a due date and a status.
+- **Who sees it:** the mentor edits the plan. The family sees it read-only from Parent → Mentoring, and the learner sees it under **My growth plan**.
+
+**3. Lessons start from the subject diary**
+- **The diary comes first:** each StudyMate subject page now opens with it.
+  - It runs over three terms of weekly lessons, and each term ends with a revision week and a test week.
+  - Each week shows Done, This week, Open, Locked (not in the learner's plan) or Coming soon, with a **Start lesson** button.
+- **Lesson pages** show "Subject diary · Term X · Week Y", links to the previous and next lessons, and "Back to the diary".
+- **Your choices:**
+  - A subject can set its own terms in its `subject.json`. Otherwise topics are split evenly across the three terms.
+  - Lessons are not forced into order: "This week" is simply the first lesson the learner hasn't read yet. If you want a strict order, I can add it.
+
+**Checks**
+- All checks pass:
+  - PHPUnit (985 tests) and the sign-in smoke test, which now includes growth-plan checks
+  - the smoke test and the link check (190 URLs)
+  - Playwright (17 tests)
+  - PHPStan, the code-style fixer and lint
+  - the architecture and docs-drift checks
+  - the accessibility scan on all 24 new or rebuilt pages
+- Migrations 249 and 250 also ran cleanly on a fresh database.
+- GitHub CI is still blocked by the account billing problem, not by the code.
