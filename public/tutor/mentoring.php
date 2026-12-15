@@ -41,6 +41,12 @@ dashboard_page('/tutor/mentoring', function (array $user): void {
         view('partials/field', ['name' => 'title', 'label' => t('mentoring.title'), 'errors' => $errors, 'old' => $form, 'required' => true]);
         view('partials/field', ['name' => 'audience', 'label' => t('mentoring.audience'), 'type' => 'select', 'options' => t_list('mentoring.audiences'), 'errors' => $errors, 'old' => $form]);
         view('partials/field', ['name' => 'subject', 'label' => t('mentoring.subject'), 'errors' => $errors, 'old' => $form]);
+      ?>
+      <fieldset class="field"><legend><?= e(t('mentoring.areas_title')) ?></legend><p class="field__hint"><?= e(t('mentoring.areas_hint')) ?></p>
+        <?php $picked = isset($form['areas']) ? (is_array($form['areas']) ? $form['areas'] : mentoring_offer_areas($form)) : ['academic'];
+        foreach (t_list('mentoring.areas') as $ak => $a): ?><label class="check"><input type="checkbox" name="areas[]" value="<?= e($ak) ?>"<?= in_array($ak, $picked, true) ? ' checked' : '' ?>> <?= e($a['title']) ?> <small class="muted">— <?= e($a['text']) ?></small></label><?php endforeach; ?>
+        <?php if (isset($errors['areas'])): ?><p class="field__error"><?= e($errors['areas']) ?></p><?php endif; ?></fieldset>
+      <?php
         view('partials/field', ['name' => 'description', 'label' => t('mentoring.description'), 'type' => 'textarea', 'errors' => $errors, 'old' => $form, 'required' => true, 'hint' => t('mentoring.description_hint')]);
         view('partials/field', ['name' => 'hourly_rate', 'label' => t('mentoring.hourly_rate'), 'type' => 'number', 'errors' => $errors, 'old' => $form, 'required' => true]);
         view('partials/field', ['name' => 'session_minutes', 'label' => t('mentoring.session_minutes'), 'type' => 'select', 'options' => $minutes, 'errors' => $errors, 'old' => $form + ['session_minutes' => '60']]);
@@ -50,13 +56,15 @@ dashboard_page('/tutor/mentoring', function (array $user): void {
       <button class="btn btn--primary" type="submit"><?= e(t('mentoring.save')) ?></button></form>
     <?php if ($offers !== []): ?><ul class="list-plain">
       <?php foreach ($offers as $o): ?><li class="row-card"><span><strong><?= e($o['title']) ?></strong> · <?= e(t('mentoring.audiences.' . $o['audience'])) ?><br>
+        <?php foreach (mentoring_offer_areas($o) as $ak): ?><span class="chip"><?= e(t('mentoring.areas.' . $ak . '.title')) ?></span> <?php endforeach; ?><br>
         <small class="muted"><?= e(t('mentoring.per_hour', ['amount' => format_money((int) $o['hourly_rate_minor'])])) ?> · <?= e(t('mentoring.mentees_n', ['n' => $o['mentees'], 'max' => $o['max_mentees']])) ?></small></span>
         <span><span class="chip"><?= e(t('mentoring.offer_statuses.' . $o['status'])) ?></span> <a class="btn btn--ghost btn--sm" href="/tutor/mentoring?edit=<?= e($o['id']) ?>#programme"><?= e(t('mentoring.edit')) ?></a></span></li><?php endforeach; ?></ul><?php endif; ?></section>
 
   <section class="panel" id="mentees"><h2 class="panel__title"><?= e(t('mentoring.mentees')) ?></h2>
     <?php if ($subs === []): ?><p class="muted"><?= e(t('mentoring.no_mentees')) ?></p><?php endif; ?>
     <ul class="list-plain"><?php foreach ($subs as $s): $sid = substr($s['id'], -8); $left = mentoring_minutes_bought($s) - (int) $s['minutes_done'] - (int) $s['minutes_booked']; ?>
-      <li class="row-card row-card--block"><p><strong><?= e((string) $s['learner_name']) ?></strong> · <?= e($s['title']) ?> <span class="chip"><?= e(t('mentoring.statuses.' . $s['status'])) ?></span></p>
+      <li class="row-card row-card--block"><p><strong><?= e((string) $s['learner_name']) ?></strong> · <?= e($s['title']) ?> <span class="chip"><?= e(t('mentoring.statuses.' . $s['status'])) ?></span>
+          <a class="btn btn--secondary btn--sm" href="/tutor/growth-plan?sub=<?= e($s['id']) ?>"><?= icon('target') ?> <?= e(t('mentoring.plan_open')) ?></a></p>
         <p class="muted"><?= e(t('mentoring.hours_used', ['used' => round((int) $s['minutes_done'] / 60, 1), 'booked' => round((int) $s['minutes_booked'] / 60, 1), 'of' => (int) $s['hours_per_month'] * (int) $s['months']])) ?> · <?= e(t('market.ends', ['date' => format_date((string) $s['ends_on'])])) ?></p>
         <?php if ($s['needs_note']): ?><p><strong><?= e(t('mentoring.needs_note')) ?>:</strong> <?= e($s['needs_note']) ?></p><?php endif; ?>
         <?php if ($s['status'] === 'active' && $left > 0): ?>

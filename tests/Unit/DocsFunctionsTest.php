@@ -41,7 +41,17 @@ final class DocsFunctionsTest extends TestCase
         if ($placeholder !== null) {
             $this->assertFalse(docs_path_is_built($placeholder), "scaffold placeholder ($placeholder)");
         }
-        $this->assertFalse(docs_path_is_built('public/game-manager/index.php'), 'dashboard shell');
+        $shell = null;   // a dashboard page still waiting for its body, if any are left
+        foreach (glob(IQS_ROOT . '/public/*/*.php') ?: [] as $f) {
+            if (str_contains((string) file_get_contents($f), 'DASHBOARD PLACEHOLDER')) {
+                $shell = substr($f, strlen(IQS_ROOT) + 1);
+                break;
+            }
+        }
+        if ($shell !== null) {
+            $this->assertFalse(docs_path_is_built($shell), 'dashboard shell');
+        }
+        $this->assertTrue(docs_path_is_built('public/game-manager/index.php'), 'a built console page');
         foreach (array_merge(glob(IQS_ROOT . '/scripts/*.sh') ?: [], glob(IQS_ROOT . '/scripts/*.js') ?: []) as $f) {
             if (str_contains((string) file_get_contents($f), 'STATUS:  PLACEHOLDER')) {   // a script still waiting to be written
                 $this->assertFalse(docs_path_is_built('scripts/' . basename($f)), 'script placeholder');

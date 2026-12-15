@@ -1414,7 +1414,7 @@ public/techkids/courses.php	page	0	0.6	TechKids course library by tier and age, 
 public/techkids/index.php	page	0	0.6	TechKids landing page
 public/tutor/index.php	page	4	4.x	Tutor home: marketplace eligibility, learners, earnings
 public/tutor/listing.php	page	4	4.x	Live tutoring listing: exams, subjects, monthly rate, capacity
-public/tutor/mentoring.php	page	4	4.x	Premium per-hour mentoring for special students: apply (platinum and gold tutors, admin-approved), programmes, mentees, sessions paid from escrow
+public/tutor/mentoring.php	page	4	4.x	Premium per-hour mentoring: apply (platinum and gold tutors, admin-approved), programmes by development area, mentees with growth plans, sessions paid from escrow
 public/tutor/payouts.php	page	4	4.x	Earnings: escrow held and released per delivered class, payouts, subject royalties, bank account
 public/tutor/reviews.php	page	4	4.x	Ratings and reviews from parents
 public/tutor/schedule.php	page	4	4.x	Availability and schedule
@@ -1891,3 +1891,21 @@ tests/Feature/Pages/Admin_TestimonialsPageTest.php	test	0	0.10	Feature test for 
 templates/partials/buy-box.php	template	0	0.9	Add-to-cart box for a TechKids course, EdNet course, resource or specialist programme (term or hours, price, In your cart)
 templates/partials/specialist-programmes.php	template	0	0.9	EdNet Specialists: open hourly programmes with a buy box each
 tests/Feature/Pages/BuyBoxPagesTest.php	test	0	0.9	Feature test: Add to cart on each offer's page and the specialists list
+database/migrations/249_create_ol_sponsor_seats_prizes.sql	migration	3	3.x	Sponsor members, funded seats per school or club, and Olympiad prizes
+database/migrations/250_create_en_dev_plans.sql	migration	4	4.x	Mentoring development areas on programmes; growth plans (strengths, interests, focus) and plan items (goals, training, opportunities, milestones)
+includes/console_functions.php	include	2	2.x	Staff consoles: game manager (puzzles, quests, words, leagues, tournaments, seasons, contests, fair play, ratings), sponsor seats, prizes and impact, moderation and AI review
+lang/en/console.php	lang	2	2.x	Translations (en) — staff consoles
+public/tutor/growth-plan.php	page	4	4.x	A mentee's growth plan: strength discovery, interests and hopes, focus areas, goals, training, opportunities and milestones
+public/parent/growth-plan.php	page	4	4.x	Read the growth plan the mentor keeps for your child
+public/learn/growth.php	page	4	4.x	My growth plan: strengths, goals and next steps, kept by my mentor
+public/handlers/dev-plan.php	handler	4	4.x	POST handler: growth plan profile, add a step, change a step's status
+public/handlers/game-manager.php	handler	2	2.x	POST handler: switch a puzzle on or off, decide a fair-play flag
+public/handlers/moderation.php	handler	3	3.4	POST handler: approve or remove a held EdNet post
+public/handlers/sponsor-impact.php	handler	3	3.x	GET handler: sponsor impact report as CSV (totals only)
+templates/partials/dev-plan.php	template	4	4.x	Growth plan, read-only: strengths, focus areas and the plan's steps
+database/seeds/demo/tutoring_samples_growth_plan.sql	seed	4	4.x	Demo development areas, a Future pathways programme and Tolu's growth plan with sessions
+database/seeds/demo/olympiad_sponsor_consoles.sql	seed	3	3.x	Demo Olympiad season, sponsor with seats and prizes, held EdNet posts, an AI helper safety event
+database/seeds/demo/teaching_samples.sql	seed	3	3.x	Demo lesson plans for the teacher and tutor and open assignments in Tolu's class
+database/seeds/demo/authoring_samples.sql	seed	1	1.1	Demo author drafts, items in review and work to review
+tests/Unit/SubjectDiaryTest.php	test	1	1.2	Unit tests for the StudyMate subject diary
+tests/Unit/ConsoleFunctionsTest.php	test	2	2.x	Unit tests for includes/console_functions.php

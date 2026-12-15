@@ -3741,6 +3741,85 @@ INSERT IGNORE INTO mkt_testimonials (id, page, audience, quote, who, place, is_s
 ('6a1d0c4e-2b7f-5c31-8e90-1f4a7b2c3d05', 'ednet', 'students', 'I built my first game in Scratch and showed it to my class. Now I am starting Python.', 'Primary 6 TechKids learner', 'Enugu', 1, 20),
 ('6a1d0c4e-2b7f-5c31-8e90-1f4a7b2c3d06', 'ednet', 'students', 'Daily puzzles and chess with friends make revision feel like a game.', 'JSS 3 MindGames player', 'Kano', 1, 30);
 
+-- 249_create_ol_sponsor_seats_prizes
+CREATE TABLE IF NOT EXISTS ol_sponsor_members (
+  sponsor_id CHAR(36) NOT NULL,
+  user_id CHAR(36) NOT NULL,
+  role VARCHAR(10) NOT NULL DEFAULT 'manager' CHECK (role IN ('manager','viewer')),
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (sponsor_id, user_id),
+  KEY ix_olsm_user (user_id)
+);
+
+CREATE TABLE IF NOT EXISTS ol_sponsor_seats (
+  id CHAR(36) PRIMARY KEY,
+  sponsor_id CHAR(36) NOT NULL,
+  org_id CHAR(36) NOT NULL,
+  plan_code VARCHAR(40) NOT NULL DEFAULT 'plan.pro',
+  seats SMALLINT NOT NULL CHECK (seats > 0),
+  seats_used SMALLINT NOT NULL DEFAULT 0,
+  starts_on DATE NOT NULL,
+  ends_on DATE NOT NULL,
+  note VARCHAR(300) NOT NULL DEFAULT '',
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  KEY ix_olss_sponsor (sponsor_id),
+  KEY ix_olss_org (org_id)
+);
+
+CREATE TABLE IF NOT EXISTS ol_prizes (
+  id CHAR(36) PRIMARY KEY,
+  sponsor_id CHAR(36) NOT NULL,
+  contest_id CHAR(36) NOT NULL,
+  place_label VARCHAR(40) NOT NULL,
+  description VARCHAR(300) NOT NULL,
+  value_minor BIGINT NOT NULL DEFAULT 0,
+  status VARCHAR(10) NOT NULL DEFAULT 'offered' CHECK (status IN ('offered','awarded','delivered')),
+  winner_public_name VARCHAR(60) NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  KEY ix_olp_sponsor (sponsor_id),
+  KEY ix_olp_contest (contest_id)
+);
+
+-- 250_create_en_dev_plans
+ALTER TABLE en_mentor_offers ADD COLUMN areas VARCHAR(300) NOT NULL DEFAULT '[]' AFTER subject;
+
+CREATE TABLE IF NOT EXISTS en_dev_plans (
+  id CHAR(36) PRIMARY KEY,
+  subscription_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
+  tutor_user_id CHAR(36) NOT NULL,
+  focus_areas VARCHAR(300) NOT NULL DEFAULT '[]',
+  strengths VARCHAR(1000) NOT NULL DEFAULT '{}',
+  strengths_note VARCHAR(1000) NOT NULL DEFAULT '',
+  interests VARCHAR(500) NOT NULL DEFAULT '',
+  aspirations VARCHAR(500) NOT NULL DEFAULT '',
+  status VARCHAR(10) NOT NULL DEFAULT 'active' CHECK (status IN ('active','completed')),
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  UNIQUE KEY ux_edp_sub (subscription_id),
+  KEY ix_edp_learner (learner_id),
+  KEY ix_edp_tutor (tutor_user_id)
+);
+
+CREATE TABLE IF NOT EXISTS en_dev_plan_items (
+  id CHAR(36) PRIMARY KEY,
+  plan_id CHAR(36) NOT NULL,
+  kind VARCHAR(12) NOT NULL CHECK (kind IN ('goal','training','opportunity','milestone')),
+  area VARCHAR(20) NOT NULL,
+  title VARCHAR(160) NOT NULL,
+  detail VARCHAR(600) NOT NULL DEFAULT '',
+  provider VARCHAR(120) NOT NULL DEFAULT '',
+  due_on DATE NULL,
+  status VARCHAR(8) NOT NULL DEFAULT 'todo' CHECK (status IN ('todo','doing','done','missed')),
+  sort_order SMALLINT NOT NULL DEFAULT 0,
+  created_by CHAR(36) NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  KEY ix_edpi_plan (plan_id, kind, sort_order)
+);
+
 -- Mark these migrations as applied
 INSERT INTO sys_migrations (version, name, checksum) VALUES
   ('001', '001_create_sys_migrations', '5abb5fc363557394c78e7a0c7678f5b588d6bd4ff8998f158affb8f20e6258f4'),
@@ -3990,4 +4069,6 @@ INSERT INTO sys_migrations (version, name, checksum) VALUES
   ('245', '245_alter_bil_invoice_lines_techkids', '19807aaaf4440295b1ea293133399749fc1be10a4532cde6b83ace57acd4df42'),
   ('246', '246_create_ntf_announcements', 'aec7603b238eb157ed87339d562bdc11a084449511ecca70d5c8639b01f986b2'),
   ('247', '247_update_launch_announcement', 'b22f9a6d562d185cb56965654ea9c1aecf326dbe7972b22d995c9e8bc67f5203'),
-  ('248', '248_create_mkt_testimonials', '54a38e05ca468261c112d3348977d102de05e47edda4ea0f40d9ed3643791a5e');
+  ('248', '248_create_mkt_testimonials', '54a38e05ca468261c112d3348977d102de05e47edda4ea0f40d9ed3643791a5e'),
+  ('249', '249_create_ol_sponsor_seats_prizes', '0773281cc810c6379b8a81def8ee609e56020464c9ad773d2a0649f1deaef7c3'),
+  ('250', '250_create_en_dev_plans', '3c509bd2696670a19318a42a28584886f504fb08e0605666e259d2cb70707337');

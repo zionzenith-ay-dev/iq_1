@@ -4,7 +4,7 @@
 
 > What every page shows and does, who can open it, and what it is built from — read from each page's header comment and code. Related: [workflows.md](./workflows.md) · [dashboards.csv](./dashboards.csv) · [functionality-summary.md](./functionality-summary.md) · [progress-tracking.md](./progress-tracking.md)
 
-**277 pages:** 255 ✅ built · 16 ◐ working shell (tools coming) · 6 ⬜ placeholder.
+**280 pages:** 274 ✅ built · 0 ◐ working shell (tools coming) · 6 ⬜ placeholder.
 
 Every page uses the layout for its role (public header and footer, the sign-in card, or the dashboard with the role menu), escapes output with `e()`, needs no inline script or style, and has a feature test in `tests/Feature/Pages/` (dashboard pages also in `tests/Feature/DashboardPagesTest.php`). Building blocks are `templates/partials/*` and `templates/sections/*`; see them all at `/admin/ui`.
 
@@ -12,12 +12,12 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 
 - [Public, sign-in and checkout](#public-sign-in-and-checkout) (82)
 - [Account](#account) (9)
-- [Learner](#learner) (31)
+- [Learner](#learner) (32)
 - [MindGames](#mindgames) (12)
-- [Parent](#parent) (14)
+- [Parent](#parent) (15)
 - [Teacher and EdNet](#teacher-and-ednet) (24)
 - [School](#school) (14)
-- [Tutor](#tutor) (9)
+- [Tutor](#tutor) (10)
 - [Author](#author) (11)
 - [Judge](#judge) (4)
 - [Sponsor](#sponsor) (4)
@@ -136,6 +136,7 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | `/learn/examprep/cbt` | ✅ | CBT simulator (/learn/examprep/cbt?session=&q=): one question at a time with a question navigator, flags and a countdown to the server deadline. Every move saves the answer; time running out marks the mock with what was saved. Works without JavaScript (the countdown is the only enhancement) | learner | dashboard | — | `/handlers/examprep-cbt-save` | 2.1 |
 | `/learn/examprep/mocks` | ✅ | ExamPrep mocks for one exam (/learn/examprep/mocks?exam=): what the mock contains, the rules, start or resume, and past sittings with their reports | learner | dashboard | — | `/handlers/examprep-cbt-start` | 2.1 |
 | `/learn/examprep/report` | ✅ | Mock report (/learn/examprep/report?session=): score, time used, readiness, results by subject, topics to revise (links to their lessons) and every question with the right answer and explanation | learner | dashboard | — | — | 2.1 |
+| `/learn/growth` | ✅ | My growth plan (/learn/growth): the learner's own read-only view of the plan their mentor keeps (PL-071): what they are good at, what they hope for, and the next steps. No links out and nothing to buy (child-safe) | learner | dashboard | dev-plan, empty-state | — | 4.x |
 | `/learn/olympiad` | ✅ | Olympiad (/learn/olympiad): daily challenge with streak; contests for the learner's age group grouped as the annual Olympiad (qualifiers and final), special competitions and practice rounds; results and certificates | learner | dashboard | — | `/handlers/olympiad-daily`, `/handlers/olympiad-register` | 3.1 |
 | `/learn/olympiad/contest` | ✅ | Contest (/learn/olympiad/contest?id=…): secure mode — one attempt, server timer, answers saved and marked on the server; result with answers after finishing | learner | dashboard | — | `/handlers/olympiad-contest` | 3.1 |
 | `/learn/reports` | ✅ | Learner: my reports (/learn/reports?type=&days=). Children see their own study, MindGames and Olympiad reports; only an adult learner (18) can share | learner | dashboard | report, report-controls | — | 1.5 |
@@ -144,12 +145,12 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | `/learn/studymate/diagnostic` | ✅ | StudyMate placement test (/learn/studymate/diagnostic?level=&subject=): one question from each lesson topic; topics answered right are marked as known and the learner's roadmap for the subject is built from the result. Elementary (&stage=p1-2\|p3-4\|p5-6): a gap check for a class group — the group and the groups before it, so gaps from earlier classes come first on the roadmap. Without a subject: choose one | learner | dashboard | band-theme | `/handlers/studymate-diagnostic-submit` | 1.2 |
 | `/learn/studymate/helper` | ✅ | Study helper (/learn/studymate/helper?level=&subject=&topic=&q=): Socratic hints for practice questions (8+), and questions about a topic for 12–17 when a guardian has switched it on; never answers | learner | dashboard | — | `/handlers/ai-helper` | 2.3 |
 | `/learn/studymate/labs` | ✅ | Labs (/learn/studymate/labs, ?lab=slug): interactive labs for the learner's level, drawn on the server and checked straight away | learner | dashboard | lab | — | 1.2 |
-| `/learn/studymate/lesson` | ✅ | StudyMate lesson (/learn/studymate/lesson?level=&subject=&topic=): explanation, worked example, key points | learner | dashboard | band-theme | `/handlers/studymate-lesson-complete` | 1.2 |
+| `/learn/studymate/lesson` | ✅ | StudyMate lesson (/learn/studymate/lesson?level=&subject=&topic=): opened from the subject diary (term and week shown, previous and next diary lessons); explanation, worked example, key points | learner | dashboard | band-theme | `/handlers/studymate-lesson-complete` | 1.2 |
 | `/learn/studymate/practice` | ✅ | StudyMate practice (/learn/studymate/practice?level=&subject=&topic=&round=): a topic's questions with hints, answered in rounds of 5 and marked with explanations; ≥ 80% in a round masters the topic. Without a topic: topics to practise next | learner | dashboard | band-theme | `/handlers/studymate-practice-submit` | 1.2 |
 | `/learn/studymate/quiz` | ✅ | StudyMate end-of-topic quiz (/learn/studymate/quiz?level=&subject=&topic=): 8–10 new questions on the whole topic, no hints, marked with explanations; ≥ 80% passes. Best and last scores: sm_quiz_results | learner | dashboard | band-theme | `/handlers/studymate-quiz-submit` | 1.2 |
 | `/learn/studymate/review` | ✅ | StudyMate spaced review (/learn/studymate/review): practice questions come back when they are due (Leitner boxes 1–5: 1, 3, 7, 14 and 30 days); right answers move up a box, wrong ones go back to box 1 | learner | dashboard | band-theme | `/handlers/studymate-review-submit` | 1.2 |
 | `/learn/studymate/roadmap` | ✅ | My roadmaps (/learn/studymate/roadmap): one plan per subject (read the lesson, then master the practice), built from a placement test or from the first topic; steps tick off from topic progress | learner | dashboard | — | `/handlers/studymate-roadmap-create` | 1.2 |
-| `/learn/studymate/subject` | ✅ | StudyMate subject (/learn/studymate/subject?level=&subject=): outcomes, topics with status and next step. Elementary topics are grouped by class group (Primary 1–2, 3–4, 5–6) with progress and a gap check for each group | learner | dashboard | plan-includes | — | 1.2 |
+| `/learn/studymate/subject` | ✅ | StudyMate subject (/learn/studymate/subject?level=&subject=): outcomes, topics with status and next step. Lessons start from the subject diary (PL-071): term by term, week by week, with a revision week and a test week per term. Elementary topics are grouped by class group (Primary 1–2, 3–4, 5–6) with progress and a gap check for each group | learner | dashboard | plan-includes | — | 1.2 |
 | `/learn/studymate/tutor-subjects` | ✅ | Learner: subjects by IQSkool tutors (/learn/studymate/tutor-subjects). Elite and Genius plans (and Family Plus) | learner | dashboard | — | `/handlers/tutor-unit-complete` | 4.x |
 | `/learn/techkids` | ✅ | Learner TechKids (/learn/techkids?all=1): my courses with progress, then courses for my age (or all) with plan tier, ages, length and whether the full course is published. Module 1 of every course is free | learner | dashboard | — | — | 1.3 |
 | `/learn/techkids/course` | ✅ | TechKids course (/learn/techkids/course?slug=&m=): overview (outcomes, modules, projects) or one module (lessons with code, a challenge and a 3-question quiz). Module 1 free; the rest open once the course is bought — TechKids courses are premium add-ons with a one-off fee (cart: /handlers/cart → /cart → /checkout?type=cart) | learner | dashboard | band-theme | `/handlers/cart`, `/handlers/techkids-quiz-submit` | 1.3 |
@@ -192,6 +193,7 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | `/parent/devices` | ✅ | Parent: trusted devices for child sign-in (/parent/devices). Trust this browser, see and remove devices | parent | dashboard | field | `/handlers/device-revoke`, `/handlers/trust-device` | 0.7 |
 | `/parent/escrow` | ✅ | Payments held (/parent/escrow): what the family paid for tutoring, eTutoring and mentoring is held by IQSkool and released to the educator one delivered class at a time. Families see each class released, can raise a problem within the dispute window, and see what came back for classes not delivered | parent | dashboard | — | `/handlers/escrow-dispute` | 4.x |
 | `/parent/etutoring` | ✅ | Each child’s eTutoring (/parent/etutoring): for each child, the educators they joined through an eTutor link, their direct eTutoring classes (pay for a waiting place, see this month's lessons delivered against those promised, homework, join a live lesson, rate the month), the open classes of their educators, and IQSkool's class catalogue by level band (cohort, private and special-needs classes at IQSkool prices) | parent | dashboard | etutor-learner | `/handlers/etutor-subscribe` | 2.4 |
+| `/parent/growth-plan` | ✅ | Growth plan (/parent/growth-plan?sub=): the family's read-only view of the plan the mentor keeps for their child (PL-071): strengths, interests and hopes, focus areas, goals, training, opportunities and milestones | parent | dashboard | dev-plan, empty-state | — | 4.x |
 | `/parent/mentoring` | ✅ | Mentoring (/parent/mentoring?audience=): premium one-to-one mentoring by approved platinum and gold EdNet tutors for children with special educational needs, gifted children, intensive exam coaching, and career or study-skills mentoring. Billed per hour (hours per month × 1 or 3 months), paid upfront and held in escrow; unused hours come back | parent | dashboard | field | `/handlers/mentoring-session`, `/handlers/mentoring-subscribe` | 4.x |
 | `/parent/reports` | ✅ | Parent reports (/parent/reports?child=&type=study\|mindgames\|olympiad&days=): view each child's study, MindGames and Olympiad reports, print them, and create or turn off read-only share links | parent | dashboard | field, report, report-controls | `/handlers/report-share`, `/handlers/report-share-revoke` | 1.5 |
 | `/parent/tutors` | ✅ | Find a tutor (/parent/tutors?child=&exam=&subject=&months=): match a child with top-appraised tutors for any exam, book for 3 or 6 months and pay upfront; see existing bookings | parent | dashboard | field | `/handlers/booking-create`, `/handlers/tutor-session-cancel`, `/handlers/tutor-session-rate` | 4.x |
@@ -250,6 +252,7 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | URL | Status | Shows and does | Who | Layout | Built from | Posts to | Step |
 |---|---|---|---|---|---|---|---|
 | `/tutor` | ✅ | Tutor home (/tutor): marketplace eligibility (appraisal rank and required courses), tier perks, learners and earnings at a glance | tutor | dashboard | — | — | 4.x |
+| `/tutor/growth-plan` | ✅ | Growth plan (/tutor/growth-plan?sub=): the mentor's working plan for one mentee (PL-071). Strength discovery across eight domains (scored 1–5 with evidence), interests and hopes, focus areas (academic, skills, talent, career choices, course and field selection, study habits, character, wellbeing), then goals, the training needed, opportunities to aim for and milestones, each with an area, a due date and a status. Families and the learner read it | tutor | dashboard | dev-plan, empty-state, field | `/handlers/dev-plan` | 4.x |
 | `/tutor/listing` | ✅ | Tutor listing (/tutor/listing): exams, subjects, monthly rate, sessions and capacity; go live when eligible | tutor | dashboard | field | `/handlers/tutor-listing-save` | 4.x |
 | `/tutor/mentoring` | ✅ | Mentoring (/tutor/mentoring): premium per-hour mentoring for special students, open only to platinum and gold EdNet tutors an admin has approved. Apply; once approved, create programmes (audience, hourly rate, session length, places), schedule sessions within the hours each family bought, and complete them with notes — each completed session is paid from escrow after the family's dispute window | tutor | dashboard | field | `/handlers/mentoring-apply`, `/handlers/mentoring-offer`, `/handlers/mentoring-session` | 4.x |
 | `/tutor/payouts` | ✅ | Tutor earnings (/tutor/payouts): money held in escrow for classes still to teach, classes delivered and waiting for the family's dispute window, payouts and their status, subject royalties, the identity check (KYC) and the bank account payouts go to | tutor | dashboard | earnings, payout-setup | — | 4.x |
@@ -288,10 +291,10 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 
 | URL | Status | Shows and does | Who | Layout | Built from | Posts to | Step |
 |---|---|---|---|---|---|---|---|
-| `/sponsor` | ◐ | Funded seats, prizes and impact | sponsor | dashboard | — | — | 3.1 |
-| `/sponsor/impact` | ◐ | Impact report (aggregated, no child data) | sponsor | dashboard | — | — | 3.1 |
-| `/sponsor/prizes` | ◐ | Olympiad prizes | sponsor | dashboard | — | — | 3.1 |
-| `/sponsor/seats` | ◐ | Seats you fund and where they go | sponsor | dashboard | — | — | 3.1 |
+| `/sponsor` | ✅ | Sponsor home (/sponsor): who you sponsor, seats funded and in use, schools reached, prizes, and shortcuts. Totals only, no child data | sponsor | dashboard | empty-state | — | 3.x |
+| `/sponsor/impact` | ✅ | Impact report (/sponsor/impact): learners reached, lessons, mastery and Olympiad entries in funded schools — totals only, small counts hidden; CSV download | sponsor | dashboard | empty-state, table | — | 3.x |
+| `/sponsor/prizes` | ✅ | Olympiad prizes (/sponsor/prizes): the sponsor's prizes by contest with value, status and the winner's public name | sponsor | dashboard | table | — | 3.x |
+| `/sponsor/seats` | ✅ | Funded seats (/sponsor/seats): Pro seats the sponsor pays for in each school or club, with how many are in use | sponsor | dashboard | table | — | 3.x |
 
 ## Staff
 
@@ -335,21 +338,21 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | `/finance/orders` | ✅ | Orders (/finance/orders, ?invoice=… for one): search invoices, see payment and refunds, request a refund | finance | dashboard | field | `/handlers/admin-refund` | 0.10 |
 | `/finance/payouts` | ✅ | Finance: tutor payouts (/finance/payouts): calculate monthly royalties and eTutor class payouts, approve pending payouts (escrow releases, eTutor months, royalties), then send them — one transfer per educator — through the payout provider (Paystack Transfers, Kuda, or a bank file for manual upload). The person who approves cannot send | finance, admin | dashboard | earnings | `/handlers/etutor-payouts-run`, `/handlers/payouts`, `/handlers/royalties-run` | 4.x |
 | `/finance/refunds` | ✅ | Refunds (/finance/refunds): approve or reject refunds someone else requested; history | finance, admin | dashboard | — | `/handlers/admin-refund` | 0.10 |
-| `/game-manager` | ◐ | Games and competitions overview | game-manager | dashboard | — | — | 2.2 |
-| `/game-manager/contests` | ◐ | Contests | game-manager | dashboard | — | — | 3.1 |
-| `/game-manager/integrity` | ◐ | Fair-play and integrity review | game-manager | dashboard | — | — | 3.1 |
-| `/game-manager/leagues` | ◐ | Weekly leagues | game-manager | dashboard | — | — | 2.2 |
-| `/game-manager/puzzles` | ◐ | Chess puzzles and daily puzzles | game-manager | dashboard | — | — | 2.2 |
-| `/game-manager/quests` | ◐ | Q-Maths, Q-Code and Q-Lang level editor | game-manager | dashboard | — | — | 3.3 |
-| `/game-manager/ratings` | ◐ | Ratings and leaderboards | game-manager | dashboard | — | — | 3.1 |
-| `/game-manager/seasons` | ◐ | Olympiad seasons | game-manager | dashboard | — | — | 3.1 |
-| `/game-manager/tournaments` | ◐ | Tournaments | game-manager | dashboard | — | — | 2.2 |
-| `/game-manager/words` | ◐ | Word-tile dictionaries per band | game-manager | dashboard | — | — | 3.3 |
+| `/game-manager` | ✅ | Game manager home (/game-manager): live numbers, contests and fair-play flags to review, shortcuts | game-manager | dashboard | table | — | 2.x |
+| `/game-manager/contests` | ✅ | Contests (/game-manager/contests): every Olympiad contest with type, subject, status, entries, judges and open flags | game-manager | dashboard | table | — | 2.x |
+| `/game-manager/integrity` | ✅ | Fair play (/game-manager/integrity): contest integrity flags to review (clear, warn or disqualify) and past decisions | game-manager | dashboard | table | `/handlers/game-manager` | 2.x |
+| `/game-manager/leagues` | ✅ | Weekly leagues (/game-manager/leagues): each week's leagues by band and tier with members, promotions and relegations | game-manager | dashboard | table | — | 2.x |
+| `/game-manager/puzzles` | ✅ | Chess puzzles (/game-manager/puzzles): every puzzle with tries and solves; switch one on or off | game-manager | dashboard | table | `/handlers/game-manager` | 2.x |
+| `/game-manager/quests` | ✅ | Quest levels (/game-manager/quests): Q-Maths worlds, Q-Code levels and Q-Lang decks with players, average stars (the difficulty curve) and completions | game-manager | dashboard | table | — | 2.x |
+| `/game-manager/ratings` | ✅ | Ratings (/game-manager/ratings): each game pool's players, average and peak rating, and its top ten by public name | game-manager | dashboard | table | — | 2.x |
+| `/game-manager/seasons` | ✅ | Olympiad seasons (/game-manager/seasons): each season's dates and its contests in calendar order; special contests listed apart | game-manager | dashboard | table | — | 2.x |
+| `/game-manager/tournaments` | ✅ | Tournaments (/game-manager/tournaments): weekly Q-Maths sprints and other tournaments with entries, finishers and the best score | game-manager | dashboard | table | — | 2.x |
+| `/game-manager/words` | ✅ | Word lists (/game-manager/words): the child-safe game word list by length with examples, and reviewed per-band lists | game-manager | dashboard | table | — | 2.x |
 | `/safeguarding` | ✅ | Safeguarding queue (/safeguarding): open reports by risk with response-time timers | safeguarding | dashboard | sg-queue | — | 0.10 |
-| `/safeguarding/ai-review` | ◐ | AI tutor safety flags | safeguarding | dashboard | — | — | 2.3 |
+| `/safeguarding/ai-review` | ✅ | AI helper safety (/safeguarding/ai-review): safety events by category, recent events with the (scrubbed, pseudonymous) conversation, and learner feedback on answers | safeguarding | dashboard | table | — | 3.x |
 | `/safeguarding/consents` | ✅ | Consents (/safeguarding/consents?q=…): look up a child's consent records (audited) and withdraw one after a dispute | safeguarding | dashboard | field | `/handlers/safeguarding-action` | 0.10 |
 | `/safeguarding/incidents` | ✅ | Incidents (/safeguarding/incidents): every case with owner, actions and referrals | safeguarding | dashboard | field | — | 0.10 |
-| `/safeguarding/moderation` | ◐ | Ed-Connect and chat moderation | safeguarding | dashboard | — | — | 3.4 |
+| `/safeguarding/moderation` | ✅ | Moderation (/safeguarding/moderation): EdNet posts held by filters or reports, with the text, community and author; approve to publish or remove | safeguarding | dashboard | empty-state | `/handlers/moderation` | 3.4 |
 | `/safeguarding/reports` | ✅ | Safety reports (/safeguarding/reports, ?id=… to act on one): details, timeline of actions, take action | safeguarding | dashboard | field, sg-queue | `/handlers/safeguarding-action` | 0.10 |
 | `/support` | ✅ | Support desk (/support, ?id=… for one ticket): queue with first-response targets, conversation, reply or note, canned replies | support | dashboard | field | `/handlers/support-reply` | 0.10 |
 | `/support/help-articles` | ✅ | Help articles (/support/help-articles): what the public help centre says, by category, with links | support | dashboard | — | — | 0.10 |

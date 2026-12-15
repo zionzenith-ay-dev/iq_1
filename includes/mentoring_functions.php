@@ -14,7 +14,13 @@
  */
 declare(strict_types=1);
 
-const MENTORING_AUDIENCES = ['special_needs', 'gifted', 'exam_intensive', 'career', 'study_skills'];
+const MENTORING_AUDIENCES = ['special_needs', 'gifted', 'exam_intensive', 'career', 'study_skills', 'talent', 'skills', 'course_field', 'leadership'];
+/** Development areas a programme and a growth plan can cover (PL-071). Copy: mentoring.areas.<key> (title, text, topics). */
+const MENTORING_AREAS = ['academic', 'skills', 'talent', 'career', 'course_field', 'study_habits', 'character', 'wellbeing'];
+/** Strength-discovery domains, each scored 1–5 by the mentor from activities and conversation. Copy: mentoring.strengths.<key>. */
+const MENTORING_STRENGTHS = ['analytical', 'verbal', 'creative', 'practical', 'people', 'leadership', 'digital', 'physical'];
+const DEV_ITEM_KINDS = ['goal', 'training', 'opportunity', 'milestone'];
+const DEV_ITEM_STATUSES = ['todo', 'doing', 'done', 'missed'];
 const MENTORING_MINUTES = [30, 45, 60, 90, 120];
 
 /** The tutor's current tier if it qualifies for mentoring, else null (fresh from the appraisal ranking). */
@@ -162,20 +168,25 @@ function mentoring_offer_save(array $user, array $input): array
     if ($max < 1 || $max > 10) {
         $errors['max_mentees'] = t('mentoring.err_max');
     }
+    $areas = array_values(array_intersect(MENTORING_AREAS, (array) ($input['areas'] ?? [])));
+    if ($areas === []) {
+        $errors['areas'] = t('mentoring.err_areas');
+    }
     if ($errors !== []) {
         return ['ok' => false, 'errors' => $errors];
     }
+    $areasJson = (string) json_encode($areas);
     $subject = mb_substr(trim((string) ($input['subject'] ?? '')), 0, 60) ?: null;
     $id = (string) ($input['id'] ?? '');
     $existing = $id !== '' ? db_one('SELECT id FROM en_mentor_offers WHERE id = ? AND tutor_user_id = ?', [$id, $user['id']]) : null;
     $status = in_array($input['status'] ?? 'open', ['open', 'paused', 'closed'], true) ? (string) ($input['status'] ?? 'open') : 'open';
     if ($existing !== null) {
-        db_exec('UPDATE en_mentor_offers SET title = ?, audience = ?, subject = ?, description = ?, hourly_rate_minor = ?, session_minutes = ?, max_mentees = ?, status = ? WHERE id = ?',
-            [$title, $audience, $subject, mb_substr($description, 0, 1500), $rate, $minutes, $max, $status, $id]);
+        db_exec('UPDATE en_mentor_offers SET title = ?, audience = ?, subject = ?, areas = ?, description = ?, hourly_rate_minor = ?, session_minutes = ?, max_mentees = ?, status = ? WHERE id = ?',
+            [$title, $audience, $subject, $areasJson, mb_substr($description, 0, 1500), $rate, $minutes, $max, $status, $id]);
     } else {
         $id = uuid7();
-        db_exec('INSERT INTO en_mentor_offers (id, tutor_user_id, title, audience, subject, description, hourly_rate_minor, session_minutes, max_mentees, status) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
-            [$id, $user['id'], $title, $audience, $subject, mb_substr($description, 0, 1500), $rate, $minutes, $max, $status]);
+        db_exec('INSERT INTO en_mentor_offers (id, tutor_user_id, title, audience, subject, areas, description, hourly_rate_minor, session_minutes, max_mentees, status) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
+            [$id, $user['id'], $title, $audience, $subject, $areasJson, mb_substr($description, 0, 1500), $rate, $minutes, $max, $status]);
     }
     audit('mentoring.offer_saved', 'user', $user['id'], 'mentor_offer', $id, ['rate' => $rate, 'status' => $status]);
     return ['ok' => true, 'id' => $id];
@@ -416,4 +427,161 @@ function mentoring_upcoming_for_tutor(string $tutorId): array
 function mentoring_end_due(?string $today = null): int
 {
     return db_exec("UPDATE en_mentor_subscriptions SET status = 'ended' WHERE status = 'active' AND ends_on <= ?", [$today ?? gmdate('Y-m-d')]);
+}
+
+// --- Growth plans (PL-071) ------------------------------------------------------------------------------------------
+// One plan per mentoring subscription. The mentor runs strength discovery (eight domains scored 1–5 with evidence), notes
+// the learner's interests and aspirations, picks the focus areas, and builds the plan: goals, training steps,
+// opportunities and milestones, each with an area, an optional due date and a status. The family and the learner see it
+// read-only. Opportunities are text only (name, provider, deadline) — never a link — so a child never sees a shopping link.
+
+/** The development areas an offer covers (JSON column), in MENTORING_AREAS order. */
+function mentoring_offer_areas(array $offer): array
+{
+    $a = json_decode((string) ($offer['areas'] ?? '[]'), true);
+    return array_values(array_intersect(MENTORING_AREAS, is_array($a) ? $a : []));
+}
+
+function dev_plan_decode(?array $plan): ?array
+{
+    if ($plan === null) {
+        return null;
+    }
+    $strengths = json_decode((string) $plan['strengths'], true);
+    $focus = json_decode((string) $plan['focus_areas'], true);
+    $plan['strengths'] = is_array($strengths) ? array_intersect_key(array_map('intval', $strengths), array_flip(MENTORING_STRENGTHS)) : [];
+    $plan['focus_areas'] = array_values(array_intersect(MENTORING_AREAS, is_array($focus) ? $focus : []));
+    return $plan;
+}
+
+const DEV_PLAN_SELECT = 'SELECT p.*, s.status AS sub_status, s.payer_user_id, s.ends_on, o.title AS programme, o.audience, u.display_name AS tutor_name,
+                         lp.display_name AS learner_name FROM en_dev_plans p JOIN en_mentor_subscriptions s ON s.id = p.subscription_id
+                         JOIN en_mentor_offers o ON o.id = s.offer_id JOIN acc_users u ON u.id = p.tutor_user_id
+                         JOIN prf_learner_profiles lp ON lp.id = p.learner_id';
+
+/** The mentor's plan for one of their subscriptions (created on first open from the programme's areas). */
+function dev_plan_for_tutor(array $tutor, string $subscriptionId): ?array
+{
+    $s = db_one("SELECT s.*, o.areas FROM en_mentor_subscriptions s JOIN en_mentor_offers o ON o.id = s.offer_id WHERE s.id = ? AND s.tutor_user_id = ? AND s.status IN ('active','ended')",
+        [$subscriptionId, $tutor['id']]);
+    if ($s === null) {
+        return null;
+    }
+    if (db_one('SELECT id FROM en_dev_plans WHERE subscription_id = ?', [$s['id']]) === null) {
+        db_exec('INSERT IGNORE INTO en_dev_plans (id, subscription_id, learner_id, tutor_user_id, focus_areas) VALUES (?, ?, ?, ?, ?)',
+            [uuid7(), $s['id'], $s['learner_id'], $tutor['id'], (string) json_encode(mentoring_offer_areas($s))]);
+    }
+    return dev_plan_decode(db_one(DEV_PLAN_SELECT . ' WHERE p.subscription_id = ?', [$s['id']]));
+}
+
+/** A plan the payer (parent) may read: their own subscription. */
+function dev_plan_for_payer(array $payer, string $subscriptionId): ?array
+{
+    return dev_plan_decode(db_one(DEV_PLAN_SELECT . ' WHERE p.subscription_id = ? AND s.payer_user_id = ?', [$subscriptionId, $payer['id']]));
+}
+
+/** Plans for one learner (the learner's own view), newest first. */
+function dev_plans_for_learner(string $learnerId): array
+{
+    return array_map('dev_plan_decode', db_all(DEV_PLAN_SELECT . " WHERE p.learner_id = ? AND s.status IN ('active','ended') ORDER BY p.status, p.updated_at DESC LIMIT 10", [$learnerId]));
+}
+
+/** Subscription id => plan id for a payer, so the family page can link each mentoring to its plan. */
+function dev_plan_ids_for_payer(string $payerId): array
+{
+    return array_column(db_all('SELECT p.subscription_id, p.id FROM en_dev_plans p JOIN en_mentor_subscriptions s ON s.id = p.subscription_id WHERE s.payer_user_id = ?', [$payerId]), 'id', 'subscription_id');
+}
+
+/** Items of a plan grouped by kind, in DEV_ITEM_KINDS order. */
+function dev_plan_items(string $planId): array
+{
+    $out = array_fill_keys(DEV_ITEM_KINDS, []);
+    foreach (db_all('SELECT * FROM en_dev_plan_items WHERE plan_id = ? ORDER BY FIELD(status, \'doing\', \'todo\', \'done\', \'missed\'), due_on IS NULL, due_on, sort_order, created_at', [$planId]) as $it) {
+        $out[$it['kind']][] = $it;
+    }
+    return $out;
+}
+
+/** The learner's top strengths (score 4 or 5), best first. */
+function dev_top_strengths(array $plan, int $limit = 3): array
+{
+    $s = array_filter($plan['strengths'], fn ($v) => $v >= 4);
+    arsort($s);
+    return array_slice(array_keys($s), 0, $limit);
+}
+
+/** Done items out of all items (missed ones count as not done). */
+function dev_plan_progress(array $items): array
+{
+    $all = array_merge(...array_values($items));
+    return ['done' => count(array_filter($all, fn ($i) => $i['status'] === 'done')), 'total' => count($all)];
+}
+
+/** Save the profile part of a plan: strength scores and evidence, interests, aspirations, focus areas. */
+function dev_plan_save_profile(array $tutor, string $subscriptionId, array $input): array
+{
+    $plan = dev_plan_for_tutor($tutor, $subscriptionId);
+    if ($plan === null) {
+        return ['ok' => false, 'error' => t('mentoring.err_not_found')];
+    }
+    $scores = [];
+    foreach (MENTORING_STRENGTHS as $k) {
+        $v = (int) ($input['strength'][$k] ?? 0);
+        if ($v >= 1 && $v <= 5) {
+            $scores[$k] = $v;
+        }
+    }
+    $focus = array_values(array_intersect(MENTORING_AREAS, (array) ($input['focus_areas'] ?? [])));
+    if ($focus === []) {
+        return ['ok' => false, 'error' => t('mentoring.err_areas')];
+    }
+    db_exec('UPDATE en_dev_plans SET strengths = ?, strengths_note = ?, interests = ?, aspirations = ?, focus_areas = ?, status = ? WHERE id = ?', [
+        (string) json_encode($scores), mb_substr(trim((string) ($input['strengths_note'] ?? '')), 0, 1000), mb_substr(trim((string) ($input['interests'] ?? '')), 0, 500),
+        mb_substr(trim((string) ($input['aspirations'] ?? '')), 0, 500), (string) json_encode($focus), ($input['status'] ?? '') === 'completed' ? 'completed' : 'active', $plan['id']]);
+    audit('mentoring.plan_saved', 'user', $tutor['id'], 'dev_plan', (string) $plan['id'], ['strengths' => count($scores)]);
+    return ['ok' => true];
+}
+
+/** Add a step to a plan: goal, training, opportunity or milestone. */
+function dev_plan_add_item(array $tutor, string $subscriptionId, array $input): array
+{
+    $plan = dev_plan_for_tutor($tutor, $subscriptionId);
+    if ($plan === null) {
+        return ['ok' => false, 'error' => t('mentoring.err_not_found')];
+    }
+    $kind = (string) ($input['kind'] ?? '');
+    $area = (string) ($input['area'] ?? '');
+    $title = trim((string) ($input['title'] ?? ''));
+    $due = (string) ($input['due_on'] ?? '');
+    if (!in_array($kind, DEV_ITEM_KINDS, true) || !in_array($area, MENTORING_AREAS, true)) {
+        return ['ok' => false, 'error' => t('mentoring.err_item_kind')];
+    }
+    if (mb_strlen($title) < 3 || mb_strlen($title) > 160) {
+        return ['ok' => false, 'error' => t('mentoring.err_item_title')];
+    }
+    if ($due !== '' && !preg_match('/^\d{4}-\d{2}-\d{2}$/', $due)) {
+        return ['ok' => false, 'error' => t('mentoring.err_item_due')];
+    }
+    if ((int) db_one('SELECT COUNT(*) AS n FROM en_dev_plan_items WHERE plan_id = ?', [$plan['id']])['n'] >= 60) {
+        return ['ok' => false, 'error' => t('mentoring.err_item_max')];
+    }
+    $id = uuid7();
+    db_exec('INSERT INTO en_dev_plan_items (id, plan_id, kind, area, title, detail, provider, due_on, created_by) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)',
+        [$id, $plan['id'], $kind, $area, $title, mb_substr(trim((string) ($input['detail'] ?? '')), 0, 600), mb_substr(trim((string) ($input['provider'] ?? '')), 0, 120), $due ?: null, $tutor['id']]);
+    audit('mentoring.plan_item_added', 'user', $tutor['id'], 'dev_plan', (string) $plan['id'], ['kind' => $kind, 'area' => $area]);
+    return ['ok' => true, 'id' => $id];
+}
+
+/** Move a step to todo, doing, done or missed (only the plan's mentor). */
+function dev_plan_item_status(array $tutor, string $itemId, string $status): bool
+{
+    if (!in_array($status, DEV_ITEM_STATUSES, true)) {
+        return false;
+    }
+    $it = db_one('SELECT i.id FROM en_dev_plan_items i JOIN en_dev_plans p ON p.id = i.plan_id WHERE i.id = ? AND p.tutor_user_id = ?', [$itemId, $tutor['id']]);
+    if ($it === null) {
+        return false;
+    }
+    db_exec('UPDATE en_dev_plan_items SET status = ? WHERE id = ?', [$status, $itemId]);
+    return true;
 }

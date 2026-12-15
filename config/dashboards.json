@@ -47,6 +47,18 @@
        ]
       },
       {
+       "path": "/learn/growth",
+       "label": "My growth plan",
+       "icon": "target",
+       "step": "4.x",
+       "summary": "What you are good at, what you are aiming for and the next steps, kept by your mentor",
+       "features": [
+        "My strengths",
+        "My goals",
+        "Next steps"
+       ]
+      },
+      {
        "path": "/learn/reports",
        "label": "My reports",
        "icon": "chart",
@@ -722,12 +734,25 @@
        "label": "Mentoring",
        "icon": "heart",
        "step": "4.x",
-       "summary": "Premium one-to-one mentoring by approved top-tier tutors for special needs, gifted, exam-intensive and career mentoring, billed per hour",
+       "summary": "Premium one-to-one mentoring by approved top-tier tutors: academic, skills, talent, career choices, course and field selection, study habits, character and wellbeing, with a growth plan; billed per hour",
        "features": [
         "Choose a programme",
         "Buy hours per month",
         "Sessions and notes"
        ]
+      },
+      {
+       "path": "/parent/growth-plan",
+       "label": "Growth plan",
+       "icon": "target",
+       "step": "4.x",
+       "summary": "Read the growth plan the mentor keeps for your child: strengths, focus areas, goals, training, opportunities and milestones",
+       "features": [
+        "Strengths",
+        "Goals and training",
+        "Opportunities and milestones"
+       ],
+       "hidden": true
       },
       {
        "path": "/parent/escrow",
@@ -1253,12 +1278,25 @@
        "label": "Mentoring",
        "icon": "heart",
        "step": "4.x",
-       "summary": "Premium per-hour mentoring for special students: apply (platinum and gold tutors, admin-approved), programmes, mentees, sessions paid from escrow",
+       "summary": "Premium per-hour mentoring: apply (platinum and gold tutors, admin-approved), programmes by development area, mentees with growth plans, sessions paid from escrow",
        "features": [
         "Apply to mentor",
         "Programmes and hourly rate",
         "Schedule and complete sessions"
        ]
+      },
+      {
+       "path": "/tutor/growth-plan",
+       "label": "Growth plan",
+       "icon": "target",
+       "step": "4.x",
+       "summary": "A mentee's growth plan: strength discovery, interests and hopes, focus areas, goals, training, opportunities and milestones",
+       "features": [
+        "Strength discovery",
+        "Training plan and opportunities",
+        "Milestones with due dates"
+       ],
+       "hidden": true
       },
       {
        "path": "/tutor/payouts",

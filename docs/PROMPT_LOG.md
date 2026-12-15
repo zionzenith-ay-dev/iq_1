@@ -316,6 +316,29 @@
 
 ---
 
+#### PL-071 — Demo content for every role; mentoring for development; lessons start from the subject diary
+
+**Prompt (verbatim):**
+
+> Now ensure the demo pages and dashboards have some good content enough to show how most features work for the various users.
+>
+> Then for the mentoring of students ensure it covers topics on skill, talent, career choices, course or field selection and other developmental areas ( with strength discovery, planning the needed training, opportunities and so on.
+>
+> Now ensure the lessons start from subject diary
+
+**Interpretation and assumptions**
+- Demo content: every role's pages were scanned for empty states. Pages that were still placeholders (16 game-manager, sponsor and safeguarding pages) were built for real, and new labelled sample seeds fill the teacher, tutor, author, sponsor, moderation and AI-review pages. Queues that should be empty in a clean demo (disputes, identity checks, refunds) stay empty. All sample content is marked "(demo)" or "Sample", following the honesty policy.
+- Mentoring: eight development areas (strengths and talent discovery, skills, career choices, course or field selection, study and learning, confidence and wellbeing, leadership, talent), each with four topics. Mentors choose the areas a programme covers. Strength discovery is a mentor-rated profile over eight domains (1–5) with evidence; "planning the training and opportunities" is a growth plan of dated steps (training, opportunity, activity, reading, milestone) with status. The mentor edits; the family and the learner read.
+- Subject diary: "lessons start from the subject diary" = the subject page leads with a term-by-term weekly diary and each lesson is reached from it, with its diary position and previous/next links. Topics are split evenly over three terms unless the subject sets its own; each term ends with a revision week and a test week. Lessons are not forced into order: "This week" is the first lesson not yet read, any open week can be started, and "Locked" means the learner's plan does not include that topic yet (the existing plan gate). Weeks without written content show "Coming soon".
+
+**Verification**
+- Migrations 249 and 250 applied; a fresh database migrated and seeded cleanly.
+- PHPUnit (985 tests, new diary, console and growth-plan tests), `auth-smoke.php` (new growth-plan checks), smoke test, link check, Playwright (17), PHPStan, CS fixer, lint, architecture check, docs drift and axe on all 24 new or rebuilt pages.
+
+**Outputs:** see the commits after `456f403`
+
+---
+
 #### PL-070 — Testimonials in the database; Specialists = Ed-specialist hourly sessions; Q-Word; add to cart from every offer's page
 
 **Prompt (verbatim):**

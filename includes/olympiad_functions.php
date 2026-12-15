@@ -383,11 +383,12 @@ function ol_mark_save(array $user, string $contestId, string $code, int $positio
     return ['ok' => true];
 }
 
-/** Review an integrity flag. Disqualifying withdraws the result. */
+/** Review an integrity flag (a judge of the contest, or the game manager). Disqualifying withdraws the result. */
 function ol_flag_review(array $user, string $flagId, string $outcome): bool
 {
     $f = db_one('SELECT * FROM ol_integrity_flags WHERE id = ?', [$flagId]);
-    if ($f === null || !in_array($outcome, ['cleared', 'warning', 'disqualified'], true) || ol_judge_role($user, (string) $f['contest_id']) === null) {
+    if ($f === null || !in_array($outcome, ['cleared', 'warning', 'disqualified'], true)
+        || (ol_judge_role($user, (string) $f['contest_id']) === null && !in_array('game-manager', auth_user_roles((string) $user['id']), true))) {
         return false;
     }
     db_tx(function () use ($f, $outcome, $user): void {

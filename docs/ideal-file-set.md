@@ -17,46 +17,46 @@
 
 | Area | Planned | ✅ Built | 🟦 Shell | ⬜ Placeholder | ❌ Missing | Built share |
 |---|---|---|---|---|---|---|
-| **Learner pages** | 42 | 42 | 0 | 0 | 0 | 100% |
-| **Tutor pages** | 9 | 9 | 0 | 0 | 0 | 100% |
+| **Learner pages** | 43 | 43 | 0 | 0 | 0 | 100% |
+| **Tutor pages** | 10 | 10 | 0 | 0 | 0 | 100% |
 | Account pages (all adults) | 9 | 9 | 0 | 0 | 0 | 100% |
 | Admin pages | 18 | 18 | 0 | 0 | 0 | 100% |
 | App and partner API | 153 | 7 | 0 | 146 | 0 | 5% |
 | Author pages | 11 | 11 | 0 | 0 | 0 | 100% |
-| Back-end functions (includes) | 74 | 74 | 0 | 0 | 0 | 100% |
+| Back-end functions (includes) | 75 | 75 | 0 | 0 | 0 | 100% |
 | CI | 1 | 1 | 0 | 0 | 0 | 100% |
 | Configuration | 21 | 21 | 0 | 0 | 0 | 100% |
 | Database (generated SQL) | 7 | 7 | 0 | 0 | 0 | 100% |
-| Database migrations | 248 | 248 | 0 | 0 | 0 | 100% |
+| Database migrations | 250 | 250 | 0 | 0 | 0 | 100% |
 | Documentation | 81 | 81 | 0 | 0 | 0 | 100% |
 | Error pages | 6 | 6 | 0 | 0 | 0 | 100% |
 | Exam-manager pages | 6 | 6 | 0 | 0 | 0 | 100% |
 | Finance pages | 8 | 8 | 0 | 0 | 0 | 100% |
-| Form handlers | 169 | 169 | 0 | 0 | 0 | 100% |
+| Form handlers | 173 | 173 | 0 | 0 | 0 | 100% |
 | Front-end assets (CSS, JS, images) | 41 | 41 | 0 | 0 | 0 | 100% |
-| Game-manager pages | 10 | 0 | 10 | 0 | 0 | 0% |
+| Game-manager pages | 10 | 10 | 0 | 0 | 0 | 100% |
 | Infrastructure and deployment | 23 | 23 | 0 | 0 | 0 | 100% |
 | Judge pages | 4 | 4 | 0 | 0 | 0 | 100% |
 | Learning content | 192 | 192 | 0 | 0 | 0 | 100% |
-| Parent pages | 18 | 18 | 0 | 0 | 0 | 100% |
+| Parent pages | 19 | 19 | 0 | 0 | 0 | 100% |
 | Public website | 72 | 72 | 0 | 0 | 0 | 100% |
 | Repository root | 17 | 17 | 0 | 0 | 0 | 100% |
-| Safeguarding pages | 6 | 4 | 2 | 0 | 0 | 67% |
+| Safeguarding pages | 6 | 6 | 0 | 0 | 0 | 100% |
 | School and club pages | 14 | 14 | 0 | 0 | 0 | 100% |
 | Scripts and scheduled jobs | 60 | 57 | 0 | 3 | 0 | 95% |
-| Seeds (reference and demo) | 43 | 43 | 0 | 0 | 0 | 100% |
+| Seeds (reference and demo) | 47 | 47 | 0 | 0 | 0 | 100% |
 | Self-hosted AI gateway | 39 | 25 | 0 | 14 | 0 | 64% |
 | Services (workers, realtime, code runner) | 12 | 4 | 0 | 8 | 0 | 33% |
 | Sign-in and consent pages | 13 | 13 | 0 | 0 | 0 | 100% |
-| Sponsor pages | 4 | 0 | 4 | 0 | 0 | 0% |
+| Sponsor pages | 4 | 4 | 0 | 0 | 0 | 100% |
 | Staff API | 6 | 0 | 0 | 6 | 0 | 0% |
 | Support pages | 4 | 4 | 0 | 0 | 0 | 100% |
 | Teacher pages | 24 | 24 | 0 | 0 | 0 | 100% |
-| Templates and emails | 108 | 108 | 0 | 0 | 0 | 100% |
-| Tests | 205 | 172 | 0 | 33 | 0 | 84% |
-| Translations | 108 | 36 | 0 | 72 | 0 | 33% |
+| Templates and emails | 109 | 109 | 0 | 0 | 0 | 100% |
+| Tests | 207 | 174 | 0 | 33 | 0 | 84% |
+| Translations | 109 | 37 | 0 | 72 | 0 | 34% |
 | Webhooks | 6 | 6 | 0 | 0 | 0 | 100% |
-| **All files** | **1892** | **1594** | **16** | **282** | **0** | **84%** |
+| **All files** | **1910** | **1628** | **0** | **282** | **0** | **85%** |
 
 The learner and tutor rows count their pages. The functions, handlers, templates, content and tests behind those pages are counted in their own areas below.
 
@@ -79,12 +79,12 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 | **4. Production operations** | Infrastructure as code, CI preview, workers and cron jobs, backups, retention, partitions and launch hardening. | 1–3 | 2 | — |
 | **5. App and partner API** | API helpers and every /api/v1 and staff API endpoint with contract tests; app tokens; partner access. | 1, 4 | 174 | — |
 | **6. ExamPrep and Resource Hub** | Exam item bank and blueprints, predictions, essay feedback hooks, Resource Hub licences and affiliates. | 1–5 | ✅ Done | — |
-| **7. Realtime and MindGames** | The realtime server, games between learners, leagues, tournaments, Q-Code Quest, word tiles and Q-Lang. | 1–5 | 12 | 6 |
-| **8. Self-hosted AI platform** | The AI gateway (guards, retrieval, prompts, metering, evals), the AI tutor and EdNet drafts — self-hosted models only. | 1–5 | 16 | 1 |
-| **9. EdNet and schools at scale** | Teacher planner, report comments, Ed-Connect, school seats and invoicing, SSO and the other EdNet v2 tools. | 1–5 | 8 | 1 |
-| **10. Olympiad and code runner** | Seasons, contests, judging, appeals and the sandboxed code runner for TechKids Elite and Genius. | 1–5, 7 | 12 | 8 |
+| **7. Realtime and MindGames** | The realtime server, games between learners, leagues, tournaments, Q-Code Quest, word tiles and Q-Lang. | 1–5 | 6 | — |
+| **8. Self-hosted AI platform** | The AI gateway (guards, retrieval, prompts, metering, evals), the AI tutor and EdNet drafts — self-hosted models only. | 1–5 | 15 | — |
+| **9. EdNet and schools at scale** | Teacher planner, report comments, Ed-Connect, school seats and invoicing, SSO and the other EdNet v2 tools. | 1–5 | 7 | — |
+| **10. Olympiad and code runner** | Seasons, contests, judging, appeals and the sandboxed code runner for TechKids Elite and Genius. | 1–5, 7 | 4 | — |
 | **11. Regional and ecosystem** | Other languages and curricula, regional prices, the creator marketplace and the rest of phase 4. | all | 74 | — |
-| **All stages** |  |  | **298** |  |
+| **All stages** |  |  | **282** |  |
 
 <details><summary><b>Stage 4 — Production operations</b> · 2 files</summary>
 
@@ -276,26 +276,20 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 
 </details>
 
-<details><summary><b>Stage 7 — Realtime and MindGames</b> · 12 files</summary>
+<details><summary><b>Stage 7 — Realtime and MindGames</b> · 6 files</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
-| `public/game-manager/index.php` | 🟦 Shell | 2.2 | Games and competitions overview |
-| `public/game-manager/leagues.php` | 🟦 Shell | 2.2 | Weekly leagues |
-| `public/game-manager/puzzles.php` | 🟦 Shell | 2.2 | Chess puzzles and daily puzzles |
-| `public/game-manager/tournaments.php` | 🟦 Shell | 2.2 | Tournaments |
 | `scripts/leaderboard-snapshot.php` | ⬜ Placeholder | 2.2 | Snapshot Redis leaderboards |
 | `services/realtime/rooms/chess_room.php` | ⬜ Placeholder | 2.2 | Chess room |
 | `services/realtime/rooms/qmaths_duel_room.php` | ⬜ Placeholder | 2.2 | Q-Maths duel room |
 | `services/realtime/server.php` | ⬜ Placeholder | 2.2 | PHP Workerman WebSocket server entry point |
 | `tests/Unit/MindgamesFunctionsTest.php` | ⬜ Placeholder | 2.2 | Unit tests for includes/mindgames_functions.php |
-| `public/game-manager/quests.php` | 🟦 Shell | 3.3 | Q-Maths, Q-Code and Q-Lang level editor |
-| `public/game-manager/words.php` | 🟦 Shell | 3.3 | Word-tile dictionaries per band |
 | `services/realtime/rooms/words_room.php` | ⬜ Placeholder | 3.3 | Word-tile game room |
 
 </details>
 
-<details><summary><b>Stage 8 — Self-hosted AI platform</b> · 16 files</summary>
+<details><summary><b>Stage 8 — Self-hosted AI platform</b> · 15 files</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -313,12 +307,11 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 | `ai-gateway/serving/text-to-speech.yaml` | ⬜ Placeholder | 2.3 | vLLM / model-server config: text-to-speech (open-weight, licence in register) |
 | `ai-gateway/serving/tutor-llm.yaml` | ⬜ Placeholder | 2.3 | vLLM / model-server config: tutor-llm (open-weight, licence in register) |
 | `ai-gateway/serving/vision-ocr.yaml` | ⬜ Placeholder | 2.3 | vLLM / model-server config: vision-ocr (open-weight, licence in register) |
-| `public/safeguarding/ai-review.php` | 🟦 Shell | 2.3 | AI tutor safety flags |
 | `services/workers/ai_batch_worker.php` | ⬜ Placeholder | 2.3 | Nightly AI batch jobs |
 
 </details>
 
-<details><summary><b>Stage 9 — EdNet and schools at scale</b> · 8 files</summary>
+<details><summary><b>Stage 9 — EdNet and schools at scale</b> · 7 files</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -328,23 +321,14 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 | `tests/Unit/EdnetCpdFunctionsTest.php` | ⬜ Placeholder | 2.4 | Unit tests for includes/ednet_cpd_functions.php |
 | `tests/Unit/EdnetCredentialsFunctionsTest.php` | ⬜ Placeholder | 2.4 | Unit tests for includes/ednet_credentials_functions.php |
 | `tests/Unit/SchoolFunctionsTest.php` | ⬜ Placeholder | 2.5 | Unit tests for includes/school_functions.php |
-| `public/safeguarding/moderation.php` | 🟦 Shell | 3.4 | Ed-Connect and chat moderation |
 | `tests/Unit/EdnetAppraisalFunctionsTest.php` | ⬜ Placeholder | 3.4 | Unit tests for includes/ednet_appraisal_functions.php |
 
 </details>
 
-<details><summary><b>Stage 10 — Olympiad and code runner</b> · 12 files</summary>
+<details><summary><b>Stage 10 — Olympiad and code runner</b> · 4 files</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
-| `public/game-manager/contests.php` | 🟦 Shell | 3.1 | Contests |
-| `public/game-manager/integrity.php` | 🟦 Shell | 3.1 | Fair-play and integrity review |
-| `public/game-manager/ratings.php` | 🟦 Shell | 3.1 | Ratings and leaderboards |
-| `public/game-manager/seasons.php` | 🟦 Shell | 3.1 | Olympiad seasons |
-| `public/sponsor/impact.php` | 🟦 Shell | 3.1 | Impact report (aggregated, no child data) |
-| `public/sponsor/index.php` | 🟦 Shell | 3.1 | Funded seats, prizes and impact |
-| `public/sponsor/prizes.php` | 🟦 Shell | 3.1 | Olympiad prizes |
-| `public/sponsor/seats.php` | 🟦 Shell | 3.1 | Seats you fund and where they go |
 | `services/realtime/rooms/contest_room.php` | ⬜ Placeholder | 3.1 | Live contest room |
 | `tests/Feature/Pages/LeaderboardPageTest.php` | ⬜ Placeholder | 3.1 | Feature test for /leaderboard |
 | `tests/Feature/Pages/Olympiad_EventPageTest.php` | ⬜ Placeholder | 3.1 | Feature test for /olympiad/event |
@@ -590,32 +574,6 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Game-manager pages</b> — 10 still needed of 10</summary>
-
-| File | Status | Step | Purpose |
-|---|---|---|---|
-| `public/game-manager/index.php` | 🟦 Shell | 2.2 | Games and competitions overview |
-| `public/game-manager/leagues.php` | 🟦 Shell | 2.2 | Weekly leagues |
-| `public/game-manager/puzzles.php` | 🟦 Shell | 2.2 | Chess puzzles and daily puzzles |
-| `public/game-manager/tournaments.php` | 🟦 Shell | 2.2 | Tournaments |
-| `public/game-manager/contests.php` | 🟦 Shell | 3.1 | Contests |
-| `public/game-manager/integrity.php` | 🟦 Shell | 3.1 | Fair-play and integrity review |
-| `public/game-manager/ratings.php` | 🟦 Shell | 3.1 | Ratings and leaderboards |
-| `public/game-manager/seasons.php` | 🟦 Shell | 3.1 | Olympiad seasons |
-| `public/game-manager/quests.php` | 🟦 Shell | 3.3 | Q-Maths, Q-Code and Q-Lang level editor |
-| `public/game-manager/words.php` | 🟦 Shell | 3.3 | Word-tile dictionaries per band |
-
-</details>
-
-<details><summary><b>Safeguarding pages</b> — 2 still needed of 6</summary>
-
-| File | Status | Step | Purpose |
-|---|---|---|---|
-| `public/safeguarding/ai-review.php` | 🟦 Shell | 2.3 | AI tutor safety flags |
-| `public/safeguarding/moderation.php` | 🟦 Shell | 3.4 | Ed-Connect and chat moderation |
-
-</details>
-
 <details><summary><b>Scripts and scheduled jobs</b> — 3 still needed of 60</summary>
 
 | File | Status | Step | Purpose |
@@ -662,17 +620,6 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Sponsor pages</b> — 4 still needed of 4</summary>
-
-| File | Status | Step | Purpose |
-|---|---|---|---|
-| `public/sponsor/impact.php` | 🟦 Shell | 3.1 | Impact report (aggregated, no child data) |
-| `public/sponsor/index.php` | 🟦 Shell | 3.1 | Funded seats, prizes and impact |
-| `public/sponsor/prizes.php` | 🟦 Shell | 3.1 | Olympiad prizes |
-| `public/sponsor/seats.php` | 🟦 Shell | 3.1 | Seats you fund and where they go |
-
-</details>
-
 <details><summary><b>Staff API</b> — 6 still needed of 6</summary>
 
 | File | Status | Step | Purpose |
@@ -686,7 +633,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Tests</b> — 33 still needed of 205</summary>
+<details><summary><b>Tests</b> — 33 still needed of 207</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -726,7 +673,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Translations</b> — 72 still needed of 108</summary>
+<details><summary><b>Translations</b> — 72 still needed of 109</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -819,16 +766,16 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 | 1.6 | 1 | — |
 | 1.7 | 6 | — |
 | 2.1 | 11 | — |
-| 2.2 | 17 | 4 |
-| 2.3 | 22 | 1 |
+| 2.2 | 13 | — |
+| 2.3 | 21 | — |
 | 2.4 | 23 | — |
 | 2.5 | 3 | — |
 | 2.6 | 2 | — |
 | 2.7 | 6 | — |
-| 3.1 | 22 | 8 |
+| 3.1 | 14 | — |
 | 3.2 | 1 | — |
-| 3.3 | 8 | 2 |
-| 3.4 | 18 | 1 |
+| 3.3 | 6 | — |
+| 3.4 | 17 | — |
 | 3.5 | 79 | — |
 | 3.6 | 1 | — |
 | 4.x | 7 | — |

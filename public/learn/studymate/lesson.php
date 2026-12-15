@@ -1,5 +1,5 @@
 <?php
-/** IQSkool — StudyMate lesson (/learn/studymate/lesson?level=&subject=&topic=): explanation, worked example, key points. Roles: learner · Step 1.2 */
+/** IQSkool — StudyMate lesson (/learn/studymate/lesson?level=&subject=&topic=): opened from the subject diary (term and week shown, previous and next diary lessons); explanation, worked example, key points. Roles: learner · Step 1.2 */
 declare(strict_types=1);
 
 require __DIR__ . '/../../../includes/bootstrap.php';
@@ -16,10 +16,12 @@ dashboard_page('/learn/studymate/lesson', function (array $user): void {
     }
     $s = $r['subject'];
     $tp = $r['topic'];
-    $l = $tp['lesson']; ?>
+    $l = $tp['lesson'];
+    $pos = sm_diary_position($s, $r['index']);
+    $diaryUrl = $back . ($pos && $pos['stage'] ? '&stage=' . $pos['stage'] : '') . '#diary'; ?>
   <article class="panel lesson-body" id="lesson">
     <?php view('partials/band-theme', ['target' => '#lesson']); ?>
-    <p class="eyebrow"><a href="<?= e($back) ?>"><?= e($s['title']) ?></a> · <?= e(t('learner.topics')) ?> <?= e($r['index'] + 1) ?>/<?= e(count($s['topics'])) ?> · <?= e(t('learner.minutes', ['n' => $tp['minutes']])) ?></p>
+    <p class="eyebrow"><a href="<?= e($back) ?>"><?= e($s['title']) ?></a><?php if ($pos): ?> · <a href="<?= e($diaryUrl) ?>"><?= e(t('learner.diary_crumb', ['term' => $pos['term'], 'week' => $pos['week']])) ?></a><?= $pos['stage'] ? ' · ' . e(sm_stage_label($pos['stage'])) : '' ?><?php else: ?> · <?= e(t('learner.topics')) ?> <?= e($r['index'] + 1) ?>/<?= e(count($s['topics'])) ?><?php endif; ?> · <?= e(t('learner.minutes', ['n' => $tp['minutes']])) ?></p>
     <h2 class="panel__title"><?= e($tp['title']) ?></h2>
     <p class="lead"><?= e($l['intro'] ?? '') ?></p>
     <?php foreach ($l['sections'] ?? [] as $sec): ?><h3><?= e($sec['heading']) ?></h3><?php foreach ($sec['body'] as $para): ?><p><?= e($para) ?></p><?php endforeach; ?><?php endforeach; ?>
@@ -35,6 +37,11 @@ dashboard_page('/learn/studymate/lesson', function (array $user): void {
     <form class="form-actions" method="post" action="/handlers/studymate-lesson-complete"><?= csrf_field() ?>
       <input type="hidden" name="level" value="<?= e($level) ?>"><input type="hidden" name="subject" value="<?= e($subject) ?>"><input type="hidden" name="topic" value="<?= e($tp['code']) ?>">
       <button class="btn btn--primary" type="submit"><?= e(t('learner.lesson_done')) ?></button>
-      <a class="btn btn--ghost" href="<?= e($back) ?>"><?= e(t('learner.back_subject', ['subject' => $s['title']])) ?></a></form>
+      <a class="btn btn--ghost" href="<?= e($diaryUrl) ?>"><?= e(t('learner.diary_back')) ?></a></form>
+    <?php if ($pos && ($pos['prev'] || $pos['next'])): ?><nav class="diary-nav" aria-label="<?= e(t('learner.diary_title')) ?>">
+      <?php foreach (['prev', 'next'] as $dir): $w = $pos[$dir]; if (!$w) { echo '<span></span>'; continue; } $ok = sm_topic_has_content($w['topic']) && sm_can_open($profile, $w['index'], $s); ?>
+        <?php if ($ok): ?><a class="diary-nav__<?= e($dir) ?>" href="<?= e(sm_url('lesson', $level, $subject, $w['topic']['code'])) ?>"><small><?= e(t('learner.diary_term', ['n' => $w['term']])) ?> · <?= e(t('learner.diary_week', ['n' => $w['week']])) ?></small><span><?= e(t('learner.diary_' . $dir, ['topic' => $w['topic']['title']])) ?></span></a>
+        <?php else: ?><span class="diary-nav__<?= e($dir) ?> is-locked"><small><?= icon('lock') ?> <?= e(t('learner.diary_term', ['n' => $w['term']])) ?> · <?= e(t('learner.diary_week', ['n' => $w['week']])) ?></small><span><?= e(t('learner.diary_' . $dir, ['topic' => $w['topic']['title']])) ?></span></span><?php endif; ?>
+      <?php endforeach; ?></nav><?php endif; ?>
   </article>
 <?php });

@@ -2386,7 +2386,20 @@ if ($localSite) {
     submit('/tutor/mentoring', '/handlers/mentoring-offer', ['title' => "Smoke $run programme", 'audience' => 'career', 'description' => str_repeat('Career and university guidance. ', 3), 'hourly_rate' => 3000, 'session_minutes' => 60, 'max_mentees' => 3]);
     check('the hourly rate must be in the premium band', db_one('SELECT id FROM en_mentor_offers WHERE title = ?', ["Smoke $run programme"]) === null);
     submit('/tutor/mentoring', '/handlers/mentoring-offer', ['title' => "Smoke $run programme", 'audience' => 'career', 'description' => str_repeat('Career and university guidance. ', 3), 'hourly_rate' => 12000, 'session_minutes' => 60, 'max_mentees' => 3, 'status' => 'paused']);
-    check('an approved mentor creates a programme', (int) (db_one('SELECT hourly_rate_minor FROM en_mentor_offers WHERE title = ?', ["Smoke $run programme"])['hourly_rate_minor'] ?? 0) === 1200000);
+    check('a programme must name at least one development area', db_one('SELECT id FROM en_mentor_offers WHERE title = ?', ["Smoke $run programme"]) === null);
+    submit('/tutor/mentoring', '/handlers/mentoring-offer', ['title' => "Smoke $run programme", 'audience' => 'career', 'areas' => ['career', 'course_field'], 'description' => str_repeat('Career and university guidance. ', 3), 'hourly_rate' => 12000, 'session_minutes' => 60, 'max_mentees' => 3, 'status' => 'paused']);
+    check('an approved mentor creates a programme', (int) (db_one('SELECT hourly_rate_minor FROM en_mentor_offers WHERE title = ?', ["Smoke $run programme"])['hourly_rate_minor'] ?? 0) === 1200000
+        && mentoring_offer_areas(db_one('SELECT areas FROM en_mentor_offers WHERE title = ?', ["Smoke $run programme"])) === ['career', 'course_field']);
+    // Growth plan (PL-071): strength discovery, focus areas, and plan steps the family and learner can read.
+    check('each mentee has a growth plan page', str_contains(get('/tutor/growth-plan?sub=' . rawurlencode($sub39))['body'], 'Strength discovery'));
+    submit('/tutor/growth-plan?sub=' . rawurlencode($sub39), '/handlers/dev-plan', ['action' => 'profile', 'sub' => $sub39, 'strength' => ['analytical' => 5, 'verbal' => 2], 'strengths_note' => "Smoke $run evidence", 'focus_areas' => ['academic', 'career'], 'interests' => 'Puzzles']);
+    $plan39 = dev_plan_decode(db_one('SELECT * FROM en_dev_plans WHERE subscription_id = ?', [$sub39]));
+    check('the mentor saves strengths and focus areas', $plan39 !== null && $plan39['strengths'] === ['analytical' => 5, 'verbal' => 2] && $plan39['focus_areas'] === ['academic', 'career']);
+    submit('/tutor/growth-plan?sub=' . rawurlencode($sub39), '/handlers/dev-plan', ['action' => 'item_add', 'sub' => $sub39, 'kind' => 'opportunity', 'area' => 'career', 'title' => "Smoke $run career fair", 'due_on' => gmdate('Y-m-d', time() + 30 * 86400)]);
+    $it39 = db_one('SELECT * FROM en_dev_plan_items WHERE title = ?', ["Smoke $run career fair"]);
+    submit('/tutor/growth-plan?sub=' . rawurlencode($sub39), '/handlers/dev-plan', ['action' => 'item_status', 'sub' => $sub39, 'id' => $it39['id'] ?? '', 'status' => 'done']);
+    check('the mentor adds a plan step and marks it done', $it39 !== null && db_one('SELECT status FROM en_dev_plan_items WHERE id = ?', [$it39['id']])['status'] === 'done');
+    check('another mentor cannot change the plan', dev_plan_item_status(['id' => $parent39['id']], (string) $it39['id'], 'todo') === false);
     db_exec("UPDATE en_mentor_sessions SET status = 'cancelled' WHERE tutor_user_id = ? AND status = 'scheduled'", [$tutor39['id']]);   // test only: free the time slots
     $d39 = fn (int $days) => (new DateTimeImmutable("+$days days", new DateTimeZone('Africa/Lagos')))->format('Y-m-d');
     foreach ([[2, 120, "Smoke $run A"], [3, 120, "Smoke $run B"], [4, 30, "Smoke $run C"]] as [$dd, $mins, $topic]) {

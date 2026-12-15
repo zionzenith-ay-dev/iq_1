@@ -53,19 +53,19 @@ authenticator app.
 |---|---|---|
 | `learner@demo.iqskool.com` | `/learn` | Tolu, 14, Elite plan, linked to the demo parent with consent |
 | `parent@demo.iqskool.com` | `/parent` | Ngozi, parent of Tolu and Ada; has a live-tutoring booking held in escrow |
-| `teacher@demo.iqskool.com` | `/teach` | Teacher at Demo Academy; also a parent (shows the role switcher) |
-| `tutor@demo.iqskool.com` | `/tutor` | Amina, **Platinum** tutor, approved **mentor** with two mentoring programmes |
+| `teacher@demo.iqskool.com` | `/teach` | Teacher at Demo Academy; also a parent (shows the role switcher); sample lesson plans, assignments and a lesson in review |
+| `tutor@demo.iqskool.com` | `/tutor` | Amina, **Platinum** tutor, approved **mentor** with three mentoring programmes, a mentee (Tolu) and a growth plan |
 | `leadtutor@demo.iqskool.com` | `/teach` | IQSkool lead tutor: teacher of every IQSkool Academy class |
 | `school@demo.iqskool.com` | `/school` | Admin of Demo Academy, Lagos |
 | `club@demo.iqskool.com` | `/school` | Lead of Demo Coding & Chess Club |
 | `judge@demo.iqskool.com` | `/judge` | Olympiad judge |
-| `sponsor@demo.iqskool.com` | `/sponsor` | Sponsor |
-| `author@demo.iqskool.com` | `/author` | Content author (reviews tutor subjects) |
+| `sponsor@demo.iqskool.com` | `/sponsor` | Sponsor: "Sample Learning Foundation (demo)" with seats at the Academy and the Club, 5 prizes and an impact report |
+| `author@demo.iqskool.com` | `/author` | Content author (reviews tutor subjects); has a lesson draft, an item in review with a note and an item draft |
 | `admin@demo.iqskool.com` | `/admin` | Staff (2FA): platform admin, approves mentors |
 | `finance@demo.iqskool.com` | `/finance` | Staff (2FA): refunds, escrow, payouts |
 | `support@demo.iqskool.com` | `/support` | Staff (2FA): support desk |
-| `safeguarding@demo.iqskool.com` | `/safeguarding` | Staff (2FA): safeguarding lead |
-| `gamemgr@demo.iqskool.com` | `/game-manager` | Staff (2FA): MindGames and Olympiad |
+| `safeguarding@demo.iqskool.com` | `/safeguarding` | Staff (2FA): safeguarding lead; 2 posts waiting in **Moderation**, a flagged AI conversation in **AI review** |
+| `gamemgr@demo.iqskool.com` | `/game-manager` | Staff (2FA): MindGames and Olympiad — puzzles, quests, words, leagues, seasons, contests, integrity flags, ratings |
 | `exammgr@demo.iqskool.com` | `/exam-manager` | Staff (2FA): ExamPrep |
 | `paydemo1@demo.iqskool.com` | `/parent` | Chioma Okafor, parent of Ebuka (9), Free plan — Paystack demo |
 | `paydemo2@demo.iqskool.com` | `/parent` | Ibrahim Bello, parent of Fatima (14), Free plan — Paystack demo |
@@ -112,6 +112,10 @@ Full details: [paystack-integration.md](paystack-integration.md).
 | D13 | eTutor prices and shares | `admin@demo` → **eTutor pricing** | Price per level band, private and special-needs prices; shares per tier (own, assigned, registered only); all editable |
 | D14 | Find a class | `parent@demo` → **eTutoring** → *Find an eTutoring class* → choose a band → **Request a place** | The checkout shows IQSkool's price; the place is recorded as *assigned* |
 | D15 | Rate a class | `parent@demo` → **eTutoring** → an active class → choose stars → **Rate** | "You rated this month …"; one rating per class a month |
+| D16 | Subject diary | `learner@demo` → **StudyMate** → Mathematics | The diary first: Term 1 weeks with Done / This week / Locked, a revision and a test week; **Start lesson** opens the lesson with "Subject diary · Term 1 · Week N" and previous/next |
+| D17 | Growth plan, mentor | `tutor@demo` → **Mentoring** → Tolu (Future pathways) → **Open growth plan** | Strengths with evidence, interests, aspirations, focus areas; 13 steps (training, opportunities, milestones); change a step's status or add one |
+| D18 | Growth plan, family and learner | `parent@demo` → **Mentoring** → **Growth plan**; `learner@demo` → **My growth plan** | The same plan, read-only, with top strengths and progress |
+| D19 | Consoles | `gamemgr@demo` → **Integrity**; `sponsor@demo` → **Impact**; `safeguarding@demo` → **Moderation** | Flags to review, sponsor seats and a CSV, posts to approve or remove |
 | D10 | Sign-up without a wait | `/register` as a parent with a new email | Signed in at once; a banner asks to confirm the email; paying asks for it first |
 
 The automated version of these journeys is `scripts/auth-smoke.php` (journeys 13, 14, 33, 39 and 40); see

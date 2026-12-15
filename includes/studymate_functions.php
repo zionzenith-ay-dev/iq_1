@@ -794,3 +794,117 @@ function sm_submit_review(?array $profile, array $answers): array
     learning_event($profile, 'studymate', 'completed', 'review', 'review', true, (float) round(100 * $correct / count($rows)), count($rows) * 30000, []);
     return ['ok' => true, 'correct' => $correct, 'total' => count($rows), 'results' => $results];
 }
+
+// --- Subject diary (PL-071) -----------------------------------------------------------------------------------------
+// Every subject starts from its diary: the Nigerian "diary of work" a teacher follows, term by term and week by week.
+// Topics run in order and are spread evenly over three terms; each term ends with a revision week and an end-of-term
+// test week. Elementary subjects have one diary per class group (Primary 1–2, 3–4, 5–6). A subject.json can set its own
+// split with "diary": {"terms": [["code", …], ["code", …], ["code", …]]}; any topic it leaves out goes at the end of term 3.
+
+const SM_DIARY_TERMS = 3;
+
+/**
+ * The diary of a subject (or of one class group of it): term => list of weeks. A week is
+ * ['week' => n, 'kind' => 'topic', 'index' => i, 'topic' => [...]] or ['week' => n, 'kind' => 'revision'|'test'].
+ */
+function sm_diary(array $subject, ?string $stage = null): array
+{
+    $topics = [];
+    foreach ($subject['topics'] as $i => $t) {
+        if ($stage === null || ($t['stage'] ?? null) === $stage) {
+            $topics[$i] = $t;
+        }
+    }
+    $split = array_fill(1, SM_DIARY_TERMS, []);
+    $custom = $subject['diary']['terms'] ?? null;
+    if (is_array($custom) && count($custom) === SM_DIARY_TERMS) {
+        $byCode = array_flip(array_map(fn ($t) => (string) $t['code'], $topics));
+        $placed = [];
+        foreach (array_values($custom) as $n => $codes) {
+            foreach ((array) $codes as $code) {
+                if (isset($byCode[$code]) && !isset($placed[$code])) {
+                    $split[$n + 1][] = $byCode[$code];
+                    $placed[$code] = true;
+                }
+            }
+        }
+        foreach ($topics as $i => $t) {
+            if (!isset($placed[$t['code']])) {
+                $split[SM_DIARY_TERMS][] = $i;
+            }
+        }
+    } else {
+        $keys = array_keys($topics);
+        $per = intdiv(count($keys), SM_DIARY_TERMS);
+        $extra = count($keys) % SM_DIARY_TERMS;
+        $pos = 0;
+        for ($term = 1; $term <= SM_DIARY_TERMS; $term++) {
+            $take = $per + ($term <= $extra ? 1 : 0);
+            $split[$term] = array_slice($keys, $pos, $take);
+            $pos += $take;
+        }
+    }
+    $diary = [];
+    foreach ($split as $term => $indexes) {
+        $week = 0;
+        $diary[$term] = [];
+        foreach ($indexes as $i) {
+            $diary[$term][] = ['week' => ++$week, 'kind' => 'topic', 'index' => $i, 'topic' => $subject['topics'][$i]];
+        }
+        if ($indexes !== []) {
+            $diary[$term][] = ['week' => ++$week, 'kind' => 'revision'];
+            $diary[$term][] = ['week' => ++$week, 'kind' => 'test'];
+        }
+    }
+    return $diary;
+}
+
+/** Where a topic sits in its diary: term, week, and the previous and next topic entries (or null). */
+function sm_diary_position(array $subject, int $index): ?array
+{
+    $stage = $subject['topics'][$index]['stage'] ?? null;
+    $flat = [];
+    foreach (sm_diary($subject, $stage) as $term => $weeks) {
+        foreach ($weeks as $w) {
+            if ($w['kind'] === 'topic') {
+                $flat[] = $w + ['term' => $term];
+            }
+        }
+    }
+    foreach ($flat as $n => $w) {
+        if ($w['index'] === $index) {
+            return ['term' => $w['term'], 'week' => $w['week'], 'stage' => $stage, 'prev' => $flat[$n - 1] ?? null, 'next' => $flat[$n + 1] ?? null];
+        }
+    }
+    return null;
+}
+
+/** A diary week's state for this learner: done (lesson read), next (the subject's next step), open, locked or soon. */
+function sm_diary_state(array $subject, array $week, array $progress, ?array $profile, ?int $nextIndex): string
+{
+    $t = $week['topic'];
+    if (!sm_topic_has_content($t)) {
+        return 'soon';
+    }
+    if (!sm_can_open($profile, $week['index'], $subject)) {
+        return 'locked';
+    }
+    if (($progress[$t['code']]['lesson_done_at'] ?? null) !== null) {
+        return 'done';
+    }
+    return $week['index'] === $nextIndex ? 'next' : 'open';
+}
+
+/** The first diary lesson this learner can open and has not read yet ("This week"), or null. */
+function sm_diary_next(array $subject, array $diary, array $progress, ?array $profile): ?int
+{
+    foreach ($diary as $weeks) {
+        foreach ($weeks as $w) {
+            if ($w['kind'] === 'topic' && sm_topic_has_content($w['topic']) && sm_can_open($profile, $w['index'], $subject)
+                && ($progress[$w['topic']['code']]['lesson_done_at'] ?? null) === null) {
+                return $w['index'];
+            }
+        }
+    }
+    return null;
+}

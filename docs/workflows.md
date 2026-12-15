@@ -170,7 +170,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/account/security` | learner, parent, teacher, tutor, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | Account security: linked Google / Facebook / LinkedIn sign-in (link and unlink), password reset link, two-step verification status |
 | ✅ | `/notifications` | learner, parent, teacher, tutor, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | Notification centre: in-app messages for adults and children, mark as read |
 
-### Learner (31)
+### Learner (32)
 
 | | URL | Who | What it is for |
 |---|---|---|---|
@@ -181,6 +181,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/learn/examprep/cbt` | learner | CBT simulator: one question at a time with a question navigator, flags and a countdown to the server deadline |
 | ✅ | `/learn/examprep/mocks` | learner | ExamPrep mocks for one exam: what the mock contains, the rules, start or resume, and past sittings with their reports |
 | ✅ | `/learn/examprep/report` | learner | Mock report: score, time used, readiness, results by subject, topics to revise (links to their lessons) and every question with the right answer and explanation |
+| ✅ | `/learn/growth` | learner | My growth plan: the learner's own read-only view of the plan their mentor keeps (PL-071): what they are good at, what they hope for, and the next steps |
 | ✅ | `/learn/olympiad` | learner | Olympiad: daily challenge with streak; contests for the learner's age group grouped as the annual Olympiad (qualifiers and final), special competitions and practice rounds; results and certificates |
 | ✅ | `/learn/olympiad/contest` | learner | Contest: secure mode — one attempt, server timer, answers saved and marked on the server; result with answers after finishing |
 | ✅ | `/learn/reports` | learner | Learner: my reports |
@@ -189,7 +190,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/learn/studymate/diagnostic` | learner | StudyMate placement test: one question from each lesson topic; topics answered right are marked as known and the learner's roadmap for the subject is built from the result |
 | ✅ | `/learn/studymate/helper` | learner | Study helper: Socratic hints for practice questions (8+), and questions about a topic for 12–17 when a guardian has switched it on; never answers |
 | ✅ | `/learn/studymate/labs` | learner | Labs: interactive labs for the learner's level, drawn on the server and checked straight away |
-| ✅ | `/learn/studymate/lesson` | learner | StudyMate lesson: explanation, worked example, key points |
+| ✅ | `/learn/studymate/lesson` | learner | StudyMate lesson: opened from the subject diary (term and week shown, previous and next diary lessons); explanation, worked example, key points |
 | ✅ | `/learn/studymate/practice` | learner | StudyMate practice: a topic's questions with hints, answered in rounds of 5 and marked with explanations; ≥ 80% in a round masters the topic |
 | ✅ | `/learn/studymate/quiz` | learner | StudyMate end-of-topic quiz: 8–10 new questions on the whole topic, no hints, marked with explanations; ≥ 80% passes |
 | ✅ | `/learn/studymate/review` | learner | StudyMate spaced review: practice questions come back when they are due (Leitner boxes 1–5: 1, 3, 7, 14 and 30 days); right answers move up a box, wrong ones go back to box 1 |
@@ -223,7 +224,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/play/wordgrid` | learner | Word Grid: IQSkool's own word board game |
 | ✅ | `/play/words` | learner | Word tiles: today's seven tiles, make words, server-checked against the reviewed word list |
 
-### Parent (14)
+### Parent (15)
 
 | | URL | Who | What it is for |
 |---|---|---|---|
@@ -237,6 +238,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/parent/devices` | parent | Parent: trusted devices for child sign-in |
 | ✅ | `/parent/escrow` | parent | Payments held: what the family paid for tutoring, eTutoring and mentoring is held by IQSkool and released to the educator one delivered class at a time |
 | ✅ | `/parent/etutoring` | parent | Each child’s eTutoring: for each child, the educators they joined through an eTutor link, their direct eTutoring classes (pay for a waiting place, see this month's lessons delivered against those promised, homework, join a live lesson, rate the month), the open classes of their educators, and IQSkool's class catalogue by level band (cohort, private and special-needs classes at IQSkool prices) |
+| ✅ | `/parent/growth-plan` | parent | Growth plan: the family's read-only view of the plan the mentor keeps for their child (PL-071): strengths, interests and hopes, focus areas, goals, training, opportunities and milestones |
 | ✅ | `/parent/mentoring` | parent | Mentoring: premium one-to-one mentoring by approved platinum and gold EdNet tutors for children with special educational needs, gifted children, intensive exam coaching, and career or study-skills mentoring |
 | ✅ | `/parent/reports` | parent | Parent reports: view each child's study, MindGames and Olympiad reports, print them, and create or turn off read-only share links |
 | ✅ | `/parent/tutors` | parent | Find a tutor: match a child with top-appraised tutors for any exam, book for 3 or 6 months and pay upfront; see existing bookings |
@@ -290,11 +292,12 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/school/staff-cpd` | school | Staff courses: each teacher's course progress, completions and CPD hours |
 | ✅ | `/school/teachers` | school | School staff: teachers, administrators and appraisers with their classes; invite by email (they accept after signing in with that address); withdraw invitations; remove a role (never the last administrator) |
 
-### Tutor (9)
+### Tutor (10)
 
 | | URL | Who | What it is for |
 |---|---|---|---|
 | ✅ | `/tutor` | tutor | Tutor home: marketplace eligibility (appraisal rank and required courses), tier perks, learners and earnings at a glance |
+| ✅ | `/tutor/growth-plan` | tutor | Growth plan: the mentor's working plan for one mentee (PL-071) |
 | ✅ | `/tutor/listing` | tutor | Tutor listing: exams, subjects, monthly rate, sessions and capacity; go live when eligible |
 | ✅ | `/tutor/mentoring` | tutor | Mentoring: premium per-hour mentoring for special students, open only to platinum and gold EdNet tutors an admin has approved |
 | ✅ | `/tutor/payouts` | tutor | Tutor earnings: money held in escrow for classes still to teach, classes delivered and waiting for the family's dispute window, payouts and their status, subject royalties, the identity check (KYC) and the bank account payouts go to |
@@ -333,10 +336,10 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 
 | | URL | Who | What it is for |
 |---|---|---|---|
-| ◐ | `/sponsor` | sponsor | Funded seats, prizes and impact |
-| ◐ | `/sponsor/impact` | sponsor | Impact report (aggregated, no child data) |
-| ◐ | `/sponsor/prizes` | sponsor | Olympiad prizes |
-| ◐ | `/sponsor/seats` | sponsor | Seats you fund and where they go |
+| ✅ | `/sponsor` | sponsor | Sponsor home: who you sponsor, seats funded and in use, schools reached, prizes, and shortcuts |
+| ✅ | `/sponsor/impact` | sponsor | Impact report: learners reached, lessons, mastery and Olympiad entries in funded schools — totals only, small counts hidden; CSV download |
+| ✅ | `/sponsor/prizes` | sponsor | Olympiad prizes: the sponsor's prizes by contest with value, status and the winner's public name |
+| ✅ | `/sponsor/seats` | sponsor | Funded seats: Pro seats the sponsor pays for in each school or club, with how many are in use |
 
 ### Staff (58)
 
@@ -380,21 +383,21 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/finance/orders` | finance | Orders: search invoices, see payment and refunds, request a refund |
 | ✅ | `/finance/payouts` | finance, admin | Finance: tutor payouts: calculate monthly royalties and eTutor class payouts, approve pending payouts (escrow releases, eTutor months, royalties), then send them — one transfer per educator — through the payout provider (Paystack Transfers, Kuda, or a bank file for manual upload) |
 | ✅ | `/finance/refunds` | finance, admin | Refunds: approve or reject refunds someone else requested; history |
-| ◐ | `/game-manager` | game-manager | Games and competitions overview |
-| ◐ | `/game-manager/contests` | game-manager | Contests |
-| ◐ | `/game-manager/integrity` | game-manager | Fair-play and integrity review |
-| ◐ | `/game-manager/leagues` | game-manager | Weekly leagues |
-| ◐ | `/game-manager/puzzles` | game-manager | Chess puzzles and daily puzzles |
-| ◐ | `/game-manager/quests` | game-manager | Q-Maths, Q-Code and Q-Lang level editor |
-| ◐ | `/game-manager/ratings` | game-manager | Ratings and leaderboards |
-| ◐ | `/game-manager/seasons` | game-manager | Olympiad seasons |
-| ◐ | `/game-manager/tournaments` | game-manager | Tournaments |
-| ◐ | `/game-manager/words` | game-manager | Word-tile dictionaries per band |
+| ✅ | `/game-manager` | game-manager | Game manager home: live numbers, contests and fair-play flags to review, shortcuts |
+| ✅ | `/game-manager/contests` | game-manager | Contests: every Olympiad contest with type, subject, status, entries, judges and open flags |
+| ✅ | `/game-manager/integrity` | game-manager | Fair play: contest integrity flags to review (clear, warn or disqualify) and past decisions |
+| ✅ | `/game-manager/leagues` | game-manager | Weekly leagues: each week's leagues by band and tier with members, promotions and relegations |
+| ✅ | `/game-manager/puzzles` | game-manager | Chess puzzles: every puzzle with tries and solves; switch one on or off |
+| ✅ | `/game-manager/quests` | game-manager | Quest levels: Q-Maths worlds, Q-Code levels and Q-Lang decks with players, average stars (the difficulty curve) and completions |
+| ✅ | `/game-manager/ratings` | game-manager | Ratings: each game pool's players, average and peak rating, and its top ten by public name |
+| ✅ | `/game-manager/seasons` | game-manager | Olympiad seasons: each season's dates and its contests in calendar order; special contests listed apart |
+| ✅ | `/game-manager/tournaments` | game-manager | Tournaments: weekly Q-Maths sprints and other tournaments with entries, finishers and the best score |
+| ✅ | `/game-manager/words` | game-manager | Word lists: the child-safe game word list by length with examples, and reviewed per-band lists |
 | ✅ | `/safeguarding` | safeguarding | Safeguarding queue: open reports by risk with response-time timers |
-| ◐ | `/safeguarding/ai-review` | safeguarding | AI tutor safety flags |
+| ✅ | `/safeguarding/ai-review` | safeguarding | AI helper safety: safety events by category, recent events with the (scrubbed, pseudonymous) conversation, and learner feedback on answers |
 | ✅ | `/safeguarding/consents` | safeguarding | Consents: look up a child's consent records (audited) and withdraw one after a dispute |
 | ✅ | `/safeguarding/incidents` | safeguarding | Incidents: every case with owner, actions and referrals |
-| ◐ | `/safeguarding/moderation` | safeguarding | Ed-Connect and chat moderation |
+| ✅ | `/safeguarding/moderation` | safeguarding | Moderation: EdNet posts held by filters or reports, with the text, community and author; approve to publish or remove |
 | ✅ | `/safeguarding/reports` | safeguarding | Safety reports: details, timeline of actions, take action |
 | ✅ | `/support` | support | Support desk: queue with first-response targets, conversation, reply or note, canned replies |
 | ✅ | `/support/help-articles` | support | Help articles: what the public help centre says, by category, with links |

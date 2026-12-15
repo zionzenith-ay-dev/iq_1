@@ -39,7 +39,7 @@ dashboard_page('/parent/mentoring', function (array $user): void {
                 <form class="inline-form" method="post" action="/handlers/mentoring-session"><?= csrf_field() ?><input type="hidden" name="action" value="cancel"><input type="hidden" name="id" value="<?= e($x['id']) ?>"><button class="btn btn--ghost btn--sm" type="submit"><?= e(t('tutoring.cancel')) ?></button></form><?php endif; ?></p>
             <?php if ($x['status'] === 'completed' && $x['notes']): ?><p class="muted"><strong><?= e(t('tutoring.notes_label')) ?>:</strong> <?= e($x['notes']) ?></p><?php endif; ?>
           <?php endforeach; ?>
-          <p><a href="/parent/escrow"><?= e(t('mentoring.see_escrow')) ?></a></p>
+          <p><a class="btn btn--secondary btn--sm" href="/parent/growth-plan?sub=<?= e($s['id']) ?>"><?= icon('target') ?> <?= e(t('mentoring.plan_view')) ?></a> <a href="/parent/escrow"><?= e(t('mentoring.see_escrow')) ?></a></p>
         <?php endif; ?></li>
     <?php endforeach; ?></ul></section>
   <?php endif; ?>
@@ -53,6 +53,7 @@ dashboard_page('/parent/mentoring', function (array $user): void {
           <span class="chip"><?= e(t('mentoring.audiences.' . $o['audience'])) ?></span></span></div>
         <p><strong><?= e($o['tutor_name']) ?></strong><?= $o['headline'] ? ' — ' . e($o['headline']) : '' ?></p>
         <p class="muted"><?= e(mb_strimwidth((string) $o['description'], 0, 360, '…')) ?></p>
+        <?php if (($oa = mentoring_offer_areas($o)) !== []): ?><p><?php foreach ($oa as $ak): ?><span class="chip"><?= e(t('mentoring.areas.' . $ak . '.title')) ?></span> <?php endforeach; ?></p><?php endif; ?>
         <p><strong><?= t_money('mentoring.per_hour', ['amount' => (int) $o['hourly_rate_minor']]) ?></strong> · <?= e(t('mentoring.session_len', ['n' => $o['session_minutes']])) ?><?= $o['subject'] ? ' · ' . e($o['subject']) : '' ?>
           · <?= e(t('mentoring.places', ['n' => max(0, (int) $o['max_mentees'] - (int) $o['mentees'])])) ?></p>
         <?php if (!$full && $children !== []): ?>

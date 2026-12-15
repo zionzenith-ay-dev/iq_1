@@ -53,7 +53,7 @@ final class DashboardFunctionsTest extends TestCase
     {
         $nav = dashboard_nav('learner');
         $top = array_merge(...array_map(fn ($g) => array_column($g['items'], 'path'), $nav));
-        $this->assertSame(['/learn', '/learn/assignments', '/learn/rewards', '/learn/reports', '/learn/studymate', '/learn/techkids', '/learn/examprep',
+        $this->assertSame(['/learn', '/learn/assignments', '/learn/rewards', '/learn/growth', '/learn/reports', '/learn/studymate', '/learn/techkids', '/learn/examprep',
             '/learn/etutoring', '/play', '/learn/olympiad', '/library'], $top, 'one link per area');
         $studymate = array_values(array_filter($nav[1]['items'], fn ($i) => $i['path'] === '/learn/studymate'))[0];
         $this->assertContains('/learn/studymate/roadmap', array_column($studymate['children'], 'path'));

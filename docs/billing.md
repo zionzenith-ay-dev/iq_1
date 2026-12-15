@@ -146,9 +146,10 @@ Full guide, including where the money sits and the Kuda option: [paystack-integr
 ## 9f. Mentoring for special students (step 4.x, FR-EN-18)
 
 - **Who mentors:** only **platinum and gold** tutors (`payments.mentoring_tiers`, with the marketplace courses done) who apply at Tutor → **Mentoring** and are approved by an admin (Admin → **Mentors**). Approval needs the tutor to still be top tier; a suspended mentor's programmes are paused, and programmes of a tutor who drops out of the top tiers stop being listed.
-- **Programmes:** audience (special educational needs, gifted and talented, intensive exam coaching, career and university, study skills), hourly rate **₦8,000–₦60,000** (`payments.mentoring_rate_min_minor` / `_max_minor`), session length 30–120 minutes, up to 10 places.
+- **Programmes:** audience (special educational needs, gifted and talented, talent development, skills, course or field choice, leadership, intensive exam coaching, career and university, study skills) and the **development areas** covered (at least one of strengths and talent, skills, career choices, course or field selection, study and learning, confidence and wellbeing, leadership), hourly rate **₦8,000–₦60,000** (`payments.mentoring_rate_min_minor` / `_max_minor`), session length 30–120 minutes, up to 10 places.
 - **Buying:** a parent chooses **hours per month** (2, 4, 6, 8 or 12) for **1 or 3 months**; price = hours × months × hourly rate, paid at checkout (`item_type = mentoring`). Platform fee 15% (platinum) or 20% (gold).
 - **Delivery:** the mentor schedules sessions within the minutes bought (no overbooking), completes them with notes (shared with the family), and each completed session's minutes are released from escrow (§9e). Unused hours go back to the family when the subscription ends.
+- **Growth plan:** each subscription has one plan (`en_dev_plans`, `en_dev_plan_items`). The mentor rates strengths (8 domains, 1–5) with evidence, records interests and aspirations, and adds steps — training, opportunity, activity, reading or milestone — with dates and status. The family sees it read-only at Parent → Mentoring → **Growth plan**, the learner at **My growth plan**. It is not billed separately.
 
 ## 9g. Paying educators (step 4.x)
 
