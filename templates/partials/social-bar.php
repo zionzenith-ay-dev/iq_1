@@ -8,7 +8,7 @@ if (!empty($_SESSION['is_child'])) {
 }
 $names = ['facebook' => 'Facebook', 'x' => 'X (Twitter)', 'linkedin' => 'LinkedIn', 'instagram' => 'Instagram', 'tiktok' => 'TikTok'];
 $inCart = cart_count();
-$cartLabel = $inCart > 0 ? t('common.nav.cart_count', ['n' => $inCart]) : t('common.nav.cart');
+$cartLabel = $inCart > 0 ? t_count('common.nav.cart_count', (int) $inCart) : t('common.nav.cart');
 $links = array_filter((array) config('app.social'), fn ($u) => is_string($u) && str_starts_with($u, 'https://'));
 ?>
 <nav class="social-bar" aria-label="<?= e(t('common.nav.social')) ?>">

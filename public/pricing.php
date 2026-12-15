@@ -124,7 +124,7 @@ $resFrom = $resources !== [] ? min(array_map(fn ($r) => $r['prices'][3], $resour
       <span class="addon__icon" aria-hidden="true"><?= icon('folder') ?></span>
       <h3><?= e(t("$ad.resources.title")) ?></h3>
       <?php if ($resFrom !== null): ?><p class="addon__price"><small><?= e(t("$ad.from")) ?></small> <strong><?= money_html($resFrom) ?></strong> <small><?= e(t("$ad.for_3")) ?></small></p><?php endif; ?>
-      <p class="addon__count"><?= e(t("$ad.count_items", ['n' => count($resources)])) ?></p>
+      <p class="addon__count"><?= e(t_count("$ad.count_items", count($resources))) ?></p>
       <p><?= e(t("$ad.resources.text")) ?></p>
       <div class="addon__actions">
         <?php view('partials/modal', ['id' => 'modal-resources', 'trigger' => t("$ad.resources.cta"), 'title' => t("$ad.resources.modal_title"), 'variant' => 'primary',

@@ -62,7 +62,7 @@ return [
     'join_as_parent' => 'I’m a parent', 'join_as_student' => 'I’m a student aged 13–18', 'have_account' => 'Already have an account?', 'sign_in' => 'Sign in to join',
     'under13' => 'Children under 13 join through a parent’s account: the parent adds the child, then joins.', 'child_ask_parent' => 'Ask your parent to open this link from their account.',
     'no_learner' => 'Add a child to your account first, then come back to this link.', 'add_child' => 'Add a child', 'who_joins' => 'Who is joining?', 'myself' => '{name} (me)',
-    'term' => 'Pay for', 'months_n' => '{n} month(s)', 'join_button' => 'Join {name}', 'joined' => 'Done — you joined {name}.',
+    'term' => 'Pay for', 'months_n' => '{n} months', 'months_n_one' => '1 month', 'join_button' => 'Join {name}', 'joined' => 'Done — you joined {name}.',
     'err_own_link' => 'That is your own link.', 'enter_code' => 'Educator’s link code', 'continue' => 'Continue',
     'register_note' => 'You are signing up through {name}’s eTutor link.',
     'ask_parent_plan' => 'You joined. Ask your parent to choose a plan for you from their account.', 'ask_parent_class' => 'Your place is saved. Your parent has been asked to pay for it.',

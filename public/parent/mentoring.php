@@ -15,7 +15,7 @@ dashboard_page('/parent/mentoring', function (array $user): void {
     $offers = mentoring_browse($audience);
     $subs = mentoring_subs_for_payer($user['id']);
     $hours = array_combine((array) config('payments.mentoring_hours'), array_map(fn ($h) => t('mentoring.hours_n', ['n' => $h]), (array) config('payments.mentoring_hours')));
-    $months = array_combine((array) config('payments.mentoring_months'), array_map(fn ($m) => t('mentoring.months_n', ['n' => $m]), (array) config('payments.mentoring_months'))); ?>
+    $months = array_combine((array) config('payments.mentoring_months'), array_map(fn ($m) => t_count('mentoring.months_n', (int) $m), (array) config('payments.mentoring_months'))); ?>
   <section class="panel"><h2 class="panel__title"><?= e(t('mentoring.family_title')) ?></h2><p class="muted"><?= e(t('mentoring.family_lead')) ?></p>
     <form class="report-controls" method="get" action="/parent/mentoring">
       <?php view('partials/field', ['name' => 'audience', 'label' => t('mentoring.audience'), 'type' => 'select', 'options' => ['' => t('mentoring.all_audiences')] + t_list('mentoring.audiences'), 'errors' => [], 'old' => ['audience' => $audience]]); ?>

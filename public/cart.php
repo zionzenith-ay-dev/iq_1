@@ -34,7 +34,7 @@ public_page(['key' => 'cart', 'title' => t('marketing.cart.meta.title'), 'descri
 <section class="section cart-page"><div class="container">
   <div class="cart-head">
     <div class="cart-head__title">
-      <h1><?= e(t("$k.title")) ?><?php if (!$empty): ?> <span class="cart-head__count"><?= e(t("$k.count", ['n' => $n])) ?></span><?php endif; ?></h1>
+      <h1><?= e(t("$k.title")) ?><?php if (!$empty): ?> <span class="cart-head__count"><?= e(t_count("$k.count", (int) $n)) ?></span><?php endif; ?></h1>
       <p class="lead"><?= e(t("$k.lead")) ?></p>
     </div>
     <?php view('partials/currency-picker', ['bare' => true, 'id' => 'currency-select-cart']); ?>

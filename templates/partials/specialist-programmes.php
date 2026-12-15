@@ -21,7 +21,7 @@ $b = 'marketing.specialists.book'; ?>
         <h4 class="specialist-card__title"><?= e($o['title']) ?></h4>
         <p class="specialist-card__by"><span class="specialist-card__avatar" aria-hidden="true"><?= icon('user') ?></span><?= e(t("$b.by", ['name' => $o['tutor_name']])) ?><?php if ($o['tier']): ?> <span class="badge badge--<?= e($o['tier']) ?>"><?= e(ucfirst((string) $o['tier'])) ?></span><?php endif; ?></p>
         <p class="specialist-card__text"><?= e(mb_strimwidth((string) $o['description'], 0, 220, '…')) ?></p>
-        <p class="specialist-card__meta"><span><?= icon('clock') ?> <?= e(t("$b.session", ['n' => $o['session_minutes']])) ?></span><span><?= icon('users') ?> <?= e(t("$b.seats", ['n' => $left])) ?></span></p>
+        <p class="specialist-card__meta"><span><?= icon('clock') ?> <?= e(t("$b.session", ['n' => $o['session_minutes']])) ?></span><span><?= icon('users') ?> <?= e(t_count("$b.seats", (int) $left)) ?></span></p>
       </div>
       <?php view('partials/buy-box', ['kind' => 'specialist', 'ref' => $o['id'], 'title' => $o['title'], 'rate' => (int) $o['hourly_rate_minor'], 'return' => '/ednet?tab=schools#specialists', 'compact' => true]); ?>
     </li>

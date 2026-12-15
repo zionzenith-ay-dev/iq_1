@@ -14,6 +14,18 @@ final class I18nFunctionsTest extends TestCase
         $this->assertSame('learner.no_such_key', t('learner.no_such_key'), 'missing keys show the key');
     }
 
+    public function test_count_aware_translation(): void
+    {
+        $this->assertSame('1 place left', t_count('marketing.specialists.book.seats', 1));
+        $this->assertSame('3 places left', t_count('marketing.specialists.book.seats', 3));
+        $this->assertSame('0 places left', t_count('marketing.specialists.book.seats', 0));
+        $this->assertSame('1 item', t_count('marketing.cart.count', 1));
+        $this->assertSame('5 courses', t_count('marketing.techkids.tracks.n_courses', 5), 'a key without a _one form is used as it is');
+        foreach (['lang/en/marketing.php', 'lang/en/common.php', 'lang/en/etutor.php'] as $f) {
+            $this->assertStringNotContainsString('{n} place(s)', (string) file_get_contents(IQS_ROOT . '/' . $f));
+        }
+    }
+
     public function test_translation_lists(): void
     {
         $this->assertIsArray(t_list('marketing.studymate.how'));

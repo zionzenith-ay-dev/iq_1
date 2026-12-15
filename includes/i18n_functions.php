@@ -48,6 +48,12 @@ function t(string $key, array $vars = []): string
     return $value;
 }
 
+/** Count-aware t(): uses "<key>_one" when $n is 1 and that key exists, otherwise <key>; {n} is filled in. */
+function t_count(string $key, int $n, array $vars = []): string
+{
+    return t($n === 1 && is_string(trans_raw($key . '_one')) ? $key . '_one' : $key, ['n' => $n] + $vars);
+}
+
 /** Translated list/array (e.g. feature bullets). Returns [] when missing. */
 function t_list(string $key): array
 {

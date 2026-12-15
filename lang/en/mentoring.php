@@ -30,7 +30,7 @@ return [
     'safeguard_note' => 'All mentors are platinum or gold EdNet tutors with safeguarding training, approved by our team. Sessions are online and their notes are shared with you.',
     'programmes' => 'Mentoring programmes', 'no_programmes' => 'No programmes match yet. Try another kind of mentoring.',
     'per_hour' => '{amount} per hour', 'session_len' => '{n}-minute sessions', 'places' => '{n} places left', 'full' => 'This programme is full.',
-    'hours_per_month' => 'Hours per month', 'months' => 'For', 'hours_n' => '{n} hours a month', 'months_n' => '{n} month(s)', 'minutes_n' => '{n} minutes',
+    'hours_per_month' => 'Hours per month', 'months' => 'For', 'hours_n' => '{n} hours a month', 'months_n' => '{n} months', 'months_n_one' => '1 month', 'minutes_n' => '{n} minutes',
     'needs_note' => 'Anything the mentor should know', 'subscribe' => 'Continue to payment',
     'my_subs' => 'Your mentoring', 'statuses' => ['pending_payment' => 'Waiting for payment', 'active' => 'Active', 'ended' => 'Ended', 'cancelled' => 'Cancelled'],
     'plan_line' => '{hours} h/month × {months} month(s) at {rate}/h = {total}', 'hours_used' => '{used} h done, {booked} h booked of {of} h',

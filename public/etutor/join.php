@@ -65,7 +65,7 @@ auth_page(['key' => 'etutor-join', 'title' => t('etutor.join_title') . ' | IQSko
           <label class="role-option"><input type="radio" name="learner" value="<?= e($id) ?>"<?= $first ? ' checked' : '' ?>><span><strong><?= e($name) ?></strong></span></label>
         <?php $first = false; endforeach; ?></fieldset>
       <?php if ($offer): ?>
-        <div class="field"><label for="et-months"><?= e(t('etutor.term')) ?></label><select id="et-months" name="months"><?php foreach ((array) config('payments.etutor_months') as $m): ?><option value="<?= e((string) $m) ?>"><?= e(t('etutor.months_n', ['n' => $m])) ?></option><?php endforeach; ?></select></div>
+        <div class="field"><label for="et-months"><?= e(t('etutor.term')) ?></label><select id="et-months" name="months"><?php foreach ((array) config('payments.etutor_months') as $m): ?><option value="<?= e((string) $m) ?>"><?= e(t_count('etutor.months_n', (int) $m)) ?></option><?php endforeach; ?></select></div>
       <?php endif; ?>
       <button class="btn btn--primary btn--lg btn--block" type="submit"><?= e(t('etutor.join_button', ['name' => $link['educator_name']])) ?></button>
     </form>

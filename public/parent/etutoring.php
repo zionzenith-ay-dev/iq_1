@@ -32,7 +32,7 @@ dashboard_page('/parent/etutoring', function (array $user): void {
         <?php if ($o['description']): ?><p><?= e((string) $o['description']) ?></p><?php endif; ?>
         <form class="form" method="post" action="/handlers/etutor-subscribe"><?= csrf_field() ?><input type="hidden" name="action" value="subscribe"><input type="hidden" name="offer" value="<?= e($o['id']) ?>">
           <div class="grid grid--2"><div class="field"><label for="<?= e($cid) ?>-l"><?= e(t('etutor.for_child')) ?></label><select id="<?= e($cid) ?>-l" name="learner"><?php foreach ($children as $c): ?><option value="<?= e($c['id']) ?>"><?= e($c['display_name']) ?></option><?php endforeach; ?></select></div>
-            <div class="field"><label for="<?= e($cid) ?>-m"><?= e(t('etutor.term')) ?></label><select id="<?= e($cid) ?>-m" name="months"><?php foreach ((array) config('payments.etutor_months') as $m): ?><option value="<?= e((string) $m) ?>"><?= e(t('etutor.months_n', ['n' => $m])) ?></option><?php endforeach; ?></select></div></div>
+            <div class="field"><label for="<?= e($cid) ?>-m"><?= e(t('etutor.term')) ?></label><select id="<?= e($cid) ?>-m" name="months"><?php foreach ((array) config('payments.etutor_months') as $m): ?><option value="<?= e((string) $m) ?>"><?= e(t_count('etutor.months_n', (int) $m)) ?></option><?php endforeach; ?></select></div></div>
           <div class="form-actions"><button class="btn btn--primary btn--sm" type="submit"><?= e(t('etutor.take_place')) ?><span class="visually-hidden"> — <?= e($o['title']) ?></span></button></div></form></article>
     <?php endforeach; ?></div><?php endif; ?>
   </section>

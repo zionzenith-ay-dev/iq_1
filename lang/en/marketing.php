@@ -232,7 +232,7 @@ return [
         'tracks' => [
             'title' => '24 skill tracks, from first clicks to careers',
             'intro' => 'Every TechKids course belongs to a skill track. Tracks marked “coming soon” are being built — join the waitlist to hear when they open.',
-            'courses_label' => 'Courses in this track', 'coming' => 'Coming soon', 'coming_cta' => 'Join the waitlist', 'n_courses' => '{n} course(s)', 'from' => 'from', 'coming_text' => 'This track is being built. Join the waitlist and we will tell you when its first course opens.', 'view' => 'View course',
+            'courses_label' => 'Courses in this track', 'coming' => 'Coming soon', 'coming_cta' => 'Join the waitlist', 'n_courses' => '{n} courses', 'from' => 'from', 'coming_text' => 'This track is being built. Join the waitlist and we will tell you when its first course opens.', 'view' => 'View course',
             'items' => [
                 'ic3' => 'Computer Literacy (IC3)', 'microsoft' => 'Microsoft Office (MOS and MOE prep)', 'scratch' => 'Scratch and block coding',
                 'python' => 'Coding: Python, PyGame and Roblox', 'mobile-apps' => 'Mobile App Design', 'web-design' => 'Web Design', 'ui-ux' => 'UI/UX Design',
@@ -563,7 +563,7 @@ return [
         ],
         'addons' => [
             'title' => 'Premium add-ons', 'lead' => 'Buy any of these on its own or on top of a plan. Pick one, see the price, and go straight to checkout.',
-            'from' => 'from', 'per_course' => 'per course', 'for_3' => 'for 3 months', 'count_courses' => '{n} courses', 'count_items' => '{n} item(s) to buy on their own',
+            'from' => 'from', 'per_course' => 'per course', 'for_3' => 'for 3 months', 'count_courses' => '{n} courses', 'count_items' => '{n} items to buy on their own', 'count_items_one' => '1 item to buy on its own',
             'techkids' => ['title' => 'TechKids courses', 'text' => 'Coding, robotics and digital skills for ages 6–18. A one-off fee per learner; the course is theirs to keep.',
                            'cta' => 'See course fees', 'more' => 'Explore TechKids', 'more_href' => '/techkids'],
             'ednet' => ['title' => 'EdNet courses for educators', 'text' => 'Short CPD courses for teachers, school leaders and parents, with a certificate when you finish.',
@@ -680,7 +680,7 @@ return [
         ],
         'book' => [
             'title' => 'Book a specialist programme', 'lead' => 'Only top-rated EdNet educators approved by IQSkool offer programmes. Pick the hours, add it to your cart, then choose your child at checkout.',
-            'by' => 'with {name}', 'session' => '{n}-minute sessions', 'seats' => '{n} place(s) left',
+            'by' => 'with {name}', 'session' => '{n}-minute sessions', 'seats' => '{n} places left', 'seats_one' => '1 place left',
             'none' => 'Specialist programmes open with EdNet. Join the waitlist and we will tell you when the first specialists are taking families.', 'none_cta' => 'Join the waitlist',
         ],
     ],
@@ -785,7 +785,7 @@ return [
         'full' => 'Your cart can hold up to {n} courses.', 'not_for_sale' => 'That can’t be added to the cart.', 'slow_down' => 'Too many changes — please wait a moment.',
         'nav' => 'Cart ({n})',
         // PL-069 premium layout
-        'steps' => ['Your cart', 'Sign in or sign up', 'Pay securely'], 'count' => '{n} item(s)',
+        'steps' => ['Your cart', 'Sign in or sign up', 'Pay securely'], 'count' => '{n} items', 'count_one' => '1 item',
         'plan_badge' => 'Plan', 'course_badge' => 'Course', 'plan_change' => 'Change plan', 'plan_current' => 'In your cart', 'plan_pick' => 'Add',
         'trust' => [['icon' => 'lock', 'text' => 'Secure payment with Paystack'], ['icon' => 'repeat', 'text' => 'No automatic renewal'],
                     ['icon' => 'check', 'text' => 'Module 1 of every course stays free']],

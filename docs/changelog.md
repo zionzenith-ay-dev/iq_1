@@ -169,6 +169,7 @@
   - **Exam mocks:** WAEC, NECO and JAMB mocks now work, built from the High School subjects. BECE mocks cover all 9 Middle School subjects.
 
 ### Fixed
+- Counts read naturally: "1 place left" / "3 places left", "1 item" / "4 items", "1 month" / "3 months" (new `t_count()` helper picks a `_one` copy key when the count is 1).
 - Paying for a cart now empties it whatever it held (before, only carts with a TechKids course were emptied).
 - **"Get an eTutor"** in the footer went to a page that does not exist; it now opens the contact form with a new "Find an eTutor for my child" topic.
 - **Canonical URLs** for course, exam, help article, Olympiad event and Resource Hub item pages now keep `?slug=`, so search engines see each one as its own page.
