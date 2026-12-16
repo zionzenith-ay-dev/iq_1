@@ -5,6 +5,16 @@
 
 ## Unreleased
 
+### Added (PL-076)
+- **IQ Ninja hub** (`/play/ninja`) and an IQ Ninja group in the learner sidebar with Q-Maths Quest, Q-Code Quest, Word tiles and Word Grid under it, so MindGames is shorter. Dashboard items can now set `nav_top` and `parent` in `config/dashboards.json`.
+- **Specialist in the demo "switch role" bar:** one click signs in as specialist@demo and opens `/specialist`.
+
+### Changed (PL-076)
+- **Pricing page slimmed:** one strip of "Every plan includes" and "Optional add-ons" chips instead of the banner, no "Who is it for?" guide, 4 features per plan, shorter copy, the fee table shows 8 rows with "Show all", prices full size.
+- **Locked StudyMate categories are greyed** (not only disabled).
+- **Q-Lang is out of IQ Ninja** and the menu; the page is hidden.
+- **IQ-Chess is called Chess again.** The word game stays IQ-Word ("Sqrabble" was not used because it is too close to a trademark).
+
 ### Added (PL-075)
 - **Class category and student age on /pricing:** after the 3 / 6 / 12 months toggle, two menus choose the class category (Elementary, Middle School, High School, A-Level, with their ages) and the student's age (4–19). An age picks the category. The choice goes into the cart with the plan, shows in the cart summary, and is kept on the child's profile at checkout of a single-learner plan (migration 254, `prf_learner_profiles.studymate_level`).
 - **Special-kid onboarding (compulsory):** before any special-needs programme, the parent asks for a free 60-minute session with a specialist, the parent and the child. They list the child's needs and free times. The specialist books it, then records an evaluation, the confirmed needs, a weekly schedule map and the next step (subject-specific support, general learning training, or both). Table `en_special_onboarding` (migration 254), handler `/handlers/special-onboarding`.

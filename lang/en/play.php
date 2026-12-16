@@ -62,11 +62,11 @@ return [
     'wd_who' => ['me' => 'You', 'cpu' => 'Computer'], 'wd_swapped' => 'swapped tiles', 'wd_passed' => 'passed', 'wd_moves' => 'Moves',
     'wd_history' => 'Recent duels', 'wd_no_moves' => 'No moves yet: you go first.', 'wd_no_history' => 'No finished duels yet.', 'wd_vs' => '{me}–{cpu} vs {level}', 'wd_results' => ['won' => 'Won', 'lost' => 'Lost', 'draw' => 'Draw'],
     // The Weekly Challenge
-    'cup_title' => 'Weekly Challenge', 'cup_lead' => 'MindGames’ weekly tournament for your age group. Three events count: the Q-Maths sprint, the Word Grid cup board and IQ-Chess puzzles you solve this week. The top three on Monday win gold, silver and bronze with bonus XP.',
+    'cup_title' => 'Weekly Challenge', 'cup_lead' => 'MindGames’ weekly tournament for your age group. Three events count: the Q-Maths sprint, the Word Grid cup board and Chess puzzles you solve this week. The top three on Monday win gold, silver and bronze with bonus XP.',
     'cup_closes' => 'This week’s Cup closes {date} UTC', 'cup_events' => 'This week’s events', 'cup_my_points' => 'Your Cup points: {n}', 'cup_place' => 'You are {n} in your age group',
     'cup_event_sprint' => 'Q-Maths sprint', 'cup_event_sprint_lead' => '10 points for each right answer (one go, ten minutes).',
     'cup_event_wordgrid' => 'Word Grid cup board', 'cup_event_wordgrid_lead' => 'Your cup board score counts (up to {max}).', 'cup_play_board' => 'Play the cup board',
-    'cup_event_puzzles' => 'IQ-Chess puzzles', 'cup_event_puzzles_lead' => '10 points for each puzzle solved this week (up to {max}).', 'cup_solve' => 'Solve puzzles',
+    'cup_event_puzzles' => 'Chess puzzles', 'cup_event_puzzles_lead' => '10 points for each puzzle solved this week (up to {max}).', 'cup_solve' => 'Solve puzzles',
     'cup_points' => 'Points', 'cup_standings' => 'Cup standings', 'cup_last_week' => 'Last week’s winners', 'cup_no_winners' => 'No winners yet — this could be you next week.',
     'cup_history' => 'My Cup results', 'cup_no_history' => 'No finished Cups yet.', 'cup_awards' => ['gold' => 'Gold', 'silver' => 'Silver', 'bronze' => 'Bronze'],
     'cup_award_title' => 'You won {award} in the Weekly Challenge!', 'cup_award_body' => 'Week {week}: well done — bonus XP added: {xp}.', 'cup_events_short' => 'Sprint {s} · Word Grid {w} · Puzzles {p}',

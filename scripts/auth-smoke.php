@@ -2342,7 +2342,9 @@ $wdLearner = db_one('SELECT * FROM prf_learner_profiles WHERE user_id = ?', [aut
 $hub38 = get('/play')['body'];
 $order = array_map(fn ($id) => strpos($hub38, 'id="' . $id . '"'), ['mg-chess', 'mg-duel', 'mg-ninja', 'mg-league', 'mg-olympiad']);
 check('the hub has Chess, IQ-Word, IQ Ninja, League and Olympiad sections in that order', !in_array(false, $order, true) && $order[0] < $order[1] && $order[1] < $order[2] && $order[2] < $order[3] && $order[3] < $order[4]);
-check('IQ Ninja holds Q-Maths Quest, Q-Code Quest, word tiles, Word Grid and Q-Lang', (bool) preg_match('/id="mg-ninja".*href="\/play\/qmaths".*href="\/play\/qcode".*href="\/play\/words".*href="\/play\/wordgrid".*href="\/play\/qlang".*id="mg-league"/s', $hub38));
+check('IQ Ninja holds Q-Maths Quest, Q-Code Quest, word tiles and Word Grid (Q-Lang taken out, PL-076)', (bool) preg_match('/id="mg-ninja".*href="\/play\/qmaths".*href="\/play\/qcode".*href="\/play\/words".*href="\/play\/wordgrid".*id="mg-league"/s', $hub38) && !str_contains($hub38, 'href="/play/qlang"'));
+$ninja38 = get('/play/ninja')['body'];
+check('the IQ Ninja page lists its four games and the sidebar groups them under IQ Ninja', substr_count($ninja38, 'class="ninja-hub__card') === 4 && (bool) preg_match('#href="/play/ninja".*?<ul.*?href="/play/qmaths"#s', $ninja38));
 check('League holds the Weekly Cup and the leagues; the Olympiad names annual and special competitions', (bool) preg_match('/id="mg-league".*href="\/play\/tournaments".*href="\/play\/leagues".*id="mg-olympiad".*annual Olympiad.*Special competitions.*href="\/learn\/olympiad"/s', $hub38));
 $r = submit('/play/wordduel', '/handlers/wordduel-play', ['action' => 'new', 'level' => 'hard']);
 $gid38 = (string) (preg_match('/game=([0-9a-f-]+)/', (string) $r['location'], $m) ? $m[1] : '');

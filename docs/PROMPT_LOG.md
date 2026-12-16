@@ -316,6 +316,38 @@
 
 ---
 
+#### PL-076 — Shorter premium pricing page, Specialist in the demo role switch, greyed StudyMate categories, Q-Lang out of IQ Ninja, Chess, IQ Ninja sidebar group
+
+**Prompt (verbatim):**
+
+> Now ensure the pricing page is actually premium and easy to use without too much text that will distract 
+>
+> Add specialist to the (Demo sign-in ---  switch role)
+>
+> remember to grey out (disable) the other class categories in the studymate (only paid subscribed category should be accessible.
+>
+> remove Q-Lang from IQ ninja. now use Sqrabble for the Q-Word as the alternative unique replacement for the intended scrabble 
+>
+> Then change IQ-chess back to chess
+>
+> Make IQ Ninja in the dashboard sidebar (the parent for the Q-maths, Q-code and others ) to avoid overloading the sidebar under mindgames.
+
+**Interpretation and assumptions**
+- "Premium, without too much text" = the long subscription/add-on banner is now one slim strip of chips; the "Who is it for?" guide and the add-on count lines are gone; every plan shows 4 features; copy is shortened everywhere; the course fee table shows 8 rows and a "Show all" button (works without JavaScript); prices are full size.
+- "Specialist in the switch role bar" = the demo bar has a Specialist button. It signs in as specialist@demo and switches straight to the Specialist role (`/specialist`).
+- "Grey out the other categories" = the locked StudyMate category tabs are now greyed (grayscale, lower opacity, lock icon) as well as not clickable.
+- "Remove Q-Lang from IQ Ninja" = IQ Ninja now has Q-Maths Quest, Q-Code Quest, Word tiles and Word Grid. The Q-Lang page and code stay but are hidden from the menu and hub.
+- "Sqrabble": **not used.** It sounds like the Scrabble trademark and is for the same kind of game, which breaks the standing rule (no Scrabble or close variants). The word game stays **IQ-Word**; other original names are offered in the reply.
+- "IQ-chess back to chess" = the game is called **Chess** everywhere in the site copy and menus.
+- "IQ Ninja as the parent in the sidebar" = a new `/play/ninja` hub page and a top-level IQ Ninja sidebar item; Q-Maths Quest, Q-Code Quest, Word tiles and Word Grid sit under it. MindGames keeps Weekly Cup, Leagues, Chess and IQ-Word. `config/dashboards.json` gets `nav_top` and `parent` keys for this.
+
+**Verification**
+- PHPUnit, Playwright E2E, `smoke-test.php`, `auth-smoke.php` (adds the IQ Ninja hub and sidebar nesting checks), `link-check.php`, lint, PHP-CS-Fixer, PHPStan, architecture check, docs drift, axe on /pricing, /play, /play/ninja and /play/qmaths, screenshots of pricing (desktop and phone), the ninja hub and the greyed StudyMate tabs.
+
+**Outputs:** see the commit messages after the PL-075 commit
+
+---
+
 #### PL-075 — Class category and age on pricing, StudyMate for the learner's category only, specialists under eTutoring with a compulsory special-kid onboarding, specialist dashboard, premium course and resource lists
 
 **Prompt (verbatim):**

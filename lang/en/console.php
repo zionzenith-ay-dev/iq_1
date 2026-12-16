@@ -6,7 +6,7 @@ return [
         'title' => 'Games and competitions', 'lead' => 'Everything that runs in MindGames and the Olympiad: puzzles, quests, word lists, leagues, tournaments, seasons, contests, fair play and ratings.',
         'stats' => ['puzzles' => 'Puzzles live', 'live' => 'Contests live now', 'flags' => 'Flags to review', 'players' => 'Rated players', 'leagues' => 'Open leagues', 'games_week' => 'Games this week'],
         'upcoming' => 'Contests', 'flags_open' => 'Fair-play flags to review', 'all' => 'See all',
-        'puzzles_title' => 'IQ-Chess puzzles', 'puzzles_lead' => 'Daily and practice puzzles. Switch a puzzle off to take it out of rotation without losing attempts.',
+        'puzzles_title' => 'Chess puzzles', 'puzzles_lead' => 'Daily and practice puzzles. Switch a puzzle off to take it out of rotation without losing attempts.',
         'puzzle_cols' => ['title' => 'Puzzle', 'theme' => 'Theme', 'goal' => 'Goal', 'rating' => 'Rating', 'tried' => 'Tried', 'solved' => 'Solved', 'active' => 'Status'],
         'on' => 'Live', 'off' => 'Off', 'toggle_on' => 'Switch on', 'toggle_off' => 'Switch off', 'toggled' => 'Puzzle updated.',
         'quests_title' => 'Quest levels', 'quests_lead' => 'Q-Maths worlds, Q-Code levels and Q-Lang decks with how learners are doing. A low average of stars on a level is the signal to ease it.',
@@ -32,7 +32,7 @@ return [
         'flag_saved' => 'Decision saved.', 'flag_failed' => 'That flag could not be updated.', 'flags_none' => 'Nothing to review. New flags appear here as contests run.',
         'ratings_title' => 'Ratings and leaderboards', 'ratings_lead' => 'Glicko ratings per game pool. Public boards show first name and initial only, and only learners whose parents allow it.',
         'rating_cols' => ['rank' => '#', 'name' => 'Player', 'rating' => 'Rating', 'games' => 'Games'], 'pool_line' => '{players} players · average {avg} · peak {peak} · {games} games',
-        'pools' => ['chess:vs_ai' => 'IQ-Chess vs computer', 'chess:rapid' => 'IQ-Chess rapid', 'qmaths:duel' => 'Q-Maths duels', 'wordduel' => 'IQ-Word'],
+        'pools' => ['chess:vs_ai' => 'Chess vs computer', 'chess:rapid' => 'Chess rapid', 'qmaths:duel' => 'Q-Maths duels', 'wordduel' => 'IQ-Word'],
         'ratings_none' => 'No rated games yet.',
     ],
     'sponsor' => [

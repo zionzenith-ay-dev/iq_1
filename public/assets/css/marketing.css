@@ -1126,3 +1126,33 @@
 .plan-for--cart .plan-for__hint { margin: 0; }
 .cart-summary__for { display: block; color: var(--c-muted); font-size: .8rem; }
 @media (max-width: 640px) { .plan-for, .plan-for__field { width: 100%; } .plan-for__fields { width: 100%; } }
+
+/* Pricing, PL-076: calmer and easier to scan — slim "what's included" strip, one control bar, big prices, short fee table */
+.pricing-model--slim { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: var(--sp-3) var(--sp-4); margin: 0 0 var(--sp-6); padding: var(--sp-3) var(--sp-4); border: 1px solid var(--tabbar-border); border-radius: 20px; background: var(--c-bg); box-shadow: var(--shadow); }
+.pricing-model__group { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-2) var(--sp-3); }
+.pricing-model--slim .pricing-model__eyebrow { padding: 0; color: var(--c-muted); }
+.pricing-model--slim .pricing-model__chips li:not(:has(a)) { background: linear-gradient(135deg, #6d28d9, #db2777); color: #fff; }
+.pricing-model--slim .pricing-model__chips a { background: var(--tabbar-bg); border: 1px solid var(--tabbar-border); color: var(--c-text); }
+.pricing-model--slim .pricing-model__chips a:hover, .pricing-model--slim .pricing-model__chips a:focus-visible { border-color: var(--c-primary); }
+.pricing-model--slim .pricing-model__plus { width: 32px; height: 32px; margin: 0; font-size: 1.1rem; box-shadow: none; }
+.pricing-controls { padding: var(--sp-3); border: 1px solid var(--c-border); border-radius: 20px; background: var(--c-surface-2); }
+.price-card__price [data-money] { font-size: inherit; font-weight: inherit; letter-spacing: inherit; color: inherit; }
+.price-card__billed [data-money] { font-weight: 700; color: var(--c-text); }
+.price-card__body { padding-top: var(--sp-4); }
+.price-card__tagline { font-weight: 600; }
+.fee-more { display: flex; justify-content: center; margin: var(--sp-3) 0 0; }
+.fee-more__btn { cursor: pointer; }
+.fee-more__hide { display: none; }
+.fee-more__input:checked ~ .fee-more .fee-more__show { display: none; }
+.fee-more__input:checked ~ .fee-more .fee-more__hide { display: inline; }
+.fee-more__input:not(:checked) ~ .fee-table--short tr.is-more { display: none; }
+.fee-more__input:focus-visible ~ .fee-more .fee-more__btn { outline: 3px solid var(--c-focus, #7c3aed); outline-offset: 2px; }
+.fee-more__show .icon { width: 16px; height: 16px; }
+.fee-tabs__panel .section-head { margin-bottom: var(--sp-4); }
+.pricing-model--slim .pricing-model__chips li, .pricing-model--slim .pricing-model__chips a { padding: 6px 12px; font-size: .85rem; }
+.pricing-model--slim .pricing-model__eyebrow { font-size: .72rem; }
+.price-card__form .btn, .price-card__body > .btn { white-space: nowrap; }
+.price-card__price span:not([data-money]) { white-space: nowrap; }
+.plan-tabs .price-card__price { font-size: clamp(1.6rem, 2.4vw, 2rem); }
+.pricing-model--slim .pricing-model__group--add .pricing-model__chips li { padding: 0; background: none; }
+.plan-tabs .price-card__form .btn { padding-inline: var(--sp-3); font-size: .92rem; }

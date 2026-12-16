@@ -21,7 +21,7 @@ if (!dev_access_ok()) {   // developers only: enter the key on /dev first
 header('Cache-Control: no-store');
 if (($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'POST') {
     require_post();
-    $to = demo_quick_login((string) ($_POST['kind'] ?? 'user'), (string) ($_POST['id'] ?? ''));
+    $to = demo_quick_login((string) ($_POST['kind'] ?? 'user'), (string) ($_POST['id'] ?? ''), (string) ($_POST['role'] ?? ''));
     if ($to === null) {
         flash('error', t('auth.demo.not_demo'));
         redirect('/dev/login');

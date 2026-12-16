@@ -15,7 +15,8 @@
  *  - Resources (#resource-prices) — IQSkool's own eBooks, eWorkbooks, Ed-tools and software from rs_items (rh_catalogue()),
  *    each a one-off purchase with Add to cart, or "Included in <plan>". A Type filter and a Sort menu (?rtype=…&rsort=…)
  *    work without JavaScript; pricing.js filters and sorts in place and opens this tab for #resource-prices links.
- * Under the banner, a "Who is it for?" guide (links; the family and teacher chips also open that group tab, pricing.js).
+ * PL-076: a slim strip says what every plan includes and links the add-ons; the long explanations were cut. The course
+ * fee table shows 8 rows, then a Show all toggle (checkbox + label, no JavaScript needed).
  * Then the premium add-ons (#add-ons, PL-069): TechKids (jumps to the fee table), EdNet courses (a pop-up order form,
  * partials/offer-form.php in partials/modal.php) and the Resource Hub (jumps to the Resources tab, PL-074).
  * Then a short tutoring section (#tutoring): Get a Tutor per hour, eTutor group and private classes per month, and
@@ -25,6 +26,8 @@
 declare(strict_types=1);
 
 require __DIR__ . '/../includes/bootstrap.php';
+
+const FEE_ROWS_SHOWN = 8;   // course fee rows shown before "Show all" (PL-076; a CSS-only toggle, so it works without JavaScript)
 
 $plans = catalog_plans_safe((string) config('app.region'));
 $individual = array_values(array_filter($plans, fn ($p) => $p['kind'] === 'plan' && $p['code'] !== 'plan.free'));
@@ -59,27 +62,17 @@ public_page(['key' => 'pricing', 'title' => t('marketing.pricing.meta.title'), '
 <section class="section"><div class="container">
   <h1 class="visually-hidden"><?= e(t('marketing.pricing.title')) ?></h1>
   <div class="pricing-top"><?php view('partials/currency-picker', ['bare' => true, 'id' => 'currency-select-top']); ?></div>
-  <section class="pricing-model" aria-label="<?= e(t("$md.label")) ?>">
-    <div class="pricing-model__card pricing-model__card--sub">
-      <p class="pricing-model__eyebrow"><?= icon('repeat') ?> <?= e(t("$md.sub_eyebrow")) ?></p>
-      <h2 class="pricing-model__title"><?= e(t("$md.sub_title")) ?></h2>
-      <p><?= e(t("$md.sub_text")) ?></p>
+  <section class="pricing-model pricing-model--slim" aria-label="<?= e(t("$md.label")) ?>">
+    <div class="pricing-model__group">
+      <span class="pricing-model__eyebrow"><?= icon('repeat') ?> <?= e(t("$md.sub_eyebrow")) ?></span>
       <ul class="pricing-model__chips"><?php foreach (t_list("$md.sub_items") as $it): ?><li><?= icon($it['icon']) ?><?= e($it['text']) ?></li><?php endforeach; ?></ul>
     </div>
     <span class="pricing-model__plus" aria-hidden="true">+</span>
-    <div class="pricing-model__card pricing-model__card--add">
-      <p class="pricing-model__eyebrow"><?= icon('sparkle') ?> <?= e(t("$md.add_eyebrow")) ?></p>
-      <h2 class="pricing-model__title"><?= e(t("$md.add_title")) ?></h2>
-      <p><?= e(t("$md.add_text")) ?></p>
+    <div class="pricing-model__group pricing-model__group--add">
+      <span class="pricing-model__eyebrow"><?= icon('sparkle') ?> <?= e(t("$md.add_eyebrow")) ?></span>
       <ul class="pricing-model__chips"><?php foreach (t_list("$md.add_items") as $it): ?><li><a href="<?= e($it['url']) ?>"><?= icon($it['icon']) ?><?= e($it['text']) ?></a></li><?php endforeach; ?></ul>
     </div>
   </section>
-  <nav class="pricing-guide" aria-label="<?= e(t('marketing.pricing.guide.label')) ?>">
-    <span class="pricing-guide__label"><?= e(t('marketing.pricing.guide.label')) ?></span>
-    <?php foreach (t_list('marketing.pricing.guide.items') as $g): ?>
-      <a class="pricing-guide__chip" href="<?= e($g['href']) ?>"<?= isset($g['group']) ? ' data-pick-group="' . e($g['group']) . '"' : '' ?>><?= icon($g['icon']) ?> <?= e($g['text']) ?></a>
-    <?php endforeach; ?>
-  </nav>
   <?php if ($individual === [] && $bulk === []): ?>
     <?php view('partials/empty-state', ['text' => t('marketing.pricing.unavailable')]); ?>
   <?php else: ?>
@@ -135,7 +128,6 @@ $resFrom = $resources !== [] ? min(array_column($resources, 'price')) : null; ?>
       <span class="addon__icon" aria-hidden="true"><?= icon('terminal') ?></span>
       <h3><?= e(t("$ad.techkids.title")) ?></h3>
       <?php if ($courseFrom !== null): ?><p class="addon__price"><small><?= e(t("$ad.from")) ?></small> <strong><?= money_html($courseFrom) ?></strong> <small><?= e(t("$ad.per_course")) ?></small></p><?php endif; ?>
-      <p class="addon__count"><?= e(t("$ad.count_courses", ['n' => count($fees)])) ?></p>
       <p><?= e(t("$ad.techkids.text")) ?></p>
       <div class="addon__actions"><a class="btn btn--primary" href="#course-fees"><?= e(t("$ad.techkids.cta")) ?></a>
         <a class="addon__more" href="<?= e(t("$ad.techkids.more_href")) ?>"><?= e(t("$ad.techkids.more")) ?> <span aria-hidden="true">→</span></a></div>
@@ -144,7 +136,6 @@ $resFrom = $resources !== [] ? min(array_column($resources, 'price')) : null; ?>
       <span class="addon__icon" aria-hidden="true"><?= icon('briefcase') ?></span>
       <h3><?= e(t("$ad.ednet.title")) ?></h3>
       <?php if ($ednetFrom !== null): ?><p class="addon__price"><small><?= e(t("$ad.from")) ?></small> <strong><?= money_html($ednetFrom) ?></strong> <small><?= e(t("$ad.for_3")) ?></small></p><?php endif; ?>
-      <p class="addon__count"><?= e(t("$ad.count_courses", ['n' => count($ednet)])) ?></p>
       <p><?= e(t("$ad.ednet.text")) ?></p>
       <div class="addon__actions">
         <?php view('partials/modal', ['id' => 'modal-ednet', 'trigger' => t("$ad.ednet.cta"), 'title' => t("$ad.ednet.modal_title"), 'variant' => 'primary',
@@ -155,7 +146,6 @@ $resFrom = $resources !== [] ? min(array_column($resources, 'price')) : null; ?>
       <span class="addon__icon" aria-hidden="true"><?= icon('folder') ?></span>
       <h3><?= e(t("$ad.resources.title")) ?></h3>
       <?php if ($resFrom !== null): ?><p class="addon__price"><small><?= e(t("$ad.from")) ?></small> <strong><?= money_html($resFrom) ?></strong> <small><?= e(t("$ad.resources.once")) ?></small></p><?php endif; ?>
-      <p class="addon__count"><?= e(t_count("$ad.count_items", count($resources))) ?></p>
       <p><?= e(t("$ad.resources.text")) ?></p>
       <div class="addon__actions"><a class="btn btn--primary" href="#resource-prices" data-pick-fees="resources"><?= e(t("$ad.resources.cta")) ?></a>
         <a class="addon__more" href="<?= e(t("$ad.resources.more_href")) ?>"><?= e(t("$ad.resources.more")) ?> <span aria-hidden="true">→</span></a></div>
@@ -181,13 +171,14 @@ $resInCart = array_column(array_filter($cart['items'] ?? [], fn ($i) => $i['kind
         <h3 class="fee-tabs__title"><?= e(t("$f.title")) ?></h3>
         <p class="lead"><?= e(t("$f.lead")) ?></p>
       </div>
-    <div class="fee-table" role="region" aria-labelledby="h-course-fees" tabindex="0">
+    <input class="fee-more__input visually-hidden" type="checkbox" id="fee-more"<?= count($fees) > FEE_ROWS_SHOWN ? '' : ' disabled' ?>>
+    <div class="fee-table fee-table--short" role="region" aria-labelledby="h-course-fees" tabindex="0">
       <table class="table">
         <caption class="visually-hidden"><?= e(t("$f.caption", ['n' => count($fees)])) ?></caption>
         <thead><tr><th scope="col"><?= e(t("$f.cols.course")) ?></th><th scope="col"><?= e(t("$f.cols.level")) ?></th><th scope="col"><?= e(t("$f.cols.ages")) ?></th><th scope="col"><?= e(t("$f.cols.length")) ?></th><th scope="col" class="fee-table__fee"><?= e(t("$f.cols.fee")) ?></th><th scope="col" class="fee-table__select"><?= e(t("$f.cols.select")) ?></th></tr></thead>
         <tbody>
-          <?php foreach ($fees as $c): $in = in_array($c['slug'], $cart['courses'], true); ?>
-          <tr<?= $in ? ' class="is-selected"' : '' ?>>
+          <?php foreach ($fees as $i => $c): $in = in_array($c['slug'], $cart['courses'], true); $cls = trim(($in ? 'is-selected' : '') . ($i >= FEE_ROWS_SHOWN && !$in ? ' is-more' : '')); ?>
+          <tr<?= $cls !== '' ? ' class="' . $cls . '"' : '' ?>>
             <th scope="row"><a href="/techkids/course?slug=<?= e(rawurlencode($c['slug'])) ?>"><?= e($c['title']) ?></a></th>
             <td><span class="badge badge--<?= e($c['tier']) ?>"><?= e(techkids_level_label($c)) ?></span></td>
             <td><?= e($c['min_age']) ?>–<?= e($c['max_age']) ?></td>
@@ -204,7 +195,7 @@ $resInCart = array_column(array_filter($cart['items'] ?? [], fn ($i) => $i['kind
         </tbody>
       </table>
     </div>
-    <p class="fee-table__note"><?= icon('info') ?> <?= e(t("$f.note")) ?></p>
+    <?php if (count($fees) > FEE_ROWS_SHOWN): ?><p class="fee-more"><label class="btn btn--ghost btn--sm fee-more__btn" for="fee-more"><span class="fee-more__show"><?= icon('chevron') ?> <?= e(t("$f.show_all", ['n' => count($fees)])) ?></span><span class="fee-more__hide"><?= e(t("$f.show_less")) ?></span></label></p><?php endif; ?>
     <?php if ($cart['courses'] !== []): $sum = cart_summary(); ?>
     <div class="cart-bar" role="status">
       <span class="cart-bar__text"><?= icon('cart') ?> <?= str_replace('@@total@@', money_html($sum['total']), e(t("$f.bar", ['n' => count($sum['courses']) + ($sum['plan'] ? 1 : 0), 'total' => '@@total@@']))) ?></span>

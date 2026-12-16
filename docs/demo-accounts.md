@@ -28,7 +28,7 @@ records and dates (bookings, sessions and activity are relative to the day you r
 | Way | Where | When to use it |
 |---|---|---|
 | **Role buttons** | `/login` → **Developers** (small link at the bottom) → `/dev`: **Student, Parent, Tutor, Teacher, School, Specialist, Admin** | Fastest: one click, you land on that role's home |
-| **Switch role bar** | Inside the app, top of every page, only in a session started by a demo sign-in: **You are the demo … · switch role** | Jump between roles while testing a flow (e.g. parent pays → tutor sees the learner) |
+| **Switch role bar** | Inside the app, top of every page, only in a session started by a demo sign-in: **You are the demo … · switch role** (Student, Parent, Tutor, Teacher, School, Specialist, Admin) | Jump between roles while testing a flow (e.g. parent pays → tutor sees the learner) |
 | **All demo accounts** | `/dev/login` (from the developer hub) | Every account below, the demo children, and the two Paystack demo families |
 | **Real sign-in** | `/login` with email + `IQSkool-Demo-2026` | Testing the real form, lockouts, the staff 2FA step |
 

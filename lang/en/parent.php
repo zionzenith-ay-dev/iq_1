@@ -20,7 +20,7 @@ return [
     'sm_title' => 'StudyMate subjects', 'sm_none' => 'No StudyMate topics started yet.', 'sm_row' => '{mastered} of {topics} topics mastered · best score {best}',
     'tk_title' => 'TechKids courses', 'tk_none' => 'No TechKids course started yet.', 'tk_status' => ['active' => 'In progress', 'completed' => 'Completed', 'paused' => 'Paused'],
     'ep_title' => 'ExamPrep mocks', 'ep_none' => 'No mock taken yet.', 'ep_row' => '{exam}: {pct}% on {date}',
-    'mg_title' => 'MindGames', 'mg_rating' => 'IQ-Chess rating against the computer: {n}', 'mg_none' => 'No IQ-Chess games yet.',
+    'mg_title' => 'MindGames', 'mg_rating' => 'Chess rating against the computer: {n}', 'mg_none' => 'No chess games yet.',
     'ol_title' => 'Olympiad', 'ol_none' => 'No contest entered yet.', 'ol_row' => '{name}: {score} points{award}',
     'rw_title' => 'Rewards', 'rw_row' => 'Level {level} · {xp} XP · {badges} badges',
     'full_report' => 'Full report and sharing',

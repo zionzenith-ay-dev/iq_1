@@ -349,7 +349,7 @@
        "step": "2.2",
        "summary": "MindGames hub",
        "features": [
-        "IQ-Chess, IQ-Word, Q-Maths, Q-Code, word-tile game, Q-Lang",
+        "Chess, IQ-Word and the IQ Ninja games",
         "Daily puzzle"
        ]
       },
@@ -406,10 +406,10 @@
       },
       {
        "path": "/play/chess",
-       "label": "IQ-Chess",
+       "label": "Chess",
        "icon": "chess",
        "step": "2.2",
-       "summary": "IQ-Chess lobby: vs AI, casual, rated",
+       "summary": "Chess lobby: vs AI, casual, rated",
        "features": [
         "Play the self-hosted engine",
         "Rated games with friends"
@@ -417,7 +417,7 @@
       },
       {
        "path": "/play/chess/game",
-       "label": "IQ-Chess game",
+       "label": "Chess game",
        "icon": "chess",
        "step": "2.2",
        "summary": "Live chess game over WebSocket",
@@ -430,7 +430,7 @@
       },
       {
        "path": "/play/chess/puzzles",
-       "label": "IQ-Chess puzzles",
+       "label": "Chess puzzles",
        "icon": "chess",
        "step": "2.2",
        "summary": "Daily and themed puzzles",
@@ -441,6 +441,18 @@
        "hidden": true
       },
       {
+       "path": "/play/ninja",
+       "label": "IQ Ninja",
+       "icon": "zap",
+       "step": "2.2",
+       "summary": "IQ Ninja: the quick skill games (Q-Maths Quest, Q-Code Quest, word tiles, Word Grid) in one place",
+       "features": [
+        "One card per game, with your stars or best score",
+        "Games your plan does not include are marked"
+       ],
+       "nav_top": true
+      },
+      {
        "path": "/play/qmaths",
        "label": "Q-Maths Quest",
        "icon": "calc",
@@ -449,7 +461,8 @@
        "features": [
         "Arcade levels",
         "Duels"
-       ]
+       ],
+       "parent": "/play/ninja"
       },
       {
        "path": "/play/qcode",
@@ -461,7 +474,8 @@
         "Worlds and levels",
         "Hints"
        ],
-       "requires": "pro"
+       "requires": "pro",
+       "parent": "/play/ninja"
       },
       {
        "path": "/play/words",
@@ -473,7 +487,8 @@
         "Daily board",
         "Play a friend"
        ],
-       "requires": "pro"
+       "requires": "pro",
+       "parent": "/play/ninja"
       },
       {
        "path": "/play/wordduel",
@@ -501,19 +516,21 @@
         "Every word checked on the server",
         "Practice games",
         "Weekly Cup board"
-       ]
+       ],
+       "parent": "/play/ninja"
       },
       {
        "path": "/play/qlang",
        "label": "Q-Lang",
        "icon": "globe",
        "step": "3.3",
-       "summary": "Phonics, spelling, Yoruba, Igbo, Hausa, French",
+       "summary": "Q-Lang (taken out of IQ Ninja and the sidebar in PL-076; the page still works from saved links)",
        "features": [
         "Language tracks",
         "Speaking practice"
        ],
-       "requires": "pro"
+       "requires": "pro",
+       "hidden": true
       }
      ]
     },
@@ -1987,7 +2004,7 @@
        "label": "Puzzles",
        "icon": "puzzle",
        "step": "2.2",
-       "summary": "IQ-Chess puzzles and daily puzzles",
+       "summary": "Chess puzzles and daily puzzles",
        "features": [
         "Puzzle sets",
         "Schedule"

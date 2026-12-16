@@ -22,7 +22,7 @@ $current ??= '';
 <?php endif; ?>
   <ul class="demo-<?= e($variant) ?>__list">
     <?php foreach (DEMO_QUICK_ROLES as $role => $email): $on = $email === $current; ?>
-      <li><form method="post" action="/dev/login"><?= csrf_field() ?><input type="hidden" name="kind" value="user"><input type="hidden" name="id" value="<?= e($email) ?>">
+      <li><form method="post" action="/dev/login"><?= csrf_field() ?><input type="hidden" name="kind" value="user"><input type="hidden" name="id" value="<?= e($email) ?>"><input type="hidden" name="role" value="<?= e($role) ?>">
         <button class="btn btn--sm <?= $on ? 'btn--primary' : 'btn--secondary' ?>" type="submit"<?= $on ? ' aria-current="true"' : '' ?>><?= e(t('auth.demo.roles.' . $role)) ?></button></form></li>
     <?php endforeach; ?>
     <li><a class="btn btn--ghost btn--sm" href="/dev/login"><?= e(t('auth.demo.all')) ?></a></li>

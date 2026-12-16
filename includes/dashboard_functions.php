@@ -59,7 +59,8 @@ function dashboard_find(string $path): ?array
 /**
  * Sidebar sections for a role: a short classic menu. Each section lists its main pages; a page whose path sits under
  * another page in the same section (/learn/studymate/roadmap under /learn/studymate) becomes that page's sub-link and
- * is shown only while you are in that area. Detail pages and, for learners, adults-only pages are left out. Account
+ * is shown only while you are in that area. An item can say otherwise (PL-076): "nav_top": true keeps it top-level, and
+ * "parent": "/path" puts it under that top-level page (the IQ Ninja games under /play/ninja). Detail pages and, for learners, adults-only pages are left out. Account
  * pages are not in the sidebar: they are in the account menu (dashboard_account_nav()).
  * @return list<array{label:string, items:list<array>}> each item has 'children' (a list of items, maybe empty)
  */
@@ -75,7 +76,7 @@ function dashboard_nav(string $role): array
             $parent = null;
             foreach (array_keys($top) as $k) {   // the nearest earlier top-level page that contains this one (never Home)
                 $p = $top[$k]['path'];
-                if ($p !== $home && str_starts_with($it['path'], $p . '/')) {
+                if (isset($it['parent']) ? $p === $it['parent'] : (empty($it['nav_top']) && $p !== $home && str_starts_with($it['path'], $p . '/'))) {
                     $parent = $k;
                 }
             }

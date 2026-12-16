@@ -357,3 +357,14 @@ li.nav-tile:hover { transform: none; box-shadow: none; border-color: var(--c-bor
 .course-card2__price { line-height: 1.3; }
 .course-card2__price small:last-child { display: block; }
 .panel--hero .hero-stats:has(.stat:nth-child(3)) { min-width: min(100%, 480px); }
+
+/* IQ Ninja hub (/play/ninja, PL-076) */
+.ninja-hub__grid { list-style: none; margin: var(--sp-4) 0 0; padding: 0; display: grid; gap: var(--sp-4); grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr)); }
+.ninja-hub__card { display: flex; flex-direction: column; gap: var(--sp-2); padding: var(--sp-5) var(--sp-4) var(--sp-4); border: 1px solid var(--c-border); border-radius: 18px; background: var(--c-bg); box-shadow: var(--shadow); }
+.ninja-hub__card .btn { align-self: flex-start; margin-top: auto; }
+.ninja-hub__icon { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 14px; color: #fff; background: linear-gradient(135deg, #7c3aed, #db2777); }
+.ninja-hub__icon .icon { width: 24px; height: 24px; }
+.ninja-hub__name { margin: var(--sp-1) 0 0; font-size: var(--fs-md); display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-2); }
+.ninja-hub__lead { margin: 0; color: var(--c-muted); font-size: var(--fs-sm); }
+.ninja-hub__meta { margin: 0; font-size: var(--fs-sm); font-weight: 700; color: var(--c-primary-strong); }
+.ninja-hub__card--locked .ninja-hub__icon { background: var(--c-surface-2); color: var(--c-muted); }

@@ -17,7 +17,7 @@
 
 | Area | Planned | ✅ Built | 🟦 Shell | ⬜ Placeholder | ❌ Missing | Built share |
 |---|---|---|---|---|---|---|
-| **Learner pages** | 43 | 43 | 0 | 0 | 0 | 100% |
+| **Learner pages** | 44 | 44 | 0 | 0 | 0 | 100% |
 | **Tutor pages** | 10 | 10 | 0 | 0 | 0 | 100% |
 | Account pages (all adults) | 9 | 9 | 0 | 0 | 0 | 100% |
 | Admin pages | 18 | 18 | 0 | 0 | 0 | 100% |
@@ -57,7 +57,7 @@
 | Tests | 210 | 177 | 0 | 33 | 0 | 84% |
 | Translations | 111 | 39 | 0 | 72 | 0 | 35% |
 | Webhooks | 6 | 6 | 0 | 0 | 0 | 100% |
-| **All files** | **1928** | **1646** | **0** | **282** | **0** | **85%** |
+| **All files** | **1929** | **1647** | **0** | **282** | **0** | **85%** |
 
 The learner and tutor rows count their pages. The functions, handlers, templates, content and tests behind those pages are counted in their own areas below.
 

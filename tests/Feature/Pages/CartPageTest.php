@@ -42,9 +42,9 @@ final class CartPageTest extends PageTestCase
     {
         $this->needsDatabase();
         $html = $this->page('/pricing')['html'];
-        $this->assertStringContainsString('class="pricing-model"', $html);
-        $this->assertLessThan(strpos($html, 'class="price-grid'), strpos($html, 'class="pricing-model"'), 'the subscription vs add-on banner sits above the plans');
-        foreach (['sub_title', 'add_title'] as $k) {
+        $this->assertStringContainsString('class="pricing-model pricing-model--slim"', $html);
+        $this->assertLessThan(strpos($html, 'class="price-grid'), strpos($html, 'class="pricing-model'), 'the subscription vs add-on strip sits above the plans');
+        foreach (['sub_eyebrow', 'add_eyebrow'] as $k) {   // PL-076: a slim strip, no long text
             $this->assertStringContainsString(self::copy("marketing.pricing.model.$k"), $html);
         }
         $at = (int) strpos($html, 'fee-tabs__panel--courses');

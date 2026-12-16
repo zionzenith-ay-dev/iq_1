@@ -9,7 +9,7 @@ declare(strict_types=1);
 /** Display names for game titles. */
 function mindgames_titles(): array
 {
-    return ['chess' => 'IQ-Chess', 'qmaths' => 'Q-Maths Quest', 'qcode' => 'Q-Code Quest', 'words' => 'Word tiles', 'qlang' => 'Q-Lang'];
+    return ['chess' => 'Chess', 'qmaths' => 'Q-Maths Quest', 'qcode' => 'Q-Code Quest', 'words' => 'Word tiles', 'qlang' => 'Q-Lang'];
 }
 
 /** Games the learner finished since $since (UTC), newest first. score: 1 win, 0.5 draw, 0 loss. */
@@ -511,4 +511,20 @@ function mg_board_rows(array $rows): array
     $medals = [1 => 'gold', 2 => 'silver', 3 => 'bronze'];
     return array_map(fn ($r, $i) => ['rank' => $i + 1, 'name' => ol_public_name((string) $r['display_name']), 'points' => (float) $r['points'],
         'band' => (string) $r['band'], 'award' => $medals[$i + 1] ?? null], $rows, array_keys($rows));
+}
+
+/**
+ * The IQ Ninja games (PL-076): quick skill games grouped under IQ Ninja in the sidebar and on /play and /play/ninja.
+ * @return list<array{icon:string, name:string, lead:string, url:string, meta:string}>
+ */
+function mg_ninja_games(?array $profile): array
+{
+    $stars = $profile ? array_sum(array_column(qm_progress($profile), 'stars')) : 0;
+    $wgBest = $profile ? wg_best($profile) : null;
+    return [
+        ['icon' => 'calc', 'name' => t('mindgames.qmaths'), 'lead' => t('mindgames.qmaths_lead'), 'url' => '/play/qmaths', 'meta' => t('mindgames.stars_total', ['n' => $stars])],
+        ['icon' => 'code', 'name' => t('mindgames.qcode'), 'lead' => t('mindgames.qcode_lead'), 'url' => '/play/qcode', 'meta' => ''],
+        ['icon' => 'type', 'name' => t('mindgames.words'), 'lead' => t('mindgames.words_lead'), 'url' => '/play/words', 'meta' => ''],
+        ['icon' => 'grid', 'name' => t('play.wg_title'), 'lead' => t('mindgames.wordgrid_lead'), 'url' => '/play/wordgrid', 'meta' => $wgBest !== null ? t('play.wg_best', ['n' => $wgBest]) : ''],
+    ];
 }

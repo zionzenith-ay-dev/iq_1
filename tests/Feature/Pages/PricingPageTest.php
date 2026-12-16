@@ -36,7 +36,7 @@ final class PricingPageTest extends PageTestCase
         $this->assertStringContainsString('class="currency-picker currency-picker--bare"', $top);
         $this->assertStringContainsString('<label class="visually-hidden" for="currency-select-top">', $top);
         $this->assertStringNotContainsString('currency-picker__note', $top, 'no note around it');
-        $this->assertLessThan((int) strpos($html, 'class="pricing-model"'), (int) strpos($html, 'class="pricing-top"'), 'menu comes before the banner');
+        $this->assertLessThan((int) strpos($html, 'class="pricing-model'), (int) strpos($html, 'class="pricing-top"'), 'menu comes before the banner');
         $this->assertStringContainsString('id="currency-select-footer"', $html);
     }
 
@@ -99,7 +99,7 @@ final class PricingPageTest extends PageTestCase
             $this->assertMatchesRegularExpression('#' . preg_quote(e($c['title']), '#') . '</a></th>.*?<td class="fee-table__fee"><strong><span data-money="' . (int) $c['fee_minor'] . '">' . preg_quote(techkids_fee_label($c['fee_minor']), '#') . '</span></strong>#s',
                 $section, "{$c['slug']} shows its own fee from the price book");
         }
-        $this->assertMatchesRegularExpression('#<div class="fee-table" role="region" aria-labelledby="h-course-fees" tabindex="0">#', $html, 'the scrolling table is keyboard reachable');
+        $this->assertMatchesRegularExpression('#<div class="fee-table fee-table--short" role="region" aria-labelledby="h-course-fees" tabindex="0">#', $html, 'the scrolling table is keyboard reachable');
         $this->assertStringNotContainsString(e('Each course is included in the matching plan'), $html);
     }
 
@@ -135,7 +135,7 @@ final class PricingPageTest extends PageTestCase
         $this->assertStringContainsString('href="#course-fees"', $addons);
         $this->assertStringContainsString('href="#resource-prices"', $addons);
         $this->assertStringContainsString('src="/assets/js/pricing.js', $html);
-        $this->assertStringContainsString('class="pricing-guide"', $html, 'a "who is it for" guide for first-time visitors');
+        $this->assertStringNotContainsString('class="pricing-guide"', $html, 'PL-076: less text — the slim strip and the add-on cards are enough');
         $this->assertStringContainsString('id="plans"', $html);
         $this->assertLabelsMatchFields($html);
     }
@@ -187,5 +187,21 @@ final class PricingPageTest extends PageTestCase
         $copy = $prices;
         sort($copy);
         $this->assertSame($copy, $prices, 'sorted by price, lowest first');
+    }
+
+    public function test_page_is_short_and_scannable(): void
+    {
+        // PL-076: a slim strip instead of two banner cards, at most four points a plan, and 8 course fees before "Show all"
+        $this->needsDatabase();
+        $html = $this->page('/pricing')['html'];
+        $this->assertStringContainsString('class="pricing-model pricing-model--slim"', $html);
+        foreach (t_list('marketing.pricing.plans') as $code => $copy) {
+            if ($code !== 'plan.free') {
+                $this->assertLessThanOrEqual(4, count($copy['features']), "$code lists at most four points");
+            }
+        }
+        $this->assertStringContainsString('<input class="fee-more__input visually-hidden" type="checkbox" id="fee-more">', $html);
+        $this->assertGreaterThan(0, substr_count($html, 'class="is-more"'), 'the rest of the courses wait behind Show all');
+        $this->assertStringContainsString('<label class="btn btn--ghost btn--sm fee-more__btn" for="fee-more">', $html);
     }
 }

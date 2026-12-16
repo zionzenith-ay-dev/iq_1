@@ -223,7 +223,8 @@ a.card:hover { border-color: var(--c-primary); }
 .tabs-nav { display: flex; flex-wrap: wrap; gap: var(--sp-2); margin: 0 0 var(--sp-4); }
 .tabs-nav a { padding: var(--sp-2) var(--sp-4); border-radius: var(--radius-pill); border: 1px solid var(--c-border); background: var(--c-bg); color: var(--c-text); text-decoration: none; font-weight: 600; font-size: var(--fs-sm); }
 .tabs-nav a[aria-current="page"] { background: var(--c-primary-strong); border-color: var(--c-primary-strong); color: var(--c-primary-ink); }
-.tabs-nav__locked { display: inline-flex; align-items: center; gap: 6px; padding: var(--sp-2) var(--sp-4); border-radius: var(--radius-pill); border: 1px dashed var(--c-border); background: var(--c-surface-2); color: var(--c-muted); font-weight: 600; font-size: var(--fs-sm); cursor: not-allowed; }
+.tabs-nav__locked { display: inline-flex; align-items: center; gap: 6px; padding: var(--sp-2) var(--sp-4); border-radius: var(--radius-pill); border: 1px dashed var(--c-border); background: var(--c-surface-2); color: var(--c-muted); font-weight: 600; font-size: var(--fs-sm); cursor: not-allowed; opacity: .6; filter: grayscale(1); user-select: none; }
+.tabs-nav__locked .icon { width: 14px; height: 14px; }
 .course-tile strong { font-size: var(--fs-md); }
 .course-tile .chip { justify-self: start; margin-top: var(--sp-1); }
 .hero-stats { min-width: min(100%, 320px); margin: 0; }

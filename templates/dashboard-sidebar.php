@@ -34,14 +34,25 @@ $inAccount = array_filter($account, fn ($a) => dashboard_is_current($a['path'], 
     <?php endif; ?>
 
     <nav class="sidebar__nav" aria-label="<?= e(dashboard_role_label($role)) ?>">
+      <?php
+      // The one menu entry for this page: the longest matching path (PL-076 — /play/ninja and its games are not under MindGames)
+      $best = '';
+      foreach ($nav as $group) {
+          foreach ($group['items'] as $it) {
+              foreach (array_merge([$it], $it['children']) as $x) {
+                  if (strlen($x['path']) > strlen($best) && dashboard_is_current($x['path'], $current, $home)) {
+                      $best = $x['path'];
+                  }
+              }
+          }
+      } ?>
       <?php foreach ($nav as $i => $group): $gid = 'nav-' . $i; ?>
         <p class="sidebar__section" id="<?= e($gid) ?>"><?= e($group['label']) ?></p>
         <ul aria-labelledby="<?= e($gid) ?>">
           <?php foreach ($group['items'] as $it):
-              $childOn = array_values(array_filter($it['children'], fn ($c) => dashboard_is_current($c['path'], $current, $home)));
-              $here = dashboard_is_current($it['path'], $current, $home);
-              $exact = $here && $childOn === [];
-              $open = $it['children'] !== [] && ($here || $childOn !== []); ?>
+              $childOn = array_values(array_filter($it['children'], fn ($c) => $c['path'] === $best));
+              $exact = $it['path'] === $best;
+              $open = $it['children'] !== [] && ($exact || $childOn !== []); ?>
             <li<?= $open ? ' class="is-open"' : '' ?>>
               <a class="sidebar__link<?= $exact ? ' is-active' : ($open ? ' is-parent' : '') ?>" href="<?= e($it['path']) ?>"<?= $exact ? ' aria-current="page"' : '' ?>>
                 <?= icon($it['icon']) ?><span><?= e($it['label']) ?></span><?php if ($it['children'] !== []): ?><?= icon('chevron', 'sidebar__chevron') ?><?php endif; ?>

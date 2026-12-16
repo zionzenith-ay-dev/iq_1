@@ -49,7 +49,7 @@ final class MindgamesPageTest extends PageTestCase
         $html = $this->page('/mindgames')['html'];
         $this->assertNull(trans_raw('marketing.mindgames.features'), 'the plain feature list was replaced (PL-069)');
         $section = substr($html, (int) strpos($html, 'id="what-you-get"'), 20000);
-        $want = ['chess' => '/play/chess', 'wordduel' => '/play/wordduel', 'ninja' => '/play', 'league' => '/play/leagues'];
+        $want = ['chess' => '/play/chess', 'wordduel' => '/play/wordduel', 'ninja' => '/play/ninja', 'league' => '/play/leagues'];
         $items = trans_raw('marketing.mindgames.games.items');
         $this->assertSame(array_keys($want), array_column($items, 'key'));
         foreach ($items as $g) {

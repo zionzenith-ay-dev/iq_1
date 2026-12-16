@@ -54,18 +54,23 @@ final class DashboardFunctionsTest extends TestCase
         $nav = dashboard_nav('learner');
         $top = array_merge(...array_map(fn ($g) => array_column($g['items'], 'path'), $nav));
         $this->assertSame(['/learn', '/learn/assignments', '/learn/rewards', '/learn/growth', '/learn/reports', '/learn/studymate', '/learn/techkids', '/learn/examprep',
-            '/learn/etutoring', '/play', '/learn/olympiad', '/library'], $top, 'one link per area');
+            '/learn/etutoring', '/play', '/learn/olympiad', '/play/ninja', '/library'], $top, 'one link per area');
         $studymate = array_values(array_filter($nav[1]['items'], fn ($i) => $i['path'] === '/learn/studymate'))[0];
         $this->assertContains('/learn/studymate/roadmap', array_column($studymate['children'], 'path'));
         $games = array_values(array_filter($nav[2]['items'], fn ($i) => $i['path'] === '/play'))[0];
         $this->assertContains('/play/wordduel', array_column($games['children'], 'path'));
+        // PL-076: the IQ Ninja games sit under IQ Ninja, so the MindGames entry stays short
+        $ninja = array_values(array_filter($nav[2]['items'], fn ($i) => $i['path'] === '/play/ninja'))[0];
+        $this->assertSame(['/play/qmaths', '/play/qcode', '/play/words', '/play/wordgrid'], array_column($ninja['children'], 'path'));
+        $this->assertNotContains('/play/qmaths', array_column($games['children'], 'path'));
+        $this->assertNotContains('/play/qlang', array_merge(array_column($games['children'], 'path'), array_column($ninja['children'], 'path')), 'Q-Lang is out of IQ Ninja');
         foreach (dashboard_roles() as $role => $def) {
             foreach (dashboard_nav($role) as $g) {
                 $this->assertLessThanOrEqual(8, count($g['items']), "$role: section {$g['label']} stays short");
                 foreach ($g['items'] as $i) {
                     $this->assertNotSame('/account/profile', $i['path'], 'account pages live in the account menu');
                     foreach ($i['children'] as $c) {
-                        $this->assertStringStartsWith($i['path'] . '/', $c['path']);
+                        $this->assertTrue(($c['parent'] ?? null) === $i['path'] || str_starts_with($c['path'], $i['path'] . '/'), "{$c['path']} sits under {$i['path']}");
                         $this->assertSame([], $c['children'] ?? [], 'two levels at most');
                     }
                 }

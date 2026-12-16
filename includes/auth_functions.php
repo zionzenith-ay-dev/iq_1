@@ -1028,7 +1028,7 @@ function demo_pay_checkout(string $email): ?string
  * Sign in as a demo account (kind "user" with an email, or "child" with a learner id). Returns the page to go to,
  * or null when quick sign-in is off or the account is not a demo account.
  */
-function demo_quick_login(string $kind, string $id): ?string
+function demo_quick_login(string $kind, string $id, string $role = ''): ?string
 {
     if (!dev_access_ok()) {
         return null;
@@ -1052,5 +1052,8 @@ function demo_quick_login(string $kind, string $id): ?string
     auth_login_user($user, 'demo_quick');
     $_SESSION['mfa_ok'] = true;   // demo only: no 2FA code (real staff sign-in still requires it)
     $_SESSION['demo_session'] = true;   // shows the demo bar in this session only
+    if ($role !== '' && (DEMO_QUICK_ROLES[$role] ?? null) === $email) {   // a role button opens that role's dashboard (PL-076: Specialist)
+        dashboard_switch_role($role);
+    }
     return auth_home_path();
 }

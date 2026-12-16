@@ -3,8 +3,8 @@
 declare(strict_types=1);
 
 return [
-    'hub_title' => 'MindGames', 'hub_lead' => 'IQ-Chess, IQ-Word, the IQ Ninja games, the League and the IQSkool Olympiad: brain games that build real skills — no chat, no strangers.',
-    'sections' => 'MindGames sections', 'ninja' => 'IQ Ninja', 'ninja_lead' => 'Quick skill games for maths, coding, spelling, words and languages.',
+    'hub_title' => 'MindGames', 'hub_lead' => 'Chess, IQ-Word, the IQ Ninja games, the League and the IQSkool Olympiad: brain games that build real skills — no chat, no strangers.',
+    'sections' => 'MindGames sections', 'ninja' => 'IQ Ninja', 'ninja_open' => 'Open IQ Ninja', 'ninja_needs' => '{plan} plan', 'ninja_page_lead' => 'Pick a game. Each one takes a few minutes and trains one school skill.', 'ninja_lead' => 'Quick skill games for maths, coding, spelling and words.',
     'league' => 'League', 'league_lead' => 'Compete every week with learners your age: the Weekly Challenge tournament and weekly XP leagues.', 'leagues_open' => 'Go to the leagues',
     'wordduel_lead' => 'Our word board game for building English vocabulary: take turns with the computer to build words, using bonus squares to score big. More languages are coming.',
     'olympiad_annual' => 'The annual Olympiad: qualifier rounds through the season, then the national final ({n} open or coming for you).',
@@ -16,11 +16,11 @@ return [
     'qlang' => 'Q-Lang', 'qlang_lead' => 'Flashcards for phonics, French, Yoruba, Igbo and Hausa.',
     'leagues' => 'Leagues', 'leagues_lead' => 'Weekly XP leagues with learners your age: move up from Bronze to Diamond.',
     'wordgrid_lead' => 'IQSkool’s own word board game: build words across and down from seven tiles.',
-    'cup_lead' => 'The weekly tournament for your age group: Q-Maths sprint, Word Grid cup board and IQ-Chess puzzles. Top three win gold, silver and bronze.', 'cup_open' => 'Go to the Weekly Challenge',
-    'chess' => 'IQ-Chess', 'chess_lead' => 'Play the computer at your level and solve checkmate puzzles.', 'puzzles' => 'IQ-Chess puzzles',
+    'cup_lead' => 'The weekly tournament for your age group: Q-Maths sprint, Word Grid cup board and Chess puzzles. Top three win gold, silver and bronze.', 'cup_open' => 'Go to the Weekly Challenge',
+    'chess' => 'Chess', 'chess_lead' => 'Play the computer at your level and solve checkmate puzzles.', 'puzzles' => 'Chess puzzles',
     'qmaths' => 'Q-Maths Quest', 'qmaths_lead' => 'Quick mental maths in five worlds. Earn stars to open the next level.',
     'play' => 'Play', 'coming' => 'Coming with {step}', 'coming_live' => 'Live games, leagues and tournaments arrive with the realtime server.',
-    'my_rating' => 'Your IQ-Chess rating: {r}', 'puzzles_solved' => '{n} of {total} puzzles solved', 'stars_total' => '{n} stars in Q-Maths Quest',
+    'my_rating' => 'Your Chess rating: {r}', 'puzzles_solved' => '{n} of {total} puzzles solved', 'stars_total' => '{n} stars in Q-Maths Quest',
     'new_game' => 'New game', 'level' => 'Computer level', 'color' => 'Play as', 'white' => 'White (you move first)', 'black' => 'Black',
     'start_game' => 'Start game', 'my_games' => 'My games', 'games_none' => 'No games yet.', 'continue' => 'Continue', 'view' => 'View',
     'result_won' => 'You won', 'result_lost' => 'Computer won', 'result_draw' => 'Draw', 'result_resigned' => 'Resigned', 'in_progress' => 'In progress',

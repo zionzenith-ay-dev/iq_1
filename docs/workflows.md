@@ -207,15 +207,16 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/library/read` | learner | Reader: one chapter at a time with contents, read-aloud for younger bands and "Try it" questions with answers to reveal; the furthest chapter is saved |
 | ✅ | `/library/tool` | learner | Tool launcher: a learning tool from the learner's library with what it does; it opens here once published (file_ref) |
 
-### MindGames (12)
+### MindGames (13)
 
 | | URL | Who | What it is for |
 |---|---|---|---|
-| ✅ | `/play` | learner | MindGames hub, in five sections: Chess (games and puzzles), IQ-Word (IQSkool's own word board game against the computer), IQ Ninja (Q-Maths Quest, Q-Code Quest, word tiles, Word Grid, Q-Lang), League (the Weekly Cup tournament and weekly XP leagues) and the Olympiad (the annual Olympiad and special competitions, plus the daily challenge and practice rounds) |
+| ✅ | `/play` | learner | MindGames hub, in five sections: Chess (games and puzzles), IQ-Word (IQSkool's own word board game against the computer), IQ Ninja, League (the Weekly Cup tournament and weekly XP leagues) and the Olympiad (the annual Olympiad and special competitions, plus the daily challenge and practice rounds) |
 | ✅ | `/play/chess` | learner | Chess: start a game against the computer (three levels, either colour), continue or review games, rating against the computer |
 | ✅ | `/play/chess/game` | learner | Chess game against the computer: the board from the learner's side, legal moves only (checked on the server), the move list and resign |
 | ✅ | `/play/chess/puzzles` | learner | Chess puzzles: checkmate in one; any mating move solves it |
 | ✅ | `/play/leagues` | learner | Leagues: weekly XP league for ages 12+, class table for 8–11, own progress for 5–7 (SG-05) |
+| ✅ | `/play/ninja` | learner | IQ Ninja: the quick skill games in one place — Q-Maths Quest, Q-Code Quest, word tiles and Word Grid |
 | ✅ | `/play/qcode` | learner | Q-Code Quest: program a robot with F, L, R and loops; the server replays every program |
 | ✅ | `/play/qlang` | learner | Q-Lang: language decks for the learner's band, eight-question rounds checked on the server |
 | ✅ | `/play/qmaths` | learner | Q-Maths Quest: five worlds × five levels of mental maths sized to the learner's age band; ten typed answers a round, stars open the next level |
