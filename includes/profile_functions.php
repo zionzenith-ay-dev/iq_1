@@ -290,7 +290,7 @@ function child_notify_guardians_locked(array $profile): void
 function child_login_session(array $profile): void
 {
     session_boot();
-    session_regenerate_id(true);
+    session_rotate();
     $_SESSION = ['csrf' => bin2hex(random_bytes(32))];
     $_SESSION += ['uid' => $profile['id'], 'learner_id' => $profile['id'], 'is_child' => true, 'name' => $profile['display_name'], 'email' => '',
                   'roles' => ['learner'], 'active_role' => 'learner', 'role' => 'learner', 'org_ids' => [$profile['org_id']],

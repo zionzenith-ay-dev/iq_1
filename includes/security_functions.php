@@ -56,12 +56,93 @@ function session_boot(): void
         'httponly' => true,
         'samesite' => 'Lax',
     ]);
-    session_start();
+    try {
+        $ok = session_start();
+    } catch (Throwable $e) {   // e.g. a locked or unreadable session file (seen on Windows dev machines)
+        $ok = false;
+        app_log('warning', 'session_start_failed', ['message' => $e->getMessage()]);
+    }
+    if (!$ok || session_status() !== PHP_SESSION_ACTIVE) {
+        session_start_fresh();
+    }
+}
+
+/**
+ * Start a clean session under a new id when the old one cannot be read, so a broken session file never locks the
+ * browser out of every page (PL-078: before this, one bad session meant 500s until the dev server was restarted).
+ */
+function session_start_fresh(): void
+{
+    if (session_status() === PHP_SESSION_ACTIVE || headers_sent()) {
+        return;
+    }
+    try {
+        session_id(bin2hex(random_bytes(16)));
+        session_start();
+    } catch (Throwable $e) {
+        app_log('error', 'session_start_fresh_failed', ['message' => $e->getMessage()]);
+    }
+}
+
+/**
+ * New session id for the same session (sign-in, role switch, 2FA). If the old session file cannot be deleted — PHP
+ * then closes the session and warns, which used to end in a 500 or a session that was never saved (and 419s after) —
+ * the session is reopened and rotated without deleting the old file.
+ */
+function session_rotate(): void
+{
+    session_boot();
+    $data = $_SESSION ?? [];
+    try {
+        if (session_regenerate_id(true)) {
+            return;
+        }
+    } catch (Throwable $e) {
+        app_log('warning', 'session_rotate_failed', ['message' => $e->getMessage()]);
+    }
+    if (session_status() !== PHP_SESSION_ACTIVE) {
+        session_start_fresh();
+    } else {
+        try {
+            session_regenerate_id(false);
+        } catch (Throwable) {
+            // keep the current id: the session still works
+        }
+    }
+    $_SESSION = $data + ($_SESSION ?? []);
+}
+
+/** True when a request comes from a page on this site (its Origin, else its Referer, names this host). */
+function request_same_origin(): bool
+{
+    $from = (string) ($_SERVER['HTTP_ORIGIN'] ?? $_SERVER['HTTP_REFERER'] ?? '');
+    $host = (string) ($_SERVER['HTTP_HOST'] ?? '');
+    if ($from === '' || $host === '') {
+        return false;
+    }
+    $p = parse_url($from);
+    $fromHost = ($p['host'] ?? '') . (isset($p['port']) ? ':' . $p['port'] : '');
+    return $fromHost !== '' && strcasecmp($fromHost, $host) === 0;
+}
+
+/** The page a same-origin form was sent from (path and query only), or $fallback. */
+function request_back_path(string $fallback = '/'): string
+{
+    $ref = (string) ($_SERVER['HTTP_REFERER'] ?? '');
+    if ($ref === '' || !request_same_origin()) {
+        return $fallback;
+    }
+    $p = parse_url($ref);
+    $path = ($p['path'] ?? '/') . (isset($p['query']) ? '?' . $p['query'] : '');
+    return str_starts_with($path, '/handlers/') ? $fallback : $path;
 }
 
 function csrf_token(): string
 {
     session_boot();
+    if (!headers_sent()) {
+        header('Cache-Control: no-store, private');   // a page with a form is never shown again from cache with an old token (PL-078)
+    }
     return $_SESSION['csrf'] ??= bin2hex(random_bytes(32));
 }
 
@@ -86,6 +167,13 @@ function require_post(): void
         exit('Method not allowed');
     }
     if (!csrf_verify()) {
+        if (request_same_origin()) {
+            // A form from one of our own pages with an old token (another tab signed in or out, the back button, an
+            // expired session). Nothing was changed: send the person back to a fresh copy of the page to try again.
+            app_log('info', 'csrf_stale_retry', ['path' => current_path()]);
+            flash('error', t('common.errors.419.retry'));
+            redirect(request_back_path());
+        }
         http_response_code(419);
         require IQS_ROOT . '/public/errors/419.php';
         exit;

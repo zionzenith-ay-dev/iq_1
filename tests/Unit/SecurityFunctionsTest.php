@@ -169,4 +169,27 @@ final class SecurityFunctionsTest extends TestCase
     {
         $this->assertSame([], db_tls_options());
     }
+    public function test_same_origin_and_back_path_only_trust_this_host(): void
+    {
+        // PL-078: a stale token from one of our own pages goes back to that page; anything else still gets a 419
+        $keep = $_SERVER;
+        try {
+            $_SERVER['HTTP_HOST'] = 'localhost:8080';
+            unset($_SERVER['HTTP_ORIGIN']);
+            $_SERVER['HTTP_REFERER'] = 'http://localhost:8080/pricing?age=8';
+            $this->assertTrue(request_same_origin());
+            $this->assertSame('/pricing?age=8', request_back_path());
+            $_SERVER['HTTP_REFERER'] = 'http://localhost:8080/handlers/cart';
+            $this->assertSame('/', request_back_path(), 'never back to a handler');
+            $_SERVER['HTTP_ORIGIN'] = 'https://evil.example';
+            $this->assertFalse(request_same_origin(), 'Origin wins over Referer');
+            $this->assertSame('/', request_back_path());
+            unset($_SERVER['HTTP_ORIGIN'], $_SERVER['HTTP_REFERER']);
+            $this->assertFalse(request_same_origin(), 'no Origin or Referer: not trusted');
+            $_SERVER['HTTP_REFERER'] = 'http://localhost:9999/x';
+            $this->assertFalse(request_same_origin(), 'another port is another site');
+        } finally {
+            $_SERVER = $keep;
+        }
+    }
 }

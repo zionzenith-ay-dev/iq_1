@@ -109,9 +109,18 @@ set_exception_handler(static function (Throwable $e): void {
         fwrite(STDERR, $e . PHP_EOL);
         exit(1);
     }
+    // Drop the half-built page so the error page is never drawn inside it (PL-078: that looked like broken styling)
+    if (PHP_SAPI !== 'cli') {
+        while (ob_get_level() > 0) {
+            ob_end_clean();
+        }
+    }
     if (!headers_sent()) {
         http_response_code(500);
+        header_remove('Location');
     }
+    $GLOBALS['iqs_error_detail'] = config('app.debug') && config('app.env') !== 'production'
+        ? $e::class . ': ' . $e->getMessage() . ' — ' . str_replace(IQS_ROOT, '', $e->getFile()) . ':' . $e->getLine() : null;
     $error = IQS_ROOT . '/public/errors/500.php';
     if (is_file($error)) {
         require $error;
@@ -121,6 +130,7 @@ set_exception_handler(static function (Throwable $e): void {
 });
 
 if (PHP_SAPI !== 'cli') {
+    ob_start();   // whole page buffered: an error half-way replaces it with a clean error page (see the exception handler)
     send_security_headers();
     if (isset($_COOKIE[(string) config('security.session_name')])) {
         session_boot();   // resume an existing session before any output (flash messages, CSRF, sign-in)

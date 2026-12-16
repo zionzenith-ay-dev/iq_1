@@ -5,6 +5,14 @@
 
 ## Unreleased
 
+### Fixed (PL-078)
+- **No more stuck 419/500 in developer mode:** a broken session file is replaced with a fresh session; sign-in, role switch and 2FA recover if the old session cannot be deleted; an out-of-date form from our own page goes back to that page to try again; sign-out works from a stale page; pages with forms are not cached by the browser.
+- **After sign-in** the remembered page is used only if the new user can open it (no more admin 403 for the next person).
+- **An error half-way through a page** now shows one clean error page instead of an error page inside a half-drawn one (which looked like broken styling). With `APP_DEBUG=1` on local/staging it names the cause.
+
+### Changed (PL-078)
+- /pricing: the "For families, teachers and schools" heading is gone; the family column lines up with the other plans.
+
 ### Changed (PL-077)
 - **/pricing banner is back as before:** the "Subscription: StudyMate + MindGames" card and the "Premium add-ons" card with their text and chips (the PL-076 slim strip is gone).
 - **Premium plan cards:** equal heights with buttons in line, a "Recommended" badge on Pro, filled buttons in each plan colour, a tidier family/teacher/school column, and a "Good to know" row (secure Paystack checkout, no auto-renewal, one class category per learner, start free).

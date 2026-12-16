@@ -30,10 +30,10 @@ if (is_string($setupSecret) && auth_mfa_factor($uid) === null) {
 } elseif (!auth_check_totp($uid, $code)) {
     form_fail('2fa', ['code' => t('auth.twofa.invalid')], [], '/2fa');
 }
-session_regenerate_id(true);
+session_rotate();
 $_SESSION['mfa_ok'] = true;
 $_SESSION['last_seen'] = time();
 audit('auth.2fa_passed', 'staff', $uid, 'user', $uid);
 $after = $_SESSION['after_login'] ?? null;
 unset($_SESSION['after_login']);
-redirect(is_string($after) && str_starts_with($after, '/') ? $after : auth_home_path());
+redirect(auth_after_login_target($after, auth_home_path()));

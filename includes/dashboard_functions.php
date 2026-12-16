@@ -194,7 +194,7 @@ function dashboard_switch_role(string $role): bool
     if ($user === null || !in_array($role, $user['roles'], true)) {
         return false;
     }
-    session_regenerate_id(true);
+    session_rotate();
     $_SESSION['active_role'] = $role;
     $_SESSION['role'] = dashboard_session_role($role);
     audit('auth.role_switched', 'user', $user['id'], 'user', $user['id'], ['role' => $role]);

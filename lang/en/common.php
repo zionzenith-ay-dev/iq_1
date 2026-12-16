@@ -64,10 +64,11 @@ return [
     'errors' => [
         '403' => ['title' => 'You don’t have access to this page', 'text' => 'If you think this is a mistake, sign in with the right account or contact us.'],
         '404' => ['title' => 'We can’t find that page', 'text' => 'The link may be old or mistyped. Try the home page or search.'],
-        '419' => ['title' => 'Your session expired', 'text' => 'For your security the form timed out. Go back, refresh the page and try again.'],
+        '419' => ['title' => 'Your session expired', 'text' => 'For your security the form timed out. Go back, refresh the page and try again.', 'retry' => 'That page was out of date (you may have signed in or out in another tab). Please try again.'],
         '500' => ['title' => 'Something went wrong', 'text' => 'Our team has been alerted. Please try again in a moment.'],
         '503' => ['title' => 'We’ll be right back', 'text' => 'IQSkool is being updated or is temporarily unavailable. Please try again shortly.'],
         'reference' => 'Reference: {id}',
+        'dev_hint' => 'Shown on local and staging only. After pulling new code, run "composer migrate" so the database matches it.',
     ],
     // Strings for page scripts (public/assets/js), passed in <meta name="iqs-i18n">.
     'js' => [

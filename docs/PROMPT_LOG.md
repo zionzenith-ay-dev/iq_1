@@ -316,6 +316,34 @@
 
 ---
 
+#### PL-078 — Stuck 419/500 in developer mode, styling problems, family heading removed, go-live polish
+
+**Prompt (verbatim):**
+
+> Demo error - 419 or 500 and so on is showing in developer mode preventing logout oe login page until composer is restarted
+>
+> the css or styling in so may pages like pricing, even mindgames is not coming out in the expected way. then remove "For families, teachers and schools" text from the ricing page 
+>
+> then ensiure the pages are premium and ready to go live
+
+**Interpretation and assumptions**
+- The 419/500 could not be reproduced exactly here (Linux); the likely causes on a Windows dev machine were fixed at the root:
+  - The app turns every PHP warning into a 500. Session warnings (a session file that cannot be read or deleted, common with `php -S` on Windows) are now caught: a broken session is replaced by a fresh one (`session_start_fresh()`), and sign-in, role switch and 2FA rotate the session id with `session_rotate()`, which recovers instead of leaving an unsaved session (which then gave 419 on every form).
+  - An out-of-date form from one of our own pages (Origin/Referer is this host) no longer ends on a 419: nothing is changed and the person goes back to a fresh copy of the page with "please try again". Forms from other sites, or with no Origin/Referer, still get a 419.
+  - Sign-out works from a stale page of ours (sign-out changes nothing else); another site still cannot sign anyone out.
+  - Pages with forms are sent `Cache-Control: no-store`, so the back button reloads them with a current token.
+  - Found while testing: signing out as admin and signing in as a parent sent the parent to the remembered `/admin` page (403). The page remembered for after sign-in is now used only if the new user can open it (switching role if needed).
+- "Styling not as expected": the pages render correctly here in Chromium at 1366 px and on a phone, with no failed CSS or JS loads. The likely cause on a dev machine is an error half-way through a page: the error page was drawn inside the half-built page, which looks like broken styling. Every page is now buffered; an error replaces it with one clean error page, and with `APP_DEBUG=1` (local/staging only) it names the cause (usually a database that needs `composer migrate` after pulling).
+- "Remove For families, teachers and schools": the heading is no longer shown (kept for screen readers as the group's name); the family column now lines up with the other plan cards.
+- "Premium and ready to go live": full check suite on every public page, including a browser walk-through of demo sign-in, switching roles, sign-out, the back button, a stale second tab and a normal sign-in.
+
+**Verification**
+- PHPUnit (adds same-origin and back-path tests), `auth-smoke.php` (adds stale-token, sign-out and after-sign-in checks), `smoke-test.php`, `link-check.php`, Playwright E2E, lint, PHP-CS-Fixer, PHPStan, architecture check, docs drift, axe, a browser run of the developer flow, and a deliberate mid-page error that now shows one clean page.
+
+**Outputs:** see the commit messages after the PL-077 reply
+
+---
+
 #### PL-077 — Pricing banner back as before, premium plan cards
 
 **Prompt (verbatim):**

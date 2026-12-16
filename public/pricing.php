@@ -98,7 +98,7 @@ public_page(['key' => 'pricing', 'title' => t('marketing.pricing.meta.title'), '
       <?php foreach ($individual as $plan) { view('partials/price-card', ['plan' => $plan, 'featured' => $plan['code'] === 'plan.pro', 'badge' => $plan['code'] === 'plan.pro' ? t('marketing.pricing.recommended') : null, 'for' => $for]); } ?>
       <?php if ($bulk !== []): ?>
       <fieldset class="plan-tabs">
-        <legend class="plan-tabs__legend"><?= e(t('marketing.pricing.bulk')) ?></legend>
+        <legend class="visually-hidden"><?= e(t('marketing.pricing.bulk')) ?></legend>
         <?php foreach ($bulk as $i => $plan): $v = str_replace('_', '-', substr((string) strrchr('.' . $plan['code'], '.'), 1)); ?>
           <input class="plan-tabs__input" type="radio" name="group-plan" id="group-<?= e($v) ?>" value="<?= e($v) ?>"<?= $i === 0 ? ' checked' : '' ?>>
         <?php endforeach; ?>

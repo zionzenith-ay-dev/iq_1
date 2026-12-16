@@ -447,7 +447,7 @@ function auth_refresh_roles(string $userId): void
 function auth_login_user(array $user, string $method = 'password'): string
 {
     session_boot();
-    session_regenerate_id(true);
+    session_rotate();
     // A fresh session, keeping only what a visitor did before signing in: the cart and the page to return to (PL-067)
     $carry = array_intersect_key($_SESSION, ['cart' => true, 'after_login' => true]);
     $_SESSION = ['csrf' => bin2hex(random_bytes(32))] + $carry;
@@ -470,6 +470,33 @@ function auth_login_user(array $user, string $method = 'password'): string
     return $_SESSION['mfa_ok'] ? auth_home_path() : (auth_mfa_factor($user['id']) ? '/2fa' : '/2fa?setup=1');
 }
 
+/**
+ * Where to go after signing in: the page the visitor was sent away from, if this user can open it, else $fallback.
+ * PL-078: a remembered dashboard page from a previous sign-in (e.g. /admin after signing out as the admin) no longer
+ * sends the next user to a "no access" page. When the user has the page's role but another one is active, it switches.
+ */
+function auth_after_login_target(mixed $after, string $fallback): string
+{
+    if (!is_string($after) || !str_starts_with($after, '/') || str_starts_with($after, '//')) {
+        return $fallback;
+    }
+    $match = dashboard_find((string) (parse_url($after, PHP_URL_PATH) ?: '/'));
+    if ($match === null || $match['account']) {
+        return $after;
+    }
+    $user = current_user();
+    $roles = $user['roles'] ?? [];
+    if (in_array($user['active_role'] ?? null, $match['roles'], true)) {
+        return $after;
+    }
+    foreach ($match['roles'] as $role) {
+        if (in_array($role, $roles, true) && dashboard_switch_role($role)) {
+            return $after;
+        }
+    }
+    return $fallback;
+}
+
 function auth_logout(): void
 {
     session_boot();
@@ -481,7 +508,14 @@ function auth_logout(): void
         $p = session_get_cookie_params();
         setcookie(session_name(), '', ['expires' => time() - 3600, 'path' => $p['path'], 'secure' => $p['secure'], 'httponly' => true, 'samesite' => 'Lax']);
     }
-    session_destroy();
+    try {
+        session_destroy();
+    } catch (Throwable $e) {   // the data is already cleared; a file that cannot be deleted must not stop the sign-out
+        app_log('warning', 'session_destroy_failed', ['message' => $e->getMessage()]);
+        if (session_status() === PHP_SESSION_ACTIVE) {
+            session_write_close();
+        }
+    }
 }
 
 /** The signed-in user (fully authenticated, 2FA passed if required) or null. Enforces idle timeout. */

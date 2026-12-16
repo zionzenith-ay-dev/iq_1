@@ -407,7 +407,6 @@
 /* Pricing: one row (Pro, Elite, Genius, group card with mini tabs) */
 @media (min-width: 1000px) { .price-grid--row { grid-template-columns: repeat(4, 1fr); align-items: start; } }
 .plan-tabs { margin: 0; padding: var(--sp-3); border: 2px solid var(--c-primary); border-radius: var(--radius-lg, 20px); background: var(--c-surface); min-width: 0; }
-.plan-tabs__legend { float: left; width: 100%; padding: 0 0 var(--sp-2); font-weight: 700; font-size: .85rem; text-transform: uppercase; letter-spacing: .04em; color: var(--c-muted); }
 .plan-tabs__input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
 .plan-tabs__list { clear: both; display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 4px; margin-bottom: var(--sp-3); border-radius: 14px; background: var(--c-surface-2); }
 .plan-tabs__tab { display: block; padding: 6px 8px; border-radius: 10px; text-align: center; font-size: .82rem; font-weight: 700; color: var(--c-text); cursor: pointer; }
@@ -1189,4 +1188,3 @@
 .price-card--badged .price-card__head { padding-top: calc(var(--sp-5) + 10px); }
 .price-card--elite .btn--secondary { background: #6d28d9; border-color: #6d28d9; color: #fff; }
 .price-card--elite .btn--secondary:hover, .price-card--elite .btn--secondary:focus-visible { background: #5b21b6; border-color: #5b21b6; }
-.plan-tabs__legend { font-size: .72rem; }

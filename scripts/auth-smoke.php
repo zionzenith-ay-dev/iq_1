@@ -39,12 +39,12 @@ function crash_count(): int
 }
 $crashesBefore = crash_count();
 
-function http(string $method, string $url, array $form = []): array
+function http(string $method, string $url, array $form = [], array $headers = []): array
 {
     global $jar;
     $ch = curl_init($url);
     curl_setopt_array($ch, [CURLOPT_RETURNTRANSFER => true, CURLOPT_HEADER => true, CURLOPT_FOLLOWLOCATION => false,
-        CURLOPT_COOKIEJAR => $jar, CURLOPT_COOKIEFILE => $jar, CURLOPT_TIMEOUT => 20]);
+        CURLOPT_COOKIEJAR => $jar, CURLOPT_COOKIEFILE => $jar, CURLOPT_TIMEOUT => 20, CURLOPT_HTTPHEADER => $headers]);
     if ($method === 'POST') {
         curl_setopt($ch, CURLOPT_POST, true);
         $multipart = array_filter($form, fn ($v) => $v instanceof CURLFile) !== [];
@@ -2733,6 +2733,27 @@ if ($localSite) {
     $sm75 = get('/learn/studymate?level=a-level')['body'];
     check('StudyMate locks the class categories the learner is not subscribed for', substr_count($sm75, 'tabs-nav__locked') === 3);
 }
+
+// PL-078: old pages (another tab signed in or out, the back button) never strand anyone on a 419, and a remembered
+// page from the last user is not where the next user lands.
+echo "Stale pages and the page after sign-in\n";
+fresh_session();
+submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+$r = http('POST', "$base/handlers/cart", ['_csrf' => 'old-token', 'action' => 'plan', 'plan' => 'plan.pro'], ["Referer: $base/pricing"]);
+check('a form with an old token from our own page goes back to that page', $r['status'] === 303 && $r['location'] === '/pricing');
+$r = http('POST', "$base/handlers/cart", ['_csrf' => 'old-token', 'action' => 'plan', 'plan' => 'plan.pro']);
+check('without an Origin or Referer an old token is still refused (419)', $r['status'] === 419);
+$r = http('POST', "$base/handlers/logout", ['_csrf' => 'old-token'], ['Origin: https://evil.example']);
+check('another site cannot sign anyone out', $r['status'] === 419 && get('/learn')['status'] === 200);
+$r = http('POST', "$base/handlers/logout", ['_csrf' => 'old-token'], ["Referer: $base/learn"]);
+check('signing out from an old page still signs out', $r['location'] === '/login' && get('/learn')['location'] === '/login');
+get('/admin');   // a signed-out visit to an admin page remembers it for after sign-in
+$r = submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+check('a parent is not sent to the remembered admin page', $r['location'] === '/parent', (string) $r['location']);
+http('POST', "$base/handlers/logout", ['_csrf' => 'x'], ["Referer: $base/parent"]);
+get('/parent/etutoring');
+$r = submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+check('a page the user can open is still where they land', $r['location'] === '/parent/etutoring', (string) $r['location']);
 
 $crashes = crash_count() - $crashesBefore;
 check('no page crashed during the run (storage/logs)', $crashes === 0, "$crashes uncaught exceptions logged");
