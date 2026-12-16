@@ -9,6 +9,8 @@
 - **Database on XAMPP:** five tables added in migrations 249–250 (sponsor members, seats and prizes; growth plans and their items) took the server's default collation. On XAMPP's MariaDB (`utf8mb4_general_ci`) a join between them and older tables failed with error 1267 "Illegal mix of collations". Migration 252 converts them to `utf8mb4_unicode_ci`, like every other table, and `install.sql`, `schema.sql` and `upgrade.sql` include it.
 - **School OneRoster download without PHP's zip extension:** it crashed with `Class "ZipArchive" not found` on PHP builds without zip (some XAMPP set-ups). It now uses a built-in zip writer when the extension isn't loaded.
 
+- **Accessibility:** the audience label on specialist cards (EdNet → Schools) is readable in dark mode, and the growth-plan and escrow links on the parent mentoring page are full-size buttons with space between them for touch.
+
 ### Changed (PL-073)
 - **PHP 8.2 supported:** `composer.json` now needs PHP 8.2 or newer (production still runs 8.3), so `composer install` works on XAMPP's PHP 8.2 without extra flags. The whole site and every sign-in journey were tested on PHP 8.2 with XAMPP's MariaDB 10.4 settings.
 - **Local set-up guide:** the XAMPP section covers PHP 8.2, the `zip` extension, using root with an empty password, importing `install.sql` in phpMyAdmin, and what was tested.

@@ -1055,6 +1055,7 @@
   border-top: 5px solid #c2187f; box-shadow: 0 22px 44px -32px rgba(157, 23, 77, .6); }
 .specialist-card__info { display: grid; gap: var(--sp-2); align-content: start; }
 .specialist-card__aud { margin: 0; font-size: .78rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: #a3126a; }
+:root[data-theme="dark"] .specialist-card__aud { color: #f9a8d4; }
 .specialist-card__title { margin: 0; font-size: 1.2rem; }
 .specialist-card__by { display: flex; align-items: center; gap: 8px; margin: 0; font-weight: 600; }
 .specialist-card__avatar { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; color: #fff; background: linear-gradient(135deg, #c2187f, #9333ea); }

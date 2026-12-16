@@ -39,7 +39,7 @@ dashboard_page('/parent/mentoring', function (array $user): void {
                 <form class="inline-form" method="post" action="/handlers/mentoring-session"><?= csrf_field() ?><input type="hidden" name="action" value="cancel"><input type="hidden" name="id" value="<?= e($x['id']) ?>"><button class="btn btn--ghost btn--sm" type="submit"><?= e(t('tutoring.cancel')) ?></button></form><?php endif; ?></p>
             <?php if ($x['status'] === 'completed' && $x['notes']): ?><p class="muted"><strong><?= e(t('tutoring.notes_label')) ?>:</strong> <?= e($x['notes']) ?></p><?php endif; ?>
           <?php endforeach; ?>
-          <p><a class="btn btn--secondary btn--sm" href="/parent/growth-plan?sub=<?= e($s['id']) ?>"><?= icon('target') ?> <?= e(t('mentoring.plan_view')) ?></a> <a href="/parent/escrow"><?= e(t('mentoring.see_escrow')) ?></a></p>
+          <div class="topic-row__actions"><a class="btn btn--secondary btn--sm" href="/parent/growth-plan?sub=<?= e($s['id']) ?>"><?= icon('target') ?> <?= e(t('mentoring.plan_view')) ?></a> <a class="btn btn--ghost btn--sm" href="/parent/escrow"><?= e(t('mentoring.see_escrow')) ?></a></div>
         <?php endif; ?></li>
     <?php endforeach; ?></ul></section>
   <?php endif; ?>
