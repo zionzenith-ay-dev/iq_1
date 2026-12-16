@@ -81,7 +81,8 @@
 | [PL-073](#pl-073) | show me screenshots of the specialists tab and buy boxes | 2026-12-15 19:26 | 1 |
 | [PL-074](#pl-074) | Fix place plurals | 2026-12-15 20:14 | 4 |
 | [PL-075](#pl-075) | Now ensure the demo pages and dashboards have some good content enough to show how most features work for the  | 2026-12-15 21:25 | 4 |
-| [PL-076](#pl-076) | Enforce strict order. | 2026-12-16 07:06 | 0 |
+| [PL-076](#pl-076) | Enforce strict order. | 2026-12-16 07:06 | 2 |
+| [PL-077](#pl-077) | now ensure the migrate, install.sql, scheme.sql and all db work seemlessly well even on local pc on xampp | 2026-12-16 07:57 | 0 |
 
 ---
 
@@ -9022,9 +9023,7 @@ Still open: should lessons in the subject diary only open strictly in order?
 > System Administration (Linux and servers) (Genius) —  100000
 > Web3 (blockchain, smart contracts, dApps) (Genius) —  100000
 
-_No finished reply recorded._
-
-### Reply · 2026-12-16 07:30 UTC
+### Reply · 2026-12-16 07:06 UTC
 
 Three of your four changes are built, tested and pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1). For the fourth, I didn't use the name "Scrabble" — the reason is below. The PR description is updated.
 
@@ -9069,3 +9068,39 @@ Three of your four changes are built, tested and pushed to [zionzenith-ay-dev/iq
   - the accessibility scan
 - Migration 251 also ran cleanly on a fresh database.
 - GitHub CI is still blocked by the account billing problem, not by the code.
+
+### Reply after a CI or GitHub notice · 2026-12-16 07:30 UTC
+
+All 10 GitHub checks on my last two pushes failed the same way as before: GitHub never started them because of the account's billing problem, not because of the code. I've already commented on the PR about this, so I haven't posted again. CI will run once the payment or spending limit is sorted under **Billing & plans** in your GitHub settings.
+
+---
+
+## PL-077
+
+**Prompt** (2026-12-16 07:57 UTC):
+
+> now ensure the migrate, install.sql, scheme.sql and all db work seemlessly well even on local pc on xampp
+
+_No finished reply recorded._
+
+### Reply · 2026-12-16 08:12 UTC
+
+The database set-up now works on a local XAMPP install, and the site runs on XAMPP's PHP 8.2. I don't have real XAMPP for Windows or macOS here, so I started MariaDB 10.4 with XAMPP's default settings: root with no password, a 1 MB `max_allowed_packet`, a small InnoDB log, the `utf8mb4_general_ci` default collation, XAMPP's SQL mode, and case-insensitive table names. I ran the site against it on PHP 8.2 without the zip extension.
+
+**What passed on the XAMPP-style database**
+- **`db-migrate.php` on an empty database:** all 252 migrations ran, then the reference and demo seeds loaded.
+- **Importing `install.sql`:** it imported with no errors, the way phpMyAdmin would, followed by all 23 reference seeds and the demo seed. Running `db-migrate.php` afterwards correctly ran nothing.
+- **Tables:** all 226 come out `utf8mb4_unicode_ci`. The same `install.sql` also loads on MySQL 8.4.
+- **PHP 8.2:** every file passes `php -l`, the smoke test passes (81 pages) and every sign-in journey check passes.
+
+**What was broken and is now fixed**
+- **Collation error on XAMPP:** five tables added in the last two releases (sponsor seats, members and prizes, plus growth plans and their items) didn't state a collation, so they took XAMPP's default. Joining them to older tables failed with error 1267, "Illegal mix of collations". New migration 252 converts them; I didn't edit any migration that has already run.
+- **School OneRoster download:** it crashed on PHP builds without the zip extension, which some XAMPP set-ups lack. It now writes the zip itself when the extension isn't there.
+- **Guard against it coming back:** a new test fails if any future migration leaves out the charset and collation, or uses syntax that only one database server understands.
+
+**Other changes**
+- **PHP 8.2 is now accepted:** `composer.json` allows it, so `composer install` works on XAMPP without extra flags. Production still targets PHP 8.3.
+- **Files regenerated:** `install.sql`, `schema.sql` and `upgrade.sql` now include migration 252.
+- **Setup guide:** the XAMPP section of `docs/local-setup.md` now covers PHP 8.2, turning on `extension=zip`, using root with an empty `DB_PASS`, and importing `install.sql` in phpMyAdmin. It also records what was tested.
+
+All checks pass on the main set-up too: PHPUnit (990 tests), the sign-in journeys, the smoke test, link check, Playwright, PHPStan, the code-style and lint checks, docs drift and the accessibility scan. Everything is pushed and the description of [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1) is updated. The one thing still untested is the Apache side of XAMPP on a real Windows or macOS machine; it was last checked on Linux Apache in November.
