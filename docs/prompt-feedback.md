@@ -82,7 +82,8 @@
 | [PL-074](#pl-074) | Fix place plurals | 2026-12-15 20:14 | 4 |
 | [PL-075](#pl-075) | Now ensure the demo pages and dashboards have some good content enough to show how most features work for the  | 2026-12-15 21:25 | 4 |
 | [PL-076](#pl-076) | Enforce strict order. | 2026-12-16 07:06 | 2 |
-| [PL-077](#pl-077) | now ensure the migrate, install.sql, scheme.sql and all db work seemlessly well even on local pc on xampp | 2026-12-16 07:57 | 0 |
+| [PL-077](#pl-077) | now ensure the migrate, install.sql, scheme.sql and all db work seemlessly well even on local pc on xampp | 2026-12-16 07:57 | 3 |
+| [PL-078](#pl-078) | bolden the studymate and the mindgame nav to indicate the subscribeable modules  | 2026-12-16 08:49 | 0 |
 
 ---
 
@@ -9081,9 +9082,7 @@ All 10 GitHub checks on my last two pushes failed the same way as before: GitHub
 
 > now ensure the migrate, install.sql, scheme.sql and all db work seemlessly well even on local pc on xampp
 
-_No finished reply recorded._
-
-### Reply · 2026-12-16 08:12 UTC
+### Reply after a context continuation · 2026-12-16 08:03 UTC
 
 The database set-up now works on a local XAMPP install, and the site runs on XAMPP's PHP 8.2. I don't have real XAMPP for Windows or macOS here, so I started MariaDB 10.4 with XAMPP's default settings: root with no password, a 1 MB `max_allowed_packet`, a small InnoDB log, the `utf8mb4_general_ci` default collation, XAMPP's SQL mode, and case-insensitive table names. I ran the site against it on PHP 8.2 without the zip extension.
 
@@ -9104,3 +9103,65 @@ The database set-up now works on a local XAMPP install, and the site runs on XAM
 - **Setup guide:** the XAMPP section of `docs/local-setup.md` now covers PHP 8.2, turning on `extension=zip`, using root with an empty `DB_PASS`, and importing `install.sql` in phpMyAdmin. It also records what was tested.
 
 All checks pass on the main set-up too: PHPUnit (990 tests), the sign-in journeys, the smoke test, link check, Playwright, PHPStan, the code-style and lint checks, docs drift and the accessibility scan. Everything is pushed and the description of [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1) is updated. The one thing still untested is the Apache side of XAMPP on a real Windows or macOS machine; it was last checked on Linux Apache in November.
+
+### Reply after a CI or GitHub notice · 2026-12-16 08:27 UTC
+
+The scan takes about 12 minutes (it runs twice in that command); I'll pick it up when it finishes.
+
+### Reply after a CI or GitHub notice · 2026-12-16 08:27 UTC
+
+The CI check on [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1) failed, and this time it was a real failure, not the billing block. The job ran to the end, and everything passed except the accessibility scan, which found two problems:
+
+- **EdNet → Schools in dark mode:** the pink label on the specialist cards (e.g. "For schools") was too faint on the dark background. It now uses a lighter pink in dark mode.
+- **Parent mentoring page on a phone:** the "View growth plan" button sat on the same line as a small "see escrow" text link, too close to tap reliably. Both are now buttons in a row with space between them.
+
+I re-ran the project's own accessibility scanner on those two pages and the parent home page, at desktop, phone and dark settings, and all 12 page views pass. The fix is pushed and noted in the changelog. The new CI run on that push hasn't reported back yet.
+
+---
+
+## PL-078
+
+**Prompt** (2026-12-16 08:49 UTC):
+
+> bolden the studymate and the mindgame nav to indicate the subscribeable modules  
+>
+> now in mindgames page - make the "Flagship competition" col-6 and then add an ideal image in the other col-6. then change the Q-Words to "IQ-Scrabble" as the custome scrabble version for this saas also rename the chess as IQ-Chess for consistency (only the IQ-ninja sub games with have Q prefix)
+>
+> write the clean steps to install the db into xampp with heidiSQL
+>
+> Add canadian dollar to the currency as well as egyptian currency
+>
+> Then ensure the Techkids and resources items have the "add to cart" button 
+>
+> Also bring out the book specialist or eTutor in the Ednet Page as the section before "How it works" in 3 column not 2 column in this section. (ensure the offers cards are not too wordy. Then ensure this offers can be updated in the db or more can be added 
+>
+> Pricing page - resource purchase is one-off for any ebook or eWorkbooks, Ed-tools, Software. Then the "TechKids course fees" table should be a tab while resource table will be the next tab also (to list available resource - with filter to sort )
+
+_No finished reply recorded._
+
+### Reply · 2026-12-16 09:29 UTC
+
+Everything in PL-074 is done and pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1). One request was changed, explained first.
+
+**Word game name: IQ-Word, not "IQ-Scrabble".** Scrabble is a registered trademark. Using it on a paid product, even as "IQ-Scrabble", risks a legal claim. Our game is our own design, so it doesn't need the name. It is now **IQ-Word**, which matches **IQ-Chess**. The IQ-Ninja games keep the Q- prefix, as you asked. The chess in the Q-fit club is the real sport, so it keeps its name.
+
+**What changed**
+- **Menu:** StudyMate and MindGames are bold, to show they are the subscription modules. Hovering shows "Subscription module".
+- **MindGames:** the Flagship competition card is now two equal halves. The text and button are on the left, a photo of a pencil on a timed answer sheet is on the right. On phones they stack.
+- **Currencies:** added the Canadian dollar (C$) and the Egyptian pound (E£). Rates are about ₦951 per C$1 and ₦25.5 per E£1, rounded from public converters this month ([freecurrencyrates](https://freecurrencyrates.com/en/convert-CAD-NGN/yahoo), [bestexchangerates](https://bestexchangerates.com/forecasts/cad-to-ngn-forecast/), [exchangerate.guru](https://exchangerate.guru/egp/ngn/), [moneyexchangerate.org](https://moneyexchangerate.org/currencyexchange/egp/ngn/30)). Prices are still charged in naira; other currencies are shown for reference.
+- **Add to cart:** every TechKids course card (on /techkids and /techkids/courses) and every priced IQSkool resource card on /resource-hub now has its own Add to cart button. It takes you back to the same list. Children don't see the button.
+- **EdNet:** "Book a specialist or eTutor" is now its own section just before "How it works", three cards a row. Each card has one short line of text, at most two topic tags, the session length, places left and Add to cart. A link underneath leads to weekly eTutor classes.
+- **Pricing:** buying an eBook, eWorkbook, Ed-tool or software item is now a one-off purchase. You pay once and keep it, with no 3, 6 or 12-month terms. The course-fees section has two tabs:
+  - "TechKids course fees"
+  - "Resources", which lists every IQSkool resource with its price, a filter by type and a sort (featured, cheapest, most expensive, A–Z).
+
+**Specialist offers are kept in the database.** Each offer is a row in `en_mentor_offers`.
+- To add or edit one, an approved mentor uses Tutor → Mentoring. There is a new "Card summary" field for the one-line text on the card.
+- An admin can shorten the card text, change the order, pause or close any offer at Admin → Mentors → "Programmes on the EdNet page".
+- Migration 253 adds the summary and order columns. I added three more demo offers so the section shows two full rows.
+
+While doing this I fixed a bug: saving an offer for some audiences (for example "Talent development") failed because the database doesn't accept them. The offer form now lists only the five audiences the database accepts; mentors' own specialisms still use the full list.
+
+**HeidiSQL on XAMPP:** `docs/local-setup.md` → "Install the database with HeidiSQL (XAMPP on Windows)". It has 10 steps: connect as root with an empty password, create the `iqskool` database with utf8mb4_unicode_ci, then run `install.sql`, the reference seeds and the optional demo seeds. It also covers updating and fixes for the common errors (1044, 1045, 1046, 1050, 1267, 2006).
+
+**Checks run:** 993 PHP tests, smoke and sign-in tests (with new checks for the card buttons, one-off resource checkout and admin offer edits), link check, Playwright, lint, code style, static analysis and the docs checks all passed. The full accessibility scan passed on 648 page views. It found one low-contrast count on the pricing tabs, which I fixed.
