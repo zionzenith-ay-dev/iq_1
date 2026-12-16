@@ -5,7 +5,7 @@ declare(strict_types=1);
 return [
     'terms' => [3 => '3 months', 6 => '6 months (−10%)', 12 => '12 months (−20%)'],
     'term_short' => [3 => '3 months', 6 => '6 months', 12 => '12 months'],
-    'plan_line' => '{plan} plan, {months} months', 'course_line' => 'Course: {course} ({months} months access)', 'resource_line' => '{item} ({months} months access)',
+    'plan_line' => '{plan} plan, {months} months', 'course_line' => 'Course: {course} ({months} months access)', 'resource_line' => '{item} ({months} months access)', 'resource_line_once' => '{item} (one-off purchase, yours to keep)',
     'tutoring_line' => 'Live tutoring with {tutor}: {exam}, {months} months', 'covers' => 'Covers {name}',
     'techkids_line' => 'TechKids course: {course} (one-off fee, yours to keep)', 'cart_title' => 'Your cart ({n} items)',
     'cart_empty' => 'Your cart is empty. Pick TechKids courses on the pricing page first.',

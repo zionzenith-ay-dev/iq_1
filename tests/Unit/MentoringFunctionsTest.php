@@ -78,4 +78,14 @@ final class MentoringFunctionsTest extends TestCase
         $items = ['goal' => [['status' => 'done'], ['status' => 'doing']], 'training' => [['status' => 'missed']], 'opportunity' => [], 'milestone' => [['status' => 'done']]];
         $this->assertSame(['done' => 2, 'total' => 4], dev_plan_progress($items));
     }
+
+    public function test_card_summary_is_short(): void
+    {
+        // PL-074: the EdNet card shows the summary, else the first sentence of the description, at most 140 characters.
+        $this->assertSame('One line.', mentoring_offer_summary(['summary' => ' One line. ', 'description' => 'Long text. More.']));
+        $this->assertSame('First sentence here.', mentoring_offer_summary(['summary' => null, 'description' => 'First sentence here. Second sentence.']));
+        $long = mentoring_offer_summary(['summary' => '', 'description' => str_repeat('word ', 80)]);
+        $this->assertLessThanOrEqual(140, mb_strwidth($long));
+        $this->assertSame(['special_needs', 'gifted', 'exam_intensive', 'career', 'study_skills'], MENTORING_OFFER_AUDIENCES, 'the values en_mentor_offers.audience accepts');
+    }
 }

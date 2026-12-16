@@ -27,12 +27,12 @@
 | CI | 1 | 1 | 0 | 0 | 0 | 100% |
 | Configuration | 21 | 21 | 0 | 0 | 0 | 100% |
 | Database (generated SQL) | 7 | 7 | 0 | 0 | 0 | 100% |
-| Database migrations | 252 | 252 | 0 | 0 | 0 | 100% |
+| Database migrations | 253 | 253 | 0 | 0 | 0 | 100% |
 | Documentation | 81 | 81 | 0 | 0 | 0 | 100% |
 | Error pages | 6 | 6 | 0 | 0 | 0 | 100% |
 | Exam-manager pages | 6 | 6 | 0 | 0 | 0 | 100% |
 | Finance pages | 8 | 8 | 0 | 0 | 0 | 100% |
-| Form handlers | 173 | 173 | 0 | 0 | 0 | 100% |
+| Form handlers | 174 | 174 | 0 | 0 | 0 | 100% |
 | Front-end assets (CSS, JS, images) | 41 | 41 | 0 | 0 | 0 | 100% |
 | Game-manager pages | 10 | 10 | 0 | 0 | 0 | 100% |
 | Infrastructure and deployment | 23 | 23 | 0 | 0 | 0 | 100% |
@@ -44,7 +44,7 @@
 | Safeguarding pages | 6 | 6 | 0 | 0 | 0 | 100% |
 | School and club pages | 14 | 14 | 0 | 0 | 0 | 100% |
 | Scripts and scheduled jobs | 60 | 57 | 0 | 3 | 0 | 95% |
-| Seeds (reference and demo) | 47 | 47 | 0 | 0 | 0 | 100% |
+| Seeds (reference and demo) | 48 | 48 | 0 | 0 | 0 | 100% |
 | Self-hosted AI gateway | 39 | 25 | 0 | 14 | 0 | 64% |
 | Services (workers, realtime, code runner) | 12 | 4 | 0 | 8 | 0 | 33% |
 | Sign-in and consent pages | 13 | 13 | 0 | 0 | 0 | 100% |
@@ -56,7 +56,7 @@
 | Tests | 209 | 176 | 0 | 33 | 0 | 84% |
 | Translations | 109 | 37 | 0 | 72 | 0 | 34% |
 | Webhooks | 6 | 6 | 0 | 0 | 0 | 100% |
-| **All files** | **1914** | **1632** | **0** | **282** | **0** | **85%** |
+| **All files** | **1917** | **1635** | **0** | **282** | **0** | **85%** |
 
 The learner and tutor rows count their pages. The functions, handlers, templates, content and tests behind those pages are counted in their own areas below.
 

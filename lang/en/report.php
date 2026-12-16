@@ -26,7 +26,7 @@ return [
     // mindgames
     'games' => 'Games played', 'won' => 'Games won', 'win_rate' => 'Win rate', 'puzzles' => 'Puzzles solved', 'best_rating' => 'Best rating',
     'by_title' => 'Results by game', 'game' => 'Game', 'played' => 'Played', 'wins' => 'Won', 'draws' => 'Drawn', 'losses' => 'Lost',
-    'ratings' => 'Ratings', 'pool' => 'Rating pool', 'rating' => 'Rating', 'peak' => 'Peak', 'chess_trend' => 'Chess rating over the period',
+    'ratings' => 'Ratings', 'pool' => 'Rating pool', 'rating' => 'Rating', 'peak' => 'Peak', 'chess_trend' => 'IQ-Chess rating over the period',
     'recent' => 'Recent games', 'result' => 'Result', 'r_win' => 'Win', 'r_draw' => 'Draw', 'r_loss' => 'Loss', 'vs_ai' => 'vs computer (level {n})', 'vs_player' => 'vs player',
     // olympiad
     'contests' => 'Contests entered', 'best_award' => 'Best award', 'avg_percentile' => 'Average percentile', 'certificates' => 'Certificates',

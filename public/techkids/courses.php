@@ -6,6 +6,7 @@
 declare(strict_types=1);
 
 require __DIR__ . '/../../includes/bootstrap.php';
+csrf_token();   // start the session before any output: the cards' Add to cart buttons post a CSRF token (PL-074)
 
 // The home page's course finder can name one course: go straight to it when it exists.
 $slug = is_string($_GET['slug'] ?? null) ? $_GET['slug'] : '';

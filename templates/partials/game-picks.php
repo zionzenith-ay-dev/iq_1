@@ -1,7 +1,8 @@
 <?php
 /**
- * MindGames "What you get" (PL-069): one premium card per game (Chess, Q-Word, IQ Ninja, League), each with what you
- * get, the skills it builds and its own play link, then the IQSkool Olympiad as a wide flagship card. Play links go to
+ * MindGames "What you get" (PL-069): one premium card per game (Chess, IQ-Word, IQ Ninja, League), each with what you
+ * get, the skills it builds and its own play link, then the IQSkool Olympiad as a wide flagship card: text in one half,
+ * a photo in the other (PL-074; stacked on phones). Play links go to
  * /play/…; signed-out visitors sign in first and come back to the game. Copy: marketing.mindgames.games ($k).
  */
 declare(strict_types=1);
@@ -25,14 +26,17 @@ $f = $g['flagship']; ?>
     <?php endforeach; ?>
     <li class="card feature-special game-pick--flagship">
       <span class="feature-special__glow" aria-hidden="true"></span>
-      <p class="feature-special__badge"><?= icon('star') ?><?= e($f['badge']) ?></p>
-      <div class="feature-special__head">
-        <span class="feature-special__icon" aria-hidden="true"><?= icon($f['icon']) ?></span>
-        <h3 class="card__title"><?= e($f['title']) ?></h3>
+      <div class="game-flagship__body">
+        <p class="feature-special__badge"><?= icon('star') ?><?= e($f['badge']) ?></p>
+        <div class="feature-special__head">
+          <span class="feature-special__icon" aria-hidden="true"><?= icon($f['icon']) ?></span>
+          <h3 class="card__title"><?= e($f['title']) ?></h3>
+        </div>
+        <p><?= e($f['text']) ?></p>
+        <ul class="feature-special__points"><?php foreach ($f['points'] as $pt): ?><li><?= icon('check') ?><?= e($pt) ?></li><?php endforeach; ?></ul>
+        <a class="btn btn--gold" href="<?= e($f['href']) ?>"><?= e($f['cta']) ?> <span aria-hidden="true">→</span></a>
       </div>
-      <p><?= e($f['text']) ?></p>
-      <ul class="feature-special__points"><?php foreach ($f['points'] as $pt): ?><li><?= icon('check') ?><?= e($pt) ?></li><?php endforeach; ?></ul>
-      <a class="btn btn--gold" href="<?= e($f['href']) ?>"><?= e($f['cta']) ?> <span aria-hidden="true">→</span></a>
+      <div class="game-flagship__media"><?php view('partials/photo', page_photo('olympiad', $f['photo'], true, 'game-flagship__img')); ?></div>
     </li>
   </ul>
 </div></section>

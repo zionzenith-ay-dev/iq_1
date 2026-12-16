@@ -26,7 +26,8 @@ W(R+"regions.sql", head("reference/regions.sql","Price-book regions (Nigeria act
   "-- VAT rates for inactive regions are set when each market opens (tax advice per country).\n"+
   upsert("cat_regions",["code","name","currency","vat_bps","active"],[
     ("NG","Nigeria","NGN",750,True),("GH","Ghana","GHS",0,False),("KE","Kenya","KES",0,False),
-    ("UK","United Kingdom","GBP",0,False),("US","United States","USD",0,False),("EU","European Union","EUR",0,False)],
+    ("UK","United Kingdom","GBP",0,False),("US","United States","USD",0,False),("EU","European Union","EUR",0,False),
+    ("CA","Canada","CAD",0,False),("EG","Egypt","EGP",0,False)],
     ["name","currency","vat_bps","active"]))
 # policies
 pol=[("privacy","Privacy notice"),("terms","Terms of service"),("children_privacy","Children's privacy notice"),
@@ -126,12 +127,21 @@ D="database/seeds/demo/"
 s=("-- IQSkool — DEMO Resource Hub items (local and staging only; never production)\n--\n-- File:    database/seeds/demo/resource_hub_samples.sql\n-- Step:    0.6 demo data so the public catalogue can be tested\n-- Load with: php scripts/db-seed.php --demo\n\n")
 s+=upsert("rs_affiliate_partners",["id","name","programme","website","commission_bps","cookie_days","payout_terms","status"],
   [(U("partner:demo"),"Example Partner (demo)","Demo affiliate programme","https://example.com",1000,30,"Monthly, net 30 (demo)","active")],["name","status"])
-items=[("sample-times-tables-adventure","ebooks","own","Sample: Times Tables Adventure","An illustrated read-along eBook that turns times tables into a market-day adventure.","IQSkool",'["elementary"]','["mathematics"]',6,9,"learner","epub","pro",None,None,None,None,"published",10),
+# Own items are one-off purchases (PL-074): price_minor is the one-off price (sample prices, demo only). Each one matches a
+# sample card on /resource-hub (lang/en/marketing.php resources.samples, by slug) so that card shows Add to cart.
+items=[("sample-times-tables-adventure","ebooks","own","Sample: Times Tables Adventure","An illustrated read-along eBook that turns times tables into a market-day adventure.","IQSkool",'["elementary"]','["mathematics"]',6,9,"learner","epub","pro",200000,"NGN",None,None,"published",10),
+ ("sample-phonics-fun","ebooks","own","Sample: Phonics Fun — Sounds and Stories","Read-aloud phonics stories with sound-by-sound highlighting.","IQSkool",'["early-years"]','["english"]',4,6,"learner","epub",None,180000,"NGN",None,None,"published",11),
+ ("sample-common-entrance-guide","ebooks","own","Sample: Common Entrance Revision Guide","Maths, English and verbal reasoning revision with timed practice papers.","IQSkool",'["elementary"]','["mathematics","english"]',9,11,"learner","pdf",None,350000,"NGN",None,None,"published",12),
  ("sample-jss1-maths-workbook","eworkbooks","own","Sample: JSS 1 Mathematics eWorkbook","Term-by-term practice with worked solutions, matched to StudyMate Middle School.","IQSkool",'["middle-school"]','["mathematics"]',10,13,"learner","pdf",None,150000,"NGN",None,None,"published",20),
- ("sample-lesson-planner","edtools","own","Sample: IQSkool Lesson Planner","Plan lessons by framework, class and week; part of EdNet for teachers.","IQSkool",'[]','[]',18,18,"teacher","web_app","pro",None,None,None,None,"coming_soon",30),
+ ("sample-number-sense-workbook","eworkbooks","own","Sample: Number Sense Workbook — Level 1","Counting, place value and number bonds to fill in on screen or print.","IQSkool",'["elementary"]','["mathematics"]',6,8,"learner","pdf",None,150000,"NGN",None,None,"published",21),
+ ("sample-comprehension-builder","eworkbooks","own","Sample: Comprehension Builder","Short passages with questions that build reading for meaning.","IQSkool",'["elementary"]','["english"]',8,11,"learner","pdf",None,200000,"NGN",None,None,"published",22),
+ ("sample-waec-maths-pack","eworkbooks","own","Sample: WAEC Maths Practice Pack","Topic drills and past-question style papers with marking guides.","IQSkool",'["high-school"]','["mathematics"]',14,18,"learner","pdf",None,300000,"NGN",None,None,"published",23),
+ ("sample-study-planner","edtools","own","Sample: IQSkool Study Planner","Plan study weeks around school, exams and rest.","IQSkool",'[]','[]',9,18,"learner","web_app",None,250000,"NGN",None,None,"published",30),
+ ("sample-lesson-planner","edtools","own","Sample: IQSkool Lesson Planner","Plan lessons by framework, class and week; part of EdNet for teachers.","IQSkool",'[]','[]',18,18,"teacher","web_app","pro",500000,"NGN",None,None,"published",31),
+ ("sample-offline-reader","software","own","Sample: IQSkool Offline Reader","Read downloaded eBooks and eWorkbooks without data, on Android and Windows.","IQSkool",'[]','[]',5,18,"learner","download",None,400000,"NGN",None,None,"published",35),
  ("sample-partner-coding-kit","kits","affiliate","Sample: Partner coding robot kit","A demo affiliate listing to test disclosures and adult-only links.","Example Partner (demo)",'["middle-school","high-school"]','["computer-studies"]',10,18,"parent","physical",None,None,None,U("partner:demo"),"https://example.com/?ref=iqskool-demo","published",40)]
 s+="\n"+upsert("rs_items",["id","slug","category_code","ownership","title","summary","creator","levels","subjects","min_age","max_age","audience","format","included_in_tier","price_minor","currency","affiliate_partner_id","affiliate_url","status","sort_order"],
   [(U("item:"+it[0]),)+it[:16]+(it[16],it[17],it[18]) for it in [(x[0],x[1],x[2],x[3],x[4],x[5],x[6],x[7],x[8],x[9],x[10],x[11],x[12],x[13],x[14],x[15],x[16],x[17],x[18]) for x in items]],
-  ["title","summary","status","sort_order"])
+  ["title","summary","audience","format","included_in_tier","price_minor","currency","status","sort_order"])
 W(D+"resource_hub_samples.sql",s)
 print("seeds written")

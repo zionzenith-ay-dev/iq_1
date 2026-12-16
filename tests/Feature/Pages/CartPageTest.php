@@ -47,11 +47,12 @@ final class CartPageTest extends PageTestCase
         foreach (['sub_title', 'add_title'] as $k) {
             $this->assertStringContainsString(self::copy("marketing.pricing.model.$k"), $html);
         }
-        $section = substr($html, (int) strpos($html, 'id="course-fees"'));
-        $this->assertSame(count(techkids_courses()), substr_count($section, 'action="/handlers/cart"'), 'one Select form per course');
+        $at = (int) strpos($html, 'fee-tabs__panel--courses');
+        $section = substr($html, $at, (int) strpos($html, 'fee-tabs__panel--resources') - $at);
+        $this->assertSame(count(techkids_courses()), substr_count($section, 'action="/handlers/cart"'), 'one Select form per course (the Resources tab has its own)');
         $this->assertStringContainsString('aria-label="' . self::copy('marketing.pricing.fees.select_label', ['course' => 'Python Programming']) . '"', $section);
         $this->assertMatchesRegularExpression('#<select[^>]+id="currency-select-footer"#', $html, 'the footer currency menu (PL-068: none above the banner)');
-        foreach (['USD', 'EUR', 'GHS', 'ZAR', 'KES'] as $code) {
+        foreach (['USD', 'EUR', 'GHS', 'ZAR', 'KES', 'CAD', 'EGP'] as $code) {
             $this->assertStringContainsString('value="' . $code . '"', $html, "$code in the currency menu");
         }
         $this->assertStringContainsString('/assets/js/currency.js', $html);

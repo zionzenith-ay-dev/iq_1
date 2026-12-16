@@ -229,7 +229,7 @@ IQSkool ships `public/.htaccess` with the URL rules, so Apache only needs **mod_
 
 1. **PHP version.** IQSkool targets PHP 8.3 and also runs on **PHP 8.2**, which most XAMPP downloads ship (tested, see §7; `composer install` works on both). Check yours with `C:\xampp\php\php.exe -v` (Windows) or `/Applications/XAMPP/bin/php -v` (macOS).
 2. **PHP extensions.** In `xampp/php/php.ini` make sure these lines have no leading `;`: `extension=pdo_mysql`, `extension=mbstring`, `extension=curl`, `extension=openssl`, `extension=sodium`, `extension=intl`, `extension=zip`. Restart Apache after changes. Without `zip` the site still works: the school OneRoster download falls back to a built-in zip writer.
-3. **Database.** XAMPP's bundled MariaDB 10.4 works with its default settings (root with an empty password, `max_allowed_packet` 1M, small InnoDB log): start MySQL in the XAMPP control panel and create the database as in step 1 (phpMyAdmin → SQL works too). Keep `CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci` on `CREATE DATABASE`; if you'd rather use root than a new user, set `DB_USER=root` and leave `DB_PASS=` empty in `.env`. Load the tables either with `php scripts/db-migrate.php` (recommended) or by importing `database/install.sql` in phpMyAdmin (Import tab) and then running `php scripts/db-seed.php`; both end in the same state, and a later `db-migrate.php` only runs migrations newer than the import. For the closest match to production you can instead run MariaDB 11.8 in Docker: `docker run -d --name iqskool-db -p 3307:3306 -e MARIADB_ROOT_PASSWORD=root -e MARIADB_DATABASE=iqskool -e MARIADB_USER=iqskool -e MARIADB_PASSWORD=iqskool mariadb:11.8` with `DB_PORT=3307` in `.env`, and leave XAMPP's MySQL stopped so the two don't clash on 3306.
+3. **Database.** XAMPP's bundled MariaDB 10.4 works with its default settings (root with an empty password, `max_allowed_packet` 1M, small InnoDB log): start MySQL in the XAMPP control panel and create the database as in step 1 (phpMyAdmin → SQL works too). Keep `CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci` on `CREATE DATABASE`; if you'd rather use root than a new user, set `DB_USER=root` and leave `DB_PASS=` empty in `.env`. Load the tables either with `php scripts/db-migrate.php` (recommended) or by importing `database/install.sql` in phpMyAdmin (Import tab) or HeidiSQL ([steps below](#install-the-database-with-heidisql-xampp-on-windows)) and then running `php scripts/db-seed.php`; both end in the same state, and a later `db-migrate.php` only runs migrations newer than the import. For the closest match to production you can instead run MariaDB 11.8 in Docker: `docker run -d --name iqskool-db -p 3307:3306 -e MARIADB_ROOT_PASSWORD=root -e MARIADB_DATABASE=iqskool -e MARIADB_USER=iqskool -e MARIADB_PASSWORD=iqskool mariadb:11.8` with `DB_PORT=3307` in `.env`, and leave XAMPP's MySQL stopped so the two don't clash on 3306.
 4. **Put the code in place.** Clone into `C:\xampp\htdocs\iqskool` (Windows) or `/Applications/XAMPP/xamppfiles/htdocs/iqskool` (macOS). Run steps 1–2 above with XAMPP's PHP, e.g. `C:\xampp\php\php.exe scripts\db-migrate.php`.
 5. **Virtual host.** IQSkool's links start at `/`, so it must be served from the root of a host, not from `http://localhost/iqskool/public/`. Open `xampp/apache/conf/httpd.conf` and check these lines have no leading `#`:
 
@@ -256,6 +256,54 @@ Set the two paths in that file, then:
 ```bash
 sudo a2enmod rewrite headers && sudo a2ensite iqskool && sudo systemctl reload apache2
 ```
+
+#### Install the database with HeidiSQL (XAMPP on Windows)
+
+[HeidiSQL](https://www.heidisql.com/download.php) is a free Windows client for MariaDB and MySQL. These steps give a clean IQSkool database in XAMPP's MariaDB; they were checked against MariaDB 10.4 with XAMPP's default settings (PL-073/074).
+
+1. **Start MySQL.** Open the XAMPP Control Panel and click **Start** next to **MySQL**. It should turn green on port 3306.
+2. **Connect.** Open HeidiSQL → **New** (bottom left) and fill in:
+   - Network type: **MariaDB or MySQL (TCP/IP)**
+   - Hostname / IP: **127.0.0.1**
+   - User: **root**
+   - Password: leave **empty** (XAMPP's default)
+   - Port: **3306**
+
+   Click **Save**, then **Open**.
+3. **Start clean (only if an older `iqskool` exists).** In the left tree, right-click `iqskool` → **Drop…** → **OK**. This deletes every table and row in it; skip this step on a first install.
+4. **Create the database.** Click the **Query** tab, paste the line below and press **F9** (Run):
+
+   ```sql
+   CREATE DATABASE iqskool CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+   ```
+
+   Press **F5** to refresh the tree. Keep the collation exactly as written: XAMPP's default (`utf8mb4_general_ci`) is different, and IQSkool's tables all use `utf8mb4_unicode_ci`.
+5. **Select it.** Click **`iqskool`** in the left tree so it is highlighted. `install.sql` has no `USE` line, so it runs in whichever database is selected.
+6. **Create the tables.** **File → Run SQL file…** → choose `database\install.sql` in your IQSkool folder → **Open**. If HeidiSQL asks whether to load the file into the editor, choose to **run it directly**. It takes under a minute; at the end the tree (after **F5**) shows about 226 tables, and `sys_migrations` has one row per migration (252 at PL-073).
+7. **Load the reference data** (courses, fees, price book, exams, badges…). Either:
+   - **with PHP (recommended):** in a Command Prompt in your IQSkool folder, after step 8, run `C:\xampp\php\php.exe scripts\db-seed.php`; or
+   - **in HeidiSQL:** with `iqskool` still selected, **File → Run SQL file…**, open `database\seeds\reference\`, select **all** the `.sql` files (Ctrl+A) and open them. They run in name order (`academy_classes.sql` … `tk_tracks.sql`), which is safe: every seed can be re-run and none depends on a later one.
+8. **Point the site at it.** In `.env` set:
+
+   ```
+   DB_HOST=127.0.0.1
+   DB_PORT=3306
+   DB_NAME=iqskool
+   DB_USER=root
+   DB_PASS=
+   ```
+
+9. **Demo accounts (optional, local only).** Run `C:\xampp\php\php.exe scripts\db-seed.php --demo`. Use PHP for this rather than HeidiSQL: the demo seeds must load accounts first (`users_per_role.sql`), and the script also checks `APP_ENV` so demo data never reaches production.
+10. **Check.** Run `C:\xampp\php\php.exe scripts\db-migrate.php`. It should print `ran 0` (everything in `install.sql` is already recorded). In HeidiSQL, `SELECT COUNT(*) FROM sys_migrations;` should match the number of files in `database\migrations\`.
+
+**Later updates:** after pulling new code, run `C:\xampp\php\php.exe scripts\db-migrate.php` (it applies only the new migrations), or in HeidiSQL select `iqskool` and **Run SQL file…** `database\upgrade.sql`. Never re-run `install.sql` on a database that has data: drop and re-create it (steps 3–7) instead.
+
+**If something fails:**
+- *Error 1044/1045 (access denied):* the password field must be empty for XAMPP's root, or use the user you created in step 1 of Option B.
+- *Error 1046 (no database selected):* click `iqskool` in the tree (step 5) and run the file again.
+- *Error 1050 (table already exists):* the database isn't empty; go back to step 3.
+- *Error 1267 (illegal mix of collations) when using the site:* the database was created without `COLLATE utf8mb4_unicode_ci`; drop it and start again from step 3 (or run `db-migrate.php`, which applies migration 252).
+- *Error 2006 (server has gone away) on a large file:* raise `max_allowed_packet` in `xampp\mysql\bin\my.ini` (e.g. `16M`) and restart MySQL; IQSkool's files load with XAMPP's 1M default, so this only comes up with your own large imports.
 
 ### B3 — PHP built-in server (quickest)
 

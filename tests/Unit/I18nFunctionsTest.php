@@ -69,7 +69,7 @@ final class I18nFunctionsTest extends TestCase
     public function test_currency_rates_are_listed_for_the_menu(): void
     {
         $rates = json_decode(currency_rates_json(), true);
-        foreach (['USD', 'EUR', 'GHS', 'ZAR', 'KES'] as $code) {
+        foreach (['USD', 'EUR', 'GHS', 'ZAR', 'KES', 'CAD', 'EGP'] as $code) {
             $this->assertArrayHasKey($code, $rates);
             $this->assertGreaterThan(0, $rates[$code][0]);
         }

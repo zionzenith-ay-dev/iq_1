@@ -6,7 +6,7 @@ require __DIR__ . '/../../includes/bootstrap.php';
 
 require_post();
 $user = require_role('tutor');
-$input = array_intersect_key($_POST, array_flip(['id', 'title', 'audience', 'subject', 'description', 'hourly_rate', 'session_minutes', 'max_mentees', 'status', 'areas']));
+$input = array_intersect_key($_POST, array_flip(['id', 'title', 'summary', 'audience', 'subject', 'description', 'hourly_rate', 'session_minutes', 'max_mentees', 'status', 'areas']));
 $r = mentoring_offer_save($user, $input);
 if (!$r['ok']) {
     form_fail('mentoring-offer', $r['errors'], $input, '/tutor/mentoring' . (!empty($input['id']) ? '?edit=' . rawurlencode((string) $input['id']) : '') . '#programme');

@@ -64,7 +64,7 @@ function billing_quote(array $user, array $item): array
 {
     $type = (string) ($item['type'] ?? '');
     $months = (int) ($item['months'] ?? 3);
-    if (!in_array($type, ['tutoring', 'etutoring', 'mentoring'], true) && !in_array($months, billing_terms(), true)) {
+    if (!in_array($type, ['tutoring', 'etutoring', 'mentoring', 'resource'], true) && !in_array($months, billing_terms(), true)) {   // resources are one-off (PL-074)
         return ['ok' => false, 'error' => t('billing.bad_term')];
     }
     $learners = array_values(array_unique(array_filter((array) ($item['learners'] ?? []), 'is_string')));
@@ -122,9 +122,10 @@ function billing_quote(array $user, array $item): array
             if ($lid !== null && !billing_can_pay_for($user, $lid)) {
                 return ['ok' => false, 'error' => t('billing.not_your_child')];
             }
-            $title = t('billing.resource_line', ['item' => $r['title'], 'months' => $months]) . ($lid ? ' — ' . billing_learner_name($lid) : '');
-            $lines = [['description' => $title, 'price_id' => null, 'quantity' => 1, 'unit' => billing_term_amount((int) $r['price_minor'], $months),
-                       'item_type' => 'resource', 'item_ref' => $r['slug'], 'learner_id' => $lid, 'term_months' => $months]];
+            // One-off purchase (PL-074): price_minor is the price; no term, no expiry.
+            $title = t('billing.resource_line_once', ['item' => $r['title']]) . ($lid ? ' — ' . billing_learner_name($lid) : '');
+            $lines = [['description' => $title, 'price_id' => null, 'quantity' => 1, 'unit' => (int) $r['price_minor'],
+                       'item_type' => 'resource', 'item_ref' => $r['slug'], 'learner_id' => $lid, 'term_months' => null]];
             break;
         case 'tutoring':
             $b = db_one("SELECT * FROM en_bookings WHERE id = ? AND status = 'pending_payment' AND guardian_user_id = ?", [(string) ($item['booking'] ?? ''), $user['id']]);
@@ -472,7 +473,8 @@ function billing_fulfil_line(array $invoice, array $line): array
             return [$amount, 0];
         case 'resource':
             $item = db_one('SELECT id FROM rs_items WHERE slug = ?', [$line['item_ref']]);
-            $end = billing_add_months($now, $months);
+            // One-off purchases (PL-074) have no term and never expire; lines bought on a 3/6/12-month term before keep theirs.
+            $end = $months > 0 ? billing_add_months($now, $months) : null;
             db_exec("INSERT INTO rs_library_items (id, org_id, learner_id, user_id, item_id, source, granted_by, expires_at) VALUES (?, ?, ?, ?, ?, 'purchase', ?, ?)",
                 [uuid7(), $invoice['org_id'], $line['learner_id'], $line['learner_id'] ? null : $invoice['buyer_user_id'], $item['id'], $invoice['buyer_user_id'], $end]);
             db_exec("INSERT INTO bil_entitlements (id, org_id, learner_id, educator_id, feature, limits, source, invoice_id, starts_at, expires_at) VALUES (?, ?, ?, ?, ?, '{}', 'purchase', ?, ?, ?)",

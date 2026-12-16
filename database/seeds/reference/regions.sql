@@ -19,3 +19,7 @@ INSERT INTO cat_regions (code, name, currency, vat_bps, active) VALUES ('US', 'U
   ON DUPLICATE KEY UPDATE name = VALUES(name), currency = VALUES(currency), vat_bps = VALUES(vat_bps), active = VALUES(active);
 INSERT INTO cat_regions (code, name, currency, vat_bps, active) VALUES ('EU', 'European Union', 'EUR', 0, 0)
   ON DUPLICATE KEY UPDATE name = VALUES(name), currency = VALUES(currency), vat_bps = VALUES(vat_bps), active = VALUES(active);
+INSERT INTO cat_regions (code, name, currency, vat_bps, active) VALUES ('CA', 'Canada', 'CAD', 0, 0)
+  ON DUPLICATE KEY UPDATE name = VALUES(name), currency = VALUES(currency), vat_bps = VALUES(vat_bps), active = VALUES(active);
+INSERT INTO cat_regions (code, name, currency, vat_bps, active) VALUES ('EG', 'Egypt', 'EGP', 0, 0)
+  ON DUPLICATE KEY UPDATE name = VALUES(name), currency = VALUES(currency), vat_bps = VALUES(vat_bps), active = VALUES(active);

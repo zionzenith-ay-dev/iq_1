@@ -67,6 +67,7 @@ return [
     'review_note' => 'Note from the review: {note}', 'err_tier' => 'Only platinum and gold tutors can apply.', 'err_specialisms' => 'Choose at least one kind of mentoring.',
     'err_statement' => 'Tell us about your experience in at least 80 characters.', 'err_already' => 'You have already been reviewed.',
     'new_programme' => 'New mentoring programme', 'edit_programme' => 'Edit programme', 'title' => 'Programme name', 'subject' => 'Subject (optional)',
+    'summary' => 'Card summary (optional)', 'summary_hint' => 'One short line for the EdNet card, at most 140 characters. Left empty, the card shows the first sentence of "What families get".',
     'description' => 'What families get', 'description_hint' => 'How sessions work, what you focus on, and how you report progress.',
     'hourly_rate' => 'Hourly rate (₦)', 'session_minutes' => 'Session length', 'max_mentees' => 'Places', 'status' => 'Status',
     'offer_statuses' => ['open' => 'Open to families', 'paused' => 'Paused', 'closed' => 'Closed'], 'save' => 'Save programme', 'saved' => 'Programme saved.', 'edit' => 'Edit',
@@ -93,6 +94,10 @@ return [
     // Admin
     'admin_title' => 'Mentors', 'admin_lead' => 'Platinum and gold tutors who want to offer premium mentoring. Approve only tutors whose experience fits the specialisms they chose; approval needs them to still be top tier.',
     'admin_none' => 'No applications yet.', 'note' => 'Note (needed to reject or suspend)', 'approve' => 'Approve', 'reject' => 'Reject', 'suspend' => 'Suspend',
+    // Programmes on the EdNet page (PL-074): an admin sets the card summary, the order and the status.
+    'offers_title' => 'Programmes on the EdNet page', 'offers_lead' => 'Open programmes show as cards in "Book a specialist or eTutor" on /ednet, lowest order number first. Mentors add and edit their own programmes at /tutor/mentoring; here you can shorten the card text, reorder, pause or close them.',
+    'offers_none' => 'No programmes yet. Approved mentors add them at /tutor/mentoring.', 'sort_order' => 'Order', 'offer_saved' => 'Programme updated.', 'save_card' => 'Save',
+    'err_offer' => 'That programme no longer exists.', 'err_status' => 'Choose open, paused or closed.', 'view_on_ednet' => 'View on EdNet',
     'reviewed' => 'Saved.', 'err_tier_now' => 'This tutor is no longer platinum or gold.', 'err_note' => 'Add a short note explaining the decision.',
     // Notifications
     'n_review_title' => 'Your mentoring application', 'n_review' => ['approved' => 'You are approved to mentor. Create your first programme.', 'rejected' => 'Your application was not approved this time.', 'suspended' => 'Your mentoring has been suspended. Your programmes are paused.'],

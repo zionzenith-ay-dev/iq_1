@@ -1684,6 +1684,7 @@ Keys: index `ix_ment_mentee` (mentee_id,status) · index `ix_ment_mentor` (mento
 | `id` | char(36) |  |  | PRI |
 | `tutor_user_id` | char(36) |  |  | MUL |
 | `title` | varchar(120) |  |  |  |
+| `summary` | varchar(140) | yes |  |  |
 | `audience` | varchar(16) |  |  |  |
 | `subject` | varchar(60) | yes |  |  |
 | `areas` | varchar(300) |  | '[]' |  |
@@ -1692,6 +1693,7 @@ Keys: index `ix_ment_mentee` (mentee_id,status) · index `ix_ment_mentor` (mento
 | `session_minutes` | smallint(6) |  | 60 |  |
 | `max_mentees` | smallint(6) |  | 5 |  |
 | `status` | varchar(8) |  | 'open' | MUL |
+| `sort_order` | smallint(6) |  | 100 |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 | `updated_at` | datetime(3) |  | current_timestamp(3) |  |
 

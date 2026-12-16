@@ -12,7 +12,7 @@ require __DIR__ . '/../../includes/bootstrap.php';
 
 require_post();
 $return = (string) ($_POST['return'] ?? '/cart');
-if (!preg_match('#^/(cart|pricing|ednet(\?tab=[a-z]+)?|(learn/techkids|techkids|courses)/course\?slug=[a-z0-9-]+|resource-hub/item\?slug=[a-z0-9-]+)(\#[a-z-]+)?$#', $return)) {
+if (!preg_match('#^/(cart|pricing|techkids(/courses)?|resource-hub|ednet(\?tab=[a-z]+)?|(learn/techkids|techkids|courses)/course\?slug=[a-z0-9-]+|resource-hub/item\?slug=[a-z0-9-]+)(\#[a-z0-9-]+)?$#', $return)) {
     $return = '/cart';
 }
 if (!cart_can_shop()) {   // children never shop: a child's session cannot change a cart

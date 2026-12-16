@@ -31,7 +31,7 @@ if ($type === 'cart') {
         $item['plan_learners'] = array_slice(array_keys($payable), 0, $item['cart']['plan'] === 'bulk.family' ? 2 : 5);   // tick the first children
     }
 }
-$termless = in_array($type, ['tutoring', 'etutoring', 'mentoring'], true) || ($type === 'cart' && $item['cart']['plan'] === null);
+$termless = in_array($type, ['tutoring', 'etutoring', 'mentoring', 'resource'], true) || ($type === 'cart' && $item['cart']['plan'] === null);
 $quote = empty($user['is_child']) ? billing_quote($user, $item) : ['ok' => false, 'error' => t('billing.ask_parent')];
 
 auth_page(['key' => 'checkout', 'title' => t('billing.checkout') . ' | IQSkool', 'aside' => 'none'], function () use ($type, $months, $item, $quote, $payable, $learnersChosen, $termless, $cartFamily): void { ?>
@@ -80,7 +80,7 @@ auth_page(['key' => 'checkout', 'title' => t('billing.checkout') . ' | IQSkool',
         <?php foreach ($quote['lines'] as $l): ?><tr><td><?= e($l['description']) ?></td><td class="num"><?= $l['unit'] > 0 ? money_html($l['unit'] * $l['quantity'], true) : '' ?></td></tr><?php endforeach; ?>
         <tr class="order__total"><th><?= e(t('billing.total')) ?></th><th class="num"><?= money_html($quote['total'], true) ?></th></tr>
       </tbody></table>
-      <?php if (!in_array($type, ['tutoring', 'etutoring', 'mentoring', 'cart'], true)): ?><p class="muted"><?= t_money('billing.per_month', ['amount' => intdiv($quote['total'], max(1, $months))], [], true) ?></p><?php endif; ?>
+      <?php if (!in_array($type, ['tutoring', 'etutoring', 'mentoring', 'cart', 'resource'], true)): ?><p class="muted"><?= t_money('billing.per_month', ['amount' => intdiv($quote['total'], max(1, $months))], [], true) ?></p><?php endif; ?>
       <p class="field__hint"><?= e(t('billing.no_renew')) ?></p>
       <form method="post" action="/handlers/checkout-create"><?= csrf_field() ?>
         <?php foreach (['type' => $type, 'code' => $item['code'], 'slug' => $item['slug'], 'booking' => $item['booking'], 'months' => $months] as $k => $v): ?><input type="hidden" name="<?= e($k) ?>" value="<?= e($v) ?>"><?php endforeach; ?>

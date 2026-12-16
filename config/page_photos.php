@@ -20,5 +20,6 @@ return [
     'teachers' => $u('1509062522246-3755977927d7'),       // a teacher at the front of a busy classroom
     'qfit-chess' => $u('1529699211952-734e80c4d42b'),     // wooden chess pieces set up on a board
     'qfit-trophy' => $u('1514820720301-4c4790309f46'),    // a row of silver trophies
+    'olympiad' => $u('1606326608606-aa0b62935f2b'),      // a pencil filling in a contest answer sheet
     'qfit-active' => $u('1606092195730-5d7b9af1efc5'),    // children playing with a rainbow parachute outdoors
 ];

@@ -1176,6 +1176,7 @@ public/handlers/logout.php	handler	0	0.7	POST handler: logout
 public/handlers/mentoring-apply.php	handler	4	4.x	POST handler: mentoring apply
 public/handlers/mentoring-offer.php	handler	4	4.x	POST handler: mentoring offer
 public/handlers/mentoring-review.php	handler	4	4.x	POST handler: mentoring review
+public/handlers/mentoring-offer-admin.php	handler	4	4.x	POST handler: admin edits a mentoring programme card summary, order and status
 public/handlers/mentoring-session.php	handler	4	4.x	POST handler: mentoring session
 public/handlers/mentoring-subscribe.php	handler	4	4.x	POST handler: mentoring subscribe
 public/handlers/mentorship-request.php	handler	3	3.4	POST handler: mentorship request
@@ -1897,6 +1898,7 @@ database/migrations/249_create_ol_sponsor_seats_prizes.sql	migration	3	3.x	Spons
 database/migrations/250_create_en_dev_plans.sql	migration	4	4.x	Mentoring development areas on programmes; growth plans (strengths, interests, focus) and plan items (goals, training, opportunities, milestones)
 database/migrations/251_add_tk_courses_level.sql	migration	1	1.3	TechKids course level inside its tier (Pro-1, Pro-2, Elite-1, Elite-2, Genius) set by the client
 database/migrations/252_fix_collation_new_tables.sql	migration	0	0.4	Converts the five tables from 249-250 to utf8mb4_unicode_ci so joins work on servers with another default collation (XAMPP)
+database/migrations/253_add_en_mentor_offers_summary.sql	migration	4	4.x	Short card summary and admin display order for specialist programmes on the EdNet page
 includes/console_functions.php	include	2	2.x	Staff consoles: game manager (puzzles, quests, words, leagues, tournaments, seasons, contests, fair play, ratings), sponsor seats, prizes and impact, moderation and AI review
 lang/en/console.php	lang	2	2.x	Translations (en) — staff consoles
 public/tutor/growth-plan.php	page	4	4.x	A mentee's growth plan: strength discovery, interests and hopes, focus areas, goals, training, opportunities and milestones
@@ -1908,6 +1910,7 @@ public/handlers/moderation.php	handler	3	3.4	POST handler: approve or remove a h
 public/handlers/sponsor-impact.php	handler	3	3.x	GET handler: sponsor impact report as CSV (totals only)
 templates/partials/dev-plan.php	template	4	4.x	Growth plan, read-only: strengths, focus areas and the plan's steps
 database/seeds/demo/tutoring_samples_growth_plan.sql	seed	4	4.x	Demo development areas, a Future pathways programme and Tolu's growth plan with sessions
+database/seeds/demo/tutoring_samples_specialists.sql	seed	4	4.x	Demo: card summaries and three more specialist programmes for the EdNet page
 database/seeds/demo/olympiad_sponsor_consoles.sql	seed	3	3.x	Demo Olympiad season, sponsor with seats and prizes, held EdNet posts, an AI helper safety event
 database/seeds/demo/teaching_samples.sql	seed	3	3.x	Demo lesson plans for the teacher and tutor and open assignments in Tolu's class
 database/seeds/demo/authoring_samples.sql	seed	1	1.1	Demo author drafts, items in review and work to review

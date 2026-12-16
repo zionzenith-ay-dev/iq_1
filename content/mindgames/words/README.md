@@ -9,7 +9,7 @@ Original IQSkool name, board, tiles and scoring (not a copy of any brand-name ga
 Built so far, all using `words-en.txt` (2,105 words of 3–7 letters):
 - **Word tiles** (IQ Ninja): find words on today's letter board.
 - **Word Grid** (IQ Ninja): IQSkool's own solo word board game, with practice games and the Weekly Cup board.
-- **Q-Word**: IQSkool's own two-player word board game against the computer. It has bonus squares (double letter, double word), ten rounds and three computer levels.
+- **IQ-Word**: IQSkool's own two-player word board game against the computer. It has bonus squares (double letter, double word), ten rounds and three computer levels.
 
 ## Rules for content
 

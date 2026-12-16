@@ -8,6 +8,7 @@
 declare(strict_types=1);
 
 require __DIR__ . '/../../includes/bootstrap.php';
+csrf_token();   // start the session before any output: the track cards' Add to cart buttons post a CSRF token (PL-074)
 
 $courses = site_safe(fn () => techkids_courses(), []);
 public_page(['key' => 'techkids', 'title' => t('marketing.techkids.meta.title'), 'description' => t('marketing.techkids.meta.description'), 'css' => ['home']], function () use ($courses): void {

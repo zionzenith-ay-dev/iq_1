@@ -1,6 +1,6 @@
 <?php
 /**
- * IQSkool — Q-Word (an original IQSkool word board game, MindGames). The learner plays the computer on the Word Grid
+ * IQSkool — IQ-Word (an original IQSkool word board game, MindGames). The learner plays the computer on the Word Grid
  * board (11 × 11, opening word across the middle). Each side has a rack of seven tiles; on a turn you place a word across
  * or down that builds on letters already on the board, swap your rack, or pass. Every word made must be in the reviewed,
  * child-safe word list (3–7 letters). The duel board adds IQSkool's own bonus squares: "2×L" doubles a new tile's letter

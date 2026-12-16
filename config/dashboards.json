@@ -349,7 +349,7 @@
        "step": "2.2",
        "summary": "MindGames hub",
        "features": [
-        "Chess, Q-Maths, Q-Code, word-tile game, Q-Lang",
+        "IQ-Chess, IQ-Word, Q-Maths, Q-Code, word-tile game, Q-Lang",
         "Daily puzzle"
        ]
       },
@@ -406,10 +406,10 @@
       },
       {
        "path": "/play/chess",
-       "label": "Chess",
+       "label": "IQ-Chess",
        "icon": "chess",
        "step": "2.2",
-       "summary": "Chess lobby: vs AI, casual, rated",
+       "summary": "IQ-Chess lobby: vs AI, casual, rated",
        "features": [
         "Play the self-hosted engine",
         "Rated games with friends"
@@ -417,7 +417,7 @@
       },
       {
        "path": "/play/chess/game",
-       "label": "Chess game",
+       "label": "IQ-Chess game",
        "icon": "chess",
        "step": "2.2",
        "summary": "Live chess game over WebSocket",
@@ -430,7 +430,7 @@
       },
       {
        "path": "/play/chess/puzzles",
-       "label": "Chess puzzles",
+       "label": "IQ-Chess puzzles",
        "icon": "chess",
        "step": "2.2",
        "summary": "Daily and themed puzzles",
@@ -477,11 +477,11 @@
       },
       {
        "path": "/play/wordduel",
-       "label": "Q-Word",
+       "label": "IQ-Word",
        "icon": "grid",
        "step": "2.2",
        "requires": "pro",
-       "summary": "Q-Word: IQSkool's own two-player word board game against the computer — take turns building words, bonus squares, three levels",
+       "summary": "IQ-Word: IQSkool's own two-player word board game against the computer — take turns building words, bonus squares, three levels",
        "features": [
         "11 × 11 board with bonus squares",
         "Computer opponent at three levels",
@@ -1949,7 +1949,7 @@
        "label": "Puzzles",
        "icon": "puzzle",
        "step": "2.2",
-       "summary": "Chess puzzles and daily puzzles",
+       "summary": "IQ-Chess puzzles and daily puzzles",
        "features": [
         "Puzzle sets",
         "Schedule"

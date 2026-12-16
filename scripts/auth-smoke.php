@@ -509,15 +509,22 @@ if (paystack_mode() === 'mock') {
     db_exec("DELETE FROM bil_entitlements WHERE learner_id = ? AND feature = 'techkids:java'", [$ada]);   // keep the demo as seeded (local test data only)
     // PL-070: add to cart from each offer's own page: a Resource Hub item (for Ada) and an EdNet course (for the parent), one checkout
     $parent70 = auth_find_user_by_email('parent@demo.iqskool.com');
-    $r = submit('/resource-hub/item?slug=sample-jss1-maths-workbook', '/handlers/cart', ['action' => 'add_item', 'kind' => 'resource', 'ref' => 'sample-jss1-maths-workbook', 'months' => 12, 'return' => '/resource-hub/item?slug=sample-jss1-maths-workbook']);
+    $r = submit('/resource-hub/item?slug=sample-jss1-maths-workbook', '/handlers/cart', ['action' => 'add_item', 'kind' => 'resource', 'ref' => 'sample-jss1-maths-workbook', 'months' => 0, 'return' => '/resource-hub/item?slug=sample-jss1-maths-workbook']);
     check('Add to cart on a Resource Hub item goes back to the item, now marked in the cart', (string) $r['location'] === '/resource-hub/item?slug=sample-jss1-maths-workbook' && str_contains(get('/resource-hub/item?slug=sample-jss1-maths-workbook')['body'], 'buy-box--in-cart'));
     $r = submit('/pricing', '/handlers/cart', ['action' => 'add_item', 'kind' => 'ednet', 'ref' => 'classroom-management', 'months' => 3, 'return' => '/cart']);
     $cart70 = get('/cart')['body'];
-    check('the cart holds the resource and the EdNet course, at price-book prices', str_contains($cart70, 'JSS 1 Mathematics') && str_contains($cart70, 'Classroom Management Essentials') && str_contains($cart70, '₦4,800') && str_contains($cart70, '₦5,000'));
+    check('the cart holds the resource (one-off, PL-074) and the EdNet course, at their prices', str_contains($cart70, 'JSS 1 Mathematics') && str_contains($cart70, 'Classroom Management Essentials') && str_contains($cart70, '₦1,500') && str_contains($cart70, '₦5,000'));
     $r = submit("/checkout?type=cart&learner[]=$ada", '/handlers/checkout-create', ['type' => 'cart', 'months' => 3, 'learner' => [$ada]]);
     pay_redirect($r['location']);
     check('paying gives Ada the workbook and the parent the EdNet course', course_access_until($parent70['id'], 'classroom-management') !== null
-        && db_one("SELECT 1 FROM rs_library_items li JOIN rs_items i ON i.id = li.item_id WHERE i.slug = 'sample-jss1-maths-workbook' AND li.learner_id = ?", [$ada]) !== null);
+        && db_one("SELECT 1 FROM rs_library_items li JOIN rs_items i ON i.id = li.item_id WHERE i.slug = 'sample-jss1-maths-workbook' AND li.learner_id = ? AND li.expires_at IS NULL", [$ada]) !== null);
+    // PL-074: Add to cart straight from the listing cards, back to the same list
+    $r = submit('/techkids/courses', '/handlers/cart', ['action' => 'add', 'course' => 'python', 'return' => '/techkids/courses']);
+    check('Add to cart on a TechKids course card returns to the list, marked in the cart', (string) $r['location'] === '/techkids/courses' && str_contains(get('/techkids/courses')['body'], 'In your cart'));
+    $r = submit('/resource-hub', '/handlers/cart', ['action' => 'add_item', 'kind' => 'resource', 'ref' => 'sample-study-planner', 'months' => 0, 'return' => '/resource-hub#res-edtools']);
+    check('Add to cart on a Resource Hub card returns to its group', (string) $r['location'] === '/resource-hub#res-edtools' && str_contains(get('/cart')['body'], 'Study Planner'));
+    submit('/cart', '/handlers/cart', ['action' => 'remove', 'course' => 'python', 'return' => '/cart']);
+    submit('/cart', '/handlers/cart', ['action' => 'remove_item', 'kind' => 'resource', 'ref' => 'sample-study-planner', 'return' => '/cart']);
     $r = submit('/pricing', '/handlers/cart', ['action' => 'add_item', 'kind' => 'toy', 'ref' => 'x', 'months' => 3, 'return' => '/cart']);
     $cart70 = get('/cart')['body'];
     check('unknown offers are refused', (string) $r['location'] === '/cart' && str_contains($cart70, 'Your cart is empty'), 'location ' . $r['location'] . (str_contains($cart70, 'slow down') ? ' (rate limited)' : ''));
@@ -2320,14 +2327,14 @@ check('each class group lists every Elementary subject with its topics and a gap
     && str_contains($grp, 'Sorting and matching') && str_contains($grp, 'Alphabetical order') && str_contains($grp, 'of 8 mastered'));
 check('the whole-subject view is one tab away', str_contains(get('/learn/studymate?level=elementary&stage=all')['body'], 'Full lessons'));
 
-// 38. MindGames sections, Q-Word against the computer, and the Olympiad's annual and special competitions (step 2.2)
-echo "Q-Word and the MindGames sections\n";
+// 38. MindGames sections, IQ-Word against the computer, and the Olympiad's annual and special competitions (step 2.2)
+echo "IQ-Word and the MindGames sections\n";
 fresh_session();
 submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
 $wdLearner = db_one('SELECT * FROM prf_learner_profiles WHERE user_id = ?', [auth_find_user_by_email('learner@demo.iqskool.com')['id']]);
 $hub38 = get('/play')['body'];
 $order = array_map(fn ($id) => strpos($hub38, 'id="' . $id . '"'), ['mg-chess', 'mg-duel', 'mg-ninja', 'mg-league', 'mg-olympiad']);
-check('the hub has Chess, Q-Word, IQ Ninja, League and Olympiad sections in that order', !in_array(false, $order, true) && $order[0] < $order[1] && $order[1] < $order[2] && $order[2] < $order[3] && $order[3] < $order[4]);
+check('the hub has Chess, IQ-Word, IQ Ninja, League and Olympiad sections in that order', !in_array(false, $order, true) && $order[0] < $order[1] && $order[1] < $order[2] && $order[2] < $order[3] && $order[3] < $order[4]);
 check('IQ Ninja holds Q-Maths Quest, Q-Code Quest, word tiles, Word Grid and Q-Lang', (bool) preg_match('/id="mg-ninja".*href="\/play\/qmaths".*href="\/play\/qcode".*href="\/play\/words".*href="\/play\/wordgrid".*href="\/play\/qlang".*id="mg-league"/s', $hub38));
 check('League holds the Weekly Cup and the leagues; the Olympiad names annual and special competitions', (bool) preg_match('/id="mg-league".*href="\/play\/tournaments".*href="\/play\/leagues".*id="mg-olympiad".*annual Olympiad.*Special competitions.*href="\/learn\/olympiad"/s', $hub38));
 $r = submit('/play/wordduel', '/handlers/wordduel-play', ['action' => 'new', 'level' => 'hard']);
@@ -2495,6 +2502,16 @@ if ($localSite) {
     check('admins approve and suspend mentors', str_contains(get('/admin/mentors')['body'], 'Amina Tutor'));
     submit('/admin/mentors', '/handlers/mentoring-review', ['user' => $tutor39['id'], 'decision' => 'suspend', 'note' => '']);
     check('suspending needs a note', mentoring_mentor($tutor39['id'])['status'] === 'approved');
+    // PL-074: admins set how a programme shows on the EdNet page: card summary, order, status
+    $off39 = '22bf32b7-6fb4-5100-9aa2-a6d36774c27b';
+    if (mentoring_offer($off39) !== null) {
+        submit('/admin/mentors', '/handlers/mentoring-offer-admin', ['id' => $off39, 'summary' => 'Smoke summary for the card.', 'sort_order' => 5, 'status' => 'paused']);
+        $o39 = mentoring_offer($off39);
+        check('an admin edits a programme card and pauses it, and it leaves the EdNet page', $o39['summary'] === 'Smoke summary for the card.' && (int) $o39['sort_order'] === 5 && $o39['status'] === 'paused'
+            && !str_contains(get('/ednet')['body'], 'Smoke summary for the card.'));
+        submit('/admin/mentors', '/handlers/mentoring-offer-admin', ['id' => $off39, 'summary' => 'Past-paper drills, timing and exam technique in the final term before WAEC or NECO.', 'sort_order' => 40, 'status' => 'open']);
+        check('reopened, it is back on the EdNet page', str_contains(get('/ednet')['body'], 'Past-paper drills, timing and exam technique'));
+    }
 }
 
 // 40. The eTutoring add-on: IQSkool prices by level band, educator shares by tier and origin (own or assigned), the

@@ -9,7 +9,7 @@ declare(strict_types=1);
 /** Display names for game titles. */
 function mindgames_titles(): array
 {
-    return ['chess' => 'Chess', 'qmaths' => 'Q-Maths Quest', 'qcode' => 'Q-Code Quest', 'words' => 'Word tiles', 'qlang' => 'Q-Lang'];
+    return ['chess' => 'IQ-Chess', 'qmaths' => 'Q-Maths Quest', 'qcode' => 'Q-Code Quest', 'words' => 'Word tiles', 'qlang' => 'Q-Lang'];
 }
 
 /** Games the learner finished since $since (UTC), newest first. score: 1 win, 0.5 draw, 0 loss. */

@@ -5,6 +5,24 @@
 
 ## Unreleased
 
+### Added (PL-074)
+- **Canadian dollar and Egyptian pound** in the currency menu (C$ and E£), with market rates against the naira. Naira stays the billing currency; other currencies are shown for reference.
+- **Add to cart on listing cards:** every TechKids course card (`/techkids`, `/techkids/courses`) and every priced IQSkool resource card on `/resource-hub` has its own Add to cart button and returns to the same list.
+- **Resources tab on /pricing:** the course-fees section is now two tabs, "TechKids course fees" and "Resources". The Resources tab lists every IQSkool eBook, eWorkbook, Ed-tool and software item with its one-off price, a type filter and a sort (featured, price low–high, price high–low, A–Z). It works without JavaScript and updates instantly with it.
+- **Specialist programmes managed in the database:** migration 253 adds a short card summary (140 characters) and a display order to `en_mentor_offers`. Mentors write the summary at `/tutor/mentoring`; admins can edit it, reorder, pause or close any programme at `/admin/mentors` (`/handlers/mentoring-offer-admin`). Three more demo programmes (`tutoring_samples_specialists.sql`).
+- **HeidiSQL install steps** for XAMPP on Windows in `docs/local-setup.md`, with fixes for the common errors.
+
+### Changed (PL-074)
+- **Resource Hub items are one-off purchases:** an eBook, eWorkbook, Ed-tool or software item is bought once at `rs_items.price_minor` and is the buyer's to keep (no 3/6/12-month terms, no end date).
+- **EdNet:** "Book a specialist or eTutor" is its own section before "How it works", three cards a row, each with one line of text, at most two area chips and a compact Add to cart. A link under the cards leads to weekly eTutor classes.
+- **MindGames:** the Flagship competition card is split in two — the text and button on one half, a photo on the other.
+- **Names:** the word game is **IQ-Word** and chess is **IQ-Chess**; only the IQ-Ninja games keep the Q- prefix.
+- **Navigation:** StudyMate and MindGames are bold in the main menu to mark them as the subscription modules.
+
+### Fixed (PL-074)
+- Saving a mentoring programme for an audience that the database does not accept (talent, skills, course and field, leadership) failed. The programme form now offers only the five programme audiences the table accepts; a mentor's specialisms still use the full list.
+- Contrast of the course count on the active fee tab.
+
 ### Fixed (PL-073)
 - **Database on XAMPP:** five tables added in migrations 249–250 (sponsor members, seats and prizes; growth plans and their items) took the server's default collation. On XAMPP's MariaDB (`utf8mb4_general_ci`) a join between them and older tables failed with error 1267 "Illegal mix of collations". Migration 252 converts them to `utf8mb4_unicode_ci`, like every other table, and `install.sql`, `schema.sql` and `upgrade.sql` include it.
 - **School OneRoster download without PHP's zip extension:** it crashed with `Class "ZipArchive" not found` on PHP builds without zip (some XAMPP set-ups). It now uses a built-in zip writer when the extension isn't loaded.

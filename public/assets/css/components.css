@@ -15,6 +15,16 @@
 .card--course .card__media img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .card { display: block; background: var(--c-bg); border: 1px solid var(--c-border); border-radius: var(--radius); padding: var(--sp-5); box-shadow: var(--shadow); color: inherit; text-decoration: none; }
 a.card:hover { border-color: var(--c-primary); }
+/* A card whose title link covers the whole card, with its own buttons above that link (course cards, PL-074). */
+.card--linked { position: relative; display: flex; flex-direction: column; }
+.card--linked:hover, .card--linked:focus-within { border-color: var(--c-primary); }
+.card--linked .card__link { color: inherit; text-decoration: none; }
+.card--linked .card__link::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.card--linked .card__link:focus-visible { outline: none; }
+.card--linked:has(.card__link:focus-visible) { outline: 3px solid var(--c-focus, #2563eb); outline-offset: 2px; }
+.card__buy { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--sp-2) var(--sp-3); margin-top: auto; padding-top: var(--sp-3); }
+.card__buy .card__fee { margin: 0; }
+.card__cta { position: relative; z-index: 1; margin: 0; }
 .card__title { margin-bottom: var(--sp-2); }
 .card__eyebrow { font-weight: 700; color: var(--c-muted); margin-bottom: var(--sp-2); }
 .card__meta { font-size: var(--fs-sm); margin: 0; }

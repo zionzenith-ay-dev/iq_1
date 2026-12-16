@@ -30,7 +30,7 @@ final class BuyBoxPagesTest extends PageTestCase
         $this->assertBuyBox($this->page('/techkids/course', ['slug' => 'app-design'])['html'], 'techkids', 'app-design');
     }
 
-    public function test_resource_item_page_has_term_choices(): void
+    public function test_resource_item_page_has_a_one_off_price(): void
     {
         $this->needsDatabase();
         $item = rh_paid_items()['sample-jss1-maths-workbook'] ?? null;
@@ -39,10 +39,11 @@ final class BuyBoxPagesTest extends PageTestCase
         }
         $html = $this->page('/resource-hub/item', ['slug' => 'sample-jss1-maths-workbook'])['html'];
         $this->assertBuyBox($html, 'resource', 'sample-jss1-maths-workbook');
-        foreach ([3, 6, 12] as $m) {
-            $this->assertStringContainsString('name="months" value="' . $m . '"', $html);
-        }
-        $this->assertStringContainsString('data-prices="' . e((string) json_encode($item['prices'])) . '"', $html);
+        // PL-074: an eBook, eWorkbook, Ed-tool or software item is bought once — no 3/6/12-month terms.
+        $this->assertStringContainsString('<input type="hidden" name="months" value="0">', $html);
+        $this->assertStringNotContainsString('name="months" value="3"', $html);
+        $this->assertStringContainsString('data-money="' . (int) $item['price'] . '"', $html);
+        $this->assertStringContainsString(self::copy('marketing.cart.buy.once'), $html);
     }
 
     public function test_ednet_course_page_has_a_compact_buy_box(): void
@@ -64,7 +65,7 @@ final class BuyBoxPagesTest extends PageTestCase
         $html = $this->page('/ednet', ['tab' => 'schools'])['html'];
         $this->assertStringContainsString('id="specialists"', $html);
         $this->assertStringContainsString(self::copy('marketing.specialists.title'), $html);
-        $this->assertStringContainsString('href="/ednet?tab=schools#specialists"', $html, 'the hero CTA jumps to the programmes');
+        $this->assertStringContainsString('href="/ednet#specialists"', $html, 'the hero CTA jumps to the programmes');
         $open = array_filter(mentoring_browse(), fn ($o) => $o['status'] === 'open' && (int) ($o['places_left'] ?? 1) > 0);
         if ($open === []) {
             $this->assertStringContainsString('class="specialists__none"', $html, 'a waitlist note when no programme is open');

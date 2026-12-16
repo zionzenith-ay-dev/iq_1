@@ -140,4 +140,25 @@ final class EdnetPageTest extends PageTestCase
             $this->assertRedirect($this->page("/$key"), "/ednet?tab=$key");
         }
     }
+
+    public function test_specialist_programmes_are_a_three_column_section_before_how_it_works(): void
+    {
+        // PL-074: "Book a specialist or eTutor" is its own section after the tabs, before "How it works".
+        $html = $this->page('/ednet')['html'];
+        $at = strpos($html, '<section class="section specialists" id="specialists"');
+        $this->assertNotFalse($at);
+        $this->assertGreaterThan((int) strpos($html, '</fieldset>'), $at, 'outside the tabs');
+        $this->assertLessThan((int) strpos($html, self::copy('marketing.module.how_title'), (int) $at), $at, 'before How it works');
+        $this->assertStringContainsString(self::copy('marketing.specialists.book.title'), $html);
+        $this->assertStringContainsString('href="/get-a-tutor"', substr($html, (int) $at, 60000), 'eTutor classes link');
+        $css = (string) file_get_contents(IQS_ROOT . '/public/assets/css/marketing.css');
+        $this->assertStringContainsString('.specialists__grid { grid-template-columns: repeat(3, 1fr); }', $css);
+        if (!db_available()) {
+            return;
+        }
+        foreach (mentoring_browse() as $o) {
+            $this->assertStringContainsString(e(mentoring_offer_summary($o)), $html, 'short card text');
+            $this->assertStringNotContainsString(e((string) $o['description']), $html, 'not the full description');
+        }
+    }
 }

@@ -15,6 +15,8 @@
 declare(strict_types=1);
 
 const MENTORING_AUDIENCES = ['special_needs', 'gifted', 'exam_intensive', 'career', 'study_skills', 'talent', 'skills', 'course_field', 'leadership'];
+/** Who a programme is for: the values en_mentor_offers.audience accepts (its CHECK, migration 224). A mentor's specialisms use the full list. */
+const MENTORING_OFFER_AUDIENCES = ['special_needs', 'gifted', 'exam_intensive', 'career', 'study_skills'];
 /** Development areas a programme and a growth plan can cover (PL-071). Copy: mentoring.areas.<key> (title, text, topics). */
 const MENTORING_AREAS = ['academic', 'skills', 'talent', 'career', 'course_field', 'study_habits', 'character', 'wellbeing'];
 /** Strength-discovery domains, each scored 1–5 by the mentor from activities and conversation. Copy: mentoring.strengths.<key>. */
@@ -153,7 +155,7 @@ function mentoring_offer_save(array $user, array $input): array
     if (mb_strlen($title) < 5 || mb_strlen($title) > 120) {
         $errors['title'] = t('mentoring.err_title');
     }
-    if (!in_array($audience, MENTORING_AUDIENCES, true)) {
+    if (!in_array($audience, MENTORING_OFFER_AUDIENCES, true)) {
         $errors['audience'] = t('mentoring.err_audience');
     }
     if (mb_strlen($description) < 40) {
@@ -177,16 +179,17 @@ function mentoring_offer_save(array $user, array $input): array
     }
     $areasJson = (string) json_encode($areas);
     $subject = mb_substr(trim((string) ($input['subject'] ?? '')), 0, 60) ?: null;
+    $summary = mb_substr(trim((string) ($input['summary'] ?? '')), 0, 140) ?: null;
     $id = (string) ($input['id'] ?? '');
     $existing = $id !== '' ? db_one('SELECT id FROM en_mentor_offers WHERE id = ? AND tutor_user_id = ?', [$id, $user['id']]) : null;
     $status = in_array($input['status'] ?? 'open', ['open', 'paused', 'closed'], true) ? (string) ($input['status'] ?? 'open') : 'open';
     if ($existing !== null) {
-        db_exec('UPDATE en_mentor_offers SET title = ?, audience = ?, subject = ?, areas = ?, description = ?, hourly_rate_minor = ?, session_minutes = ?, max_mentees = ?, status = ? WHERE id = ?',
-            [$title, $audience, $subject, $areasJson, mb_substr($description, 0, 1500), $rate, $minutes, $max, $status, $id]);
+        db_exec('UPDATE en_mentor_offers SET title = ?, summary = ?, audience = ?, subject = ?, areas = ?, description = ?, hourly_rate_minor = ?, session_minutes = ?, max_mentees = ?, status = ? WHERE id = ?',
+            [$title, $summary, $audience, $subject, $areasJson, mb_substr($description, 0, 1500), $rate, $minutes, $max, $status, $id]);
     } else {
         $id = uuid7();
-        db_exec('INSERT INTO en_mentor_offers (id, tutor_user_id, title, audience, subject, areas, description, hourly_rate_minor, session_minutes, max_mentees, status) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
-            [$id, $user['id'], $title, $audience, $subject, $areasJson, mb_substr($description, 0, 1500), $rate, $minutes, $max, $status]);
+        db_exec('INSERT INTO en_mentor_offers (id, tutor_user_id, title, summary, audience, subject, areas, description, hourly_rate_minor, session_minutes, max_mentees, status) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
+            [$id, $user['id'], $title, $summary, $audience, $subject, $areasJson, mb_substr($description, 0, 1500), $rate, $minutes, $max, $status]);
     }
     audit('mentoring.offer_saved', 'user', $user['id'], 'mentor_offer', $id, ['rate' => $rate, 'status' => $status]);
     return ['ok' => true, 'id' => $id];
@@ -207,7 +210,48 @@ function mentoring_browse(string $audience = ''): array
                    (SELECT COUNT(*) FROM en_mentor_subscriptions s WHERE s.offer_id = o.id AND s.status = 'active') AS mentees
                    FROM en_mentor_offers o JOIN en_mentors m ON m.user_id = o.tutor_user_id AND m.status = 'approved'
                    JOIN en_tutors t ON t.user_id = o.tutor_user_id AND t.tier IN ($in) JOIN acc_users u ON u.id = o.tutor_user_id
-                   WHERE o.status = 'open'$where ORDER BY FIELD(t.tier, 'platinum', 'gold'), o.hourly_rate_minor LIMIT 60", $params);   // sql: fixed fragment ($where is a constant clause)
+                   WHERE o.status = 'open'$where ORDER BY o.sort_order, FIELD(t.tier, 'platinum', 'gold'), o.hourly_rate_minor LIMIT 60", $params);   // sql: fixed fragment ($where is a constant clause)
+}
+
+/** The one-line card text: the summary, else the first sentence of the description, at most 140 characters. */
+function mentoring_offer_summary(array $offer): string
+{
+    $text = trim((string) ($offer['summary'] ?? ''));
+    if ($text === '') {
+        $desc = trim((string) ($offer['description'] ?? ''));
+        $text = preg_match('/^.+?[.!?](?=\s|$)/u', $desc, $m) ? $m[0] : $desc;
+    }
+    return mb_strimwidth($text, 0, 140, '…');
+}
+
+/** Every programme that is not closed, for the admin list at /admin/mentors (display order first). */
+function mentoring_admin_offers(): array
+{
+    return db_all("SELECT o.*, u.display_name AS tutor_name,
+                   (SELECT COUNT(*) FROM en_mentor_subscriptions s WHERE s.offer_id = o.id AND s.status = 'active') AS mentees
+                   FROM en_mentor_offers o JOIN acc_users u ON u.id = o.tutor_user_id
+                   WHERE o.status <> 'closed' ORDER BY o.sort_order, o.created_at DESC LIMIT 200");
+}
+
+/**
+ * An admin edits how a programme shows on the EdNet page: the card summary, the display order and the status
+ * (open, paused or closed). The mentor still owns the title, description and rate.
+ * @return array{ok:bool, error?:string}
+ */
+function mentoring_admin_offer_update(array $admin, string $id, array $input): array
+{
+    if (db_one('SELECT id FROM en_mentor_offers WHERE id = ?', [$id]) === null) {
+        return ['ok' => false, 'error' => t('mentoring.err_offer')];
+    }
+    $status = (string) ($input['status'] ?? 'open');
+    if (!in_array($status, ['open', 'paused', 'closed'], true)) {
+        return ['ok' => false, 'error' => t('mentoring.err_status')];
+    }
+    $summary = mb_substr(trim((string) ($input['summary'] ?? '')), 0, 140) ?: null;
+    $order = max(0, min(999, (int) ($input['sort_order'] ?? 100)));
+    db_exec('UPDATE en_mentor_offers SET summary = ?, sort_order = ?, status = ? WHERE id = ?', [$summary, $order, $status, $id]);
+    audit('mentoring.offer_admin_updated', 'user', $admin['id'], 'mentor_offer', $id, ['status' => $status, 'sort_order' => $order]);
+    return ['ok' => true];
 }
 
 // --- subscriptions -------------------------------------------------------------------------------------------------

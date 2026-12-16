@@ -114,17 +114,17 @@ final class CartFunctionsTest extends TestCase
         $this->assertTrue(cart_add_item('ednet', $course, 6));
         $this->assertFalse(cart_add_item('ednet', $course, 5), 'only the 3, 6 and 12-month terms');
         $this->assertFalse(cart_add_item('ednet', 'no-such-course', 3));
-        $this->assertTrue(cart_add_item('resource', 'sample-jss1-maths-workbook', 12));
-        $this->assertFalse(cart_add_item('resource', 'no-such-item', 3));
+        $this->assertTrue(cart_add_item('resource', 'sample-jss1-maths-workbook', 12), 'a resource ignores the term: it is a one-off purchase (PL-074)');
+        $this->assertFalse(cart_add_item('resource', 'no-such-item', 0));
         $this->assertFalse(cart_add_item('toy', 'x', 3), 'unknown kinds are refused');
         $this->assertTrue(cart_add_item('ednet', $course, 12), 'adding again updates the term');
         $this->assertCount(2, cart()['items']);
-        $this->assertSame([12, 12], array_column(cart()['items'], 'months'));
+        $this->assertEquals(['ednet' => 12, 'resource' => 0], array_column(cart()['items'], 'months', 'kind'), 'EdNet course 12 months; resource once');
         $this->assertSame(2, cart_count());
         $s = cart_summary(3);
         $amounts = array_column($s['items'], 'amount', 'kind');
         $this->assertSame((int) billing_price('course.' . $course, 12)['amount_minor'], $amounts['ednet']);
-        $this->assertSame((int) rh_paid_items()['sample-jss1-maths-workbook']['prices'][12], $amounts['resource']);
+        $this->assertSame((int) rh_paid_items()['sample-jss1-maths-workbook']['price'], $amounts['resource'], 'the one-off price');
         $this->assertSame($amounts['ednet'] + $amounts['resource'], $s['total']);
         $this->assertFalse(cart_needs_learner(cart()), 'EdNet courses and resources can be for the parent');
         cart_remove_item('ednet', $course);
@@ -153,12 +153,12 @@ final class CartFunctionsTest extends TestCase
         $course = (string) array_key_first(cpd_price_list());
         $cart = ['courses' => [], 'plan' => null, 'items' => [
             ['kind' => 'ednet', 'ref' => $course, 'months' => 3, 'hours' => null],
-            ['kind' => 'resource', 'ref' => 'sample-jss1-maths-workbook', 'months' => 6, 'hours' => null],
+            ['kind' => 'resource', 'ref' => 'sample-jss1-maths-workbook', 'months' => 0, 'hours' => null],
         ]];
         $ok = cart_quote_lines($cart, '', 3);
         $this->assertArrayHasKey('lines', $ok, 'no learner is needed: the parent can take them');
         $this->assertSame(['course', 'resource'], array_column($ok['lines'], 'item_type'));
-        $this->assertSame([3, 6], array_column($ok['lines'], 'term_months'));
+        $this->assertSame([3, null], array_column($ok['lines'], 'term_months'), 'a resource has no term');
         $this->assertNull($ok['lines'][0]['learner_id']);
         $this->assertSame(self::TOLU, cart_quote_lines($cart, self::TOLU, 3)['lines'][1]['learner_id'], 'a resource can be for a child');
     }
@@ -166,7 +166,7 @@ final class CartFunctionsTest extends TestCase
     public function test_display_currencies(): void
     {
         $c = display_currencies();
-        $this->assertSame(['NGN', 'USD', 'EUR', 'GHS', 'ZAR', 'KES'], array_keys($c));
+        $this->assertSame(['NGN', 'USD', 'EUR', 'GHS', 'ZAR', 'KES', 'CAD', 'EGP'], array_keys($c));
         $this->assertSame(1, (int) $c['NGN'][1], 'naira is the base');
     }
 }

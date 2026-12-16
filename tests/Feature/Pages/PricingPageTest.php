@@ -92,7 +92,8 @@ final class PricingPageTest extends PageTestCase
         $this->assertGreaterThan(strpos($html, 'class="price-grid'), $table, 'the fee table comes after the plans');
         $this->assertStringContainsString(self::copy('marketing.pricing.fees.title'), $html);
         $courses = techkids_courses();
-        $section = substr($html, (int) $table);
+        $panel = (int) strpos($html, 'fee-tabs__panel--courses');
+        $section = substr($html, $panel, (int) strpos($html, 'fee-tabs__panel--resources') - $panel);
         $this->assertSame(count($courses), substr_count($section, '<td class="fee-table__fee">'), 'one row per course');
         foreach ($courses as $c) {
             $this->assertMatchesRegularExpression('#' . preg_quote(e($c['title']), '#') . '</a></th>.*?<td class="fee-table__fee"><strong><span data-money="' . (int) $c['fee_minor'] . '">' . preg_quote(techkids_fee_label($c['fee_minor']), '#') . '</span></strong>#s',
@@ -128,10 +129,11 @@ final class PricingPageTest extends PageTestCase
         $html = $this->page('/pricing')['html'];
         $this->assertStringContainsString('id="add-ons"', $html);
         $this->assertSame(3, substr_count($html, '<article class="addon'), 'TechKids, EdNet and the Resource Hub');
-        foreach (['modal-ednet', 'modal-resources'] as $id) {
-            $this->assertStringContainsString('<details class="modal" id="' . $id . '" data-modal>', $html, $id);
-        }
-        $this->assertStringContainsString('href="#course-fees"', substr($html, (int) strpos($html, 'id="add-ons"'), 6000));
+        $this->assertStringContainsString('<details class="modal" id="modal-ednet" data-modal>', $html);
+        $this->assertStringNotContainsString('id="modal-resources"', $html, 'PL-074: resources are listed in the Resources tab of the fee table');
+        $addons = substr($html, (int) strpos($html, 'id="add-ons"'), 9000);
+        $this->assertStringContainsString('href="#course-fees"', $addons);
+        $this->assertStringContainsString('href="#resource-prices"', $addons);
         $this->assertStringContainsString('src="/assets/js/pricing.js', $html);
         $this->assertStringContainsString('class="pricing-guide"', $html, 'a "who is it for" guide for first-time visitors');
         $this->assertStringContainsString('id="plans"', $html);
@@ -142,32 +144,48 @@ final class PricingPageTest extends PageTestCase
     {
         $this->needsDatabase();
         $courses = cpd_price_list();
-        $items = rh_paid_items();
-        foreach (['course' => $courses, 'resource' => $items] as $kind => $list) {
-            foreach ($list as $slug => $it) {
-                $this->assertSame([3, 6, 12], array_keys($it['prices']), "$kind $slug has every term");
-                $this->assertGreaterThan(0, $it['prices'][3]);
-                $this->assertLessThan($it['prices'][3] * 2, $it['prices'][6], "$kind $slug: 6 months is discounted");
-                $this->assertLessThan($it['prices'][3] * 4, $it['prices'][12], "$kind $slug: 12 months is discounted");
-            }
+        foreach ($courses as $slug => $it) {
+            $this->assertSame([3, 6, 12], array_keys($it['prices']), "course $slug has every term");
+            $this->assertGreaterThan(0, $it['prices'][3]);
+            $this->assertLessThan($it['prices'][3] * 2, $it['prices'][6], "course $slug: 6 months is discounted");
+            $this->assertLessThan($it['prices'][3] * 4, $it['prices'][12], "course $slug: 12 months is discounted");
         }
         $this->assertNotSame([], $courses, 'published EdNet courses have prices');
         $html = $this->page('/pricing')['html'];
-        foreach (['course' => $courses, 'resource' => $items] as $kind => $list) {
-            if ($list === []) {
-                continue;
-            }
-            $cartKind = $kind === 'course' ? 'ednet' : 'resource';
-            $form = substr($html, (int) strpos($html, '<input type="hidden" name="kind" value="' . $cartKind . '">') - 400, 6000);
-            $this->assertStringContainsString('<form class="offer-form" method="post" action="/handlers/cart" data-offer>', $form, $kind);
-            $this->assertStringContainsString('<input type="hidden" name="action" value="add_item">', $form, 'the pop-up adds to the cart');
-            $this->assertStringContainsString('name="ref"', $form);
-            $first = array_key_first($list);
-            $this->assertStringContainsString('value="' . e($first) . '" data-prices="' . e((string) json_encode($list[$first]['prices'])) . '"', $form);
-            foreach ([3, 6, 12] as $m) {
-                $this->assertStringContainsString('name="months" value="' . $m . '"', $form);
-            }
-            $this->assertStringContainsString('data-money="' . $list[$first]['prices'][3] . '"', $form, 'shows the 3-month price first');
+        $form = substr($html, (int) strpos($html, '<input type="hidden" name="kind" value="ednet">') - 400, 6000);
+        $this->assertStringContainsString('<form class="offer-form" method="post" action="/handlers/cart" data-offer>', $form);
+        $this->assertStringContainsString('<input type="hidden" name="action" value="add_item">', $form, 'the pop-up adds to the cart');
+        $first = array_key_first($courses);
+        $this->assertStringContainsString('value="' . e($first) . '" data-prices="' . e((string) json_encode($courses[$first]['prices'])) . '"', $form);
+        foreach ([3, 6, 12] as $m) {
+            $this->assertStringContainsString('name="months" value="' . $m . '"', $form);
         }
+        $this->assertStringContainsString('data-money="' . $courses[$first]['prices'][3] . '"', $form, 'shows the 3-month price first');
+    }
+
+    public function test_resources_tab_lists_one_off_prices_with_filter_and_sort(): void
+    {
+        // PL-074: resources are one-off purchases, listed in the second tab of the fee table with a filter and a sort.
+        $this->needsDatabase();
+        $html = $this->page('/pricing')['html'];
+        $this->assertStringContainsString('id="fee-tab-courses"', $html);
+        $this->assertStringContainsString('id="fee-tab-resources"', $html);
+        $at = (int) strpos($html, 'id="resource-prices"');
+        $this->assertGreaterThan(0, $at);
+        $panel = substr($html, $at);
+        $this->assertStringContainsString('data-res-filter', $panel);
+        $this->assertStringContainsString('name="rtype"', $panel);
+        $this->assertStringContainsString('name="rsort"', $panel);
+        foreach (rh_paid_items() as $slug => $it) {
+            $this->assertMatchesRegularExpression('#name="ref" value="' . preg_quote(e($slug), '#') . '"><input type="hidden" name="months" value="0">#', $panel, "$slug adds once, with no term");
+        }
+        $this->assertStringNotContainsString('name="months" value="3"', $panel, 'no subscription terms for resources');
+        $sorted = $this->page('/pricing', ['rsort' => 'price_asc'])['html'];
+        $prices = [];
+        preg_match_all('#<tr data-cat="[a-z_-]+" data-price="(\d+)"#', $sorted, $m);
+        $prices = array_map('intval', array_filter($m[1], fn ($p) => $p !== '0' && $p !== ''));
+        $copy = $prices;
+        sort($copy);
+        $this->assertSame($copy, $prices, 'sorted by price, lowest first');
     }
 }

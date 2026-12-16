@@ -64,7 +64,7 @@ function t_list(string $key): array
 /** ₦4,500 style formatting from minor units. */
 function format_money(int $amountMinor, string $currency = 'NGN'): string
 {
-    $symbols = ['NGN' => '₦', 'GHS' => 'GH₵', 'KES' => 'KSh ', 'GBP' => '£', 'USD' => '$', 'EUR' => '€'];
+    $symbols = ['NGN' => '₦', 'GHS' => 'GH₵', 'KES' => 'KSh ', 'GBP' => '£', 'USD' => '$', 'EUR' => '€', 'CAD' => 'C$', 'EGP' => 'E£'];
     $major = $amountMinor / 100;
     $decimals = ($amountMinor % 100 === 0) ? 0 : 2;
     return ($symbols[$currency] ?? $currency . ' ') . number_format($major, $decimals);

@@ -8,6 +8,7 @@
 declare(strict_types=1);
 
 require __DIR__ . '/../../includes/bootstrap.php';
+csrf_token();   // start the session before any output: the cards' Add to cart buttons post a CSRF token (PL-074)
 
 public_page(['key' => 'resources', 'title' => t('marketing.resources.meta.title'), 'description' => t('marketing.resources.meta.description')], function (): void {
     view('sections/module-landing', ['code' => 'resources', 'copyKey' => 'resources', 'endAfterExtra' => true,

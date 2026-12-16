@@ -316,6 +316,42 @@
 
 ---
 
+#### PL-074 — Subscription modules in the menu, IQ-Chess and IQ-Word, more currencies, add to cart everywhere, one-off resources
+
+**Prompt (verbatim):**
+
+> bolden the studymate and the mindgame nav to indicate the subscribeable modules  
+>
+> now in mindgames page - make the "Flagship competition" col-6 and then add an ideal image in the other col-6. then change the Q-Words to "IQ-Scrabble" as the custome scrabble version for this saas also rename the chess as IQ-Chess for consistency (only the IQ-ninja sub games with have Q prefix)
+>
+> write the clean steps to install the db into xampp with heidiSQL
+>
+> Add canadian dollar to the currency as well as egyptian currency
+>
+> Then ensure the Techkids and resources items have the "add to cart" button 
+>
+> Also bring out the book specialist or eTutor in the Ednet Page as the section before "How it works" in 3 column not 2 column in this section. (ensure the offers cards are not too wordy. Then ensure this offers can be updated in the db or more can be added
+>
+> Pricing page - resource purchase is one-off for any ebook or eWorkbooks, Ed-tools, Software. Then the "TechKids course fees" table should be a tab while resource table will be the next tab also (to list available resource - with filter to sort )
+
+**Interpretation and assumptions**
+- "IQ-Scrabble": Scrabble is a registered trademark, so the site must not use it (standing rule since PL-070). The word game is named **IQ-Word** instead, which follows the same IQ- pattern as IQ-Chess. The game itself is unchanged and original.
+- "Only the IQ-ninja sub games have Q prefix" = IQ-Chess and IQ-Word get the IQ- prefix; the IQ-Ninja games (Q-Maths Quest etc.) keep Q-. Real chess in the Q-fit club is the sport and keeps its name.
+- "Col-6" = two equal halves on wide screens, stacked on phones. The image is a royalty-free Unsplash photo (pencil on a timed answer sheet), stored locally with an SVG fallback.
+- Currency rates for CAD and EGP are mid-market rates against the naira from public converters in December 2026, rounded; they are display-only (billing stays in naira).
+- "Add to cart on TechKids and resources items" = on the listing cards as well as the item pages. Only IQSkool's own priced items can be bought; partner picks stay links. Children never see the buttons.
+- "Offers can be updated in the db or more can be added" = programmes stay rows in `en_mentor_offers`, created and edited by approved mentors; admins get a card summary, order and status editor. Cards show the summary or the first sentence of the description.
+- "One-off resource purchase" = `rs_items.price_minor` is the full price, bought once, never expiring. The term choices were removed from the item page, cart and checkout.
+- "Filter to sort" = a type filter plus a sort menu.
+
+**Verification**
+- Migration 253 applied on MariaDB 11.8; `install.sql`, `schema.sql`, `upgrade.sql` and the data dictionary regenerated; demo seeds load.
+- PHPUnit (992+ tests), `smoke-test.php`, `auth-smoke.php` (adds listing-card Add to cart, one-off resource checkout with no end date, admin programme edit), `link-check.php`, Playwright E2E, lint, PHP-CS-Fixer, PHPStan, architecture check, docs drift, axe on the changed pages, full a11y scan.
+
+**Outputs:** see the commit messages after the PL-073 reply
+
+---
+
 #### PL-073 — Database set-up that works on a local XAMPP install
 
 **Prompt (verbatim):**

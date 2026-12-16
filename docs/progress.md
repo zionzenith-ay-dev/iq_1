@@ -30,9 +30,9 @@ Six modules (the Olympiad is part of MindGames), from the content plan in [conte
 
 **4. MindGames, including the Weekly Cup and the IQSkool Olympiad**
 - **Features:**
-  - The hub has five sections: **Chess**, **Q-Word**, **IQ Ninja**, **League** and the **Olympiad**.
+  - The hub has five sections: **Chess**, **IQ-Word**, **IQ Ninja**, **League** and the **Olympiad**.
   - **Chess:** games against the computer at three levels, plus checkmate puzzles.
-  - **Q-Word:** IQSkool’s own two-player word board game against the computer, with bonus squares and three levels.
+  - **IQ-Word:** IQSkool’s own two-player word board game against the computer, with bonus squares and three levels.
   - **IQ Ninja:** Q-Maths Quest, Q-Code Quest, word tiles, **Word Grid** (IQSkool’s own word board game) and Q-Lang.
   - **League:** the **Weekly Cup** as a lead feature: a tournament every week for each age group (Q-Maths sprint, Word Grid cup board, chess puzzles), combined standings, and gold, silver and bronze with bonus XP. Weekly XP leagues sit alongside it.
   - The **Olympiad** as MindGames' lead feature: the **annual Olympiad** (qualifier rounds, then the final) and **special competitions** for special days, plus the daily challenge and practice rounds by age division, written answers marked by judges, appeals, leaderboards, teams, certificates.
@@ -155,9 +155,9 @@ Six modules (the Olympiad is part of MindGames), from the content plan in [conte
 
 ### MindGames, the Weekly Cup and the Olympiad
 
-- ✅ Hub sections: Chess · Q-Word · IQ Ninja · League · Olympiad
+- ✅ Hub sections: Chess · IQ-Word · IQ Ninja · League · Olympiad
 - ✅ Chess: against the computer (three levels) and checkmate puzzles
-- ✅ **Q-Word** (new): IQSkool’s own two-player word board game against the computer, with bonus squares and three levels
+- ✅ **IQ-Word** (new): IQSkool’s own two-player word board game against the computer, with bonus squares and three levels
 - ✅ IQ Ninja: Q-Maths Quest, Q-Code Quest, word tiles, **Word Grid** (IQSkool’s own word board game), Q-Lang
 - ✅ **Weekly Cup** (lead feature): a tournament every week for each age group — Q-Maths sprint, Word Grid cup board and chess puzzles — with combined standings and gold, silver and bronze
 - ✅ Leagues: weekly XP leagues from Bronze to Diamond (ages 12+)

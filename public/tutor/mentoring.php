@@ -39,7 +39,7 @@ dashboard_page('/tutor/mentoring', function (array $user): void {
     <form class="form" method="post" action="/handlers/mentoring-offer"><?= csrf_field() ?><?php if ($edit): ?><input type="hidden" name="id" value="<?= e($edit['id']) ?>"><?php endif; ?>
       <?php
         view('partials/field', ['name' => 'title', 'label' => t('mentoring.title'), 'errors' => $errors, 'old' => $form, 'required' => true]);
-        view('partials/field', ['name' => 'audience', 'label' => t('mentoring.audience'), 'type' => 'select', 'options' => t_list('mentoring.audiences'), 'errors' => $errors, 'old' => $form]);
+        view('partials/field', ['name' => 'audience', 'label' => t('mentoring.audience'), 'type' => 'select', 'options' => array_intersect_key(t_list('mentoring.audiences'), array_flip(MENTORING_OFFER_AUDIENCES)), 'errors' => $errors, 'old' => $form]);
         view('partials/field', ['name' => 'subject', 'label' => t('mentoring.subject'), 'errors' => $errors, 'old' => $form]);
       ?>
       <fieldset class="field"><legend><?= e(t('mentoring.areas_title')) ?></legend><p class="field__hint"><?= e(t('mentoring.areas_hint')) ?></p>
@@ -47,6 +47,7 @@ dashboard_page('/tutor/mentoring', function (array $user): void {
         foreach (t_list('mentoring.areas') as $ak => $a): ?><label class="check"><input type="checkbox" name="areas[]" value="<?= e($ak) ?>"<?= in_array($ak, $picked, true) ? ' checked' : '' ?>> <?= e($a['title']) ?> <small class="muted">— <?= e($a['text']) ?></small></label><?php endforeach; ?>
         <?php if (isset($errors['areas'])): ?><p class="field__error"><?= e($errors['areas']) ?></p><?php endif; ?></fieldset>
       <?php
+        view('partials/field', ['name' => 'summary', 'label' => t('mentoring.summary'), 'errors' => $errors, 'old' => $form, 'hint' => t('mentoring.summary_hint'), 'maxlength' => 140]);
         view('partials/field', ['name' => 'description', 'label' => t('mentoring.description'), 'type' => 'textarea', 'errors' => $errors, 'old' => $form, 'required' => true, 'hint' => t('mentoring.description_hint')]);
         view('partials/field', ['name' => 'hourly_rate', 'label' => t('mentoring.hourly_rate'), 'type' => 'number', 'errors' => $errors, 'old' => $form, 'required' => true]);
         view('partials/field', ['name' => 'session_minutes', 'label' => t('mentoring.session_minutes'), 'type' => 'select', 'options' => $minutes, 'errors' => $errors, 'old' => $form + ['session_minutes' => '60']]);

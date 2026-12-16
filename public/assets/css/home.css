@@ -240,3 +240,7 @@
 .product-block .module-dot { margin-bottom: var(--sp-3); }
 
 @media (prefers-reduced-motion: reduce) { .home-hero__typed { border-right: 0; } .float-chip, .spotlight__card, .home-hero__shapes span { animation: none; } }
+/* Add to cart on track cards (PL-074): beside each course in a multi-course track. */
+.card--track .card__links li { display: flex; align-items: center; justify-content: space-between; gap: var(--sp-2); }
+.card--track .card__links .card__cta { flex: none; }
+.btn--icon { min-width: 36px; min-height: 36px; padding: 6px 8px; justify-content: center; }

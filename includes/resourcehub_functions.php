@@ -152,18 +152,33 @@ function rh_library_grant(array $user, string $orgId, string $slug, string $clas
 }
 
 /**
- * IQSkool's own paid learner resources, for the Resource Hub pop-up on /pricing (PL-069): slug => [title, min_age,
- * max_age, prices => [3 => kobo, 6 => kobo, 12 => kobo]], priced as checkout prices them (billing_term_amount on the 3-month price).
+ * IQSkool's own published resources (eBooks, eWorkbooks, Ed-tools, software, kits) for the Resources tab on /pricing
+ * (PL-074): slug => [title, summary, category (code), category_name, format, audience, min_age, max_age, tier (or null),
+ * price (one-off, kobo, or null)]. Partner (affiliate) items are never listed here: their links stay on item pages for adults.
+ */
+function rh_catalogue(): array
+{
+    $rows = db_all("SELECT i.slug, i.title, i.summary, i.category_code, c.name AS category_name, i.format, i.audience, i.min_age, i.max_age,
+                           i.included_in_tier, i.price_minor
+                    FROM rs_items i JOIN rs_categories c ON c.code = i.category_code
+                    WHERE i.ownership = 'own' AND i.status = 'published' AND (i.currency IS NULL OR i.currency = 'NGN')
+                      AND (i.included_in_tier IS NOT NULL OR (i.price_minor IS NOT NULL AND i.price_minor > 0))
+                    ORDER BY c.sort_order, i.sort_order, i.title LIMIT 200");
+    $out = [];
+    foreach ($rows as $r) {
+        $out[$r['slug']] = ['slug' => (string) $r['slug'], 'title' => (string) $r['title'], 'summary' => (string) $r['summary'], 'category' => (string) $r['category_code'],
+            'category_name' => (string) $r['category_name'], 'format' => (string) $r['format'], 'audience' => (string) $r['audience'],
+            'min_age' => (int) $r['min_age'], 'max_age' => (int) $r['max_age'], 'tier' => $r['included_in_tier'],
+            'price' => $r['price_minor'] !== null && (int) $r['price_minor'] > 0 ? (int) $r['price_minor'] : null];
+    }
+    return $out;
+}
+
+/**
+ * The resources that can be bought: one-off purchases (PL-074), yours to keep — no 3/6/12-month terms. slug => the
+ * rh_catalogue() row with a price. `rs_items.price_minor` is the one-off price.
  */
 function rh_paid_items(): array
 {
-    $rows = db_all("SELECT slug, title, min_age, max_age, price_minor FROM rs_items
-                    WHERE ownership = 'own' AND status = 'published' AND audience = 'learner' AND price_minor IS NOT NULL AND price_minor > 0
-                    ORDER BY title LIMIT 50");
-    $out = [];
-    foreach ($rows as $r) {
-        $out[$r['slug']] = ['title' => (string) $r['title'], 'min_age' => $r['min_age'], 'max_age' => $r['max_age'],
-                            'prices' => array_combine([3, 6, 12], array_map(fn ($m) => billing_term_amount((int) $r['price_minor'], $m), [3, 6, 12]))];
-    }
-    return $out;
+    return array_filter(rh_catalogue(), fn (array $r): bool => $r['price'] !== null);
 }

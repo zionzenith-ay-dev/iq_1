@@ -49,12 +49,12 @@ return [
         'clash' => 'A letter on the board doesn’t match your word.', 'no_tiles' => 'You don’t have the tiles for that word (and it must use at least one of yours).',
         'not_connected' => 'Your word must touch or cross a word already on the board.', 'extends' => 'Your word runs into letters before or after it — try the whole word.',
         'cross_word' => 'That would also make “{cross}”, which isn’t a word.', 'finished' => 'This game has finished.'],
-    // Q-Word (shown as "Q-Word"; code name wordduel): IQSkool's own crossword-style tile word game for English vocabulary (PL-072: one
+    // IQ-Word (shown as "IQ-Word"; code name wordduel): IQSkool's own crossword-style tile word game for English vocabulary (PL-072: one
     // language now, more later). Not branded with any other game's trademark; IQSkool's own board and tile values.
-    'wd_title' => 'Q-Word', 'wd_language' => 'Language: English. Q-Word builds English vocabulary; more languages are coming.', 'wd_lead' => 'Play the computer on the word board. Take turns to build words across and down from your seven tiles, crossing the words already there. Gold squares (2×W) double a word; blue squares (2×L) double a letter — but only for tiles you place this turn. Using all seven tiles adds {bonus}. A duel lasts {rounds} rounds; the higher score wins.',
+    'wd_title' => 'IQ-Word', 'wd_language' => 'Language: English. IQ-Word builds English vocabulary; more languages are coming.', 'wd_lead' => 'Play the computer on the word board. Take turns to build words across and down from your seven tiles, crossing the words already there. Gold squares (2×W) double a word; blue squares (2×L) double a letter — but only for tiles you place this turn. Using all seven tiles adds {bonus}. A duel lasts {rounds} rounds; the higher score wins.',
     'wd_level' => 'Computer level', 'wd_levels' => ['easy' => 'Easy', 'medium' => 'Medium', 'hard' => 'Hard'], 'wd_new' => 'Start a new duel', 'wd_continue' => 'Continue your duel',
     'wd_record' => 'Your record: {won} won · {lost} lost · {drawn} drawn', 'wd_board' => 'Board', 'wd_you' => 'You: {n}', 'wd_cpu' => 'Computer: {n}', 'wd_round' => 'Round {n} of {max}',
-    'wd_caption' => 'Q-Word board: rows 1 to 11 down the side, columns 1 to 11 across the top. Bonus squares are marked 2×W (double word) and 2×L (double letter).',
+    'wd_caption' => 'IQ-Word board: rows 1 to 11 down the side, columns 1 to 11 across the top. Bonus squares are marked 2×W (double word) and 2×L (double letter).',
     'wd_dw' => '2×W', 'wd_dl' => '2×L', 'wd_dw_long' => 'double word', 'wd_dl_long' => 'double letter',
     'wd_rack' => 'Your tiles', 'wd_cpu_tiles' => 'The computer has {n} tiles', 'wd_swap' => 'Swap all tiles (uses your turn)', 'wd_resign' => 'Resign', 'wd_resign_confirm' => 'Resign this duel? It counts as a loss.',
     'wd_ok' => '{words} — {n} points!', 'wd_swap_ok' => 'You swapped your tiles.', 'wd_cpu_play' => 'The computer played {word} for {n} points.', 'wd_cpu_swap' => 'The computer swapped its tiles.', 'wd_cpu_pass' => 'The computer passed.',
@@ -62,11 +62,11 @@ return [
     'wd_who' => ['me' => 'You', 'cpu' => 'Computer'], 'wd_swapped' => 'swapped tiles', 'wd_passed' => 'passed', 'wd_moves' => 'Moves',
     'wd_history' => 'Recent duels', 'wd_no_moves' => 'No moves yet: you go first.', 'wd_no_history' => 'No finished duels yet.', 'wd_vs' => '{me}–{cpu} vs {level}', 'wd_results' => ['won' => 'Won', 'lost' => 'Lost', 'draw' => 'Draw'],
     // The Weekly Challenge
-    'cup_title' => 'Weekly Challenge', 'cup_lead' => 'MindGames’ weekly tournament for your age group. Three events count: the Q-Maths sprint, the Word Grid cup board and chess puzzles you solve this week. The top three on Monday win gold, silver and bronze with bonus XP.',
+    'cup_title' => 'Weekly Challenge', 'cup_lead' => 'MindGames’ weekly tournament for your age group. Three events count: the Q-Maths sprint, the Word Grid cup board and IQ-Chess puzzles you solve this week. The top three on Monday win gold, silver and bronze with bonus XP.',
     'cup_closes' => 'This week’s Cup closes {date} UTC', 'cup_events' => 'This week’s events', 'cup_my_points' => 'Your Cup points: {n}', 'cup_place' => 'You are {n} in your age group',
     'cup_event_sprint' => 'Q-Maths sprint', 'cup_event_sprint_lead' => '10 points for each right answer (one go, ten minutes).',
     'cup_event_wordgrid' => 'Word Grid cup board', 'cup_event_wordgrid_lead' => 'Your cup board score counts (up to {max}).', 'cup_play_board' => 'Play the cup board',
-    'cup_event_puzzles' => 'Chess puzzles', 'cup_event_puzzles_lead' => '10 points for each puzzle solved this week (up to {max}).', 'cup_solve' => 'Solve puzzles',
+    'cup_event_puzzles' => 'IQ-Chess puzzles', 'cup_event_puzzles_lead' => '10 points for each puzzle solved this week (up to {max}).', 'cup_solve' => 'Solve puzzles',
     'cup_points' => 'Points', 'cup_standings' => 'Cup standings', 'cup_last_week' => 'Last week’s winners', 'cup_no_winners' => 'No winners yet — this could be you next week.',
     'cup_history' => 'My Cup results', 'cup_no_history' => 'No finished Cups yet.', 'cup_awards' => ['gold' => 'Gold', 'silver' => 'Silver', 'bronze' => 'Bronze'],
     'cup_award_title' => 'You won {award} in the Weekly Challenge!', 'cup_award_body' => 'Week {week}: well done — bonus XP added: {xp}.', 'cup_events_short' => 'Sprint {s} · Word Grid {w} · Puzzles {p}',

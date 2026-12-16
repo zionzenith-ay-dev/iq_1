@@ -80,9 +80,10 @@ function cart_item_info(array $it): ?array
             return $p === null ? null : ['kind' => $kind, 'ref' => $ref, 'months' => $months, 'hours' => null, 'title' => (string) $c['title'],
                 'url' => '/courses/course?slug=' . rawurlencode($ref), 'amount' => (int) $p['amount_minor'], 'note' => t('marketing.cart.term', ['months' => $months])];
         case 'resource':
-            $r = in_array($months, billing_terms(), true) ? rh_paid_items()[$ref] ?? null : null;
-            return $r === null ? null : ['kind' => $kind, 'ref' => $ref, 'months' => $months, 'hours' => null, 'title' => $r['title'],
-                'url' => '/resource-hub/item?slug=' . rawurlencode($ref), 'amount' => (int) $r['prices'][$months], 'note' => t('marketing.cart.term', ['months' => $months])];
+            // One-off purchase (PL-074): no term; months is always 0.
+            $r = rh_paid_items()[$ref] ?? null;
+            return $r === null ? null : ['kind' => $kind, 'ref' => $ref, 'months' => 0, 'hours' => null, 'title' => $r['title'],
+                'url' => '/resource-hub/item?slug=' . rawurlencode($ref), 'amount' => (int) $r['price'], 'note' => t('marketing.cart.one_off')];
         case 'specialist':
             $o = preg_match('/^[0-9a-f-]{36}$/', $ref) ? mentoring_offer($ref) : null;
             if ($o === null || $o['status'] !== 'open' || !mentoring_can_offer($o['tutor_user_id'])
@@ -90,7 +91,7 @@ function cart_item_info(array $it): ?array
                 return null;
             }
             return ['kind' => $kind, 'ref' => $ref, 'months' => $months, 'hours' => $hours, 'title' => (string) $o['title'],
-                'url' => '/ednet?tab=schools#specialists', 'amount' => (int) $o['hourly_rate_minor'] * $hours * $months,
+                'url' => '/ednet#specialists', 'amount' => (int) $o['hourly_rate_minor'] * $hours * $months,
                 'note' => t($months === 1 ? 'marketing.cart.sessions_one' : 'marketing.cart.sessions', ['hours' => $hours, 'months' => $months])];
     }
     return null;
@@ -99,7 +100,7 @@ function cart_item_info(array $it): ?array
 /** Add (or change the term of) an EdNet course, Resource Hub item or specialist programme. False when not for sale or full. */
 function cart_add_item(string $kind, string $ref, int $months, ?int $hours = null): bool
 {
-    $it = ['kind' => $kind, 'ref' => $ref, 'months' => $months, 'hours' => $kind === 'specialist' ? $hours : null];
+    $it = ['kind' => $kind, 'ref' => $ref, 'months' => $kind === 'resource' ? 0 : $months, 'hours' => $kind === 'specialist' ? $hours : null];
     if (cart_item_info($it) === null) {
         return false;
     }
@@ -275,8 +276,8 @@ function cart_quote_lines(array $cart, string $courseLearner, int $months, array
             $lines[] = ['description' => t('billing.course_line', ['course' => $it['title'], 'months' => $it['months']]), 'price_id' => $p['price_id'] ?? null, 'quantity' => 1,
                         'unit' => $it['amount'], 'item_type' => 'course', 'item_ref' => $it['ref'], 'learner_id' => null, 'term_months' => $it['months']];
         } elseif ($it['kind'] === 'resource') {
-            $lines[] = ['description' => t('billing.resource_line', ['item' => $it['title'], 'months' => $it['months']]) . ($courseLearner !== '' ? ' — ' . $name : ''), 'price_id' => null,
-                        'quantity' => 1, 'unit' => $it['amount'], 'item_type' => 'resource', 'item_ref' => $it['ref'], 'learner_id' => $courseLearner !== '' ? $courseLearner : null, 'term_months' => $it['months']];
+            $lines[] = ['description' => t('billing.resource_line_once', ['item' => $it['title']]) . ($courseLearner !== '' ? ' — ' . $name : ''), 'price_id' => null,
+                        'quantity' => 1, 'unit' => $it['amount'], 'item_type' => 'resource', 'item_ref' => $it['ref'], 'learner_id' => $courseLearner !== '' ? $courseLearner : null, 'term_months' => null];
         } else {
             if ($courseLearner === '' || $user === null) {
                 return ['error' => t('billing.choose_learner')];
