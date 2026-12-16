@@ -67,7 +67,7 @@ Expected: `All checks passed (74 URLs).` Emails the site sends (verification, re
 
 ## Quick start (Composer, no Docker)
 
-With PHP 8.3, MariaDB 11.8 and Composer 2 (create the `iqskool` database and user first — see local-setup §3):
+With PHP 8.3 (8.2 works, e.g. XAMPP), MariaDB 11.8 (10.4+ works) and Composer 2 (create the `iqskool` database and user first — see local-setup §3):
 
 ```bash
 composer install

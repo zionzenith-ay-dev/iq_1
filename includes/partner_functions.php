@@ -238,22 +238,55 @@ function oneroster_files(string $orgId): array
     ];
 }
 
+/**
+ * Files (name => content) as the bytes of a .zip. Uses PHP's zip extension when it is loaded; otherwise writes a plain
+ * (stored, uncompressed) zip itself, so the download also works on a PHP build without zip (some XAMPP and shared hosts).
+ */
+function zip_bytes(array $files): string
+{
+    if (class_exists('ZipArchive')) {
+        $tmp = (string) tempnam(sys_get_temp_dir(), 'zip');
+        $zip = new ZipArchive();
+        $zip->open($tmp, ZipArchive::OVERWRITE);
+        foreach ($files as $name => $content) {
+            $zip->addFromString((string) $name, (string) $content);
+        }
+        $zip->close();
+        $bytes = (string) file_get_contents($tmp);
+        @unlink($tmp);
+        return $bytes;
+    }
+    return zip_bytes_stored($files);
+}
+
+/** A stored (method 0) zip archive written in PHP: local headers, then the central directory. */
+function zip_bytes_stored(array $files): string
+{
+    $out = '';
+    $central = '';
+    $n = 0;
+    foreach ($files as $name => $content) {
+        $name = (string) $name;
+        $content = (string) $content;
+        $crc = crc32($content);
+        $size = strlen($content);
+        $offset = strlen($out);
+        // version 20, flag 0x0800 (UTF-8 names), method 0, time 00:00, date 1 Jan 1980
+        $common = pack('vvvvvVVVvv', 20, 0x0800, 0, 0, 0x21, $crc, $size, $size, strlen($name), 0);
+        $out .= "PK\x03\x04" . $common . $name . $content;
+        $central .= "PK\x01\x02" . pack('v', 20) . $common . pack('vvvVV', 0, 0, 0, 0, $offset) . $name;
+        $n++;
+    }
+    return $out . $central . "PK\x05\x06" . pack('vvvvVVv', 0, 0, $n, $n, strlen($central), strlen($out), 0);
+}
+
 /** The OneRoster files zipped (for download), recorded in the audit log. Returns the zip bytes or null. */
 function oneroster_zip(array $user, string $orgId): ?string
 {
     if (school_for_admin($user, $orgId) === null) {
         return null;
     }
-    $files = oneroster_files($orgId);
-    $tmp = tempnam(sys_get_temp_dir(), 'or');
-    $zip = new ZipArchive();
-    $zip->open($tmp, ZipArchive::OVERWRITE);
-    foreach ($files as $name => $content) {
-        $zip->addFromString($name, $content);
-    }
-    $zip->close();
-    $bytes = (string) file_get_contents($tmp);
-    @unlink($tmp);
+    $bytes = zip_bytes(oneroster_files($orgId));
     audit('school.data_exported', 'user', $user['id'], 'org', $orgId, ['kind' => 'oneroster'], $orgId);
     return $bytes;
 }

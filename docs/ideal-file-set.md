@@ -27,7 +27,7 @@
 | CI | 1 | 1 | 0 | 0 | 0 | 100% |
 | Configuration | 21 | 21 | 0 | 0 | 0 | 100% |
 | Database (generated SQL) | 7 | 7 | 0 | 0 | 0 | 100% |
-| Database migrations | 251 | 251 | 0 | 0 | 0 | 100% |
+| Database migrations | 252 | 252 | 0 | 0 | 0 | 100% |
 | Documentation | 81 | 81 | 0 | 0 | 0 | 100% |
 | Error pages | 6 | 6 | 0 | 0 | 0 | 100% |
 | Exam-manager pages | 6 | 6 | 0 | 0 | 0 | 100% |
@@ -53,10 +53,10 @@
 | Support pages | 4 | 4 | 0 | 0 | 0 | 100% |
 | Teacher pages | 24 | 24 | 0 | 0 | 0 | 100% |
 | Templates and emails | 109 | 109 | 0 | 0 | 0 | 100% |
-| Tests | 207 | 174 | 0 | 33 | 0 | 84% |
+| Tests | 209 | 176 | 0 | 33 | 0 | 84% |
 | Translations | 109 | 37 | 0 | 72 | 0 | 34% |
 | Webhooks | 6 | 6 | 0 | 0 | 0 | 100% |
-| **All files** | **1911** | **1629** | **0** | **282** | **0** | **85%** |
+| **All files** | **1914** | **1632** | **0** | **282** | **0** | **85%** |
 
 The learner and tutor rows count their pages. The functions, handlers, templates, content and tests behind those pages are counted in their own areas below.
 
@@ -633,7 +633,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Tests</b> — 33 still needed of 207</summary>
+<details><summary><b>Tests</b> — 33 still needed of 209</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|

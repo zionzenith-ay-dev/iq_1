@@ -5,15 +5,26 @@
 
 ## Unreleased
 
-### Added
+### Fixed (PL-073)
+- **Database on XAMPP:** five tables added in migrations 249–250 (sponsor members, seats and prizes; growth plans and their items) took the server's default collation. On XAMPP's MariaDB (`utf8mb4_general_ci`) a join between them and older tables failed with error 1267 "Illegal mix of collations". Migration 252 converts them to `utf8mb4_unicode_ci`, like every other table, and `install.sql`, `schema.sql` and `upgrade.sql` include it.
+- **School OneRoster download without PHP's zip extension:** it crashed with `Class "ZipArchive" not found` on PHP builds without zip (some XAMPP set-ups). It now uses a built-in zip writer when the extension isn't loaded.
+
+### Changed (PL-073)
+- **PHP 8.2 supported:** `composer.json` now needs PHP 8.2 or newer (production still runs 8.3), so `composer install` works on XAMPP's PHP 8.2 without extra flags. The whole site and every sign-in journey were tested on PHP 8.2 with XAMPP's MariaDB 10.4 settings.
+- **Local set-up guide:** the XAMPP section covers PHP 8.2, the `zip` extension, using root with an empty password, importing `install.sql` in phpMyAdmin, and what was tested.
+
+### Added (PL-073)
+- `tests/Unit/MigrationRulesTest.php`: every migration must give each new table `utf8mb4` / `utf8mb4_unicode_ci` and avoid syntax that only one database server understands (`ADD COLUMN IF NOT EXISTS`, `UUID`/`INET` column types, `RETURNING`, MySQL-only or MariaDB 11-only collations). `tests/Unit/ZipBytesTest.php` checks the built-in zip writer.
+
+### Added (PL-072)
 - **TechKids levels and new course fees:** courses are grouped as **Pro-1, Pro-2, Elite-1, Elite-2 and Genius** (migration 251, `tk_courses.level`) with the client's fees: from ₦25,000 (Computer Literacy) and ₦50,000 (the other Pro courses) to ₦60,000–₦80,000 (Elite) and ₦80,000–₦100,000 (Genius). Course cards, course pages, the /pricing fee table and the cart show the level.
 
-### Changed
+### Changed (PL-072)
 - **Subject diary in strict order:** a lesson opens only when every earlier lesson in the diary has been read. Later weeks show "Not yet open"; opening one by link, or marking it read, is refused with a pointer to the lesson to read first.
 - **Q-Word is the English vocabulary game:** MindGames and the game page say it builds English vocabulary and that more languages are coming. It keeps its own name; it is not branded with another game's trademark.
 - **Dashboards look more finished for every role:** stat cards fill their rows with no gaps and carry a quiet accent; tables have a calm header and row hover; outcome lists run in two columns; the "Continue where you left off" card is one clear call to action; locked badges and weeks are easy to read.
 
-### Fixed
+### Fixed (PL-072)
 - **Broken shortcut cards on dashboards:** the dashboard link card and the word-game letter tile shared the class `tile`, so on dashboard pages the shortcut cards (learner "Continue", parent and school shortcuts, rewards badges) were squeezed to 52 px. The dashboard card is now `nav-tile`.
 - The rewards page shows this week's XP with thousands separators.
 

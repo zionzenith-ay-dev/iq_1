@@ -3823,6 +3823,13 @@ CREATE TABLE IF NOT EXISTS en_dev_plan_items (
 -- 251_add_tk_courses_level
 ALTER TABLE tk_courses ADD COLUMN level TINYINT NOT NULL DEFAULT 1 AFTER tier;
 
+-- 252_fix_collation_new_tables
+ALTER TABLE ol_sponsor_members CONVERT TO CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+ALTER TABLE ol_sponsor_seats CONVERT TO CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+ALTER TABLE ol_prizes CONVERT TO CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+ALTER TABLE en_dev_plans CONVERT TO CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+ALTER TABLE en_dev_plan_items CONVERT TO CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+
 -- Mark these migrations as applied
 INSERT INTO sys_migrations (version, name, checksum) VALUES
   ('001', '001_create_sys_migrations', '5abb5fc363557394c78e7a0c7678f5b588d6bd4ff8998f158affb8f20e6258f4'),
@@ -4075,4 +4082,5 @@ INSERT INTO sys_migrations (version, name, checksum) VALUES
   ('248', '248_create_mkt_testimonials', '54a38e05ca468261c112d3348977d102de05e47edda4ea0f40d9ed3643791a5e'),
   ('249', '249_create_ol_sponsor_seats_prizes', '0773281cc810c6379b8a81def8ee609e56020464c9ad773d2a0649f1deaef7c3'),
   ('250', '250_create_en_dev_plans', '3c509bd2696670a19318a42a28584886f504fb08e0605666e259d2cb70707337'),
-  ('251', '251_add_tk_courses_level', 'e17f49c06ea7f5dc48f109655b3a603d7e7168af4edd0e53b8024d00f3a7cf6d');
+  ('251', '251_add_tk_courses_level', 'e17f49c06ea7f5dc48f109655b3a603d7e7168af4edd0e53b8024d00f3a7cf6d'),
+  ('252', '252_fix_collation_new_tables', '49096ffddbac9939f9e003343588981e3637ba9e6696a36324c527fd5a243316');

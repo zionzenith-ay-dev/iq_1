@@ -316,6 +316,28 @@
 
 ---
 
+#### PL-073 — Database set-up that works on a local XAMPP install
+
+**Prompt (verbatim):**
+
+> now ensure the migrate, install.sql, scheme.sql and all db work seemlessly well even on local pc on xampp
+
+**Interpretation and assumptions**
+- "On local PC on XAMPP" = XAMPP's bundled MariaDB 10.4 with its default `my.ini` (root with an empty password, `max_allowed_packet=1M`, small InnoDB log and buffer pool, `utf8mb4_general_ci` server collation, XAMPP's SQL mode, case-insensitive table names) and XAMPP's PHP 8.2. Real XAMPP on Windows/macOS isn't available here, so a MariaDB 10.4.34 server was started with exactly those settings and the site was run on PHP 8.2.36.
+- "All DB work" = `db-migrate.php` on a fresh database, importing `install.sql` (as phpMyAdmin or the `mysql` client would), the reference and demo seeds, `schema.sql`/`upgrade.sql` regeneration, and the site's queries at run time.
+- Fixes go in a new migration (252); applied migrations are never edited.
+- PHP 8.2 passed every check, so `composer.json` now accepts it (all locked packages already allowed 8.2). Production stays on 8.3.
+
+**Verification**
+- MariaDB 10.4 (XAMPP settings): `db-migrate.php` ran all 252 migrations on a fresh database; `install.sql` plus all 23 reference seeds imported with no errors and `db-migrate.php` afterwards ran nothing; demo seed loaded; all 226 tables are `utf8mb4_unicode_ci`. Before migration 252 a join failed with error 1267 (fixed).
+- MySQL 8.4: `install.sql` and seeds loaded, 226 tables, all `utf8mb4_unicode_ci`.
+- PHP 8.2.36 without the zip extension, against the XAMPP-style database: `php -l` on every file, `smoke-test.php` (81 URLs) and `auth-smoke.php` all pass (the OneRoster download failed before the zip fallback).
+- On the main set-up (PHP 8.3, MariaDB 11.8): PHPUnit (with the new migration-rules and zip tests), `auth-smoke.php`, smoke test, link check, Playwright, PHPStan, CS fixer, lint, architecture check, docs drift and axe.
+
+**Outputs:** see the commits after `777d99b`
+
+---
+
 #### PL-072 — Strict diary order; Q-Word as the English vocabulary game; premium dashboards; new TechKids fees and levels
 
 **Prompt (verbatim):**
