@@ -383,7 +383,7 @@ function ep_scheduled_list(string $scope, ?string $createdBy = null): array
 /** Mocks open now for this learner: national ones for exams at their level, and their classes' mocks; with their sitting. */
 function ep_scheduled_open_for(array $profile): array
 {
-    $level = sm_level_for_band($profile['band'] ?? null);
+    $level = sm_learner_level($profile);
     return db_all("SELECT m.id, m.exam_code, m.title, m.scope, m.closes_at, e.name AS exam_name,
                    (SELECT s.id FROM ep_cbt_sessions s WHERE s.scheduled_id = m.id AND s.learner_id = ? ORDER BY s.started_at DESC LIMIT 1) AS my_session
                    FROM ep_scheduled_mocks m JOIN ep_exams e ON e.code = m.exam_code

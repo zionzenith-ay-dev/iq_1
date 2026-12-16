@@ -13,8 +13,9 @@ dashboard_page('/learn/studymate/subject', function (array $user): void {
     $profile = current_learner_profile();
     $level = (string) ($_GET['level'] ?? '');
     $s = sm_subject($level, (string) ($_GET['subject'] ?? ''));
-    if ($s === null) {
-        echo '<section class="panel"><p>' . e(t('learner.topic_missing')) . '</p><a class="btn btn--secondary" href="/learn/studymate">' . e(t('learner.all_subjects')) . '</a></section>';
+    if ($s === null || !sm_level_open($profile, $level)) {   // PL-075: only the learner's own class category
+        echo '<section class="panel"><p class="alert alert--' . ($s === null ? 'warning">' . e(t('learner.topic_missing')) : 'info">' . e(t('learner.level_locked', ['level' => curriculum_level($level)['name'] ?? $level])))
+            . '</p><a class="btn btn--secondary" href="/learn/studymate">' . e(t('learner.all_subjects')) . '</a></section>';
         return;
     }
     $progress = $profile ? sm_progress($profile['id'], $level, $s['subject']) : [];

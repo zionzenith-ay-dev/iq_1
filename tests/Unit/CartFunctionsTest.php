@@ -32,7 +32,7 @@ final class CartFunctionsTest extends TestCase
     public function test_no_session_cookie_means_an_empty_cart(): void
     {
         unset($_COOKIE[(string) config('security.session_name')]);
-        $this->assertSame(['courses' => [], 'plan' => null, 'items' => []], cart());
+        $this->assertSame(['courses' => [], 'plan' => null, 'items' => [], 'for' => ['level' => null, 'age' => null]], cart());
         $this->assertSame(0, cart_count());
     }
 
@@ -50,6 +50,33 @@ final class CartFunctionsTest extends TestCase
         $this->assertSame(['java'], cart()['courses']);
         cart_clear();
         $this->assertSame(0, cart_count());
+    }
+
+    public function test_plan_is_bought_for_a_class_category_and_age(): void
+    {
+        $this->assertTrue(cart_set_plan('plan.pro', null, 8));
+        $this->assertSame(['level' => 'elementary', 'age' => 8], cart()['for'], 'an age alone picks the category');
+        $this->assertTrue(cart_set_plan('plan.pro', 'high-school', 15));
+        $this->assertSame(['level' => 'high-school', 'age' => 15], cart()['for']);
+        $this->assertTrue(cart_set_plan('plan.pro', 'not-a-level', 40));
+        $this->assertSame(['level' => 'high-school', 'age' => 15], cart()['for'], 'bad input keeps the last choice');
+        $this->assertSame('High School · Age 15', cart_for_label(cart()));
+        $this->assertTrue(cart_set_plan(null));
+        $this->assertSame(['level' => null, 'age' => null], cart()['for']);
+        $this->assertSame('', cart_for_label(cart()));
+    }
+
+    public function test_checkout_keeps_the_category_on_the_child_for_single_plans_only(): void
+    {
+        $was = (db_one('SELECT studymate_level FROM prf_learner_profiles WHERE id = ?', [self::TOLU])['studymate_level'] ?? null);
+        try {
+            cart_apply_level(['plan' => 'bulk.family', 'for' => ['level' => 'a-level', 'age' => null]], self::TOLU);
+            $this->assertSame($was, (db_one('SELECT studymate_level FROM prf_learner_profiles WHERE id = ?', [self::TOLU])['studymate_level'] ?? null), 'family plans keep each child\'s own category');
+            cart_apply_level(['plan' => 'plan.pro', 'for' => ['level' => 'a-level', 'age' => 18]], self::TOLU);
+            $this->assertSame('a-level', (db_one('SELECT studymate_level FROM prf_learner_profiles WHERE id = ?', [self::TOLU])['studymate_level'] ?? null));
+        } finally {
+            db_exec('UPDATE prf_learner_profiles SET studymate_level = ? WHERE id = ?', [$was, self::TOLU]);
+        }
     }
 
     public function test_cart_is_capped(): void

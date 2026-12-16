@@ -79,7 +79,7 @@ function pack_build(string $level, string $subject): array
 /** Current packs a learner may download: subjects at their level (and any they have started), newest version only. */
 function pack_list_for(array $profile): array
 {
-    $level = sm_level_for_band($profile['band'] ?? null);
+    $level = sm_learner_level($profile);
     $started = array_unique(array_column(sm_progress_summary((string) $profile['id']), 'level'));
     $levels = array_values(array_unique(array_merge([$level], $started)));
     $in = implode(',', array_fill(0, count($levels), '?'));

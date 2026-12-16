@@ -11,7 +11,7 @@ dashboard_page('/learn/olympiad', function (array $user): void {
         return;
     }
     $today = gmdate('Y-m-d');
-    $q = ol_daily_question(sm_level_for_band((string) $profile['band']), $today);
+    $q = ol_daily_question(sm_learner_level($profile), $today);
     $done = ol_daily_answered($profile, $today);
     $flash = $_SESSION['daily_result'] ?? null;
     unset($_SESSION['daily_result']);

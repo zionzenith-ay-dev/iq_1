@@ -106,6 +106,9 @@ function auth_user_roles(string $userId): array
     foreach (db_all("SELECT DISTINCT role FROM org_memberships WHERE user_id = ? AND status = 'active'", [$userId]) as $m) {
         $roles[] = config('roles.membership')[$m['role']] ?? null;
     }
+    if ($user['role_primary'] !== 'learner' && onboarding_is_specialist($userId)) {
+        $roles[] = 'specialist';   // PL-075: approved mentors with the special-needs specialism run onboarding (/specialist)
+    }
     if ($user['role_primary'] === 'learner') {
         $roles = array_values(array_diff($roles, ['parent']));   // a learner owns their household org but is not its parent
         array_unshift($roles, 'learner');
@@ -916,7 +919,8 @@ const DEMO_PAY_FAMILIES = [
 // One-click role buttons on the sign-in page and the demo bar inside the app (local and staging only).
 const DEMO_QUICK_ROLES = [
     'learner' => 'learner@demo.iqskool.com', 'parent' => 'parent@demo.iqskool.com', 'tutor' => 'tutor@demo.iqskool.com',
-    'teacher' => 'teacher@demo.iqskool.com', 'school' => 'school@demo.iqskool.com', 'admin' => 'admin@demo.iqskool.com',
+    'teacher' => 'teacher@demo.iqskool.com', 'school' => 'school@demo.iqskool.com', 'specialist' => 'specialist@demo.iqskool.com',
+    'admin' => 'admin@demo.iqskool.com',
 ];
 
 function demo_quick_login_enabled(): bool

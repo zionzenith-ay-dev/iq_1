@@ -721,24 +721,14 @@
        "label": "eTutoring",
        "icon": "video",
        "step": "2.4",
-       "summary": "eTutoring for each child: educators joined through a link, live classes to pay for, lessons per month and homework",
+       "summary": "eTutoring for each child: educators joined through a link, live classes to pay for, lessons per month and homework; last section: specialists — the compulsory special-kid onboarding, then specialist programmes billed per hour",
        "features": [
         "Pay for a class place",
         "Lessons delivered this month",
         "Join a live lesson",
-        "Leave an educator"
-       ]
-      },
-      {
-       "path": "/parent/mentoring",
-       "label": "Mentoring",
-       "icon": "heart",
-       "step": "4.x",
-       "summary": "Premium one-to-one mentoring by approved top-tier tutors: academic, skills, talent, career choices, course and field selection, study habits, character and wellbeing, with a growth plan; billed per hour",
-       "features": [
-        "Choose a programme",
-        "Buy hours per month",
-        "Sessions and notes"
+        "Leave an educator",
+        "Special-kid onboarding (compulsory first step)",
+        "Specialist programmes"
        ]
       },
       {
@@ -1437,6 +1427,54 @@
        "summary": "My certificates and CPD hours",
        "features": [
         "Verifiable links"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "specialist": {
+   "label": "Specialist",
+   "home": "/specialist",
+   "accent": "pink",
+   "groups": [
+    {
+     "label": "Specialist desk",
+     "items": [
+      {
+       "path": "/specialist",
+       "label": "Home",
+       "icon": "home",
+       "step": "4.x",
+       "summary": "Specialist home: onboarding sessions to run, mentees, programmes and this week’s sessions",
+       "features": [
+        "Onboarding waiting",
+        "Upcoming sessions",
+        "Mentees"
+       ]
+      },
+      {
+       "path": "/specialist/onboarding",
+       "label": "Onboarding",
+       "icon": "clipboard",
+       "step": "4.x",
+       "summary": "Special-kid onboarding: take a family’s request, book the session with parent and child, record the evaluation and the weekly schedule map, recommend subject-specific or general learning",
+       "features": [
+        "Take a request",
+        "Book the session",
+        "Evaluation and schedule map"
+       ]
+      },
+      {
+       "path": "/specialist/mentees",
+       "label": "Mentees",
+       "icon": "users",
+       "step": "4.x",
+       "summary": "Children in my programmes, with their onboarding needs, schedule map, hours used and growth plans",
+       "features": [
+        "Needs and schedule map",
+        "Hours used",
+        "Growth plan"
        ]
       }
      ]

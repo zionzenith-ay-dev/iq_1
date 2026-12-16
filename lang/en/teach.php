@@ -17,7 +17,12 @@ return [
     'lp_ai_note' => 'An AI first draft (self-hosted, never a third-party service) arrives with the IQSkool AI platform.',
     'res_title' => 'Resources', 'res_lead' => 'Printable worksheets from every IQSkool lesson topic, and lesson plans other educators have shared.',
     'res_search' => 'Search', 'res_level' => 'Level', 'res_kind' => 'Type', 'res_kind_worksheet' => 'Worksheet', 'res_kind_lesson_plan' => 'Lesson plan',
-    'res_filter' => 'Filter', 'res_count' => '{n} resources', 'res_none' => 'Nothing matches. Try another search.', 'res_open' => 'Open',
+    // PL-075: the resource list's toolbar, groups and pages
+    'res_kind_all' => 'All', 'res_subject' => 'Subject', 'res_sort' => 'Sort by', 'res_other' => 'Other',
+    'res_sort_subject' => 'Subject', 'res_sort_title' => 'Title A–Z', 'res_sort_level' => 'Level', 'res_sort_questions' => 'Most questions',
+    'res_search_hint' => 'Topic, subject or keyword', 'res_clear' => 'Clear filters', 'res_pages' => 'Resource pages',
+    'res_showing' => 'Showing {from}–{to} of {n}',
+    'res_filter' => 'Show', 'res_count' => '{n} resources', 'res_none' => 'Nothing matches. Try another search.', 'res_open' => 'Open',
     'res_worksheet_title' => 'Worksheet: {topic}', 'res_questions' => '{n} questions', 'res_by' => 'By {name}',
     'res_assign' => 'Assign the topic to a class', 'res_assign_class' => 'Class', 'res_assign_submit' => 'Assign', 'res_assigned' => 'Assigned. Learners see it on their Assignments page.',
     'ws_name' => 'Name: ____________________   Class: ________   Date: __________', 'ws_key' => 'Key points', 'ws_questions' => 'Questions',

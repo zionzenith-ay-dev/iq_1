@@ -107,7 +107,7 @@ const DOCS_PAGE_SECTIONS = [
     'Public, sign-in and checkout' => ['', 'auth', 'checkout', 'children', 'dev', 'legal', 'help', 'blog', 'studymate', 'techkids', 'examprep',
                                        'olympiad', 'resource-hub', 'courses'],
     'Account' => ['account', 'notifications'], 'Learner' => ['learn', 'library'], 'MindGames' => ['play'], 'Parent' => ['parent'],
-    'Teacher and EdNet' => ['teach'], 'School' => ['school'], 'Tutor' => ['tutor'], 'Author' => ['author'], 'Judge' => ['judge'],
+    'Teacher and EdNet' => ['teach'], 'School' => ['school'], 'Tutor' => ['tutor'], 'Specialist' => ['specialist'], 'Author' => ['author'], 'Judge' => ['judge'],
     'Sponsor' => ['sponsor'], 'Staff' => ['admin', 'finance', 'support', 'safeguarding', 'exam-manager', 'game-manager'], 'Errors' => ['errors'],
 ];
 

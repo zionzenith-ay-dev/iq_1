@@ -6,6 +6,7 @@
  * (hours a month × months; partials/buy-box). Programmes are rows in en_mentor_offers: approved mentors add and edit them
  * at /tutor/mentoring and an admin sets the card summary, order and status at /admin/mentors. None yet: a waitlist note.
  * A line under the grid points to /get-a-tutor for weekly eTutor classes.
+ * Special-needs programmes say they start with the compulsory special-kid onboarding (PL-075).
  * Vars: $items (rows from mentoring_browse() with places left). Copy: marketing.specialists.book, mentoring.audiences.
  */
 declare(strict_types=1);
@@ -23,6 +24,7 @@ $b = 'marketing.specialists.book'; ?>
         <h3 class="specialist-card__title"><?= e($o['title']) ?></h3>
         <p class="specialist-card__by"><span class="specialist-card__avatar" aria-hidden="true"><?= icon('user') ?></span><?= e(t("$b.by", ['name' => $o['tutor_name']])) ?><?php if ($o['tier']): ?> <span class="badge badge--<?= e($o['tier']) ?>"><?= e(ucfirst((string) $o['tier'])) ?></span><?php endif; ?></p>
         <p class="specialist-card__text"><?= e(mentoring_offer_summary($o)) ?></p>
+        <?php if ($o['audience'] === 'special_needs'): ?><p class="specialist-card__first"><?= icon('clipboard') ?> <?= e(t('onboarding.first_note')) ?></p><?php endif; ?>
         <?php if (($oa = array_slice(mentoring_offer_areas($o), 0, 2)) !== []): ?><p class="specialist-card__areas"><?php foreach ($oa as $ak): ?><span class="chip"><?= e(t('mentoring.areas.' . $ak . '.title')) ?></span> <?php endforeach; ?></p><?php endif; ?>
         <p class="specialist-card__meta"><span><?= icon('clock') ?> <?= e(t("$b.session", ['n' => $o['session_minutes']])) ?></span><span><?= icon('users') ?> <?= e(t_count("$b.seats", (int) $left)) ?></span></p>
       </div>

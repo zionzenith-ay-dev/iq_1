@@ -10,7 +10,7 @@ dashboard_page('/learn/studymate/labs', function (array $user): void {
         echo '<section class="panel"><p>' . e(t('learner.no_profile')) . '</p></section>';
         return;
     }
-    $level = sm_level_for_band((string) $profile['band']);
+    $level = sm_learner_level($profile);
     $labs = cnt_labs_published($level);
     $pick = (string) ($_GET['lab'] ?? '');
     $lab = null;

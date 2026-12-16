@@ -16,6 +16,7 @@ return [
                 'safeguarding' => 'safeguarding', 'support' => 'support', 'finance' => 'finance'],
     // org_memberships.role → dashboard role
     'membership' => ['owner' => 'parent', 'guardian' => 'parent', 'teacher' => 'teacher', 'appraiser' => 'teacher', 'school_admin' => 'school', 'tutor' => 'tutor'],
+    // 'specialist' is not stored: approved mentors with the special-needs specialism get it (auth_user_roles(), PL-075)
     // Role switcher order (most privileged first)
-    'order' => ['admin', 'safeguarding', 'support', 'finance', 'game-manager', 'exam-manager', 'author', 'school', 'teacher', 'tutor', 'judge', 'sponsor', 'parent', 'learner'],
+    'order' => ['admin', 'safeguarding', 'support', 'finance', 'game-manager', 'exam-manager', 'author', 'school', 'teacher', 'tutor', 'specialist', 'judge', 'sponsor', 'parent', 'learner'],
 ];

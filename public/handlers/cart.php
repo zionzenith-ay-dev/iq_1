@@ -41,7 +41,8 @@ switch ((string) ($_POST['action'] ?? '')) {
         break;
     case 'plan':
         $plan = (string) ($_POST['plan'] ?? '');
-        if (!cart_set_plan($plan === '' ? null : $plan)) {
+        $age = isset($_POST['age']) && ctype_digit((string) $_POST['age']) ? (int) $_POST['age'] : null;   // PL-075: who the plan is for
+        if (!cart_set_plan($plan === '' ? null : $plan, isset($_POST['level']) ? (string) $_POST['level'] : null, $age)) {
             flash('error', t('marketing.cart.not_for_sale'));
         }
         break;

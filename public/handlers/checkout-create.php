@@ -25,6 +25,7 @@ if (!$result['ok']) {
 }
 if ($item['type'] === 'cart') {
     $_SESSION['cart_checkout_ref'] = $result['reference'];   // checkout/return empties the cart once this invoice is paid
+    cart_apply_level($item['cart'], (string) ($item['learners'][0] ?? ''));   // PL-075: the class category chosen on /pricing
 }
 if (str_starts_with($result['redirect'], '/')) {
     redirect($result['redirect']);

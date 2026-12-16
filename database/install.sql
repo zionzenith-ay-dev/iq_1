@@ -3834,6 +3834,34 @@ ALTER TABLE en_dev_plan_items CONVERT TO CHARACTER SET utf8mb4 COLLATE utf8mb4_u
 ALTER TABLE en_mentor_offers ADD COLUMN summary VARCHAR(140) NULL AFTER title;
 ALTER TABLE en_mentor_offers ADD COLUMN sort_order SMALLINT NOT NULL DEFAULT 100 AFTER status;
 
+-- 254_add_studymate_level_and_special_onboarding
+ALTER TABLE prf_learner_profiles ADD COLUMN studymate_level VARCHAR(16) NULL AFTER band_override;
+
+CREATE TABLE en_special_onboarding (
+  id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
+  guardian_user_id CHAR(36) NOT NULL,
+  specialist_user_id CHAR(36) NULL,
+  needs VARCHAR(300) NOT NULL DEFAULT '[]',
+  concerns VARCHAR(800) NULL,
+  availability VARCHAR(300) NOT NULL DEFAULT '[]',
+  status VARCHAR(12) NOT NULL DEFAULT 'requested',
+  scheduled_at DATETIME(3) NULL,
+  meeting_link VARCHAR(300) NULL,
+  evaluation VARCHAR(2000) NULL,
+  schedule_map VARCHAR(600) NULL,
+  track VARCHAR(10) NULL,
+  completed_at DATETIME(3) NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (id),
+  KEY ix_onb_learner (learner_id, status),
+  KEY ix_onb_specialist (specialist_user_id, status),
+  KEY ix_onb_status (status, created_at),
+  CONSTRAINT chk_onb_status CHECK (status IN ('requested', 'scheduled', 'completed', 'cancelled')),
+  CONSTRAINT chk_onb_track CHECK (track IS NULL OR track IN ('subject', 'general', 'both'))
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 -- Mark these migrations as applied
 INSERT INTO sys_migrations (version, name, checksum) VALUES
   ('001', '001_create_sys_migrations', '5abb5fc363557394c78e7a0c7678f5b588d6bd4ff8998f158affb8f20e6258f4'),
@@ -4088,4 +4116,5 @@ INSERT INTO sys_migrations (version, name, checksum) VALUES
   ('250', '250_create_en_dev_plans', '3c509bd2696670a19318a42a28584886f504fb08e0605666e259d2cb70707337'),
   ('251', '251_add_tk_courses_level', 'e17f49c06ea7f5dc48f109655b3a603d7e7168af4edd0e53b8024d00f3a7cf6d'),
   ('252', '252_fix_collation_new_tables', '49096ffddbac9939f9e003343588981e3637ba9e6696a36324c527fd5a243316'),
-  ('253', '253_add_en_mentor_offers_summary', 'cff87a9ec8b6377a14060bc6c415d6f45951f287b13a77dc0725964cb603f303');
+  ('253', '253_add_en_mentor_offers_summary', 'cff87a9ec8b6377a14060bc6c415d6f45951f287b13a77dc0725964cb603f303'),
+  ('254', '254_add_studymate_level_and_special_onboarding', '45cc950d8b03caae1ecb2ee67543f70ef187ca41a6c062d735a049230ac19283');

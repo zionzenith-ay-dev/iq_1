@@ -1,21 +1,28 @@
 <?php
-/** IQSkool — learner StudyMate subjects by level (/learn/studymate?level=&stage=): status, topics, mastery; Elementary lists every subject per class group. Roles: learner · Step 1.2 */
+/**
+ * IQSkool — learner StudyMate subjects (/learn/studymate?stage=): status, topics, mastery; Elementary lists every subject per
+ * class group. PL-075: only the learner's own class category (sm_learner_level(): the category their plan was bought for,
+ * else their age band) — the other categories show as locked tabs. Roles: learner · Step 1.2
+ */
 declare(strict_types=1);
 
 require __DIR__ . '/../../../includes/bootstrap.php';
 
 dashboard_page('/learn/studymate', function (array $user): void {
     $profile = current_learner_profile();
-    $mine = sm_level_for_band($profile['band'] ?? null);
+    $mine = sm_learner_level($profile);
     $levels = curriculum_levels();
-    $level = in_array($_GET['level'] ?? '', array_column($levels, 'code'), true) ? (string) $_GET['level'] : $mine;
+    $asked = in_array($_GET['level'] ?? '', array_column($levels, 'code'), true) ? (string) $_GET['level'] : $mine;
+    $level = sm_level_open($profile, $asked) ? $asked : $mine;   // PL-075: other class categories are locked
     $plan = learner_plan($profile['id'] ?? null);
     $myStage = sm_stage_for($profile, $level);
     $stages = sm_stages($level);
     $stage = ($_GET['stage'] ?? '') === 'all' ? null : (sm_stage_param($level, isset($_GET['stage']) ? (string) $_GET['stage'] : null) ?? $myStage ?? ($stages[0] ?? null)); ?>
   <section class="panel"><h2 class="panel__title"><?= e(t('learner.sm_title')) ?></h2><p class="muted"><?= e(t('learner.sm_lead')) ?></p>
-    <nav class="tabs-nav" aria-label="<?= e(t('learner.levels')) ?>"><?php foreach ($levels as $l): ?>
-      <a href="/learn/studymate?level=<?= e($l['code']) ?>"<?= $l['code'] === $level ? ' aria-current="page"' : '' ?>><?= e($l['name']) ?><?= $l['code'] === $mine ? ' · ' . e(t('learner.your_level')) : '' ?></a><?php endforeach; ?></nav>
+    <nav class="tabs-nav tabs-nav--levels" aria-label="<?= e(t('learner.levels')) ?>"><?php foreach ($levels as $l): if (sm_level_open($profile, $l['code'])): ?>
+      <a href="/learn/studymate?level=<?= e($l['code']) ?>"<?= $l['code'] === $level ? ' aria-current="page"' : '' ?>><?= e($l['name']) ?><?= $l['code'] === $mine ? ' · ' . e(t('learner.your_level')) : '' ?></a>
+      <?php else: ?><span class="tabs-nav__locked" aria-disabled="true" title="<?= e(t('learner.level_not_yours')) ?>"><?= icon('lock') ?> <?= e($l['name']) ?><span class="visually-hidden"> · <?= e(t('learner.level_not_yours')) ?></span></span><?php endif; endforeach; ?></nav>
+    <?php if ($asked !== $level): ?><p class="alert alert--info"><?= icon('lock') ?> <?= e(t('learner.level_locked', ['level' => curriculum_level($asked)['name'] ?? $asked])) ?></p><?php endif; ?>
     <?php if ($stages !== []): ?>
     <nav class="tabs-nav" aria-label="<?= e(t('learner.stage_pick')) ?>"><?php foreach ($stages as $st): ?>
       <a href="/learn/studymate?level=<?= e($level) ?>&amp;stage=<?= e($st) ?>"<?= $st === $stage ? ' aria-current="page"' : '' ?>><?= e(sm_stage_label($st)) ?><?= $st === $myStage ? ' · ' . e(t('learner.stage_yours')) : '' ?></a><?php endforeach; ?>

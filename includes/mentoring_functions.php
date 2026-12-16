@@ -276,6 +276,9 @@ function mentoring_subscribe(array $user, string $offerId, string $learnerId, in
     if (!billing_can_pay_for($user, $learnerId)) {
         return ['ok' => false, 'error' => t('billing.not_your_child')];
     }
+    if ($offer['audience'] === 'special_needs' && !onboarding_done($learnerId)) {   // PL-075: onboarding comes first
+        return ['ok' => false, 'error' => t('onboarding.err_first')];
+    }
     if (!in_array($hours, (array) config('payments.mentoring_hours'), true) || !in_array($months, (array) config('payments.mentoring_months'), true)) {
         return ['ok' => false, 'error' => t('mentoring.err_plan')];
     }
@@ -410,7 +413,7 @@ function mentoring_session_schedule(array $tutor, array $input): array
     db_exec('INSERT INTO en_mentor_sessions (id, subscription_id, tutor_user_id, learner_id, starts_at, minutes, topic, meeting_link) VALUES (?, ?, ?, ?, ?, ?, ?, ?)',
         [$id, $s['id'], $tutor['id'], $s['learner_id'], $startsAt, $minutes, $topic, $link ?: null]);
     audit('mentoring.session_scheduled', 'user', $tutor['id'], 'mentor_session', $id, ['starts_at' => $startsAt]);
-    notify_in_app('user', $s['payer_user_id'], 'tutoring', t('mentoring.n_session_title'), t('mentoring.n_session_body', ['name' => (string) $s['learner_name'], 'when' => tutoring_local($startsAt)]), '/parent/mentoring');
+    notify_in_app('user', $s['payer_user_id'], 'tutoring', t('mentoring.n_session_title'), t('mentoring.n_session_body', ['name' => (string) $s['learner_name'], 'when' => tutoring_local($startsAt)]), '/parent/etutoring#specialists');
     return ['ok' => true, 'id' => $id];
 }
 
@@ -628,4 +631,221 @@ function dev_plan_item_status(array $tutor, string $itemId, string $status): boo
     }
     db_exec('UPDATE en_dev_plan_items SET status = ? WHERE id = ?', [$status, $itemId]);
     return true;
+}
+
+/* ------------------------------------------------------------------------------------------------------------------
+ * Special-kid onboarding (PL-075, en_special_onboarding): every special-needs programme starts with a compulsory
+ * onboarding session with the parent and the child. The parent asks for it (the child's needs, concerns and free
+ * times); an approved specialist (a mentor with the special_needs specialism) schedules it, evaluates the child with the
+ * parent, maps a weekly schedule and recommends subject-specific or general learning programmes. Special-needs
+ * programmes can be booked once the child's onboarding is completed (mentoring_subscribe()).
+ * ---------------------------------------------------------------------------------------------------------------- */
+
+const ONBOARDING_NEEDS = ['adhd', 'dyslexia', 'dyscalculia', 'dysgraphia', 'dyspraxia', 'autism', 'speech_language', 'processing', 'other'];
+const ONBOARDING_DAYS = ['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun'];
+const ONBOARDING_PARTS = ['morning', 'afternoon', 'evening'];
+const ONBOARDING_TRACKS = ['subject', 'general', 'both'];
+const ONBOARDING_MINUTES = 60;   // the onboarding session itself (parent and child together)
+
+/** The valid "mon_afternoon" style slots from user input. @return list<string> */
+function onboarding_slots(mixed $input): array
+{
+    $ok = [];
+    foreach (ONBOARDING_DAYS as $d) {
+        foreach (ONBOARDING_PARTS as $p) {
+            $ok[] = "{$d}_{$p}";
+        }
+    }
+    return array_values(array_intersect($ok, array_filter((array) $input, 'is_string')));
+}
+
+/** Decode the JSON columns of an onboarding row. */
+function onboarding_decode(?array $row): ?array
+{
+    if ($row === null) {
+        return null;
+    }
+    $row['needs'] = json_decode((string) $row['needs'], true) ?: [];
+    $row['availability'] = json_decode((string) $row['availability'], true) ?: [];
+    $row['schedule_map'] = json_decode((string) ($row['schedule_map'] ?? ''), true) ?: [];
+    return $row;
+}
+
+const ONBOARDING_SELECT = 'SELECT o.*, p.display_name AS learner_name, p.birth_year, p.birth_month, g.display_name AS guardian_name, s.display_name AS specialist_name
+                           FROM en_special_onboarding o JOIN prf_learner_profiles p ON p.id = o.learner_id JOIN acc_users g ON g.id = o.guardian_user_id
+                           LEFT JOIN acc_users s ON s.id = o.specialist_user_id';
+
+/** Has this child completed the special-kid onboarding? */
+function onboarding_done(string $learnerId): bool
+{
+    return db_one("SELECT 1 AS x FROM en_special_onboarding WHERE learner_id = ? AND status = 'completed' LIMIT 1", [$learnerId]) !== null;
+}
+
+/** The child's latest onboarding that is not cancelled, or null. */
+function onboarding_for_learner(string $learnerId): ?array
+{
+    return onboarding_decode(db_one(ONBOARDING_SELECT . " WHERE o.learner_id = ? AND o.status <> 'cancelled' ORDER BY o.created_at DESC LIMIT 1", [$learnerId]));
+}
+
+/** Onboardings a parent asked for (newest first). */
+function onboarding_for_guardian(string $userId): array
+{
+    return array_map('onboarding_decode', db_all(ONBOARDING_SELECT . " WHERE o.guardian_user_id = ? AND o.status <> 'cancelled' ORDER BY o.created_at DESC", [$userId]));
+}
+
+/** A parent asks for the onboarding session. @return array{ok:bool, id?:string, errors?:array<string,string>} */
+function onboarding_request(array $user, array $input): array
+{
+    $learnerId = (string) ($input['learner'] ?? '');
+    $needs = array_values(array_intersect(ONBOARDING_NEEDS, array_filter((array) ($input['needs'] ?? []), 'is_string')));
+    $slots = onboarding_slots($input['availability'] ?? []);
+    $concerns = mb_substr(trim((string) ($input['concerns'] ?? '')), 0, 800);
+    $errors = [];
+    if (!billing_can_pay_for($user, $learnerId)) {
+        $errors['learner'] = t('billing.not_your_child');
+    } elseif (($open = onboarding_for_learner($learnerId)) !== null) {
+        $errors['learner'] = t($open['status'] === 'completed' ? 'onboarding.err_done' : 'onboarding.err_open');
+    }
+    if ($needs === []) {
+        $errors['needs'] = t('onboarding.err_needs');
+    }
+    if ($slots === []) {
+        $errors['availability'] = t('onboarding.err_slots');
+    }
+    if ($errors !== []) {
+        return ['ok' => false, 'errors' => $errors];
+    }
+    $id = uuid7();
+    db_exec('INSERT INTO en_special_onboarding (id, learner_id, guardian_user_id, needs, concerns, availability) VALUES (?, ?, ?, ?, ?, ?)',
+        [$id, $learnerId, $user['id'], json_encode($needs), $concerns !== '' ? $concerns : null, json_encode($slots)]);
+    audit('onboarding.requested', 'user', $user['id'], 'special_onboarding', $id, ['needs' => $needs]);
+    return ['ok' => true, 'id' => $id];
+}
+
+/** A parent cancels an onboarding that has not happened yet. */
+function onboarding_cancel(array $user, string $id): bool
+{
+    $n = db_exec("UPDATE en_special_onboarding SET status = 'cancelled' WHERE id = ? AND guardian_user_id = ? AND status IN ('requested', 'scheduled')", [$id, $user['id']]);
+    if ($n > 0) {
+        audit('onboarding.cancelled', 'user', $user['id'], 'special_onboarding', $id);
+    }
+    return $n > 0;
+}
+
+/** Approved specialists for special needs (an approved mentor with the special_needs specialism) run onboarding. */
+function onboarding_is_specialist(string $userId): bool
+{
+    $m = mentoring_mentor($userId);
+    return $m !== null && $m['status'] === 'approved' && in_array('special_needs', $m['specialisms'], true);
+}
+
+/** The specialist's onboarding desk: waiting requests nobody has taken, and their own. Grouped by status. */
+function onboarding_queue(array $specialist): array
+{
+    $rows = array_map('onboarding_decode', db_all(ONBOARDING_SELECT . " WHERE (o.status = 'requested' AND o.specialist_user_id IS NULL) OR (o.specialist_user_id = ? AND o.status <> 'cancelled')
+                                                  ORDER BY FIELD(o.status, 'scheduled', 'requested', 'completed'), COALESCE(o.scheduled_at, o.created_at)", [$specialist['id']]));
+    $out = ['requested' => [], 'scheduled' => [], 'completed' => []];
+    foreach ($rows as $r) {
+        $out[$r['status']][] = $r;
+    }
+    return $out;
+}
+
+/** A specialist takes a waiting request and books the session with the parent and child. */
+function onboarding_schedule(array $specialist, string $id, array $input): array
+{
+    if (!onboarding_is_specialist($specialist['id'])) {
+        return ['ok' => false, 'errors' => ['id' => t('onboarding.err_not_specialist')]];
+    }
+    $row = db_one("SELECT * FROM en_special_onboarding WHERE id = ? AND status IN ('requested', 'scheduled') AND (specialist_user_id IS NULL OR specialist_user_id = ?)", [$id, $specialist['id']]);
+    $errors = [];
+    if ($row === null) {
+        $errors['id'] = t('onboarding.err_missing');
+    }
+    $at = tutoring_local_to_utc((string) ($input['date'] ?? ''), (string) ($input['time'] ?? ''));
+    if ($at === null) {
+        $errors['date'] = t('tutoring.err_date');
+    } elseif (strtotime($at . ' UTC') < time() + 600) {
+        $errors['date'] = t('tutoring.err_past');
+    }
+    $link = trim((string) ($input['meeting_link'] ?? ''));
+    if ($link !== '' && (!filter_var($link, FILTER_VALIDATE_URL) || !str_starts_with($link, 'https://') || strlen($link) > 300)) {
+        $errors['meeting_link'] = t('tutoring.err_link');
+    }
+    if ($errors !== []) {
+        return ['ok' => false, 'errors' => $errors];
+    }
+    db_exec("UPDATE en_special_onboarding SET specialist_user_id = ?, status = 'scheduled', scheduled_at = ?, meeting_link = ? WHERE id = ?", [$specialist['id'], $at, $link ?: null, $id]);
+    audit('onboarding.scheduled', 'user', $specialist['id'], 'special_onboarding', $id, ['at' => $at]);
+    $name = (string) (db_one('SELECT display_name FROM prf_learner_profiles WHERE id = ?', [$row['learner_id']])['display_name'] ?? '');
+    notify_in_app('user', $row['guardian_user_id'], 'tutoring', t('onboarding.n_scheduled_title'), t('onboarding.n_scheduled_body', ['name' => $name, 'when' => tutoring_local($at)]), '/parent/etutoring#specialists');
+    return ['ok' => true];
+}
+
+/**
+ * After the session: the specialist records the evaluation, the confirmed needs, the weekly schedule map (free slots,
+ * sessions a week, minutes a session) and the recommended track (subject-specific, general learning or both).
+ */
+function onboarding_complete(array $specialist, string $id, array $input): array
+{
+    $row = db_one("SELECT * FROM en_special_onboarding WHERE id = ? AND status = 'scheduled' AND specialist_user_id = ?", [$id, $specialist['id']]);
+    $errors = [];
+    if ($row === null) {
+        $errors['id'] = t('onboarding.err_missing');
+    }
+    $needs = array_values(array_intersect(ONBOARDING_NEEDS, array_filter((array) ($input['needs'] ?? []), 'is_string')));
+    $slots = onboarding_slots($input['slots'] ?? []);
+    $evaluation = trim((string) ($input['evaluation'] ?? ''));
+    $perWeek = (int) ($input['per_week'] ?? 0);
+    $minutes = (int) ($input['minutes'] ?? 0);
+    $track = (string) ($input['track'] ?? '');
+    if ($needs === []) {
+        $errors['needs'] = t('onboarding.err_needs');
+    }
+    if (mb_strlen($evaluation) < 40 || mb_strlen($evaluation) > 2000) {
+        $errors['evaluation'] = t('onboarding.err_evaluation');
+    }
+    if ($slots === []) {
+        $errors['slots'] = t('onboarding.err_slots');
+    }
+    if ($perWeek < 1 || $perWeek > 5) {
+        $errors['per_week'] = t('onboarding.err_per_week');
+    }
+    if (!in_array($minutes, MENTORING_MINUTES, true)) {
+        $errors['minutes'] = t('mentoring.err_minutes');
+    }
+    if (!in_array($track, ONBOARDING_TRACKS, true)) {
+        $errors['track'] = t('onboarding.err_track');
+    }
+    if ($errors !== []) {
+        return ['ok' => false, 'errors' => $errors];
+    }
+    db_exec("UPDATE en_special_onboarding SET status = 'completed', needs = ?, evaluation = ?, schedule_map = ?, track = ?, completed_at = UTC_TIMESTAMP(3) WHERE id = ?",
+        [json_encode($needs), $evaluation, json_encode(['slots' => $slots, 'per_week' => $perWeek, 'minutes' => $minutes]), $track, $id]);
+    audit('onboarding.completed', 'user', $specialist['id'], 'special_onboarding', $id, ['track' => $track]);
+    $name = (string) (db_one('SELECT display_name FROM prf_learner_profiles WHERE id = ?', [$row['learner_id']])['display_name'] ?? '');
+    notify_in_app('user', $row['guardian_user_id'], 'tutoring', t('onboarding.n_done_title'), t('onboarding.n_done_body', ['name' => $name]), '/parent/etutoring#specialists');
+    return ['ok' => true];
+}
+
+/** "Mon afternoon, Wed evening" for a list of slots. */
+function onboarding_slot_text(array $slots): string
+{
+    return implode(', ', array_map(function (string $s): string {
+        [$d, $p] = explode('_', $s, 2);
+        return t('onboarding.days.' . $d) . ' ' . t('onboarding.parts.' . $p);
+    }, $slots));
+}
+
+/** Programmes to suggest after onboarding: special-needs programmes first, then the rest for the recommended track. */
+function onboarding_next_offers(?array $onboarding, int $limit = 3): array
+{
+    $all = mentoring_browse();
+    if ($onboarding === null || $onboarding['status'] !== 'completed') {
+        return [];
+    }
+    $want = $onboarding['track'] === 'general' ? ['special_needs', 'study_skills'] : ($onboarding['track'] === 'subject' ? ['special_needs', 'exam_intensive'] : ['special_needs', 'study_skills', 'exam_intensive']);
+    $picked = array_values(array_filter($all, fn (array $o): bool => in_array($o['audience'], $want, true)));
+    usort($picked, fn ($a, $b) => (int) ($b['audience'] === 'special_needs') <=> (int) ($a['audience'] === 'special_needs'));
+    return array_slice($picked, 0, $limit);
 }

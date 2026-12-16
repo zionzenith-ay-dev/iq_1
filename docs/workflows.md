@@ -160,15 +160,15 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 
 | | URL | Who | What it is for |
 |---|---|---|---|
-| ✅ | `/account/achievements` | learner, parent, teacher, tutor, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | Achievements: certificates earned and CPD hours |
-| ✅ | `/account/api-tokens` | learner, parent, teacher, tutor, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | App tokens: create scoped, expiring tokens for the app or scripts; revoke them |
-| ✅ | `/account/billing` | learner, parent, teacher, tutor, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | Billing: what is active and until when, receipts and invoices, printable receipt |
-| ✅ | `/account/devices` | learner, parent, teacher, tutor, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | Sign-ins and devices: recent sign-ins from the audit log and "sign out of all other devices" |
-| ✅ | `/account/notifications` | learner, parent, teacher, tutor, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | Notification choices: each topic by email, SMS or WhatsApp; security messages and receipts always go |
-| ✅ | `/account/privacy` | learner, parent, teacher, tutor, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | Your data: download everything held about you and the children you look after (JSON), or ask to delete the account (14-day grace, can be cancelled) |
-| ✅ | `/account/profile` | learner, parent, teacher, tutor, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | Profile: name and country, and the password (change it, or add one after signing up with a social account or phone) |
-| ✅ | `/account/security` | learner, parent, teacher, tutor, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | Account security: linked Google / Facebook / LinkedIn sign-in (link and unlink), password reset link, two-step verification status |
-| ✅ | `/notifications` | learner, parent, teacher, tutor, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | Notification centre: in-app messages for adults and children, mark as read |
+| ✅ | `/account/achievements` | learner, parent, teacher, tutor, specialist, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | Achievements: certificates earned and CPD hours |
+| ✅ | `/account/api-tokens` | learner, parent, teacher, tutor, specialist, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | App tokens: create scoped, expiring tokens for the app or scripts; revoke them |
+| ✅ | `/account/billing` | learner, parent, teacher, tutor, specialist, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | Billing: what is active and until when, receipts and invoices, printable receipt |
+| ✅ | `/account/devices` | learner, parent, teacher, tutor, specialist, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | Sign-ins and devices: recent sign-ins from the audit log and "sign out of all other devices" |
+| ✅ | `/account/notifications` | learner, parent, teacher, tutor, specialist, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | Notification choices: each topic by email, SMS or WhatsApp; security messages and receipts always go |
+| ✅ | `/account/privacy` | learner, parent, teacher, tutor, specialist, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | Your data: download everything held about you and the children you look after (JSON), or ask to delete the account (14-day grace, can be cancelled) |
+| ✅ | `/account/profile` | learner, parent, teacher, tutor, specialist, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | Profile: name and country, and the password (change it, or add one after signing up with a social account or phone) |
+| ✅ | `/account/security` | learner, parent, teacher, tutor, specialist, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | Account security: linked Google / Facebook / LinkedIn sign-in (link and unlink), password reset link, two-step verification status |
+| ✅ | `/notifications` | learner, parent, teacher, tutor, specialist, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | Notification centre: in-app messages for adults and children, mark as read |
 
 ### Learner (32)
 
@@ -186,7 +186,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/learn/olympiad/contest` | learner | Contest: secure mode — one attempt, server timer, answers saved and marked on the server; result with answers after finishing |
 | ✅ | `/learn/reports` | learner | Learner: my reports |
 | ✅ | `/learn/rewards` | learner | My rewards: level and XP from learning activity, XP this week, badges earned and in progress, and how XP is earned |
-| ✅ | `/learn/studymate` | learner | Learner StudyMate subjects by level: status, topics, mastery; Elementary lists every subject per class group |
+| ✅ | `/learn/studymate` | learner | Learner StudyMate subjects: status, topics, mastery; Elementary lists every subject per class group |
 | ✅ | `/learn/studymate/diagnostic` | learner | StudyMate placement test: one question from each lesson topic; topics answered right are marked as known and the learner's roadmap for the subject is built from the result |
 | ✅ | `/learn/studymate/helper` | learner | Study helper: Socratic hints for practice questions (8+), and questions about a topic for 12–17 when a guardian has switched it on; never answers |
 | ✅ | `/learn/studymate/labs` | learner | Labs: interactive labs for the learner's level, drawn on the server and checked straight away |
@@ -239,7 +239,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/parent/escrow` | parent | Payments held: what the family paid for tutoring, eTutoring and mentoring is held by IQSkool and released to the educator one delivered class at a time |
 | ✅ | `/parent/etutoring` | parent | Each child’s eTutoring: for each child, the educators they joined through an eTutor link, their direct eTutoring classes (pay for a waiting place, see this month's lessons delivered against those promised, homework, join a live lesson, rate the month), the open classes of their educators, and IQSkool's class catalogue by level band (cohort, private and special-needs classes at IQSkool prices) |
 | ✅ | `/parent/growth-plan` | parent | Growth plan: the family's read-only view of the plan the mentor keeps for their child (PL-071): strengths, interests and hopes, focus areas, goals, training, opportunities and milestones |
-| ✅ | `/parent/mentoring` | parent | Mentoring: premium one-to-one mentoring by approved platinum and gold EdNet tutors for children with special educational needs, gifted children, intensive exam coaching, and career or study-skills mentoring |
+| ✅ | `/parent/mentoring` | parent | /parent/mentoring (PL-075): specialists are now the last section of the eTutoring page, after the child's special-kid onboarding |
 | ✅ | `/parent/reports` | parent | Parent reports: view each child's study, MindGames and Olympiad reports, print them, and create or turn off read-only share links |
 | ✅ | `/parent/tutors` | parent | Find a tutor: match a child with top-appraised tutors for any exam, book for 3 or 6 months and pay upfront; see existing bookings |
 | ✅ | `/parent/wellbeing` | parent | Wellbeing settings: daily learning time, bedtime window (Lagos time), whether the child's first name appears on leaderboards, and moderated class chat for 13s and over |
@@ -271,7 +271,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/teach/profile` | teacher | Educator profile: headline, bio, subjects, levels, years teaching, who can see it, and whether you offer mentoring |
 | ✅ | `/teach/report-comments` | teacher | Report-card comments: draft a comment for every learner from their last 90 days and class work (rule-based, from real progress — no third-party AI), edit, save and approve |
 | ✅ | `/teach/resource` | teacher | One resource: what it is, open or print it, add it to a collection |
-| ✅ | `/teach/resources` | teacher, tutor | Resources: printable worksheets from every lesson topic and lesson plans other educators shared; search and filter; teachers can assign a worksheet's topic to a class |
+| ✅ | `/teach/resources` | teacher, tutor | Resources: printable worksheets from every lesson topic and lesson plans other educators shared; teachers can assign a worksheet's topic to a class |
 
 ### School (14)
 
@@ -306,6 +306,14 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/tutor/sessions` | tutor | Tutor sessions: schedule a session in an active booking; complete started sessions with notes and homework; cancel upcoming ones; recent sessions with ratings |
 | ✅ | `/tutor/students` | tutor | Tutor learners: active live-tutoring bookings, next session, and each learner's study progress (StudyMate, TechKids, ExamPrep, last 30 days) while the booking is active |
 | ✅ | `/tutor/subjects` | tutor | Tutor StudyMate subjects: drafts, review status, published subjects |
+
+### Specialist (3)
+
+| | URL | Who | What it is for |
+|---|---|---|---|
+| ✅ | `/specialist` | specialist | Specialist home: for approved mentors with the special-needs specialism |
+| ✅ | `/specialist/mentees` | specialist | Mentees: children in the specialist's programmes as a compact, searchable table — programme, onboarding needs and weekly rhythm, hours used of hours bought, term end, and links to the growth plan and to scheduling |
+| ✅ | `/specialist/onboarding` | specialist | Onboarding desk: the compulsory special-kid onboarding |
 
 ### Author (11)
 

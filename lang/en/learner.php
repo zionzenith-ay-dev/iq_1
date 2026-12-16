@@ -21,6 +21,8 @@ return [
     // StudyMate
     'sm_title' => 'StudyMate subjects', 'sm_lead' => 'Pick a subject. Every topic has a short lesson with a worked example, then practice with hints and full explanations. Score 80% or more to master a topic.',
     'levels' => 'Levels', 'your_level' => 'Your level',
+    // PL-075: StudyMate opens only the learner's own class category
+    'level_not_yours' => 'Not in your plan', 'level_locked' => '{level} is not part of your StudyMate plan. Your plan opens your own class category; ask a parent to change it if your class has changed.',
     'status_full' => 'Full lessons', 'status_outline' => 'Outline — lessons coming', 'topics_n' => '{n} topics', 'exams' => 'Exams: {list}',
     'free_note' => 'On the Free plan the first topic of every subject is open. Pro, Elite and Genius open every topic.',
     'diary_title' => 'Subject diary', 'diary_lead' => 'Your lessons start here. Follow the diary term by term and week by week, like the scheme of work at school: one topic a week, then a revision week and an end-of-term test.',

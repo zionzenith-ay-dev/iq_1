@@ -9,7 +9,7 @@ require __DIR__ . '/../../../includes/bootstrap.php';
 
 dashboard_page('/learn/examprep', function (array $user): void {
     $profile = current_learner_profile();
-    $mine = sm_level_for_band($profile['band'] ?? null);
+    $mine = sm_learner_level($profile);
     $exams = examprep_exams();
     usort($exams, fn ($a, $b) => (int) ($b['level_code'] === $mine) <=> (int) ($a['level_code'] === $mine));
     $last = [];

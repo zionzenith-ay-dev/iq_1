@@ -4,7 +4,9 @@
  * banner; only a bare currency menu, PL-069). First a banner: the subscription covers StudyMate and MindGames; TechKids, the Resource Hub and EdNet (EdTech)
  * are premium add-ons. The footer's currency menu still converts prices (payment is always in naira). Then one row: Pro, Elite and Genius (per learner), then a group card whose mini tabs switch
  * between Family, Family Plus, Teacher Pro and School. Free is not listed here: free users start at /start.
- * Prices come from the price book (cat_prices) — never hard-coded. Tenure toggle: 3 / 6 / 12 months.
+ * Prices come from the price book (cat_prices) — never hard-coded. Tenure toggle: 3 / 6 / 12 months, then "Plan for" (PL-075):
+ * the student's class category and age (partials/plan-for.php; ?level=&age= without JavaScript). "Choose this plan" sends
+ * both to the cart, and checkout keeps the category on the child's profile — StudyMate opens that category only.
  * The mini tabs are radio buttons (CSS shows the chosen panel), so they work without JavaScript.
  * After the plans: two tabs (#course-fees, PL-074; radio buttons, so they work without JavaScript):
  *  - TechKids course fees — every TechKids course with its own one-off fee from the price book (cat_products kind
@@ -45,10 +47,15 @@ if ($rSort === 'price_desc') { usort($rRows, fn ($a, $b) => ($b['price'] ?? -1) 
 if ($rSort === 'title') { usort($rRows, fn ($a, $b) => strcasecmp($a['title'], $b['title'])); }
 $rTab = $rType !== '' || $rSort !== 'featured';
 $rPos = array_flip(array_keys($catalogue));   // featured order, for sorting back in pricing.js
+// "Plan for" (PL-075): the student's class category and age, after the 3 / 6 / 12 months toggle (?level=&age=, or the cart's)
+$forLevel = sm_level_param($_GET['level'] ?? null) ?? $cart['for']['level'];
+$forAge = isset($_GET['age']) && ctype_digit((string) $_GET['age']) && (int) $_GET['age'] >= CART_AGE_MIN && (int) $_GET['age'] <= CART_AGE_MAX ? (int) $_GET['age'] : $cart['for']['age'];
+$forLevel ??= $forAge !== null ? sm_level_for_age($forAge) : null;
+$for = ['level' => $forLevel, 'age' => $forAge];
 $courseFrom = $fees !== [] ? min(array_map(fn ($c) => (int) $c['fee_minor'], $fees)) : null;
 
 public_page(['key' => 'pricing', 'title' => t('marketing.pricing.meta.title'), 'description' => t('marketing.pricing.meta.description'), 'js' => ['pricing']],
-    function () use ($individual, $bulk, $fees, $cart, $support, $ednet, $resources, $courseFrom, $catalogue, $rTypes, $rType, $rSort, $rRows, $rTab, $rPos): void { $md = 'marketing.pricing.model'; ?>
+    function () use ($individual, $bulk, $fees, $cart, $support, $ednet, $resources, $courseFrom, $catalogue, $rTypes, $rType, $rSort, $rRows, $rTab, $rPos, $for): void { $md = 'marketing.pricing.model'; ?>
 <section class="section"><div class="container">
   <h1 class="visually-hidden"><?= e(t('marketing.pricing.title')) ?></h1>
   <div class="pricing-top"><?php view('partials/currency-picker', ['bare' => true, 'id' => 'currency-select-top']); ?></div>
@@ -76,14 +83,22 @@ public_page(['key' => 'pricing', 'title' => t('marketing.pricing.meta.title'), '
   <?php if ($individual === [] && $bulk === []): ?>
     <?php view('partials/empty-state', ['text' => t('marketing.pricing.unavailable')]); ?>
   <?php else: ?>
+    <div class="pricing-controls">
     <div class="tenure-toggle" data-tenure-toggle role="group" aria-label="<?= e(t('marketing.pricing.tenure.label')) ?>" hidden>
       <button type="button" data-tenure="3" aria-pressed="true"><?= e(t('marketing.pricing.tenure.three')) ?></button>
       <button type="button" data-tenure="6" aria-pressed="false"><?= e(t('marketing.pricing.tenure.six')) ?></button>
       <button type="button" data-tenure="12" aria-pressed="false"><?= e(t('marketing.pricing.tenure.twelve')) ?></button>
     </div>
+    <form class="plan-for" method="get" action="/pricing#plans" data-plan-for aria-labelledby="plan-for-title">
+      <p class="plan-for__title" id="plan-for-title"><?= icon('users') ?> <?= e(t('marketing.pricing.for.title')) ?></p>
+      <?php view('partials/plan-for', ['id' => 'plan-for', 'level' => $for['level'], 'age' => $for['age']]); ?>
+      <button class="btn btn--secondary btn--sm plan-for__go" type="submit" data-plan-for-go><?= e(t('marketing.pricing.for.show')) ?></button>
+    </form>
+    </div>
+    <p class="plan-for__note field__hint"><?= icon('info') ?> <?= e(t('marketing.pricing.for.hint')) ?></p>
     <h2 class="visually-hidden"><?= e(t('marketing.pricing.individual')) ?> · <?= e(t('marketing.pricing.bulk')) ?></h2>
     <div class="price-grid price-grid--row" id="plans">
-      <?php foreach ($individual as $plan) { view('partials/price-card', ['plan' => $plan, 'featured' => $plan['code'] === 'plan.pro']); } ?>
+      <?php foreach ($individual as $plan) { view('partials/price-card', ['plan' => $plan, 'featured' => $plan['code'] === 'plan.pro', 'for' => $for]); } ?>
       <?php if ($bulk !== []): ?>
       <fieldset class="plan-tabs">
         <legend class="plan-tabs__legend"><?= e(t('marketing.pricing.bulk')) ?></legend>
@@ -98,7 +113,7 @@ public_page(['key' => 'pricing', 'title' => t('marketing.pricing.meta.title'), '
         <hr class="tabs-rule">
         <div class="plan-tabs__panels">
           <?php foreach ($bulk as $plan): $v = str_replace('_', '-', substr((string) strrchr('.' . $plan['code'], '.'), 1)); ?>
-            <div class="plan-tabs__panel plan-tabs__panel--<?= e($v) ?>"><?php view('partials/price-card', ['plan' => $plan, 'featured' => true]); ?></div>
+            <div class="plan-tabs__panel plan-tabs__panel--<?= e($v) ?>"><?php view('partials/price-card', ['plan' => $plan, 'featured' => true, 'for' => $for]); ?></div>
           <?php endforeach; ?>
         </div>
       </fieldset>

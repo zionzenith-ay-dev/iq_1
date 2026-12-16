@@ -7,6 +7,13 @@ return [
     'audiences' => ['all' => 'All courses', 'educators' => 'Educators', 'parents' => 'Parents and carers', 'school_leaders' => 'School leaders',
                     'childrens_homes' => 'Children’s homes', 'special_needs' => 'Special needs (SEN)', 'management' => 'Effective management'],
     'hours' => '{n} CPD hours', 'modules' => '{n} lessons', 'coming_soon' => 'Coming soon', 'start' => 'Start course', 'continue' => 'Continue',
+    // PL-075: the course list's layout
+    'continue_title' => 'Continue learning', 'catalog_title' => 'All courses', 'search' => 'Search courses', 'search_hint' => 'Title or topic',
+    'show' => 'Show', 'show_all' => 'All courses', 'show_mine' => 'In progress', 'show_available' => 'Not started', 'show_done' => 'Completed',
+    'sort' => 'Sort by', 'sort_featured' => 'Recommended', 'sort_title' => 'Title A–Z', 'sort_hours' => 'Shortest first', 'sort_price' => 'Lowest price',
+    'apply' => 'Show', 'clear' => 'Clear', 'count' => '{n} courses', 'none' => 'No courses match. Try another search.',
+    'enrolled' => 'Enrolled', 'certificate' => 'Certificate', 'from' => 'From', 'for_3' => 'for 3 months',
+    'view' => 'View course', 'preview' => 'Preview', 'review' => 'Review',
     'completed' => 'Completed', 'progress' => '{n}% complete', 'my_courses' => 'My courses', 'my_hours' => 'My CPD hours', 'my_certificates' => 'Certificates',
     'outcomes' => 'You will be able to', 'lessons' => 'Lessons', 'lesson' => 'Lesson {n}', 'minutes' => '{n} min', 'done' => 'Done', 'locked_hint' => 'Lessons can be taken in any order.',
     'enrolled' => 'You are enrolled. Start with lesson 1.', 'not_enrolled' => 'Enrol in the course first.', 'not_found' => 'Course not found.',

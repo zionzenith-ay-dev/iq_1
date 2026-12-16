@@ -26,7 +26,7 @@ return [
         'link' => 'Demo: sign in as any account in one click',
         'quick_title' => 'Demo sign-in', 'quick_lead' => 'Testing? Try IQSkool as any of these in one click (demo data, no password).',
         'bar_lead' => 'Switch to a demo role', 'bar_as' => 'You are the demo {role} · switch role', 'all' => 'All demo accounts',
-        'roles' => ['learner' => 'Student', 'parent' => 'Parent', 'tutor' => 'Tutor', 'teacher' => 'Teacher', 'school' => 'School', 'admin' => 'Admin'],
+        'roles' => ['learner' => 'Student', 'parent' => 'Parent', 'tutor' => 'Tutor', 'teacher' => 'Teacher', 'school' => 'School', 'specialist' => 'Specialist', 'admin' => 'Admin'],
     ],
     'login' => [
         'title' => 'Sign in', 'meta' => 'Sign in to IQSkool.', 'heading' => 'Welcome back',

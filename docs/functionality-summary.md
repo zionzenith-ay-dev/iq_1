@@ -57,13 +57,14 @@ Every StudyMate topic and TechKids module — live or described — has a title,
 
 | Area | Pages | Live | Shell | Not built | Live share | Live and journey-tested | Need a paid plan |
 |---|---|---|---|---|---|---|---|
-| Public website | 61 | 61 | 0 | 0 | 100% | 53 | — |
+| Public website | 62 | 62 | 0 | 0 | 100% | 54 | — |
 | Sign-in and consent | 13 | 13 | 0 | 0 | 100% | 13 | — |
 | Account (all adults) | 9 | 9 | 0 | 0 | 100% | 9 | — |
 | Learner dashboard | 43 | 43 | 0 | 0 | 100% | 40 | 19 |
-| Parent dashboard | 19 | 19 | 0 | 0 | 100% | 18 | — |
+| Parent dashboard | 18 | 18 | 0 | 0 | 100% | 17 | — |
 | Teacher dashboard | 24 | 24 | 0 | 0 | 100% | 23 | — |
 | Tutor dashboard | 10 | 10 | 0 | 0 | 100% | 9 | — |
+| Specialist dashboard | 3 | 3 | 0 | 0 | 100% | 3 | — |
 | School dashboard | 14 | 14 | 0 | 0 | 100% | 12 | — |
 | Judge dashboard | 4 | 4 | 0 | 0 | 100% | 4 | — |
 | Sponsor dashboard | 4 | 4 | 0 | 0 | 100% | 1 | — |
@@ -74,25 +75,26 @@ Every StudyMate topic and TechKids module — live or described — has a title,
 | Support dashboard | 4 | 4 | 0 | 0 | 100% | 4 | — |
 | Finance dashboard | 8 | 8 | 0 | 0 | 100% | 8 | — |
 | Admin dashboard | 18 | 18 | 0 | 0 | 100% | 18 | — |
-| **All pages** | **264** | **264** | **0** | **0** | **100%** | **234** |  |
+| **All pages** | **267** | **267** | **0** | **0** | **100%** | **237** |  |
 
 ### Form handlers, API and webhooks
 
 | Kind | Total | Live | Not built | Live share |
 |---|---|---|---|---|
-| Form handlers (`/handlers/*`) | 174 | 174 | 0 | 100% |
+| Form handlers (`/handlers/*`) | 175 | 175 | 0 | 100% |
 | API endpoints (`/api/*` and staff `/admin/api/*`, step 2.6) | 159 | 7 | 152 | 4% |
 | Webhooks (`/webhooks/*`) | 6 | 6 | 0 | 100% |
 
 ### Live pages by area
 
-- **Public website:** `/` · `/about` · `/blog` · `/blog/post` · `/careers` · `/cart` · `/certificate` · `/changelog` · `/checkout` · `/checkout/return` · `/contact` · `/developers` · `/ednet` · `/etutor/join` · `/examprep` · `/examprep/exam` · `/faq` · `/get-a-tutor` · `/healthz` · `/help` · `/help/article` · `/how-it-works` · `/leaderboard` · `/learn/techkids/lab-preview` · `/legal/acceptable-use` · `/legal/children-privacy` · `/legal/cookies` · `/legal/dpa` · `/legal/privacy` · `/legal/refunds` · `/legal/terms` · `/mindgames` · `/newsletter` · `/olympiad` · `/olympiad/event` · `/parents` · `/pricing` · `/products` · `/q-fit-academy` · `/q-fit-academy/events` · `/q-fit-academy/media` · `/q-fit-academy/register` · `/report` · `/resource-hub` · `/resource-hub/item` · `/roadmap` · `/schools` · `/search` · `/sitemap.xml` · `/start` · `/status` · `/studymate` · `/studymate/a-level` · `/studymate/elementary` · `/studymate/high-school` · `/studymate/middle-school` · `/teachers` · `/techkids` · `/techkids/course` · `/techkids/courses` · `/verify-certificate`
+- **Public website:** `/` · `/about` · `/blog` · `/blog/post` · `/careers` · `/cart` · `/certificate` · `/changelog` · `/checkout` · `/checkout/return` · `/contact` · `/developers` · `/ednet` · `/etutor/join` · `/examprep` · `/examprep/exam` · `/faq` · `/get-a-tutor` · `/healthz` · `/help` · `/help/article` · `/how-it-works` · `/leaderboard` · `/learn/techkids/lab-preview` · `/legal/acceptable-use` · `/legal/children-privacy` · `/legal/cookies` · `/legal/dpa` · `/legal/privacy` · `/legal/refunds` · `/legal/terms` · `/mindgames` · `/newsletter` · `/olympiad` · `/olympiad/event` · `/parent/mentoring` · `/parents` · `/pricing` · `/products` · `/q-fit-academy` · `/q-fit-academy/events` · `/q-fit-academy/media` · `/q-fit-academy/register` · `/report` · `/resource-hub` · `/resource-hub/item` · `/roadmap` · `/schools` · `/search` · `/sitemap.xml` · `/start` · `/status` · `/studymate` · `/studymate/a-level` · `/studymate/elementary` · `/studymate/high-school` · `/studymate/middle-school` · `/teachers` · `/techkids` · `/techkids/course` · `/techkids/courses` · `/verify-certificate`
 - **Sign-in and consent:** `/2fa` · `/auth/oauth` · `/auth/oauth/callback` · `/auth/social-complete` · `/child-login` · `/class-login` · `/forgot-password` · `/login` · `/parent-consent` · `/register` · `/reset-password` · `/verify-email` · `/verify-phone`
 - **Account (all adults):** `/account/achievements` · `/account/api-tokens` · `/account/billing` · `/account/devices` · `/account/notifications` · `/account/privacy` · `/account/profile` · `/account/security` · `/notifications`
 - **Learner dashboard:** `/learn` · `/learn/assignments` · `/learn/etutoring` · `/learn/examprep` · `/learn/examprep/cbt` · `/learn/examprep/mocks` · `/learn/examprep/report` · `/learn/growth` · `/learn/olympiad` · `/learn/olympiad/contest` · `/learn/reports` · `/learn/rewards` · `/learn/studymate` · `/learn/studymate/diagnostic` · `/learn/studymate/helper` · `/learn/studymate/labs` · `/learn/studymate/lesson` · `/learn/studymate/practice` · `/learn/studymate/quiz` · `/learn/studymate/review` · `/learn/studymate/roadmap` · `/learn/studymate/subject` · `/learn/studymate/tutor-subjects` · `/learn/techkids` · `/learn/techkids/course` · `/learn/techkids/lab` · `/learn/techkids/portfolio` · `/learn/techkids/project` · `/library` · `/library/read` · `/library/tool` · `/play` · `/play/chess` · `/play/chess/game` · `/play/chess/puzzles` · `/play/leagues` · `/play/qcode` · `/play/qlang` · `/play/qmaths` · `/play/tournaments` · `/play/wordduel` · `/play/wordgrid` · `/play/words`
-- **Parent dashboard:** `/children/add` · `/courses` · `/courses/course` · `/courses/lesson` · `/parent` · `/parent/ai` · `/parent/approvals` · `/parent/billing` · `/parent/child` · `/parent/children` · `/parent/consent` · `/parent/devices` · `/parent/escrow` · `/parent/etutoring` · `/parent/growth-plan` · `/parent/mentoring` · `/parent/reports` · `/parent/tutors` · `/parent/wellbeing`
+- **Parent dashboard:** `/children/add` · `/courses` · `/courses/course` · `/courses/lesson` · `/parent` · `/parent/ai` · `/parent/approvals` · `/parent/billing` · `/parent/child` · `/parent/children` · `/parent/consent` · `/parent/devices` · `/parent/escrow` · `/parent/etutoring` · `/parent/growth-plan` · `/parent/reports` · `/parent/tutors` · `/parent/wellbeing`
 - **Teacher dashboard:** `/teach` · `/teach/ai/worksheet` · `/teach/appraisal` · `/teach/assignments` · `/teach/certificates` · `/teach/class` · `/teach/classes` · `/teach/collections` · `/teach/connect` · `/teach/etutor` · `/teach/etutor/classroom` · `/teach/etutor/lesson` · `/teach/events` · `/teach/gradebook` · `/teach/growth` · `/teach/jobs` · `/teach/lesson-plans` · `/teach/mentoring` · `/teach/mocks` · `/teach/planner` · `/teach/profile` · `/teach/report-comments` · `/teach/resource` · `/teach/resources`
 - **Tutor dashboard:** `/tutor` · `/tutor/growth-plan` · `/tutor/listing` · `/tutor/mentoring` · `/tutor/payouts` · `/tutor/reviews` · `/tutor/schedule` · `/tutor/sessions` · `/tutor/students` · `/tutor/subjects`
+- **Specialist dashboard:** `/specialist` · `/specialist/mentees` · `/specialist/onboarding`
 - **School dashboard:** `/school` · `/school/appraisal/cycles` · `/school/appraisal/frameworks` · `/school/appraisal/observe` · `/school/appraisal/review` · `/school/billing` · `/school/classes` · `/school/data` · `/school/olympiad` · `/school/reports` · `/school/roster-import` · `/school/seats` · `/school/staff-cpd` · `/school/teachers`
 - **Judge dashboard:** `/judge` · `/judge/appeals` · `/judge/marking` · `/judge/papers`
 - **Sponsor dashboard:** `/sponsor` · `/sponsor/impact` · `/sponsor/prizes` · `/sponsor/seats`

@@ -5,6 +5,18 @@
 
 ## Unreleased
 
+### Added (PL-075)
+- **Class category and student age on /pricing:** after the 3 / 6 / 12 months toggle, two menus choose the class category (Elementary, Middle School, High School, A-Level, with their ages) and the student's age (4–19). An age picks the category. The choice goes into the cart with the plan, shows in the cart summary, and is kept on the child's profile at checkout of a single-learner plan (migration 254, `prf_learner_profiles.studymate_level`).
+- **Special-kid onboarding (compulsory):** before any special-needs programme, the parent asks for a free 60-minute session with a specialist, the parent and the child. They list the child's needs and free times. The specialist books it, then records an evaluation, the confirmed needs, a weekly schedule map and the next step (subject-specific support, general learning training, or both). Table `en_special_onboarding` (migration 254), handler `/handlers/special-onboarding`.
+- **Specialist dashboard** (`/specialist`, `/specialist/onboarding`, `/specialist/mentees`) for approved mentors with the special-needs specialism, and a demo account `specialist@demo.iqskool.com` with a one-click button on `/dev`.
+
+### Changed (PL-075)
+- **Specialists are the last section of eTutoring** for parents (`/parent/etutoring#specialists`), onboarding first, then programmes. `/parent/mentoring` redirects there.
+- **StudyMate shows only the learner's class category.** The other categories are locked tabs; their pages say they are not in the subscription.
+- **Educator course list (`/courses`):** hero with counts, "Continue learning" strip, course cards with audience tabs, search, show (all, mine, available, completed) and sort.
+- **Tutor resources (`/teach/resources`):** kind tabs with counts, search, level, subject and sort filters, rows grouped by subject, 30 a page with page links.
+- The demo specialist has a signed-off appraisal and the required courses like every listed tutor, so the tier check keeps her listed.
+
 ### Added (PL-074)
 - **Canadian dollar and Egyptian pound** in the currency menu (C$ and E£), with market rates against the naira. Naira stays the billing currency; other currencies are shown for reference.
 - **Add to cart on listing cards:** every TechKids course card (`/techkids`, `/techkids/courses`) and every priced IQSkool resource card on `/resource-hub` has its own Add to cart button and returns to the same list.

@@ -77,6 +77,51 @@ function sm_level_for_band(?string $band): string
     return SM_BAND_LEVEL[$band ?? ''] ?? 'elementary';
 }
 
+/** StudyMate class categories in order, with the usual ages for each (the pricing page's "Plan for" menus, PL-075). */
+const SM_LEVEL_AGES = ['elementary' => [5, 10], 'middle-school' => [11, 13], 'high-school' => [14, 16], 'a-level' => [17, 19]];
+
+/** The class category for a student's age (a 17-year-old is in A-level; under 5 counts as Elementary). */
+function sm_level_for_age(int $age): string
+{
+    foreach (SM_LEVEL_AGES as $level => [, $max]) {
+        if ($age <= $max) {
+            return $level;
+        }
+    }
+    return 'a-level';
+}
+
+/** A valid class category from user input, or null. */
+function sm_level_param(mixed $level): ?string
+{
+    return is_string($level) && isset(SM_LEVEL_AGES[$level]) ? $level : null;
+}
+
+/**
+ * The class category the learner's StudyMate is for (PL-075): the one chosen when the plan was bought (kept on the
+ * profile as studymate_level), else the one for the age band. The learner dashboard shows only this category.
+ */
+function sm_learner_level(?array $profile): string
+{
+    return sm_level_param($profile['studymate_level'] ?? null) ?? sm_level_for_band($profile['band'] ?? null);
+}
+
+/** May this learner open StudyMate content in $level? Only their own class category (other categories are shown locked). */
+function sm_level_open(?array $profile, string $level): bool
+{
+    return $profile === null || $level === sm_learner_level($profile);
+}
+
+/** Set a learner's class category (from checkout or the parent's child page). False for an unknown category. */
+function sm_set_learner_level(string $learnerId, ?string $level): bool
+{
+    if ($level !== null && sm_level_param($level) === null) {
+        return false;
+    }
+    db_exec('UPDATE prf_learner_profiles SET studymate_level = ? WHERE id = ?', [$level, $learnerId]);
+    return true;
+}
+
 /** A subject's content (subject.json), or null. Level and subject codes are validated against the catalogue. */
 /** A subject as learners see it: the reviewed JSON plus lessons and questions published in the authoring studio. */
 function sm_subject(string $level, string $subject): ?array
@@ -245,6 +290,9 @@ function sm_resolve(?array $profile, string $level, string $subject, string $top
     }
     if ($s === null || $t === null || !sm_topic_has_content($t)) {
         return ['ok' => false, 'error' => t('learner.topic_missing')];
+    }
+    if (!sm_level_open($profile, $level)) {   // only the learner's own class category (PL-075)
+        return ['ok' => false, 'error' => t('learner.level_locked', ['level' => curriculum_level($level)['name'] ?? $level])];
     }
     if (!can(current_user(), 'studymate.topic', ['learner' => $profile['id'], 'index' => $i, 'subject' => $s])) {
         return ['ok' => false, 'error' => t(authz_has_consent($profile) ? 'learner.topic_locked' : 'learner.no_consent')];

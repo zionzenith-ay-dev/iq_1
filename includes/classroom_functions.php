@@ -390,11 +390,11 @@ function class_has_own_teacher(string $learnerId): bool
  */
 function class_default_sync(string $learnerId): ?string
 {
-    $p = db_one('SELECT id, band, status FROM prf_learner_profiles WHERE id = ?', [$learnerId]);
+    $p = db_one('SELECT id, band, studymate_level, status FROM prf_learner_profiles WHERE id = ?', [$learnerId]);
     if ($p === null || $p['status'] !== 'active') {
         return null;
     }
-    $want = class_has_own_teacher($learnerId) ? null : class_default_id(learner_plan($learnerId)['tier'], sm_level_for_band($p['band']));
+    $want = class_has_own_teacher($learnerId) ? null : class_default_id(learner_plan($learnerId)['tier'], sm_learner_level($p));
     $have = array_column(db_all("SELECT m.class_id FROM cls_class_members m JOIN cls_classes c ON c.id = m.class_id
                                  WHERE m.member_type = 'learner' AND m.member_id = ? AND c.org_id = ?", [$learnerId, CLASS_ACADEMY_ORG]), 'class_id');
     if ($have === [$want] || ($want === null && $have === [])) {

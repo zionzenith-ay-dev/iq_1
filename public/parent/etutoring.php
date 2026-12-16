@@ -3,7 +3,9 @@
  * IQSkool — each child’s eTutoring (/parent/etutoring): for each child, the educators they joined through an eTutor
  * link, their direct eTutoring classes (pay for a waiting place, see this month's lessons delivered against those
  * promised, homework, join a live lesson, rate the month), the open classes of their educators, and IQSkool's class
- * catalogue by level band (cohort, private and special-needs classes at IQSkool prices). Roles: parent · Step 2.4
+ * catalogue by level band (cohort, private and special-needs classes at IQSkool prices). The last section (#specialists, PL-075)
+ * is specialists: the compulsory special-kid onboarding first, then the specialist programmes (/parent/mentoring sends here).
+ * Roles: parent · Step 2.4
  */
 declare(strict_types=1);
 
@@ -38,4 +40,5 @@ dashboard_page('/parent/etutoring', function (array $user): void {
   </section>
   <?php if ($children === []): ?><section class="panel"><p class="muted"><?= e(t('etutor.no_children')) ?> <a href="/children/add"><?= e(t('etutor.add_child')) ?></a></p></section><?php endif; ?>
   <?php foreach ($children as $c): view('partials/etutor-learner', ['learnerId' => $c['id'], 'name' => $c['display_name'], 'canPay' => true, 'heading' => true]); endforeach; ?>
+  <?php view('partials/parent-specialists', ['user' => $user]);   // PL-075: specialists and special-kid onboarding, the last section ?>
 <?php });

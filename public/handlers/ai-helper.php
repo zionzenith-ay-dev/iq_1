@@ -13,7 +13,7 @@ $back = '/learn/studymate/helper?' . http_build_query(['subject' => $subject, 't
 if ($profile === null || !learner_has_tier((string) $profile['id'], 'pro') || !rate_limit('ai:' . $profile['id'], 60, 3600)) {
     redirect($back);
 }
-$conv = ai_conversation($profile, sm_level_for_band((string) $profile['band']), $subject, $topic);
+$conv = ai_conversation($profile, sm_learner_level($profile), $subject, $topic);
 if ($conv !== null) {
     $r = ai_ask($profile, $conv, (string) ($_POST['text'] ?? ''));
     if (!$r['ok'] && $r['error'] === 'empty') {

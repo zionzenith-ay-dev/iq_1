@@ -14,7 +14,7 @@ dashboard_page('/learn/studymate/helper', function (array $user): void {
         return;
     }
     $m = ai_helper_mode($profile);
-    $level = sm_level_for_band((string) $profile['band']); ?>
+    $level = sm_learner_level($profile); ?>
   <section class="panel">
     <h2 class="panel__title"><?= icon('sparkle') ?> <?= e(t('ai.title')) ?></h2>
     <p class="muted"><?= e(t('ai.lead')) ?></p>

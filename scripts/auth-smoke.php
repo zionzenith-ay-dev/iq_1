@@ -629,6 +629,8 @@ if (db_available()) {
     $answers = fn (array $topic): array => array_map(fn ($q) => (string) $q['answer'], $topic['practice']);
     $t0 = $subj['topics'][0];
     $t1 = $subj['topics'][1];
+    // PL-075: StudyMate opens only the learner's own class category; this learner's plan is for Middle School.
+    db_exec("UPDATE prf_learner_profiles SET studymate_level = 'middle-school' WHERE user_id = (SELECT id FROM acc_users WHERE email = ?)", [$student]);
     fresh_session();
     submit('/login', '/handlers/login', ['email' => $student, 'password' => $pw]);
     check('learner home shows plan, streak and next step', str_contains($h = get('/learn')['body'], 'Day streak') && str_contains($h, 'Plan: Free'));
@@ -643,6 +645,7 @@ if (db_available()) {
     check('60% does not master the topic', str_contains(get(sm_url('practice', 'middle-school', 'mathematics', $t0['code']))['body'], 'You got 3 of 5 (60%)'));
     submit(sm_url('practice', 'middle-school', 'mathematics', $t0['code']), '/handlers/studymate-practice-submit', $base0 + ['a' => $answers($t0)]);
     check('100% masters the topic', str_contains(get(sm_url('practice', 'middle-school', 'mathematics', $t0['code']))['body'], 'Topic mastered'));
+    db_exec("UPDATE prf_learner_profiles SET studymate_level = 'elementary' WHERE user_id = (SELECT id FROM acc_users WHERE email = ?)", [$student]);   // test only (PL-075)
     $e0 = sm_subject('elementary', 'mathematics')['topics'][0];
     $eb = ['level' => 'elementary', 'subject' => 'mathematics', 'topic' => $e0['code']];
     $ePractice = sm_url('practice', 'elementary', 'mathematics', $e0['code']);
@@ -666,6 +669,7 @@ if (db_available()) {
     submit($eQuiz, '/handlers/studymate-quiz-submit', $eb + ['a' => $qa]);
     check('a quiz at 100% is passed and shown on the subject page', str_contains(get($eQuiz)['body'], 'Quiz passed — well done')
         && str_contains(get(sm_url('subject', 'elementary', 'mathematics'))['body'], 'Quiz passed'));
+    db_exec("UPDATE prf_learner_profiles SET studymate_level = 'middle-school' WHERE user_id = (SELECT id FROM acc_users WHERE email = ?)", [$student]);   // test only (PL-075)
     check('topic 2 is locked on Free', str_contains(get(sm_url('lesson', 'middle-school', 'mathematics', $t1['code']))['body'], 'included in Pro'));
     submit(sm_url('subject', 'middle-school', 'mathematics'), '/handlers/studymate-practice-submit', ['topic' => $t1['code']] + $base0 + ['a' => $answers($t1)]);
     $prof = db_one('SELECT id FROM prf_learner_profiles WHERE user_id = ?', [auth_find_user_by_email($student)['id']]);
@@ -705,6 +709,7 @@ if (db_available()) {
     echo "Placement test, roadmap and review\n";
     $subj = sm_subject('elementary', 'mathematics');
     $items = sm_diagnostic_items($subj);
+    db_exec("UPDATE prf_learner_profiles SET studymate_level = 'elementary' WHERE user_id = (SELECT id FROM acc_users WHERE email = ?)", [$student]);   // test only (PL-075)
     fresh_session();
     submit('/login', '/handlers/login', ['email' => $student, 'password' => $pw]);
     check('placement test lists subjects with lessons', str_contains(get('/learn/studymate/diagnostic')['body'], 'Take the placement test'));
@@ -895,7 +900,7 @@ if (db_available()) {
     submit("/teach/lesson-plans?id=$lp", '/handlers/lesson-plan-save', ['id' => $lp, 'action' => 'save', 'topic' => 'x', 'minutes' => 40, 'objectives' => '']);
     check('a plan without objectives is refused', str_contains(get("/teach/lesson-plans?id=$lp")['body'], 'Write at least one learning objective'));
     submit("/teach/lesson-plans?id=$lp", '/handlers/lesson-plan-save', ['id' => $lp, 'action' => 'share', 'topic' => "Smoke plan $run", 'minutes' => 40, 'class_level' => 'middle-school', 'subject' => 'mathematics'] + $draft['body']);
-    check('resources list worksheets for every lesson topic', str_contains($res = get('/teach/resources?level=middle-school&kind=worksheet')['body'], e(t('teach.res_worksheet_title', ['topic' => $topic['title']]))));
+    check('resources list worksheets for every lesson topic', str_contains($res = get('/teach/resources?level=middle-school&kind=worksheet&q=' . rawurlencode($topic['title']))['body'], e(t('teach.res_worksheet_title', ['topic' => $topic['title']]))));
     check('a worksheet prints questions with an answer page', str_contains($w = get('/teach/resources?ws=' . rawurlencode($ref))['body'], 'Answers') && str_contains($w, 'page-break') && str_contains($w, e($topic['practice'][0]['q'])));
     $cls = classes_for(auth_find_user_by_email('teacher@demo.iqskool.com')['id']);
     if ($cls !== []) {
@@ -2289,6 +2294,7 @@ check('the public MindGames page shows Word Grid, the Weekly Challenge and the M
 // 37. Elementary class groups (Primary 1–2, 3–4, 5–6): gap check and a roadmap that closes earlier gaps first (step 1.2)
 echo "Elementary class groups and gap check\n";
 fresh_session();
+db_exec("UPDATE prf_learner_profiles SET studymate_level = 'elementary' WHERE user_id = (SELECT id FROM acc_users WHERE email = 'learner@demo.iqskool.com')");   // test only: Elementary opens for this section (PL-075)
 submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
 $gm = sm_subject('elementary', 'mathematics');
 check('the Elementary subject page groups topics by class group with a gap check each',
@@ -2326,6 +2332,7 @@ $grp = get('/learn/studymate?level=elementary&stage=p1-2')['body'];
 check('each class group lists every Elementary subject with its topics and a gap check', substr_count($grp, 'stage=p1-2">Gap check<') === count(sm_subjects('elementary'))
     && str_contains($grp, 'Sorting and matching') && str_contains($grp, 'Alphabetical order') && str_contains($grp, 'of 8 mastered'));
 check('the whole-subject view is one tab away', str_contains(get('/learn/studymate?level=elementary&stage=all')['body'], 'Full lessons'));
+db_exec("UPDATE prf_learner_profiles SET studymate_level = NULL WHERE user_id = (SELECT id FROM acc_users WHERE email = 'learner@demo.iqskool.com')");   // test only: back to the band's category
 
 // 38. MindGames sections, IQ-Word against the computer, and the Olympiad's annual and special competitions (step 2.2)
 echo "IQ-Word and the MindGames sections\n";
@@ -2382,12 +2389,12 @@ if ($localSite) {
     check('a problem needs a real reason', db_one('SELECT status FROM bil_escrow_entries WHERE id = ?', [$waiting39['id']])['status'] === 'waiting');
     submit('/parent/escrow', '/handlers/escrow-dispute', ['id' => $waiting39['id'], 'reason' => "Smoke $run: the tutor joined 30 minutes late."]);
     check('the family raises a problem before the class is released', db_one('SELECT status FROM bil_escrow_entries WHERE id = ?', [$waiting39['id']])['status'] === 'disputed');
-    check('mentoring programmes are listed for families', str_contains($pm = get('/parent/mentoring')['body'], 'Maths confidence for learners with dyscalculia') && str_contains($pm, '₦15,000'));
+    check('mentoring programmes are listed for families', str_contains($pm = get('/parent/etutoring')['body'], 'Maths confidence for learners with dyscalculia') && str_contains($pm, '₦15,000'));
     $offer39 = db_one("SELECT id FROM en_mentor_offers WHERE tutor_user_id = ? AND audience = 'special_needs'", [$tutor39['id']])['id'];
     db_exec("UPDATE en_mentor_subscriptions SET status = 'ended' WHERE offer_id = ? AND learner_id = '2461c84f-ba83-566a-882b-0a9db2d7a100' AND status = 'active'", [$offer39]);   // test only
-    $r = submit('/parent/mentoring', '/handlers/mentoring-subscribe', ['offer' => $offer39, 'learner' => '2461c84f-ba83-566a-882b-0a9db2d7a100', 'hours' => 7, 'months' => 1]);
-    check('mentoring hours come from the set choices', $r['location'] === '/parent/mentoring');
-    $r = submit('/parent/mentoring', '/handlers/mentoring-subscribe', ['offer' => $offer39, 'learner' => '2461c84f-ba83-566a-882b-0a9db2d7a100', 'hours' => 4, 'months' => 1, 'note' => 'Finds word problems stressful.']);
+    $r = submit('/parent/etutoring', '/handlers/mentoring-subscribe', ['offer' => $offer39, 'learner' => '2461c84f-ba83-566a-882b-0a9db2d7a100', 'hours' => 7, 'months' => 1]);
+    check('mentoring hours come from the set choices', $r['location'] === '/parent/etutoring#specialists');
+    $r = submit('/parent/etutoring', '/handlers/mentoring-subscribe', ['offer' => $offer39, 'learner' => '2461c84f-ba83-566a-882b-0a9db2d7a100', 'hours' => 4, 'months' => 1, 'note' => 'Finds word problems stressful.']);
     preg_match('/booking=([0-9a-f-]+)/', (string) $r['location'], $mm);
     $sub39 = $mm[1] ?? '';
     check('asking for mentoring goes to checkout at hours × hourly rate', str_contains(get(local((string) $r['location']))['body'], '₦60,000'));
@@ -2660,6 +2667,69 @@ if ($localSite) {
     }
     db_exec('DELETE FROM cls_class_members WHERE class_id = ?', [$classId41]);   // test only: tidy
     db_exec('DELETE FROM cls_classes WHERE id = ?', [$classId41]);
+}
+
+// PL-075: the compulsory special-kid onboarding (parent asks → specialist books → specialist records the evaluation and
+// schedule map → special-needs programmes open), the specialist dashboard, and StudyMate showing only the learner's category.
+{
+    $ada75 = 'a76c91a4-d21e-50cb-86f7-7015496d4949';
+    $seed75 = '44c41536-7213-538b-98e4-08ec5e554b99';   // Ada's seeded booking
+    $spec75 = db_one("SELECT id FROM acc_users WHERE email = 'specialist@demo.iqskool.com'");
+    check('the demo seed has a specialist (run db-seed --demo)', $spec75 !== null);
+    if ($spec75 !== null) {
+        $offer75 = db_one("SELECT id FROM en_mentor_offers WHERE tutor_user_id = ? AND audience = 'special_needs' AND status = 'open' LIMIT 1", [$spec75['id']])['id'] ?? '';
+        db_exec("UPDATE en_special_onboarding SET status = 'cancelled' WHERE id = ?", [$seed75]);   // test only: start Ada from nothing
+        fresh_session();
+        submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+        $pe75 = get('/parent/etutoring')['body'];
+        check('the eTutoring page ends with the specialists section, onboarding first', str_contains($pe75, 'id="specialists"') && str_contains($pe75, 'id="onboarding"') && strpos($pe75, 'id="specialists"') < strpos($pe75, 'id="onboarding"'));
+        $r = submit('/parent/etutoring', '/handlers/mentoring-subscribe', ['offer' => $offer75, 'learner' => $ada75, 'hours' => 4, 'months' => 1]);
+        check('a special-needs programme is refused before the onboarding', $r['location'] === '/parent/etutoring#specialists' && db_one("SELECT 1 AS x FROM en_mentor_subscriptions WHERE offer_id = ? AND learner_id = ? AND status <> 'cancelled'", [$offer75, $ada75]) === null);
+        submit('/parent/etutoring', '/handlers/special-onboarding', ['action' => 'request', 'learner' => $ada75, 'needs' => [], 'availability' => ['mon_evening']]);
+        check('the onboarding request needs at least one need', db_one("SELECT 1 AS x FROM en_special_onboarding WHERE learner_id = ? AND status = 'requested'", [$ada75]) === null);
+        submit('/parent/etutoring', '/handlers/special-onboarding', ['action' => 'request', 'learner' => '2461c84f-ba83-566a-882b-0a9db2d7a100', 'needs' => ['adhd'], 'availability' => ['mon_evening']]);
+        check('a child who finished the onboarding is not asked again', (int) db_one("SELECT COUNT(*) AS n FROM en_special_onboarding WHERE learner_id = '2461c84f-ba83-566a-882b-0a9db2d7a100' AND status = 'requested'")['n'] === 0);
+        submit('/parent/etutoring', '/handlers/special-onboarding', ['action' => 'request', 'learner' => $ada75, 'needs' => ['adhd', 'dyslexia'], 'availability' => ['mon_evening', 'sat_morning'], 'concerns' => "Smoke $run: loses focus after ten minutes."]);
+        $req75 = db_one("SELECT id FROM en_special_onboarding WHERE learner_id = ? AND status = 'requested'", [$ada75]);
+        check('a parent asks for the special-kid onboarding with needs and free times', $req75 !== null);
+        fresh_session();
+        submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+        check('a parent cannot open the specialist desk', in_array(get('/specialist/onboarding')['status'], [403, 404], true));
+        fresh_session();
+        submit('/login', '/handlers/login', ['email' => 'specialist@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+        $home75 = get('/specialist');
+        check('the specialist dashboard opens for the demo specialist', $home75['status'] === 200 && str_contains($home75['body'], 'Halima'));
+        $desk75 = get('/specialist/onboarding?view=waiting')['body'];
+        check('the request waits on the onboarding desk', $req75 !== null && str_contains($desk75, 'onb-' . substr($req75['id'], -8)) && str_contains($desk75, 'loses focus'));
+        check('the mentees list opens', get('/specialist/mentees')['status'] === 200);
+        if ($req75 !== null) {
+            submit('/specialist/onboarding', '/handlers/special-onboarding', ['action' => 'schedule', 'id' => $req75['id'], 'date' => '2020-01-01', 'time' => '10:00']);
+            check('a booking in the past is refused', db_one('SELECT status FROM en_special_onboarding WHERE id = ?', [$req75['id']])['status'] === 'requested');
+            submit('/specialist/onboarding', '/handlers/special-onboarding', ['action' => 'schedule', 'id' => $req75['id'], 'date' => gmdate('Y-m-d', time() + 3 * 86400), 'time' => '16:00', 'meeting_link' => 'https://meet.example.org/onboarding-smoke']);
+            check('the specialist books the session', db_one('SELECT status, specialist_user_id FROM en_special_onboarding WHERE id = ?', [$req75['id']]) === ['status' => 'scheduled', 'specialist_user_id' => $spec75['id']]);
+            submit('/specialist/onboarding', '/handlers/special-onboarding', ['action' => 'complete', 'id' => $req75['id'], 'needs' => ['adhd'], 'evaluation' => 'Too short.', 'slots' => ['mon_evening'], 'per_week' => 2, 'minutes' => 45, 'track' => 'both']);
+            check('an evaluation needs real detail', db_one('SELECT status FROM en_special_onboarding WHERE id = ?', [$req75['id']])['status'] === 'scheduled');
+            submit('/specialist/onboarding', '/handlers/special-onboarding', ['action' => 'complete', 'id' => $req75['id'], 'needs' => ['adhd'], 'evaluation' => 'Ada reads well aloud but loses focus after about ten minutes; short tasks with movement breaks work best.', 'slots' => ['mon_evening', 'sat_morning'], 'per_week' => 2, 'minutes' => 45, 'track' => 'general']);
+            $done75 = db_one('SELECT status, track, schedule_map FROM en_special_onboarding WHERE id = ?', [$req75['id']]);
+            check('the specialist records the evaluation and the weekly schedule map', $done75['status'] === 'completed' && $done75['track'] === 'general' && (json_decode((string) $done75['schedule_map'], true)['per_week'] ?? 0) === 2);
+            fresh_session();
+            submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+            check('the family sees the result on eTutoring', str_contains(get('/parent/etutoring')['body'], 'movement breaks'));
+            $r = submit('/parent/etutoring', '/handlers/mentoring-subscribe', ['offer' => $offer75, 'learner' => $ada75, 'hours' => 4, 'months' => 1]);
+            check('after the onboarding, special-needs programmes can be booked', str_contains((string) $r['location'], 'booking='));
+            db_exec('DELETE FROM en_mentor_subscriptions WHERE offer_id = ? AND learner_id = ?', [$offer75, $ada75]);   // test only: tidy
+            db_exec('DELETE FROM en_special_onboarding WHERE id = ?', [$req75['id']]);
+        }
+        db_exec("UPDATE en_special_onboarding SET status = 'scheduled' WHERE id = ?", [$seed75]);
+        $r = get('/parent/mentoring?audience=gifted');
+        check('the old mentoring address goes to the specialists section', $r['location'] === '/parent/etutoring?audience=gifted#specialists');
+    }
+
+    // StudyMate opens only the learner's own class category.
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+    $sm75 = get('/learn/studymate?level=a-level')['body'];
+    check('StudyMate locks the class categories the learner is not subscribed for', substr_count($sm75, 'tabs-nav__locked') === 3);
 }
 
 $crashes = crash_count() - $crashesBefore;

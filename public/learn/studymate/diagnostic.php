@@ -14,12 +14,12 @@ dashboard_page('/learn/studymate/diagnostic', function (array $user): void {
     $live = sm_live_subjects();
     $level = (string) ($_GET['level'] ?? '');
     $subject = (string) ($_GET['subject'] ?? '');
-    $s = isset($live[$level][$subject]) ? sm_subject($level, $subject) : null;
+    $s = isset($live[$level][$subject]) && sm_level_open($profile, $level) ? sm_subject($level, $subject) : null;   // PL-075: own class category only
     if ($s === null) {
-        $mine = sm_level_for_band($profile['band'] ?? null);
+        $mine = sm_learner_level($profile);
         $names = array_column(curriculum_levels(), 'name', 'code'); ?>
   <section class="panel"><h2 class="panel__title"><?= e(t('learner.diag_pick')) ?></h2><p class="muted"><?= e(t('learner.diag_pick_lead')) ?></p>
-    <?php foreach (array_merge(isset($live[$mine]) ? [$mine => $live[$mine]] : [], array_diff_key($live, [$mine => 1])) as $lv => $subjects): ?>
+    <?php foreach (array_filter(array_merge(isset($live[$mine]) ? [$mine => $live[$mine]] : [], array_diff_key($live, [$mine => 1])), fn ($lv) => sm_level_open($profile, (string) $lv), ARRAY_FILTER_USE_KEY) as $lv => $subjects): ?>
       <h3><?= e($names[$lv] ?? $lv) ?><?= $lv === $mine ? ' · ' . e(t('learner.your_level')) : '' ?></h3>
       <ul class="list-plain"><?php foreach ($subjects as $code => $title): ?>
         <li class="row-card"><span><strong><?= e($title) ?></strong></span>

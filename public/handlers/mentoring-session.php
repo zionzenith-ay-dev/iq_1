@@ -7,7 +7,7 @@ require __DIR__ . '/../../includes/bootstrap.php';
 require_post();
 $user = require_role('tutor', 'parent');
 $tutor = $user['active_role'] === 'tutor';
-$back = $tutor ? '/tutor/mentoring' : '/parent/mentoring';
+$back = $tutor ? '/tutor/mentoring' : '/parent/etutoring#specialists';
 $action = (string) ($_POST['action'] ?? '');
 if ($action === 'schedule' && $tutor) {
     $r = mentoring_session_schedule($user, $_POST);

@@ -2,7 +2,8 @@
 /**
  * Price card with tenure variants for the JS toggle (amounts carry data-money for the currency menu): a coloured head with the plan name, the price (3/6/12-month
  * lines; Free shows ₦0; School shows per learner per year), the tagline and a divided tick list.
- * Vars: $plan (from catalog_plans / catalog_plans_safe), $featured?, $badge? (short label above the card)
+ * Vars: $plan (from catalog_plans / catalog_plans_safe), $featured?, $badge? (short label above the card),
+ *       $for? (['level' => code|null, 'age' => int|null] from the pricing page's "Plan for" menus, PL-075; sent with Choose this plan)
  * "Choose this plan" on a plan that can be bought (Pro, Elite, Genius, Family, Family Plus) puts it in the cart (POST
  * /handlers/cart, action=plan) and opens /cart; checkout then asks the visitor to sign in or sign up (PL-067).
  * Free goes to sign-up; School asks for a quote.
@@ -42,6 +43,7 @@ $cta = $isFree ? [$signupOpen ? '/register' : '/contact?topic=waitlist', t($sign
     <?php if ($buyable): ?>
       <form class="price-card__form" method="post" action="/handlers/cart"><?= csrf_field() ?>
         <input type="hidden" name="action" value="plan"><input type="hidden" name="plan" value="<?= e($plan['code']) ?>"><input type="hidden" name="return" value="/cart">
+        <input type="hidden" name="level" value="<?= e((string) ($for['level'] ?? '')) ?>" data-plan-for-level><input type="hidden" name="age" value="<?= e((string) ($for['age'] ?? '')) ?>" data-plan-for-age>
         <button class="btn <?= $inCart ? 'btn--selected' : (!empty($featured) ? 'btn--primary' : 'btn--secondary') ?> btn--block" type="submit" aria-label="<?= e(t('marketing.pricing.buy_label', ['plan' => $plan['name']])) ?>"><?= icon($inCart ? 'check' : 'cart') ?> <?= e(t($inCart ? 'marketing.pricing.in_cart' : 'marketing.pricing.buy_cta')) ?></button>
       </form>
     <?php else: ?>

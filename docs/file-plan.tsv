@@ -1321,7 +1321,7 @@ public/parent/devices.php	page	0	0.7	Trusted devices where your children can sig
 public/parent/escrow.php	page	4	4.x	Tutoring, eTutoring and mentoring payments held in escrow and released one delivered class at a time; raise a problem before a class is released
 public/parent/etutoring.php	page	2	2.4	eTutoring for each child: educators joined through a link, find a class by level band, live classes to pay for, monthly ratings, lessons and homework
 public/parent/index.php	page	0	0.8	Family overview: each child's week at a glance
-public/parent/mentoring.php	page	4	4.x	Premium one-to-one mentoring by approved top-tier tutors for special needs, gifted, exam-intensive and career mentoring, billed per hour
+public/parent/mentoring.php	page	4	4.x	Redirect to the specialists section of /parent/etutoring (PL-075)
 public/parent/reports.php	page	1	1.5	Study, MindGames and Olympiad reports for each child, with print and share links
 public/parent/tutors.php	page	4	4.x	Match your child with a top-appraised tutor for any exam, for 3 or 6 months
 public/parent/wellbeing.php	page	1	1.5	Screen time, bedtime and chat settings
@@ -1916,3 +1916,14 @@ database/seeds/demo/teaching_samples.sql	seed	3	3.x	Demo lesson plans for the te
 database/seeds/demo/authoring_samples.sql	seed	1	1.1	Demo author drafts, items in review and work to review
 tests/Unit/SubjectDiaryTest.php	test	1	1.2	Unit tests for the StudyMate subject diary
 tests/Unit/ConsoleFunctionsTest.php	test	2	2.x	Unit tests for includes/console_functions.php
+database/migrations/254_add_studymate_level_and_special_onboarding.sql	migration	4	4.x	Learner's StudyMate class category (studymate_level) and the special-kid onboarding table
+database/seeds/demo/specialist_onboarding.sql	seed	4	4.x	Demo specialist (specialist@demo), two special-needs programmes and onboarding samples in each state
+templates/partials/plan-for.php	template	0	0.9	Partial: class category and student age menus for a plan (pricing and cart)
+templates/partials/parent-specialists.php	template	4	4.x	Partial: specialists section of /parent/etutoring: special-kid onboarding, then programmes
+public/handlers/special-onboarding.php	handler	4	4.x	Special-kid onboarding: parent request and cancel; specialist schedule and complete
+public/specialist/index.php	page	4	4.x	Specialist home: onboarding and sessions at a glance
+public/specialist/onboarding.php	page	4	4.x	Specialist onboarding desk: book sessions, record evaluation and weekly schedule map
+public/specialist/mentees.php	page	4	4.x	Specialist mentees: searchable list with hours used and growth-plan links
+lang/en/onboarding.php	lang	4	4.x	Copy for the special-kid onboarding
+lang/en/specialist.php	lang	4	4.x	Copy for the specialist dashboard
+tests/Unit/OnboardingFunctionsTest.php	test	4	4.x	Unit tests: onboarding slots, needs copy and the programme gate

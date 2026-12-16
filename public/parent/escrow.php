@@ -12,7 +12,7 @@ dashboard_page('/parent/escrow', function (array $user): void {
     $holds = escrow_holds_for_payer($user['id']); ?>
   <section class="panel"><h2 class="panel__title"><?= e(t('escrow.family_title')) ?></h2><p class="muted"><?= e(t('escrow.family_lead', ['hours' => (int) config('payments.escrow.dispute_hours', 48)])) ?></p>
     <?php if ($holds === []): ?><p class="muted"><?= e(t('escrow.family_none')) ?></p>
-      <p><a class="btn btn--primary" href="/parent/tutors"><?= e(t('escrow.find_tutor')) ?></a> <a class="btn btn--secondary" href="/parent/mentoring"><?= e(t('escrow.find_mentor')) ?></a></p><?php endif; ?></section>
+      <p><a class="btn btn--primary" href="/parent/tutors"><?= e(t('escrow.find_tutor')) ?></a> <a class="btn btn--secondary" href="/parent/etutoring#specialists"><?= e(t('escrow.find_mentor')) ?></a></p><?php endif; ?></section>
   <?php foreach ($holds as $h): $entries = escrow_entries($h['id']); ?>
     <section class="panel"><h2 class="panel__title"><?= e(t('escrow.sources.' . $h['source_type'])) ?> · <?= e((string) $h['learner_name']) ?> — <?= e($h['tutor_name']) ?></h2>
       <p><?= e(t('escrow.family_summary', ['paid' => format_money((int) $h['total_minor']), 'held' => format_money(escrow_held_minor($h)), 'back' => format_money((int) $h['refunded_minor'])])) ?>

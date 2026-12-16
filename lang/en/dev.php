@@ -26,6 +26,8 @@ return [
     ],
     'walk_title' => 'Walkthroughs', 'walk_flow' => 'Flow', 'walk_steps' => 'Who and where', 'walk_see' => 'What you should see',
     'walks' => [
+        ['Special-kid onboarding (PL-075)', 'parent@ → eTutoring → Specialists → ask for onboarding; specialist@ → Specialist → Onboarding → Book, then Record the result', 'Waiting → Booked → Done; special-needs programmes open for that child'],
+        ['StudyMate class category', 'learner@ → StudyMate; /pricing → choose a class category and age, then a plan', 'Only the learner\'s own category opens; the others show a lock'],
         ['Escrow, family side', 'parent@ → Payments held', 'Money held, classes released, Raise a problem'],
         ['Deliver and release', 'tutor@ → Sessions → complete with notes; finance@ → Escrow → Release due classes', 'Releasing soon, then a pending payout'],
         ['Pay educators', 'finance@ → Payouts → Approve; admin@ → Payouts to send → Send', 'Pending → Approved → Paid (the approver cannot send)'],

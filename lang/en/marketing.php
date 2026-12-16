@@ -536,6 +536,15 @@ return [
         ],
         'currency' => ['label' => 'Show prices in', 'note' => 'Approximate amounts at rates set on {date}. You always pay in naira (₦) through Paystack.'],
         'tenure' => ['label' => 'Access period', 'month' => 'Monthly', 'three' => '3 months', 'six' => '6 months (−10%)', 'twelve' => '12 months (−20%)'],
+        // "Plan for" menus after the access period (PL-075, partials/plan-for.php)
+        'for' => [
+            'title' => 'Who is the plan for?',
+            'level' => 'Class category', 'level_any' => 'Choose a class category',
+            'age' => 'Student’s age', 'age_any' => 'Choose an age', 'age_n' => 'Age {n}', 'ages' => 'ages {min}–{max}',
+            'show' => 'Show',
+            'hint' => 'A StudyMate plan opens one class category: the student sees only that category’s subjects. Choosing an age picks the usual category; you can change it.',
+            'for_line' => 'For: {who}',
+        ],
         'individual' => 'For one learner', 'bulk' => 'For families, teachers and schools',
         'compare' => 'Compare all plans, including family and school plans',
         'free_note' => 'Just want to try IQSkool first?', 'free_link' => 'Start free, with a limited launch offer →',

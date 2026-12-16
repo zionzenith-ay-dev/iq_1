@@ -14,7 +14,7 @@ dashboard_page('/learn', function (array $user): void {
         return;
     }
     $plan = learner_plan($profile['id']);
-    $level = sm_level_for_band($profile['band']);
+    $level = sm_learner_level($profile);
     $levelRow = curriculum_level($level);
     $week = report_study($profile, 7)['totals'];
     $mastered = sm_mastered_count($profile['id']);

@@ -27,7 +27,7 @@ records and dates (bookings, sessions and activity are relative to the day you r
 
 | Way | Where | When to use it |
 |---|---|---|
-| **Role buttons** | `/login` → **Developers** (small link at the bottom) → `/dev`: **Student, Parent, Tutor, Teacher, School, Admin** | Fastest: one click, you land on that role's home |
+| **Role buttons** | `/login` → **Developers** (small link at the bottom) → `/dev`: **Student, Parent, Tutor, Teacher, School, Specialist, Admin** | Fastest: one click, you land on that role's home |
 | **Switch role bar** | Inside the app, top of every page, only in a session started by a demo sign-in: **You are the demo … · switch role** | Jump between roles while testing a flow (e.g. parent pays → tutor sees the learner) |
 | **All demo accounts** | `/dev/login` (from the developer hub) | Every account below, the demo children, and the two Paystack demo families |
 | **Real sign-in** | `/login` with email + `IQSkool-Demo-2026` | Testing the real form, lockouts, the staff 2FA step |
@@ -55,6 +55,7 @@ authenticator app.
 | `parent@demo.iqskool.com` | `/parent` | Ngozi, parent of Tolu and Ada; has a live-tutoring booking held in escrow |
 | `teacher@demo.iqskool.com` | `/teach` | Teacher at Demo Academy; also a parent (shows the role switcher); sample lesson plans, assignments and a lesson in review |
 | `tutor@demo.iqskool.com` | `/tutor` | Amina, **Platinum** tutor, approved **mentor** with three mentoring programmes, a mentee (Tolu) and a growth plan |
+| `specialist@demo.iqskool.com` | `/specialist` | Halima, **Platinum** tutor approved as a **special-needs specialist**: the onboarding desk (Tolu done, Ada booked, Kemi waiting), two special-needs programmes |
 | `leadtutor@demo.iqskool.com` | `/teach` | IQSkool lead tutor: teacher of every IQSkool Academy class |
 | `school@demo.iqskool.com` | `/school` | Admin of Demo Academy, Lagos |
 | `club@demo.iqskool.com` | `/school` | Lead of Demo Coding & Chess Club |

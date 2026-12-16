@@ -162,3 +162,35 @@
     });
   });
 })();
+
+/*
+ * "Plan for" menus (PL-075, partials/plan-for.php on /pricing and /cart): choosing the student's age picks the class
+ * category for that age; on /pricing the choice is copied into every "Choose this plan" form, so no reload is needed
+ * (without JavaScript the "Show" button reloads /pricing?level=&age=).
+ */
+(function () {
+  'use strict';
+  document.querySelectorAll('.plan-for__fields').forEach(function (box) {
+    var level = box.querySelector('[data-plan-level]');
+    var age = box.querySelector('[data-plan-age]');
+    if (!level || !age) { return; }
+    var form = box.closest('[data-plan-for]');
+    function sync() {
+      if (!form) { return; }
+      document.querySelectorAll('[data-plan-for-level]').forEach(function (i) { i.value = level.value; });
+      document.querySelectorAll('[data-plan-for-age]').forEach(function (i) { i.value = age.value; });
+    }
+    age.addEventListener('change', function () {
+      var opt = age.options[age.selectedIndex];
+      var want = opt ? opt.getAttribute('data-level') : '';
+      if (want && level.value !== want) { level.value = want; }
+      sync();
+    });
+    level.addEventListener('change', sync);
+    if (form) {
+      var go = form.querySelector('[data-plan-for-go]');
+      if (go) { go.hidden = true; }
+      form.addEventListener('submit', function (e) { e.preventDefault(); sync(); });
+    }
+  });
+})();

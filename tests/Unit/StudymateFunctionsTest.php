@@ -68,6 +68,24 @@ final class StudymateFunctionsTest extends TestCase
         $this->assertSame('Time', $t['title']);
     }
 
+    public function test_class_category_for_age_and_level_lock(): void
+    {
+        $this->assertSame('elementary', sm_level_for_age(4));
+        $this->assertSame('elementary', sm_level_for_age(10));
+        $this->assertSame('middle-school', sm_level_for_age(11));
+        $this->assertSame('high-school', sm_level_for_age(16));
+        $this->assertSame('a-level', sm_level_for_age(19));
+        $this->assertNull(sm_level_param('university'));
+        $this->assertSame('a-level', sm_level_param('a-level'));
+        $teen = ['band' => 'teen', 'studymate_level' => null];
+        $this->assertSame('middle-school', sm_learner_level($teen), 'no choice: the band decides');
+        $chosen = ['band' => 'teen', 'studymate_level' => 'high-school'];
+        $this->assertSame('high-school', sm_learner_level($chosen), 'the category bought with the plan wins');
+        $this->assertTrue(sm_level_open($chosen, 'high-school'));
+        $this->assertFalse(sm_level_open($chosen, 'middle-school'), 'other categories are locked');
+        $this->assertTrue(sm_level_open(null, 'a-level'), 'staff previews have no profile');
+    }
+
     public function test_band_to_level(): void
     {
         $this->assertSame('elementary', sm_level_for_band('little'));

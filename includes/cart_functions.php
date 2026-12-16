@@ -18,6 +18,9 @@ const CART_MAX_ITEMS = 12;
 const CART_PLANS = ['plan.pro', 'plan.elite', 'plan.genius', 'bulk.family', 'bulk.family_plus'];
 /** Cart plans that cover several children (checkout asks which children, and which child the TechKids courses are for). */
 const CART_FAMILY_PLANS = ['bulk.family', 'bulk.family_plus'];
+/** Student ages the pricing page's "Plan for" menu offers (PL-075). */
+const CART_AGE_MIN = 4;
+const CART_AGE_MAX = 19;
 
 /**
  * The cart as stored in the session: ['courses' => [slug, …], 'plan' => code|null,
@@ -27,7 +30,7 @@ function cart(): array
 {
     if (session_status() !== PHP_SESSION_ACTIVE) {
         if (!isset($_COOKIE[(string) config('security.session_name')])) {
-            return ['courses' => [], 'plan' => null, 'items' => []];   // no session yet: an empty cart (and no session is started)
+            return ['courses' => [], 'plan' => null, 'items' => [], 'for' => ['level' => null, 'age' => null]];   // no session yet: an empty cart (and no session is started)
         }
         session_boot();
     }
@@ -41,13 +44,16 @@ function cart(): array
                                                       'hours' => isset($it['hours']) ? (int) $it['hours'] : null];
         }
     }
-    return ['courses' => $courses, 'plan' => $plan, 'items' => array_values($items)];
+    $for = (array) ($c['for'] ?? []);
+    $age = isset($for['age']) && is_int($for['age']) && $for['age'] >= CART_AGE_MIN && $for['age'] <= CART_AGE_MAX ? $for['age'] : null;
+    return ['courses' => $courses, 'plan' => $plan, 'items' => array_values($items), 'for' => ['level' => sm_level_param($for['level'] ?? null), 'age' => $age]];
 }
 
 function cart_save(array $cart): void
 {
     session_boot();
-    $_SESSION['cart'] = ['courses' => array_values($cart['courses']), 'plan' => $cart['plan'], 'items' => array_values($cart['items'] ?? [])];
+    $_SESSION['cart'] = ['courses' => array_values($cart['courses']), 'plan' => $cart['plan'], 'items' => array_values($cart['items'] ?? []),
+                         'for' => $cart['for'] ?? ['level' => null, 'age' => null]];
 }
 
 /** Number of things in the cart (courses, other items and the plan). */
@@ -168,16 +174,56 @@ function cart_remove_course(string $slug): void
     cart_save($c);
 }
 
-/** Choose the plan (null removes it). False for a plan that cannot go in the cart. */
-function cart_set_plan(?string $code): bool
+/**
+ * Choose the plan (null removes it). False for a plan that cannot go in the cart. $level and $age (PL-075) say who the
+ * plan is for: the class category (elementary, middle-school, high-school, a-level) and the student's age; with only an
+ * age, the category for that age is used. Checkout keeps the category on the child's profile (cart_apply_level()).
+ */
+function cart_set_plan(?string $code, ?string $level = null, ?int $age = null): bool
 {
     if ($code !== null && !in_array($code, CART_PLANS, true)) {
         return false;
     }
     $c = cart();
     $c['plan'] = $code;
+    $age = $age !== null && $age >= CART_AGE_MIN && $age <= CART_AGE_MAX ? $age : null;
+    $level = sm_level_param($level) ?? ($age !== null ? sm_level_for_age($age) : null);
+    if ($code === null) {
+        $c['for'] = ['level' => null, 'age' => null];
+    } elseif ($level !== null || $age !== null) {
+        $c['for'] = ['level' => $level, 'age' => $age];
+    }
     cart_save($c);
     return true;
+}
+
+/**
+ * At checkout: the single-learner plan in the cart is for this child, so keep the class category chosen on /pricing on the
+ * child's profile (their StudyMate then opens that category). Family plans cover several children of different ages,
+ * so each child keeps their own category. Does nothing when no category was chosen.
+ */
+function cart_apply_level(array $cart, string $learnerId): void
+{
+    $level = $cart['for']['level'] ?? null;
+    $plan = $cart['plan'] ?? null;
+    if ($level !== null && $learnerId !== '' && is_string($plan) && !in_array($plan, CART_FAMILY_PLANS, true)) {
+        sm_set_learner_level($learnerId, $level);
+    }
+}
+
+/** "Elementary · age 8" for the cart and checkout, or '' when nothing was chosen. */
+function cart_for_label(array $cart): string
+{
+    $level = $cart['for']['level'] ?? null;
+    $age = $cart['for']['age'] ?? null;
+    $parts = [];
+    if ($level !== null) {
+        $parts[] = t("etutor.level_$level");
+    }
+    if ($age !== null) {
+        $parts[] = t('marketing.pricing.for.age_n', ['n' => $age]);
+    }
+    return implode(' · ', $parts);
 }
 
 function cart_clear(): void

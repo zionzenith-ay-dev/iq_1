@@ -316,6 +316,37 @@
 
 ---
 
+#### PL-075 — Class category and age on pricing, StudyMate for the learner's category only, specialists under eTutoring with a compulsory special-kid onboarding, specialist dashboard, premium course and resource lists
+
+**Prompt (verbatim):**
+
+> on the pricing page after the (3 months   6 months (−10%)  12 months (−20%)) - can you add the classategory dropdown and the age of student 
+>
+> Specialist nav in dashboard is under etutor page as the last session on the etutor page.
+>
+> dashbaord studymate page should have only the content for the student category only (elementary or any of the others only ) - disable the others not subsribed for )
+>
+> add specialist dashboard and demo account to developer dashboard. 
+> then ensure the special kids sessions cover a compulsory "specal kid onboarding" with parents and kid - for evaluation and schedule mapping e.g adh, , dyslexia, dyscalculia, .... then followed by other special contact offers for subject specific or general learning training.
+>
+> Now ensure the course list sectionin the dashboard is well arranged in a premium professional way and that all long list of items like resource list for tutor are well aranged and resented for efficient usage
+
+**Interpretation and assumptions**
+- "Class category" = the StudyMate level (Elementary, Middle School, High School, A-Level), each shown with its usual ages. "Age of student" = 4–19. Choosing an age picks the matching category. The choice goes with the plan into the cart and, at checkout of a single-learner plan, onto the child's profile (`prf_learner_profiles.studymate_level`, migration 254). Family plans cover several children, so each child keeps their own category.
+- "Only the content for the student category" = the learner's StudyMate shows only their own category (the one bought, else the one for their age band). The other categories show as locked tabs; their subject, lesson and placement pages say they are not in the learner's subscription.
+- "Specialist nav under the eTutor page as the last section" = the parent's Mentoring page is now the last section of `/parent/etutoring` (`#specialists`); `/parent/mentoring` redirects there and is no longer in the sidebar.
+- "Specialist dashboard" = a new Specialist role for approved mentors with the special-needs specialism: home, onboarding desk and mentees list. It is not stored as a role; it is added at sign-in when the mentor approval allows it, so tutor@demo also gets it. A new demo account `specialist@demo.iqskool.com` is a one-click button on `/dev`.
+- "Compulsory special-kid onboarding" = parents ask for it with the child's needs (ADHD, dyslexia, dyscalculia, dysgraphia, dyspraxia, autism, speech and language, processing speed or memory, other) and free times. A specialist books a 60-minute video session with parent and child, then records an evaluation, the confirmed needs, a weekly schedule map (best times, sessions a week, minutes) and the next step: subject-specific support, general learning training or both. Special-needs programmes can only be booked after it. **The onboarding is free** — a product decision made here; it can be priced later.
+- "Premium course list" = `/courses` for educators: a hero with counts, a "Continue learning" strip, then all courses as cards with audience tabs, search, show and sort. "Long lists like the tutor resource list" = `/teach/resources`: kind tabs with counts, a filter bar, rows grouped by subject, 30 a page with page links.
+
+**Verification**
+- Migration 254 applied on MariaDB 11.8; `install.sql`, `schema.sql`, `upgrade.sql` and the data dictionary regenerated; demo seeds load (adds `specialist_onboarding.sql`).
+- PHPUnit (adds plan-for, category lock and onboarding tests), `smoke-test.php`, `auth-smoke.php` (adds the full onboarding flow, the programme gate before and after, the specialist pages, the category lock), `link-check.php`, Playwright E2E, lint, PHP-CS-Fixer, PHPStan, architecture check, docs drift, axe on the new and changed pages, full a11y scan.
+
+**Outputs:** see the commit messages after the PL-074 reply
+
+---
+
 #### PL-074 — Subscription modules in the menu, IQ-Chess and IQ-Word, more currencies, add to cart everywhere, one-off resources
 
 **Prompt (verbatim):**

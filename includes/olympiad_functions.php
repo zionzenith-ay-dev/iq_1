@@ -91,7 +91,7 @@ function ol_daily_answered(array $profile, string $date): ?array
 function ol_daily_submit(array $profile, int $choice): array
 {
     $date = gmdate('Y-m-d');
-    $q = ol_daily_question(sm_level_for_band((string) $profile['band']), $date);
+    $q = ol_daily_question(sm_learner_level($profile), $date);
     if ($q === null || ol_daily_answered($profile, $date) !== null) {
         return ['ok' => false];
     }
