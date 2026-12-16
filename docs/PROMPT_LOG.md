@@ -316,6 +316,25 @@
 
 ---
 
+#### PL-077 — Pricing banner back as before, premium plan cards
+
+**Prompt (verbatim):**
+
+> [screenshot of the earlier /pricing banner: "Subscription — StudyMate + MindGames" card, "+", "Premium add-ons — Pay only for the extras you choose" card] can you retain the pricing page as before in the image provided 
+>
+> now ensure th pricing page is now premium and attractive with professional design
+
+**Interpretation and assumptions**
+- "Retain as before in the image" = the two-card banner (subscription card and premium add-ons card with their titles, text and chips) is back exactly as in PL-075; the PL-076 slim strip is removed. The rest of PL-076 stays (4 features a plan, short copy, fee table with Show all).
+- "Premium and attractive" = plan cards are the same height with their buttons on one line; Pro has a "Recommended" badge (a recommendation, not a popularity claim) and sits slightly raised; every plan button is filled in its plan colour; the family/teacher/school column fills its height and is tidier; a "Good to know" trust row under the plans (secure Paystack checkout, no auto-renewal, one class category per learner, start free); the fee table has bolder course names and fees, lighter outline Select buttons and tighter rows.
+
+**Verification**
+- PHPUnit, Playwright E2E, `smoke-test.php`, `link-check.php`, lint, PHP-CS-Fixer, PHPStan, architecture check, docs drift, axe on all pricing views (light, and dark for contrast), screenshots on desktop and phone.
+
+**Outputs:** see the commit messages after the PL-076 reply
+
+---
+
 #### PL-076 — Shorter premium pricing page, Specialist in the demo role switch, greyed StudyMate categories, Q-Lang out of IQ Ninja, Chess, IQ Ninja sidebar group
 
 **Prompt (verbatim):**

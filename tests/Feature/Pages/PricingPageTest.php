@@ -135,7 +135,7 @@ final class PricingPageTest extends PageTestCase
         $this->assertStringContainsString('href="#course-fees"', $addons);
         $this->assertStringContainsString('href="#resource-prices"', $addons);
         $this->assertStringContainsString('src="/assets/js/pricing.js', $html);
-        $this->assertStringNotContainsString('class="pricing-guide"', $html, 'PL-076: less text — the slim strip and the add-on cards are enough');
+        $this->assertStringNotContainsString('class="pricing-guide"', $html, 'PL-076: less text — the banner and the add-on cards are enough');
         $this->assertStringContainsString('id="plans"', $html);
         $this->assertLabelsMatchFields($html);
     }
@@ -191,10 +191,10 @@ final class PricingPageTest extends PageTestCase
 
     public function test_page_is_short_and_scannable(): void
     {
-        // PL-076: a slim strip instead of two banner cards, at most four points a plan, and 8 course fees before "Show all"
+        // PL-076/077: the two banner cards stay (PL-077), at most four points a plan, and 8 course fees before "Show all"
         $this->needsDatabase();
         $html = $this->page('/pricing')['html'];
-        $this->assertStringContainsString('class="pricing-model pricing-model--slim"', $html);
+        $this->assertSame(2, substr_count($html, 'class="pricing-model__card '), 'the subscription and add-on cards');
         foreach (t_list('marketing.pricing.plans') as $code => $copy) {
             if ($code !== 'plan.free') {
                 $this->assertLessThanOrEqual(4, count($copy['features']), "$code lists at most four points");

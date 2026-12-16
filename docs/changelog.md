@@ -5,12 +5,17 @@
 
 ## Unreleased
 
+### Changed (PL-077)
+- **/pricing banner is back as before:** the "Subscription: StudyMate + MindGames" card and the "Premium add-ons" card with their text and chips (the PL-076 slim strip is gone).
+- **Premium plan cards:** equal heights with buttons in line, a "Recommended" badge on Pro, filled buttons in each plan colour, a tidier family/teacher/school column, and a "Good to know" row (secure Paystack checkout, no auto-renewal, one class category per learner, start free).
+- **Course fee table:** bolder names and fees, outline Select buttons, tighter rows.
+
 ### Added (PL-076)
 - **IQ Ninja hub** (`/play/ninja`) and an IQ Ninja group in the learner sidebar with Q-Maths Quest, Q-Code Quest, Word tiles and Word Grid under it, so MindGames is shorter. Dashboard items can now set `nav_top` and `parent` in `config/dashboards.json`.
 - **Specialist in the demo "switch role" bar:** one click signs in as specialist@demo and opens `/specialist`.
 
 ### Changed (PL-076)
-- **Pricing page slimmed:** one strip of "Every plan includes" and "Optional add-ons" chips instead of the banner, no "Who is it for?" guide, 4 features per plan, shorter copy, the fee table shows 8 rows with "Show all", prices full size.
+- **Pricing page slimmed:** (the strip was replaced by the original banner again in PL-077) no "Who is it for?" guide, 4 features per plan, shorter copy, the fee table shows 8 rows with "Show all", prices full size.
 - **Locked StudyMate categories are greyed** (not only disabled).
 - **Q-Lang is out of IQ Ninja** and the menu; the page is hidden.
 - **IQ-Chess is called Chess again.** The word game stays IQ-Word ("Sqrabble" was not used because it is too close to a trademark).

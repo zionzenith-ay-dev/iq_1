@@ -1128,13 +1128,7 @@
 @media (max-width: 640px) { .plan-for, .plan-for__field { width: 100%; } .plan-for__fields { width: 100%; } }
 
 /* Pricing, PL-076: calmer and easier to scan — slim "what's included" strip, one control bar, big prices, short fee table */
-.pricing-model--slim { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: var(--sp-3) var(--sp-4); margin: 0 0 var(--sp-6); padding: var(--sp-3) var(--sp-4); border: 1px solid var(--tabbar-border); border-radius: 20px; background: var(--c-bg); box-shadow: var(--shadow); }
 .pricing-model__group { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-2) var(--sp-3); }
-.pricing-model--slim .pricing-model__eyebrow { padding: 0; color: var(--c-muted); }
-.pricing-model--slim .pricing-model__chips li:not(:has(a)) { background: linear-gradient(135deg, #6d28d9, #db2777); color: #fff; }
-.pricing-model--slim .pricing-model__chips a { background: var(--tabbar-bg); border: 1px solid var(--tabbar-border); color: var(--c-text); }
-.pricing-model--slim .pricing-model__chips a:hover, .pricing-model--slim .pricing-model__chips a:focus-visible { border-color: var(--c-primary); }
-.pricing-model--slim .pricing-model__plus { width: 32px; height: 32px; margin: 0; font-size: 1.1rem; box-shadow: none; }
 .pricing-controls { padding: var(--sp-3); border: 1px solid var(--c-border); border-radius: 20px; background: var(--c-surface-2); }
 .price-card__price [data-money] { font-size: inherit; font-weight: inherit; letter-spacing: inherit; color: inherit; }
 .price-card__billed [data-money] { font-weight: 700; color: var(--c-text); }
@@ -1149,10 +1143,50 @@
 .fee-more__input:focus-visible ~ .fee-more .fee-more__btn { outline: 3px solid var(--c-focus, #7c3aed); outline-offset: 2px; }
 .fee-more__show .icon { width: 16px; height: 16px; }
 .fee-tabs__panel .section-head { margin-bottom: var(--sp-4); }
-.pricing-model--slim .pricing-model__chips li, .pricing-model--slim .pricing-model__chips a { padding: 6px 12px; font-size: .85rem; }
-.pricing-model--slim .pricing-model__eyebrow { font-size: .72rem; }
 .price-card__form .btn, .price-card__body > .btn { white-space: nowrap; }
 .price-card__price span:not([data-money]) { white-space: nowrap; }
 .plan-tabs .price-card__price { font-size: clamp(1.6rem, 2.4vw, 2rem); }
-.pricing-model--slim .pricing-model__group--add .pricing-model__chips li { padding: 0; background: none; }
 .plan-tabs .price-card__form .btn { padding-inline: var(--sp-3); font-size: .92rem; }
+
+/* Pricing, PL-077: premium finish — equal-height plan cards with buttons on one line, a Recommended badge,
+   a family column that fills its height, a trust row, and a lighter fee table */
+@media (min-width: 1000px) { .price-grid--row { align-items: stretch; } }
+.price-grid--row { margin-top: var(--sp-5); }
+.price-card__badge { left: 50%; right: auto; transform: translateX(-50%); background: linear-gradient(135deg, #facc15, #f59e0b); }
+.price-card--featured { transform: translateY(-6px); }
+.price-card--featured:hover { transform: translateY(-10px); }
+.plan-tabs .price-card--featured, .plan-tabs .price-card--featured:hover { transform: none; }
+.price-card__price { display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; column-gap: 6px; }
+.price-card__billed { flex-basis: 100%; }
+.price-card .checklist li { padding-block: 10px; }
+.price-card .checklist li::before { top: 10px; }
+.plan-tabs { display: flex; flex-direction: column; box-shadow: 0 1px 2px rgba(15, 23, 42, .06), 0 8px 24px rgba(15, 23, 42, .06); }
+.plan-tabs__panels { flex: 1; display: flex; flex-direction: column; }
+#group-family:checked ~ .plan-tabs__panels .plan-tabs__panel--family,
+#group-family-plus:checked ~ .plan-tabs__panels .plan-tabs__panel--family-plus,
+#group-teacher-pro:checked ~ .plan-tabs__panels .plan-tabs__panel--teacher-pro,
+#group-school:checked ~ .plan-tabs__panels .plan-tabs__panel--school { display: flex; flex: 1; }
+.plan-tabs__panel .price-card { flex: 1; width: 100%; }
+.plan-tabs .price-card__head { padding-block: var(--sp-4); }
+.plan-tabs .price-card__name { font-size: 1.25rem; }
+.plan-tabs .price-card__body { padding: var(--sp-4) var(--sp-3); }
+.plan-tabs .tabs-rule { display: none; }
+@media (max-width: 999px) { .price-card--featured, .price-card--featured:hover { transform: none; } }
+
+.pricing-trust { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: var(--sp-2) var(--sp-5); margin: var(--sp-6) 0 var(--sp-4); padding: var(--sp-3) var(--sp-4);
+  border: 1px solid var(--c-border); border-radius: var(--radius-pill, 999px); background: var(--c-surface); }
+.pricing-trust li { display: inline-flex; align-items: center; gap: 8px; font-size: .9rem; font-weight: 600; color: var(--c-text); }
+.pricing-trust .icon { width: 18px; height: 18px; color: #16a34a; flex: none; }
+@media (max-width: 640px) { .pricing-trust { border-radius: 20px; justify-content: flex-start; flex-direction: column; } }
+
+.fee-table tbody th a { color: var(--c-text); text-decoration: none; font-weight: 700; }
+.fee-table tbody th a:hover, .fee-table tbody th a:focus-visible { color: var(--c-primary); text-decoration: underline; }
+.fee-table .table td, .fee-table .table th { padding-block: 10px; vertical-align: middle; }
+.fee-table__select .btn--sm { min-height: 36px; padding: 6px 16px; font-size: .85rem; }
+.fee-table__select .btn--primary { background: var(--c-bg); color: var(--c-primary-strong); border: 1.5px solid currentColor; box-shadow: none; }
+.fee-table__select .btn--primary:hover, .fee-table__select .btn--primary:focus-visible { background: var(--c-primary-strong); border-color: var(--c-primary-strong); color: var(--c-primary-ink); }
+.fee-table .table td.fee-table__fee { font-weight: 800; font-size: 1rem; }
+.price-card--badged .price-card__head { padding-top: calc(var(--sp-5) + 10px); }
+.price-card--elite .btn--secondary { background: #6d28d9; border-color: #6d28d9; color: #fff; }
+.price-card--elite .btn--secondary:hover, .price-card--elite .btn--secondary:focus-visible { background: #5b21b6; border-color: #5b21b6; }
+.plan-tabs__legend { font-size: .72rem; }

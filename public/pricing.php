@@ -15,8 +15,8 @@
  *  - Resources (#resource-prices) — IQSkool's own eBooks, eWorkbooks, Ed-tools and software from rs_items (rh_catalogue()),
  *    each a one-off purchase with Add to cart, or "Included in <plan>". A Type filter and a Sort menu (?rtype=…&rsort=…)
  *    work without JavaScript; pricing.js filters and sorts in place and opens this tab for #resource-prices links.
- * PL-076: a slim strip says what every plan includes and links the add-ons; the long explanations were cut. The course
- * fee table shows 8 rows, then a Show all toggle (checkbox + label, no JavaScript needed).
+ * PL-077: the two-card banner (subscription + premium add-ons) is back above the plans. The course
+ * fee table shows 8 rows, then a Show all toggle. Pro carries a "Recommended" badge; a trust row sits under the plans (checkbox + label, no JavaScript needed).
  * Then the premium add-ons (#add-ons, PL-069): TechKids (jumps to the fee table), EdNet courses (a pop-up order form,
  * partials/offer-form.php in partials/modal.php) and the Resource Hub (jumps to the Resources tab, PL-074).
  * Then a short tutoring section (#tutoring): Get a Tutor per hour, eTutor group and private classes per month, and
@@ -62,14 +62,18 @@ public_page(['key' => 'pricing', 'title' => t('marketing.pricing.meta.title'), '
 <section class="section"><div class="container">
   <h1 class="visually-hidden"><?= e(t('marketing.pricing.title')) ?></h1>
   <div class="pricing-top"><?php view('partials/currency-picker', ['bare' => true, 'id' => 'currency-select-top']); ?></div>
-  <section class="pricing-model pricing-model--slim" aria-label="<?= e(t("$md.label")) ?>">
-    <div class="pricing-model__group">
-      <span class="pricing-model__eyebrow"><?= icon('repeat') ?> <?= e(t("$md.sub_eyebrow")) ?></span>
+  <section class="pricing-model" aria-label="<?= e(t("$md.label")) ?>">
+    <div class="pricing-model__card pricing-model__card--sub">
+      <p class="pricing-model__eyebrow"><?= icon('repeat') ?> <?= e(t("$md.sub_eyebrow")) ?></p>
+      <h2 class="pricing-model__title"><?= e(t("$md.sub_title")) ?></h2>
+      <p><?= e(t("$md.sub_text")) ?></p>
       <ul class="pricing-model__chips"><?php foreach (t_list("$md.sub_items") as $it): ?><li><?= icon($it['icon']) ?><?= e($it['text']) ?></li><?php endforeach; ?></ul>
     </div>
     <span class="pricing-model__plus" aria-hidden="true">+</span>
-    <div class="pricing-model__group pricing-model__group--add">
-      <span class="pricing-model__eyebrow"><?= icon('sparkle') ?> <?= e(t("$md.add_eyebrow")) ?></span>
+    <div class="pricing-model__card pricing-model__card--add">
+      <p class="pricing-model__eyebrow"><?= icon('sparkle') ?> <?= e(t("$md.add_eyebrow")) ?></p>
+      <h2 class="pricing-model__title"><?= e(t("$md.add_title")) ?></h2>
+      <p><?= e(t("$md.add_text")) ?></p>
       <ul class="pricing-model__chips"><?php foreach (t_list("$md.add_items") as $it): ?><li><a href="<?= e($it['url']) ?>"><?= icon($it['icon']) ?><?= e($it['text']) ?></a></li><?php endforeach; ?></ul>
     </div>
   </section>
@@ -91,7 +95,7 @@ public_page(['key' => 'pricing', 'title' => t('marketing.pricing.meta.title'), '
     <p class="plan-for__note field__hint"><?= icon('info') ?> <?= e(t('marketing.pricing.for.hint')) ?></p>
     <h2 class="visually-hidden"><?= e(t('marketing.pricing.individual')) ?> · <?= e(t('marketing.pricing.bulk')) ?></h2>
     <div class="price-grid price-grid--row" id="plans">
-      <?php foreach ($individual as $plan) { view('partials/price-card', ['plan' => $plan, 'featured' => $plan['code'] === 'plan.pro', 'for' => $for]); } ?>
+      <?php foreach ($individual as $plan) { view('partials/price-card', ['plan' => $plan, 'featured' => $plan['code'] === 'plan.pro', 'badge' => $plan['code'] === 'plan.pro' ? t('marketing.pricing.recommended') : null, 'for' => $for]); } ?>
       <?php if ($bulk !== []): ?>
       <fieldset class="plan-tabs">
         <legend class="plan-tabs__legend"><?= e(t('marketing.pricing.bulk')) ?></legend>
@@ -112,6 +116,9 @@ public_page(['key' => 'pricing', 'title' => t('marketing.pricing.meta.title'), '
       </fieldset>
       <?php endif; ?>
     </div>
+    <ul class="pricing-trust" aria-label="<?= e(t('marketing.pricing.trust.label')) ?>">
+      <?php foreach (t_list('marketing.pricing.trust.items') as $tr): ?><li><?= icon($tr['icon']) ?> <?= e($tr['text']) ?></li><?php endforeach; ?>
+    </ul>
     <p class="pricing-free"><?= icon('gift') ?> <?= e(t('marketing.pricing.free_note')) ?> <a href="/start"><?= e(t('marketing.pricing.free_link')) ?></a></p>
   <?php endif; ?>
 </div></section>
