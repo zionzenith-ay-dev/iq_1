@@ -674,7 +674,19 @@ if (db_available()) {
     check('home shows the course in progress', str_contains(get('/learn')['body'], 'Python Programming'));
     fresh_session();
     submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
-    check('Elite learner opens every topic', str_contains(get(sm_url('lesson', 'middle-school', 'mathematics', $subj['topics'][6]['code']))['body'], 'Worked example'));
+    $elite = db_one('SELECT id FROM prf_learner_profiles WHERE user_id = ?', [auth_find_user_by_email('learner@demo.iqskool.com')['id']]);
+    $mathsDone = sm_progress((string) $elite['id'], 'middle-school', 'mathematics');
+    db_exec("UPDATE sm_topic_progress SET lesson_done_at = NULL WHERE learner_id = ? AND level_code = 'middle-school' AND subject_code = 'mathematics' AND topic_code = ?",
+        [$elite['id'], $subj['topics'][5]['code']]);
+    $t6 = get(sm_url('lesson', 'middle-school', 'mathematics', $subj['topics'][6]['code']))['body'];
+    check('Elite learner is past the plan gate, but lessons open in diary order', !str_contains($t6, 'included in Pro') && str_contains($t6, 'Lessons open in diary order'));
+    $mk = fn (int $i) => ['level' => 'middle-school', 'subject' => 'mathematics', 'topic' => $subj['topics'][$i]['code']];
+    submit(sm_url('lesson', 'middle-school', 'mathematics', $subj['topics'][6]['code']), '/handlers/studymate-lesson-complete', $mk(6));
+    check('a lesson out of order cannot be marked read', (sm_progress((string) $elite['id'], 'middle-school', 'mathematics')[$subj['topics'][6]['code']]['lesson_done_at'] ?? null) === ($mathsDone[$subj['topics'][6]['code']]['lesson_done_at'] ?? null));
+    for ($i = 0; $i <= 5; $i++) {
+        submit(sm_url('lesson', 'middle-school', 'mathematics', $subj['topics'][$i]['code']), '/handlers/studymate-lesson-complete', $mk($i));
+    }
+    check('Elite learner opens the next lesson once the earlier ones are read', str_contains(get(sm_url('lesson', 'middle-school', 'mathematics', $subj['topics'][6]['code']))['body'], 'Worked example'));
     check('a learner who owns the Web Design add-on opens every module', str_contains(get('/learn/techkids/course?slug=web-design&m=5')['body'], 'Quick quiz'));
     check('an Elite plan alone does not open a course that was not added', !str_contains(get('/learn/techkids/course?slug=java&m=1')['body'], 'Quick quiz'));
     check('demo progress shows mastered topics', str_contains(get(sm_url('subject', 'middle-school', 'mathematics'))['body'], 'topics mastered'));

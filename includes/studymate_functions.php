@@ -191,7 +191,7 @@ function sm_subject_pct(array $subject, array $progress): int
 function sm_next_step(array $subject, array $progress, ?array $profile): ?array
 {
     foreach ($subject['topics'] as $i => $t) {
-        if (!sm_topic_has_content($t) || !sm_can_open($profile, $i, $subject)) {
+        if (!sm_topic_has_content($t) || !sm_can_open($profile, $i, $subject) || !sm_order_ok($subject, $i, $progress)) {
             continue;
         }
         $p = $progress[$t['code']] ?? null;
@@ -248,6 +248,11 @@ function sm_resolve(?array $profile, string $level, string $subject, string $top
     }
     if (!can(current_user(), 'studymate.topic', ['learner' => $profile['id'], 'index' => $i, 'subject' => $s])) {
         return ['ok' => false, 'error' => t(authz_has_consent($profile) ? 'learner.topic_locked' : 'learner.no_consent')];
+    }
+    $b = sm_order_blocker($s, $i, sm_progress((string) $profile['id'], $level, $subject));
+    if ($b !== null) {   // strict diary order: read the earlier lessons first
+        return ['ok' => false, 'error' => t('learner.diary_order_locked', ['topic' => $b['topic']['title'], 'term' => $b['term'], 'week' => $b['week']]),
+                'blocker' => $b, 'subject' => $s];
     }
     return ['ok' => true, 'subject' => $s, 'index' => $i, 'topic' => $t];
 }
@@ -722,7 +727,7 @@ function sm_roadmaps(array $profile): array
             }
             $state = sm_step_state($st, $progress);
             $done += $state === 'todo' ? 0 : 1;
-            $row = ['kind' => $st['kind'], 'topic' => $t, 'index' => $i, 'state' => $state, 'open' => sm_can_open($profile, $i, $s),
+            $row = ['kind' => $st['kind'], 'topic' => $t, 'index' => $i, 'state' => $state, 'open' => sm_can_open($profile, $i, $s) && sm_order_ok($s, $i, $progress),
                     'gap' => $rm['stage'] !== null && ($t['stage'] ?? $rm['stage']) !== $rm['stage'],
                     'url' => sm_url($st['kind'] === 'lesson' ? 'lesson' : 'practice', $rm['level_code'], $rm['subject_code'], $t['code'])];
             if ($state === 'todo' && $next === null) {
@@ -879,7 +884,7 @@ function sm_diary_position(array $subject, int $index): ?array
     return null;
 }
 
-/** A diary week's state for this learner: done (lesson read), next (the subject's next step), open, locked or soon. */
+/** A diary week's state for this learner: done (lesson read), next (the lesson to read now), open, waiting (an earlier lesson is unread), locked (plan) or soon. */
 function sm_diary_state(array $subject, array $week, array $progress, ?array $profile, ?int $nextIndex): string
 {
     $t = $week['topic'];
@@ -891,6 +896,9 @@ function sm_diary_state(array $subject, array $week, array $progress, ?array $pr
     }
     if (($progress[$t['code']]['lesson_done_at'] ?? null) !== null) {
         return 'done';
+    }
+    if (!sm_order_ok($subject, $week['index'], $progress)) {
+        return 'waiting';   // strict order: opens when the lesson before it is read
     }
     return $week['index'] === $nextIndex ? 'next' : 'open';
 }
@@ -907,4 +915,34 @@ function sm_diary_next(array $subject, array $diary, array $progress, ?array $pr
         }
     }
     return null;
+}
+
+/**
+ * Strict diary order (PL-072): the first earlier diary lesson (same stage) that has content and has not been read, or
+ * null when the lesson at $index may be opened. Lessons open one after another; each needs the one before it read.
+ * @return array{index:int, topic:array, term:int, week:int}|null
+ */
+function sm_order_blocker(array $subject, int $index, array $progress): ?array
+{
+    $stage = $subject['topics'][$index]['stage'] ?? null;
+    foreach (sm_diary($subject, $stage) as $term => $weeks) {
+        foreach ($weeks as $w) {
+            if ($w['kind'] !== 'topic') {
+                continue;
+            }
+            if ($w['index'] === $index) {
+                return null;
+            }
+            if (sm_topic_has_content($w['topic']) && ($progress[$w['topic']['code']]['lesson_done_at'] ?? null) === null) {
+                return ['index' => $w['index'], 'topic' => $w['topic'], 'term' => $term, 'week' => $w['week']];
+            }
+        }
+    }
+    return null;
+}
+
+/** True when every earlier diary lesson has been read, so this one may be opened. */
+function sm_order_ok(array $subject, int $index, array $progress): bool
+{
+    return sm_order_blocker($subject, $index, $progress) === null;
 }

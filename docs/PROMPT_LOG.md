@@ -316,6 +316,60 @@
 
 ---
 
+#### PL-072 — Strict diary order; Q-Word as the English vocabulary game; premium dashboards; new TechKids fees and levels
+
+**Prompt (verbatim):**
+
+> Enforce strict order.
+>
+> Use the word ""Scrabble" for "Q-Word" in Mindgames as nothing other than scrabble-en game is to build the vocabulary in english languate (more lanuages will come subsequently)
+>
+> Also ensure the content in the course and other pages in the dashboards are premium in design and professional for all users
+>
+> Update the tehkids lesson prices -----------------------------------------
+> Computer Literacy and Microsoft Office (Pro-1) —   25000
+> Scratch Programming (Pro-1) —  50000
+> Business Development and Entrepreneurship (Pro-1) — 50000
+> Python Programming (Pro-1) —  50000
+>
+> Web Design and Development (Pro-2) —  50000
+> App Design (UI/UX and prototyping) (Pro-2) —  50000
+> Digital Marketing for Young Entrepreneurs (Pro-2) —  50000
+> Mobile App Development (Pro-2) —  50000
+>
+> Data Analysis (Elite-1) —  60000
+> Graphics Design (Elite-1) —  60000
+> Media Production (video, audio, animation) (Elite-1) —  60000
+> Project Management (Elite-1) —  60000
+>
+> Computer Networking (Elite-2) —  70000
+> Java Programming (Elite-2) —  70000
+> IoT and Robotics (virtual and kits) (Elite-2) —  80000
+> Business Intelligence (Power BI-style dashboards) (Elite-2) —  80000
+> Game Development (Elite-2) —  80000
+>
+> AI Engineering (Genius) —  80000
+> Cloud Computing (Genius) —  80000
+> Cybersecurity (Genius) —  100000
+> Data Science (Genius) —  100000
+> System Administration (Linux and servers) (Genius) —  100000
+> Web3 (blockchain, smart contracts, dApps) (Genius) —  100000
+
+**Interpretation and assumptions**
+- "Enforce strict order" answers the question at the end of PL-071: diary lessons open one at a time. A lesson needs every earlier lesson in its diary (same class group) read; lessons without written content yet never block. The rule is checked on the server (`sm_resolve()` → `sm_order_blocker()`), so the lesson, practice and quiz pages and their handlers all refuse an out-of-order topic, and the "next topic" links follow it. The plan gate is unchanged and checked first.
+- "Scrabble": **not used.** Scrabble is a registered trademark (Hasbro in North America, Mattel elsewhere); naming IQSkool's game after it, or presenting the game as Scrabble, would use that brand without a licence. The game keeps its own name, **Q-Word**, and the copy now says what the client means: it is the English vocabulary word game, and more languages will follow. If the client gets a licence, the name is one line in `lang/en/play.php` and `lang/en/marketing.php`.
+- "Premium and professional for all users": a design pass in `dashboard.css`, scoped to the dashboard content area so it applies to every role's pages at once (stat cards, tables, outcome lists, shortcut cards, forms, empty states, hero panels), plus a real bug fix: the shortcut cards were squeezed by the word-game tile style.
+- Prices: the client's fees replace the market-based weekly formula. Pro-1/Pro-2/Elite-1/Elite-2/Genius are stored as tier + level (migration 251). Five courses change tier: Data Analysis, Graphics Design, Media Production and Project Management move to Elite; Mobile App Development moves to Pro. Courses are listed in the client's order. "Web Design and Development" is the existing course "Web Design (HTML, CSS, JavaScript)" and "Data Analysis" is "Data Analysis (spreadsheets to dashboards)"; titles are unchanged.
+
+**Verification**
+- Migration 251 applied; a fresh database migrated and seeded cleanly (23 courses, 9 at level 2).
+- PHPUnit (986 tests, new strict-order and level/fee tests), `auth-smoke.php` (new: an out-of-order lesson is refused and cannot be marked read; it opens once the earlier lessons are read), smoke test, link check, Playwright (17), PHPStan, CS fixer, lint, architecture check, docs drift and axe (now also /learn, rewards, TechKids, Q-Word, a lesson, /pricing, /techkids/courses and /cart).
+- Before and after screenshots of the learner, parent, tutor, teacher, admin and game-manager dashboards.
+
+**Outputs:** see the commits after `5313d1e`
+
+---
+
 #### PL-071 — Demo content for every role; mentoring for development; lessons start from the subject diary
 
 **Prompt (verbatim):**

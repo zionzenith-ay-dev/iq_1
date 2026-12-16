@@ -116,13 +116,13 @@ body.dash { background: var(--c-surface); min-height: 100vh; }
 .chip--step { background: var(--c-bg); color: var(--c-text); border: 1px solid var(--c-border); white-space: normal; }
 .section-title { font-size: var(--fs-lg); margin: var(--sp-5) 0 var(--sp-3); }
 .stat__hint { margin: 0; font-size: var(--fs-sm); }
-.tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: var(--sp-3); }
-.tile { display: flex; gap: var(--sp-3); align-items: flex-start; padding: var(--sp-4); border-radius: 14px; background: var(--c-bg); border: 1px solid var(--c-border);
+.nav-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: var(--sp-3); }
+.nav-tile { display: flex; gap: var(--sp-3); align-items: flex-start; padding: var(--sp-4); border-radius: 14px; background: var(--c-bg); border: 1px solid var(--c-border);
   color: var(--c-text); text-decoration: none; transition: border-color .15s, transform .15s var(--ease), box-shadow .15s; }
-.tile:hover { border-color: var(--c-primary); transform: translateY(-2px); box-shadow: var(--shadow); }
-.tile span { display: grid; gap: 2px; min-width: 0; }
-.tile small { font-size: var(--fs-sm); }
-.tile__icon { display: grid !important; place-items: center; width: 40px; height: 40px; border-radius: 12px; flex: none;
+.nav-tile:hover { border-color: var(--c-primary); transform: translateY(-2px); box-shadow: var(--shadow); }
+.nav-tile span { display: grid; gap: 2px; min-width: 0; }
+.nav-tile small { font-size: var(--fs-sm); }
+.nav-tile__icon { display: grid !important; place-items: center; width: 40px; height: 40px; border-radius: 12px; flex: none;
   background: rgba(219,46,154,.1); color: var(--c-primary-strong); }
 .feature-list { list-style: none; margin: 0 0 var(--sp-5); padding: 0; display: grid; gap: var(--sp-2); }
 .feature-list__item { display: flex; align-items: center; gap: var(--sp-3); padding: var(--sp-3) var(--sp-4); background: var(--c-bg); border: 1px solid var(--c-border); border-radius: 12px; }
@@ -204,3 +204,61 @@ body.dash { background: var(--c-surface); min-height: 100vh; }
 .dev-guide h2 { margin-top: var(--sp-6); } .dev-guide h3, .dev-guide h4 { margin-top: var(--sp-5); }
 .dev-guide blockquote { margin: var(--sp-3) 0; padding-left: var(--sp-4); border-left: 4px solid var(--c-border); color: var(--c-muted); }
 .sidebar__lock { padding: var(--sp-3) var(--sp-4); }
+
+/* ---------------------------------------------------------------------------------------------------------------
+ * Premium polish for every dashboard page (PL-072). Scoped to .dash__content so the public site is unchanged.
+ * --------------------------------------------------------------------------------------------------------------- */
+.dash__content .panel { border-radius: 18px; padding: clamp(var(--sp-4), 2.4vw, var(--sp-6)); box-shadow: 0 1px 2px rgba(15, 23, 42, .04), 0 10px 30px -18px rgba(15, 23, 42, .18); }
+.dash__content .panel__title { display: flex; align-items: center; gap: var(--sp-2); letter-spacing: -.01em; }
+.dash__content .panel__title .icon { color: var(--c-primary-strong); }
+.dash__content .panel__title + .muted, .dash__content .panel__title + p { margin-top: 0; }
+
+/* Stat cards: equal widths with no gaps on the last row, a quiet accent and calm numbers. */
+.dash__content .stats { display: flex; flex-wrap: wrap; gap: var(--sp-3); }
+.dash__content .stats > .stat { flex: 1 1 11.5rem; }
+.dash__content .stats--small > .stat { flex-basis: 9rem; }
+.dash__content .stat { position: relative; overflow: hidden; border-radius: 14px; padding: var(--sp-4) var(--sp-4) var(--sp-3) calc(var(--sp-4) + 4px);
+  background: linear-gradient(180deg, var(--c-bg), var(--c-surface)); }
+.dash__content .stat::before { content: ''; position: absolute; inset: 0 auto 0 0; width: 4px; background: linear-gradient(180deg, var(--c-primary), var(--c-accent)); opacity: .85; }
+.dash__content .stat__label { font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; }
+.dash__content .stat__value { font-variant-numeric: tabular-nums; letter-spacing: -.02em; line-height: 1.15; }
+.dash__content .panel > .stats, .dash__content .stats + .panel, .dash__content .stats + section { margin-top: var(--sp-4); }
+.dash__content > .stats { margin-bottom: var(--sp-5); }
+
+/* Tables: quiet header, row hover, comfortable rhythm. */
+.dash__content .table { font-size: var(--fs-sm); }
+.dash__content .table thead th { font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; color: var(--c-muted); background: var(--c-surface); border-bottom: 1px solid var(--c-border); }
+.dash__content .table thead th:first-child { border-top-left-radius: 10px; } .dash__content .table thead th:last-child { border-top-right-radius: 10px; }
+.dash__content .table tbody tr { transition: background-color .12s; }
+.dash__content .table tbody tr:hover { background: var(--c-surface); }
+.dash__content .table tbody tr:last-child > * { border-bottom: 0; }
+
+/* Lists of outcomes and features: two columns on wide screens, lighter cards. */
+.dash__content .feature-list { grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); }
+.dash__content .feature-list__item { background: var(--c-surface); border-color: transparent; }
+.dash__content .feature-list__item > .icon { flex: none; width: 22px; height: 22px; padding: 3px; border-radius: 50%; background: rgba(21, 128, 61, .12); }
+
+/* Row cards and subject cards: hover lift and clearer edges. */
+.dash__content .row-card { border-radius: 14px; transition: border-color .15s, box-shadow .15s; }
+.dash__content .row-card:hover { border-color: color-mix(in srgb, var(--c-primary) 35%, var(--c-border)); box-shadow: 0 6px 20px -14px rgba(15, 23, 42, .35); }
+.dash__content .subject-card { transition: border-color .15s, box-shadow .15s, transform .15s var(--ease); }
+.dash__content .subject-card:hover { transform: translateY(-2px); }
+
+/* Shortcut tiles: the "continue" tile reads as one clear call to action. */
+.nav-tile.is-locked { background: var(--c-surface); border-style: dashed; } .nav-tile.is-locked strong { color: var(--c-muted); }
+li.nav-tile:hover { transform: none; box-shadow: none; border-color: var(--c-border); }
+.nav-tile strong { font-size: var(--fs-md); }
+.dash__content .panel > .nav-tile { position: relative; align-items: center; padding: var(--sp-4) var(--sp-5); background: linear-gradient(120deg, rgba(219, 46, 154, .07), rgba(245, 158, 11, .06)); }
+.dash__content .panel > .nav-tile::after { content: '→'; margin-left: auto; font-size: 1.3rem; color: var(--c-primary-strong); transition: transform .15s var(--ease); }
+.dash__content .panel > .nav-tile:hover::after { transform: translateX(4px); }
+
+/* Forms inside panels: labels a touch stronger, actions spaced from the last field. */
+.dash__content .form .field > label { font-weight: 700; }
+.dash__content .form-actions { margin-top: var(--sp-4); }
+
+/* Empty states: softer and centred. */
+.dash__content .empty-state { background: var(--c-surface); border-width: 1px; border-radius: 14px; }
+
+/* Hero panels: room to breathe. */
+.dash__content .panel--hero { padding: clamp(var(--sp-5), 3vw, var(--sp-7)); }
+.dash__content .panel--hero .panel__title { font-size: clamp(1.5rem, 2.4vw, 2rem); }

@@ -97,10 +97,10 @@ rows=[]
 for i,(slug,title,lo,hi,tier) in enumerate(sc.TECHKIDS_COURSES,1):
     weeks,rt,outs,mods,projs=TK[slug]
     summ=outs[0].rstrip(".")+"; "+outs[1][0].lower()+outs[1][1:].rstrip(".")+"."
-    rows.append((U("course:"+slug),slug,title,summ,CAT[slug],tier,lo,hi,weeks,rt,"published",i*10))
-W(R+"tk_courses.sql",head("reference/tk_courses.sql","TechKids courses (23; tiers and ages proposed — confirm per course)","1.3")+
-  upsert("tk_courses",["id","slug","title","summary","category","tier","min_age","max_age","duration_weeks","runtime","status","sort_order"],rows,
-   ["title","summary","category","tier","min_age","max_age","duration_weeks","runtime","status","sort_order"]))
+    rows.append((U("course:"+slug),slug,title,summ,CAT[slug],tier,sc.TECHKIDS_LEVELS[slug],lo,hi,weeks,rt,"published",i*10))
+W(R+"tk_courses.sql",head("reference/tk_courses.sql","TechKids courses (23; tiers and levels set by the client 16 Dec 2026, ages proposed)","1.3")+
+  upsert("tk_courses",["id","slug","title","summary","category","tier","level","min_age","max_age","duration_weeks","runtime","status","sort_order"],rows,
+   ["title","summary","category","tier","level","min_age","max_age","duration_weeks","runtime","status","sort_order"]))
 # exams
 EXD={"common-entrance":("National Common Entrance Examination (NCEE)","Primary 6 leavers","Objective (multiple choice)",False),
  "bece":("Basic Education Certificate Examination","JSS 3 candidates","Objective + theory",False),

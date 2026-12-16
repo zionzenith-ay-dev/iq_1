@@ -485,6 +485,7 @@ a.card:hover { border-color: var(--c-primary); }
 .diary-week--next { border-color: var(--c-primary); box-shadow: 0 0 0 1px var(--c-primary); }
 .diary-week--done .diary-week__no { color: var(--c-success); }
 .diary-week--revision, .diary-week--test { background: var(--c-surface-2); border-style: dashed; }
+.diary-week--waiting, .diary-week--locked { background: var(--c-surface); } .diary-week--waiting .diary-week__body strong, .diary-week--locked .diary-week__body strong { color: var(--c-muted); }
 .diary-nav { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-3); margin-top: var(--sp-4); }
 .diary-nav a, .diary-nav .is-locked { display: grid; gap: 2px; padding: var(--sp-3); border: 1px solid var(--c-border); border-radius: var(--radius); text-decoration: none; color: var(--c-text); }
 .diary-nav a:hover { border-color: var(--c-primary); }

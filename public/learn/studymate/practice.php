@@ -65,7 +65,7 @@ dashboard_page('/learn/studymate/practice', function (array $user): void {
       <?php if ($result && sm_topic_has_quiz($tp)): ?><p class="callout"><?= e(t('learner.quiz_after_practice')) ?> <a href="<?= e(sm_url('quiz', $level, $subject, $topic)) ?>"><?= e(t('learner.open_quiz')) ?></a></p><?php endif; ?>
       <div class="form-actions"><button class="btn btn--primary" type="submit"><?= e(t($result ? 'learner.try_again' : 'learner.check')) ?></button>
         <?php if ($result && $round < $rounds): ?><a class="btn btn--secondary" href="<?= e($roundUrl($round + 1)) ?>"><?= e(t('learner.round_next')) ?></a><?php endif; ?>
-        <?php if ($result && $result['mastered'] && $nextTopic && sm_topic_has_content($nextTopic) && sm_can_open($profile, $r['index'] + 1, $s)): ?>
+        <?php if ($result && $result['mastered'] && $nextTopic && sm_topic_has_content($nextTopic) && sm_can_open($profile, $r['index'] + 1, $s) && sm_order_ok($s, $r['index'] + 1, sm_progress((string) $profile['id'], $level, $subject))): ?>
           <a class="btn btn--secondary" href="<?= e(sm_url('lesson', $level, $subject, $nextTopic['code'])) ?>"><?= e(t('learner.next_topic')) ?>: <?= e($nextTopic['title']) ?></a><?php endif; ?>
         <a class="btn btn--ghost" href="<?= e($back) ?>"><?= e(t('learner.back_subject', ['subject' => $s['title']])) ?></a></div>
     </form>

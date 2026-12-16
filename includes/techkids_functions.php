@@ -107,7 +107,7 @@ function techkids_course_image(string $slug): array
 /** Published courses, optionally filtered by tier, age and category. */
 function techkids_courses(?string $tier = null, ?int $age = null, ?string $category = null): array
 {
-    $sql = 'SELECT slug, title, summary, category, tier, min_age, max_age, duration_weeks, runtime, photo_url, ' . TECHKIDS_FEE_SQL . " FROM tk_courses WHERE status = 'published'";
+    $sql = 'SELECT slug, title, summary, category, tier, level, min_age, max_age, duration_weeks, runtime, photo_url, ' . TECHKIDS_FEE_SQL . " FROM tk_courses WHERE status = 'published'";
     $params = [];
     if ($tier !== null && in_array($tier, TECHKIDS_TIERS, true)) {
         $sql .= ' AND tier = ?';
@@ -124,6 +124,14 @@ function techkids_courses(?string $tier = null, ?int $age = null, ?string $categ
     return db_all($sql . ' ORDER BY sort_order, title', $params);
 }
 
+/** The course's tier and level as the client names them: "Pro-1", "Pro-2", "Elite-1", "Elite-2", "Genius" (PL-072). */
+function techkids_level_label(array $course): string
+{
+    $tier = (string) ($course['tier'] ?? '');
+    $name = t('common.tiers.' . $tier);
+    return $tier === 'genius' || !isset($course['level']) ? $name : t('common.tier_level', ['tier' => $name, 'level' => (int) $course['level']]);
+}
+
 /** A course fee in kobo as "₦13,500"; '' when the course has no fee in the price book. */
 function techkids_fee_label(mixed $feeMinor): string
 {
@@ -132,7 +140,7 @@ function techkids_fee_label(mixed $feeMinor): string
 
 function techkids_course(string $slug): ?array
 {
-    return db_one('SELECT slug, title, summary, category, tier, min_age, max_age, duration_weeks, runtime, ' . TECHKIDS_FEE_SQL . " FROM tk_courses WHERE slug = ? AND status = 'published'", [$slug]);
+    return db_one('SELECT slug, title, summary, category, tier, level, min_age, max_age, duration_weeks, runtime, ' . TECHKIDS_FEE_SQL . " FROM tk_courses WHERE slug = ? AND status = 'published'", [$slug]);
 }
 
 /** Outline sections from content/techkids/<slug>/README.md (outcomes, modules, projects). */

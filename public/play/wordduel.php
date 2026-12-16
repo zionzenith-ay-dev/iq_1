@@ -24,6 +24,7 @@ dashboard_page('/play/wordduel', function (array $user): void {
   <section class="panel"><p class="eyebrow"><a href="/play"><?= e(t('play.back_hub')) ?></a></p>
     <h2 class="panel__title"><?= icon('grid') ?> <?= e(t('play.wd_title')) ?></h2>
     <p class="muted"><?= e(t('play.wd_lead', ['bonus' => WG_ALL_TILES_BONUS, 'rounds' => WD_ROUNDS])) ?></p>
+    <p><span class="chip chip--pro"><?= icon('type') ?> <?= e(t('play.wd_language')) ?></span></p>
     <form class="form form--inline" method="post" action="/handlers/wordduel-play"><?= csrf_field() ?><input type="hidden" name="action" value="new">
       <div class="field"><label for="wd-level"><?= e(t('play.wd_level')) ?></label>
         <select id="wd-level" name="level"><?php foreach (WD_LEVELS as $lv): ?><option value="<?= e($lv) ?>"><?= e((string) $levels[$lv]) ?></option><?php endforeach; ?></select></div>

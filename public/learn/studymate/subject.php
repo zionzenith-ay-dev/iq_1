@@ -38,7 +38,7 @@ dashboard_page('/learn/studymate/subject', function (array $user): void {
       <?php if ($next): ?><a class="btn btn--primary" href="<?= e(sm_url($next['action'], $level, $s['subject'], $next['topic']['code'])) ?>"><?= e(t($next['action'] === 'lesson' ? 'learner.continue_lesson' : 'learner.continue_practice', ['topic' => $next['topic']['title']])) ?></a><?php endif; ?></div><?php endif; ?>
   </section>
   <section class="panel diary" id="diary"><h2 class="panel__title"><?= icon('calendar') ?> <?= e(t('learner.diary_title')) ?></h2>
-    <p class="muted"><?= e(t('learner.diary_lead')) ?></p>
+    <p class="muted"><?= e(t('learner.diary_lead')) ?> <?= e(t('learner.diary_order_note')) ?></p>
     <?php if ($stages !== []): ?><nav class="diary__stages" aria-label="<?= e(t('learner.diary_stages')) ?>"><?php foreach ($stages as $st): ?>
       <a class="chip<?= $st === $dStage ? ' chip--pro' : '' ?>" href="<?= e($base . '&stage=' . $st . '#diary') ?>"<?= $st === $dStage ? ' aria-current="true"' : '' ?>><?= e(sm_stage_label($st)) ?></a> <?php endforeach; ?></nav><?php endif; ?>
     <div class="diary__terms">
@@ -49,7 +49,7 @@ dashboard_page('/learn/studymate/subject', function (array $user): void {
           <?php if ($w['kind'] === 'topic'): $state = sm_diary_state($s, $w, $progress, $profile, $diaryNext); $tp = $w['topic']; ?>
           <li class="diary-week diary-week--<?= e($state) ?>"><span class="diary-week__no"><?= e(t('learner.diary_week', ['n' => $w['week']])) ?></span>
             <div class="diary-week__body"><strong><?= e($tp['title']) ?></strong><?php if (!empty($tp['summary'])): ?><br><small class="muted"><?= e(t('learner.diary_objective')) ?>: <?= e($tp['summary']) ?></small><?php endif; ?></div>
-            <span class="diary-week__act"><span class="chip chip--<?= e(['done' => 'win', 'next' => 'pro', 'open' => 'free', 'locked' => 'draw', 'soon' => 'draw'][$state]) ?>"><?= $state === 'locked' ? icon('lock') . ' ' : '' ?><?= e(t('learner.diary_state_' . $state)) ?></span>
+            <span class="diary-week__act"><span class="chip chip--<?= e(['done' => 'win', 'next' => 'pro', 'open' => 'free', 'waiting' => 'draw', 'locked' => 'draw', 'soon' => 'draw'][$state]) ?>"><?= in_array($state, ['locked', 'waiting'], true) ? icon('lock') . ' ' : '' ?><?= e(t('learner.diary_state_' . $state)) ?></span>
               <?php if (in_array($state, ['next', 'open', 'done'], true)): ?><a class="btn btn--<?= $state === 'next' ? 'primary' : 'secondary' ?> btn--sm" href="<?= e(sm_url('lesson', $level, $s['subject'], $tp['code'])) ?>"><?= e(t($state === 'done' ? 'learner.diary_revisit' : 'learner.diary_start')) ?></a><?php endif; ?></span></li>
           <?php else: ?>
           <li class="diary-week diary-week--<?= e($w['kind']) ?>"><span class="diary-week__no"><?= e(t('learner.diary_week', ['n' => $w['week']])) ?></span>
@@ -71,13 +71,14 @@ dashboard_page('/learn/studymate/subject', function (array $user): void {
         <?php if ($s['status'] === 'full'): ?><a class="btn btn--secondary btn--sm" href="/learn/studymate/diagnostic?level=<?= e(rawurlencode($level)) ?>&amp;subject=<?= e(rawurlencode($s['subject'])) ?>&amp;stage=<?= e($stage) ?>"><?= e(t('learner.stage_gap_check')) ?></a><?php endif; ?></div>
       <?php endif; ?>
     <ol class="list-plain" start="<?= e(array_key_first($group) + 1) ?>">
-    <?php foreach ($group as $i => $tp): $p = $progress[$tp['code']] ?? null; $has = sm_topic_has_content($tp); $open = sm_can_open($profile, $i, $s); ?>
+    <?php foreach ($group as $i => $tp): $p = $progress[$tp['code']] ?? null; $has = sm_topic_has_content($tp); $open = sm_can_open($profile, $i, $s); $inOrder = sm_order_ok($s, $i, $progress); ?>
       <li class="topic-row"><span class="topic-row__num<?= $p && $p['mastered_at'] ? ' is-met' : '' ?>"><?= $p && $p['mastered_at'] ? icon('check') : e($i + 1) ?></span>
         <div class="topic-row__body"><div><h3><?= e($tp['title']) ?></h3>
           <?php if (!empty($tp['summary'])): ?><small class="muted"><?= e($tp['summary']) ?><?= !empty($tp['minutes']) ? ' · ' . e(t('learner.topic_desc_minutes', ['n' => $tp['minutes']])) : '' ?></small><?php endif; ?></div>
           <div class="topic-row__actions">
           <?php if (!$has): ?><span class="chip chip--draw"><?= e(t('learner.topic_soon')) ?></span>
           <?php elseif (!$open): ?><span class="chip chip--pro"><?= icon('lock') ?> <?= e(t('learner.locked')) ?></span>
+          <?php elseif (!$inOrder): ?><span class="chip chip--draw"><?= icon('lock') ?> <?= e(t('learner.diary_state_waiting')) ?></span>
           <?php else: ?>
             <span class="chip<?= $p && $p['mastered_at'] ? ' chip--win' : '' ?>"><?= e($p === null ? t('learner.topic_new') : ($p['mastered_at'] ? t('learner.topic_mastered') : ($p['best_pct'] !== null ? t('learner.topic_best', ['pct' => $p['best_pct']]) : t('learner.topic_read')))) ?></span>
             <a class="btn btn--secondary btn--sm" href="<?= e(sm_url('lesson', $level, $s['subject'], $tp['code'])) ?>"><?= e(t('learner.open_lesson')) ?></a>

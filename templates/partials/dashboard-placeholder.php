@@ -27,10 +27,10 @@ $isHome = $item['path'] === $home;
   </section>
   <section>
     <h2 class="section-title"><?= e(t('dashboard.shortcuts')) ?></h2>
-    <div class="tiles">
+    <div class="nav-tiles">
       <?php foreach ($nav as $group): foreach ($group['items'] as $it): if ($it['path'] === $home) { continue; } ?>
-        <a class="tile" href="<?= e($it['path']) ?>">
-          <span class="tile__icon"><?= icon($it['icon']) ?></span>
+        <a class="nav-tile" href="<?= e($it['path']) ?>">
+          <span class="nav-tile__icon"><?= icon($it['icon']) ?></span>
           <span><strong><?= e($it['label']) ?></strong><small class="muted"><?= e($it['summary']) ?></small></span>
         </a>
       <?php endforeach; endforeach; ?>

@@ -23,7 +23,7 @@ dashboard_page('/learn/rewards', function (array $user): void {
     <div class="stats stats--small">
       <div class="stat"><p class="stat__label"><?= e(t('learner.stat_level')) ?></p><p class="stat__value"><?= e($lv['level']) ?></p></div>
       <div class="stat"><p class="stat__label">XP</p><p class="stat__value"><?= e(number_format($lv['xp'])) ?></p></div>
-      <div class="stat"><p class="stat__label"><?= e(t('learner.rewards_week')) ?></p><p class="stat__value"><?= e(t('learner.rewards_xp', ['xp' => $r['week']])) ?></p></div>
+      <div class="stat"><p class="stat__label"><?= e(t('learner.rewards_week')) ?></p><p class="stat__value"><?= e(t('learner.rewards_xp', ['xp' => number_format((int) $r['week'])])) ?></p></div>
       <div class="stat"><p class="stat__label"><?= e(t('learner.rewards_badges')) ?></p><p class="stat__value"><?= e($r['earned']) ?></p></div>
     </div>
     <?= svg_progress($lv['pct'], $lv['to'] === null ? t('learner.rewards_max') : t('learner.rewards_next', ['n' => $lv['to'] - $lv['xp'], 'level' => $lv['level'] + 1])) ?>
@@ -32,7 +32,7 @@ dashboard_page('/learn/rewards', function (array $user): void {
 
   <section class="panel" aria-labelledby="rw-badges"><h2 class="panel__title" id="rw-badges"><?= e(t('learner.rewards_badges')) ?> <small class="muted"><?= e(t('learner.rewards_badges_count', ['n' => $r['earned'], 'total' => count($r['badges'])])) ?></small></h2>
     <ul class="grid grid--3 list-plain"><?php foreach ($r['badges'] as $b): $got = $b['earned_at'] !== null; ?>
-      <li class="tile<?= $got ? '' : ' is-locked' ?>"><span class="tile__icon"><?= icon($got ? $b['icon'] : 'lock') ?></span>
+      <li class="nav-tile<?= $got ? '' : ' is-locked' ?>"><span class="nav-tile__icon"><?= icon($got ? $b['icon'] : 'lock') ?></span>
         <span><strong><?= e($b['name']) ?></strong><small class="muted"><?= e($b['description']) ?><br>
           <?= e($got ? t('learner.rewards_earned_on', ['date' => format_date(substr((string) $b['earned_at'], 0, 10))]) : t('learner.rewards_progress', ['value' => $b['value'], 'threshold' => $b['threshold']])) ?></small></span></li>
     <?php endforeach; ?></ul></section>

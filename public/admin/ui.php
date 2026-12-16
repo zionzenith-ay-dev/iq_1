@@ -56,7 +56,7 @@ dashboard_page('/admin/ui', function (array $user): void {
     <div class="stats stats--small"><div class="stat"><p class="stat__label">Day streak</p><p class="stat__value">7 days</p></div><div class="stat"><p class="stat__label">Accuracy</p><p class="stat__value">73%</p></div></div>
     <div class="grid grid--3">
       <a class="subject-card" href="#g-cards"><span class="chips"><span class="chip chip--win">Full lessons</span></span><h3>Subject card</h3><p class="muted">Summary text.</p></a>
-      <a class="tile" href="#g-cards"><span class="tile__icon"><?= icon('book') ?></span><span><strong>Tile</strong><small class="muted">Continue a lesson</small></span></a>
+      <a class="nav-tile" href="#g-cards"><span class="nav-tile__icon"><?= icon('book') ?></span><span><strong>Tile</strong><small class="muted">Continue a lesson</small></span></a>
       <div class="card"><h3 class="card__title">Card</h3><p>Generic content card.</p></div>
     </div>
     <ol class="list-plain"><li class="topic-row"><span class="topic-row__num is-met"><?= icon('check') ?></span><div class="topic-row__body"><div><h3>Topic row</h3><small class="muted">Description · About 20 min</small></div><div class="topic-row__actions"><span class="chip chip--win">Mastered</span><a class="btn btn--secondary btn--sm" href="#g-cards">Lesson</a></div></div></li></ol>

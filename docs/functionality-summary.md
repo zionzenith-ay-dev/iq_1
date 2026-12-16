@@ -33,8 +33,8 @@ Every StudyMate topic and TechKids module — live or described — has a title,
 
 | Tier | Courses | Live | Described |
 |---|---|---|---|
-| Pro | 11 | 11 | 0 |
-| Elite | 6 | 6 | 0 |
+| Pro | 8 | 8 | 0 |
+| Elite | 9 | 9 | 0 |
 | Genius | 6 | 6 | 0 |
 
 ## 2. Catalogue (reference data)

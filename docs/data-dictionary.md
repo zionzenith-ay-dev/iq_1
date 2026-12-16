@@ -3690,6 +3690,7 @@ Keys: index `fk_tcert_course` (course_id) · PK (id) · unique `uq_tcert_code` (
 | `summary` | varchar(400) |  | '' |  |
 | `category` | varchar(30) |  | 'coding' |  |
 | `tier` | varchar(8) |  |  |  |
+| `level` | tinyint(4) |  | 1 |  |
 | `min_age` | tinyint(4) |  |  |  |
 | `max_age` | tinyint(4) |  | 18 |  |
 | `duration_weeks` | tinyint(4) | yes |  |  |

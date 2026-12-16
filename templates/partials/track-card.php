@@ -25,7 +25,7 @@ $coming = $track['courses'] === [];   // no course planned yet (not just "the da
     <?php if ($coming): ?><span class="card__ribbon"><?= e(t("$k.coming")) ?></span><?php endif; ?>
   </span>
   <?php if ($list !== []): ?>
-    <span class="card__badges"><?php foreach (array_unique(array_column($list, 'tier')) as $tier): ?><span class="badge badge--<?= e($tier) ?>"><?= e(t('common.tiers.' . $tier)) ?></span> <?php endforeach; ?></span>
+    <span class="card__badges"><?php $seen = []; foreach ($list as $lc): $lbl = techkids_level_label($lc); if (isset($seen[$lbl])) { continue; } $seen[$lbl] = true; ?><span class="badge badge--<?= e($lc['tier']) ?>"><?= e($lbl) ?></span> <?php endforeach; ?></span>
   <?php elseif ($coming): ?>
     <span class="badge badge--soon"><?= e(t("$k.coming")) ?></span>
   <?php endif; ?>

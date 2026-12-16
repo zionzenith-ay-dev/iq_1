@@ -1,5 +1,5 @@
 <?php
-/** IQSkool — Unit tests for the StudyMate subject diary (PL-071): three terms, topics in order, revision and test weeks, class groups and overrides. No database needed. */
+/** IQSkool — Unit tests for the StudyMate subject diary (PL-071): three terms, strict lesson order (PL-072), topics in order, revision and test weeks, class groups and overrides. No database needed. */
 declare(strict_types=1);
 
 namespace IQSkool\Tests\Unit;
@@ -72,5 +72,23 @@ final class SubjectDiaryTest extends TestCase
             }
             $this->assertSame(count($s['topics']), $count, "$level/$subject: every topic is in the diary once");
         }
+    }
+
+    public function test_lessons_open_strictly_in_diary_order(): void
+    {
+        $s = $this->subject(5);
+        foreach ($s['topics'] as $i => $t) {
+            $s['topics'][$i] += ['lesson' => ['intro' => 'x'], 'practice' => [['q' => 'x']]];
+        }
+        $s['topics'][1] = ['code' => 't1', 'title' => 'Topic 1'];   // no content yet: it never blocks the lessons after it
+        $read = fn (array $codes) => array_fill_keys($codes, ['lesson_done_at' => '2026-12-16 09:00:00']);
+        $this->assertTrue(sm_order_ok($s, 0, []), 'the first lesson is always open');
+        $this->assertFalse(sm_order_ok($s, 2, []));
+        $this->assertSame(0, sm_order_blocker($s, 2, [])['index']);
+        $this->assertSame(['term' => 1, 'week' => 1], array_intersect_key(sm_order_blocker($s, 4, []), ['term' => 0, 'week' => 0]));
+        $this->assertTrue(sm_order_ok($s, 2, $read(['t0'])), 'topic 1 has no content, so topic 2 follows topic 0');
+        $this->assertFalse(sm_order_ok($s, 3, $read(['t0'])));
+        $this->assertTrue(sm_order_ok($s, 4, $read(['t0', 't2', 't3'])));
+        $this->assertSame('t2', sm_order_blocker($s, 4, $read(['t0', 't3']))['topic']['code'], 'reading ahead does not skip an unread lesson');
     }
 }

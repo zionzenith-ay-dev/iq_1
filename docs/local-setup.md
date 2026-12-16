@@ -391,7 +391,7 @@ Good to know:
 |---|---|---|
 | 1 | Open `/` on desktop and on a phone-sized window | Navigation bar (desktop) or Menu button (phone); seven module cards; pricing preview Pro ₦4,500, Family ₦7,500, School ₦3,500 |
 | 2 | Open `/pricing`, click **12 months (−20%)** | Pro shows ₦3,600/month billed ₦43,200; Genius ₦7,200/month billed ₦86,400 |
-| 3 | Open `/techkids/courses`, filter **Elite** and age **14** | Java, Mobile App Development, Game Development, IoT and Robotics, Computer Networking (Business Intelligence starts at 15) |
+| 3 | Open `/techkids/courses`, filter **Elite** and age **14** | Elite-1: Data Analysis, Graphics Design, Media Production, Project Management; Elite-2: Computer Networking, Java, IoT and Robotics, Game Development (Business Intelligence starts at 15) |
 | 4 | Open a course, e.g. `/techkids/course?slug=data-analysis` | Ages, plan, duration, outcomes, modules, projects |
 | 5 | Open `/studymate`, then **A-Level** | Four levels; A-Level subjects and linked exam |
 | 6 | Open `/resource-hub`, then the **Sample: Partner coding robot kit** | Partner-pick badge, disclosure, "Partner links are shown to signed-in parents…" (no link for visitors) |

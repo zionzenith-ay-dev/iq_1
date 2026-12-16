@@ -73,33 +73,59 @@ STEPS: dict[str, tuple[str, str]] = {
 # --------------------------------------------------------------------------------------
 # Domain data supplied by the client
 # --------------------------------------------------------------------------------------
-# TechKids courses: (slug, title, min_age, max_age, tier). Tiers are proposals: the
-# course is included in the matching plan (Pro ₦4,500 / Elite ₦6,500 / Genius ₦9,000).
+# TechKids courses: (slug, title, min_age, max_age, tier), in the client's order (16 Dec 2026).
+# Tier and level group the courses (Pro-1 … Genius); each course is a one-off add-on with its own fee.
 TECHKIDS_COURSES = [
+    ("computer-literacy", "Computer Literacy and Microsoft Office", 8, 18, "pro"),
     ("scratch", "Scratch Programming", 5, 11, "pro"),
+    ("business-development", "Business Development and Entrepreneurship", 14, 18, "pro"),
     ("python", "Python Programming", 9, 18, "pro"),
     ("web-design", "Web Design (HTML, CSS, JavaScript)", 10, 18, "pro"),
     ("app-design", "App Design (UI/UX and prototyping)", 11, 18, "pro"),
-    ("graphics-design", "Graphics Design", 10, 18, "pro"),
-    ("media-production", "Media Production (video, audio, animation)", 12, 18, "pro"),
-    ("computer-literacy", "Computer Literacy and Microsoft Office", 8, 18, "pro"),
     ("digital-marketing", "Digital Marketing for Young Entrepreneurs", 14, 18, "pro"),
-    ("data-analysis", "Data Analysis (spreadsheets to dashboards)", 12, 18, "pro"),
-    ("project-management", "Project Management", 13, 18, "pro"),
-    ("business-development", "Business Development and Entrepreneurship", 14, 18, "pro"),
-    ("java", "Java Programming", 13, 18, "elite"),
-    ("mobile-app-development", "Mobile App Development", 13, 18, "elite"),
-    ("game-development", "Game Development", 12, 18, "elite"),
-    ("iot-and-robotics", "IoT and Robotics (virtual and kits)", 8, 18, "elite"),
+    ("mobile-app-development", "Mobile App Development", 13, 18, "pro"),
+    ("data-analysis", "Data Analysis (spreadsheets to dashboards)", 12, 18, "elite"),
+    ("graphics-design", "Graphics Design", 10, 18, "elite"),
+    ("media-production", "Media Production (video, audio, animation)", 12, 18, "elite"),
+    ("project-management", "Project Management", 13, 18, "elite"),
     ("networking", "Computer Networking", 13, 18, "elite"),
+    ("java", "Java Programming", 13, 18, "elite"),
+    ("iot-and-robotics", "IoT and Robotics (virtual and kits)", 8, 18, "elite"),
     ("business-intelligence", "Business Intelligence (Power BI-style dashboards)", 15, 18, "elite"),
-    ("data-science", "Data Science", 15, 18, "genius"),
+    ("game-development", "Game Development", 12, 18, "elite"),
     ("ai-engineering", "AI Engineering", 15, 18, "genius"),
     ("cloud-computing", "Cloud Computing", 15, 18, "genius"),
     ("cybersecurity", "Cybersecurity", 14, 18, "genius"),
+    ("data-science", "Data Science", 15, 18, "genius"),
     ("sysadmin", "System Administration (Linux and servers)", 15, 18, "genius"),
     ("web3", "Web3 (blockchain, smart contracts, dApps)", 16, 18, "genius"),
 ]
+
+TECHKIDS_LEVELS = {  # slug -> level inside the tier (Pro-1, Pro-2, Elite-1, Elite-2; Genius has one level) — client, 16 Dec 2026
+    "computer-literacy": 1,
+    "scratch": 1,
+    "business-development": 1,
+    "python": 1,
+    "web-design": 2,
+    "app-design": 2,
+    "digital-marketing": 2,
+    "mobile-app-development": 2,
+    "data-analysis": 1,
+    "graphics-design": 1,
+    "media-production": 1,
+    "project-management": 1,
+    "networking": 2,
+    "java": 2,
+    "iot-and-robotics": 2,
+    "business-intelligence": 2,
+    "game-development": 2,
+    "ai-engineering": 1,
+    "cloud-computing": 1,
+    "cybersecurity": 1,
+    "data-science": 1,
+    "sysadmin": 1,
+    "web3": 1,
+}
 
 # StudyMate levels: (slug, title, classes, ages, subjects)
 STUDYMATE_LEVELS = [

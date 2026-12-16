@@ -25,10 +25,10 @@ dashboard_page('/courses', function (array $user): void {
       <a href="/courses<?= $key === 'all' ? '' : '?audience=' . e($key) ?>"<?= $key === $audience ? ' aria-current="page"' : '' ?>><?= e($label) ?></a>
     <?php endforeach; ?>
   </nav>
-  <div class="tiles course-tiles">
+  <div class="nav-tiles course-tiles">
     <?php foreach ($courses as $c): $e = $mine[$c['slug']] ?? null; ?>
-      <a class="tile course-tile" href="/courses/course?slug=<?= e($c['slug']) ?>">
-        <span class="tile__icon"><?= icon(['educators' => 'award', 'parents' => 'heart', 'school_leaders' => 'building', 'childrens_homes' => 'home', 'special_needs' => 'users', 'management' => 'trend'][$c['audience']]) ?></span>
+      <a class="nav-tile course-tile" href="/courses/course?slug=<?= e($c['slug']) ?>">
+        <span class="nav-tile__icon"><?= icon(['educators' => 'award', 'parents' => 'heart', 'school_leaders' => 'building', 'childrens_homes' => 'home', 'special_needs' => 'users', 'management' => 'trend'][$c['audience']]) ?></span>
         <span><small class="muted"><?= e(t('cpd.audiences.' . $c['audience'])) ?></small><strong><?= e($c['title']) ?></strong><small class="muted"><?= e($c['summary']) ?></small>
           <small><?= e(t('cpd.hours', ['n' => $c['hours']])) ?><?= $c['modules'] ? ' · ' . e(t('cpd.modules', ['n' => count($c['modules'])])) : '' ?><?php $pr = billing_price('course.' . $c['slug'], 3); ?><?= $pr && $c['status'] === 'published' ? ' · ' . t_money('billing.from', ['amount' => (int) $pr['amount_minor']]) : '' ?></small>
           <?php if ($c['status'] !== 'published'): ?><span class="chip"><?= e(t('cpd.coming_soon')) ?></span>

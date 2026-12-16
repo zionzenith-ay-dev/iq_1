@@ -148,7 +148,7 @@ $resFrom = $resources !== [] ? min(array_map(fn ($r) => $r['prices'][3], $resour
         <?php foreach ($fees as $c): $in = in_array($c['slug'], $cart['courses'], true); ?>
         <tr<?= $in ? ' class="is-selected"' : '' ?>>
           <th scope="row"><a href="/techkids/course?slug=<?= e(rawurlencode($c['slug'])) ?>"><?= e($c['title']) ?></a></th>
-          <td><span class="badge badge--<?= e($c['tier']) ?>"><?= e(t('common.tiers.' . $c['tier'])) ?></span></td>
+          <td><span class="badge badge--<?= e($c['tier']) ?>"><?= e(techkids_level_label($c)) ?></span></td>
           <td><?= e($c['min_age']) ?>–<?= e($c['max_age']) ?></td>
           <td><?= $c['duration_weeks'] ? e(t('marketing.course.weeks', ['n' => $c['duration_weeks']])) : '—' ?></td>
           <td class="fee-table__fee"><strong><?= money_html((int) $c['fee_minor']) ?></strong></td>

@@ -6,6 +6,18 @@
 ## Unreleased
 
 ### Added
+- **TechKids levels and new course fees:** courses are grouped as **Pro-1, Pro-2, Elite-1, Elite-2 and Genius** (migration 251, `tk_courses.level`) with the client's fees: from ₦25,000 (Computer Literacy) and ₦50,000 (the other Pro courses) to ₦60,000–₦80,000 (Elite) and ₦80,000–₦100,000 (Genius). Course cards, course pages, the /pricing fee table and the cart show the level.
+
+### Changed
+- **Subject diary in strict order:** a lesson opens only when every earlier lesson in the diary has been read. Later weeks show "Not yet open"; opening one by link, or marking it read, is refused with a pointer to the lesson to read first.
+- **Q-Word is the English vocabulary game:** MindGames and the game page say it builds English vocabulary and that more languages are coming. It keeps its own name; it is not branded with another game's trademark.
+- **Dashboards look more finished for every role:** stat cards fill their rows with no gaps and carry a quiet accent; tables have a calm header and row hover; outcome lists run in two columns; the "Continue where you left off" card is one clear call to action; locked badges and weeks are easy to read.
+
+### Fixed
+- **Broken shortcut cards on dashboards:** the dashboard link card and the word-game letter tile shared the class `tile`, so on dashboard pages the shortcut cards (learner "Continue", parent and school shortcuts, rewards badges) were squeezed to 52 px. The dashboard card is now `nav-tile`.
+- The rewards page shows this week's XP with thousands separators.
+
+### Added (PL-071)
 - **Subject diary — lessons start here:** each StudyMate subject page opens with a diary: three terms of weekly lessons, a revision week and a test week per term. Every week shows Done, This week, Open, Locked (not in your plan) or Coming soon, with a "Start lesson" button; lesson pages show "Subject diary · Term X · Week Y" with the previous and next lesson. A subject can set its own terms in `subject.json` (`diary.terms`).
 - **Mentoring for development:** mentoring programmes now name their development areas — strengths, talent, skills, career choices, course or field selection, study and learning, confidence and wellbeing, leadership — each with its topics. A mentor keeps a **growth plan** per mentee (`/tutor/growth-plan`): strengths rated across eight domains with evidence, interests and aspirations, and steps by kind (training, opportunity, activity, reading, milestone) with status and dates. Families see it read-only at `/parent/growth-plan`, and the learner sees it at **My growth plan** (`/learn/growth`). Migration 250.
 - **Real consoles for game managers, sponsors and safeguarding:** the game-manager pages (overview, puzzles, quests, words, leagues, tournaments, seasons, contests, integrity, ratings), the sponsor pages (overview, seats, prizes, impact with a CSV download — counts under 5 are hidden) and safeguarding moderation and AI review now show real data and actions instead of placeholders. Migration 249 adds sponsor members, seats and prizes.

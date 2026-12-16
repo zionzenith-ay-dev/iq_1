@@ -23,7 +23,7 @@ dashboard_page('/school', function (array $user): void {
     <ul class="list-plain"><?php foreach (array_slice($staff, 0, 12) as $m): ?><li class="row-card"><span><strong><?= e($m['display_name']) ?></strong></span><span class="chip"><?= e(t('school.role_' . $m['role'])) ?></span></li><?php endforeach; ?></ul><?php endif; ?>
     <div class="grid grid--3"><?php foreach ([['/teach/classes', 'users', 'q_classes'], ['/teach/assignments', 'clipboard', 'q_assignments'], ['/school/appraisal/cycles', 'award', 'q_cycles'],
         ['/school/staff-cpd', 'book', 'q_cpd'], ['/teach/resources', 'folder', 'q_resources']] as [$href, $ic, $k]): ?>
-      <a class="tile" href="<?= e($href) ?>"><span class="tile__icon"><?= icon($ic) ?></span><span><strong><?= e(t('school.' . $k)) ?></strong></span></a><?php endforeach; ?></div>
+      <a class="nav-tile" href="<?= e($href) ?>"><span class="nav-tile__icon"><?= icon($ic) ?></span><span><strong><?= e(t('school.' . $k)) ?></strong></span></a><?php endforeach; ?></div>
   </section>
   <?php endforeach;
 });

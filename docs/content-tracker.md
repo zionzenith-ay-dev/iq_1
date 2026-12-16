@@ -1352,29 +1352,29 @@ Module 1 of every course is free (ADR-019); the full course opens on the plan th
 
 | Course | Tier | Ages | Status | Modules | ✅ | 📝 | Quiz Qs | Progress |
 |---|---|---|---|---|---|---|---|---|
-| **Business Development and Entrepreneurship** | Pro | 14–18 | ✅ Complete | 8 | 8 | 0 | 24 | `██████████` 100% |
-| **Python Programming** | Pro | 9–18 | ✅ Complete | 8 | 8 | 0 | 24 | `██████████` 100% |
-| **Web Design and Development** | Pro | 10–18 | ✅ Complete | 8 | 8 | 0 | 24 | `██████████` 100% |
-| **App Design (UI/UX and prototyping)** | Pro | 11–18 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
-| **Computer Literacy and Microsoft Office** | Pro | 8–18 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
-| **Data Analysis** | Pro | 12–18 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
-| **Digital Marketing for Young Entrepreneurs** | Pro | 14–18 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
-| **Graphics Design** | Pro | 10–18 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
-| **Media Production (video, audio, animation)** | Pro | 12–18 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
-| **Project Management** | Pro | 13–18 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
-| **Scratch Programming** | Pro | 5–11 | ✅ Complete | 6 | 6 | 0 | 18 | `██████████` 100% |
-| **IoT and Robotics (virtual and kits)** | Elite | 8–18 | ✅ Complete | 9 | 9 | 0 | 27 | `██████████` 100% |
-| **Computer Networking** | Elite | 13–18 | ✅ Complete | 8 | 8 | 0 | 24 | `██████████` 100% |
-| **Java Programming** | Elite | 13–18 | ✅ Complete | 8 | 8 | 0 | 24 | `██████████` 100% |
-| **Business Intelligence (Power BI-style dashboards)** | Elite | 15–18 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
-| **Game Development** | Elite | 12–18 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
-| **Mobile App Development** | Elite | 13–18 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
-| **AI Engineering** | Genius | 15–18 | ✅ Complete | 8 | 8 | 0 | 24 | `██████████` 100% |
-| **Cloud Computing** | Genius | 15–18 | ✅ Complete | 8 | 8 | 0 | 24 | `██████████` 100% |
-| **Cybersecurity** | Genius | 14–18 | ✅ Complete | 8 | 8 | 0 | 24 | `██████████` 100% |
-| **Data Science** | Genius | 15–18 | ✅ Complete | 8 | 8 | 0 | 24 | `██████████` 100% |
-| **System Administration (Linux and servers)** | Genius | 15–18 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
-| **Web3 (blockchain, smart contracts, dApps)** | Genius | 16–18 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
+| **Business Development and Entrepreneurship** | Pro | 1–14 | ✅ Complete | 8 | 8 | 0 | 24 | `██████████` 100% |
+| **Python Programming** | Pro | 1–9 | ✅ Complete | 8 | 8 | 0 | 24 | `██████████` 100% |
+| **Web Design and Development** | Pro | 2–10 | ✅ Complete | 8 | 8 | 0 | 24 | `██████████` 100% |
+| **App Design (UI/UX and prototyping)** | Pro | 2–11 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
+| **Computer Literacy and Microsoft Office** | Pro | 1–8 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
+| **Digital Marketing for Young Entrepreneurs** | Pro | 2–14 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
+| **Mobile App Development** | Pro | 2–13 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
+| **Scratch Programming** | Pro | 1–5 | ✅ Complete | 6 | 6 | 0 | 18 | `██████████` 100% |
+| **IoT and Robotics (virtual and kits)** | Elite | 2–8 | ✅ Complete | 9 | 9 | 0 | 27 | `██████████` 100% |
+| **Computer Networking** | Elite | 2–13 | ✅ Complete | 8 | 8 | 0 | 24 | `██████████` 100% |
+| **Java Programming** | Elite | 2–13 | ✅ Complete | 8 | 8 | 0 | 24 | `██████████` 100% |
+| **Business Intelligence (Power BI-style dashboards)** | Elite | 2–15 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
+| **Data Analysis** | Elite | 1–12 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
+| **Game Development** | Elite | 2–12 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
+| **Graphics Design** | Elite | 1–10 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
+| **Media Production (video, audio, animation)** | Elite | 1–12 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
+| **Project Management** | Elite | 1–13 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
+| **AI Engineering** | Genius | 1–15 | ✅ Complete | 8 | 8 | 0 | 24 | `██████████` 100% |
+| **Cloud Computing** | Genius | 1–15 | ✅ Complete | 8 | 8 | 0 | 24 | `██████████` 100% |
+| **Cybersecurity** | Genius | 1–14 | ✅ Complete | 8 | 8 | 0 | 24 | `██████████` 100% |
+| **Data Science** | Genius | 1–15 | ✅ Complete | 8 | 8 | 0 | 24 | `██████████` 100% |
+| **System Administration (Linux and servers)** | Genius | 1–15 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
+| **Web3 (blockchain, smart contracts, dApps)** | Genius | 1–16 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
 
 <details><summary><b>Business Development and Entrepreneurship</b> (Pro) — ✅ Complete · 8 modules</summary>
 
@@ -1459,22 +1459,6 @@ _Coming later:_ Interactive labs in the browser with automatic checks · Project
 
 </details>
 
-<details><summary><b>Data Analysis</b> (Pro) — ✅ Complete · 7 modules</summary>
-
-| # | Module | Time | Lessons | Challenge | Quiz | Status |
-|---|---|---|---|---|---|---|
-| 1 | Data around us | 30 min | 2 | ✅ | 3 | ✅ Complete |
-| 2 | Spreadsheets: formulas and functions | 40 min | 2 | ✅ | 3 | ✅ Complete |
-| 3 | Cleaning data | 35 min | 2 | ✅ | 3 | ✅ Complete |
-| 4 | Sorting, filtering and pivots | 40 min | 2 | ✅ | 3 | ✅ Complete |
-| 5 | Charts that tell the truth | 40 min | 2 | ✅ | 3 | ✅ Complete |
-| 6 | Intro to Python for data (14+) | 45 min | 2 | ✅ | 3 | ✅ Complete |
-| 7 | Presenting insights | 40 min | 2 | ✅ | 3 | ✅ Complete |
-
-_Coming later:_ Interactive labs in the browser with automatic checks · Projects with rubric review and portfolio · Verifiable course certificate
-
-</details>
-
 <details><summary><b>Digital Marketing for Young Entrepreneurs</b> (Pro) — ✅ Complete · 7 modules</summary>
 
 | # | Module | Time | Lessons | Challenge | Quiz | Status |
@@ -1491,49 +1475,17 @@ _Coming later:_ Interactive labs in the browser with automatic checks · Project
 
 </details>
 
-<details><summary><b>Graphics Design</b> (Pro) — ✅ Complete · 7 modules</summary>
+<details><summary><b>Mobile App Development</b> (Pro) — ✅ Complete · 7 modules</summary>
 
 | # | Module | Time | Lessons | Challenge | Quiz | Status |
 |---|---|---|---|---|---|---|
-| 1 | Design principles | 40 min | 2 | ✅ | 3 | ✅ Complete |
-| 2 | Colour theory | 40 min | 2 | ✅ | 3 | ✅ Complete |
-| 3 | Typography | 40 min | 2 | ✅ | 3 | ✅ Complete |
-| 4 | Shapes and vector drawing | 40 min | 2 | ✅ | 3 | ✅ Complete |
-| 5 | Images and photo editing | 40 min | 2 | ✅ | 3 | ✅ Complete |
-| 6 | Branding and logos | 40 min | 2 | ✅ | 3 | ✅ Complete |
-| 7 | Posters and social media graphics | 40 min | 2 | ✅ | 3 | ✅ Complete |
-
-_Coming later:_ Interactive labs in the browser with automatic checks · Projects with rubric review and portfolio · Verifiable course certificate
-
-</details>
-
-<details><summary><b>Media Production (video, audio, animation)</b> (Pro) — ✅ Complete · 7 modules</summary>
-
-| # | Module | Time | Lessons | Challenge | Quiz | Status |
-|---|---|---|---|---|---|---|
-| 1 | Storytelling and scripts | 40 min | 1 | ✅ | 3 | ✅ Complete |
-| 2 | Phone filming basics | 40 min | 1 | ✅ | 3 | ✅ Complete |
-| 3 | Editing video | 40 min | 1 | ✅ | 3 | ✅ Complete |
-| 4 | Audio recording and podcasts | 40 min | 1 | ✅ | 3 | ✅ Complete |
-| 5 | Animation basics | 40 min | 1 | ✅ | 3 | ✅ Complete |
-| 6 | Explainer videos | 40 min | 1 | ✅ | 3 | ✅ Complete |
-| 7 | Online safety and copyright | 40 min | 1 | ✅ | 3 | ✅ Complete |
-
-_Coming later:_ Interactive labs in the browser with automatic checks · Projects with rubric review and portfolio · Verifiable course certificate
-
-</details>
-
-<details><summary><b>Project Management</b> (Pro) — ✅ Complete · 7 modules</summary>
-
-| # | Module | Time | Lessons | Challenge | Quiz | Status |
-|---|---|---|---|---|---|---|
-| 1 | What is a project | 40 min | 1 | ✅ | 3 | ✅ Complete |
-| 2 | Goals and scope | 40 min | 1 | ✅ | 3 | ✅ Complete |
-| 3 | Planning: tasks, timelines, Gantt | 40 min | 1 | ✅ | 3 | ✅ Complete |
-| 4 | Agile and Kanban | 40 min | 1 | ✅ | 3 | ✅ Complete |
-| 5 | Teams and communication | 40 min | 1 | ✅ | 3 | ✅ Complete |
-| 6 | Budgets and risks | 40 min | 1 | ✅ | 3 | ✅ Complete |
-| 7 | Closing and reflection | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 1 | Mobile app fundamentals | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 2 | UI layouts | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 3 | Navigation | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 4 | State and data | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 5 | APIs and offline | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 6 | Device features and permissions | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 7 | Testing and publishing | 40 min | 1 | ✅ | 3 | ✅ Complete |
 
 _Coming later:_ Interactive labs in the browser with automatic checks · Projects with rubric review and portfolio · Verifiable course certificate
 
@@ -1622,6 +1574,22 @@ _Coming later:_ Interactive labs in the browser with automatic checks · Project
 
 </details>
 
+<details><summary><b>Data Analysis</b> (Elite) — ✅ Complete · 7 modules</summary>
+
+| # | Module | Time | Lessons | Challenge | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Data around us | 30 min | 2 | ✅ | 3 | ✅ Complete |
+| 2 | Spreadsheets: formulas and functions | 40 min | 2 | ✅ | 3 | ✅ Complete |
+| 3 | Cleaning data | 35 min | 2 | ✅ | 3 | ✅ Complete |
+| 4 | Sorting, filtering and pivots | 40 min | 2 | ✅ | 3 | ✅ Complete |
+| 5 | Charts that tell the truth | 40 min | 2 | ✅ | 3 | ✅ Complete |
+| 6 | Intro to Python for data (14+) | 45 min | 2 | ✅ | 3 | ✅ Complete |
+| 7 | Presenting insights | 40 min | 2 | ✅ | 3 | ✅ Complete |
+
+_Coming later:_ Interactive labs in the browser with automatic checks · Projects with rubric review and portfolio · Verifiable course certificate
+
+</details>
+
 <details><summary><b>Game Development</b> (Elite) — ✅ Complete · 7 modules</summary>
 
 | # | Module | Time | Lessons | Challenge | Quiz | Status |
@@ -1638,17 +1606,49 @@ _Coming later:_ Interactive labs in the browser with automatic checks · Project
 
 </details>
 
-<details><summary><b>Mobile App Development</b> (Elite) — ✅ Complete · 7 modules</summary>
+<details><summary><b>Graphics Design</b> (Elite) — ✅ Complete · 7 modules</summary>
 
 | # | Module | Time | Lessons | Challenge | Quiz | Status |
 |---|---|---|---|---|---|---|
-| 1 | Mobile app fundamentals | 40 min | 1 | ✅ | 3 | ✅ Complete |
-| 2 | UI layouts | 40 min | 1 | ✅ | 3 | ✅ Complete |
-| 3 | Navigation | 40 min | 1 | ✅ | 3 | ✅ Complete |
-| 4 | State and data | 40 min | 1 | ✅ | 3 | ✅ Complete |
-| 5 | APIs and offline | 40 min | 1 | ✅ | 3 | ✅ Complete |
-| 6 | Device features and permissions | 40 min | 1 | ✅ | 3 | ✅ Complete |
-| 7 | Testing and publishing | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 1 | Design principles | 40 min | 2 | ✅ | 3 | ✅ Complete |
+| 2 | Colour theory | 40 min | 2 | ✅ | 3 | ✅ Complete |
+| 3 | Typography | 40 min | 2 | ✅ | 3 | ✅ Complete |
+| 4 | Shapes and vector drawing | 40 min | 2 | ✅ | 3 | ✅ Complete |
+| 5 | Images and photo editing | 40 min | 2 | ✅ | 3 | ✅ Complete |
+| 6 | Branding and logos | 40 min | 2 | ✅ | 3 | ✅ Complete |
+| 7 | Posters and social media graphics | 40 min | 2 | ✅ | 3 | ✅ Complete |
+
+_Coming later:_ Interactive labs in the browser with automatic checks · Projects with rubric review and portfolio · Verifiable course certificate
+
+</details>
+
+<details><summary><b>Media Production (video, audio, animation)</b> (Elite) — ✅ Complete · 7 modules</summary>
+
+| # | Module | Time | Lessons | Challenge | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Storytelling and scripts | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 2 | Phone filming basics | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 3 | Editing video | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 4 | Audio recording and podcasts | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 5 | Animation basics | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 6 | Explainer videos | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 7 | Online safety and copyright | 40 min | 1 | ✅ | 3 | ✅ Complete |
+
+_Coming later:_ Interactive labs in the browser with automatic checks · Projects with rubric review and portfolio · Verifiable course certificate
+
+</details>
+
+<details><summary><b>Project Management</b> (Elite) — ✅ Complete · 7 modules</summary>
+
+| # | Module | Time | Lessons | Challenge | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | What is a project | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 2 | Goals and scope | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 3 | Planning: tasks, timelines, Gantt | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 4 | Agile and Kanban | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 5 | Teams and communication | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 6 | Budgets and risks | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 7 | Closing and reflection | 40 min | 1 | ✅ | 3 | ✅ Complete |
 
 _Coming later:_ Interactive labs in the browser with automatic checks · Projects with rubric review and portfolio · Verifiable course certificate
 

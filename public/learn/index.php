@@ -57,8 +57,8 @@ dashboard_page('/learn', function (array $user): void {
   <section class="panel">
     <h2 class="panel__title"><?= e(t($continue && empty($continue['fresh']) ? 'learner.continue_title' : 'learner.start_title')) ?></h2>
     <?php if ($continue): $n = $continue['next']; $s = $continue['subject']; ?>
-      <a class="tile" href="<?= e(sm_url($n['action'], $s['level'], $s['subject'], $n['topic']['code'])) ?>">
-        <span class="tile__icon"><?= icon($n['action'] === 'lesson' ? 'book' : 'target') ?></span>
+      <a class="nav-tile" href="<?= e(sm_url($n['action'], $s['level'], $s['subject'], $n['topic']['code'])) ?>">
+        <span class="nav-tile__icon"><?= icon($n['action'] === 'lesson' ? 'book' : 'target') ?></span>
         <span><strong><?= e($s['title']) ?></strong><small class="muted"><?= e(t($n['action'] === 'lesson' ? 'learner.continue_lesson' : 'learner.continue_practice', ['topic' => $n['topic']['title']])) ?></small></span></a>
     <?php else: ?><p class="muted"><?= e(t('learner.all_done')) ?></p><?php endif; ?>
   </section>

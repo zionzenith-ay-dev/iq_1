@@ -57,9 +57,15 @@ final class Techkids_IndexPageTest extends PageTestCase
             $this->assertSame((int) $row['amount_minor'], (int) $c['fee_minor'], $c['slug']);
         }
         $python = techkids_course('python');
-        $this->assertSame('₦35,000', techkids_fee_label($python['fee_minor']), 'Pro: ₦3,000 a week x 12 weeks, rounded to the nearest ₦5,000');
+        $this->assertSame('₦50,000', techkids_fee_label($python['fee_minor']), 'the client\'s fee for Python (Pro-1)');
+        $this->assertSame('Pro-1', techkids_level_label($python));
+        $this->assertSame('₦25,000', techkids_fee_label(techkids_course('computer-literacy')['fee_minor']));
+        $this->assertSame('Elite-2', techkids_level_label(techkids_course('game-development')));
+        $this->assertSame('Genius', techkids_level_label(techkids_course('web3')));
+        $this->assertSame('₦100,000', techkids_fee_label(techkids_course('web3')['fee_minor']));
         $html = $this->page('/techkids/course', ['slug' => 'python'])['html'];
-        $this->assertStringContainsString('₦35,000', $html);
+        $this->assertStringContainsString('₦50,000', $html);
+        $this->assertStringContainsString('Pro-1', $html);
         $this->assertStringContainsString(self::copy('marketing.techkids.fee_label'), $html);
         $list = $this->page('/techkids/courses')['html'];
         $this->assertSame(23, substr_count($list, 'class="card__fee"'), 'every course card shows its fee');

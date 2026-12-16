@@ -49,7 +49,7 @@ dashboard_page('/learn/studymate/quiz', function (array $user): void {
         </fieldset>
       <?php endforeach; ?>
       <div class="form-actions"><button class="btn btn--primary" type="submit"><?= e(t($result ? 'learner.try_again' : 'learner.quiz_check')) ?></button>
-        <?php if ($result && $result['passed'] && $nextTopic && sm_topic_has_content($nextTopic) && sm_can_open($profile, $r['index'] + 1, $s)): ?>
+        <?php if ($result && $result['passed'] && $nextTopic && sm_topic_has_content($nextTopic) && sm_can_open($profile, $r['index'] + 1, $s) && sm_order_ok($s, $r['index'] + 1, sm_progress((string) $profile['id'], $level, $subject))): ?>
           <a class="btn btn--secondary" href="<?= e(sm_url('lesson', $level, $subject, $nextTopic['code'])) ?>"><?= e(t('learner.next_topic')) ?>: <?= e($nextTopic['title']) ?></a><?php endif; ?>
         <a class="btn btn--ghost" href="<?= e($back) ?>"><?= e(t('learner.back_subject', ['subject' => $s['title']])) ?></a></div>
     </form>

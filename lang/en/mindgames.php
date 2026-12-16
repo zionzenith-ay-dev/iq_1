@@ -6,7 +6,7 @@ return [
     'hub_title' => 'MindGames', 'hub_lead' => 'Chess, Q-Word, the IQ Ninja games, the League and the IQSkool Olympiad: brain games that build real skills — no chat, no strangers.',
     'sections' => 'MindGames sections', 'ninja' => 'IQ Ninja', 'ninja_lead' => 'Quick skill games for maths, coding, spelling, words and languages.',
     'league' => 'League', 'league_lead' => 'Compete every week with learners your age: the Weekly Challenge tournament and weekly XP leagues.', 'leagues_open' => 'Go to the leagues',
-    'wordduel_lead' => 'IQSkool’s own word board game: take turns with the computer to build words, using bonus squares to score big.',
+    'wordduel_lead' => 'Our word board game for building English vocabulary: take turns with the computer to build words, using bonus squares to score big. More languages are coming.',
     'olympiad_annual' => 'The annual Olympiad: qualifier rounds through the season, then the national final ({n} open or coming for you).',
     'olympiad_special' => 'Special competitions for special days and events ({n} open or coming for you).',
     'olympiad' => 'The IQSkool Olympiad', 'olympiad_lead' => 'The IQSkool Olympiad: the annual Olympiad and special competitions for your age division, plus a daily challenge and practice rounds. Earn places on the leaderboard and certificates.',

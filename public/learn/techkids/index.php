@@ -26,7 +26,7 @@ dashboard_page('/learn/techkids', function (array $user): void {
   <section class="panel"><div class="grid grid--3">
     <?php foreach ($courses as $c): $full = techkids_content($c['slug']) !== null; $inc = techkids_included($profile, $c); ?>
       <a class="subject-card" href="/learn/techkids/course?slug=<?= e($c['slug']) ?>">
-        <span class="chips"><span class="chip chip--<?= e($c['tier']) ?>"><?= e(ucfirst($c['tier'])) ?></span><span class="chip <?= $full ? 'chip--win' : 'chip--draw' ?>"><?= e(t($full ? 'learner.tk_full' : 'learner.tk_outline')) ?></span></span>
+        <span class="chips"><span class="chip chip--<?= e($c['tier']) ?>"><?= e(techkids_level_label($c)) ?></span><span class="chip <?= $full ? 'chip--win' : 'chip--draw' ?>"><?= e(t($full ? 'learner.tk_full' : 'learner.tk_outline')) ?></span></span>
         <h3><?= e($c['title']) ?></h3><p class="muted"><?= e($c['summary']) ?></p>
         <small class="muted"><?= e(t('learner.ages', ['min' => $c['min_age'], 'max' => $c['max_age']])) ?> · <?= e(t('learner.weeks', ['n' => $c['duration_weeks']])) ?></small>
         <small><?= $inc ? e(t('learner.tk_owned')) : t_money('learner.tk_taster', ['fee' => (int) ($c['fee_minor'] ?? 0)]) ?></small></a>

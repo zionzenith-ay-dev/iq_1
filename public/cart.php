@@ -66,7 +66,7 @@ public_page(['key' => 'cart', 'title' => t('marketing.cart.meta.title'), 'descri
             <span class="cart-item__thumb cart-item__thumb--<?= e($c['tier']) ?>" aria-hidden="true"><?= icon('terminal') ?></span>
             <div class="cart-item__body">
               <a class="cart-item__title" href="/techkids/course?slug=<?= e(rawurlencode($c['slug'])) ?>"><?= e($c['title']) ?></a>
-              <span class="cart-item__meta"><span class="badge badge--<?= e($c['tier']) ?>"><?= e(t('common.tiers.' . $c['tier'])) ?></span>
+              <span class="cart-item__meta"><span class="badge badge--<?= e($c['tier']) ?>"><?= e(techkids_level_label($c)) ?></span>
                 <span><?= e(t('marketing.course.weeks', ['n' => $c['duration_weeks']])) ?></span><span><?= e(t("$k.course_note")) ?></span></span>
             </div>
             <strong class="cart-item__price"><?= money_html($c['amount']) ?></strong>

@@ -50,6 +50,6 @@ dashboard_page('/parent', function (array $user): void {
   <section class="panel" aria-labelledby="ph-quick"><h2 class="panel__title" id="ph-quick"><?= e(t('parent.quick')) ?></h2>
     <div class="grid grid--3"><?php foreach ([['/parent/children', 'users', 'q_children'], ['/parent/devices', 'device', 'q_devices'], ['/parent/reports', 'chart', 'q_reports'],
         ['/parent/tutors', 'user', 'q_tutors'], ['/parent/billing', 'wallet', 'q_billing'], ['/courses', 'book', 'q_courses']] as [$href, $ic, $k]): ?>
-      <a class="tile" href="<?= e($href) ?>"><span class="tile__icon"><?= icon($ic) ?></span><span><strong><?= e(t('parent.' . $k)) ?></strong></span></a><?php endforeach; ?></div></section>
+      <a class="nav-tile" href="<?= e($href) ?>"><span class="nav-tile__icon"><?= icon($ic) ?></span><span><strong><?= e(t('parent.' . $k)) ?></strong></span></a><?php endforeach; ?></div></section>
   <?php view('partials/report-concern', ['return' => '/parent', 'child' => false]); ?>
 <?php });

@@ -1893,6 +1893,7 @@ templates/partials/specialist-programmes.php	template	0	0.9	EdNet Specialists: o
 tests/Feature/Pages/BuyBoxPagesTest.php	test	0	0.9	Feature test: Add to cart on each offer's page and the specialists list
 database/migrations/249_create_ol_sponsor_seats_prizes.sql	migration	3	3.x	Sponsor members, funded seats per school or club, and Olympiad prizes
 database/migrations/250_create_en_dev_plans.sql	migration	4	4.x	Mentoring development areas on programmes; growth plans (strengths, interests, focus) and plan items (goals, training, opportunities, milestones)
+database/migrations/251_add_tk_courses_level.sql	migration	1	1.3	TechKids course level inside its tier (Pro-1, Pro-2, Elite-1, Elite-2, Genius) set by the client
 includes/console_functions.php	include	2	2.x	Staff consoles: game manager (puzzles, quests, words, leagues, tournaments, seasons, contests, fair play, ratings), sponsor seats, prizes and impact, moderation and AI review
 lang/en/console.php	lang	2	2.x	Translations (en) — staff consoles
 public/tutor/growth-plan.php	page	4	4.x	A mentee's growth plan: strength discovery, interests and hopes, focus areas, goals, training, opportunities and milestones

@@ -11,13 +11,15 @@ dashboard_page('/learn/studymate/lesson', function (array $user): void {
     $r = sm_resolve($profile, $level, $subject, (string) ($_GET['topic'] ?? ''));
     $back = sm_url('subject', $level, $subject);
     if (!$r['ok']) {
-        echo '<section class="panel"><p class="alert alert--warning">' . e($r['error']) . '</p><a class="btn btn--secondary" href="' . e(sm_subject($level, $subject) ? $back : '/learn/studymate') . '">' . e(t('learner.all_subjects')) . '</a></section>';
+        $go = isset($r['blocker']) ? '<a class="btn btn--primary" href="' . e(sm_url('lesson', $level, $subject, $r['blocker']['topic']['code'])) . '">' . e(t('learner.diary_order_go')) . '</a> ' : '';
+        echo '<section class="panel"><p class="alert alert--warning">' . e($r['error']) . '</p>' . $go . '<a class="btn btn--secondary" href="' . e(sm_subject($level, $subject) ? $back . '#diary' : '/learn/studymate') . '">' . e(t(isset($r['blocker']) ? 'learner.diary_back' : 'learner.all_subjects')) . '</a></section>';
         return;
     }
     $s = $r['subject'];
     $tp = $r['topic'];
     $l = $tp['lesson'];
     $pos = sm_diary_position($s, $r['index']);
+    $progress = sm_progress((string) $profile['id'], $level, $subject);
     $diaryUrl = $back . ($pos && $pos['stage'] ? '&stage=' . $pos['stage'] : '') . '#diary'; ?>
   <article class="panel lesson-body" id="lesson">
     <?php view('partials/band-theme', ['target' => '#lesson']); ?>
@@ -39,7 +41,7 @@ dashboard_page('/learn/studymate/lesson', function (array $user): void {
       <button class="btn btn--primary" type="submit"><?= e(t('learner.lesson_done')) ?></button>
       <a class="btn btn--ghost" href="<?= e($diaryUrl) ?>"><?= e(t('learner.diary_back')) ?></a></form>
     <?php if ($pos && ($pos['prev'] || $pos['next'])): ?><nav class="diary-nav" aria-label="<?= e(t('learner.diary_title')) ?>">
-      <?php foreach (['prev', 'next'] as $dir): $w = $pos[$dir]; if (!$w) { echo '<span></span>'; continue; } $ok = sm_topic_has_content($w['topic']) && sm_can_open($profile, $w['index'], $s); ?>
+      <?php foreach (['prev', 'next'] as $dir): $w = $pos[$dir]; if (!$w) { echo '<span></span>'; continue; } $ok = sm_topic_has_content($w['topic']) && sm_can_open($profile, $w['index'], $s) && sm_order_ok($s, $w['index'], $progress); ?>
         <?php if ($ok): ?><a class="diary-nav__<?= e($dir) ?>" href="<?= e(sm_url('lesson', $level, $subject, $w['topic']['code'])) ?>"><small><?= e(t('learner.diary_term', ['n' => $w['term']])) ?> · <?= e(t('learner.diary_week', ['n' => $w['week']])) ?></small><span><?= e(t('learner.diary_' . $dir, ['topic' => $w['topic']['title']])) ?></span></a>
         <?php else: ?><span class="diary-nav__<?= e($dir) ?> is-locked"><small><?= icon('lock') ?> <?= e(t('learner.diary_term', ['n' => $w['term']])) ?> · <?= e(t('learner.diary_week', ['n' => $w['week']])) ?></small><span><?= e(t('learner.diary_' . $dir, ['topic' => $w['topic']['title']])) ?></span></span><?php endif; ?>
       <?php endforeach; ?></nav><?php endif; ?>

@@ -65,7 +65,7 @@ dashboard_page('/learn/techkids/course', function (array $user): void {
     $mods = techkids_modules($slug);
     $pct = $content ? (int) round(100 * count($done) / count($content['modules'])) : 0; ?>
   <section class="panel panel--hero">
-    <div><p class="eyebrow"><span class="chip chip--<?= e($c['tier']) ?>"><?= e(ucfirst($c['tier'])) ?></span> <?= e(t('learner.ages', ['min' => $c['min_age'], 'max' => $c['max_age']])) ?> · <?= e(t('learner.weeks', ['n' => $c['duration_weeks']])) ?></p>
+    <div><p class="eyebrow"><span class="chip chip--<?= e($c['tier']) ?>"><?= e(techkids_level_label($c)) ?></span> <?= e(t('learner.ages', ['min' => $c['min_age'], 'max' => $c['max_age']])) ?> · <?= e(t('learner.weeks', ['n' => $c['duration_weeks']])) ?></p>
       <h2 class="panel__title"><?= e($c['title']) ?></h2><p class="muted"><?= e($c['summary']) ?></p>
       <p><small><?= e(t('learner.runtime')) ?>: <?= e($c['runtime']) ?></small></p></div>
     <div class="hero-stats"><?php if ($content): ?><?= svg_progress($pct, t('learner.progress', ['pct' => $pct])) ?><p><strong><?= e(t('learner.progress', ['pct' => $pct])) ?></strong></p><?php endif; ?>
