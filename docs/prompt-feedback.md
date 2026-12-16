@@ -85,7 +85,8 @@
 | [PL-077](#pl-077) | now ensure the migrate, install.sql, scheme.sql and all db work seemlessly well even on local pc on xampp | 2026-12-16 07:57 | 3 |
 | [PL-078](#pl-078) | bolden the studymate and the mindgame nav to indicate the subscribeable modules  | 2026-12-16 08:49 | 3 |
 | [PL-079](#pl-079) | on the pricing page after the (3 months 6 months (−10%) 12 months (−20%)) - can you add the classategory dropd | 2026-12-16 11:02 | 0 |
-| [PL-080](#pl-080) | Now ensure the pricing page is actually premium and easy to use without too much text that will distract  | 2026-12-16 12:11 | 0 |
+| [PL-080](#pl-080) | Now ensure the pricing page is actually premium and easy to use without too much text that will distract  | 2026-12-16 12:11 | 2 |
+| [PL-081](#pl-081) | can you retain the pricing page as before in the image provided  | 2026-12-16 12:35 | 0 |
 
 ---
 
@@ -9222,9 +9223,7 @@ _No finished reply recorded._
 >
 > Make IQ Ninja in the dashboard sidebar (the parent for the Q-maths, Q-code and others ) to avoid overloading the sidebar under mindgames.
 
-_No finished reply recorded._
-
-### Reply · 2026-12-16 12:26 UTC
+### Reply after a context continuation · 2026-12-16 12:22 UTC
 
 Both requests (PL-075 and PL-076) are done and pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1). All checks pass: PHPUnit, Playwright, the smoke and sign-in checks, link check, lint, PHPStan and the accessibility check on the changed pages.
 
@@ -9253,3 +9252,39 @@ Both requests (PL-075 and PL-076) are done and pushed to [zionzenith-ay-dev/iq_1
   - It is for approved mentors who specialise in special needs, so tutor@demo also gets it.
   - The new demo account specialist@demo is a Platinum tutor.
 - **The educator course list and the tutor resource list were redesigned.** They now have tabs, search, filters, sorting and page links.
+
+Should the word game keep the name IQ-Word, or be renamed?
+
+### Reply after a CI or GitHub notice · 2026-12-16 12:26 UTC
+
+CI has finished for the PL-076 code commit on [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1), and all five checks passed. That covers MySQL 8.4, lint, PHPUnit with smoke and end-to-end tests, the secret scan, and static analysis. The later commit only adds reply 74 to the docs; GitHub hadn't reported its checks yet when this result came in.
+
+Should the word game keep the name IQ-Word, or be renamed (for example WordCraft, TileQuest or Lexi-Q)?
+
+---
+
+## PL-081
+
+**Prompt** (2026-12-16 12:35 UTC):
+
+> can you retain the pricing page as before in the image provided 
+>
+> now ensure th pricing page is now premium and attractive with professional design
+
+_No finished reply recorded._
+
+### Reply · 2026-12-16 12:43 UTC
+
+I put the pricing banner back exactly as in your screenshot and gave the rest of the page a more premium look. It's pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1), and all checks pass, including the accessibility check in light and dark mode.
+
+**Restored:** the "Subscription: StudyMate + MindGames" card, the "+" sign and the "Premium add-ons: Pay only for the extras you choose" card, with the same text and buttons as before.
+
+**Premium design changes:**
+- **Plan cards are all the same height** and their "Choose this plan" buttons line up.
+- **Pro has a gold "Recommended" badge** and sits slightly higher than the others. I used "Recommended" rather than "Most popular" because we have no sales numbers yet.
+- **Every plan button is filled in that plan's colour.** Elite is now purple instead of an outline.
+- **The Family / Teacher Pro / School column** matches the other cards' height and has a smaller heading.
+- **A new "Good to know" row under the plans:** secure checkout with Paystack, no auto-renewal, one class category per learner, start free and upgrade any time.
+- **The course fee table is easier to read:** course names and fees are bold, the Select buttons are lighter outline buttons, and the rows are tighter.
+
+What I kept from the last update: 4 features per plan, the shorter text in the other sections, and the fee table that shows 8 courses with a "Show all" button.
