@@ -86,7 +86,8 @@
 | [PL-078](#pl-078) | bolden the studymate and the mindgame nav to indicate the subscribeable modules  | 2026-12-16 08:49 | 3 |
 | [PL-079](#pl-079) | on the pricing page after the (3 months 6 months (−10%) 12 months (−20%)) - can you add the classategory dropd | 2026-12-16 11:02 | 0 |
 | [PL-080](#pl-080) | Now ensure the pricing page is actually premium and easy to use without too much text that will distract  | 2026-12-16 12:11 | 2 |
-| [PL-081](#pl-081) | can you retain the pricing page as before in the image provided  | 2026-12-16 12:35 | 0 |
+| [PL-081](#pl-081) | can you retain the pricing page as before in the image provided  | 2026-12-16 12:35 | 5 |
+| [PL-082](#pl-082) | Demo error - 419 or 500 and so on is showing in developer mode preventing logout oe login page until composer  | 2026-12-16 18:29 | 0 |
 
 ---
 
@@ -9271,9 +9272,7 @@ Should the word game keep the name IQ-Word, or be renamed (for example WordCraft
 >
 > now ensure th pricing page is now premium and attractive with professional design
 
-_No finished reply recorded._
-
-### Reply · 2026-12-16 12:43 UTC
+### Reply · 2026-12-16 12:35 UTC
 
 I put the pricing banner back exactly as in your screenshot and gave the rest of the page a more premium look. It's pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1), and all checks pass, including the accessibility check in light and dark mode.
 
@@ -9288,3 +9287,61 @@ I put the pricing banner back exactly as in your screenshot and gave the rest of
 - **The course fee table is easier to read:** course names and fees are bold, the Select buttons are lighter outline buttons, and the rows are tighter.
 
 What I kept from the last update: 4 features per plan, the shorter text in the other sections, and the fee table that shows 8 courses with a "Show all" button.
+
+### Reply after a CI or GitHub notice · 2026-12-16 12:43 UTC
+
+CI passed on [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1) for the commit that records reply 74. All five checks are green. The PL-077 pricing redesign commits came later, and GitHub hasn't reported their CI results yet. The same checks passed when I ran them here.
+
+### Reply after a CI or GitHub notice · 2026-12-16 12:57 UTC
+
+CI has passed on the latest push to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1), which includes the pricing redesign. All five checks are green: PHPUnit with the smoke and end-to-end tests, the MySQL 8.4 check, lint, static analysis and the secret scan.
+
+### Reply after a CI or GitHub notice · 2026-12-16 13:08 UTC
+
+The background Docker service on my test machine stopped because it hit its time limit. Nothing is affected, since all the work was already checked, pushed and passed CI on [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1). I'll start it again when a later change needs the test database.
+
+### Reply after a CI or GitHub notice · 2026-12-16 13:11 UTC
+
+The local web server on my test machine has also stopped, because it hit its time limit. Nothing is waiting on it, since all the work is pushed and CI has passed on [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1). I'll start it again when a later change needs testing.
+
+---
+
+## PL-082
+
+**Prompt** (2026-12-16 18:29 UTC):
+
+> Demo error - 419 or 500 and so on is showing in developer mode preventing logout oe login page until composer is restarted
+>
+> the css or styling in so may pages like pricing, even mindgames is not coming out in the expected way. then remove "For families, teachers and schools" text from the ricing page 
+>
+> then ensiure the pages are premium and ready to go live
+
+_No finished reply recorded._
+
+### Reply · 2026-12-16 18:47 UTC
+
+The developer-mode errors are fixed at their likely root, the family heading is gone from /pricing, and everything is pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1). All checks pass.
+
+**The 419/500 errors.** I couldn't trigger them exactly here, because your machine is Windows and mine is Linux. I fixed the likely causes:
+- **Windows session files:** PHP sometimes can't read or delete a session file on Windows. The site turned that small warning into a 500, or into a session that was never saved, and then every form failed with 419 until the server was restarted. Now a broken session is replaced with a fresh one, and sign-in and role switching recover on their own.
+- **Out-of-date pages:** a page from another tab, or one reached with the Back button, no longer stops at "Your session expired". You go back to a fresh copy of the page with a "please try again" note. Forms sent from other websites are still blocked.
+- **Signing out** now always works from our own pages.
+- **A bug I found while testing:** after the admin signed out and a parent signed in, the parent was sent to the admin page and got "no access". Fixed: after sign-in you only go back to a page you are allowed to open.
+
+You shouldn't need to restart `composer serve` any more. If it still happens, please send me the page address and the reference number shown on the error.
+
+**The styling.** Pricing and MindGames look right in my browser on a laptop and a phone, and no CSS or scripts fail to load. The likely cause is a page that hits an error halfway through: the error page used to be drawn inside the half-built page, which looks like broken styling. Now you always get one clean error page. On your machine (with `APP_DEBUG=1`) it also says what went wrong. Most often that's a database that hasn't caught up with new code.
+
+After pulling, please run these two commands, then hard refresh with Ctrl+F5:
+
+```bash
+composer migrate
+```
+
+```bash
+composer seed-demo
+```
+
+**Pricing:** "For families, teachers and schools" is removed. Screen readers still hear it as the name of that group. The Family / Teacher Pro / School card now lines up with the other plans.
+
+**Ready to go live:** besides the usual tests, I walked through every main public page in a browser, plus the full developer flow (demo sign-in, switching roles, sign-out, the Back button, a second tab and a normal sign-in). No errors, broken links or failed loads, and the accessibility check is clean.
