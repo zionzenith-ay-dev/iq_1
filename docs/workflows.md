@@ -69,7 +69,7 @@ Report or AI flag → triage → DSL (≤ 1 h for risk of harm) → action → r
 
 Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ planned. Details per page: [page-features.md](./page-features.md).
 
-### Public, sign-in and checkout (83)
+### Public, sign-in and checkout (84)
 
 | | URL | Who | What it is for |
 |---|---|---|---|
@@ -108,6 +108,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/faq` | public | FAQ: every question and answer on one page, grouped by topic (getting started, plans and payments, each product, parents, schools, teachers and Q-fit Academy), with topic links at the top |
 | ✅ | `/forgot-password` | public | Request a password reset link |
 | ✅ | `/get-a-tutor` | public | Get a Tutor: book a tutor for any student category (Elementary, Junior High, Senior High, A'Level) |
+| ✅ | `/group-plan` | public (no children's sessions) | /group-plan?t=<token> (PL-080): review and pay a Family or School group plan built on /pricing-v2 |
 | ✅ | `/healthz` | public | /healthz: a small JSON answer for load balancers and uptime monitors (200 ok, 503 degraded) |
 | ✅ | `/help` | public | Help centre: articles by category from lang/en/help.php |
 | ✅ | `/help/article` | public | Help article |
@@ -128,7 +129,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/parent-consent` | public (token holder) | Guardian approves a teenager's self-registered account |
 | ✅ | `/parents` | public | Old EdNet parents page: moved into the EdNet hub |
 | ✅ | `/pricing` | public | Pricing |
-| ✅ | `/pricing-v2` | public | Pricing v2: a static proposal for the next pricing structure |
+| ✅ | `/pricing-v2` | public | Pricing: Free (onboarding), Pro, Elite and Genius, each priced for the learner's class category (Elementary, Junior Secondary, Senior Secondary, A-Level) from the price book (cat_prices.level_code; billing_price()) |
 | ✅ | `/products` | public | Products: every product on one page (replaces the Products drop-down menu) |
 | ✅ | `/q-fit-academy` | public | Q-fit Academy: the chess and taekwondo club for kids, from zero to hero (coming soon) |
 | ✅ | `/q-fit-academy/events` | public | Q-fit Academy Event Hub: upcoming events (default) and the archive of past events (?view=archive), with each past event's Facebook photos and YouTube video when they have been added |
@@ -171,7 +172,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/account/security` | learner, parent, teacher, tutor, specialist, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | Account security: linked Google / Facebook / LinkedIn sign-in (link and unlink), password reset link, two-step verification status |
 | ✅ | `/notifications` | learner, parent, teacher, tutor, specialist, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | Notification centre: in-app messages for adults and children, mark as read |
 
-### Learner (32)
+### Learner (34)
 
 | | URL | Who | What it is for |
 |---|---|---|---|
@@ -187,8 +188,10 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/learn/olympiad/contest` | learner | Contest: secure mode — one attempt, server timer, answers saved and marked on the server; result with answers after finishing |
 | ✅ | `/learn/reports` | learner | Learner: my reports |
 | ✅ | `/learn/rewards` | learner | My rewards: level and XP from learning activity, XP this week, badges earned and in progress, and how XP is earned |
-| ✅ | `/learn/studymate` | learner | Learner StudyMate subjects: status, topics, mastery; Elementary lists every subject per class group |
+| ✅ | `/learn/studybox` | learner | My Studybox |
+| ✅ | `/learn/studymate` | learner | Learner StudyMate home |
 | ✅ | `/learn/studymate/diagnostic` | learner | StudyMate placement test: one question from each lesson topic; topics answered right are marked as known and the learner's roadmap for the subject is built from the result |
+| ✅ | `/learn/studymate/final-round` | learner | StudyMate Final Round: the serious end-of-term test in Practice |
 | ✅ | `/learn/studymate/helper` | learner | Study helper: Socratic hints for practice questions (8+), and questions about a topic for 12–17 when a guardian has switched it on; never answers |
 | ✅ | `/learn/studymate/labs` | learner | Labs: interactive labs for the learner's level, drawn on the server and checked straight away |
 | ✅ | `/learn/studymate/lesson` | learner | StudyMate lesson: opened from the subject diary (term and week shown, previous and next diary lessons); explanation, worked example, key points |
@@ -351,7 +354,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/sponsor/prizes` | sponsor | Olympiad prizes: the sponsor's prizes by contest with value, status and the winner's public name |
 | ✅ | `/sponsor/seats` | sponsor | Funded seats: Pro seats the sponsor pays for in each school or club, with how many are in use |
 
-### Staff (58)
+### Staff (60)
 
 | | URL | Who | What it is for |
 |---|---|---|---|
@@ -372,6 +375,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/admin/ednet` | admin | EdNet administration: CPD course status, issued credentials (revoke), educator resources (publish or remove) |
 | ✅ | `/admin/etutor-pricing` | admin | Admin: eTutoring add-on pricing: the monthly price per learner for each class cohort band, private online classes and the special-needs charge; the educator shares by tier (class cap, own students, assigned students, registered-only students on the plan and the add-on, and for how many months); the bonus rule |
 | ✅ | `/admin/features` | admin | Feature switches: on for everyone, or early access per organisation |
+| ✅ | `/admin/layout` | admin | Layout manager: switch the dashboards' collapsible right sidebar on or off per dashboard (learner, parent, teacher, … and the shared account pages) |
 | ✅ | `/admin/mentors` | admin | Admin: mentors: review applications from platinum and gold tutors to offer premium per-hour mentoring for special students; approve (only while the tutor is still top tier), reject or suspend with a note |
 | ✅ | `/admin/orgs` | admin | Organisations: find schools, clubs and tutor organisations and verify them |
 | ✅ | `/admin/preview` | admin | Preview a role: read-only view of a role's dashboard groups and pages, and which are built |
@@ -393,6 +397,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/finance/orders` | finance | Orders: search invoices, see payment and refunds, request a refund |
 | ✅ | `/finance/payouts` | finance, admin | Finance: tutor payouts: calculate monthly royalties and eTutor class payouts, approve pending payouts (escrow releases, eTutor months, royalties), then send them — one transfer per educator — through the payout provider (Paystack Transfers, Kuda, or a bank file for manual upload) |
 | ✅ | `/finance/refunds` | finance, admin | Refunds: approve or reject refunds someone else requested; history |
+| ✅ | `/finance/transfer-accounts` | finance | /finance/transfer-accounts (PL-080): the accounts payers transfer to directly — USD with Grey or Cleva, or a plain bank account |
 | ✅ | `/game-manager` | game-manager | Game manager home: live numbers, contests and fair-play flags to review, shortcuts |
 | ✅ | `/game-manager/contests` | game-manager | Contests: every Olympiad contest with type, subject, status, entries, judges and open flags |
 | ✅ | `/game-manager/integrity` | game-manager | Fair play: contest integrity flags to review (clear, warn or disqualify) and past decisions |

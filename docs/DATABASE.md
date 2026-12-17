@@ -90,10 +90,10 @@ Every table below also has `created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIME
 | Profiles | `prf_` | `prf_learner_profiles`, `prf_curriculum_profiles`, `prf_guardian_links`, `prf_accessibility_settings`, `prf_wellbeing_settings` |
 | Consent | `cns_` | `cns_policy_versions`, `cns_consents`, `cns_consent_events` |
 | Catalogue | `cat_` | `cat_products`, `cat_prices`, `cat_regions`, `cat_tax_rates`, `cat_promotions` |
-| Billing | `bil_` | `bil_customers`, `bil_subscriptions`, `bil_subscription_items`, `bil_invoices`, `bil_invoice_lines`, `bil_payments`, `bil_refunds`, `bil_provider_events`, `bil_entitlements`, `bil_ledger_entries` |
+| Billing | `bil_` | `bil_customers`, `bil_subscriptions`, `bil_subscription_items`, `bil_invoices`, `bil_invoice_lines`, `bil_payments`, `bil_refunds`, `bil_provider_events`, `bil_entitlements`, `bil_ledger_entries`, `bil_group_plans`, `bil_group_plan_members`, `bil_group_plan_addons`, `bil_group_discounts`, `bil_transfer_accounts` (PL-080) |
 | Curriculum | `cur_` | `cur_frameworks`, `cur_subjects`, `cur_skills`, `cur_skill_prerequisites`, `cur_skill_framework_map`, `cur_exam_specs` |
 | Content | `cnt_` | `cnt_lessons`, `cnt_lesson_versions`, `cnt_items`, `cnt_item_versions`, `cnt_item_skills`, `cnt_item_exam_tags`, `cnt_labs`, `cnt_media_assets`, `cnt_content_packs` |
-| StudyMate | `sm_` | `sm_roadmaps`, `sm_roadmap_steps`, `sm_mastery_states`, `sm_practice_sessions`, `sm_attempts` (partitioned), `sm_srs_cards` |
+| StudyMate | `sm_` | `sm_roadmaps`, `sm_roadmap_steps`, `sm_mastery_states`, `sm_practice_sessions`, `sm_attempts` (partitioned), `sm_srs_cards`, `sm_planner_items`, `sm_diary_entries`, `sm_capacity_items`, `sm_forum_posts` (My Studybox), `sm_final_rounds` (PL-080) |
 | TechKids | `tk_` | `tk_courses`, `tk_tracks`, `tk_track_courses`, `tk_course_modules`, `tk_enrollments`, `tk_exercises`, `tk_lab_runs`, `tk_projects`, `tk_project_tasks`, `tk_submissions`, `tk_reviews`, `tk_portfolio_items`, `tk_certificates` |
 | ExamPrep | `ep_` | `ep_exams`, `ep_mock_blueprints`, `ep_cbt_sessions`, `ep_cbt_responses`, `ep_score_predictions` |
 | Olympiad | `ol_` | `ol_seasons`, `ol_contests`, `ol_contest_problems`, `ol_registrations`, `ol_submissions`, `ol_results`, `ol_teams`, `ol_integrity_flags` |
@@ -111,6 +111,7 @@ Every table below also has `created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIME
 | Audit | `aud_` | `aud_audit_log` (partitioned, insert-only) |
 | Platform | `sys_` | `sys_outbox`, `sys_inbox_dedup`, `sys_idempotency_keys`, `sys_feature_switches`, `sys_jobs_failed`, `sys_migrations` |
 | Q-fit Academy | `qf_` | `qf_events` (Event Hub: upcoming and archive), `qf_registrations` (club registrations for Akobo and UI; separate from accounts) |
+| Dashboard layout | `ui_` | `ui_layout_settings` (right sidebar on or off per dashboard, PL-080) |
 | Report sharing | `rpt_` | `rpt_share_links` (expiring read-only links to study, MindGames and Olympiad reports) |
 | AI retrieval (`iqskool_ai` database) | `rag_` | `rag_chunks`, `rag_prompt_templates`, `rag_eval_runs` |
 

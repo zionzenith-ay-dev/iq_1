@@ -1930,7 +1930,31 @@ lang/en/specialist.php	lang	4	4.x	Copy for the specialist dashboard
 tests/Unit/OnboardingFunctionsTest.php	test	4	4.x	Unit tests: onboarding slots, needs copy and the programme gate
 database/migrations/255_create_mg_free_plays.sql	migration	2	2.2	Free onboarding plan: weekly MindGames plays (5 a week, at most 2 games) for learners on Free (PL-079)
 templates/partials/mg-free-allowance.php	partial	2	2.2	Free plan MindGames allowance: plays left this week and the games used (PL-079)
-public/pricing-v2.php	page	0	0.6	Static pricing proposal (no database, noindex): Free, Standard, Pro, Elite, Genius per class category and term (PL-079)
-lang/en/pricingv2.php	lang	0	0.6	Copy for the /pricing-v2 proposal (PL-079)
+public/pricing-v2.php	page	0	0.6	Live pricing (PL-080): Free, Pro, Elite, Genius priced per class category and term from the price book, with the Family & school builder sidebar
+lang/en/pricingv2.php	lang	0	0.6	Copy for /pricing-v2, the group builder and /group-plan (PL-079, PL-080)
 tests/Feature/Pages/PricingV2PageTest.php	test	0	0.6	Feature test for /pricing-v2
 tests/Unit/MindgamesFreeAllowanceTest.php	test	2	2.2	Unit tests for the free plan's weekly MindGames allowance
+database/migrations/256_pl080_pricing_groups_layout_studybox.sql	migration	0	0.9	Per-level prices, group plans/members/add-ons/discounts, USD transfer accounts, layout settings, Studybox tables, Final Round attempts (PL-080)
+includes/group_plan_functions.php	include	0	0.9	Family & school group plans: pricing, discounts, save/load, checkout (Paystack, Flutterwave, USD transfer), activation
+includes/layout_functions.php	include	0	0.5	Dashboard right sidebar: per-dashboard setting and page panels
+includes/studybox_functions.php	include	1	1.2	My Studybox: planner, reminders, tracker, diary, Capacity Builder, Study Forum
+lang/en/studybox.php	lang	1	1.2	Copy for My Studybox
+public/admin/layout.php	page	0	0.5	Layout manager: switch the dashboard right sidebar per dashboard
+public/handlers/admin-layout.php	handler	0	0.5	Save the Layout manager
+public/assets/js/group-plan.js	js	0	0.6	Family & school builder: add rows, school name, sidebar on small screens
+public/finance/transfer-accounts.php	page	0	0.9	USD transfer accounts (Grey, Cleva, bank) for group-plan invoices
+public/handlers/finance-transfer-account.php	handler	0	0.9	Save or switch a USD transfer account
+public/group-plan.php	page	0	0.9	Review a family or school group plan, link children, and pay or request a quote
+public/handlers/group-plan.php	handler	0	0.9	Build, quote and pay a group plan
+public/learn/studybox.php	page	1	1.2	My Studybox: planner, My Diary, Capacity Builder, Study Forum, roadmap
+public/handlers/studybox.php	handler	1	1.2	My Studybox actions
+public/learn/studymate/final-round.php	page	1	1.2	StudyMate Final Round: end-of-term test, 2 attempts, 70% to pass
+public/handlers/studymate-final-submit.php	handler	1	1.2	Mark a Final Round attempt
+templates/dashboard-rail.php	template	0	0.5	The collapsible right sidebar on dashboards
+templates/partials/group-builder.php	partial	0	0.6	Family & school builder sidebar on /pricing-v2
+templates/partials/sm-learner-rail.php	partial	1	1.2	Learner card in the right sidebar: name, age, class, plan, metrics, trackers
+templates/partials/sm-final-grid.php	partial	1	1.2	Final Round picker: subjects and terms with status
+tests/Unit/GroupPlanTest.php	test	0	0.9	Unit tests for group plans
+tests/Unit/LayoutTest.php	test	0	0.5	Unit tests for the dashboard right sidebar
+tests/Unit/StudyboxTest.php	test	1	1.2	Unit tests for My Studybox
+tests/Unit/FinalRoundTest.php	test	1	1.2	Unit tests for the Final Round

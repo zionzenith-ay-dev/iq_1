@@ -316,6 +316,53 @@
 
 ---
 
+#### PL-080 — Live pricing-v2 with family/school builder, payment-ready group subscriptions, dashboard right sidebar, premium StudyMate, My Studybox, Final Round
+
+**Prompt (verbatim):**
+
+> activate and use  the price v2 page - Remove the std plan ( split it's offer into free and pro ).  then in a collapsible  right sidebar -  add the bulk plan for family/school to effectively handle each student in the bulk plan with Subscription and any add on. Then ensure the DB can handle the subscriptions effectively in readiness for payment with paystack or flutterwave or directly to USD account with grey or cleva 
+>
+> Add collapsible resonsive right sidebar to the dashboard - disbale when not needed in specific dashboards via admin Layout manager page
+>
+> in the studymate page ensure it is desinged in a premium format that is engaging and attractive for each category of student. show the name, age, class of student in the right sidebar with the plan and quick study metrics and trackers. then change the subjects to pills to ensure space management with progress at basic, adv and mastery level in %.
+>
+> change the Roadmap page to "My Studybox " with very attractive and interactive engine for student engagement
+> 	- planner Tool + schedule, reminder, and tracker(for study progress in formal and informal levels as well as cognitive and associateive and any mode ideal for each category of student )
+> 	- My Diary ( Objective,  challenge, special study momemts and Target )
+> 	- Capacity Builder ( Skill, talent, hobby and Project )
+> 	- Study Forum 
+>
+> In practice page - add the serious "Final Round" with just 2 attempts ( complete topics for a term ) to test coverage and mastery of the topics 
+>
+> then move  the tutor subject in the studymate to eTutor in the sidebar
+
+**Interpretation and assumptions**
+- **Pricing v2 is live** (indexed, linked from the nav and footer as Pricing) and reads the price book. /pricing stays as the full list (courses, resources, specialists).
+  - Standard is removed. Its outline-and-curriculum part is in Free; its study activities are in Pro.
+  - Plans are priced per class category (`cat_prices.level_code`; NULL = Elementary/list price). Monthly: Pro ₦4,500 / ₦5,000 / ₦6,000 / ₦7,000; Elite ₦6,500 / ₦7,000 / ₦8,000 / ₦9,500; Genius ₦9,000 / ₦9,500 / ₦11,000 / ₦13,000 (Elementary / Junior / Senior / A-Level). 6 months −10%, 12 months −20%.
+  - Each Choose button adds the plan for that class category to the cart, and checkout charges each learner at their own category.
+- **Family & school builder** in a collapsible right sidebar on /pricing-v2: one row per student (name, class category, plan, optional TechKids / Resource Hub add-ons), a term, and the group discount (family 2+ −10%, 3+ −15%; school 6+ −20%, 50+ −25%; plans only, add-ons at list price). The group is saved and reviewed on /group-plan, where the buyer links each row to a child profile and pays.
+- **Payment readiness:** new tables `bil_group_plans`, `bil_group_plan_members` (one row per student with list and discounted price), `bil_group_plan_addons`, `bil_group_discounts` and `bil_transfer_accounts`; `bil_subscriptions.group_plan_id` (migration 256).
+  - Paystack and Flutterwave go through the normal checkout (provider chosen per payment; a provider that is not switched on is not offered).
+  - USD by Grey or Cleva: an invoice in USD at the site's display rate (rounded up to whole dollars) with the transfer account details. Finance confirms the transfer on /finance/invoices, which activates the group and creates one subscription per child, linked to the group.
+  - Transfer accounts are entered by finance on /finance/transfer-accounts (never committed or seeded); a USD method is shown only when an active account exists. Schools can also ask for a quote.
+- **Dashboard right sidebar ("At a glance")**: collapsible on every dashboard (closed by default under 1280 px; the choice is remembered). Pages can add their own panels; otherwise it shows the person's card and quick links. Admins switch it off per dashboard on /admin/layout (on by default).
+- **StudyMate** gets a premium hero per class category; subjects are pills with Basic (lessons read), Advanced (practised) and Mastery (mastered) as %. The right sidebar shows the learner's name, age, class (e.g. SS 1, from age), category, plan and expiry, quick metrics (streak, minutes this week, topics mastered, accuracy), a Basic/Advanced/Mastery tracker and Studybox counts.
+- **My Studybox** (/learn/studybox, Pro) replaces "My roadmap" in the menu; the roadmap is its last tab.
+  - Planner: a week of study sessions with study modes suited to the category (Elementary: learn, play, create, explore, read; others: formal, informal, cognitive, associative, exam practice, research), reminders, and a planned-vs-done tracker by mode.
+  - My Diary: objectives, challenges, special study moments and targets (targets/objectives can be marked achieved).
+  - Capacity Builder: skills, talents, hobbies and projects with progress and the next step.
+  - Study Forum: questions and answers within the learner's category, first names only. Every post is checked by a moderator first (safeguarding moderation queue); links, emails and phone numbers are refused; 10 posts a day.
+  - Reminders show on the page and the learner card; they are not sent by email or push yet.
+- **Final Round** in Practice (/learn/studymate/final-round): per subject and term of the subject diary, two questions from every topic of the term (from the topic quiz), no hints, two attempts (attempt 2 has different questions), 70% to pass. It opens once every lesson of the term has been read (Elementary uses the learner's class group). Results show by topic.
+- **Tutor subjects** moved from StudyMate to the eTutoring menu.
+
+**Verification:** new unit tests (GroupPlan, Studybox, FinalRound, Layout) and the rewritten pricing-v2 page test; auth-smoke checks for My Studybox and the Final Round; browser runs of the family builder, Studybox (all tabs, add/done/diary/capacity/forum) and two Final Round attempts at 1440 and 390 px with axe; full check suite.
+
+**Outputs:** see the commit messages after the PL-079 reply.
+
+---
+
 #### PL-079 — One-line pricing filters, Free onboarding plan (enforced), nav un-bolded, static /pricing-v2 proposal
 
 **Prompt (verbatim):**

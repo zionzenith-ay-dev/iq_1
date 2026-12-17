@@ -5,6 +5,18 @@
 
 ## Unreleased
 
+### Added (PL-080)
+- /pricing-v2 is live: Free, Pro, Elite and Genius priced per class category from the price book, with a collapsible Family & school builder in the right sidebar (per-student plan and add-ons, group discounts) and a review-and-pay page (/group-plan).
+- Payment-ready group subscriptions (migration 256): group plans, members, add-ons, discounts, USD transfer accounts (Grey, Cleva) for finance, and `bil_subscriptions.group_plan_id`. Paystack or Flutterwave online, or a USD invoice confirmed by finance.
+- A collapsible right sidebar on dashboards, with the admin Layout manager (/admin/layout) to switch it off per dashboard.
+- My Studybox (/learn/studybox): planner with study modes, reminders and a tracker; My Diary; Capacity Builder; a pre-moderated Study Forum; and the roadmap as a tab.
+- The Final Round in Practice: an end-of-term test over every topic of a term, two attempts, 70% to pass.
+
+### Changed (PL-080)
+- Standard plan removed (split into Free and Pro); the nav Pricing link opens /pricing-v2.
+- StudyMate: a premium hero per class category, subject pills with Basic/Advanced/Mastery %, and a learner card (name, age, class, plan, metrics, trackers) in the right sidebar.
+- "My roadmap" in the menu is now "My Studybox"; Tutor subjects moved under eTutoring.
+
 ### Added (PL-079)
 - A Free onboarding plan card on /pricing: StudyMate curriculum and subject outlines, and MindGames limited to 5 games a week in any 2 of Chess, IQ-Word, IQ Ninja and IQ League.
 - A weekly MindGames allowance for Free learners (migration 255 `mg_free_plays`), with a "games left this week" banner on the MindGames pages.
