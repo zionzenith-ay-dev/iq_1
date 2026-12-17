@@ -90,7 +90,7 @@
 | [PL-082](#pl-082) | Demo error - 419 or 500 and so on is showing in developer mode preventing logout oe login page until composer  | 2026-12-16 18:29 | 3 |
 | [PL-083](#pl-083) | can you put all these filter in pricing in one line  | 2026-12-17 08:10 | 3 |
 | [PL-084](#pl-084) | activate and use the price v2 page - Remove the std plan ( split it's offer into free and pro ). then in a col | 2026-12-17 11:04 | 2 |
-| [PL-085](#pl-085) | Keep the v1 pricing page for reference purpose - in developer dashboard. | 2026-12-17 13:03 | 0 |
+| [PL-085](#pl-085) | Keep the v1 pricing page for reference purpose - in developer dashboard. | 2026-12-17 13:03 | 5 |
 
 ---
 
@@ -9538,9 +9538,7 @@ CI has finished on the latest push to [zionzenith-ay-dev/iq_1#1](https://github.
 >
 > ExamPrep - add the "Set Date" button next to  "About this exam" to set Mock date for students next attempt ( allow only 1 attempt per month ) then add dificulty level ( std, adv, genius, super-kid ) where the questions for each level will be different in the db . Also add just 1 card for the "end of term"  Mock Exam card (for student not in terminal classes - student class will determin the exam to take internally.
 
-_No finished reply recorded._
-
-### Reply · 2026-12-17 13:32 UTC
+### Reply after a context continuation · 2026-12-17 13:25 UTC
 
 Everything in PL-081 is built and pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1). All checks pass: PHPUnit, Playwright, the smoke, auth and link checks, lint, static analysis, the architecture check and the accessibility check.
 
@@ -9572,3 +9570,52 @@ Everything in PL-081 is built and pushed to [zionzenith-ay-dev/iq_1#1](https://g
 - Junior Secondary, Senior Secondary and A-Level topics are listed for the whole stage, not year by year, because the content isn't split by year yet. Primary is split by class pairs.
 - The class used for the end-of-term mock is worked out from the learner's age and category, because no school class is stored.
 - Changes are in migration 257 (new tables `cur_topic_settings`, `ep_items`, `ep_mock_plans`, plus new columns). Run `php scripts/db-migrate.php`, then `php scripts/db-seed.php` to load the question bank.
+
+### Reply after a CI or GitHub notice · 2026-12-17 13:37 UTC
+
+The full accessibility run is still going in the background. I'll commit and push the fix once it passes.
+
+### Reply after a CI or GitHub notice · 2026-12-17 13:37 UTC
+
+I pushed a fix for the CI failure on [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1), but haven't confirmed it passes in CI yet.
+
+**What broke:** the "PHPUnit, smoke and end-to-end" job failed in the accessibility script (`scripts/a11y-check.js`). By the time it reached the ExamPrep step, the demo learner had already used this month's mock earlier in the run. The new one-mock-a-month rule then disabled the "Start a mock" button, and the script timed out waiting to click it. Earlier I said this script wasn't part of CI; that was wrong, CI runs it.
+
+**The fix:** before the script clicks "Start a mock", it now moves the demo learner's finished sittings from this month back 40 days. The Playwright test already does the same thing. A mock still in progress is left alone, so it can be resumed.
+
+**Checked so far:** I ran the script locally and the mock step now passes at all three screen sizes. The run then hit my 10-minute limit before the rest of the pages finished. A full run is going in the background, and the new CI run starts from this push.
+
+### Reply after a CI or GitHub notice · 2026-12-17 14:01 UTC
+
+The full accessibility check now passes locally: 645 page views, no failures. The fix is already pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1), and the CI run for it hasn't reported back yet.
+
+### Reply after a CI or GitHub notice · 2026-12-17 14:03 UTC
+
+Draft ready. Waiting for the accessibility run to finish.
+
+### Reply · 2026-12-17 14:20 UTC
+
+Everything in PL-082 is built and on [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1). These checks pass: PHPUnit, Playwright, the smoke, auth and link checks, lint, static analysis and the architecture check. Every new or changed page passed the accessibility check in my browser runs. The full accessibility run over every page was still going when I pushed (no failures in its first third), and CI runs it again. Before this, I also fixed the CI failure from the last push: the accessibility script was clicking a "Start a mock" button that the new one-mock-a-month rule had disabled.
+
+**Curriculum page**
+- The class filter bar has a blue background and the subject filter bar a green one. Both follow dark mode.
+- A **Share** button sits under the title. It offers WhatsApp, X, Facebook, LinkedIn, email and Copy link, and on phones the built-in share sheet. It shares the exact class and subject (or game) being viewed.
+
+**Footer**
+- Q-fit Academy is now the last link under Products.
+- Blog is replaced by **Study Forum**. The forum lives inside My Studybox, so visitors are asked to sign in first.
+- **Specialists** is added under Services and goes to the Specialists section on the EdNet page.
+
+**Invite link (dashboard):** adults get **Invite someone** in the account menu. They tick StudyMate, MindGames, TechKids, Resource Hub and/or EdNet, then copy or share the link. It opens a new /invite page with those products first under "Suggested for you", then the rest. The link holds only the product list, not the inviter's name or account. So nothing is tracked and there are no referral rewards; that would need a separate feature. Children don't get this page.
+
+**Pricing**
+- **Elite** is now Recommended and **Genius** is Special.
+- The **Family & school plan** sidebar starts closed and has a coloured button so it's easy to find.
+- **Add-ons:** a "Browse all add-ons" button opens one modal with an accordion list. Each add-on shows its starting price and a line about it, plus a "Details and prices" link.
+- **Super plan:** a dark band with a gold edge under the plans. It's for one student, unlocks every StudyMate class from Elementary 1 to A-Level, and costs $250 a year (annual only). It's marked as reserved, with an "Ask about Super" button that goes to the contact page. It can't be bought in the cart yet, because the billing system has no plan that covers several class categories. Building that is a separate piece of work.
+
+**MindGames plans**
+- Elite and Genius now include **MindGames Lab** (/play/lab), a new page in the sidebar under MindGames. It walks through the Chess (7 professional + 5 extreme), Scrabble® and IQ Ninja curricula level by level, with a Practise button on each level. Learners below Elite see what the plan includes and an upgrade link.
+- IQ League is off Pro: the league tables now open only on Elite and Genius. Pro learners are pointed to the Weekly Cup, which stays on every paid plan along with all the other games. Children aged 5–7 still see their own weekly progress.
+
+**Dashboard:** the "At a glance" button now has a violet background, whether the sidebar is open or closed.
