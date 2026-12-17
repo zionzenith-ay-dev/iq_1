@@ -2,6 +2,7 @@
 /**
  * IQSkool — signed-in dashboard layout: premium sidebar (role nav), top bar, page body.
  * Vars: $user, $role, $item (current page from config/dashboards.json), $nav, $current, $home, $body (callable|null)
+ * PL-080: a collapsible right sidebar (templates/dashboard-rail.php) beside the page, unless /admin/layout switched it off.
  * Works without JavaScript: on phones the sidebar opens from the Menu button (a <details>), dashboard.js adds polish.
  */
 declare(strict_types=1);
@@ -41,6 +42,8 @@ $title = $item['label'] . ' · ' . dashboard_role_label($role) . ' | IQSkool';
   <?php view('dashboard-sidebar', ['user' => $user, 'role' => $role, 'nav' => $nav, 'current' => $current, 'home' => $home]); ?>
   <div class="dash__main">
     <?php view('dashboard-topbar', ['user' => $user, 'role' => $role, 'item' => $item]); ?>
+    <?php $__rail = layout_rail_enabled(layout_dashboard_for($role, $item)); ?>
+    <div class="dash__body<?= $__rail ? ' dash__body--rail' : '' ?>">
     <main id="main" class="dash__content" tabindex="-1">
       <?php view('partials/demo-bar', ['variant' => 'bar', 'current' => (string) ($user['email'] ?? '')]); ?>
       <?php view('partials/toast', ['messages' => flash_take()]); ?>
@@ -51,6 +54,8 @@ $title = $item['label'] . ' · ' . dashboard_role_label($role) . ' | IQSkool';
       <?php endif; ?>
       <?php if ($body !== null): $body($user); else: view('partials/dashboard-placeholder', ['item' => $item, 'role' => $role, 'user' => $user, 'nav' => $nav, 'home' => $home]); endif; ?>
     </main>
+    <?php if ($__rail) { view('dashboard-rail', ['user' => $user, 'role' => $role, 'nav' => $nav, 'current' => $current]); } ?>
+    </div>
     <footer class="dash__footer muted">
       <span>© <?= e(gmdate('Y')) ?> IQSkool</span>
       <a href="/help"><?= e(t('dashboard.help')) ?></a>

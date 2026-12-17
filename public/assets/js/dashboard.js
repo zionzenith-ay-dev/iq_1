@@ -76,3 +76,22 @@ window.IQS = window.IQS || {};
     b.addEventListener('click', function (e) { if (!window.confirm(b.getAttribute('data-confirm'))) { e.preventDefault(); } });
   });
 })();
+
+/*
+ * Right sidebar (PL-080): starts closed on small screens (it sits after the page there); on wide screens it remembers
+ * whether you closed it (localStorage, this browser only). Works without this: it is a <details>.
+ */
+(function () {
+  'use strict';
+  var rail = document.querySelector('[data-dash-rail]');
+  if (!rail) { return; }
+  var key = 'iqs-rail-closed';
+  var wide = window.matchMedia && window.matchMedia('(min-width: 1280px)').matches;
+  var closed = false;
+  try { closed = window.localStorage.getItem(key) === '1'; } catch (e) { closed = false; }
+  if (!wide || closed) { rail.removeAttribute('open'); }
+  rail.addEventListener('toggle', function () {
+    if (!window.matchMedia('(min-width: 1280px)').matches) { return; }
+    try { window.localStorage.setItem(key, rail.open ? '0' : '1'); } catch (e) { /* private mode */ }
+  });
+})();

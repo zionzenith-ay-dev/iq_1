@@ -3,6 +3,7 @@
 declare(strict_types=1);
 
 return [
+    'rail_title' => 'At a glance', 'rail_toggle' => 'Show or hide the right sidebar', 'rail_quick' => 'Quick links',
     'menu' => 'Menu', 'sidebar' => 'Dashboard navigation', 'switch_role' => 'Viewing as', 'switch' => 'Switch',
     'public_site' => 'Public website', 'search_placeholder' => 'Search IQSkool…', 'notifications' => 'Notifications', 'notifications_unread' => 'Notifications ({n} unread)',
     'help' => 'Help', 'settings' => 'Settings', 'account_menu' => 'Account menu', 'profile' => 'Profile', 'security' => 'Security',

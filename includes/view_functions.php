@@ -364,3 +364,11 @@ function md_html(string $md): string
     $flush();
     return $html;
 }
+
+/** A thin progress meter (PL-080 subject pills and learner card): SVG, so the width needs no inline style. $tone: basic|adv|mastery. */
+function svg_meter(int $pct, string $tone, string $label = ''): string
+{
+    $pct = max(0, min(100, $pct));
+    return '<svg class="meter meter--' . e($tone) . '" viewBox="0 0 100 6" preserveAspectRatio="none"' . ($label !== '' ? ' role="img" aria-label="' . e($label) . '"' : ' aria-hidden="true"') . '>'
+         . '<rect class="meter__track" width="100" height="6" rx="3"/><rect class="meter__bar" width="' . $pct . '" height="6" rx="3"/></svg>';
+}

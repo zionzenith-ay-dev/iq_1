@@ -2,7 +2,7 @@
 /**
  * IQSkool — StudyMate practice (/learn/studymate/practice?level=&subject=&topic=&round=): a topic's questions with hints,
  * answered in rounds of 5 and marked with explanations; ≥ 80% in a round masters the topic. Without a topic: topics to
- * practise next. Roles: learner · Step 1.2
+ * practise next, and the Final Round picker (PL-080: the end-of-term test, 2 attempts). Roles: learner · Step 1.2
  */
 declare(strict_types=1);
 
@@ -14,7 +14,10 @@ dashboard_page('/learn/studymate/practice', function (array $user): void {
     $subject = (string) ($_GET['subject'] ?? '');
     $topic = (string) ($_GET['topic'] ?? '');
     if ($topic === '') {
-        $rows = $profile ? sm_practice_queue($profile['id']) : []; ?>
+        $rows = $profile ? sm_practice_queue($profile['id']) : [];
+        if ($profile !== null) {
+            view('partials/sm-final-grid', ['profile' => $profile, 'level' => sm_learner_level($profile)]);
+        } ?>
   <section class="panel"><h2 class="panel__title"><?= e(t('learner.practice_pick')) ?></h2><p class="muted"><?= e(t('learner.practice_pick_lead')) ?></p>
     <?php if ($rows === []): ?><p class="muted"><?= e(t('learner.practice_none')) ?></p><a class="btn btn--primary" href="/learn/studymate"><?= e(t('learner.all_subjects')) ?></a><?php else: ?>
     <ul class="list-plain"><?php foreach ($rows as $row): $s = sm_subject($row['level_code'], $row['subject_code']); [, $tp] = $s ? sm_topic($s, $row['topic_code']) : [null, null]; if (!$tp) { continue; } ?>

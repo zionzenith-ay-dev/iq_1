@@ -112,6 +112,22 @@
        "hidden": true
       },
       {
+       "path": "/learn/studybox",
+       "label": "My Studybox",
+       "icon": "kanban",
+       "step": "1.2",
+       "summary": "Planner, diary, capacity builder and study forum",
+       "features": [
+        "Planner with reminders and a tracker",
+        "My Diary",
+        "Capacity Builder",
+        "Study Forum",
+        "Roadmap"
+       ],
+       "requires": "pro",
+       "parent": "/learn/studymate"
+      },
+      {
        "path": "/learn/studymate/roadmap",
        "label": "My roadmap",
        "icon": "map",
@@ -121,7 +137,9 @@
         "Weekly plan",
         "Gaps from mocks added automatically"
        ],
-       "requires": "pro"
+       "requires": "pro",
+       "hidden": true,
+       "parent": "/learn/studybox"
       },
       {
        "path": "/learn/studymate/lesson",
@@ -147,6 +165,20 @@
         "Hint ladder",
         "Worked solutions"
        ]
+      },
+      {
+       "path": "/learn/studymate/final-round",
+       "label": "Final Round",
+       "icon": "trophy",
+       "step": "1.2",
+       "summary": "End-of-term Final Round: every topic of a term, no hints, 2 attempts, 70% to pass",
+       "features": [
+        "Two questions per topic",
+        "Two attempts with different questions",
+        "Opens when the term's lessons are read"
+       ],
+       "parent": "/learn/studymate/practice",
+       "hidden": true
       },
       {
        "path": "/learn/studymate/quiz",
@@ -184,18 +216,6 @@
         "Offline-capable labs"
        ],
        "requires": "pro"
-      },
-      {
-       "path": "/learn/studymate/tutor-subjects",
-       "label": "Tutor subjects",
-       "icon": "star",
-       "step": "4.x",
-       "summary": "StudyMate subjects created by IQSkool's top-appraised tutors",
-       "features": [
-        "Reviewed before publishing",
-        "Track your units"
-       ],
-       "requires": "elite"
       },
       {
        "path": "/learn/studymate/helper",
@@ -336,6 +356,19 @@
         "Lessons this month",
         "Enter a link code"
        ]
+      },
+      {
+       "path": "/learn/studymate/tutor-subjects",
+       "label": "Tutor subjects",
+       "icon": "star",
+       "step": "4.x",
+       "summary": "StudyMate subjects created by IQSkool's top-appraised tutors",
+       "features": [
+        "Reviewed before publishing",
+        "Track your units"
+       ],
+       "requires": "elite",
+       "parent": "/learn/etutoring"
       }
      ]
     },
@@ -2365,6 +2398,18 @@
        ]
       },
       {
+       "path": "/finance/transfer-accounts",
+       "parent": "/finance/invoices",
+       "label": "Transfer accounts",
+       "icon": "dollar",
+       "step": "0.9",
+       "summary": "USD (Grey, Cleva) and bank accounts payers transfer to",
+       "features": [
+        "Add account",
+        "Switch on or off"
+       ]
+      },
+      {
        "path": "/finance/refunds",
        "label": "Refunds",
        "icon": "repeat",
@@ -2703,6 +2748,17 @@
        "features": [
         "Components",
         "Tokens"
+       ]
+      },
+      {
+       "path": "/admin/layout",
+       "parent": "/admin/ui",
+       "label": "Layout manager",
+       "icon": "layers",
+       "step": "0.5",
+       "summary": "Switch the dashboards' right sidebar on or off",
+       "features": [
+        "Right sidebar per dashboard"
        ]
       }
      ]

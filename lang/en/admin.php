@@ -160,4 +160,17 @@ return [
     'aff_err_missing' => 'We couldn’t find that partner.', 'aff_err_name' => 'Enter a name (2 to 160 characters).', 'aff_err_website' => 'Use an https address.',
     'aff_err_commission' => 'Enter a commission between 0 and 50%.', 'aff_err_cookie' => 'Choose 1 to 90 days.', 'aff_err_review' => 'Record the privacy review before making the partner live.',
     'aff_err_csv' => 'The file needs a header row and up to {max} rows.', 'aff_err_columns' => 'The header needs partner_ref and sale (or amount) columns.', 'aff_err_file' => 'Choose a CSV file of up to 1 MB.',
+    // PL-080: direct-transfer accounts (Grey, Cleva, bank)
+    'fin_ta_title' => 'Transfer accounts', 'fin_ta_lead' => 'Accounts that families and schools can pay into directly — US dollars with Grey or Cleva, or a bank account. The active Grey and Cleva USD accounts are shown on the group plan page.',
+    'fin_ta_list' => 'Accounts', 'fin_ta_none' => 'No accounts yet. USD transfer stays hidden from payers until you add one.', 'fin_ta_off' => 'Off',
+    'fin_ta_turn_off' => 'Switch off', 'fin_ta_turn_on' => 'Switch on', 'fin_ta_add' => 'Add an account', 'fin_ta_provider' => 'Provider', 'fin_ta_currency' => 'Currency',
+    'fin_ta_p_grey' => 'Grey', 'fin_ta_p_cleva' => 'Cleva', 'fin_ta_p_bank' => 'Bank',
+    'fin_ta_f_label' => 'Label (for staff)', 'fin_ta_f_bank_name' => 'Bank name', 'fin_ta_f_account_name' => 'Account name', 'fin_ta_f_account_number' => 'Account number',
+    'fin_ta_f_routing_number' => 'Routing number (ACH)', 'fin_ta_f_swift_code' => 'SWIFT code', 'fin_ta_f_bank_address' => 'Bank address', 'fin_ta_f_instructions' => 'Note for payers',
+    'fin_ta_privacy' => 'Details are kept in the database only and shown to signed-in payers who chose this way to pay.',
+    'fin_ta_save' => 'Add account', 'fin_ta_saved' => 'Transfer accounts updated.',
+    'fin_ta_err_provider' => 'Choose a provider and currency.', 'fin_ta_err_account' => 'Enter the account name and a valid account number.',
+    // PL-080: Layout manager
+    'layout_title' => 'Layout manager', 'layout_lead' => 'Choose which dashboards show the collapsible right sidebar (learner card, plan, quick study metrics and quick links). Switch it off where a page needs the full width.',
+    'layout_rail' => 'Right sidebar', 'layout_on' => 'Sidebar on', 'layout_off' => 'Sidebar off', 'layout_account' => 'Account pages', 'layout_saved' => 'Layout saved.',
 ];

@@ -187,9 +187,12 @@ function sponsor_impact(string $sponsorId): array
 function sg_moderation_items(string $status = 'pending', int $limit = 50): array
 {
     $status = in_array($status, ['pending', 'approved', 'removed'], true) ? $status : 'pending';
-    return db_all('SELECT q.*, p.body, p.created_at AS posted_at, c.name AS community, u.display_name AS author
+    // PL-080: Study Forum posts (My Studybox) join the same queue; the community shows as "Study Forum · <category>".
+    return db_all('SELECT q.*, COALESCE(p.body, f.body) AS body, COALESCE(p.created_at, f.created_at) AS posted_at,
+                          COALESCE(c.name, CONCAT(\'Study Forum · \', f.level_code)) AS community, COALESCE(u.display_name, SUBSTRING_INDEX(lp.display_name, \' \', 1)) AS author
                    FROM sg_moderation_queue q LEFT JOIN en_posts p ON p.id = q.content_id AND q.content_type = \'ednet_post\'
                    LEFT JOIN en_communities c ON c.id = p.community_id LEFT JOIN acc_users u ON u.id = p.author_id
+                   LEFT JOIN sm_forum_posts f ON f.id = q.content_id AND q.content_type = \'study_forum\' LEFT JOIN prf_learner_profiles lp ON lp.id = f.learner_id
                    WHERE q.status = ? ORDER BY q.classifier_score DESC, q.created_at LIMIT ' . max(1, min(200, $limit)), [$status]);   // sql: fixed fragment (limit is an int)
 }
 
@@ -213,6 +216,9 @@ function sg_moderation_decide(array $staff, string $id, string $decision): bool
         db_exec('UPDATE sg_moderation_queue SET status = ?, reviewed_by = ? WHERE id = ?', [$decision, $staff['id'], $q['id']]);
         if ($q['content_type'] === 'ednet_post') {
             db_exec('UPDATE en_posts SET moderation = ? WHERE id = ?', [$decision, $q['content_id']]);
+        }
+        if ($q['content_type'] === 'study_forum') {
+            sb_forum_moderate((string) $q['content_id'], $decision === 'approved');
         }
     });
     audit('safeguarding.moderation_' . $decision, 'staff', $staff['id'], (string) $q['content_type'], (string) $q['content_id'], ['reason' => $q['reason']]);

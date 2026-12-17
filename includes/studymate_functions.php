@@ -1001,3 +1001,158 @@ function sm_order_ok(array $subject, int $index, array $progress): bool
 {
     return sm_order_blocker($subject, $index, $progress) === null;
 }
+
+/**
+ * Basic, advanced and mastery progress for a set of topics (PL-080 subject pills), each 0–100:
+ * basic = lessons read, advanced = topics practised (at least one practice attempt), mastery = topics mastered.
+ * @param list<array> $topics subject topics (all, or one stage's)
+ * @return array{basic:int, adv:int, mastery:int, n:int}
+ */
+function sm_levels_pct(array $topics, array $progress): array
+{
+    $n = count($topics);
+    $b = $a = $m = 0;
+    foreach ($topics as $t) {
+        $p = $progress[$t['code']] ?? null;
+        if ($p === null) {
+            continue;
+        }
+        $b += $p['lesson_done_at'] !== null ? 1 : 0;
+        $a += (int) $p['attempts'] > 0 ? 1 : 0;
+        $m += $p['mastered_at'] !== null ? 1 : 0;
+    }
+    $pct = fn (int $x): int => $n ? (int) round(100 * $x / $n) : 0;
+    return ['basic' => $pct($b), 'adv' => $pct($a), 'mastery' => $pct($m), 'n' => $n];
+}
+
+/**
+ * The learner card for the dashboard's right sidebar on StudyMate pages (PL-080): name, age, class and category,
+ * plan, quick study metrics and trackers. Returns the HTML for dashboard_rail().
+ */
+function sm_learner_rail(?array $profile, string $level): string
+{
+    if ($profile === null) {
+        return '';
+    }
+    ob_start();
+    view('partials/sm-learner-rail', ['profile' => $profile, 'level' => $level]);
+    return (string) ob_get_clean();
+}
+
+/**
+ * The learner's class in their category, from their age (PL-080 learner card): Elementary uses the class group
+ * (Primary 1–2 …), Junior Secondary JSS 1–3 from about 11, Senior Secondary SS 1–3 from about 14, A-Level year 1–2.
+ */
+function sm_class_label(array $profile, string $level): string
+{
+    $age = learner_age($profile);
+    return match ($level) {
+        'elementary' => sm_stage_label(sm_stage_for_age($age)),
+        'middle-school' => t('learner.class_jss', ['n' => max(1, min(3, $age - 10))]),
+        'high-school' => t('learner.class_ss', ['n' => max(1, min(3, $age - 13))]),
+        default => t('learner.class_al', ['n' => max(1, min(2, $age - 16))]),
+    };
+}
+
+// --- Final Round (PL-080) -------------------------------------------------------------------------------------------
+// The serious end-of-term test in Practice: two questions from every topic of one term of the subject diary (sm_diary),
+// no hints, at most two attempts. It opens once every lesson of the term has been read. Attempt 2 uses different
+// questions from attempt 1. Pass mark SM_FINAL_PASS%.
+
+const SM_FINAL_PASS = 70;
+const SM_FINAL_ATTEMPTS = 2;
+const SM_FINAL_PER_TOPIC = 2;
+
+/** The topics of one term (index => topic) that have content. Elementary uses the learner's class group. */
+function sm_final_topics(array $subject, ?string $stage, int $term): array
+{
+    $out = [];
+    foreach (sm_diary($subject, $stage)[$term] ?? [] as $w) {
+        if (($w['kind'] ?? '') === 'topic' && sm_topic_has_content($w['topic'])) {
+            $out[$w['index']] = $w['topic'];
+        }
+    }
+    return $out;
+}
+
+/**
+ * The questions of an attempt: SM_FINAL_PER_TOPIC per topic, from the topic quiz when it has one (otherwise from the
+ * end of the practice set). Attempt 2 takes the next questions along, so it never repeats attempt 1.
+ * @return list<array{topic_index:int, topic:array, src:string, item_index:int, q:array}>
+ */
+function sm_final_items(array $topics, int $attempt): array
+{
+    $out = [];
+    foreach ($topics as $i => $t) {
+        $src = sm_topic_has_quiz($t) ? 'quiz' : 'practice';
+        $pool = array_values((array) $t[$src]);
+        $n = count($pool);
+        for ($k = 0; $k < SM_FINAL_PER_TOPIC && $n > 0; $k++) {
+            $idx = $src === 'quiz' ? (($attempt - 1) * SM_FINAL_PER_TOPIC + $k) % $n : ($n - 1 - (($attempt - 1) * SM_FINAL_PER_TOPIC + $k) % $n);
+            $out[] = ['topic_index' => $i, 'topic' => $t, 'src' => $src, 'item_index' => $idx, 'q' => $pool[$idx]];
+        }
+    }
+    return $out;
+}
+
+/** The learner's class group for Final Round purposes ('' outside Elementary). */
+function sm_final_stage(array $profile, string $level): string
+{
+    return sm_stage_for($profile, $level) ?? '';
+}
+
+/**
+ * Where a learner stands on one term's Final Round.
+ * @return array{topics:array, read:int, total:int, open:bool, attempts:list<array>, best:?int, passed:bool, left:int}
+ */
+function sm_final_status(array $profile, string $level, array $subject, int $term): array
+{
+    $stage = sm_final_stage($profile, $level);
+    $topics = sm_final_topics($subject, $stage ?: null, $term);
+    $progress = sm_progress($profile['id'], $level, $subject['subject']);
+    $read = count(array_filter(array_keys($topics), fn ($i) => ($progress[$topics[$i]['code']]['lesson_done_at'] ?? null) !== null));
+    $attempts = db_all('SELECT attempt_no, correct, total, pct, passed, created_at FROM sm_final_rounds WHERE learner_id = ? AND level_code = ? AND subject_code = ? AND stage = ? AND term = ? ORDER BY attempt_no',
+        [$profile['id'], $level, $subject['subject'], $stage, $term]);
+    $passed = in_array(1, array_map('intval', array_column($attempts, 'passed')), true);
+    return ['topics' => $topics, 'read' => $read, 'total' => count($topics), 'open' => $topics !== [] && $read === count($topics),
+            'attempts' => $attempts, 'best' => $attempts ? max(array_map('intval', array_column($attempts, 'pct'))) : null,
+            'passed' => $passed, 'left' => $passed ? 0 : SM_FINAL_ATTEMPTS - count($attempts)];
+}
+
+/** Mark a Final Round attempt. @return array{ok:bool, error?:string, attempt?:int, correct?:int, total?:int, pct?:int, passed?:bool, results?:array} */
+function sm_final_submit(?array $profile, string $level, string $subject, int $term, array $answers): array
+{
+    $s = sm_subject($level, $subject);
+    if ($profile === null || $s === null || $term < 1 || $term > SM_DIARY_TERMS) {
+        return ['ok' => false, 'error' => t('learner.topic_missing')];
+    }
+    if (!sm_level_open($profile, $level) || !learner_has_tier($profile['id'], 'pro')) {
+        return ['ok' => false, 'error' => t('learner.final_locked')];
+    }
+    $st = sm_final_status($profile, $level, $s, $term);
+    if (!$st['open']) {
+        return ['ok' => false, 'error' => t('learner.final_not_open', ['read' => $st['read'], 'total' => $st['total']])];
+    }
+    if ($st['left'] <= 0) {
+        return ['ok' => false, 'error' => t($st['passed'] ? 'learner.final_already_passed' : 'learner.final_no_attempts')];
+    }
+    $attempt = count($st['attempts']) + 1;
+    $items = sm_final_items($st['topics'], $attempt);
+    if (count(array_filter($answers, fn ($a) => $a !== '' && $a !== null)) < count($items)) {
+        return ['ok' => false, 'error' => t('learner.answer_all')];
+    }
+    $correct = 0;
+    $results = [];
+    foreach ($items as $n => $it) {
+        $given = (int) ($answers[$n] ?? -1);
+        $ok = $given === (int) $it['q']['answer'];
+        $correct += $ok ? 1 : 0;
+        $results[$n] = ['given' => $given, 'correct' => $ok, 'topic' => $it['topic']['code'], 'src' => $it['src'], 'index' => $it['item_index']];
+    }
+    $pct = (int) round(100 * $correct / max(1, count($items)));
+    $passed = $pct >= SM_FINAL_PASS;
+    db_exec('INSERT INTO sm_final_rounds (id, learner_id, level_code, subject_code, stage, term, attempt_no, correct, total, pct, passed, answers) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
+        [uuid7(), $profile['id'], $level, $subject, sm_final_stage($profile, $level), $term, $attempt, $correct, count($items), $pct, (int) $passed, json_encode(array_values($results))]);
+    learning_event($profile, 'studymate', 'completed', 'final_round', "$subject:t$term:a$attempt", $passed, $pct / 100, 0, ['subject' => $subject, 'level' => $level, 'term' => $term]);
+    return ['ok' => true, 'attempt' => $attempt, 'correct' => $correct, 'total' => count($items), 'pct' => $pct, 'passed' => $passed, 'results' => $results];
+}

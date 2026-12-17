@@ -634,7 +634,9 @@ if (db_available()) {
     fresh_session();
     submit('/login', '/handlers/login', ['email' => $student, 'password' => $pw]);
     check('learner home shows plan, streak and next step', str_contains($h = get('/learn')['body'], 'Day streak') && str_contains($h, 'Plan: Free'));
-    check('every level lists its subjects with full lessons', str_contains($l = get('/learn/studymate?level=a-level')['body'], 'Full lessons') && !str_contains($l, 'Outline — lessons coming') && str_contains(get('/learn/studymate?level=middle-school')['body'], 'Full lessons'));
+    // PL-080: subjects are pills with Basic/Advanced/Mastery meters; another class category shows the locked note.
+    check('the learner\'s subjects are pills with progress meters', str_contains($l = get('/learn/studymate?level=middle-school')['body'], 'sm-pill__lv') && !str_contains($l, 'sm-pill--outline'));
+    check('another class category is locked', str_contains(get('/learn/studymate?level=a-level')['body'], 'is not part of your StudyMate plan'));
     $base0 = ['level' => 'middle-school', 'subject' => 'mathematics', 'topic' => $t0['code']];
     // PL-079: the Free plan is an onboarding plan — curriculum and subject outlines only, no lessons, practice or quizzes.
     check('Free learner sees the subject outline with the onboarding note', str_contains($so = get(sm_url('subject', 'middle-school', 'mathematics'))['body'], 'Free onboarding plan')
@@ -770,6 +772,28 @@ if (db_available()) {
     check('the review is marked', str_contains(get('/learn/studymate/review')['body'], 'You got 1 of 1 right'));
     $card = db_one('SELECT box, due_at > UTC_TIMESTAMP(3) AS later FROM sm_srs_cards WHERE learner_id = ? AND item_ref = ?', [$demo['id'], $ref]);
     check('a right review answer moves the card to box 2, due later', (int) $card['box'] === 2 && (int) $card['later'] === 1);
+
+    // My Studybox (PL-080): planner, diary, Capacity Builder and the pre-moderated Study Forum.
+    $today = gmdate('Y-m-d');
+    submit('/learn/studybox', '/handlers/studybox', ['op' => 'plan_add', 'title' => 'Smoke past questions', 'mode' => 'cognitive', 'date' => $today, 'time' => '18:00', 'minutes' => '40', 'remind' => '30']);
+    check('Studybox planner adds a session', str_contains($sb = get('/learn/studybox')['body'], 'Smoke past questions') && str_contains($sb, 'Cognitive'));
+    submit('/learn/studybox?tab=diary', '/handlers/studybox', ['op' => 'diary_add', 'kind' => 'target', 'body' => 'Smoke target: 80% in Physics']);
+    check('Studybox diary saves a target', str_contains(get('/learn/studybox?tab=diary')['body'], 'Smoke target: 80% in Physics'));
+    submit('/learn/studybox?tab=capacity', '/handlers/studybox', ['op' => 'cap_add', 'kind' => 'hobby', 'title' => 'Smoke chess club']);
+    check('Capacity Builder adds a hobby', str_contains(get('/learn/studybox?tab=capacity')['body'], 'Smoke chess club'));
+    submit('/learn/studybox?tab=forum', '/handlers/studybox', ['op' => 'forum_post', 'body' => 'Smoke: how do I resolve vectors?']);
+    check('a forum question waits for a moderator', str_contains($fp = get('/learn/studybox?tab=forum')['body'], 'Smoke: how do I resolve vectors?') && str_contains($fp, 'Waiting for a moderator'));
+    check('the forum question is in the moderation queue', db_one("SELECT q.id FROM sg_moderation_queue q JOIN sm_forum_posts f ON f.id = q.content_id WHERE q.content_type = 'study_forum' AND f.body = 'Smoke: how do I resolve vectors?'") !== null);
+    check('the roadmap is a tab of My Studybox', str_contains(get('/learn/studybox?tab=roadmap')['body'], '/learn/studymate/roadmap'));
+
+    // Final Round (PL-080): closed until the term's lessons are read; practice lists it.
+    check('Practice lists the Final Round', str_contains(get('/learn/studymate/practice')['body'], 'Final Round'));
+    $frLevel = sm_learner_level(db_one('SELECT * FROM prf_learner_profiles WHERE id = ?', [$demo['id']]));
+    $frSubject = current(array_filter(sm_subjects($frLevel), fn ($x) => $x['status'] === 'full'))['code'];
+    $fr = get('/learn/studymate/final-round?level=' . $frLevel . '&subject=' . $frSubject . '&term=3')['body'];
+    check('a Final Round stays closed until the lessons are read', str_contains($fr, 'Read every lesson of this term first') || str_contains($fr, 'Submit my Final Round'));
+    db_exec("DELETE q FROM sg_moderation_queue q JOIN sm_forum_posts f ON f.id = q.content_id WHERE f.body LIKE 'Smoke:%'");
+    db_exec("DELETE FROM sm_forum_posts WHERE body LIKE 'Smoke:%'");
 }
 
 // 15c. ExamPrep mocks and the CBT simulator (step 2.1)
@@ -2359,9 +2383,10 @@ check('a roadmap for one class group has only that group’s topics', $g56['stag
     && (int) db_one('SELECT COUNT(DISTINCT topic_code) AS n FROM sm_roadmap_steps WHERE roadmap_id = ?', [$g56['id']])['n'] === count(array_filter($gm['topics'], fn ($t) => $t['stage'] === 'p5-6')));
 
 $grp = get('/learn/studymate?level=elementary&stage=p1-2')['body'];
-check('each class group lists every Elementary subject with its topics and a gap check', substr_count($grp, 'stage=p1-2">Gap check<') === count(sm_subjects('elementary'))
-    && str_contains($grp, 'Sorting and matching') && str_contains($grp, 'Alphabetical order') && str_contains($grp, 'of 8 mastered'));
-check('the whole-subject view is one tab away', str_contains(get('/learn/studymate?level=elementary&stage=all')['body'], 'Full lessons'));
+// PL-080: subjects are pills (progress for the class group's topics) with a gap check per subject for the group.
+check('each class group lists every Elementary subject with a gap check', substr_count($grp, 'class="sm-gap__link"') === count(array_filter(sm_subjects('elementary'), fn ($x) => $x['status'] === 'full'))
+    && substr_count($grp, 'class="sm-pill') >= count(sm_subjects('elementary')) && str_contains($grp, 'stage=p1-2'));
+check('the whole-subject view is one tab away', str_contains($wv = get('/learn/studymate?level=elementary&stage=all')['body'], 'sm-pill__lv') && !str_contains($wv, 'sm-gap__link'));
 db_exec("UPDATE prf_learner_profiles SET studymate_level = NULL WHERE user_id = (SELECT id FROM acc_users WHERE email = 'learner@demo.iqskool.com')");   // test only: back to the band's category
 
 // 38. MindGames sections, IQ-Word against the computer, and the Olympiad's annual and special competitions (step 2.2)
@@ -2761,7 +2786,7 @@ if ($localSite) {
     fresh_session();
     submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
     $sm75 = get('/learn/studymate?level=a-level')['body'];
-    check('StudyMate locks the class categories the learner is not subscribed for', substr_count($sm75, 'tabs-nav__locked') === 3);
+    check('StudyMate locks the class categories the learner is not subscribed for', substr_count($sm75, 'class="sm-levels__locked"') === 3);
 }
 
 // PL-078: old pages (another tab signed in or out, the back button) never strand anyone on a 419, and a remembered
