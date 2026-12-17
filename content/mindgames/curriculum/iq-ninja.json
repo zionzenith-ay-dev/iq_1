@@ -1,0 +1,50 @@
+{
+  "game": "iq-ninja",
+  "status": "reviewed",
+  "summary": "IQ Ninja is a belt path across the four quick skill games — Q-Maths Quest, Q-Code Quest, Word tiles and Word Grid. Each belt sets a target in every game. Learners earn a belt with steady practice, not one lucky round.",
+  "assessment": "A belt is earned when the learner meets the target in all four games in two separate weeks.",
+  "tracks": [
+    {
+      "code": "belts",
+      "title": "Belts",
+      "summary": "For every learner from Primary 1. Most learners earn a belt in four to eight weeks of short daily play.",
+      "levels": [
+        {
+          "code": "N1", "title": "White belt", "band": "Starter", "weeks": 4,
+          "topics": ["Q-Maths: number bonds to 20, adding and taking away", "Q-Code: sequences of moves", "Word tiles: 3- and 4-letter words", "Word Grid: finding words in rows and columns"],
+          "outcome": "Plays all four games and finishes a round in each without help."
+        },
+        {
+          "code": "N2", "title": "Yellow belt", "band": "Foundation", "weeks": 6,
+          "topics": ["Q-Maths: times tables to 10 × 10", "Q-Code: loops (repeat blocks)", "Word tiles: spelling patterns and blends", "Word Grid: diagonal words and longer words"],
+          "outcome": "Recalls times tables quickly and uses loops to shorten a program."
+        },
+        {
+          "code": "N3", "title": "Orange belt", "band": "Developing", "weeks": 6,
+          "topics": ["Q-Maths: fractions, decimals and percentages", "Q-Code: conditions (if … else)", "Word tiles: prefixes and suffixes", "Word Grid: planning a route for the highest score"],
+          "outcome": "Converts between fractions, decimals and percentages and writes programs with conditions."
+        },
+        {
+          "code": "N4", "title": "Green belt", "band": "Confident", "weeks": 8,
+          "topics": ["Q-Maths: mental strategies for multi-step problems", "Q-Code: variables and counting", "Word tiles: word families and roots", "Word Grid: timed boards"],
+          "outcome": "Solves multi-step mental problems and keeps track of values in code."
+        },
+        {
+          "code": "N5", "title": "Blue belt", "band": "Strong", "weeks": 8,
+          "topics": ["Q-Maths: ratio, proportion and estimation", "Q-Code: functions (reusable blocks)", "Word tiles: harder spellings and homophones", "Word Grid: high-score strategies"],
+          "outcome": "Estimates confidently, writes reusable functions and spells difficult words."
+        },
+        {
+          "code": "N6", "title": "Brown belt", "band": "Advanced", "weeks": 8,
+          "topics": ["Q-Maths: algebra puzzles and number patterns", "Q-Code: debugging and the shortest solution", "Word tiles: advanced vocabulary", "Word Grid: expert boards against the clock"],
+          "outcome": "Finds number patterns, fixes broken programs and plays expert boards on time."
+        },
+        {
+          "code": "N7", "title": "Black belt", "band": "Master", "weeks": 8,
+          "topics": ["Q-Maths: speed and accuracy at the top level", "Q-Code: the hardest worlds with the fewest blocks", "Word tiles: complete mastery rounds", "Word Grid: the daily board at top score"],
+          "outcome": "Plays every IQ Ninja game at the top level, fast and accurately."
+        }
+      ]
+    }
+  ]
+}

@@ -27,6 +27,7 @@ $tel = str_starts_with($digits, '0') ? '+234' . substr($digits, 1) : $digits;   
       <h2 class="site-footer__heading"><?= e(t('common.footer.products')) ?></h2>
       <ul>
         <li><a href="/q-fit-academy"><?= e(t('common.footer.qfit')) ?> <span class="site-footer__new"><?= e(t('common.footer.new')) ?></span></a></li>
+        <li><a href="/curriculum"><?= e(t('common.footer.curriculum')) ?></a></li>
         <li><a href="/products#examprep"><?= e(t('common.modules.examprep.name')) ?></a></li>
         <li><a href="/products"><?= e(t('common.footer.all_products')) ?></a></li><li><a href="/roadmap"><?= e(t('common.footer.roadmap')) ?></a></li>
         <li><a href="/help"><?= e(t('common.footer.help_centre')) ?></a></li>

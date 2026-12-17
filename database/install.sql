@@ -4080,6 +4080,61 @@ CREATE TABLE sm_final_rounds (
 
 ALTER TABLE bil_subscriptions ADD COLUMN group_plan_id CHAR(36) NULL AFTER org_id, ADD KEY ix_sub_group (group_plan_id);
 
+-- 257_pl081_curriculum_examprep_bank
+CREATE TABLE cur_topic_settings (
+  level_code VARCHAR(16) NOT NULL,
+  subject_code VARCHAR(60) NOT NULL,
+  topic_code VARCHAR(80) NOT NULL,
+  term TINYINT NULL,
+  hidden TINYINT(1) NOT NULL DEFAULT 0,
+  updated_by CHAR(36) NULL,
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (level_code, subject_code, topic_code),
+  CONSTRAINT chk_curtopic_term CHECK (term IS NULL OR term BETWEEN 1 AND 3)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE ep_items (
+  id CHAR(36) NOT NULL,
+  level_code VARCHAR(16) NOT NULL,
+  subject_code VARCHAR(60) NOT NULL,
+  topic_code VARCHAR(80) NOT NULL,
+  difficulty VARCHAR(10) NOT NULL,
+  question TEXT NOT NULL,
+  options JSON NOT NULL,
+  answer TINYINT NOT NULL,
+  explanation TEXT NULL,
+  source_ref VARCHAR(160) NOT NULL,
+  active TINYINT(1) NOT NULL DEFAULT 1,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (id),
+  UNIQUE KEY uq_epitem_source (source_ref),
+  KEY ix_epitem_pool (level_code, subject_code, difficulty, active),
+  CONSTRAINT chk_epitem_diff CHECK (difficulty IN ('adv', 'genius', 'super-kid')),
+  CONSTRAINT chk_epitem_answer CHECK (answer BETWEEN 0 AND 5)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+ALTER TABLE ep_cbt_sessions
+  ADD COLUMN difficulty VARCHAR(10) NOT NULL DEFAULT 'std' AFTER scheduled_id,
+  ADD COLUMN kind VARCHAR(8) NOT NULL DEFAULT 'mock' AFTER difficulty,
+  ADD KEY ix_cbt_month (learner_id, exam_code, started_at);
+
+CREATE TABLE ep_mock_plans (
+  learner_id CHAR(36) NOT NULL,
+  exam_code VARCHAR(30) NOT NULL,
+  planned_for DATE NOT NULL,
+  difficulty VARCHAR(10) NOT NULL DEFAULT 'std',
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (learner_id, exam_code),
+  KEY ix_mockplan_date (planned_for),
+  CONSTRAINT fk_mockplan_learner FOREIGN KEY (learner_id) REFERENCES prf_learner_profiles (id) ON DELETE CASCADE,
+  CONSTRAINT fk_mockplan_exam FOREIGN KEY (exam_code) REFERENCES ep_exams (code) ON DELETE CASCADE,
+  CONSTRAINT chk_mockplan_diff CHECK (difficulty IN ('std', 'adv', 'genius', 'super-kid'))
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+ALTER TABLE ep_exams ADD COLUMN kind VARCHAR(8) NOT NULL DEFAULT 'external' AFTER is_cbt;
+
 -- Mark these migrations as applied
 INSERT INTO sys_migrations (version, name, checksum) VALUES
   ('001', '001_create_sys_migrations', '5abb5fc363557394c78e7a0c7678f5b588d6bd4ff8998f158affb8f20e6258f4'),
@@ -4337,4 +4392,5 @@ INSERT INTO sys_migrations (version, name, checksum) VALUES
   ('253', '253_add_en_mentor_offers_summary', 'cff87a9ec8b6377a14060bc6c415d6f45951f287b13a77dc0725964cb603f303'),
   ('254', '254_add_studymate_level_and_special_onboarding', '45cc950d8b03caae1ecb2ee67543f70ef187ca41a6c062d735a049230ac19283'),
   ('255', '255_create_mg_free_plays', '10c06bc5d33c89733406c921aa0acb2e70b7f03aa69973b0214cfbd3a6c8a825'),
-  ('256', '256_pl080_pricing_groups_layout_studybox', '75568beb9580b85445d18f84041dbdf5469538474f335b7166e3fef1e7aae341');
+  ('256', '256_pl080_pricing_groups_layout_studybox', '75568beb9580b85445d18f84041dbdf5469538474f335b7166e3fef1e7aae341'),
+  ('257', '257_pl081_curriculum_examprep_bank', '6f32afaa33efe3677b1972e0dd6b9eb908c13979a7142bb5b36ba4e9a702d279');

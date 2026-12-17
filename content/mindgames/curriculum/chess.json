@@ -1,0 +1,82 @@
+{
+  "game": "chess",
+  "status": "reviewed",
+  "summary": "Seven professional levels take a learner from the first move to expert club play. Five extreme levels follow for extraordinary players working towards national and international titles. Each level is about one school term of weekly lessons, puzzles and rated games.",
+  "assessment": "A level is passed with a coach review of rated games, a puzzle test and an endgame test. Rating bands are a guide, not a promise.",
+  "tracks": [
+    {
+      "code": "professional",
+      "title": "Professional levels",
+      "summary": "For every learner. One level a term, from first moves to expert club play.",
+      "levels": [
+        {
+          "code": "P1", "title": "First moves", "band": "New to chess", "weeks": 10,
+          "topics": ["The board, files, ranks and diagonals", "How each piece moves and captures", "Check, checkmate and stalemate", "Castling, en passant and promotion", "Piece values and safe trades", "Reading and writing chess notation", "Touch-move, fair play and shaking hands"],
+          "outcome": "Plays a complete legal game, records it in notation and spots checkmate in one."
+        },
+        {
+          "code": "P2", "title": "Tactics and basic mates", "band": "Rating guide: up to 800", "weeks": 10,
+          "topics": ["Forks, pins and skewers", "Mate in one and mate in two patterns", "King and queen against king", "King and rook against king", "Opening principles: centre, development, king safety", "Hanging pieces and blunder checks"],
+          "outcome": "Finds two-move tactics, mates a lone king with queen or rook, and opens a game soundly."
+        },
+        {
+          "code": "P3", "title": "Club beginner", "band": "Rating guide: 800–1,100", "weeks": 12,
+          "topics": ["Discovered attacks and double attacks", "Removing the defender and deflection", "A first opening for White (Italian or Queen's Gambit)", "A first defence for Black against 1.e4 and 1.d4", "King and pawn endings: opposition and the square of the pawn", "Playing with a clock"],
+          "outcome": "Combines two tactical ideas, plays a sound first repertoire and wins basic pawn endings."
+        },
+        {
+          "code": "P4", "title": "Club player", "band": "Rating guide: 1,100–1,400", "weeks": 12,
+          "topics": ["Open files, outposts and weak squares", "Good and bad bishops", "Making a middlegame plan", "Rook endings: the Lucena and Philidor positions", "Attacking the castled king", "Tournament rules and etiquette"],
+          "outcome": "Explains a plan for a position, holds or wins standard rook endings and plays in rated events."
+        },
+        {
+          "code": "P5", "title": "Intermediate", "band": "Rating guide: 1,400–1,700", "weeks": 12,
+          "topics": ["Pawn structures: isolated, doubled, hanging and passed pawns", "Candidate moves and calculation", "Opening repertoire built on ideas, not memory", "Minor-piece endings", "Analysing your own games", "Defence and counter-attack"],
+          "outcome": "Calculates three to four moves with candidate moves and annotates their own games honestly."
+        },
+        {
+          "code": "P6", "title": "Advanced", "band": "Rating guide: 1,700–1,950", "weeks": 14,
+          "topics": ["Prophylaxis: stopping the opponent's plan", "Positional and attacking sacrifices", "Opposite-side castling races", "Complex endings: two weaknesses and fortresses", "Time management in long games", "Preparing for a known opponent"],
+          "outcome": "Plays with a plan in sharp and quiet positions and manages the clock across a tournament."
+        },
+        {
+          "code": "P7", "title": "Expert", "band": "Rating guide: 1,950–2,200", "weeks": 14,
+          "topics": ["Deep calculation and visualisation", "Converting an advantage", "Dynamic balance and initiative", "Classic games of the world champions", "A full opening repertoire for both colours", "Using an engine to check, not to think"],
+          "outcome": "Competes at strong club and national level with a full repertoire and a training routine."
+        }
+      ]
+    },
+    {
+      "code": "extreme",
+      "title": "Extreme levels",
+      "summary": "For extraordinary players only, by coach invitation after Expert. Each level is a season of training, rated play and review with a titled coach.",
+      "levels": [
+        {
+          "code": "E1", "title": "Candidate Master track", "band": "Rating guide: 2,200+", "weeks": 16,
+          "topics": ["Calculation training with studies and composed problems", "Theoretical endgames to master level", "Annotated game collections", "Physical routine, sleep and focus"],
+          "outcome": "Plays consistently at master strength in national events."
+        },
+        {
+          "code": "E2", "title": "FIDE Master track", "band": "Rating guide: 2,300+", "weeks": 16,
+          "topics": ["Opening theory in depth and preparing new ideas", "Typical middlegames of your openings", "Practical decisions under time pressure", "Review of every rated game with a coach"],
+          "outcome": "Builds a tested repertoire and scores well in strong open tournaments."
+        },
+        {
+          "code": "E3", "title": "International Master track", "band": "Rating guide: 2,400+", "weeks": 20,
+          "topics": ["Planning a season for title norms", "Round-robin and Swiss strategy", "Preparing against named opponents", "Handling losses and staying objective"],
+          "outcome": "Competes for title norms in international events."
+        },
+        {
+          "code": "E4", "title": "Grandmaster track", "band": "Rating guide: 2,500+", "weeks": 20,
+          "topics": ["Elite-level preparation with a second", "Engine and database work done critically", "Endgame technique under pressure", "Match play and recovery between rounds"],
+          "outcome": "Competes for the grandmaster title with a full preparation team."
+        },
+        {
+          "code": "E5", "title": "World-class", "band": "Rating guide: 2,600+", "weeks": 24,
+          "topics": ["Match strategy against elite players", "Building and leading a training team", "Representing the country", "Mentoring younger players"],
+          "outcome": "Plays and prepares at world level and gives back to the next generation."
+        }
+      ]
+    }
+  ]
+}

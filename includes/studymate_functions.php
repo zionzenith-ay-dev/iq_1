@@ -130,7 +130,7 @@ function sm_subject(string $level, string $subject): ?array
     $key = "$level/$subject";
     if (!array_key_exists($key, $cache)) {
         $raw = sm_subject_raw($level, $subject);
-        $cache[$key] = $raw === null ? null : cnt_overlay_subject($raw);
+        $cache[$key] = $raw === null ? null : cur_apply_settings(cnt_overlay_subject($raw));
     }
     return $cache[$key];
 }

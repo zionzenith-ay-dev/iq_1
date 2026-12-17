@@ -31,7 +31,7 @@ return [
         'resources' => ['name' => 'Resource Hub', 'tagline' => 'Books, software and ed-tools', 'description' => 'IQSkool eBooks and workbooks, learning software and trusted partner picks for families and schools.'],
     ],
     'footer' => [
-        'products' => 'Products', 'company' => 'Company', 'qfit' => 'Q-fit Academy', 'new' => 'New', 'faq' => 'FAQ', 'contact_cta' => 'Send us a message', 'legal' => 'Legal',
+        'products' => 'Products', 'company' => 'Company', 'qfit' => 'Q-fit Academy', 'curriculum' => 'Curriculum', 'new' => 'New', 'faq' => 'FAQ', 'contact_cta' => 'Send us a message', 'legal' => 'Legal',
         'about' => 'About', 'careers' => 'Careers', 'contact' => 'Contact', 'blog' => 'Blog', 'how' => 'How it works',
         'help_centre' => 'Help centre', 'status' => 'Service status', 'changelog' => "What's new",
         'terms' => 'Terms', 'privacy' => 'Privacy', 'cookies' => 'Cookies', 'children_privacy' => "Children's privacy",
