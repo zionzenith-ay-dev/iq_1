@@ -45,7 +45,7 @@ public_page(['key' => 'studymate-level', 'title' => $title . ' | IQSkool', 'desc
       <ol><?php foreach ($c['topics'] as $tp): ?><li><strong><?= e($tp['title']) ?></strong><?= !empty($tp['summary']) ? ' — ' . e($tp['summary']) : '' ?></li><?php endforeach; ?></ol>
     </details>
   <?php endforeach; ?></div>
-  <p class="muted"><?= e(t('learner.price_free') . ' ' . t('learner.price_free_subject')) ?> <?= money_text(t('learner.price_family')) ?> <a href="/pricing"><?= e(t('marketing.level.see_prices')) ?></a></p>
+  <p class="muted"><?= e(t('learner.price_free') . ' ' . t('learner.price_free_subject')) ?> <?= money_text(t('learner.price_family')) ?> <a href="/pricing-v2"><?= e(t('marketing.level.see_prices')) ?></a></p>
 </div></section>
 <?php endif;
     view('partials/cta', ['title' => t('marketing.home.cta_title'), 'text' => t('marketing.home.cta_text')]);

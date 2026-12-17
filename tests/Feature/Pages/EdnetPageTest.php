@@ -36,7 +36,7 @@ final class EdnetPageTest extends PageTestCase
             $this->assertStringContainsString(e($o), $html);
         }
         $this->assertStringContainsString('href="/contact?topic=waitlist"', $html);
-        $this->assertStringContainsString('href="/pricing"', $html);
+        $this->assertStringContainsString('href="/pricing-v2"', $html);
         $this->assertStringNotContainsString('class="ednet-tabs"', $html, 'the old link tabs are gone');
     }
 

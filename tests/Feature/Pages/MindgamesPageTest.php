@@ -24,7 +24,7 @@ final class MindgamesPageTest extends PageTestCase
             $this->assertStringContainsString(e($o), $html);
         }
         $this->assertStringContainsString('href="/contact?topic=waitlist"', $html);
-        $this->assertStringContainsString('href="/pricing"', $html);
+        $this->assertStringContainsString('href="/pricing-v2"', $html);
     }
 
     public function test_how_it_works_and_faq_without_the_skills_section(): void

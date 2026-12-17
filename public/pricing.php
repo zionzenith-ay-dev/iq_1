@@ -22,6 +22,8 @@
  * partials/offer-form.php in partials/modal.php) and the Resource Hub (jumps to the Resources tab, PL-074).
  * Then a short tutoring section (#tutoring): Get a Tutor per hour, eTutor group and private classes per month, and
  * special-learner training (special-needs class per month, mentoring per hour) — "from" prices via tutoring_from_prices().
+ * PL-081: kept as "Pricing v1" for reference (listed on the developer dashboard, noindex, out of the sitemap); /pricing-v2 is
+ * the live page. Course-fee, resource and tutoring links still open their sections here.
  * Roles: public · Step 0.6 · Spec: docs/billing.md §1
  */
 declare(strict_types=1);
@@ -58,7 +60,7 @@ $forLevel ??= $forAge !== null ? sm_level_for_age($forAge) : null;
 $for = ['level' => $forLevel, 'age' => $forAge];
 $courseFrom = $fees !== [] ? min(array_map(fn ($c) => (int) $c['fee_minor'], $fees)) : null;
 
-public_page(['key' => 'pricing', 'title' => t('marketing.pricing.meta.title'), 'description' => t('marketing.pricing.meta.description'), 'js' => ['pricing']],
+public_page(['key' => 'pricing', 'title' => t('marketing.pricing.meta.title'), 'description' => t('marketing.pricing.meta.description'), 'js' => ['pricing'], 'noindex' => true],
     function () use ($individual, $bulk, $fees, $cart, $support, $ednet, $resources, $courseFrom, $catalogue, $rTypes, $rType, $rSort, $rRows, $rTab, $rPos, $for): void { $md = 'marketing.pricing.model'; ?>
 <section class="section"><div class="container">
   <h1 class="visually-hidden"><?= e(t('marketing.pricing.title')) ?></h1>

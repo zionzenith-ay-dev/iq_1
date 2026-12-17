@@ -29,6 +29,6 @@ final class SitemapXmlPageTest extends PageTestCase
             $this->assertNotContains($path, ['/search', '/status']);
             $this->assertDoesNotMatchRegularExpression('#^/(learn|parent|teach|admin|account|author|finance|support|safeguarding)\b#', $path);
         }
-        $this->assertContains($base . '/pricing', $locs);
+        $this->assertContains($base . '/pricing-v2', $locs);
     }
 }

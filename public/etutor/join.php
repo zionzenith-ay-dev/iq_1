@@ -45,7 +45,7 @@ auth_page(['key' => 'etutor-join', 'title' => t('etutor.join_title') . ' | IQSko
       <p class="muted"><?= t_money('etutor.class_line', ['price' => (int) $offer['monthly_price_minor']], ['subject' => $offer['subject'], 'n' => $offer['lessons_per_month'], 'min' => $offer['lesson_minutes']]) ?></p>
       <?php if ($offer['description']): ?><p><?= e((string) $offer['description']) ?></p><?php endif; ?></div>
   <?php elseif ($link['plan_code']): ?>
-    <p><?= e(t('etutor.join_plan', ['plan' => $plans[$link['plan_code']] ?? $link['plan_code']])) ?> <a href="/pricing"><?= e(t('etutor.see_plans')) ?></a></p>
+    <p><?= e(t('etutor.join_plan', ['plan' => $plans[$link['plan_code']] ?? $link['plan_code']])) ?> <a href="/pricing-v2"><?= e(t('etutor.see_plans')) ?></a></p>
   <?php endif; ?>
   <ul><li><?= e(t('etutor.join_point_progress')) ?></li><li><?= e(t('etutor.join_point_classes')) ?></li><li><?= e(t('etutor.join_point_leave')) ?></li></ul>
 

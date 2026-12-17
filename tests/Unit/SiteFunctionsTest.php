@@ -77,7 +77,7 @@ final class SiteFunctionsTest extends TestCase
     {
         $urls = site_public_urls();
         $this->assertSame(count($urls), count(array_unique($urls)), 'no duplicates');
-        foreach (['/', '/pricing', '/legal/privacy', '/contact'] as $u) {
+        foreach (['/', '/pricing-v2', '/legal/privacy', '/contact'] as $u) {
             $this->assertContains($u, $urls);
         }
         foreach ($urls as $u) {

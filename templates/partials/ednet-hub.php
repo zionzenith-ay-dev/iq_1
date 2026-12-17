@@ -49,7 +49,7 @@ $panels = [
           else: ?>
           <a class="btn btn--primary btn--lg" href="<?= e($p['cta'][1]) ?>"><?= e($p['cta'][0]) ?></a>
           <?php endif; ?>
-          <a class="btn btn--secondary btn--lg" href="/pricing"><?= e(t('marketing.audience.see_plans')) ?></a>
+          <a class="btn btn--secondary btn--lg" href="/pricing-v2"><?= e(t('marketing.audience.see_plans')) ?></a>
         </div>
         <p class="ednet-hub__more"><a href="/ednet?tab=<?= e($key) ?>#ednet-tabs"><?= e(t("$h.see_what", ['role' => t($tabs[$key][0])])) ?> <span aria-hidden="true">→</span></a></p>
       </div>
@@ -85,7 +85,7 @@ $panels = [
   <div><?php view('partials/section-head', ['title' => t('marketing.module.how_title')]); view('partials/steps', ['items' => t_list('marketing.ednet.how')]); ?></div>
   <div>
     <?php view('partials/section-head', ['title' => t('marketing.module.outcomes_title')]); view('partials/checklist', ['items' => t_list('marketing.ednet.outcomes')]); ?>
-    <h3><?= e(t('marketing.module.plans_title')) ?></h3><p><?= money_text(t('marketing.ednet.plans')) ?> <a href="/pricing"><?= e(t("$h.plans_link")) ?></a></p>
+    <h3><?= e(t('marketing.module.plans_title')) ?></h3><p><?= money_text(t('marketing.ednet.plans')) ?> <a href="/pricing-v2"><?= e(t("$h.plans_link")) ?></a></p>
   </div>
 </div></section>
 <section class="section section--tight" aria-labelledby="h-ednet-faq"><div class="container">

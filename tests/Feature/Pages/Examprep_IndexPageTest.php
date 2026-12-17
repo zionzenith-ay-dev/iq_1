@@ -22,7 +22,7 @@ final class Examprep_IndexPageTest extends PageTestCase
             $this->assertStringContainsString(e($o), $html);
         }
         $this->assertStringContainsString('href="/contact?topic=waitlist"', $html);
-        $this->assertStringContainsString('href="/pricing"', $html);
+        $this->assertStringContainsString('href="/pricing-v2"', $html);
     }
 
     public function test_lists_every_exam_with_a_link_to_its_page(): void

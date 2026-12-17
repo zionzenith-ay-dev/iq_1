@@ -21,7 +21,7 @@ public_page(['key' => 'start', 'title' => t('marketing.start.meta.title'), 'desc
     <p class="lead"><?= e(t("$k.lead")) ?></p>
     <div class="hero__actions">
       <a class="btn btn--primary btn--lg" href="<?= e($cta[0]) ?>"><?= e($cta[1]) ?></a>
-      <a class="btn btn--secondary btn--lg" href="/pricing"><?= e(t("$k.secondary")) ?></a>
+      <a class="btn btn--secondary btn--lg" href="/pricing-v2"><?= e(t("$k.secondary")) ?></a>
     </div>
     <p class="start-hero__safety"><?= icon('shield') ?> <?= e(t("$k.safety")) ?></p>
   </div>
@@ -46,7 +46,7 @@ public_page(['key' => 'start', 'title' => t('marketing.start.meta.title'), 'desc
   <div class="start-upgrade">
     <h2><?= e(t("$k.upgrade_title")) ?></h2>
     <p class="lead"><?= e(t("$k.upgrade_text")) ?></p>
-    <a class="btn btn--secondary" href="/pricing"><?= e(t("$k.secondary")) ?></a>
+    <a class="btn btn--secondary" href="/pricing-v2"><?= e(t("$k.secondary")) ?></a>
   </div>
 </div></section>
 <?php });

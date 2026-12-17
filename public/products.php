@@ -34,7 +34,7 @@ public_page(['key' => 'products', 'title' => t('marketing.products.meta.title'),
       <?php elseif (is_array(trans_raw("marketing.$code.fees"))): ?><p><strong><?= e(t("marketing.$code.fees.title")) ?>:</strong> <?= e(t("marketing.$code.fees.text")) ?> <a href="<?= e(t("marketing.$code.fees.href")) ?>"><?= e(t("marketing.$code.fees.link")) ?></a></p><?php endif; ?>
       <div class="hero__actions">
         <a class="btn btn--primary" href="<?= e($m['url']) ?>"><?= e(t('marketing.products.explore', ['name' => $name])) ?></a>
-        <a class="btn btn--secondary" href="/pricing"><?= e(t('common.actions.see_pricing')) ?></a>
+        <a class="btn btn--secondary" href="/pricing-v2"><?= e(t('common.actions.see_pricing')) ?></a>
       </div>
     </div>
     <ul class="product-block__features">

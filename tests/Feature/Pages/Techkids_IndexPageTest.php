@@ -24,7 +24,7 @@ final class Techkids_IndexPageTest extends PageTestCase
             $this->assertStringContainsString(e($o), $html);
         }
         $this->assertStringContainsString('href="/contact?topic=waitlist"', $html);
-        $this->assertStringContainsString('href="/pricing"', $html);
+        $this->assertStringContainsString('href="/pricing-v2"', $html);
     }
 
     public function test_no_course_library_section_and_no_plan_inclusion_line(): void

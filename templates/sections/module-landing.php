@@ -22,7 +22,7 @@ $k = 'marketing.' . $copyKey;
       <p class="lead"><?= e(t("$k.hero.subtitle")) ?></p>
       <div class="hero__actions">
         <a class="btn btn--primary btn--lg" href="/contact?topic=waitlist"><?= e(t('marketing.module.cta')) ?></a>
-        <a class="btn btn--secondary btn--lg" href="/pricing"><?= e(t('common.actions.see_pricing')) ?></a>
+        <a class="btn btn--secondary btn--lg" href="/pricing-v2"><?= e(t('common.actions.see_pricing')) ?></a>
       </div>
     </div>
     <?php if ($engage): ?><div class="hero-split__media"><?php view('partials/hero-media', ['photo' => page_photo($copyKey, t("$engage.photo"), false), 'cards' => t_list("$engage.cards")]); ?></div><?php endif; ?>

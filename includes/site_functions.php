@@ -84,7 +84,7 @@ function site_search(string $q): array
     foreach (db_all('SELECT s.level_code, s.name, l.name AS level_name FROM cur_subjects s JOIN cur_levels l ON l.code = s.level_code WHERE s.active = 1 AND s.name LIKE ? ORDER BY l.sort_order, s.sort_order LIMIT 20', [$like]) as $r) {
         $results[] = ['type' => 'studymate', 'title' => $r['name'] . ' — ' . $r['level_name'], 'summary' => '', 'url' => '/studymate/' . $r['level_code']];
     }
-    foreach (db_all('SELECT code, name, full_name FROM ep_exams WHERE active = 1 AND (name LIKE ? OR full_name LIKE ?) LIMIT 20', [$like, $like]) as $r) {
+    foreach (db_all('SELECT code, name, full_name FROM ep_exams WHERE active = 1 AND kind = \'external\' AND (name LIKE ? OR full_name LIKE ?) LIMIT 20', [$like, $like]) as $r) {
         $results[] = ['type' => 'examprep', 'title' => $r['name'], 'summary' => $r['full_name'], 'url' => '/examprep/exam?slug=' . rawurlencode($r['code'])];
     }
     foreach (db_all("SELECT slug, title, summary FROM rs_items WHERE status IN ('published','coming_soon') AND (title LIKE ? OR summary LIKE ?) LIMIT 20", [$like, $like]) as $r) {
@@ -112,7 +112,7 @@ function site_status(): array
 function site_public_urls(): array
 {
     $urls = ['/', '/products', '/studymate', '/techkids', '/techkids/courses', '/examprep', '/olympiad', '/mindgames', '/ednet',
-             '/resource-hub', '/pricing', '/how-it-works', '/about', '/careers',
+             '/resource-hub', '/pricing-v2', '/curriculum', '/how-it-works', '/about', '/careers',
              '/contact', '/help', '/blog', '/search', '/status', '/changelog', '/newsletter', '/q-fit-academy', '/q-fit-academy/media', '/q-fit-academy/events', '/q-fit-academy/register', '/get-a-tutor', '/faq', '/start', '/roadmap',
              '/legal/terms', '/legal/privacy', '/legal/cookies', '/legal/children-privacy', '/legal/refunds', '/legal/acceptable-use'];
     foreach (site_safe(fn () => curriculum_levels(), []) as $l) {

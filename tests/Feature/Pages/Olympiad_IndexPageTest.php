@@ -22,6 +22,6 @@ final class Olympiad_IndexPageTest extends PageTestCase
             $this->assertStringContainsString(e($o), $html);
         }
         $this->assertStringContainsString('href="/contact?topic=waitlist"', $html);
-        $this->assertStringContainsString('href="/pricing"', $html);
+        $this->assertStringContainsString('href="/pricing-v2"', $html);
     }
 }

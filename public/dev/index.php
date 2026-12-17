@@ -63,6 +63,10 @@ dev_page(['title' => t('dev.title'), 'current' => '/dev'], function () use ($ok,
   <section class="dev-card" aria-labelledby="dev-creds"><h2 id="dev-creds"><?= e(t('dev.creds_title')) ?></h2>
     <dl class="dl-grid"><?php foreach (t_list('dev.creds') as [$label, $value]): ?><dt><?= e($label) ?></dt><dd><code><?= e($value) ?></code></dd><?php endforeach; ?></dl></section>
 
+  <section class="dev-card" aria-labelledby="dev-ref"><h2 id="dev-ref"><?= e(t('dev.ref_title')) ?></h2>
+    <p class="muted"><?= e(t('dev.ref_lead')) ?></p>
+    <ul class="dev-guides"><?php foreach (t_list('dev.refs') as $r): ?><li><a href="<?= e($r['href']) ?>"><?= icon($r['icon']) ?><span><strong><?= e($r['title']) ?></strong><small><?= e($r['note']) ?></small></span></a></li><?php endforeach; ?></ul></section>
+
   <section class="dev-card" aria-labelledby="dev-guides"><h2 id="dev-guides"><?= e(t('dev.guides_title')) ?></h2>
     <p class="muted"><?= e(t('dev.guides_lead')) ?></p>
     <ul class="dev-guides"><?php foreach (dev_guides() as $slug => $g): ?><li><a href="/dev/guides?doc=<?= e($slug) ?>"><?= icon('book') ?><span><strong><?= e($g['title']) ?></strong><small><?= e($g['group']) ?></small></span></a></li><?php endforeach; ?></ul></section>

@@ -24,7 +24,7 @@ final class StartPageTest extends PageTestCase
             $this->assertStringContainsString(e($f), $html, 'what the free account includes');
         }
         $this->assertMatchesRegularExpression('#href="(/register\?role=parent|/contact\?topic=waitlist)"#', $html);
-        $this->assertStringContainsString('href="/pricing"', $html);
+        $this->assertStringContainsString('href="/pricing-v2"', $html);
         $this->assertContains('/start', site_public_urls());
     }
 }

@@ -95,4 +95,11 @@ return [
         ['docs/accessibility.md', 'Accessibility', 'Run'],
     ],
     'lock' => 'Close developer access in this browser', 'locked' => 'Developer access is off in this browser.',
+    // PL-081: earlier designs kept for reference (not in the site menus)
+    'ref_title' => 'Reference pages',
+    'ref_lead' => 'Earlier versions kept for comparison. They are not in the site menus or the sitemap.',
+    'refs' => [
+        ['href' => '/pricing', 'icon' => 'tag', 'title' => 'Pricing v1', 'note' => 'The first pricing page (plans, course fees, resources, tutoring). The live page is /pricing-v2.'],
+        ['href' => '/pricing-v2', 'icon' => 'star', 'title' => 'Pricing v2 (live)', 'note' => 'The pricing page in the nav and footer.'],
+    ],
 ];
