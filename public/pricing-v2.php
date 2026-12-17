@@ -1,37 +1,50 @@
 <?php
 /**
- * IQSkool — Pricing v2 (/pricing-v2, PL-079): a static proposal for the next pricing structure. It reads nothing from the
- * database, is noindex and is not in the nav; the live prices stay on /pricing (price book). Plans: Free (onboarding),
- * Standard, Pro, Elite and Genius, each priced for the learner's class category (Elementary, Junior Secondary, Senior
- * Secondary, A-Level). Terms: 3 months at the list price, 6 months −10%, 12 months −20%.
- * The class category and term pickers are radio buttons (CSS shows the matching price), so the page works without
- * JavaScript. Then a short comparison table and the add-ons with "from" prices.
+ * IQSkool — Pricing (/pricing-v2, PL-079; live since PL-080): Free (onboarding), Pro, Elite and Genius, each priced for
+ * the learner's class category (Elementary, Junior Secondary, Senior Secondary, A-Level) from the price book
+ * (cat_prices.level_code; billing_price()). Terms: 3 months at the list price, 6 months −10%, 12 months −20%.
+ * The class category and term pickers are radio buttons (CSS shows the matching price and Choose button), so the page
+ * works without JavaScript. "Choose" adds the plan for that class category to the cart (/handlers/cart).
+ * Right sidebar (collapsible): the Family & school builder — a plan per student plus add-ons, group discount on the
+ * plans (templates/partials/group-builder.php → /handlers/group-plan → /group-plan). /pricing keeps every fee table.
  * Roles: public · Step 0.6 · Spec: docs/billing.md §1
  */
 declare(strict_types=1);
 
 require __DIR__ . '/../includes/bootstrap.php';
 
-/** Proposed monthly list prices in kobo (3-month term), per plan and class category. Not in the price book yet. */
-const PV2_PRICES = [
-    'standard' => ['el' => 250000, 'jr' => 300000, 'sr' => 350000, 'al' => 400000],
-    'pro' => ['el' => 400000, 'jr' => 450000, 'sr' => 550000, 'al' => 650000],
-    'elite' => ['el' => 600000, 'jr' => 650000, 'sr' => 750000, 'al' => 900000],
-    'genius' => ['el' => 850000, 'jr' => 900000, 'sr' => 1050000, 'al' => 1250000],
-];
+/** Page keys for the class categories => StudyMate level codes (price book level_code). */
+const PV2_LEVELS = ['el' => 'elementary', 'jr' => 'middle-school', 'sr' => 'high-school', 'al' => 'a-level'];
 const PV2_TERMS = [3 => 0, 6 => 10, 12 => 20];   // months => discount %
+const PV2_PLANS = ['pro', 'elite', 'genius'];
 
-public_page(['key' => 'pricing', 'title' => t('pricingv2.meta.title'), 'description' => t('pricingv2.meta.description'), 'noindex' => true],
-    function (): void { $p = 'pricingv2'; ?>
-<section class="section pv2"><div class="container">
-  <p class="pv2-proposal"><?= icon('info') ?> <?= e(t("$p.proposal")) ?> <a href="/pricing"><?= e(t("$p.proposal_link")) ?></a>.</p>
+/** [plan][level key][months] => amount for the whole term (kobo), from the price book; null when not for sale. */
+function pv2_prices(): array
+{
+    $out = [];
+    foreach (PV2_PLANS as $code) {
+        foreach (PV2_LEVELS as $lv => $level) {
+            foreach (array_keys(PV2_TERMS) as $n) {
+                $p = site_safe(fn () => billing_price("plan.$code", $n, $level), null);
+                $out[$code][$lv][$n] = $p === null ? null : (int) $p['amount_minor'];
+            }
+        }
+    }
+    return $out;
+}
+
+public_page(['key' => 'pricing', 'title' => t('pricingv2.meta.title'), 'description' => t('pricingv2.meta.description'), 'js' => ['group-plan']],
+    function (): void { $p = 'pricingv2'; $prices = pv2_prices(); $shop = cart_can_shop(); ?>
+<section class="section pv2"><div class="container container--wide">
+  <div class="pv2-layout">
+  <div class="pv2-main">
   <header class="pv2-head">
     <p class="pv2-eyebrow"><?= e(t("$p.eyebrow")) ?></p>
     <h1><?= e(t("$p.title")) ?></h1>
     <p class="pv2-lead"><?= e(t("$p.lead")) ?></p>
   </header>
 
-  <?php foreach (array_keys(t_list("$p.levels")) as $i => $lv): ?><input class="pv2-radio" type="radio" name="pv2-level" id="pv2-lv-<?= e($lv) ?>" value="<?= e($lv) ?>"<?= $i === 0 ? ' checked' : '' ?>><?php endforeach; ?>
+  <?php foreach (array_keys(PV2_LEVELS) as $i => $lv): ?><input class="pv2-radio" type="radio" name="pv2-level" id="pv2-lv-<?= e($lv) ?>" value="<?= e($lv) ?>"<?= $i === 0 ? ' checked' : '' ?>><?php endforeach; ?>
   <?php foreach (array_keys(PV2_TERMS) as $i => $n): ?><input class="pv2-radio" type="radio" name="pv2-term" id="pv2-t-<?= $n ?>" value="<?= $n ?>"<?= $i === 0 ? ' checked' : '' ?>><?php endforeach; ?>
 
   <div class="pv2-bar">
@@ -56,23 +69,36 @@ public_page(['key' => 'pricing', 'title' => t('pricingv2.meta.title'), 'descript
       <ul class="pv2-card__list"><?php foreach ($free['features'] as $f): ?><li><?= icon('check') ?> <?= e($f) ?></li><?php endforeach; ?></ul>
       <a class="btn btn--secondary pv2-card__cta" href="/start"><?= e(t("$p.free_cta")) ?></a>
     </article>
-    <?php foreach (PV2_PRICES as $code => $byLevel): $pl = t_list("$p.plans.$code"); $rec = $code === 'pro'; ?>
+    <?php foreach (PV2_PLANS as $code): $pl = t_list("$p.plans.$code"); $rec = $code === 'pro'; ?>
     <article class="pv2-card pv2-card--<?= e($code) ?><?= $rec ? ' pv2-card--rec' : '' ?>">
       <?php if ($rec): ?><p class="pv2-card__badge"><?= e(t("$p.recommended")) ?></p><?php endif; ?>
       <p class="pv2-card__tag"><?= e($pl['tagline']) ?></p>
       <h2 class="pv2-card__name"><?= e($pl['name']) ?></h2>
       <div class="pv2-card__price">
-        <?php foreach ($byLevel as $lv => $monthly): foreach (PV2_TERMS as $n => $off): $pm = (int) round($monthly * (100 - $off) / 100); ?>
+        <?php foreach (PV2_LEVELS as $lv => $level): foreach (PV2_TERMS as $n => $off): $total = $prices[$code][$lv][$n]; if ($total === null) { continue; } $pm = intdiv($total, $n); ?>
           <p class="pv2-price pv2-price--<?= e($lv) ?>-<?= $n ?>"><span class="pv2-card__amount"><?= money_html($pm) ?></span><small><?= e(t("$p.per_month")) ?></small>
-            <span class="pv2-price__billed"><?= t("$p.billed", ['total' => money_html($pm * $n), 'n' => $n]) ?></span></p>
+            <span class="pv2-price__billed"><?= t("$p.billed", ['total' => money_html($total), 'n' => $n]) ?></span></p>
         <?php endforeach; endforeach; ?>
       </div>
       <ul class="pv2-card__list"><?php foreach ($pl['features'] as $f): ?><li><?= icon('check') ?> <?= e($f) ?></li><?php endforeach; ?></ul>
-      <a class="btn <?= $rec ? 'btn--primary' : 'btn--secondary' ?> pv2-card__cta" href="/pricing#plans"><?= e(t("$p.choose", ['plan' => $pl['name']])) ?></a>
+      <?php foreach (PV2_LEVELS as $lv => $level): ?>
+        <?php if ($shop): ?>
+        <form class="pv2-cta pv2-cta--<?= e($lv) ?>" method="post" action="/handlers/cart"><?= csrf_field() ?>
+          <input type="hidden" name="action" value="plan"><input type="hidden" name="plan" value="plan.<?= e($code) ?>"><input type="hidden" name="level" value="<?= e($level) ?>"><input type="hidden" name="return" value="/cart">
+          <button class="btn <?= $rec ? 'btn--primary' : 'btn--secondary' ?> pv2-card__cta" type="submit" aria-label="<?= e(t("$p.choose_label", ['plan' => $pl['name'], 'level' => t("$p.levels.$lv.name")])) ?>"><?= e(t("$p.choose", ['plan' => $pl['name']])) ?></button>
+        </form>
+        <?php else: ?>
+        <p class="pv2-cta pv2-cta--<?= e($lv) ?> pv2-card__ask"><?= e(t('billing.ask_parent')) ?></p>
+        <?php endif; ?>
+      <?php endforeach; ?>
     </article>
     <?php endforeach; ?>
   </div>
   <ul class="pv2-trust"><?php foreach (t_list("$p.trust") as $tr): ?><li><?= icon('check') ?> <?= e($tr) ?></li><?php endforeach; ?></ul>
+  </div>
+
+  <?php if ($shop) { view('partials/group-builder'); } ?>
+  </div>
 </div></section>
 
 <section class="section pv2-compare" aria-labelledby="pv2-compare"><div class="container">
@@ -80,11 +106,11 @@ public_page(['key' => 'pricing', 'title' => t('pricingv2.meta.title'), 'descript
   <div class="table-wrap pv2-table-wrap">
     <table class="pv2-table">
       <thead><tr><th scope="col"><?= e(t("$p.feature")) ?></th>
-        <?php foreach (['free', 'standard', 'pro', 'elite', 'genius'] as $code): ?><th scope="col"<?= $code === 'pro' ? ' class="is-rec"' : '' ?>><?= e(t("$p.plans.$code.name")) ?></th><?php endforeach; ?></tr></thead>
+        <?php foreach (['free', 'pro', 'elite', 'genius'] as $code): ?><th scope="col"<?= $code === 'pro' ? ' class="is-rec"' : '' ?>><?= e(t("$p.plans.$code.name")) ?></th><?php endforeach; ?></tr></thead>
       <tbody>
       <?php foreach (t_list("$p.rows") as $row): ?>
         <tr><th scope="row"><?= e($row['label']) ?></th>
-          <?php foreach ($row['cells'] as $i => $c): ?><td<?= $i === 2 ? ' class="is-rec"' : '' ?>><?php if ($c === 'yes'): ?><span class="pv2-yes"><?= icon('check') ?><span class="visually-hidden"><?= e(t("$p.yes")) ?></span></span><?php elseif ($c === 'no'): ?><span class="pv2-no" aria-hidden="true">—</span><span class="visually-hidden"><?= e(t("$p.no")) ?></span><?php else: ?><?= e($c) ?><?php endif; ?></td><?php endforeach; ?></tr>
+          <?php foreach ($row['cells'] as $i => $c): ?><td<?= $i === 1 ? ' class="is-rec"' : '' ?>><?php if ($c === 'yes'): ?><span class="pv2-yes"><?= icon('check') ?><span class="visually-hidden"><?= e(t("$p.yes")) ?></span></span><?php elseif ($c === 'no'): ?><span class="pv2-no" aria-hidden="true">—</span><span class="visually-hidden"><?= e(t("$p.no")) ?></span><?php else: ?><?= e($c) ?><?php endif; ?></td><?php endforeach; ?></tr>
       <?php endforeach; ?>
       </tbody>
     </table>
@@ -99,6 +125,6 @@ public_page(['key' => 'pricing', 'title' => t('pricingv2.meta.title'), 'descript
         <span><strong><?= e($a['name']) ?></strong><br><small><?= e(t("$p.from")) ?> <?= money_html((int) $a['from']) ?> <?= e($a['unit']) ?></small></span></a></li>
     <?php endforeach; ?>
   </ul>
-  <p class="pv2-groups"><?= icon('users') ?> <?= e(t("$p.groups")) ?> <a href="/pricing#plans"><?= e(t("$p.groups_link")) ?></a></p>
+  <p class="pv2-groups"><?= icon('list') ?> <?= e(t("$p.full_list")) ?> <a href="/pricing"><?= e(t("$p.full_list_link")) ?></a>.</p>
 </div></section>
 <?php });

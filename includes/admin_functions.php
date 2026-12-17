@@ -137,10 +137,10 @@ function admin_user_update(array $staff, string $userId, string $action, string 
 function admin_price_book(): array
 {
     $rows = db_all('SELECT p.code, p.name, p.kind, p.tier, p.active, pr.id AS price_id, pr.region_code, pr.currency, pr.amount_minor, pr.billing_interval,
-                           pr.interval_count, pr.active_from
+                           pr.interval_count, pr.level_code, pr.active_from
                     FROM cat_products p LEFT JOIN cat_prices pr ON pr.product_id = p.id AND pr.active_from <= UTC_TIMESTAMP()
                          AND (pr.active_to IS NULL OR pr.active_to > UTC_TIMESTAMP())
-                    ORDER BY p.sort_order, p.code, pr.region_code, pr.interval_count');
+                    ORDER BY p.sort_order, p.code, pr.region_code, pr.level_code, pr.interval_count');
     $out = [];
     foreach ($rows as $r) {
         $out[$r['code']] ??= ['code' => $r['code'], 'name' => $r['name'], 'kind' => $r['kind'], 'tier' => $r['tier'], 'active' => (int) $r['active'], 'prices' => []];
@@ -176,9 +176,9 @@ function admin_price_save(array $staff, string $priceId, int $amountMinor): arra
             return;
         }
         db_exec('UPDATE cat_prices SET active_to = ? WHERE id = ?', [$now, $old['id']]);
-        db_exec('INSERT INTO cat_prices (id, product_id, region_code, currency, amount_minor, billing_interval, interval_count, unit, discount_bps, active_from)
-                 VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
-            [uuid7(), $old['product_id'], $old['region_code'], $old['currency'], $amountMinor, $old['billing_interval'], $old['interval_count'], $old['unit'], $old['discount_bps'], $now]);
+        db_exec('INSERT INTO cat_prices (id, product_id, region_code, currency, amount_minor, billing_interval, interval_count, level_code, unit, discount_bps, active_from)
+                 VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
+            [uuid7(), $old['product_id'], $old['region_code'], $old['currency'], $amountMinor, $old['billing_interval'], $old['interval_count'], $old['level_code'], $old['unit'], $old['discount_bps'], $now]);
     });
     audit('admin.price_changed', 'staff', $staff['id'], 'price', $old['id'], ['product' => $old['code'], 'months' => (int) $old['interval_count'],
         'from' => (int) $old['amount_minor'], 'to' => $amountMinor]);

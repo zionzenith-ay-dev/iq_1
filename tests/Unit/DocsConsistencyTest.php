@@ -21,8 +21,8 @@ final class DocsConsistencyTest extends TestCase
         foreach ($m as [, $id, $code]) {
             $ids[$id] = $code;
         }
-        $out = [];
-        preg_match_all("/INSERT INTO cat_prices \\([^)]*\\) VALUES \\('[0-9a-f-]+', '([0-9a-f-]+)', 'NG', 'NGN', (\\d+), 'month', 1\\b/", $sql, $p, PREG_SET_ORDER);
+        $out = [];   // list prices only (rows without a class category, PL-080)
+        preg_match_all("/INSERT INTO cat_prices \\((?:(?!level_code)[^)])*\\) VALUES \\('[0-9a-f-]+', '([0-9a-f-]+)', 'NG', 'NGN', (\\d+), 'month', 1\\b/", $sql, $p, PREG_SET_ORDER);
         foreach ($p as [, $pid, $amount]) {
             if (isset($ids[$pid])) {
                 $out[$ids[$pid]] = format_money((int) $amount);

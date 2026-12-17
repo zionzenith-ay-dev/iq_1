@@ -114,7 +114,7 @@ final class HomePageTest extends PageTestCase
         $this->assertNull(trans_raw('marketing.home.pricing'));
         $this->assertStringNotContainsString('id="pricing"', $html, 'the price section moved to /pricing');
         $this->assertStringNotContainsString('price-card', $html, 'no plan cards on the home page');
-        $this->assertStringContainsString('<a class="site-nav__link" href="/pricing"', $html, 'the nav links to the full pricing page');
+        $this->assertStringContainsString('<a class="site-nav__link" href="/pricing-v2"', $html, 'the nav links to the pricing page (PL-080: /pricing-v2)');
     }
 
     public function test_finder_course_jump_ignores_unknown_slugs(): void
@@ -141,7 +141,7 @@ final class HomePageTest extends PageTestCase
         $this->assertStringContainsString('class="site-nav__link site-nav__link--search" href="/search"', $header, 'search stays as a text link in the phone menu (hidden on desktop)');
         $at = [];
         // PL-074: the subscription modules (StudyMate, MindGames) carry site-nav__link--sub and a hint (not bold since PL-079).
-        foreach (['/studymate' => ' site-nav__link--sub', '/mindgames' => ' site-nav__link--sub', '/techkids' => '', '/resource-hub' => '', '/ednet' => '', '/pricing' => ''] as $href => $sub) {
+        foreach (['/studymate' => ' site-nav__link--sub', '/mindgames' => ' site-nav__link--sub', '/techkids' => '', '/resource-hub' => '', '/ednet' => '', '/pricing-v2' => ''] as $href => $sub) {
             $this->assertStringContainsString('<a class="site-nav__link' . $sub . '" href="' . $href . '"', $header, "main menu: $href");
             $at[] = (int) strpos($header, '<a class="site-nav__link' . $sub . '" href="' . $href . '"');
         }

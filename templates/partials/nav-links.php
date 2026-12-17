@@ -17,7 +17,7 @@ $cur = fn (string $href): string => $isHere($href) ? ' aria-current="page"' : ''
   <a class="site-nav__link<?= $sub ? ' site-nav__link--sub' : '' ?>" href="<?= e($href) ?>"<?= $cur($href) ?><?= $sub ? ' title="' . e(t('common.nav.sub_hint')) . '"' : '' ?>><?= e(t("common.nav.$key")) ?></a>
 <?php endforeach; ?>
 <a class="site-nav__link" href="/ednet"<?= $cur('/ednet') ?>><?= e(t('common.nav.ednet_lab')) ?></a>
-<a class="site-nav__link" href="/pricing"<?= $cur('/pricing') ?>><?= e(t('common.nav.pricing')) ?></a>
+<a class="site-nav__link" href="/pricing-v2"<?= $cur('/pricing-v2') ?>><?= e(t('common.nav.pricing')) ?></a>
 <a class="site-nav__link site-nav__link--search" href="/search"<?= $cur('/search') ?>><?= icon('search') ?> <?= e(t('common.nav.search')) ?></a>
 <span class="site-nav__sep" aria-hidden="true"></span>
 <?php if (current_user() !== null): ?>

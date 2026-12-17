@@ -2,7 +2,8 @@
 /**
  * IQSkool — the built-in price book (config/price_book.php) must match the seeded one
  * (database/seeds/reference/price_book.sql), so the pricing cards shown while the database is unavailable never
- * disagree with what checkout charges. Runs without a database by reading the seed file.
+ * disagree with what checkout charges. Runs without a database by reading the seed file. Only list prices are compared
+ * (per-class-category rows with level_code, PL-080, are database-only).
  */
 declare(strict_types=1);
 
@@ -21,7 +22,7 @@ final class PriceBookFallbackTest extends TestCase
         foreach ($products as $p) {
             $codeById[$p[1]] = $p[2];
         }
-        preg_match_all("/INSERT INTO cat_prices .*? VALUES \\('[0-9a-f-]{36}', '([0-9a-f-]{36})', 'NG', 'NGN', (\\d+), '(month|year)', (\\d+),/", $sql, $prices, PREG_SET_ORDER);
+        preg_match_all("/INSERT INTO cat_prices \\((?:(?!level_code)[^)])*\\) VALUES \\('[0-9a-f-]{36}', '([0-9a-f-]{36})', 'NG', 'NGN', (\\d+), '(month|year)', (\\d+),/", $sql, $prices, PREG_SET_ORDER);
         $out = [];
         foreach ($prices as $p) {
             $out[$codeById[$p[1]]][] = [(int) $p[2], $p[3], (int) $p[4]];

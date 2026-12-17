@@ -249,7 +249,7 @@ function cart_summary(int $months = 3): array
     }
     $plan = null;
     if ($c['plan'] !== null && in_array($months, billing_terms(), true)) {
-        $p = billing_price($c['plan'], $months);
+        $p = billing_price($c['plan'], $months, in_array($c['plan'], CART_FAMILY_PLANS, true) ? null : $c['for']['level']);   // PL-080: priced for the class category
         $plan = $p ? ['code' => $c['plan'], 'name' => (string) $p['name'], 'months' => $months, 'amount' => (int) $p['amount_minor']] : null;
     }
     $items = array_values(array_filter(array_map('cart_item_info', $c['items'])));
@@ -272,7 +272,8 @@ function cart_quote_lines(array $cart, string $courseLearner, int $months, array
     $lines = [];
     $plan = $cart['plan'] ?? null;
     if (is_string($plan) && in_array($plan, CART_PLANS, true)) {
-        $price = billing_price($plan, $months);
+        $family = in_array($plan, CART_FAMILY_PLANS, true);
+        $price = billing_price($plan, $months, $family ? null : ($cart['for']['level'] ?? null) ?? ($courseLearner !== '' ? billing_learner_level($courseLearner) : null));   // PL-080
         if ($price === null) {
             return ['error' => t('billing.not_for_sale')];
         }

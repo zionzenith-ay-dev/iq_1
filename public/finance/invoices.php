@@ -19,7 +19,7 @@ dashboard_page('/finance/invoices', function (array $user): void {
   </section>
   <section class="panel"><?php if ($rows === []): ?><p class="muted"><?= e(t('admin.fin_inv_none')) ?></p><?php endif; ?>
     <ul class="list-plain"><?php foreach ($rows as $i): ?>
-      <li class="row-card"><span><strong><?= e($i['number']) ?></strong> · <?= e($i['school']) ?> <?php if ($i['overdue']): ?><span class="chip chip--danger"><?= e(t('admin.fin_inv_overdue')) ?></span><?php endif; ?><br>
+      <li class="row-card"><span><strong><?= e($i['number']) ?></strong> · <?= e($i['school']) ?> <?php if (str_starts_with((string) $i['method'], 'usd_')): ?><span class="chip"><?= e(t('pricingv2.review.methods.' . $i['method'] . '.name')) ?></span> <?php endif; ?><?php if ($i['overdue']): ?><span class="chip chip--danger"><?= e(t('admin.fin_inv_overdue')) ?></span><?php endif; ?><br>
         <small class="muted"><?= e(format_money((int) $i['total_minor'])) ?> · <?= e(t('school.bl_seats_n', ['n' => $i['seats']])) ?><?= $i['po_number'] ? ' · ' . e(t('school.bl_po_show', ['po' => $i['po_number']])) : '' ?>
           · <?= e(t('school.bl_issued', ['date' => format_date(substr((string) $i['issued_at'], 0, 10))])) ?><?= $i['due_at'] ? ' · ' . e(t('school.bl_due', ['date' => format_date(substr((string) $i['due_at'], 0, 10))])) : '' ?></small></span>
         <?php if ($i['status'] === 'open'): ?>

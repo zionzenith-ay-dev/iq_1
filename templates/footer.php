@@ -44,7 +44,7 @@ $tel = str_starts_with($digits, '0') ? '+234' . substr($digits, 1) : $digits;   
       <h2 class="site-footer__heading"><?= e(t('common.footer.company')) ?></h2>
       <ul>
         <li><a href="/about"><?= e(t('common.footer.about')) ?></a></li><li><a href="/how-it-works"><?= e(t('common.footer.how')) ?></a></li>
-        <li><a href="/pricing"><?= e(t('common.nav.pricing')) ?></a></li><li><a href="/faq"><?= e(t('common.footer.faq')) ?></a></li>
+        <li><a href="/pricing-v2"><?= e(t('common.nav.pricing')) ?></a></li><li><a href="/faq"><?= e(t('common.footer.faq')) ?></a></li>
         <li><a href="/careers"><?= e(t('common.footer.careers')) ?></a></li><li><a href="/blog"><?= e(t('common.footer.blog')) ?></a></li>
         <li><a href="/contact"><?= e(t('common.footer.contact')) ?></a></li>
       </ul>

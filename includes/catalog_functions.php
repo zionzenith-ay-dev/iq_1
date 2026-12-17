@@ -16,7 +16,7 @@ function catalog_plans(string $region = 'NG', array $kinds = ['plan', 'bulk_plan
         "SELECT p.code, p.name, p.kind, p.tier, p.summary, p.features, p.min_learners, p.max_learners,
                 pr.id AS price_id, pr.amount_minor, pr.currency, pr.billing_interval, pr.interval_count, pr.unit, pr.discount_bps
            FROM cat_products p
-           JOIN cat_prices pr ON pr.product_id = p.id AND pr.region_code = ?
+           JOIN cat_prices pr ON pr.product_id = p.id AND pr.region_code = ? AND pr.level_code IS NULL
                 AND pr.active_from <= UTC_TIMESTAMP() AND (pr.active_to IS NULL OR pr.active_to > UTC_TIMESTAMP())
           WHERE p.active = 1 AND p.kind IN ($in)
           ORDER BY p.sort_order, pr.interval_count",

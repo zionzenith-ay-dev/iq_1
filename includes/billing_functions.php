@@ -39,14 +39,18 @@ function billing_add_months(string $fromUtc, int $months): string
 }
 
 /** Price row for a product code and number of months (billing_interval month). */
-function billing_price(string $code, int $months): ?array
+function billing_price(string $code, int $months, ?string $level = null): ?array
 {
-    return db_one("SELECT pr.id AS price_id, pr.amount_minor, pr.currency, pr.unit, pr.discount_bps, p.code, p.name, p.kind, p.tier, p.features,
+    // PL-080: a plan can have its own price per class category (cat_prices.level_code); the NULL row is the list
+    // (Elementary) price and the fallback for any category.
+    $level = $level !== null ? sm_level_param($level) : null;
+    return db_one("SELECT pr.id AS price_id, pr.amount_minor, pr.currency, pr.unit, pr.discount_bps, pr.level_code, p.code, p.name, p.kind, p.tier, p.features,
                           p.min_learners, p.max_learners
                    FROM cat_prices pr JOIN cat_products p ON p.id = pr.product_id
                    WHERE p.code = ? AND p.active = 1 AND pr.region_code = 'NG' AND pr.billing_interval = 'month' AND pr.interval_count = ?
+                     AND (pr.level_code IS NULL OR pr.level_code = ?)
                      AND pr.active_from <= UTC_TIMESTAMP() AND (pr.active_to IS NULL OR pr.active_to > UTC_TIMESTAMP())
-                   ORDER BY pr.active_from DESC LIMIT 1", [$code, $months]);
+                   ORDER BY pr.level_code IS NULL, pr.active_from DESC LIMIT 1", [$code, $months, $level ?? '']);
 }
 
 /** Learner plans that can be bought at checkout. */
@@ -64,7 +68,7 @@ function billing_quote(array $user, array $item): array
 {
     $type = (string) ($item['type'] ?? '');
     $months = (int) ($item['months'] ?? 3);
-    if (!in_array($type, ['tutoring', 'etutoring', 'mentoring', 'resource'], true) && !in_array($months, billing_terms(), true)) {   // resources are one-off (PL-074)
+    if (!in_array($type, ['tutoring', 'etutoring', 'mentoring', 'resource', 'group'], true) && !in_array($months, billing_terms(), true)) {   // resources are one-off (PL-074)
         return ['ok' => false, 'error' => t('billing.bad_term')];
     }
     $learners = array_values(array_unique(array_filter((array) ($item['learners'] ?? []), 'is_string')));
@@ -96,9 +100,10 @@ function billing_quote(array $user, array $item): array
                                 'item_type' => 'plan', 'item_ref' => $code, 'learner_id' => $lid, 'term_months' => $months];
                 }
             } else {
-                foreach ($learners as $lid) {
-                    $lines[] = ['description' => $title . ' — ' . billing_learner_name($lid), 'price_id' => $price['price_id'], 'quantity' => 1,
-                                'unit' => (int) $price['amount_minor'], 'item_type' => 'plan', 'item_ref' => $code, 'learner_id' => $lid, 'term_months' => $months];
+                foreach ($learners as $lid) {   // PL-080: each learner pays the price for their own class category
+                    $lp = billing_price($code, $months, (string) ($item['level'] ?? '') !== '' && count($learners) === 1 ? (string) $item['level'] : billing_learner_level($lid)) ?? $price;
+                    $lines[] = ['description' => $title . ' — ' . billing_learner_name($lid), 'price_id' => $lp['price_id'], 'quantity' => 1,
+                                'unit' => (int) $lp['amount_minor'], 'item_type' => 'plan', 'item_ref' => $code, 'learner_id' => $lid, 'term_months' => $months];
                 }
             }
             break;
@@ -163,6 +168,18 @@ function billing_quote(array $user, array $item): array
             $lines = $built['lines'];
             $title = t('billing.cart_title', ['n' => count($lines)]);
             break;
+        case 'group':   // PL-080: a family group plan from the builder (group_plan_functions.php)
+            $g = gp_load((string) ($item['token'] ?? ''));
+            if ($g === null) {
+                return ['ok' => false, 'error' => t('billing.not_for_sale')];
+            }
+            $built = gp_quote_lines($user, $g, (array) ($item['links'] ?? []));
+            if (!$built['ok']) {
+                return $built;
+            }
+            $lines = $built['lines'];
+            $title = t('pricingv2.group_title', ['n' => count($g['members'])]);
+            break;
         case 'mentoring':
             $line = mentoring_quote_line($user, (string) ($item['booking'] ?? ''));
             if ($line === null) {
@@ -190,6 +207,12 @@ function billing_quote(array $user, array $item): array
 function billing_can_pay_for(array $user, string $learnerId): bool
 {
     return can($user, 'learner.pay', ['learner' => $learnerId]);
+}
+
+/** The class category a learner's plan is priced for (PL-080): their StudyMate category, or the one for their age band. */
+function billing_learner_level(string $learnerId): string
+{
+    return sm_learner_level(db_one('SELECT band, studymate_level FROM prf_learner_profiles WHERE id = ?', [$learnerId]));
 }
 
 function billing_learner_name(string $learnerId): string
@@ -267,6 +290,9 @@ function checkout_create(array $user, array $item): array
         return ['ok' => false, 'error' => t('billing.ask_parent')];
     }
     $provider = payment_provider();
+    if (isset($item['provider']) && in_array($item['provider'], PAYMENT_PROVIDERS, true) && payment_mode((string) $item['provider']) !== 'off') {
+        $provider = (string) $item['provider'];   // PL-080: the group plan page lets the payer pick Paystack or Flutterwave
+    }
     if (payment_mode($provider) === 'off') {
         return ['ok' => false, 'error' => t('billing.payments_off')];
     }
@@ -387,6 +413,7 @@ function billing_confirm(string $reference): string
         return 'paid';
     });
     if ($result === 'paid') {
+        gp_invoice_paid((string) $invoice['id']);
         audit('billing.paid', 'system', null, 'invoice', $invoice['id'], ['total' => (int) $invoice['total_minor']], $invoice['org_id']);
         $buyer = $invoice['buyer_user_id'] ? auth_find_user($invoice['buyer_user_id']) : null;
         if ($buyer) {
@@ -1013,7 +1040,7 @@ function finance_school_invoices(string $status = 'open', int $limit = 100): arr
     $status = in_array($status, ['open', 'paid', 'void', 'all'], true) ? $status : 'open';
     return db_all("SELECT i.id, i.number, i.status, i.total_minor, i.tax_minor, i.po_number, i.issued_at, i.due_at, i.paid_at, o.name AS school, o.id AS org_id,
                    (SELECT COALESCE(SUM(quantity), 0) FROM bil_invoice_lines l WHERE l.invoice_id = i.id AND l.item_type = 'seat') AS seats,
-                   i.due_at < UTC_TIMESTAMP(3) AND i.status = 'open' AS overdue
+                   i.due_at < UTC_TIMESTAMP(3) AND i.status = 'open' AS overdue, p.method
                    FROM bil_invoices i JOIN org_organizations o ON o.id = i.org_id
                    JOIN bil_payments p ON p.invoice_id = i.id AND p.provider = 'invoice'
                    WHERE (? = 'all' OR i.status = ?) ORDER BY i.status = 'open' DESC, i.due_at, i.created_at DESC LIMIT " . max(1, min(500, $limit)), [$status, $status]);
@@ -1059,6 +1086,7 @@ function finance_invoice_mark_paid(array $staff, string $invoiceId, string $bank
     if (!$done) {
         return ['ok' => false, 'error' => t('admin.fin_err_invoice')];
     }
+    gp_invoice_paid((string) $invoice['id']);   // PL-080: a family paying by USD transfer
     audit('billing.invoice_marked_paid', 'staff', $staff['id'], 'invoice', $invoice['id'], ['bank_ref' => $bankRef, 'total' => (int) $invoice['total_minor']], $invoice['org_id']);
     if ($invoice['buyer_user_id'] && ($buyer = auth_find_user($invoice['buyer_user_id']))) {
         notify_in_app('user', (string) $buyer['id'], 'receipts', t('account.n_paid', ['number' => $invoice['number']]), format_money((int) $invoice['total_minor']),
