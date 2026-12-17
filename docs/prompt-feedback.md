@@ -89,7 +89,8 @@
 | [PL-081](#pl-081) | can you retain the pricing page as before in the image provided  | 2026-12-16 12:35 | 5 |
 | [PL-082](#pl-082) | Demo error - 419 or 500 and so on is showing in developer mode preventing logout oe login page until composer  | 2026-12-16 18:29 | 3 |
 | [PL-083](#pl-083) | can you put all these filter in pricing in one line  | 2026-12-17 08:10 | 3 |
-| [PL-084](#pl-084) | activate and use the price v2 page - Remove the std plan ( split it's offer into free and pro ). then in a col | 2026-12-17 11:04 | 0 |
+| [PL-084](#pl-084) | activate and use the price v2 page - Remove the std plan ( split it's offer into free and pro ). then in a col | 2026-12-17 11:04 | 2 |
+| [PL-085](#pl-085) | Keep the v1 pricing page for reference purpose - in developer dashboard. | 2026-12-17 13:03 | 0 |
 
 ---
 
@@ -9445,9 +9446,7 @@ The local PHP dev server I started for testing was stopped when it reached its b
 >
 > then move  the tutor subject in the studymate to eTutor in the sidebar
 
-_No finished reply recorded._
-
-### Reply · 2026-12-17 11:52 UTC
+### Reply after a context continuation · 2026-12-17 11:28 UTC
 
 Everything in PL-080 is built and pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1), and all checks pass.
 
@@ -9517,3 +9516,59 @@ A correction to my last reply: Elementary Pro is **₦4,500 a month**, not ₦4,
 - Playwright: 17 tests pass.
 - Smoke test, auth smoke (with new Studybox and Final Round checks), link check and axe accessibility checks pass.
 - Lint, code style, PHPStan, the architecture check and docs drift pass.
+
+### Reply after a CI or GitHub notice · 2026-12-17 12:05 UTC
+
+CI has finished on the latest push to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1) with no failed checks. Nothing else needs doing for this request.
+
+---
+
+## PL-085
+
+**Prompt** (2026-12-17 13:03 UTC):
+
+> Keep the v1 pricing page for reference purpose - in developer dashboard.
+>
+> now add the  curriculum page ( link in footer after Q-fit Academy  in products )for the public page as well as the admin dashboard to handle the curriculum for all subjects (all topics per subject for each selected class ). then  write the Mindgame Curriculum also (chess 7 professional levels + 5 extreme curriculum for extraordinary players ) then the "scrabble" curriculum (assume the licence is now available ) then do the same for the IQ Ninja also.  leave out the Olympiad (weekly or anuual as this is tournament by strict rules and officiating guide across all games )
+>
+>
+> Add a box icon (with count) in learner top bar - dropdown for planner, My Diary, capacity building, study forum, roadmap
+>
+> learner sidebar - add mindgame, chess, IQ-word, IQNinja, Olympiad (weekly league & annual olympiad)
+>
+> ExamPrep - add the "Set Date" button next to  "About this exam" to set Mock date for students next attempt ( allow only 1 attempt per month ) then add dificulty level ( std, adv, genius, super-kid ) where the questions for each level will be different in the db . Also add just 1 card for the "end of term"  Mock Exam card (for student not in terminal classes - student class will determin the exam to take internally.
+
+_No finished reply recorded._
+
+### Reply · 2026-12-17 13:32 UTC
+
+Everything in PL-081 is built and pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1). All checks pass: PHPUnit, Playwright, the smoke, auth and link checks, lint, static analysis, the architecture check and the accessibility check.
+
+**Pricing v1:** /pricing still works (hidden from search engines) and is listed under "Reference pages" on the developer dashboard. Site links and the sitemap now use /pricing-v2. Links to specific sections of the old page (courses, resources, specialists) still go there.
+
+**Curriculum**
+- **/curriculum** is linked in the footer under Products, after Q-fit Academy.
+  - **StudyMate tab:** pick a class (Primary 1–2, 3–4, 5–6, Junior Secondary, Senior Secondary, A-Level) and a subject to see every topic in three term columns, with weeks.
+  - **MindGames tab:** the game curricula.
+- **/admin/curriculum** (under Catalogue): for each class, switch subjects on or off, and move a topic to another term or hide it. The public page, the subject diary and the lessons all follow these settings.
+- **MindGames curricula:**
+  - Chess: 7 professional levels (P1–P7, with rating bands) and 5 extreme levels (E1–E5).
+  - Scrabble: 6 levels (S1–S6). Since you said the licence is available, the name "Scrabble®" and a trademark line appear on the page. The name is kept only in the language file, so it can be removed in one place.
+  - IQ Ninja: belts N1 White to N7 Black.
+  - The Olympiad has no curriculum. The page says it runs under its own rules and officiating guide.
+
+**Top bar and sidebar**
+- Learners get a box icon in the top bar. Its count is today's planner items plus open targets. The dropdown opens Planner, My Diary, Capacity Builder, Study Forum and Roadmap, each with its own count.
+- The learner sidebar now lists MindGames, Chess, IQ-Word, IQ Ninja (with its games) and Olympiad. Weekly league and the Weekly Cup sit under Olympiad.
+
+**ExamPrep**
+- **Set date** sits next to "About this exam", and also on the mocks page and the end-of-term card. The date can't be earlier than when the learner's next attempt opens, or more than a year away.
+- **One attempt a month:** a learner can start one mock per calendar month. An unfinished mock can still be resumed, and mocks set by a school don't count. The page shows when the next attempt opens.
+- **Levels:** Standard, Advanced, Genius and Super-kid each draw different questions from the database. Standard uses the StudyMate practice questions. The other three come from a new question bank: 7,328 Advanced questions taken from the topic quizzes, plus 36 Genius and 36 Super-kid questions written for this.
+- **End-of-term mock:** one card, shown only to learners who are not in a final class (Primary 6, JSS 3, SS 3, A-Level year 2). The learner's class and the current school term pick the exam: 5 questions per subject from that term's topics.
+
+**Limits to know about**
+- Genius and Super-kid questions exist only for Mathematics, at Primary, Junior Secondary and Senior Secondary. For other subjects and A-Level, those levels show "Coming soon" until 10 or more questions are written for them.
+- Junior Secondary, Senior Secondary and A-Level topics are listed for the whole stage, not year by year, because the content isn't split by year yet. Primary is split by class pairs.
+- The class used for the end-of-term mock is worked out from the learner's age and category, because no school class is stored.
+- Changes are in migration 257 (new tables `cur_topic_settings`, `ep_items`, `ep_mock_plans`, plus new columns). Run `php scripts/db-migrate.php`, then `php scripts/db-seed.php` to load the question bank.
