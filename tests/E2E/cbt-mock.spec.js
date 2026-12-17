@@ -9,9 +9,11 @@ const { test, expect } = require('playwright/test');
 const { signIn, php, acceptDialogs } = require('./helpers');
 
 test('learner sits a BECE mock in the CBT simulator and reads the report', async ({ page }) => {
-  // Test set-up: close any sitting left open by an earlier run, so this run starts a new one.
+  // Test set-up: close any sitting left open by an earlier run, and move this month's sittings back (one mock per exam
+  // a month), so this run starts a new one.
   php(`$p = db_one('SELECT id FROM prf_learner_profiles WHERE user_id = ?', [auth_find_user_by_email('learner@demo.iqskool.com')['id']]);
-    db_exec("UPDATE ep_cbt_sessions SET status = 'submitted', correct = 0, pct = 0, submitted_at = UTC_TIMESTAMP(3) WHERE learner_id = ? AND status = 'in_progress'", [$p['id']]);`);
+    db_exec("UPDATE ep_cbt_sessions SET status = 'submitted', correct = 0, pct = 0, submitted_at = UTC_TIMESTAMP(3) WHERE learner_id = ? AND status = 'in_progress'", [$p['id']]);
+    db_exec("UPDATE ep_cbt_sessions SET started_at = DATE_SUB(started_at, INTERVAL 40 DAY) WHERE learner_id = ? AND exam_code = 'bece' AND scheduled_id IS NULL AND started_at >= DATE_FORMAT(UTC_TIMESTAMP(), '%Y-%m-01')", [$p['id']]);`);
   acceptDialogs(page);
   await signIn(page, 'learner@demo.iqskool.com');
 

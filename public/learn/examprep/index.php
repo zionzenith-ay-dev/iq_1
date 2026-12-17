@@ -1,7 +1,9 @@
 <?php
 /**
  * IQSkool — ExamPrep hub (/learn/examprep): exams for the learner's level first, whether a mock is ready for each, and the
- * last score. Roles: learner · Step 2.1 · Spec: docs/ARCHITECTURE.md §8.3 · includes/examprep_functions.php
+ * last score. PL-081: "Set date" next to "About this exam" (the date of the next attempt; one attempt per exam a month)
+ * and one End-of-term mock card for learners not in a terminal class (their class and the term pick the topics).
+ * Roles: learner · Step 2.1 · Spec: docs/ARCHITECTURE.md §8.3 · includes/examprep_functions.php
  */
 declare(strict_types=1);
 
@@ -27,14 +29,34 @@ dashboard_page('/learn/examprep', function (array $user): void {
           <button class="btn btn--primary btn--sm" type="submit"><?= e(t('examprep.sm_start')) ?><span class="visually-hidden"> — <?= e($m['title']) ?></span></button></form><?php endif; ?></li>
     <?php endforeach; ?></ul></section>
   <?php endif; ?>
-  <section class="panel"><h2 class="panel__title"><?= e(t('examprep.hub_title')) ?></h2><p class="muted"><?= e(t('examprep.hub_lead')) ?></p>
+  <?php $tm = ep_term_mock($profile); if ($tm !== null): $tcode = $tm['exam']['code']; $tlv = ep_term_difficulties($tm); $tplan = ep_plan($profile, $tcode); $tnext = ep_next_allowed($profile, $tcode);
+      $tclass = t('examprep.class_' . ['elementary' => 'primary', 'middle-school' => 'jss', 'high-school' => 'ss', 'a-level' => 'al'][$tm['exam']['level_code']], ['n' => $tm['year']]); ?>
+  <section class="panel ep-term" aria-labelledby="ep-term"><div class="ep-term__body">
+    <p class="eyebrow"><?= icon('calendar') ?> <?= e($tclass) ?></p>
+    <h2 class="panel__title" id="ep-term"><?= e(t('examprep.term_title')) ?></h2>
+    <p class="muted"><?= e(t('examprep.term_lead', ['class' => $tclass, 'term' => $tm['term']])) ?></p>
+    <ul class="ep-term__facts"><li><?= e(t('examprep.term_subjects', ['n' => count($tm['sections'])])) ?></li><li><?= e(t('examprep.mock_ready', ['n' => $tm['items'], 'minutes' => $tm['minutes']])) ?></li>
+      <?php if ($tplan): ?><li class="ep-term__plan"><?= e(t('examprep.planned_for', ['date' => format_date($tplan['planned_for'])])) ?> · <?= e(t('examprep.diff.' . $tplan['difficulty'])) ?></li><?php endif; ?>
+      <?php if ($tnext > gmdate('Y-m-d')): ?><li><?= e(t('examprep.next_from', ['date' => format_date($tnext)])) ?></li><?php endif; ?></ul>
+    <div class="ep-term__actions"><form method="post" action="/handlers/examprep-cbt-start" class="ep-term__start"><?= csrf_field() ?><input type="hidden" name="exam" value="<?= e($tcode) ?>">
+      <label for="ep-term-diff"><?= e(t('examprep.difficulty')) ?></label>
+      <select id="ep-term-diff" name="difficulty"><?php foreach ($tlv as $d => $lv): ?><option value="<?= e($d) ?>"<?= $lv['ready'] ? '' : ' disabled' ?><?= ($tplan['difficulty'] ?? 'std') === $d ? ' selected' : '' ?>><?= e(t("examprep.diff.$d") . ($lv['ready'] ? '' : ' — ' . t('examprep.diff_soon'))) ?></option><?php endforeach; ?></select>
+      <button class="btn btn--primary btn--sm" type="submit"<?= $tnext > gmdate('Y-m-d') ? ' disabled' : '' ?>><?= e(t('examprep.term_start')) ?></button>
+    </form>
+    <?php view('partials/ep-set-date', ['exam' => $tcode, 'plan' => $tplan, 'next' => $tnext, 'return' => '/learn/examprep', 'levels' => $tlv]); ?></div>
+  </div></section>
+  <?php endif; ?>
+  <section class="panel"><h2 class="panel__title"><?= e(t('examprep.hub_title')) ?></h2><p class="muted"><?= e(t('examprep.hub_lead')) ?> <?= e(t('examprep.month_rule')) ?></p>
     <div class="grid grid--3">
-      <?php foreach ($exams as $ex): $bp = ep_blueprint($ex); ?>
-        <div class="card"><p class="eyebrow"><?= e($ex['level_name']) ?><?= $ex['level_code'] === $mine ? ' · ' . e(t('examprep.your_level')) : '' ?></p>
+      <?php foreach ($exams as $ex): $bp = ep_blueprint($ex); $plan = $profile ? ep_plan($profile, $ex['code']) : null; $next = $profile ? ep_next_allowed($profile, $ex['code']) : gmdate('Y-m-d'); ?>
+        <div class="card ep-card"><p class="eyebrow"><?= e($ex['level_name']) ?><?= $ex['level_code'] === $mine ? ' · ' . e(t('examprep.your_level')) : '' ?></p>
           <h3 class="card__title"><?= e($ex['name']) ?></h3>
           <p class="muted"><small><?= e($bp ? t('examprep.mock_ready', ['n' => $bp['items'], 'minutes' => $bp['minutes']]) : t('examprep.mock_soon')) ?></small></p>
-          <?php if (isset($last[$ex['code']])): ?><p><span class="chip"><?= e(t('examprep.last_score', ['pct' => $last[$ex['code']]])) ?></span></p><?php endif; ?>
-          <p class="form-actions"><?php if ($bp): ?><a class="btn btn--primary btn--sm" href="/learn/examprep/mocks?exam=<?= e(rawurlencode($ex['code'])) ?>"><?= e(t('examprep.open_mocks')) ?></a><?php endif; ?>
-            <a class="btn btn--ghost btn--sm" href="/examprep/exam?code=<?= e(rawurlencode($ex['code'])) ?>"><?= e(t('examprep.exam_page')) ?></a></p></div>
+          <p class="ep-card__chips"><?php if (isset($last[$ex['code']])): ?><span class="chip"><?= e(t('examprep.last_score', ['pct' => $last[$ex['code']]])) ?></span><?php endif; ?>
+            <?php if ($plan): ?><span class="chip chip--plan-date"><?= icon('calendar') ?> <?= e(t('examprep.planned_for', ['date' => format_date($plan['planned_for'])])) ?></span><?php endif; ?>
+            <?php if ($bp && $next > gmdate('Y-m-d')): ?><span class="chip"><?= e(t('examprep.next_from', ['date' => format_date($next)])) ?></span><?php endif; ?></p>
+          <div class="ep-card__actions"><?php if ($bp): ?><a class="btn btn--primary btn--sm ep-card__go" href="/learn/examprep/mocks?exam=<?= e(rawurlencode($ex['code'])) ?>"><?= e(t('examprep.open_mocks')) ?></a><?php endif; ?>
+            <div class="ep-card__row"><a class="btn btn--ghost btn--sm" href="/examprep/exam?code=<?= e(rawurlencode($ex['code'])) ?>"><?= e(t('examprep.exam_page')) ?></a>
+            <?php if ($bp && $profile): view('partials/ep-set-date', ['exam' => $ex['code'], 'plan' => $plan, 'next' => $next, 'return' => '/learn/examprep', 'levels' => ep_difficulties($ex, $bp)]); endif; ?></div></div></div>
       <?php endforeach; ?></div></section>
 <?php });

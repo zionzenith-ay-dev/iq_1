@@ -811,6 +811,8 @@ if (db_available()) {
     submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
     $demo = db_one('SELECT id FROM prf_learner_profiles WHERE user_id = ?', [auth_find_user_by_email('learner@demo.iqskool.com')['id']]);
     db_exec("UPDATE ep_cbt_sessions SET status = 'submitted', correct = 0, pct = 0, submitted_at = UTC_TIMESTAMP(3) WHERE learner_id = ? AND status = 'in_progress'", [$demo['id']]);   // a clean start
+    $backdate = fn () => db_exec("UPDATE ep_cbt_sessions SET started_at = DATE_SUB(started_at, INTERVAL 40 DAY) WHERE learner_id = ? AND exam_code = 'bece' AND scheduled_id IS NULL AND started_at >= DATE_FORMAT(UTC_TIMESTAMP(), '%Y-%m-01')", [$demo['id']]);
+    $backdate();   // one mock per exam a month (PL-081): earlier runs' sittings move to last month
     $r = submit('/learn/examprep/mocks?exam=bece', '/handlers/examprep-cbt-start', ['exam' => 'bece']);
     $sid = (string) (preg_match('/session=([0-9a-f-]+)/', (string) $r['location'], $m) ? $m[1] : '');
     check('Elite learner starts a BECE mock', $sid !== '' && str_contains($c = get("/learn/examprep/cbt?session=$sid")['body'], "question 1 of $beceN") && str_contains($c, 'data-countdown'));
@@ -830,7 +832,20 @@ if (db_available()) {
     submit("/learn/examprep/cbt?session=$sid&q=1", '/handlers/examprep-cbt-save', ['session' => $sid, 'pos' => 1, 'a' => '0', 'go' => 2]);
     check('answers can’t change after submitting', (int) db_one('SELECT pct FROM ep_cbt_sessions WHERE id = ?', [$sid])['pct'] === (int) round(100 * ($beceN - 1) / $beceN));
     $r = submit('/learn/examprep/mocks?exam=bece', '/handlers/examprep-cbt-start', ['exam' => 'bece']);
+    check('a second BECE mock in the same month is refused (one attempt a month)', !str_contains((string) $r['location'], '/learn/examprep/cbt')
+        && str_contains(get('/learn/examprep/mocks?exam=bece')['body'], 'used this month’s attempt'));
+    $r = submit('/learn/examprep/mocks?exam=bece', '/handlers/examprep-plan', ['exam' => 'bece', 'date' => gmdate('Y-m-d'), 'difficulty' => 'genius', 'return' => '/learn/examprep/mocks?exam=bece']);
+    check('Set date refuses a date inside the used month', str_contains(get('/learn/examprep/mocks?exam=bece')['body'], 'Choose a date from'));
+    submit('/learn/examprep/mocks?exam=bece', '/handlers/examprep-plan', ['exam' => 'bece', 'date' => gmdate('Y-m-d', strtotime('first day of next month')), 'difficulty' => 'genius', 'return' => '/learn/examprep/mocks?exam=bece']);
+    check('Set date saves the next attempt and its level', ($pl = db_one('SELECT planned_for, difficulty FROM ep_mock_plans WHERE learner_id = ? AND exam_code = ?', [$demo['id'], 'bece'])) !== null
+        && $pl['difficulty'] === 'genius' && str_contains(get('/learn/examprep')['body'], 'Next attempt:'));
+    $backdate();
+    $r = submit('/learn/examprep/mocks?exam=bece', '/handlers/examprep-cbt-start', ['exam' => 'bece', 'difficulty' => 'genius']);
     $sid2 = (string) (preg_match('/session=([0-9a-f-]+)/', (string) $r['location'], $m) ? $m[1] : '');
+    $g = $sid2 === '' ? null : db_one('SELECT difficulty, item_refs FROM ep_cbt_sessions WHERE id = ?', [$sid2]);
+    check('a Genius mock draws its own bank questions and clears the planned date', $g !== null && $g['difficulty'] === 'genius'
+        && array_filter(json_decode((string) $g['item_refs'], true), fn ($x) => !str_starts_with($x, 'bank:')) === []
+        && db_one('SELECT 1 AS x FROM ep_mock_plans WHERE learner_id = ? AND exam_code = ?', [$demo['id'], 'bece']) === null);
     db_exec('UPDATE ep_cbt_sessions SET deadline_at = DATE_SUB(UTC_TIMESTAMP(3), INTERVAL 1 MINUTE) WHERE id = ?', [$sid2]);
     check('a sitting past its deadline is marked with the answers saved', str_contains(get("/learn/examprep/cbt?session=$sid2")['body'], 'This mock has finished.')
         && db_one('SELECT status FROM ep_cbt_sessions WHERE id = ?', [$sid2])['status'] === 'expired');

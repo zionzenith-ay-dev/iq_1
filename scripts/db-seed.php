@@ -62,4 +62,9 @@ foreach ($files as $file) {
     });
     echo "seeded             $label\n";
 }
+// ExamPrep difficulty bank (PL-081): 'adv' from the StudyMate quizzes, 'genius' and 'super-kid' from content/examprep/bank.
+if (in_array('ep_items', $tables, true)) {
+    $n = ep_bank_import();
+    echo 'seeded             ExamPrep bank (' . implode(', ', array_map(fn ($k, $v) => "$k $v", array_keys($n), $n)) . ")\n";
+}
 echo "Seeding complete.\n";

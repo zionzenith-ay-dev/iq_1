@@ -1,0 +1,300 @@
+{
+ "level": "high-school",
+ "subject": "mathematics",
+ "status": "reviewed",
+ "note": "ExamPrep-only questions, harder than StudyMate practice. Genius = top of the class; super-kid = olympiad-style stretch.",
+ "banks": {
+  "genius": [
+   {
+    "topic": "indices-and-logarithms",
+    "q": "Solve 2^(x + 1) = 32.",
+    "options": [
+     "x = 5",
+     "x = 4",
+     "x = 3",
+     "x = 16"
+    ],
+    "answer": 1,
+    "explain": "32 = 2⁵, so x + 1 = 5 and x = 4."
+   },
+   {
+    "topic": "algebra-equations-quadratics-inequalities",
+    "q": "Find the roots of x² − 5x + 6 = 0.",
+    "options": [
+     "x = −2 or −3",
+     "x = −1 or 6",
+     "x = 1 or 6",
+     "x = 2 or 3"
+    ],
+    "answer": 3,
+    "explain": "(x − 2)(x − 3) = 0."
+   },
+   {
+    "topic": "sequences-and-series",
+    "q": "Find the sum of the first 10 terms of the AP 2, 5, 8, …",
+    "options": [
+     "165",
+     "145",
+     "29",
+     "155"
+    ],
+    "answer": 3,
+    "explain": "S = n/2 (2a + (n − 1)d) = 5 × (4 + 27) = 155."
+   },
+   {
+    "topic": "coordinate-geometry",
+    "q": "Find the distance between (−1, 2) and (5, 10).",
+    "options": [
+     "14",
+     "8",
+     "10",
+     "√28"
+    ],
+    "answer": 2,
+    "explain": "√(6² + 8²) = √100 = 10."
+   },
+   {
+    "topic": "trigonometry",
+    "q": "If sin θ = 3/5 and θ is acute, find tan θ.",
+    "options": [
+     "4/5",
+     "5/3",
+     "4/3",
+     "3/4"
+    ],
+    "answer": 3,
+    "explain": "cos θ = 4/5, so tan θ = (3/5) ÷ (4/5) = 3/4."
+   },
+   {
+    "topic": "surds",
+    "q": "Simplify √50 + √18.",
+    "options": [
+     "√68",
+     "2√17",
+     "15√2",
+     "8√2"
+    ],
+    "answer": 3,
+    "explain": "5√2 + 3√2 = 8√2."
+   },
+   {
+    "topic": "logarithms-in-depth",
+    "q": "Evaluate log₂ 8 + log₃ 9.",
+    "options": [
+     "17",
+     "6",
+     "1",
+     "5"
+    ],
+    "answer": 3,
+    "explain": "log₂ 8 = 3 and log₃ 9 = 2; 3 + 2 = 5."
+   },
+   {
+    "topic": "probability-rules",
+    "q": "A bag has 4 red and 6 black balls. Two are drawn without replacement. What is the probability that both are red?",
+    "options": [
+     "6/15",
+     "4/25",
+     "2/15",
+     "1/5"
+    ],
+    "answer": 2,
+    "explain": "4/10 × 3/9 = 12/90 = 2/15."
+   },
+   {
+    "topic": "permutations-and-combinations",
+    "q": "In how many ways can a committee of 3 be chosen from 7 people?",
+    "options": [
+     "210",
+     "35",
+     "21",
+     "343"
+    ],
+    "answer": 1,
+    "explain": "⁷C₃ = 7 × 6 × 5 ÷ 6 = 35."
+   },
+   {
+    "topic": "variation",
+    "q": "y varies inversely as x. When x = 4, y = 9. Find y when x = 6.",
+    "options": [
+     "4",
+     "13.5",
+     "6",
+     "2"
+    ],
+    "answer": 2,
+    "explain": "k = xy = 36, so y = 36 ÷ 6 = 6."
+   },
+   {
+    "topic": "calculus-intro",
+    "q": "Differentiate y = 3x² − 4x + 7 with respect to x.",
+    "options": [
+     "6x − 4",
+     "3x − 4",
+     "6x² − 4",
+     "6x + 7"
+    ],
+    "answer": 0,
+    "explain": "d/dx(3x²) = 6x, d/dx(−4x) = −4, and the constant gives 0."
+   },
+   {
+    "topic": "modular-arithmetic",
+    "q": "Find 47 (mod 6).",
+    "options": [
+     "7",
+     "1",
+     "5",
+     "2"
+    ],
+    "answer": 2,
+    "explain": "47 = 7 × 6 + 5."
+   }
+  ],
+  "super-kid": [
+   {
+    "topic": "quadratic-equations-and-graphs",
+    "q": "For what positive value of k does x² + kx + 16 = 0 have equal roots?",
+    "options": [
+     "64",
+     "4",
+     "16",
+     "8"
+    ],
+    "answer": 3,
+    "explain": "Equal roots when k² − 4 × 16 = 0, so k² = 64 and k = 8."
+   },
+   {
+    "topic": "sequences-and-series",
+    "q": "Find the sum to infinity of the GP 18, 6, 2, …",
+    "options": [
+     "36",
+     "26",
+     "27",
+     "54"
+    ],
+    "answer": 2,
+    "explain": "r = 1/3, so S∞ = 18 ÷ (1 − 1/3) = 27."
+   },
+   {
+    "topic": "calculus-intro",
+    "q": "Find the gradient of y = x³ − 2x at x = 2.",
+    "options": [
+     "12",
+     "10",
+     "4",
+     "6"
+    ],
+    "answer": 1,
+    "explain": "dy/dx = 3x² − 2 = 12 − 2 = 10."
+   },
+   {
+    "topic": "logarithms-in-depth",
+    "q": "Given log 2 = 0.3010 and log 3 = 0.4771, find log 12.",
+    "options": [
+     "0.9031",
+     "1.2041",
+     "1.0791",
+     "0.7781"
+    ],
+    "answer": 2,
+    "explain": "log 12 = 2 log 2 + log 3 = 0.6020 + 0.4771 = 1.0791."
+   },
+   {
+    "topic": "circle-geometry",
+    "q": "An angle at the centre of a circle is 130°. What is the angle at the circumference on the same arc?",
+    "options": [
+     "260°",
+     "130°",
+     "65°",
+     "50°"
+    ],
+    "answer": 2,
+    "explain": "The angle at the centre is twice the angle at the circumference: 130 ÷ 2 = 65°."
+   },
+   {
+    "topic": "bearings-and-distances",
+    "q": "A man walks 3 km due north, then 4 km due east. How far is he from his starting point?",
+    "options": [
+     "12 km",
+     "7 km",
+     "5 km",
+     "1 km"
+    ],
+    "answer": 2,
+    "explain": "√(3² + 4²) = 5 km."
+   },
+   {
+    "topic": "permutations-and-combinations",
+    "q": "How many different arrangements can be made of all the letters of the word LAGOS?",
+    "options": [
+     "24",
+     "25",
+     "120",
+     "60"
+    ],
+    "answer": 2,
+    "explain": "5 different letters: 5! = 120."
+   },
+   {
+    "topic": "probability-rules",
+    "q": "Two fair dice are thrown. What is the probability that the total is 8?",
+    "options": [
+     "1/9",
+     "5/36",
+     "1/6",
+     "7/36"
+    ],
+    "answer": 1,
+    "explain": "(2,6), (3,5), (4,4), (5,3), (6,2): 5 of 36 outcomes."
+   },
+   {
+    "topic": "linear-inequalities-and-linear-programming",
+    "q": "Find the maximum of P = 3x + 2y at the corners (0, 0), (4, 0), (3, 2) and (0, 4).",
+    "options": [
+     "13",
+     "8",
+     "14",
+     "12"
+    ],
+    "answer": 0,
+    "explain": "P = 0, 12, 13 and 8; the maximum is 13 at (3, 2)."
+   },
+   {
+    "topic": "vectors-and-matrices-intro",
+    "q": "Find the determinant of the matrix with rows (3, 2) and (5, 4).",
+    "options": [
+     "22",
+     "−2",
+     "2",
+     "7"
+    ],
+    "answer": 2,
+    "explain": "3 × 4 − 2 × 5 = 12 − 10 = 2."
+   },
+   {
+    "topic": "number-bases",
+    "q": "Convert 0.375 (base ten) to base two.",
+    "options": [
+     "0.011",
+     "0.0011",
+     "0.101",
+     "0.11"
+    ],
+    "answer": 0,
+    "explain": "0.375 = 1/4 + 1/8 = 0.011 in base two."
+   },
+   {
+    "topic": "statistics-grouped-data",
+    "q": "Find the variance of 2, 4, 6, 8 (divide by n).",
+    "options": [
+     "20",
+     "√5",
+     "5",
+     "4"
+    ],
+    "answer": 2,
+    "explain": "Mean 5; squared deviations 9, 1, 1, 9 add to 20; 20 ÷ 4 = 5."
+   }
+  ]
+ }
+}

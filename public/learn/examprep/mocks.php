@@ -1,7 +1,9 @@
 <?php
 /**
  * IQSkool — ExamPrep mocks for one exam (/learn/examprep/mocks?exam=): what the mock contains, the rules, start or resume,
- * and past sittings with their reports. Roles: learner (Pro) · Step 2.1 · Spec: includes/examprep_functions.php ep_blueprint()
+ * and past sittings with their reports. PL-081: choose the level (Standard, Advanced, Genius, Super-kid — each from its
+ * own questions), one attempt a month, and "Set date" for the next attempt.
+ * Roles: learner (Pro) · Step 2.1 · Spec: includes/examprep_functions.php ep_blueprint(), ep_difficulties()
  */
 declare(strict_types=1);
 
@@ -16,7 +18,12 @@ dashboard_page('/learn/examprep/mocks', function (array $user): void {
         return;
     }
     $history = $profile ? ep_history($profile, $exam['code']) : [];
-    $open = array_values(array_filter($history, fn ($h) => $h['status'] === 'in_progress' && strtotime((string) $h['deadline_at'] . ' UTC') > time())); ?>
+    $open = array_values(array_filter($history, fn ($h) => $h['status'] === 'in_progress' && strtotime((string) $h['deadline_at'] . ' UTC') > time()));
+    $levels = ep_difficulties($exam, $bp);
+    $plan = $profile ? ep_plan($profile, $exam['code']) : null;
+    $next = $profile ? ep_next_allowed($profile, $exam['code']) : gmdate('Y-m-d');
+    $locked = !$open && $next > gmdate('Y-m-d');
+    $pick = $plan['difficulty'] ?? 'std'; ?>
   <section class="panel"><p class="eyebrow"><a href="/learn/examprep"><?= e(t('examprep.hub_title')) ?></a></p>
     <h2 class="panel__title"><?= e(t('examprep.mocks_title', ['exam' => $exam['name']])) ?></h2><p class="muted"><?= e(t('examprep.mocks_lead')) ?></p>
     <div class="grid grid--2">
@@ -26,9 +33,21 @@ dashboard_page('/learn/examprep/mocks', function (array $user): void {
       <div class="card"><h3 class="card__title"><?= e(t('examprep.rules')) ?></h3>
         <ul><?php foreach ([1, 2, 3, 4] as $i): ?><li><?= e(t('examprep.rule_' . $i)) ?></li><?php endforeach; ?></ul></div>
     </div>
-    <form method="post" action="/handlers/examprep-cbt-start" class="form-actions"><?= csrf_field() ?>
+    <div class="ep-start__bar"><form method="post" action="/handlers/examprep-cbt-start" class="ep-start"><?= csrf_field() ?>
       <input type="hidden" name="exam" value="<?= e($exam['code']) ?>">
-      <button class="btn btn--primary" type="submit"><?= e(t($open ? 'examprep.resume' : 'examprep.start')) ?></button></form></section>
+      <?php if (!$open): ?>
+      <fieldset class="ep-levels"><legend><?= e(t('examprep.difficulty')) ?></legend>
+        <?php foreach ($levels as $d => $lv): ?>
+        <label class="ep-level ep-level--<?= e($d) ?><?= $lv['ready'] ? '' : ' ep-level--off' ?>"><input type="radio" name="difficulty" value="<?= e($d) ?>"<?= $lv['ready'] ? '' : ' disabled' ?><?= $d === $pick && $lv['ready'] ? ' checked' : '' ?>>
+          <span><strong><?= e(t("examprep.diff.$d")) ?></strong><small><?= e(t("examprep.diff_note.$d")) ?></small>
+            <small class="ep-level__pool"><?= e($lv['ready'] ? t('examprep.diff_pool', ['n' => $lv['pool']]) : t('examprep.diff_soon')) ?></small></span></label>
+        <?php endforeach; ?>
+      </fieldset>
+      <?php endif; ?>
+      <p class="muted ep-start__rule"><?= icon('info') ?> <?= e($locked ? t('examprep.month_used', ['date' => format_date($next)]) : t('examprep.month_rule')) ?></p>
+      <button class="btn btn--primary" type="submit"<?= $locked ? ' disabled' : '' ?>><?= e(t($open ? 'examprep.resume' : 'examprep.start')) ?></button></form>
+      <?php if ($profile): view('partials/ep-set-date', ['exam' => $exam['code'], 'plan' => $plan, 'next' => $next, 'return' => '/learn/examprep/mocks?exam=' . $exam['code'], 'levels' => $levels]); endif; ?>
+      <?php if ($plan): ?><span class="chip chip--plan-date"><?= icon('calendar') ?> <?= e(t('examprep.planned_for', ['date' => format_date($plan['planned_for'])])) ?> · <?= e(t('examprep.diff.' . $plan['difficulty'])) ?></span><?php endif; ?></div></section>
   <section class="panel" aria-labelledby="ep-history"><h2 class="panel__title" id="ep-history"><?= e(t('examprep.history')) ?></h2>
     <?php if ($history === []): ?><p class="muted"><?= e(t('examprep.history_none')) ?></p><?php else: ?>
     <table class="table"><caption class="visually-hidden"><?= e(t('examprep.history')) ?></caption>

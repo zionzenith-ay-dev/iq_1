@@ -9,7 +9,7 @@ function examprep_exams(): array
 {
     return db_all('SELECT e.code, e.name, e.full_name, e.level_code, e.candidates, e.format, e.is_cbt, l.name AS level_name
                      FROM ep_exams e JOIN cur_levels l ON l.code = e.level_code
-                    WHERE e.active = 1 ORDER BY e.sort_order');
+                    WHERE e.active = 1 AND e.kind = \'external\' ORDER BY e.sort_order');
 }
 
 function examprep_exam(string $code): ?array
@@ -93,6 +93,9 @@ function ep_blueprint(array $exam): ?array
 /** A question from its reference ("<level>/<subject>/<topic>#<index>"), with its subject and topic, or null. */
 function ep_item(string $ref): ?array
 {
+    if (str_starts_with($ref, 'bank:')) {
+        return preg_match('/^bank:[0-9a-f-]{36}$/', $ref) ? ep_bank_item(substr($ref, 5)) : null;
+    }
     if (!preg_match('~^([a-z-]+)/([a-z-]+)/([a-z0-9-]+)#(\d+)$~', $ref, $m)) {
         return null;
     }
@@ -121,11 +124,24 @@ function ep_pick_items(array $blueprint): array
     return $refs;
 }
 
-/** Start a mock, or resume the sitting already in progress for this exam. @return array{ok:bool, error?:string, id?:string} */
-function ep_cbt_start(?array $profile, string $examCode, string $scheduledId = ''): array
+/**
+ * Start a mock, or resume the sitting already in progress for this exam. $difficulty: std, adv, genius or super-kid.
+ * The end-of-term mock uses its exam code ("term-<level>"). One new sitting per exam per calendar month; scheduled
+ * mocks are exempt. @return array{ok:bool, error?:string, id?:string}
+ */
+function ep_cbt_start(?array $profile, string $examCode, string $scheduledId = '', string $difficulty = 'std'): array
 {
-    $exam = examprep_exam($examCode);
-    $bp = $exam ? ep_blueprint($exam) : null;
+    $difficulty = in_array($difficulty, EP_DIFFICULTIES, true) ? $difficulty : 'std';
+    $term = null;
+    if (str_starts_with($examCode, 'term-')) {
+        $term = ep_term_mock($profile);
+        $exam = $term !== null && $term['exam']['code'] === $examCode ? $term['exam'] : null;
+        $bp = $term === null ? null : ['sections' => $term['sections'], 'items' => $term['items'], 'minutes' => $term['minutes']];
+        $scheduledId = '';
+    } else {
+        $exam = examprep_exam($examCode);
+        $bp = $exam ? ep_blueprint($exam) : null;
+    }
     if ($profile === null || $exam === null || $bp === null) {
         return ['ok' => false, 'error' => t('examprep.no_mock')];
     }
@@ -152,11 +168,24 @@ function ep_cbt_start(?array $profile, string $examCode, string $scheduledId = '
         if ($scheduled['my_session'] !== null) {
             return ['ok' => true, 'id' => $scheduled['my_session'], 'resumed' => true];
         }
+        $difficulty = 'std';
+    } elseif (ep_month_sitting($profile, $examCode) !== null) {
+        return ['ok' => false, 'error' => t('examprep.month_used', ['date' => format_date(ep_next_allowed($profile, $examCode))])];
     }
-    $refs = ep_pick_items($bp);
+    $levels = $term !== null ? ep_term_difficulties($term) : ep_difficulties($exam, $bp);
+    if (!($levels[$difficulty]['ready'] ?? false)) {
+        return ['ok' => false, 'error' => t('examprep.level_not_ready')];
+    }
+    $refs = ep_pick_for($bp['sections'], $difficulty);
+    if ($refs === []) {
+        return ['ok' => false, 'error' => t('examprep.no_mock')];
+    }
+    $minutes = (int) max(1, ceil(count($refs) * EP_SECONDS_PER_ITEM / 60));
+    $minutes = $difficulty === 'std' && $term === null ? $bp['minutes'] : $minutes;
     $id = uuid7();
-    db_exec('INSERT INTO ep_cbt_sessions (id, org_id, learner_id, exam_code, scheduled_id, item_refs, minutes, deadline_at, total) VALUES (?, ?, ?, ?, ?, ?, ?, DATE_ADD(UTC_TIMESTAMP(3), INTERVAL ? MINUTE), ?)',
-        [$id, $profile['org_id'], $profile['id'], $examCode, $scheduled['id'] ?? null, json_encode($refs), $bp['minutes'], $bp['minutes'], count($refs)]);
+    db_exec('INSERT INTO ep_cbt_sessions (id, org_id, learner_id, exam_code, scheduled_id, difficulty, kind, item_refs, minutes, deadline_at, total) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, DATE_ADD(UTC_TIMESTAMP(3), INTERVAL ? MINUTE), ?)',
+        [$id, $profile['org_id'], $profile['id'], $examCode, $scheduled['id'] ?? null, $difficulty, $term !== null ? 'term' : 'mock', json_encode($refs), $minutes, $minutes, count($refs)]);
+    db_exec('DELETE FROM ep_mock_plans WHERE learner_id = ? AND exam_code = ?', [$profile['id'], $examCode]);
     return ['ok' => true, 'id' => $id, 'resumed' => false];
 }
 
@@ -174,7 +203,7 @@ function ep_session(array $profile, string $id): ?array
     }
     $s['refs'] = json_decode((string) $s['item_refs'], true) ?: [];
     $s['responses'] = array_column(db_all('SELECT position, given, flagged FROM ep_cbt_responses WHERE session_id = ?', [$id]), null, 'position');
-    $s['exam'] = examprep_exam($s['exam_code']);
+    $s['exam'] = examprep_exam($s['exam_code']) ?? ep_exam_row((string) $s['exam_code']);
     $s['seconds_left'] = max(0, (int) $s['seconds_left']);
     return $s;
 }
@@ -426,7 +455,7 @@ function em_exams(): array
     $rows = db_all("SELECT e.*, l.name AS level_name,
                     (SELECT COUNT(*) FROM ep_cbt_sessions s WHERE s.exam_code = e.code AND s.started_at > UTC_TIMESTAMP(3) - INTERVAL 30 DAY) AS sittings_30d,
                     (SELECT ROUND(AVG(s.pct)) FROM ep_cbt_sessions s WHERE s.exam_code = e.code AND s.status <> 'in_progress' AND s.started_at > UTC_TIMESTAMP(3) - INTERVAL 30 DAY) AS avg_pct_30d
-                    FROM ep_exams e JOIN cur_levels l ON l.code = e.level_code ORDER BY e.sort_order");
+                    FROM ep_exams e JOIN cur_levels l ON l.code = e.level_code WHERE e.kind = 'external' ORDER BY e.sort_order");
     foreach ($rows as &$e) {
         $e['subjects'] = ep_mock_subjects($e);
         $e['pool'] = array_sum(array_map(fn ($s) => ep_subject_pool($s['level'], $s['subject']), $e['subjects']));
@@ -582,4 +611,273 @@ function em_results(int $days = 90): array
     }
     unset($r);
     return $rows;
+}
+
+/* ------------------------------------------------------------------------------------------------------------------
+ * Difficulty levels, mock dates and the end-of-term mock (PL-081).
+ * - Difficulty: 'std' draws the StudyMate practice questions (as before); 'adv', 'genius' and 'super-kid' draw the
+ *   ExamPrep bank (ep_items): 'adv' is imported from the StudyMate end-of-topic quizzes, 'genius' and 'super-kid' are
+ *   authored for ExamPrep (content/examprep/bank/*.json). A level is offered when its bank has EP_BANK_MIN questions
+ *   for the exam's subjects. Bank questions are referenced as "bank:<id>".
+ * - One attempt per exam per calendar month (UTC). Resuming an open sitting and scheduled mocks are not counted.
+ * - "Set date": the learner plans the date of their next attempt (ep_mock_plans), on or after the next allowed day.
+ * - End-of-term mock: for learners not in a terminal class (Primary 6, JSS 3, SS 3, A-Level year 2). The class comes
+ *   from the learner's age, the term from the date (Sep–Dec 1, Jan–Apr 2, May–Aug 3); every live subject of the
+ *   learner's category contributes questions from that term's topics in the subject diary.
+ * ---------------------------------------------------------------------------------------------------------------- */
+
+const EP_DIFFICULTIES = ['std', 'adv', 'genius', 'super-kid'];
+const EP_BANK_MIN = 10;
+const EP_TERM_PER_SUBJECT = 5;
+const EP_TERMINAL_YEAR = ['elementary' => 6, 'middle-school' => 3, 'high-school' => 3, 'a-level' => 2];
+
+/** Any active exam row by code, external or end-of-term, with its level name. */
+function ep_exam_row(string $code): ?array
+{
+    return db_one('SELECT e.*, l.name AS level_name FROM ep_exams e JOIN cur_levels l ON l.code = e.level_code WHERE e.code = ? AND e.active = 1', [$code]);
+}
+
+/** Bank questions per difficulty for some subjects ([['level','subject']]), optionally limited to topic codes. */
+function ep_bank_counts(array $subjects, ?array $topics = null): array
+{
+    $out = array_fill_keys(EP_DIFFICULTIES, 0);
+    foreach ($subjects as $s) {
+        foreach (db_all('SELECT difficulty, topic_code, COUNT(*) AS n FROM ep_items WHERE level_code = ? AND subject_code = ? AND active = 1 GROUP BY difficulty, topic_code', [$s['level'], $s['subject']]) as $r) {
+            if ($topics === null || in_array($r['topic_code'], $topics[$s['subject']] ?? [], true)) {
+                $out[$r['difficulty']] += (int) $r['n'];
+            }
+        }
+    }
+    return $out;
+}
+
+/** The difficulty levels for an exam's mock: code => ['pool' => questions, 'ready' => bool]. */
+function ep_difficulties(array $exam, ?array $bp = null): array
+{
+    $bp ??= ep_blueprint($exam);
+    $std = $bp === null ? 0 : array_sum(array_map(fn ($s) => ep_subject_pool($s['level'], $s['subject']), $bp['sections']));
+    $counts = $bp === null ? [] : ep_bank_counts($bp['sections']);
+    $out = [];
+    foreach (EP_DIFFICULTIES as $d) {
+        $pool = $d === 'std' ? $std : ($counts[$d] ?? 0);
+        $out[$d] = ['pool' => $pool, 'ready' => $pool >= ($d === 'std' ? 1 : EP_BANK_MIN)];
+    }
+    return $out;
+}
+
+/** Bank question references for one subject and difficulty (optionally only some topics), shuffled. */
+function ep_bank_refs(string $level, string $subject, string $difficulty, ?array $topics = null): array
+{
+    $rows = db_all('SELECT id, topic_code FROM ep_items WHERE level_code = ? AND subject_code = ? AND difficulty = ? AND active = 1', [$level, $subject, $difficulty]);
+    $refs = [];
+    foreach ($rows as $r) {
+        if ($topics === null || in_array($r['topic_code'], $topics, true)) {
+            $refs[] = 'bank:' . $r['id'];
+        }
+    }
+    shuffle($refs);
+    return $refs;
+}
+
+/** A bank question as ep_item() returns it, or null. */
+function ep_bank_item(string $id): ?array
+{
+    $r = db_one('SELECT * FROM ep_items WHERE id = ?', [$id]);
+    if ($r === null) {
+        return null;
+    }
+    $s = sm_subject($r['level_code'], $r['subject_code']);
+    if ($s === null) {
+        return null;
+    }
+    [, $t] = sm_topic($s, $r['topic_code']);
+    $q = ['q' => $r['question'], 'options' => json_decode((string) $r['options'], true) ?: [], 'answer' => (int) $r['answer'], 'explain' => (string) ($r['explanation'] ?? '')];
+    return ['q' => $q, 'level' => $r['level_code'], 'subject' => $s, 'topic' => $t ?? ['code' => $r['topic_code'], 'title' => $s['title']], 'difficulty' => $r['difficulty']];
+}
+
+/** The learner's sitting this calendar month for an exam (scheduled mocks not counted), or null. */
+function ep_month_sitting(array $profile, string $examCode): ?array
+{
+    return db_one("SELECT id, started_at, status FROM ep_cbt_sessions WHERE learner_id = ? AND exam_code = ? AND scheduled_id IS NULL
+                   AND started_at >= DATE_FORMAT(UTC_TIMESTAMP(), '%Y-%m-01') ORDER BY started_at DESC LIMIT 1", [$profile['id'], $examCode]);
+}
+
+/** The first day the learner may start this exam's mock again (Y-m-d): today, or the 1st of next month. */
+function ep_next_allowed(array $profile, string $examCode): string
+{
+    return ep_month_sitting($profile, $examCode) === null ? gmdate('Y-m-d') : gmdate('Y-m-01', strtotime('first day of next month'));
+}
+
+/** The learner's planned date for their next attempt at an exam, or null. */
+function ep_plan(array $profile, string $examCode): ?array
+{
+    return db_one('SELECT planned_for, difficulty FROM ep_mock_plans WHERE learner_id = ? AND exam_code = ?', [$profile['id'], $examCode]);
+}
+
+/** Set (or clear, with $date '') the date of the learner's next attempt. @return array{ok:bool, error?:string} */
+function ep_plan_set(array $profile, string $examCode, string $date, string $difficulty = 'std'): array
+{
+    if (ep_exam_row($examCode) === null) {
+        return ['ok' => false, 'error' => t('examprep.no_mock')];
+    }
+    if ($date === '') {
+        db_exec('DELETE FROM ep_mock_plans WHERE learner_id = ? AND exam_code = ?', [$profile['id'], $examCode]);
+        return ['ok' => true];
+    }
+    $d = DateTimeImmutable::createFromFormat('!Y-m-d', $date, new DateTimeZone('UTC'));
+    $first = ep_next_allowed($profile, $examCode);
+    if ($d === false || $d->format('Y-m-d') !== $date || $date < $first || $date > gmdate('Y-m-d', strtotime('+1 year'))) {
+        return ['ok' => false, 'error' => t('examprep.date_invalid', ['date' => format_date($first)])];
+    }
+    $difficulty = in_array($difficulty, EP_DIFFICULTIES, true) ? $difficulty : 'std';
+    db_exec('INSERT INTO ep_mock_plans (learner_id, exam_code, planned_for, difficulty) VALUES (?, ?, ?, ?)
+             ON DUPLICATE KEY UPDATE planned_for = VALUES(planned_for), difficulty = VALUES(difficulty)', [$profile['id'], $examCode, $date, $difficulty]);
+    return ['ok' => true];
+}
+
+/** A stable UUID-shaped id from a name (bank imports stay idempotent across databases). */
+function ep_uuid(string $name): string
+{
+    $h = md5($name);
+    return sprintf('%s-%s-5%s-%s-%s', substr($h, 0, 8), substr($h, 8, 4), substr($h, 13, 3), dechex(8 | (hexdec($h[16]) & 3)) . substr($h, 17, 3), substr($h, 20, 12));
+}
+
+/** The learner's school year in their category (Primary 1–6, JSS 1–3, SS 1–3, A-Level 1–2) from age, and whether it is terminal. */
+function ep_learner_year(array $profile, string $level): array
+{
+    $age = learner_age($profile);
+    [$base, $max] = match ($level) {
+        'elementary' => [5, 6], 'middle-school' => [10, 3], 'high-school' => [13, 3], default => [16, 2],
+    };
+    $year = max(1, min($max, $age - $base));
+    return ['year' => $year, 'terminal' => $year >= (EP_TERMINAL_YEAR[$level] ?? $max)];
+}
+
+/** School term for a date: Sep–Dec 1, Jan–Apr 2, May–Aug 3. */
+function ep_school_term(?int $ts = null): int
+{
+    $m = (int) gmdate('n', $ts ?? time());
+    return $m >= 9 ? 1 : ($m <= 4 ? 2 : 3);
+}
+
+/**
+ * The end-of-term mock for this learner, or null when they are in a terminal class (they take their external exam's
+ * mocks instead) or nothing is ready: ['exam', 'term', 'year', 'sections' => [[level, subject, title, items, topics]], 'items', 'minutes'].
+ */
+function ep_term_mock(?array $profile): ?array
+{
+    if ($profile === null) {
+        return null;
+    }
+    $level = sm_learner_level($profile);
+    $y = ep_learner_year($profile, $level);
+    $exam = $y['terminal'] ? null : ep_exam_row('term-' . $level);
+    if ($exam === null || ($exam['kind'] ?? '') !== 'term') {
+        return null;
+    }
+    $term = ep_school_term();
+    $stage = sm_stage_for($profile, $level);
+    $sections = [];
+    foreach (sm_live_subjects()[$level] ?? [] as $code => $title) {
+        $s = sm_subject($level, $code);
+        $topics = [];
+        $pool = 0;
+        foreach (sm_diary($s, $stage)[$term] ?? [] as $w) {
+            if ($w['kind'] === 'topic' && sm_topic_has_content($w['topic'])) {
+                $topics[] = (string) $w['topic']['code'];
+                $pool += count($w['topic']['practice']);
+            }
+        }
+        if ($topics !== []) {
+            $sections[] = ['level' => $level, 'subject' => $code, 'title' => $title, 'items' => min(EP_TERM_PER_SUBJECT, $pool), 'topics' => $topics];
+        }
+    }
+    if ($sections === []) {
+        return null;
+    }
+    $n = array_sum(array_column($sections, 'items'));
+    return ['exam' => $exam, 'term' => $term, 'year' => $y['year'], 'stage' => $stage, 'sections' => $sections, 'items' => $n,
+            'minutes' => (int) ceil($n * EP_SECONDS_PER_ITEM / 60)];
+}
+
+/** Difficulty levels for the end-of-term mock (bank questions from this term's topics only). */
+function ep_term_difficulties(array $tm): array
+{
+    $topics = array_column($tm['sections'], 'topics', 'subject');
+    $counts = ep_bank_counts($tm['sections'], $topics);
+    $out = [];
+    foreach (EP_DIFFICULTIES as $d) {
+        $pool = $d === 'std' ? $tm['items'] : $counts[$d];
+        $out[$d] = ['pool' => $pool, 'ready' => $pool >= ($d === 'std' ? 1 : EP_BANK_MIN)];
+    }
+    return $out;
+}
+
+/** Pick questions for a sitting at a difficulty. Sections may carry 'topics' (only those topics count). */
+function ep_pick_for(array $sections, string $difficulty): array
+{
+    if ($difficulty === 'std') {
+        $refs = [];
+        foreach ($sections as $sec) {
+            $pool = [];
+            foreach (sm_subject($sec['level'], $sec['subject'])['topics'] as $t) {
+                if (sm_topic_has_content($t) && (!isset($sec['topics']) || in_array((string) $t['code'], $sec['topics'], true))) {
+                    foreach (array_keys($t['practice']) as $i) {
+                        $pool[] = sm_item_ref($sec['level'], $sec['subject'], $t['code'], $i);
+                    }
+                }
+            }
+            shuffle($pool);
+            $refs = array_merge($refs, array_slice($pool, 0, $sec['items']));
+        }
+        return $refs;
+    }
+    $refs = [];
+    foreach ($sections as $sec) {
+        $refs = array_merge($refs, array_slice(ep_bank_refs($sec['level'], $sec['subject'], $difficulty, $sec['topics'] ?? null), 0, $sec['items']));
+    }
+    return $refs;
+}
+
+/**
+ * Import the ExamPrep bank: 'adv' from every StudyMate end-of-topic quiz, 'genius' and 'super-kid' from
+ * content/examprep/bank/*.json. Idempotent (source_ref). Returns counts per difficulty.
+ */
+function ep_bank_import(): array
+{
+    $rows = [];
+    foreach (['elementary', 'middle-school', 'high-school', 'a-level'] as $level) {
+        foreach (glob(IQS_ROOT . "/content/studymate/$level/*/subject.json") ?: [] as $f) {
+            $s = sm_subject_raw($level, basename(dirname($f)));
+            foreach ($s['topics'] ?? [] as $t) {
+                foreach ((array) ($t['quiz'] ?? []) as $i => $q) {
+                    $rows[] = [$level, $s['subject'], (string) $t['code'], 'adv', $q, "quiz:$level/{$s['subject']}/{$t['code']}#$i"];
+                }
+            }
+        }
+    }
+    foreach (glob(IQS_ROOT . '/content/examprep/bank/*.json') ?: [] as $f) {
+        $b = json_decode((string) file_get_contents($f), true);
+        foreach ((array) ($b['banks'] ?? []) as $diff => $items) {
+            foreach ((array) $items as $i => $q) {
+                $rows[] = [(string) $b['level'], (string) $b['subject'], (string) $q['topic'], (string) $diff, $q, 'bank:' . basename($f, '.json') . "/$diff#$i"];
+            }
+        }
+    }
+    $counts = array_fill_keys(EP_DIFFICULTIES, 0);
+    db_tx(function () use ($rows, &$counts): void {
+        foreach ($rows as [$level, $subject, $topic, $diff, $q, $ref]) {
+            if (!in_array($diff, ['adv', 'genius', 'super-kid'], true) || !isset($q['q'], $q['options'], $q['answer'])) {
+                continue;
+            }
+            db_exec('INSERT INTO ep_items (id, level_code, subject_code, topic_code, difficulty, question, options, answer, explanation, source_ref)
+                     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                     ON DUPLICATE KEY UPDATE level_code = VALUES(level_code), subject_code = VALUES(subject_code), topic_code = VALUES(topic_code), difficulty = VALUES(difficulty),
+                       question = VALUES(question), options = VALUES(options), answer = VALUES(answer), explanation = VALUES(explanation), active = 1',
+                [ep_uuid('ep-item:' . $ref), $level, $subject, $topic, $diff, (string) $q['q'], json_encode(array_values($q['options']), JSON_UNESCAPED_UNICODE),
+                 (int) $q['answer'], (string) ($q['explain'] ?? ''), $ref]);
+            $counts[$diff]++;
+        }
+    });
+    return $counts;
 }

@@ -120,7 +120,7 @@ if (db_available()) {
         $md[] = $row(['Products: ' . str_replace('_', ' ', $r['kind']), (int) $r['a'], (int) $r['i']]);
     }
     $md[] = $row(['Prices (NGN, all terms)', (int) db_one("SELECT COUNT(*) AS n FROM cat_prices WHERE currency = 'NGN' AND active_to IS NULL")['n'], '—']);
-    $md[] = $row(['Exams with ExamPrep pages', (int) db_one('SELECT COUNT(*) AS n FROM ep_exams')['n'], '—']);
+    $md[] = $row(['Exams with ExamPrep pages', (int) db_one('SELECT COUNT(*) AS n FROM ep_exams WHERE kind = \'external\'')['n'], '—']);
     $md[] = $row(['TechKids courses in the catalogue', (int) db_one("SELECT COUNT(*) AS n FROM tk_courses WHERE status = 'published'")['n'], '—']);
     $md[] = $row(['StudyMate levels / subjects', db_one('SELECT COUNT(*) AS n FROM cur_levels')['n'] . ' / ' . db_one('SELECT COUNT(*) AS n FROM cur_subjects WHERE active = 1')['n'], '—']);
 } else {
