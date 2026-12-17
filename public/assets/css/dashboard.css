@@ -683,3 +683,29 @@ li.nav-tile:hover { transform: none; box-shadow: none; border-color: var(--c-bor
 .ep-level__pool { font-weight: 600; }
 .ep-start__rule { display: flex; gap: .4rem; align-items: center; margin: 0 0 var(--sp-3); font-size: .88rem; }
 .ep-start__rule .icon { width: 16px; height: 16px; flex: none; }
+
+/* Invite someone (PL-082, /account/invite) */
+.inv-make .panel__title { display: flex; align-items: center; gap: .4rem; }
+.inv-make__pick { display: flex; flex-wrap: wrap; gap: var(--sp-2); margin: var(--sp-3) 0; padding: 0; border: 0; }
+.inv-make__pick legend { margin-bottom: var(--sp-2); font-weight: 700; }
+.inv-make__opt { display: inline-flex; align-items: center; gap: .4rem; padding: .45rem .8rem; border: 1px solid var(--c-border); border-radius: var(--radius-pill); background: var(--c-surface-2); cursor: pointer; }
+.inv-make__opt:has(input:checked) { border-color: var(--c-primary-strong); background: color-mix(in srgb, var(--c-primary-strong) 12%, var(--c-surface)); }
+.inv-make__opt .icon { width: 1rem; height: 1rem; }
+.inv-make__label { margin: var(--sp-4) 0 var(--sp-2); font-size: 1rem; }
+.inv-make__link { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-2); }
+.inv-make__link .code-box { flex: 1 1 320px; margin: 0; font-size: .85rem; letter-spacing: 0; }
+
+/* MindGames Lab (PL-082, /play/lab) */
+.lab-hero { background: linear-gradient(135deg, color-mix(in srgb, var(--c-mindgames) 14%, var(--c-surface)), var(--c-surface) 70%); }
+.lab-levels { display: grid; gap: var(--sp-3); margin: 0; padding: 0; list-style: none; }
+.lab-level { display: grid; grid-template-columns: auto 1fr auto; gap: var(--sp-3); align-items: start; padding: var(--sp-3); border: 1px solid var(--c-border); border-left: 4px solid var(--c-mindgames); border-radius: var(--radius); background: var(--c-surface); }
+.lab-level__code { display: inline-grid; place-items: center; min-width: 2.6rem; height: 2.6rem; border-radius: 10px; background: color-mix(in srgb, var(--c-mindgames) 16%, var(--c-surface)); font-weight: 800; }
+.lab-level__topics, .lab-level__out { margin: .3rem 0 0; font-size: .9rem; }
+@media (max-width: 640px) { .lab-level { grid-template-columns: auto 1fr; } .lab-level .btn { grid-column: 2; justify-self: start; } }
+
+/* PL-082: the "At a glance" button has its own colour so it is easy to spot, open or closed */
+.dash-rail__toggle { border-radius: 16px; background: linear-gradient(135deg, #4f46e5, #7c3aed); color: #fff; }
+.dash-rail[open] .dash-rail__toggle { border-radius: 16px 16px 0 0; }
+.dash-rail__toggle .icon, .dash-rail__toggle .dash-rail__chev { color: #fff; }
+.dash-rail__toggle:hover { background: linear-gradient(135deg, #4338ca, #6d28d9); }
+.dash-rail__toggle:focus-visible { outline: 3px solid var(--c-focus, #f59e0b); outline-offset: 2px; }

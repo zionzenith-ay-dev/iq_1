@@ -7,6 +7,8 @@
  * works without JavaScript. "Choose" adds the plan for that class category to the cart (/handlers/cart).
  * Right sidebar (collapsible): the Family & school builder — a plan per student plus add-ons, group discount on the
  * plans (templates/partials/group-builder.php → /handlers/group-plan → /group-plan). /pricing keeps every fee table.
+ * PL-082: Elite is Recommended and Genius Special; the builder starts closed; a Super plan footnote (reserved, $250 a
+ * year, every class category) under the plans; the add-ons are also in one modal with an accordion list.
  * Roles: public · Step 0.6 · Spec: docs/billing.md §1
  */
 declare(strict_types=1);
@@ -69,9 +71,9 @@ public_page(['key' => 'pricing', 'title' => t('pricingv2.meta.title'), 'descript
       <ul class="pv2-card__list"><?php foreach ($free['features'] as $f): ?><li><?= icon('check') ?> <?= e($f) ?></li><?php endforeach; ?></ul>
       <a class="btn btn--secondary pv2-card__cta" href="/start"><?= e(t("$p.free_cta")) ?></a>
     </article>
-    <?php foreach (PV2_PLANS as $code): $pl = t_list("$p.plans.$code"); $rec = $code === 'pro'; ?>
-    <article class="pv2-card pv2-card--<?= e($code) ?><?= $rec ? ' pv2-card--rec' : '' ?>">
-      <?php if ($rec): ?><p class="pv2-card__badge"><?= e(t("$p.recommended")) ?></p><?php endif; ?>
+    <?php foreach (PV2_PLANS as $code): $pl = t_list("$p.plans.$code"); $rec = $code === 'elite'; $spec = $code === 'genius'; ?>
+    <article class="pv2-card pv2-card--<?= e($code) ?><?= $rec ? ' pv2-card--rec' : '' ?><?= $spec ? ' pv2-card--special' : '' ?>">
+      <?php if ($rec): ?><p class="pv2-card__badge"><?= e(t("$p.recommended")) ?></p><?php elseif ($spec): ?><p class="pv2-card__badge pv2-card__badge--special"><?= icon('sparkle') ?> <?= e(t("$p.special")) ?></p><?php endif; ?>
       <p class="pv2-card__tag"><?= e($pl['tagline']) ?></p>
       <h2 class="pv2-card__name"><?= e($pl['name']) ?></h2>
       <div class="pv2-card__price">
@@ -95,6 +97,19 @@ public_page(['key' => 'pricing', 'title' => t('pricingv2.meta.title'), 'descript
     <?php endforeach; ?>
   </div>
   <ul class="pv2-trust"><?php foreach (t_list("$p.trust") as $tr): ?><li><?= icon('check') ?> <?= e($tr) ?></li><?php endforeach; ?></ul>
+  <?php $sp = t_list("$p.super"); ?>
+  <aside class="pv2-super" aria-labelledby="pv2-super">
+    <div class="pv2-super__head">
+      <p class="pv2-super__eyebrow"><?= icon('star') ?> <?= e($sp['eyebrow']) ?></p>
+      <h2 id="pv2-super"><?= e($sp['name']) ?></h2>
+      <p class="pv2-super__price"><strong><?= e($sp['price']) ?></strong> <span><?= e($sp['period']) ?></span></p>
+    </div>
+    <div class="pv2-super__body">
+      <p><?= e($sp['text']) ?></p>
+      <ul><?php foreach ($sp['points'] as $pt): ?><li><?= icon('check') ?> <?= e($pt) ?></li><?php endforeach; ?></ul>
+      <p class="pv2-super__cta"><a class="btn btn--light" href="/contact?topic=super-plan"><?= e($sp['cta']) ?></a> <small><?= e($sp['note']) ?></small></p>
+    </div>
+  </aside>
   </div>
 
   <?php if ($shop) { view('partials/group-builder'); } ?>
@@ -106,11 +121,11 @@ public_page(['key' => 'pricing', 'title' => t('pricingv2.meta.title'), 'descript
   <div class="table-wrap pv2-table-wrap">
     <table class="pv2-table">
       <thead><tr><th scope="col"><?= e(t("$p.feature")) ?></th>
-        <?php foreach (['free', 'pro', 'elite', 'genius'] as $code): ?><th scope="col"<?= $code === 'pro' ? ' class="is-rec"' : '' ?>><?= e(t("$p.plans.$code.name")) ?></th><?php endforeach; ?></tr></thead>
+        <?php foreach (['free', 'pro', 'elite', 'genius'] as $code): ?><th scope="col"<?= $code === 'elite' ? ' class="is-rec"' : '' ?>><?= e(t("$p.plans.$code.name")) ?></th><?php endforeach; ?></tr></thead>
       <tbody>
       <?php foreach (t_list("$p.rows") as $row): ?>
         <tr><th scope="row"><?= e($row['label']) ?></th>
-          <?php foreach ($row['cells'] as $i => $c): ?><td<?= $i === 1 ? ' class="is-rec"' : '' ?>><?php if ($c === 'yes'): ?><span class="pv2-yes"><?= icon('check') ?><span class="visually-hidden"><?= e(t("$p.yes")) ?></span></span><?php elseif ($c === 'no'): ?><span class="pv2-no" aria-hidden="true">—</span><span class="visually-hidden"><?= e(t("$p.no")) ?></span><?php else: ?><?= e($c) ?><?php endif; ?></td><?php endforeach; ?></tr>
+          <?php foreach ($row['cells'] as $i => $c): ?><td<?= $i === 2 ? ' class="is-rec"' : '' ?>><?php if ($c === 'yes'): ?><span class="pv2-yes"><?= icon('check') ?><span class="visually-hidden"><?= e(t("$p.yes")) ?></span></span><?php elseif ($c === 'no'): ?><span class="pv2-no" aria-hidden="true">—</span><span class="visually-hidden"><?= e(t("$p.no")) ?></span><?php else: ?><?= e($c) ?><?php endif; ?></td><?php endforeach; ?></tr>
       <?php endforeach; ?>
       </tbody>
     </table>
@@ -125,6 +140,20 @@ public_page(['key' => 'pricing', 'title' => t('pricingv2.meta.title'), 'descript
         <span><strong><?= e($a['name']) ?></strong><br><small><?= e(t("$p.from")) ?> <?= money_html((int) $a['from']) ?> <?= e($a['unit']) ?></small></span></a></li>
     <?php endforeach; ?>
   </ul>
+  <div class="pv2-addons__more">
+    <?php view('partials/modal', ['id' => 'pv2-addons-modal', 'trigger' => t("$p.addons_open"), 'title' => t("$p.addons_modal_title"), 'variant' => 'primary',
+        'body' => function () use ($p): void { ?>
+      <div class="pv2-acc">
+        <p class="pv2-acc__lead"><?= e(t("$p.addons_lead")) ?></p>
+        <?php foreach (t_list("$p.addons") as $i => $a): ?>
+        <details class="pv2-acc__item" name="pv2-addon"<?= $i === 0 ? ' open' : '' ?>>
+          <summary><span class="pv2-addon__icon" aria-hidden="true"><?= icon($a['icon']) ?></span><span class="pv2-acc__name"><strong><?= e($a['name']) ?></strong><small><?= e(t("$p.from")) ?> <?= money_html((int) $a['from']) ?> <?= e($a['unit']) ?></small></span><?= icon('chevron', 'pv2-acc__chev') ?></summary>
+          <div class="pv2-acc__body"><p><?= e($a['text']) ?></p><a class="btn btn--secondary btn--sm" href="<?= e($a['url']) ?>"><?= e(t("$p.addons_details")) ?></a></div>
+        </details>
+        <?php endforeach; ?>
+      </div>
+    <?php }]); ?>
+  </div>
   <p class="pv2-groups"><?= icon('list') ?> <?= e(t("$p.full_list")) ?> <a href="/pricing"><?= e(t("$p.full_list_link")) ?></a>.</p>
 </div></section>
 <?php });

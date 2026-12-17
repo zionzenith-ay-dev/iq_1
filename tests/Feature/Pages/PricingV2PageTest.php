@@ -21,7 +21,11 @@ final class PricingV2PageTest extends PageTestCase
         foreach (['free', 'pro', 'elite', 'genius'] as $plan) {
             $this->assertStringContainsString('pv2-card--' . $plan, $html, $plan);
         }
-        $this->assertStringContainsString('pv2-card--pro pv2-card--rec', $html);
+        $this->assertStringContainsString('pv2-card--elite pv2-card--rec', $html, 'PL-082: Elite is Recommended');
+        $this->assertStringContainsString('pv2-card--genius pv2-card--special', $html, 'Genius is Special');
+        $this->assertStringContainsString('id="pv2-super"', $html, 'the Super plan footnote');
+        $this->assertStringContainsString('id="pv2-addons-modal"', $html, 'one add-ons modal');
+        $this->assertSame(count(t_list('pricingv2.addons')), substr_count($html, 'class="pv2-acc__item"'), 'every add-on in the accordion');
         if (!db_available()) {
             return;   // prices come from the price book
         }
@@ -41,7 +45,7 @@ final class PricingV2PageTest extends PageTestCase
     public function test_family_and_school_builder_sidebar(): void
     {
         $html = $this->assertHtmlPage($this->page('/pricing-v2'), 200, self::copy('pricingv2.meta.title'));
-        $this->assertStringContainsString('<details class="gp" open data-gp>', $html, 'collapsible, open by default');
+        $this->assertStringContainsString('<details class="gp" data-gp>', $html, 'PL-082: collapsed until needed');
         $this->assertStringContainsString('action="/handlers/group-plan"', $html);
         $this->assertSame(4, substr_count($html, 'data-gp-row>'), 'three rows plus the template');
         $this->assertStringContainsString('name="members[0][techkids]"', $html);

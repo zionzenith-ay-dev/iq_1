@@ -70,4 +70,12 @@ return [
     'cup_points' => 'Points', 'cup_standings' => 'Cup standings', 'cup_last_week' => 'Last week’s winners', 'cup_no_winners' => 'No winners yet — this could be you next week.',
     'cup_history' => 'My Cup results', 'cup_no_history' => 'No finished Cups yet.', 'cup_awards' => ['gold' => 'Gold', 'silver' => 'Silver', 'bronze' => 'Bronze'],
     'cup_award_title' => 'You won {award} in the Weekly Challenge!', 'cup_award_body' => 'Week {week}: well done — bonus XP added: {xp}.', 'cup_events_short' => 'Sprint {s} · Word Grid {w} · Puzzles {p}',
+    // PL-082: MindGames Lab (Elite and Genius) and the IQ League tables (Elite and Genius)
+    'lab_title' => 'MindGames Lab',
+    'lab_lead' => 'Train through the MindGames curriculum level by level: Chess (7 professional and 5 extreme levels), the word-board game and the IQ Ninja belts, each with the practice that goes with it.',
+    'lab_locked' => 'MindGames Lab is in the Elite and Genius plans.',
+    'lab_see_curriculum' => 'See the MindGames curriculum',
+    'lab_practise' => 'Practise',
+    'league_locked' => 'IQ League tables are in the Elite and Genius plans. The Weekly Cup is open on every plan.',
+    'league_cup' => 'Go to the Weekly Cup',
 ];

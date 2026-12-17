@@ -3,7 +3,6 @@
  * a <details> that opens and closes); this adds:
  *  - "Add a student" (up to the family or school maximum, from the form's data-max-* attributes)
  *  - the school name field only for schools
- *  - the sidebar starts closed on small screens, so the plans come first
  * Loaded with defer on /pricing-v2 only.
  */
 (function () {
@@ -11,7 +10,6 @@
   var box = document.querySelector('[data-gp]');
   var form = document.querySelector('[data-gp-form]');
   if (!box || !form) { return; }
-  if (window.matchMedia && window.matchMedia('(max-width: 1099px)').matches) { box.removeAttribute('open'); }
 
   var rows = form.querySelector('[data-gp-rows]');
   var tpl = form.querySelector('[data-gp-template]');

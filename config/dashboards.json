@@ -387,6 +387,17 @@
        ]
       },
       {
+       "path": "/play/lab",
+       "label": "MindGames Lab",
+       "icon": "flask",
+       "step": "2.2",
+       "summary": "MindGames Lab (Elite and Genius): follow the Chess, word-board and IQ Ninja curricula level by level, with the practice for each level",
+       "features": [
+        "Curriculum levels",
+        "Practice for each level"
+       ]
+      },
+      {
        "path": "/play/chess",
        "label": "Chess",
        "icon": "chess",
@@ -2856,6 +2867,18 @@
       "features": [
        "Plan",
        "Invoices"
+      ],
+      "adult": true
+     },
+     {
+      "path": "/account/invite",
+      "label": "Invite someone",
+      "icon": "gift",
+      "step": "0.8",
+      "summary": "Make an invite link with the products to show first",
+      "features": [
+       "Priority products",
+       "Share or copy the link"
       ],
       "adult": true
      },

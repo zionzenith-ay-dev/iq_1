@@ -309,12 +309,17 @@ check('child sign-out returns to child sign-in', http('POST', "$base/handlers/lo
 fresh_session();
 submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
 submit('/parent/devices', '/handlers/trust-device', ['label' => 'Smoke test device']);
+// PL-082: invite link with priority products (adults only)
+$inv = get('/account/invite?for[]=techkids&for[]=ednet')['body'];
+check('a parent makes an invite link with TechKids and EdNet first', str_contains($inv, '/invite?for=techkids,ednet') && str_contains($inv, '<details class="share">'));
 preg_match('#href="/child-login\?child=([0-9a-f-]+)"><span[^>]*>[^<]*</span>Ada<#u', get('/child-login')['body'], $ma);
 $html = get('/parent')['body'];
 preg_match('/name="_csrf" value="([^"]+)"/', $html, $cm);
 http('POST', "$base/handlers/logout", ['_csrf' => $cm[1] ?? '']);
 $r = submit('/child-login?child=' . ($ma[1] ?? ''), '/handlers/child-login', ['child' => $ma[1] ?? '', 'pic1' => 'lion', 'pic2' => 'moon', 'pic3' => 'star', 'pic4' => 'ball']);
 check('Ada (demo) signs in with pictures', $r['location'] === '/learn', (string) $r['location']);
+check('a child cannot open the invite page (adults only)', get('/account/invite')['status'] === 403);
+check('MindGames Lab is locked below Elite (Ada is on Free)', str_contains(get('/play/lab')['body'], t('play.lab_locked')));
 
 
 // 8. Link and unlink a social sign-in from /account/security
@@ -1573,6 +1578,7 @@ $tolu = db_one('SELECT * FROM prf_learner_profiles WHERE user_id = ?', [auth_fin
 $lg = get('/play/leagues')['body'];
 check('a 14-year-old is placed in a weekly league with first names only', str_contains($lg, 'Bronze league') || str_contains($lg, 'Silver league') || str_contains($lg, 'Gold league') || str_contains($lg, 'Diamond league'));
 check('they are a member of exactly one league this week', (int) db_one('SELECT COUNT(*) AS n FROM gm_league_members WHERE learner_id = ? AND week = ?', [$tolu['id'], gm_week()])['n'] === 1);
+check('MindGames Lab opens for Elite with the chess levels', str_contains($lab = get('/play/lab')['body'], 'lab-level__code">P7<') && str_contains($lab, 'lab-level__code">E5<'));
 $tour = mg_tournament_current((string) $tolu['band']);
 db_exec('DELETE FROM mg_tournament_entries WHERE tournament_id = ? AND learner_id = ?', [$tour['id'], $tolu['id']]);   // test only: replay this week's sprint
 submit('/play/tournaments', '/handlers/tournament-sprint', ['action' => 'start']);

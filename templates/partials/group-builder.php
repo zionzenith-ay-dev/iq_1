@@ -3,8 +3,8 @@
  * IQSkool — Family & school builder (PL-080), the collapsible right sidebar on /pricing-v2. A plan per student (class
  * category + Pro/Elite/Genius) with an optional TechKids course and Resource Hub item each; the group discount
  * (bil_group_discounts) is on the plans. Posts to /handlers/group-plan (op=build), which saves the group and opens
- * /group-plan?t=… to review and pay. A <details>, so it opens and closes without JavaScript; group-plan.js adds rows
- * and closes it on small screens.
+ * /group-plan?t=… to review and pay. A <details>, so it opens and closes without JavaScript; it starts closed (PL-082) until the
+ * visitor opens it. group-plan.js adds rows.
  */
 declare(strict_types=1);
 
@@ -33,7 +33,7 @@ $row = function (string $i) use ($b, $courses, $resources, $levels): void { ?>
 <?php };
 ?>
 <aside class="pv2-side" aria-labelledby="gp-title">
-  <details class="gp" open data-gp>
+  <details class="gp" data-gp>
     <summary class="gp__toggle"><?= icon('users') ?> <span id="gp-title"><?= e(t("$b.toggle")) ?></span><?= icon('chevron', 'gp__chev') ?></summary>
     <form class="gp__form" method="post" action="/handlers/group-plan" data-gp-form data-max-family="<?= GP_MAX_MEMBERS['family'] ?>" data-max-school="<?= GP_MAX_MEMBERS['school'] ?>"><?= csrf_field() ?>
       <input type="hidden" name="op" value="build">
