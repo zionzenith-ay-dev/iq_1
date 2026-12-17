@@ -5,6 +5,18 @@
 
 ## Unreleased
 
+### Added (PL-082)
+- A Share button on /curriculum (WhatsApp, X, Facebook, LinkedIn, email, Copy link, the phone's share sheet).
+- /account/invite: an invite link with the products to show first (StudyMate, MindGames, TechKids, Resource Hub, EdNet), opening a new /invite page.
+- MindGames Lab (/play/lab) for Elite and Genius: the game curricula level by level with practice links.
+- /pricing-v2: a Super plan footnote ($250 a year, every StudyMate class category, reserved) and one add-ons modal with an accordion list.
+
+### Changed (PL-082)
+- /pricing-v2: Elite is Recommended, Genius is Special; the Family & school builder starts closed; IQ League tables are now Elite and Genius (Pro keeps the Weekly Cup).
+- /curriculum: coloured class and subject filter bars.
+- Footer: Q-fit Academy is last in Products; Blog → Study Forum; Specialists added to Services.
+- Dashboard: the "At a glance" button is coloured.
+
 ### Added (PL-081)
 - /curriculum (footer, Products): every StudyMate topic by class and term, and the MindGames curricula (Chess 7 professional + 5 extreme levels, the licensed word-board game, IQ Ninja belts).
 - /admin/curriculum: switch subjects on/off and move or hide topics per class (migration 257 `cur_topic_settings`).

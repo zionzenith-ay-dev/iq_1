@@ -17,13 +17,13 @@
 
 | Area | Planned | ✅ Built | 🟦 Shell | ⬜ Placeholder | ❌ Missing | Built share |
 |---|---|---|---|---|---|---|
-| **Learner pages** | 46 | 46 | 0 | 0 | 0 | 100% |
+| **Learner pages** | 47 | 47 | 0 | 0 | 0 | 100% |
 | **Tutor pages** | 10 | 10 | 0 | 0 | 0 | 100% |
-| Account pages (all adults) | 9 | 9 | 0 | 0 | 0 | 100% |
+| Account pages (all adults) | 10 | 10 | 0 | 0 | 0 | 100% |
 | Admin pages | 20 | 20 | 0 | 0 | 0 | 100% |
 | App and partner API | 153 | 7 | 0 | 146 | 0 | 5% |
 | Author pages | 11 | 11 | 0 | 0 | 0 | 100% |
-| Back-end functions (includes) | 78 | 78 | 0 | 0 | 0 | 100% |
+| Back-end functions (includes) | 79 | 79 | 0 | 0 | 0 | 100% |
 | CI | 1 | 1 | 0 | 0 | 0 | 100% |
 | Configuration | 21 | 21 | 0 | 0 | 0 | 100% |
 | Database (generated SQL) | 7 | 7 | 0 | 0 | 0 | 100% |
@@ -39,7 +39,7 @@
 | Judge pages | 4 | 4 | 0 | 0 | 0 | 100% |
 | Learning content | 198 | 198 | 0 | 0 | 0 | 100% |
 | Parent pages | 18 | 18 | 0 | 0 | 0 | 100% |
-| Public website | 76 | 76 | 0 | 0 | 0 | 100% |
+| Public website | 77 | 77 | 0 | 0 | 0 | 100% |
 | Repository root | 17 | 17 | 0 | 0 | 0 | 100% |
 | Safeguarding pages | 6 | 6 | 0 | 0 | 0 | 100% |
 | School and club pages | 14 | 14 | 0 | 0 | 0 | 100% |
@@ -53,11 +53,11 @@
 | Staff API | 6 | 0 | 0 | 6 | 0 | 0% |
 | Support pages | 4 | 4 | 0 | 0 | 0 | 100% |
 | Teacher pages | 24 | 24 | 0 | 0 | 0 | 100% |
-| Templates and emails | 117 | 117 | 0 | 0 | 0 | 100% |
-| Tests | 219 | 186 | 0 | 33 | 0 | 85% |
-| Translations | 114 | 42 | 0 | 72 | 0 | 37% |
+| Templates and emails | 118 | 118 | 0 | 0 | 0 | 100% |
+| Tests | 221 | 188 | 0 | 33 | 0 | 85% |
+| Translations | 115 | 43 | 0 | 72 | 0 | 37% |
 | Webhooks | 6 | 6 | 0 | 0 | 0 | 100% |
-| **All files** | **1975** | **1693** | **0** | **282** | **0** | **86%** |
+| **All files** | **1983** | **1701** | **0** | **282** | **0** | **86%** |
 
 The learner and tutor rows count their pages. The functions, handlers, templates, content and tests behind those pages are counted in their own areas below.
 
@@ -634,7 +634,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Tests</b> — 33 still needed of 219</summary>
+<details><summary><b>Tests</b> — 33 still needed of 221</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -674,7 +674,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Translations</b> — 72 still needed of 114</summary>
+<details><summary><b>Translations</b> — 72 still needed of 115</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|

@@ -69,7 +69,7 @@ Report or AI flag → triage → DSL (≤ 1 h for risk of harm) → action → r
 
 Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ planned. Details per page: [page-features.md](./page-features.md).
 
-### Public, sign-in and checkout (85)
+### Public, sign-in and checkout (86)
 
 | | URL | Who | What it is for |
 |---|---|---|---|
@@ -114,6 +114,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/help` | public | Help centre: articles by category from lang/en/help.php |
 | ✅ | `/help/article` | public | Help article |
 | ✅ | `/how-it-works` | public | How it works: the journey for learners, parents, teachers and schools |
+| ✅ | `/invite` | public | Invite page: the products the inviter ticked come first as "Suggested for you", then the rest, with Start free |
 | ✅ | `/leaderboard` | public | Public leaderboards: upcoming contests with links to their event pages, and the top 10 of each recent contest whose results are final |
 | ✅ | `/legal/acceptable-use` | public | Legal page |
 | ✅ | `/legal/children-privacy` | public | Legal page |
@@ -159,7 +160,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/verify-email` | public | Confirm an email address |
 | ✅ | `/verify-phone` | signed-in adults | Verify a phone number: adults enter their number, get a 6-digit code by SMS and confirm it |
 
-### Account (9)
+### Account (10)
 
 | | URL | Who | What it is for |
 |---|---|---|---|
@@ -167,6 +168,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/account/api-tokens` | learner, parent, teacher, tutor, specialist, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | App tokens: create scoped, expiring tokens for the app or scripts; revoke them |
 | ✅ | `/account/billing` | learner, parent, teacher, tutor, specialist, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | Billing: what is active and until when, receipts and invoices, printable receipt |
 | ✅ | `/account/devices` | learner, parent, teacher, tutor, specialist, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | Sign-ins and devices: recent sign-ins from the audit log and "sign out of all other devices" |
+| ✅ | `/account/invite` | learner, parent, teacher, tutor, specialist, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | Invite someone: tick which products come first (StudyMate, MindGames, TechKids, Resource Hub, EdNet), make the link and share it |
 | ✅ | `/account/notifications` | learner, parent, teacher, tutor, specialist, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | Notification choices: each topic by email, SMS or WhatsApp; security messages and receipts always go |
 | ✅ | `/account/privacy` | learner, parent, teacher, tutor, specialist, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | Your data: download everything held about you and the children you look after (JSON), or ask to delete the account (14-day grace, can be cancelled) |
 | ✅ | `/account/profile` | learner, parent, teacher, tutor, specialist, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | Profile: name and country, and the password (change it, or add one after signing up with a social account or phone) |
@@ -212,7 +214,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/library/read` | learner | Reader: one chapter at a time with contents, read-aloud for younger bands and "Try it" questions with answers to reveal; the furthest chapter is saved |
 | ✅ | `/library/tool` | learner | Tool launcher: a learning tool from the learner's library with what it does; it opens here once published (file_ref) |
 
-### MindGames (13)
+### MindGames (14)
 
 | | URL | Who | What it is for |
 |---|---|---|---|
@@ -220,6 +222,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/play/chess` | learner | Chess: start a game against the computer (three levels, either colour), continue or review games, rating against the computer |
 | ✅ | `/play/chess/game` | learner | Chess game against the computer: the board from the learner's side, legal moves only (checked on the server), the move list and resign |
 | ✅ | `/play/chess/puzzles` | learner | Chess puzzles: checkmate in one; any mating move solves it |
+| ✅ | `/play/lab` | learner | MindGames Lab: Elite and Genius |
 | ✅ | `/play/leagues` | learner | Leagues: weekly XP league for ages 12+, class table for 8–11, own progress for 5–7 (SG-05) |
 | ✅ | `/play/ninja` | learner | IQ Ninja: the quick skill games in one place — Q-Maths Quest, Q-Code Quest, word tiles and Word Grid |
 | ✅ | `/play/qcode` | learner | Q-Code Quest: program a robot with F, L, R and loops; the server replays every program |

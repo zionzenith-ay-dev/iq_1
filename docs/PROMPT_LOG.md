@@ -316,6 +316,52 @@
 
 ---
 
+#### PL-082 — Curriculum filter colours and Share, footer links, invite links, pricing (Elite recommended, Genius special, Super plan, add-ons modal), MindGames Lab
+
+**Prompt (verbatim):**
+
+> In the public Curriculum page, put a nice background colour in the  subject filter bar and another unique one in the class  filter bar too
+>
+> Make Q-fit Academy the last link in the Product footer section
+>
+> Change the Blog link in the footer to "Study Forum " then add Specialist link to the Services Section 
+>
+>
+> Now add the share  button to the curriculum pages as well as dashboard invite link (with checkbox to priority = Studymate, mindgame, techkids, Resource, Ednet) 
+>
+> Collapse the Family & School Plan sidebar until it's needed
+>
+> add colour background to the "At a glance" side button in the dashboard to make ot obviuous 
+>
+> Add mindgame Lab to Elite and Genius, the remove the IQleague  from pro plan (only weekly challenge can be in pro as well as others
+>
+> In pricing page - for the "Add-ons, when you want them" sections, 
+> Add a single modal with side accordion for the list of available option
+>
+> Subscription Plan section footnote  (use special background and design for this section )
+> Super plan ( for a student )- This is a researved plan for all categories in studymate (from elem 1 to A'Level ) - for the student to learn freely in-between the plans( annual subscription only at  $250 ) 
+>
+> Elite Plan is the "Recommended" while Genius plan is "Special"
+
+**Interpretation and assumptions**
+- **/curriculum filters:** the class bar has a StudyMate-blue background and the subject bar a TechKids-green one (mixed from the theme colours, so dark mode follows).
+- **Footer:** Q-fit Academy is the last Products link; Blog is replaced by Study Forum (the forum is in My Studybox, so the link asks visitors to sign in); Services gains Specialists (/ednet#specialists). The /blog page itself stays.
+- **Share button** (templates/partials/share.php) on /curriculum: WhatsApp, X, Facebook, LinkedIn, email and Copy link, plus the phone's share sheet where there is one. It shares the exact class/subject or game being viewed. Works without JavaScript.
+- **Invite link** (/account/invite, adults only, in the account menu): tick StudyMate, MindGames, TechKids, Resource Hub and/or EdNet, make the link, copy or share it. The link opens /invite (noindex) with those products first as "Suggested for you". It carries only the product list — no name or account, nothing tracked — so there are no referral rewards.
+- **Family & school builder** on /pricing-v2 starts closed on every screen; its button is coloured so it is easy to find.
+- **"At a glance"** (dashboard right sidebar) button has an indigo-violet background, open or closed.
+- **Plans:** Elite is Recommended, Genius is Special. MindGames Lab is in Elite and Genius; IQ League tables move to Elite and Genius; Pro keeps every game and the Weekly Cup challenge.
+  - MindGames Lab (/play/lab) is a real page: the Chess (7 professional + 5 extreme), word-board and IQ Ninja curricula level by level, each with a Practise link. Below Elite it explains the plan.
+  - /play/leagues shows the league tables only on Elite and Genius (others are pointed to the Weekly Cup); the 5–7 own-progress view is unchanged.
+- **Add-ons:** one "Browse all add-ons" modal with an accordion list (one open at a time): price from, a line about each, and a Details link.
+- **Super plan:** a footnote band under the plans with its own dark, gold-edged design: one student, every StudyMate class category from Elementary 1 to A-Level, $250 a year, annual only. It is shown as reserved (Ask about Super → contact), not sold in the cart, because the price book and access rules do not have a cross-category plan yet.
+
+**Verification:** new unit (Invite) and page (Invite) tests; updated curriculum and pricing-v2 tests; auth-smoke checks for the invite page (parent and child) and MindGames Lab (Free locked, Elite open); browser runs with axe of /pricing-v2 (with the add-ons modal open), /curriculum, /invite, /account/invite, /play/lab and /play/leagues; full check suite.
+
+**Outputs:** see the commit messages after the PL-081 reply.
+
+---
+
 #### PL-081 — Curriculum page and manager, MindGames curricula, Studybox box, MindGames sidebar, ExamPrep Set date, levels and end-of-term mock
 
 **Prompt (verbatim):**
