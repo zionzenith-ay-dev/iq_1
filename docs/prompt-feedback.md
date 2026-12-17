@@ -90,7 +90,8 @@
 | [PL-082](#pl-082) | Demo error - 419 or 500 and so on is showing in developer mode preventing logout oe login page until composer  | 2026-12-16 18:29 | 3 |
 | [PL-083](#pl-083) | can you put all these filter in pricing in one line  | 2026-12-17 08:10 | 3 |
 | [PL-084](#pl-084) | activate and use the price v2 page - Remove the std plan ( split it's offer into free and pro ). then in a col | 2026-12-17 11:04 | 2 |
-| [PL-085](#pl-085) | Keep the v1 pricing page for reference purpose - in developer dashboard. | 2026-12-17 13:03 | 5 |
+| [PL-085](#pl-085) | Keep the v1 pricing page for reference purpose - in developer dashboard. | 2026-12-17 13:03 | 7 |
+| [PL-086](#pl-086) | Build Super checkout | 2026-12-17 14:25 | 0 |
 
 ---
 
@@ -9593,7 +9594,7 @@ The full accessibility check now passes locally: 645 page views, no failures. Th
 
 Draft ready. Waiting for the accessibility run to finish.
 
-### Reply · 2026-12-17 14:20 UTC
+### Reply after a CI or GitHub notice · 2026-12-17 14:03 UTC
 
 Everything in PL-082 is built and on [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1). These checks pass: PHPUnit, Playwright, the smoke, auth and link checks, lint, static analysis and the architecture check. Every new or changed page passed the accessibility check in my browser runs. The full accessibility run over every page was still going when I pushed (no failures in its first third), and CI runs it again. Before this, I also fixed the CI failure from the last push: the accessibility script was clicking a "Start a mock" button that the new one-mock-a-month rule had disabled.
 
@@ -9619,3 +9620,42 @@ Everything in PL-082 is built and on [zionzenith-ay-dev/iq_1#1](https://github.c
 - IQ League is off Pro: the league tables now open only on Elite and Genius. Pro learners are pointed to the Weekly Cup, which stays on every paid plan along with all the other games. Children aged 5–7 still see their own weekly progress.
 
 **Dashboard:** the "At a glance" button now has a violet background, whether the sidebar is open or closed.
+
+Should I make the Super plan buyable in the cart, or keep it as a reserved "ask us" plan?
+
+### Reply after a CI or GitHub notice · 2026-12-17 14:21 UTC
+
+CI's "Lint and module rules" check failed on the last push, and I've pushed the fix; the new CI run hasn't reported yet.
+
+The cause was `docs/page-features.md`, which is generated from the header comments of each page. I edited the header comment in `public/pricing-v2.php` after generating that file, so CI's freshness check found it out of date. I regenerated it, the check now passes locally, and the fix is pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1). No code or behaviour changed.
+
+Should I make the Super plan buyable in the cart, or keep it as a reserved "ask us" plan?
+
+---
+
+## PL-086
+
+**Prompt** (2026-12-17 14:25 UTC):
+
+> Build Super checkout
+
+_No finished reply recorded._
+
+### Reply · 2026-12-17 14:38 UTC
+
+Super can now be bought. On /pricing-v2, "Choose Super" puts it in the cart, and checkout charges ₦349,250 ($250) for 12 months, the only term offered. Once it's paid, the student gets everything in Genius plus every StudyMate class category, from Elementary 1 to A-Level. It's pushed, and the description of [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1) is updated.
+
+**How it works**
+- **Price:** Super is a new product, `plan.super`, with a single 12-month price. That's $250 at the current rate in `config/currency.php` (1,397 naira per dollar). No other term exists in the price book, so a request for 3 or 6 months is refused.
+- **Plan type:** the database only allows the four existing plan types, so Super is stored as a Genius plan with an extra "all class categories" flag. That avoided a migration.
+- **Access:** when a Super payment goes through, the flag is saved with the plan. StudyMate checks it before locking the categories that aren't the learner's own.
+- **Cart:** the cart now shows each plan's real term, so it reads "Super plan, 12 months" instead of "3 months".
+- **Other pages:** `/parent/billing` lists Super with its yearly price. The old `/pricing` page you kept for reference doesn't show Super.
+
+**Checked**
+- I went from `/pricing-v2` to `/cart` to `/checkout` as the parent. Checkout showed "12 months" only and "Pay ₦349,250".
+- Tolu's StudyMate showed 3 locked categories without Super and none with a Super plan. That plan was a temporary test record, removed afterwards.
+- All the usual checks passed: PHPUnit (1060 tests, including a new SuperPlanTest), lint, code style, static analysis, the architecture check, the smoke test, the link check, Playwright, the auth smoke test and the accessibility checks on the changed pages.
+- No real Paystack payment was made. There are no live keys here, so paying runs through the existing test payment path.
+
+**For you to check:** the naira price follows the exchange rate set when the price book was loaded. If the rate changes, update the price in `price_book.sql` or through finance/admin.
