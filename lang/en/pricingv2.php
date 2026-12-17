@@ -1,0 +1,68 @@
+<?php
+/**
+ * IQSkool — copy for /pricing-v2 (PL-079): the proposed pricing structure (Free onboarding, Standard, Pro, Elite, Genius,
+ * priced per class category). Static page, not live: the live prices stay on /pricing and in the price book.
+ */
+declare(strict_types=1);
+
+return [
+    'meta' => ['title' => 'Pricing v2 (proposal)', 'description' => 'Proposed IQSkool plans: Free onboarding, Standard, Pro, Elite and Genius, priced for Elementary, Junior Secondary, Senior Secondary and A-Level.'],
+    'proposal' => 'Proposed pricing, not live yet. Today’s prices are on the',
+    'proposal_link' => 'current pricing page',
+    'eyebrow' => 'Simple plans for every class',
+    'title' => 'One plan per learner. Priced for their class.',
+    'lead' => 'Pick the class category, then the plan. Every paid plan includes StudyMate and MindGames.',
+    'level_label' => 'Class category',
+    'term_label' => 'Pay for',
+    'levels' => [
+        'el' => ['name' => 'Elementary', 'ages' => 'Ages 5–10'],
+        'jr' => ['name' => 'Junior Secondary', 'ages' => 'Ages 11–13'],
+        'sr' => ['name' => 'Senior Secondary', 'ages' => 'Ages 14–16'],
+        'al' => ['name' => 'A-Level', 'ages' => 'Ages 17–18'],
+    ],
+    'terms' => ['3' => '3 months', '6' => '6 months', '12' => '12 months'],
+    'save' => 'save {pct}%',
+    'per_month' => '/month',
+    'billed' => '{total} every {n} months',
+    'recommended' => 'Recommended',
+    'choose' => 'Choose {plan}',
+    'free_cta' => 'Start free',
+    'free_price' => '₦0',
+    'free_period' => 'no card needed',
+    'plans' => [
+        'free' => ['name' => 'Free', 'tagline' => 'Onboarding plan', 'features' => ['StudyMate: curriculum and subject outlines', 'MindGames: 5 games a week, any 2 games']],
+        'standard' => ['name' => 'Standard', 'tagline' => 'The essentials', 'features' => ['StudyMate: every subject, lessons and practice', 'Chess, IQ-Word and IQ Ninja', '2 ExamPrep mocks a month', 'Weekly parent report']],
+        'pro' => ['name' => 'Pro', 'tagline' => 'Most families start here', 'features' => ['Everything in Standard', 'Quizzes, roadmap and spaced review', 'Unlimited ExamPrep mocks', 'IQ League and the Weekly Cup']],
+        'elite' => ['name' => 'Elite', 'tagline' => 'For serious learners', 'features' => ['Everything in Pro', 'Olympiad qualifiers', 'Subject tutoring', 'Priority support']],
+        'genius' => ['name' => 'Genius', 'tagline' => 'Everything, price-locked', 'features' => ['Everything in Elite', 'Every Olympiad round', '10% off live tutoring', 'Price locked for 12 months']],
+    ],
+    'compare_title' => 'Compare plans',
+    'compare_lead' => 'What each plan includes, at a glance.',
+    'feature' => 'Feature',
+    'yes' => 'Included', 'no' => 'Not included',
+    'rows' => [
+        ['label' => 'StudyMate curriculum and outlines', 'cells' => ['yes', 'yes', 'yes', 'yes', 'yes']],
+        ['label' => 'StudyMate lessons and practice', 'cells' => ['no', 'yes', 'yes', 'yes', 'yes']],
+        ['label' => 'Quizzes, roadmap and spaced review', 'cells' => ['no', 'no', 'yes', 'yes', 'yes']],
+        ['label' => 'MindGames', 'cells' => ['5 a week, 2 games', 'Chess, IQ-Word, IQ Ninja', 'All games', 'All games', 'All games']],
+        ['label' => 'IQ League and Weekly Cup', 'cells' => ['no', 'no', 'yes', 'yes', 'yes']],
+        ['label' => 'ExamPrep mocks', 'cells' => ['no', '2 a month', 'Unlimited', 'Unlimited', 'Unlimited']],
+        ['label' => 'Olympiad', 'cells' => ['no', 'no', 'Daily rounds', 'Qualifiers', 'Every round']],
+        ['label' => 'Subject tutoring', 'cells' => ['no', 'no', 'no', 'yes', 'Yes, plus 10% off live']],
+        ['label' => 'Parent reports', 'cells' => ['no', 'Weekly', 'Weekly', 'Weekly', 'Weekly']],
+    ],
+    'addons_title' => 'Add-ons, when you want them',
+    'addons_lead' => 'Not part of any plan. Add them on top, or buy them on their own.',
+    'addons' => [
+        ['icon' => 'code', 'name' => 'TechKids courses', 'from' => 2500000, 'unit' => 'per course', 'url' => '/techkids'],
+        ['icon' => 'briefcase', 'name' => 'EdNet for educators', 'from' => 300000, 'unit' => 'for 3 months', 'url' => '/ednet'],
+        ['icon' => 'folder', 'name' => 'Resource Hub', 'from' => 150000, 'unit' => 'one-off', 'url' => '/resource-hub'],
+        ['icon' => 'users', 'name' => 'Get a Tutor', 'from' => 250000, 'unit' => 'an hour', 'url' => '/get-a-tutor'],
+        ['icon' => 'video', 'name' => 'eTutor classes', 'from' => 1000000, 'unit' => 'a month', 'url' => '/pricing#tutoring'],
+        ['icon' => 'heart', 'name' => 'Special-learner support', 'from' => 6000000, 'unit' => 'a month', 'url' => '/pricing#tutoring'],
+    ],
+    'from' => 'from',
+    'groups' => 'Families, teachers and schools keep their group plans.',
+    'groups_link' => 'See group plans',
+    'trust' => ['Secure checkout with Paystack', 'No auto-renewal', 'Change plan any time'],
+];

@@ -9,7 +9,11 @@ require_login();
 $profile = current_learner_profile();
 $world = (string) ($_POST['world'] ?? '');
 $n = (int) ($_POST['level'] ?? 0);
-if ($profile === null || !learner_has_tier((string) $profile['id'], 'pro')) {
+if ($profile === null) {
+    redirect('/play/qcode');
+}
+if (!mg_free_use($profile, 'ninja', 'qc:' . $world . ':' . $n)) {
+    flash('error', mg_free_refusal($profile));
     redirect('/play/qcode');
 }
 $program = mb_substr((string) ($_POST['program'] ?? ''), 0, QC_MAX_PROGRAM);

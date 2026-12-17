@@ -7,11 +7,15 @@ require __DIR__ . '/../../includes/bootstrap.php';
 require_post();
 require_login();
 $profile = current_learner_profile();
-if ($profile === null || !learner_has_tier((string) $profile['id'], 'pro')) {
+if ($profile === null) {
     redirect('/play/tournaments');
 }
 $t = mg_tournament_current((string) $profile['band']);
 if (($_POST['action'] ?? '') === 'start') {
+    if (!mg_free_use($profile, 'league', 'sprint:' . $t['code'])) {
+        flash('error', mg_free_refusal($profile));
+        redirect('/play/tournaments');
+    }
     mg_tournament_start($profile, $t);
 } else {
     $r = mg_tournament_submit($profile, $t, (array) ($_POST['a'] ?? []));

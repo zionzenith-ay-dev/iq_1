@@ -368,3 +368,10 @@ li.nav-tile:hover { transform: none; box-shadow: none; border-color: var(--c-bor
 .ninja-hub__lead { margin: 0; color: var(--c-muted); font-size: var(--fs-sm); }
 .ninja-hub__meta { margin: 0; font-size: var(--fs-sm); font-weight: 700; color: var(--c-primary-strong); }
 .ninja-hub__card--locked .ninja-hub__icon { background: var(--c-surface-2); color: var(--c-muted); }
+
+/* MindGames free onboarding allowance (PL-079) */
+.mg-free { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1rem; margin: 0 0 1rem; padding: .85rem 1rem; border: 1px solid var(--c-border); border-radius: var(--radius-lg, 14px); background: var(--c-surface); }
+.mg-free__meter { display: flex; gap: .3rem; margin: 0; }
+.mg-free__dot { width: .8rem; height: .8rem; border-radius: 50%; border: 2px solid var(--c-primary); background: var(--c-primary); }
+.mg-free__dot.is-used { background: transparent; opacity: .45; }
+.mg-free__body { flex: 1 1 16rem; display: flex; flex-direction: column; gap: .15rem; }

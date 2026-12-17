@@ -5,6 +5,16 @@
 
 ## Unreleased
 
+### Added (PL-079)
+- A Free onboarding plan card on /pricing: StudyMate curriculum and subject outlines, and MindGames limited to 5 games a week in any 2 of Chess, IQ-Word, IQ Ninja and IQ League.
+- A weekly MindGames allowance for Free learners (migration 255 `mg_free_plays`), with a "games left this week" banner on the MindGames pages.
+- `/pricing-v2`: a static, noindex pricing proposal with Free, Standard, Pro, Elite and Genius priced for Elementary, Junior Secondary, Senior Secondary and A-Level. Term pickers work without JavaScript, and there is a simple comparison table and add-ons.
+
+### Changed (PL-079)
+- /pricing: the tenure, class category and age filters sit in one row on wide screens. Two banner sentences were removed.
+- The Free plan is now outlines only in StudyMate (no lessons, practice, quizzes or placement test). IQ-Word, Q-Code, word tiles, Word Grid, Leagues and the Weekly Cup are open to Free learners within the weekly allowance.
+- The StudyMate and MindGames nav links are no longer bold.
+
 ### Fixed (PL-078)
 - **No more stuck 419/500 in developer mode:** a broken session file is replaced with a fresh session; sign-in, role switch and 2FA recover if the old session cannot be deleted; an out-of-date form from our own page goes back to that page to try again; sign-out works from a stale page; pages with forms are not cached by the browser.
 - **After sign-in** the remembered page is used only if the new user can open it (no more admin 403 for the next person).

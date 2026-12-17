@@ -95,18 +95,29 @@ final class StudymateFunctionsTest extends TestCase
         $this->assertSame('elementary', sm_level_for_band(null));
     }
 
-    public function test_first_topic_is_open_on_every_plan(): void
+    public function test_free_plan_shows_outlines_only(): void
     {
-        $this->assertTrue(sm_can_open(null, 0));
+        // PL-079: the Free onboarding plan has the curriculum and subject outlines, but no lessons, practice or quizzes.
+        $this->assertFalse(sm_can_open(null, 0));
     }
 
     public function test_next_step_reads_then_practises(): void
     {
         $s = sm_subject('middle-school', 'basic-science');
         $first = $s['topics'][0]['code'];
-        $this->assertSame(['lesson', 0], [sm_next_step($s, [], null)['action'], sm_next_step($s, [], null)['index']]);
+        $this->assertNull(sm_next_step($s, [], null), 'PL-079: the Free plan has no activities');
+        $paid = ['id' => '2461c84f-ba83-566a-882b-0a9db2d7a100'];   // demo learner on Elite
+        try {
+            $isPaid = learner_has_tier($paid['id'], 'pro');
+        } catch (\Throwable) {
+            $isPaid = false;
+        }
+        if (!$isPaid) {
+            $this->markTestIncomplete('needs the demo database (a paid learner)');
+        }
+        $this->assertSame(['lesson', 0], [sm_next_step($s, [], $paid)['action'], sm_next_step($s, [], $paid)['index']]);
         $read = [$first => ['lesson_done_at' => '2026-11-01 10:00:00', 'mastered_at' => null]];
-        $this->assertSame('practice', sm_next_step($s, $read, null)['action']);
+        $this->assertSame('practice', sm_next_step($s, $read, $paid)['action']);
         $mastered = [$first => ['lesson_done_at' => '2026-11-01 10:00:00', 'mastered_at' => '2026-11-01 10:10:00']];
         $this->assertSame((int) round(100 / count($s['topics'])), sm_subject_pct($s, $mastered));   // 1 topic mastered
     }
@@ -172,8 +183,7 @@ final class StudymateFunctionsTest extends TestCase
         $firsts = array_keys(array_filter(array_keys($s['topics']), fn ($i) => sm_first_of_stage($s, $i)));
         $this->assertCount(3, $firsts, 'one first topic per class group');
         $p34 = array_key_first(sm_topics_by_stage($s)['p3-4']);
-        $this->assertTrue(sm_can_open(null, $p34, $s), 'the Free taster opens the first topic of each class group');
-        $this->assertFalse(sm_can_open(null, $p34 + 1, $s));
+        $this->assertFalse(sm_can_open(null, $p34, $s), 'PL-079: no Free taster topics any more (outlines only)');
         $this->assertFalse(sm_first_of_stage(sm_subject_raw('middle-school', 'mathematics'), 0), 'no class groups outside Elementary');
     }
 

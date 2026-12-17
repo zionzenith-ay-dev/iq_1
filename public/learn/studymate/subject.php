@@ -38,6 +38,7 @@ dashboard_page('/learn/studymate/subject', function (array $user): void {
       <p><strong><?= e(t('learner.mastered_n', ['n' => count(array_filter($progress, fn ($p) => $p['mastered_at'] !== null)), 'total' => count($s['topics'])])) ?></strong></p>
       <?php if ($next): ?><a class="btn btn--primary" href="<?= e(sm_url($next['action'], $level, $s['subject'], $next['topic']['code'])) ?>"><?= e(t($next['action'] === 'lesson' ? 'learner.continue_lesson' : 'learner.continue_practice', ['topic' => $next['topic']['title']])) ?></a><?php endif; ?></div><?php endif; ?>
   </section>
+  <?php if (!$isPaid): ?><p class="alert alert--info"><?= e(t('learner.free_note')) ?> <a href="<?= e($upgrade) ?>"><?= e(t('learner.upgrade')) ?></a></p><?php endif; ?>
   <section class="panel diary" id="diary"><h2 class="panel__title"><?= icon('calendar') ?> <?= e(t('learner.diary_title')) ?></h2>
     <p class="muted"><?= e(t('learner.diary_lead')) ?> <?= e(t('learner.diary_order_note')) ?></p>
     <?php if ($stages !== []): ?><nav class="diary__stages" aria-label="<?= e(t('learner.diary_stages')) ?>"><?php foreach ($stages as $st): ?>
@@ -55,7 +56,7 @@ dashboard_page('/learn/studymate/subject', function (array $user): void {
           <?php else: ?>
           <li class="diary-week diary-week--<?= e($w['kind']) ?>"><span class="diary-week__no"><?= e(t('learner.diary_week', ['n' => $w['week']])) ?></span>
             <div class="diary-week__body"><strong><?= e(t('learner.diary_' . $w['kind'])) ?></strong><br><small class="muted"><?= e(t('learner.diary_' . $w['kind'] . '_text')) ?></small></div>
-            <span class="diary-week__act"><?php if ($s['status'] === 'full' && $profile): ?><a class="btn btn--ghost btn--sm" href="<?= e($w['kind'] === 'revision' ? '/learn/studymate/review' : '/learn/studymate/diagnostic?level=' . rawurlencode($level) . '&subject=' . rawurlencode($s['subject']) . ($dStage ? '&stage=' . $dStage : '')) ?>"><?= e(t('learner.diary_' . $w['kind'] . '_cta')) ?></a><?php endif; ?></span></li>
+            <span class="diary-week__act"><?php if ($s['status'] === 'full' && $profile && $isPaid): ?><a class="btn btn--ghost btn--sm" href="<?= e($w['kind'] === 'revision' ? '/learn/studymate/review' : '/learn/studymate/diagnostic?level=' . rawurlencode($level) . '&subject=' . rawurlencode($s['subject']) . ($dStage ? '&stage=' . $dStage : '')) ?>"><?= e(t('learner.diary_' . $w['kind'] . '_cta')) ?></a><?php endif; ?></span></li>
           <?php endif; ?>
         <?php endforeach; ?></ol></div>
     <?php endforeach; ?></div></section>
@@ -69,7 +70,7 @@ dashboard_page('/learn/studymate/subject', function (array $user): void {
       if ($stage !== ''): $m = count(array_filter($group, fn ($tp) => ($progress[$tp['code']]['mastered_at'] ?? null) !== null)); ?>
       <div class="stage-head" id="stage-<?= e($stage) ?>"><h3><?= e(sm_stage_label($stage)) ?><?= $stage === $mine ? ' · ' . e(t('learner.stage_yours')) : '' ?></h3>
         <small class="muted"><?= e(t('learner.mastered_n', ['n' => $m, 'total' => count($group)])) ?></small>
-        <?php if ($s['status'] === 'full'): ?><a class="btn btn--secondary btn--sm" href="/learn/studymate/diagnostic?level=<?= e(rawurlencode($level)) ?>&amp;subject=<?= e(rawurlencode($s['subject'])) ?>&amp;stage=<?= e($stage) ?>"><?= e(t('learner.stage_gap_check')) ?></a><?php endif; ?></div>
+        <?php if ($s['status'] === 'full' && $isPaid): ?><a class="btn btn--secondary btn--sm" href="/learn/studymate/diagnostic?level=<?= e(rawurlencode($level)) ?>&amp;subject=<?= e(rawurlencode($s['subject'])) ?>&amp;stage=<?= e($stage) ?>"><?= e(t('learner.stage_gap_check')) ?></a><?php endif; ?></div>
       <?php endif; ?>
     <ol class="list-plain" start="<?= e(array_key_first($group) + 1) ?>">
     <?php foreach ($group as $i => $tp): $p = $progress[$tp['code']] ?? null; $has = sm_topic_has_content($tp); $open = sm_can_open($profile, $i, $s); $inOrder = sm_order_ok($s, $i, $progress); ?>

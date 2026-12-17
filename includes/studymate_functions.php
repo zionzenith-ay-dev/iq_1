@@ -198,10 +198,14 @@ function sm_round_items(array $topic, int $round): array
     return array_slice((array) $topic['practice'], ($round - 1) * SM_ROUND, SM_ROUND, true);
 }
 
-/** Can this learner open the topic at this index? Free = the first topic (and the first of each class group); Pro+ = all. */
+/**
+ * Can this learner open the topic at this index (lesson, practice, quiz)? PL-079: the Free plan is an onboarding plan
+ * with the curriculum and subject outlines only (the diary and topic list, no activities); Pro and above open every topic.
+ * $index and $subject stay in the signature for callers.
+ */
 function sm_can_open(?array $profile, int $index, ?array $subject = null): bool
 {
-    return $index === 0 || ($subject !== null && sm_first_of_stage($subject, $index)) || learner_has_tier($profile['id'] ?? null, 'pro');
+    return learner_has_tier($profile['id'] ?? null, 'pro');
 }
 
 /** Progress rows for one subject keyed by topic code. */
@@ -643,6 +647,9 @@ function sm_submit_diagnostic(?array $profile, string $level, string $subject, a
     $stage = sm_stage_param($level, $stage);
     if ($profile === null) {
         return ['ok' => false, 'error' => t('learner.no_profile')];
+    }
+    if (!learner_has_tier((string) $profile['id'], 'pro')) {   // PL-079: Free = outlines only, no activities
+        return ['ok' => false, 'error' => t('learner.topic_locked')];
     }
     if ($s === null || ($items = sm_diagnostic_items($s, $stage)) === []) {
         return ['ok' => false, 'error' => t('learner.topic_missing')];

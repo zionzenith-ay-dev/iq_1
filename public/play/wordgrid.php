@@ -12,6 +12,7 @@ require __DIR__ . '/../../includes/bootstrap.php';
 
 dashboard_page('/play/wordgrid', function (array $user): void {
     $profile = current_learner_profile();
+    view('partials/mg-free-allowance', ['profile' => $profile, 'upgrade' => learner_upgrade_url($user, $profile, 'pro')]);
     if ($profile === null) {
         echo '<section class="panel"><p>' . e(t('learner.no_profile')) . '</p></section>';
         return;

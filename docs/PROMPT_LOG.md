@@ -316,6 +316,58 @@
 
 ---
 
+#### PL-079 — One-line pricing filters, Free onboarding plan (enforced), nav un-bolded, static /pricing-v2 proposal
+
+**Prompt (verbatim):**
+
+> [image of pricing controls] can you put all these filter in pricing in one line 
+> 3 months  6 months (−10%) 12 months (−20%)    - Class category  - Student’s age 
+>  then - remove the following text 
+> "Every plan covers StudyMate (all subjects, ExamPrep mocks) and MindGames (games, leagues and the Olympiad). "       and also      "TechKids, the Resource Hub and EdNet (EdTech) are not in the subscription. Add any of them on top of a plan, or on their own."
+>
+> Then add the free plan to the proce page as a special onboarding plan -
+>  limited  studymate (curriculum and subject outline only - no activity ) , 
+> limited  mindgame ( play 5 games oer week in any 2 games out of (chess, iq-word, iq-ninja or iq-league )
+>
+> remove the bold format in the  studymate and mindgame nav
+>
+> Now keep the pricing page intact - but write a new static pricing-v2  page - no db for this yet ( to add standard plan before pro, plan and also include new pricing structure for elem, jr, sr, A'level ) according to ideal pricing for the various plan. ensure it is also premium and easy to use without confusing the users - also include all other features in a more simplified format.
+
+**Interpretation and assumptions**
+- One line: on screens 1000 px and wider the tenure toggle, class category and student's age sit in one pill row (labels kept for screen readers). On phones they wrap.
+- The two banner sentences are removed (the copy is empty and the page leaves out empty paragraphs).
+- Free is a special onboarding plan, shown as its own card under the paid plans (₦0, Start free → /start). It is enforced in code, so the card is honest:
+  - StudyMate on Free = curriculum, diary and subject outlines only. `sm_can_open()` now needs Pro, so lessons, practice, quizzes and the placement test are closed on Free. The subject page explains this.
+  - MindGames on Free = 5 plays a week (Monday to Sunday, UTC) in at most 2 of Chess, IQ-Word, IQ Ninja and IQ League. New table `mg_free_plays` (migration 255). `mg_free_use()` counts a play when a game starts: a chess game or puzzle, an IQ-Word game, a Q-Maths round, a Q-Code level, a word-tiles day or a Word Grid game (IQ Ninja), or the Weekly Cup sprint (IQ League). Replaying the same round counts once.
+  - So Free learners can choose among those games, the Pro-only gates on IQ-Word, Q-Code, word tiles, Word Grid, Leagues and the Weekly Cup were removed. The allowance replaces them, and Pro and above have no limit. A banner on the MindGames pages shows the games left this week.
+- Nav: StudyMate and MindGames are no longer bold (their class and hint stay).
+- /pricing is unchanged apart from the above. `/pricing-v2` is a new static proposal: it reads no database, is noindex, is not in the nav and is labelled "Proposed pricing, not live yet".
+  - Plans: Free, Standard (new, before Pro), Pro (recommended), Elite and Genius.
+  - Proposed monthly prices for Elementary / Junior Secondary / Senior Secondary / A-Level:
+
+    | Plan | Elementary | Junior | Senior | A-Level |
+    |---|---|---|---|---|
+    | Standard | ₦2,500 | ₦3,000 | ₦3,500 | ₦4,000 |
+    | Pro | ₦4,000 | ₦4,500 | ₦5,500 | ₦6,500 |
+    | Elite | ₦6,000 | ₦6,500 | ₦7,500 | ₦9,000 |
+    | Genius | ₦8,500 | ₦9,000 | ₦10,500 | ₦12,500 |
+
+    Pro for Elementary matches today's Pro (₦4,000 for 3 months). Older classes cost more because there is more content and exam preparation.
+  - Terms: 6 months −10%, 12 months −20%.
+  - The class category and term pickers are CSS-only radios, so they work without JavaScript.
+  - A 9-row comparison table, and the add-ons with today's "from" prices.
+
+**Verification**
+- PHPUnit: new `PricingV2PageTest` and `MindgamesFreeAllowanceTest`; the StudyMate and authz tests were updated for outline-only Free.
+- `auth-smoke.php`: Free sees outlines only; activities are checked under a temporary test Pro plan; new MindGames allowance checks.
+- Also run: `smoke-test.php`, `link-check.php`, Playwright E2E, lint, PHP-CS-Fixer, PHPStan, architecture check, docs drift.
+- axe on /pricing, /pricing-v2 and a Free learner's /play, /play/ninja, IQ-Word and subject page.
+- Screenshots of /pricing and /pricing-v2 on desktop and phone.
+
+**Outputs:** see the commit messages after the PL-078 reply
+
+---
+
 #### PL-078 — Stuck 419/500 in developer mode, styling problems, family heading removed, go-live polish
 
 **Prompt (verbatim):**

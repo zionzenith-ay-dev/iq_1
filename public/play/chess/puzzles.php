@@ -9,6 +9,7 @@ require __DIR__ . '/../../../includes/bootstrap.php';
 
 dashboard_page('/play/chess/puzzles', function (array $user): void {
     $profile = current_learner_profile();
+    view('partials/mg-free-allowance', ['profile' => $profile, 'upgrade' => learner_upgrade_url($user, $profile, 'pro')]);
     $all = $profile ? mg_puzzles($profile) : [];
     $byCode = array_column($all, null, 'code');
     $p = $byCode[(string) ($_GET['code'] ?? '')] ?? null;

@@ -389,8 +389,7 @@
         "Combined standings (first names only)",
         "Gold, silver and bronze with bonus XP",
         "My past Cup results"
-       ],
-       "requires": "pro"
+       ]
       },
       {
        "path": "/play/leagues",
@@ -401,8 +400,7 @@
        "features": [
         "League table",
         "Promotion and relegation"
-       ],
-       "requires": "pro"
+       ]
       },
       {
        "path": "/play/chess",
@@ -474,7 +472,6 @@
         "Worlds and levels",
         "Hints"
        ],
-       "requires": "pro",
        "parent": "/play/ninja"
       },
       {
@@ -487,7 +484,6 @@
         "Daily board",
         "Play a friend"
        ],
-       "requires": "pro",
        "parent": "/play/ninja"
       },
       {
@@ -495,7 +491,6 @@
        "label": "IQ-Word",
        "icon": "grid",
        "step": "2.2",
-       "requires": "pro",
        "summary": "IQ-Word: IQSkool's own two-player word board game against the computer — take turns building words, bonus squares, three levels",
        "features": [
         "11 × 11 board with bonus squares",
@@ -509,7 +504,6 @@
        "label": "Word Grid",
        "icon": "grid",
        "step": "2.2",
-       "requires": "pro",
        "summary": "Word Grid: IQSkool's own word board game — build words across and down from seven tiles; practice games and the weekly Cup board",
        "features": [
         "11 × 11 board",

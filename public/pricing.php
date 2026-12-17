@@ -3,7 +3,8 @@
  * IQSkool — Pricing (/pricing). The page heading is for screen readers only (PL-068: no intro or currency menu above the
  * banner; only a bare currency menu, PL-069). First a banner: the subscription covers StudyMate and MindGames; TechKids, the Resource Hub and EdNet (EdTech)
  * are premium add-ons. The footer's currency menu still converts prices (payment is always in naira). Then one row: Pro, Elite and Genius (per learner), then a group card whose mini tabs switch
- * between Family, Family Plus, Teacher Pro and School. Free is not listed here: free users start at /start.
+ * between Family, Family Plus, Teacher Pro and School. Under the plans, the Free onboarding plan has its own card (PL-079:
+ * StudyMate outlines only, 5 MindGames a week in any 2 games) with Start free → /start. The plan controls sit in one row.
  * Prices come from the price book (cat_prices) — never hard-coded. Tenure toggle: 3 / 6 / 12 months, then "Plan for" (PL-075):
  * the student's class category and age (partials/plan-for.php; ?level=&age= without JavaScript). "Choose this plan" sends
  * both to the cart, and checkout keeps the category on the child's profile — StudyMate opens that category only.
@@ -66,14 +67,14 @@ public_page(['key' => 'pricing', 'title' => t('marketing.pricing.meta.title'), '
     <div class="pricing-model__card pricing-model__card--sub">
       <p class="pricing-model__eyebrow"><?= icon('repeat') ?> <?= e(t("$md.sub_eyebrow")) ?></p>
       <h2 class="pricing-model__title"><?= e(t("$md.sub_title")) ?></h2>
-      <p><?= e(t("$md.sub_text")) ?></p>
+      <?php if (t("$md.sub_text") !== ''): ?><p><?= e(t("$md.sub_text")) ?></p><?php endif; ?>
       <ul class="pricing-model__chips"><?php foreach (t_list("$md.sub_items") as $it): ?><li><?= icon($it['icon']) ?><?= e($it['text']) ?></li><?php endforeach; ?></ul>
     </div>
     <span class="pricing-model__plus" aria-hidden="true">+</span>
     <div class="pricing-model__card pricing-model__card--add">
       <p class="pricing-model__eyebrow"><?= icon('sparkle') ?> <?= e(t("$md.add_eyebrow")) ?></p>
       <h2 class="pricing-model__title"><?= e(t("$md.add_title")) ?></h2>
-      <p><?= e(t("$md.add_text")) ?></p>
+      <?php if (t("$md.add_text") !== ''): ?><p><?= e(t("$md.add_text")) ?></p><?php endif; ?>
       <ul class="pricing-model__chips"><?php foreach (t_list("$md.add_items") as $it): ?><li><a href="<?= e($it['url']) ?>"><?= icon($it['icon']) ?><?= e($it['text']) ?></a></li><?php endforeach; ?></ul>
     </div>
   </section>
@@ -119,7 +120,18 @@ public_page(['key' => 'pricing', 'title' => t('marketing.pricing.meta.title'), '
     <ul class="pricing-trust" aria-label="<?= e(t('marketing.pricing.trust.label')) ?>">
       <?php foreach (t_list('marketing.pricing.trust.items') as $tr): ?><li><?= icon($tr['icon']) ?> <?= e($tr['text']) ?></li><?php endforeach; ?>
     </ul>
-    <p class="pricing-free"><?= icon('gift') ?> <?= e(t('marketing.pricing.free_note')) ?> <a href="/start"><?= e(t('marketing.pricing.free_link')) ?></a></p>
+    <?php $ob = 'marketing.pricing.onboard'; ?>
+    <section class="pricing-onboard" aria-labelledby="h-onboard">
+      <div class="pricing-onboard__head">
+        <p class="pricing-onboard__eyebrow"><?= icon('gift') ?> <?= e(t("$ob.eyebrow")) ?></p>
+        <h2 class="pricing-onboard__title" id="h-onboard"><?= e(t("$ob.title")) ?> <span class="pricing-onboard__price"><?= e(t("$ob.price")) ?></span></h2>
+        <p class="pricing-onboard__lead"><?= e(t("$ob.lead")) ?> <small><?= e(t("$ob.period")) ?></small></p>
+      </div>
+      <ul class="pricing-onboard__list">
+        <?php foreach (t_list("$ob.items") as $it): ?><li><span class="pricing-onboard__icon" aria-hidden="true"><?= icon($it['icon']) ?></span><span><strong><?= e($it['title']) ?></strong><br><?= e($it['text']) ?></span></li><?php endforeach; ?>
+      </ul>
+      <a class="btn btn--primary pricing-onboard__cta" href="/start"><?= e(t("$ob.cta")) ?></a>
+    </section>
   <?php endif; ?>
 </div></section>
 <?php $ad = 'marketing.pricing.addons';

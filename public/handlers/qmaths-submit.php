@@ -9,6 +9,10 @@ require_role('learner');
 $profile = current_learner_profile();
 $world = (string) ($_POST['world'] ?? '');
 $level = (int) ($_POST['level'] ?? 0);
+if ($profile !== null && !mg_free_use($profile, 'ninja', 'qm:' . $world . ':' . $level)) {
+    flash('error', mg_free_refusal($profile));
+    redirect('/play/qmaths');
+}
 $r = $profile ? qm_submit($profile, $world, $level, (array) ($_POST['a'] ?? [])) : ['ok' => false, 'error' => t('learner.no_profile')];
 if (!$r['ok']) {
     flash('error', $r['error']);

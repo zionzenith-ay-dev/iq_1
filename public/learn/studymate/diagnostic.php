@@ -29,6 +29,12 @@ dashboard_page('/learn/studymate/diagnostic', function (array $user): void {
 <?php
         return;
     }
+    if (!learner_has_tier($profile['id'] ?? null, 'pro')) {   // PL-079: Free = curriculum and outlines only ?>
+  <section class="panel"><p class="alert alert--info"><?= e(t('learner.topic_locked')) ?></p>
+    <a class="btn btn--primary" href="<?= e(learner_upgrade_url($user, $profile, 'pro')) ?>"><?= e(t('learner.upgrade')) ?></a> <a class="btn btn--secondary" href="<?= e(sm_url('subject', $level, $subject)) ?>"><?= e($s['title']) ?></a></section>
+<?php
+        return;
+    }
     $stage = sm_stage_param($level, isset($_GET['stage']) ? (string) $_GET['stage'] : null);
     $mineStage = sm_stage_for($profile, $level);
     $items = sm_diagnostic_items($s, $stage);

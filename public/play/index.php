@@ -21,6 +21,7 @@ dashboard_page('/play', function (array $user): void {
     $cup = $profile ? mg_cup_me($profile) : null;
     $duel = $profile ? wd_record($profile) : null;
     $ninja = mg_ninja_games($profile); ?>
+  <?php view('partials/mg-free-allowance', ['profile' => $profile, 'upgrade' => learner_upgrade_url($user, $profile, 'pro')]); ?>
   <section class="panel"><h2 class="panel__title"><?= e(t('mindgames.hub_title')) ?></h2><p class="muted"><?= e(t('mindgames.hub_lead')) ?></p>
     <nav aria-label="<?= e(t('mindgames.sections')) ?>"><p class="form-actions">
       <a class="chip" href="#mg-chess"><?= e(t('mindgames.chess')) ?></a> <a class="chip" href="#mg-duel"><?= e(t('play.wd_title')) ?></a> <a class="chip" href="#mg-ninja"><?= e(t('mindgames.ninja')) ?></a>

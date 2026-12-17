@@ -1928,3 +1928,9 @@ public/specialist/mentees.php	page	4	4.x	Specialist mentees: searchable list wit
 lang/en/onboarding.php	lang	4	4.x	Copy for the special-kid onboarding
 lang/en/specialist.php	lang	4	4.x	Copy for the specialist dashboard
 tests/Unit/OnboardingFunctionsTest.php	test	4	4.x	Unit tests: onboarding slots, needs copy and the programme gate
+database/migrations/255_create_mg_free_plays.sql	migration	2	2.2	Free onboarding plan: weekly MindGames plays (5 a week, at most 2 games) for learners on Free (PL-079)
+templates/partials/mg-free-allowance.php	partial	2	2.2	Free plan MindGames allowance: plays left this week and the games used (PL-079)
+public/pricing-v2.php	page	0	0.6	Static pricing proposal (no database, noindex): Free, Standard, Pro, Elite, Genius per class category and term (PL-079)
+lang/en/pricingv2.php	lang	0	0.6	Copy for the /pricing-v2 proposal (PL-079)
+tests/Feature/Pages/PricingV2PageTest.php	test	0	0.6	Feature test for /pricing-v2
+tests/Unit/MindgamesFreeAllowanceTest.php	test	2	2.2	Unit tests for the free plan's weekly MindGames allowance

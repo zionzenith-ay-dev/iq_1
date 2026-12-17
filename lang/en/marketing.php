@@ -178,7 +178,7 @@ return [
         ],
         'how' => [['title' => 'Take the diagnostic', 'text' => '15–25 questions per subject.'], ['title' => 'Follow your roadmap', 'text' => '10–40 minutes a day.'], ['title' => 'Prove your progress', 'text' => 'Mastery, mocks and readiness scores.']],
         'outcomes' => ['Mastery tracked skill by skill', 'Exam gaps fixed automatically from ExamPrep mocks', 'A clear daily habit'],
-        'plans' => 'Free (1 subject) · Pro, Elite, Genius, Family, Family Plus and School (all subjects)',
+        'plans' => 'Free (curriculum and subject outlines) · Pro, Elite, Genius, Family, Family Plus and School (all subjects, full lessons)',
         'inside_title' => 'Inside every topic',
         'inside_image_alt' => 'Brothers and sisters learning together at the dining table, with laptops, workbooks and shape puzzles',
         'inside' => [
@@ -528,9 +528,9 @@ return [
         'title' => 'IQSkool pricing',
         'model' => [
             'label' => 'How IQSkool pricing works',
-            'sub_eyebrow' => 'Subscription', 'sub_title' => 'StudyMate + MindGames', 'sub_text' => 'Every plan covers StudyMate (all subjects, ExamPrep mocks) and MindGames (games, leagues and the Olympiad).',
+            'sub_eyebrow' => 'Subscription', 'sub_title' => 'StudyMate + MindGames', 'sub_text' => '',
             'sub_items' => [['icon' => 'book', 'text' => 'StudyMate'], ['icon' => 'zap', 'text' => 'MindGames']],
-            'add_eyebrow' => 'Premium add-ons', 'add_title' => 'Pay only for the extras you choose', 'add_text' => 'TechKids, the Resource Hub and EdNet (EdTech) are not in the subscription. Add any of them on top of a plan, or on their own.',
+            'add_eyebrow' => 'Premium add-ons', 'add_title' => 'Pay only for the extras you choose', 'add_text' => '',
             'add_items' => [['icon' => 'terminal', 'text' => 'TechKids courses', 'url' => '#course-fees'], ['icon' => 'folder', 'text' => 'Resource Hub', 'url' => '#add-ons'],
                             ['icon' => 'layers', 'text' => 'EdNet (EdTech)', 'url' => '#add-ons']],
         ],
@@ -555,6 +555,13 @@ return [
             ['icon' => 'gift', 'text' => 'Start free, upgrade any time'],
         ]],
         'free_note' => 'Just want to try IQSkool first?', 'free_link' => 'Start free, with a limited launch offer →',
+        // PL-079: the Free plan is a special onboarding plan, shown as its own card below the paid plans
+        'onboard' => ['eyebrow' => 'Onboarding plan', 'title' => 'Free', 'price' => '₦0', 'period' => 'no card needed',
+            'lead' => 'Get to know IQSkool before you choose a plan.', 'cta' => 'Start free',
+            'items' => [
+                ['icon' => 'book', 'title' => 'StudyMate, limited', 'text' => 'The curriculum and every subject outline. Lessons, practice and quizzes come with a paid plan.'],
+                ['icon' => 'chess', 'title' => 'MindGames, limited', 'text' => '5 games a week, in any 2 of Chess, IQ-Word, IQ Ninja and IQ League.'],
+            ]],
         'per_month' => '/month', 'free_price' => '₦0', 'free_period' => 'free forever', 'free_cta' => 'Start free', 'per_learner_year' => 'per learner / year', 'billed' => '{total} for {n} months', 'unavailable' => 'Prices are temporarily unavailable. Please try again shortly.',
         'cta' => 'Join the pilot', 'buy_cta' => 'Choose this plan', 'buy_label' => 'Add the {plan} plan to your cart', 'in_cart' => 'In your cart', 'school_cta' => 'Request a school quote',
         'fees' => [
@@ -617,7 +624,7 @@ return [
             'note' => 'Paid only for lessons delivered (held in escrow).',
         ],
         'plans' => [
-            'plan.free' => ['tagline' => 'Try IQSkool', 'features' => ['StudyMate: 1 subject', 'TechKids taster lessons (Module 1 of every course)', '2 mock exams a month', 'Daily puzzles and the daily Olympiad round', '10 guided hints a day']],
+            'plan.free' => ['tagline' => 'Onboarding plan', 'features' => ['StudyMate: the curriculum and subject outlines only (no lessons, practice or quizzes)', 'MindGames: 5 games a week, in any 2 of Chess, IQ-Word, IQ Ninja and IQ League']],
             'plan.pro' => ['tagline' => 'Most families start here', 'features' => ['All StudyMate subjects', 'All MindGames', 'Unlimited ExamPrep mocks', '100 guided hints a day']],
             'plan.elite' => ['tagline' => 'For serious learners', 'features' => ['Everything in Pro', 'Olympiad qualifiers', 'Subject tutoring', '200 guided hints a day']],
             'plan.genius' => ['tagline' => 'Everything, price-locked', 'features' => ['Everything in Elite', 'Every Olympiad round', '10% off live tutoring', 'Price locked for 12 months']],
@@ -643,7 +650,7 @@ return [
             ['title' => 'For teachers', 'steps' => ['Create a class and share the join code', 'Assign lessons, labs and mocks', 'Use AI drafts and CPD to save time and grow']],
             ['title' => 'For schools', 'steps' => ['Verify your school and import your roster', 'Onboard teachers', 'Track results and run Olympiad teams']],
         ],
-        'free' => 'What’s free: one StudyMate subject, TechKids tasters, two mocks a month and daily puzzles.',
+        'free' => 'What’s free: the StudyMate curriculum and subject outlines, and 5 MindGames a week in any 2 games.',
     ],
     'parents' => [
         'meta' => ['title' => 'IQSkool for parents', 'description' => 'See real progress every week, keep children safe online, and pay one affordable family price.'],
@@ -810,7 +817,7 @@ return [
         'plan_title' => 'Add a plan (optional)', 'plan_lead' => 'A plan covers StudyMate and MindGames. Prices below are for 3 months; choose 3, 6 or 12 months at checkout.',
         'plan_none' => 'No plan, just the courses', 'plan_save' => 'Update plan', 'plan_in_cart' => '{plan} plan, 3 months',
         'summary' => 'Summary', 'total' => 'Total', 'checkout' => 'Continue to checkout', 'clear' => 'Empty cart',
-        'checkout_note' => 'Next: sign in or create a free parent account, add your child, choose who it is for, then pay securely with Paystack. You come straight back to checkout.', 'free_title' => 'Not ready to pay?', 'free_text' => 'Start free: one StudyMate subject, TechKids taster lessons and daily puzzles. Your cart is kept.', 'free_cta' => 'Continue free',
+        'checkout_note' => 'Next: sign in or create a free parent account, add your child, choose who it is for, then pay securely with Paystack. You come straight back to checkout.', 'free_title' => 'Not ready to pay?', 'free_text' => 'Start free: StudyMate outlines and 5 MindGames a week. Your cart is kept.', 'free_cta' => 'Continue free',
         'edit' => 'Edit cart', 'added' => '{course} is in your cart.', 'removed' => '{course} was removed from your cart.',
         'full' => 'Your cart can hold up to {n} courses.', 'not_for_sale' => 'That can’t be added to the cart.', 'slow_down' => 'Too many changes — please wait a moment.',
         'nav' => 'Cart ({n})',
@@ -822,7 +829,7 @@ return [
         'empty_title' => 'Your cart is empty', 'empty_text' => 'Pick a plan or a TechKids course to get started, or start free and decide later.',
         'empty_links' => [['icon' => 'repeat', 'title' => 'Choose a plan', 'text' => 'StudyMate + MindGames for one learner or the whole family.', 'url' => '/pricing'],
                           ['icon' => 'terminal', 'title' => 'TechKids courses', 'text' => 'One-off fee per course, yours to keep.', 'url' => '/pricing#course-fees'],
-                          ['icon' => 'sparkle', 'title' => 'Start free', 'text' => 'One StudyMate subject, TechKids tasters and daily puzzles.', 'url' => '/start']],
+                          ['icon' => 'sparkle', 'title' => 'Start free', 'text' => 'StudyMate outlines and 5 MindGames a week.', 'url' => '/start']],
         'more' => 'Add more courses',
         // PL-070: EdNet courses, Resource Hub items and specialist sessions in the cart, added from their own pages
         'term' => '{months} months’ access', 'one_off' => 'One-off purchase · yours to keep', 'sessions' => '{hours} hours a month for {months} months', 'sessions_one' => '{hours} hours a month for 1 month', 'removed_item' => 'Removed from your cart.',

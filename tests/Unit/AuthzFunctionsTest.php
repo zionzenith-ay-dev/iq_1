@@ -70,7 +70,7 @@ final class AuthzFunctionsTest extends TestCase
         $parent = $this->user('parent@demo.iqskool.com');
         $this->assertTrue(can($parent, 'plan:elite', ['learner' => self::TOLU]));
         $this->assertFalse(can($parent, 'plan:pro', ['learner' => self::ADA]));
-        $this->assertTrue(can($parent, 'studymate.topic', ['learner' => self::ADA, 'index' => 0]), 'Free taster');
+        $this->assertFalse(can($parent, 'studymate.topic', ['learner' => self::ADA, 'index' => 0]), 'PL-079: Free is outlines only, no lessons');
         $this->assertFalse(can($parent, 'studymate.topic', ['learner' => self::ADA, 'index' => 1]));
         $this->assertFalse(can($parent, 'studymate.topic', ['learner' => self::ADA, 'index' => -1]));
         $this->assertTrue(can($parent, 'studymate.topic', ['learner' => self::TOLU, 'index' => 5]));

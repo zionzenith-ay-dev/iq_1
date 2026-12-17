@@ -636,8 +636,30 @@ if (db_available()) {
     check('learner home shows plan, streak and next step', str_contains($h = get('/learn')['body'], 'Day streak') && str_contains($h, 'Plan: Free'));
     check('every level lists its subjects with full lessons', str_contains($l = get('/learn/studymate?level=a-level')['body'], 'Full lessons') && !str_contains($l, 'Outline — lessons coming') && str_contains(get('/learn/studymate?level=middle-school')['body'], 'Full lessons'));
     $base0 = ['level' => 'middle-school', 'subject' => 'mathematics', 'topic' => $t0['code']];
+    // PL-079: the Free plan is an onboarding plan — curriculum and subject outlines only, no lessons, practice or quizzes.
+    check('Free learner sees the subject outline with the onboarding note', str_contains($so = get(sm_url('subject', 'middle-school', 'mathematics'))['body'], 'Free onboarding plan')
+        && str_contains($so, e($t0['title'])) && !str_contains($so, 'Open lesson'));
+    // PL-079: MindGames on Free — 5 games a week in any 2 of Chess, IQ-Word, IQ Ninja and IQ League.
+    db_exec('DELETE FROM mg_free_plays WHERE learner_id = (SELECT id FROM prf_learner_profiles WHERE user_id = (SELECT id FROM acc_users WHERE email = ?))', [$student]);
+    check('Free learner sees the weekly games allowance', str_contains(get('/play')['body'], 'Free plan: 5 of 5 games left this week'));
+    check('IQ-Word is open on Free (within the allowance)', !str_contains(get('/play/wordduel')['body'], 'This needs the'));
+    submit('/play/chess', '/handlers/chess-new', ['level' => 1, 'color' => 'w']);
+    submit('/play/wordduel', '/handlers/wordduel-play', ['action' => 'new', 'level' => 'easy']);
+    submit('/play/wordgrid', '/handlers/wordgrid-play', ['action' => 'new', 'mode' => 'practice']);
+    check('a third different game in a week is refused on Free', str_contains(get('/play/wordgrid')['body'], 'you have used both')
+        && str_contains(get('/play')['body'], 'Free plan: 3 of 5 games left this week'));
+    check('Free learner cannot open a lesson', str_contains(get(sm_url('lesson', 'middle-school', 'mathematics', $t0['code']))['body'], 'included in Pro'));
+    $smokeLearner = db_one('SELECT id, org_id FROM prf_learner_profiles WHERE user_id = (SELECT id FROM acc_users WHERE email = ?)', [$student]);
+    $smokePro = function (bool $on) use ($smokeLearner): void {   // test only: a short Pro plan for the activity checks
+        db_exec("DELETE FROM bil_entitlements WHERE learner_id = ? AND source = 'smoke:pl079'", [$smokeLearner['id']]);
+        if ($on) {
+            db_exec("INSERT INTO bil_entitlements (id, org_id, learner_id, feature, limits, source, starts_at, expires_at) VALUES (?, ?, ?, 'plan', ?, 'smoke:pl079', UTC_TIMESTAMP(3) - INTERVAL 1 MINUTE, UTC_TIMESTAMP(3) + INTERVAL 1 HOUR)",
+                [uuid7(), $smokeLearner['org_id'], $smokeLearner['id'], json_encode(['tier' => 'pro', 'product' => 'plan.pro', 'name' => 'Pro'])]);
+        }
+    };
+    $smokePro(true);
     $r = submit(sm_url('lesson', 'middle-school', 'mathematics', $t0['code']), '/handlers/studymate-lesson-complete', $base0);
-    check('Free learner reads the first topic', str_contains((string) $r['location'], '/learn/studymate/practice'));
+    check('Pro learner reads the first topic', str_contains((string) $r['location'], '/learn/studymate/practice'));
     $wrong = $answers($t0);
     $wrong[0] = (string) (((int) $wrong[0] + 1) % 4);
     $wrong[1] = (string) (((int) $wrong[1] + 1) % 4);
@@ -670,6 +692,7 @@ if (db_available()) {
     check('a quiz at 100% is passed and shown on the subject page', str_contains(get($eQuiz)['body'], 'Quiz passed — well done')
         && str_contains(get(sm_url('subject', 'elementary', 'mathematics'))['body'], 'Quiz passed'));
     db_exec("UPDATE prf_learner_profiles SET studymate_level = 'middle-school' WHERE user_id = (SELECT id FROM acc_users WHERE email = ?)", [$student]);   // test only (PL-075)
+    $smokePro(false);
     check('topic 2 is locked on Free', str_contains(get(sm_url('lesson', 'middle-school', 'mathematics', $t1['code']))['body'], 'included in Pro'));
     submit(sm_url('subject', 'middle-school', 'mathematics'), '/handlers/studymate-practice-submit', ['topic' => $t1['code']] + $base0 + ['a' => $answers($t1)]);
     $prof = db_one('SELECT id FROM prf_learner_profiles WHERE user_id = ?', [auth_find_user_by_email($student)['id']]);
@@ -717,8 +740,11 @@ if (db_available()) {
     foreach ($items as $k => $it) {
         $diag[$k] = (string) ($k < 3 ? $it['q']['answer'] : ((int) $it['q']['answer'] + 1) % count($it['q']['options']));
     }
+    check('Free learner sees no placement test for a subject (outlines only)', str_contains(get('/learn/studymate/diagnostic?level=elementary&subject=mathematics')['body'], 'included in Pro'));
+    $smokePro(true);
     $r = submit('/learn/studymate/diagnostic?level=elementary&subject=mathematics', '/handlers/studymate-diagnostic-submit', ['level' => 'elementary', 'subject' => 'mathematics', 'a' => $diag]);
-    check('Free learner finishes a placement test', str_contains($d = get(local((string) $r['location']))['body'], 'You got 3 of ' . count($items)) && str_contains($d, 'You already know'));
+    check('Pro learner finishes a placement test', str_contains($d = get(local((string) $r['location']))['body'], 'You got 3 of ' . count($items)) && str_contains($d, 'You already know'));
+    $smokePro(false);
     $prof = db_one('SELECT id FROM prf_learner_profiles WHERE user_id = ?', [auth_find_user_by_email($student)['id']]);
     $rm = db_one("SELECT id FROM sm_roadmaps WHERE learner_id = ? AND subject_code = 'mathematics' AND status = 'active'", [$prof['id']]);
     check('the placement test builds a roadmap with known topics skipped', $rm !== null
@@ -985,7 +1011,11 @@ if (db_available()) {
     $r = submit("/class-login?learner={$ife['id']}", '/handlers/class-login', ['step' => 'pictures', 'learner' => $ife['id']] + $pics);
     check('learner signs in with the class code, name and pictures', $r['location'] === '/learn' || str_ends_with((string) $r['location'], '/learn'));
     check('learner pages use the age-band theme (Junior Builders)', str_contains(get('/learn')['body'], 'band-junior'));
-    check('a school learner can study the free taster (consent recorded)', str_contains(get(sm_url('lesson', 'elementary', 'mathematics', 'numbers-and-place-value'))['body'], 'Worked example'));
+    check('a school learner on Free sees the subject outline (consent recorded)', str_contains($so = get(sm_url('subject', 'elementary', 'mathematics'))['body'], 'Free onboarding plan')
+        && str_contains(get(sm_url('lesson', 'elementary', 'mathematics', 'numbers-and-place-value'))['body'], 'included in Pro'));
+    // test only: a school seat (Pro) for this class learner, so the assignment below can be studied (PL-079: Free = outlines only)
+    db_exec("INSERT INTO bil_entitlements (id, org_id, learner_id, feature, limits, source, starts_at, expires_at) SELECT ?, org_id, id, 'plan', ?, 'smoke:pl079', UTC_TIMESTAMP(3) - INTERVAL 1 MINUTE, UTC_TIMESTAMP(3) + INTERVAL 1 HOUR FROM prf_learner_profiles WHERE id = ?",
+        [uuid7(), json_encode(['tier' => 'pro', 'product' => 'plan.pro', 'name' => 'Pro']), $ife['id']]);
     fresh_session();
     submit('/class-login', '/handlers/class-login', ['step' => 'code', 'code' => 'DEM-P4B']);
     $bisi = db_one("SELECT id FROM prf_learner_profiles WHERE display_name = 'Bisi' AND org_id = '9018cd13-4567-5ccd-aefe-ab505e34eea2'")['id'] ?? '';

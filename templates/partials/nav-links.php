@@ -2,7 +2,7 @@
 /**
  * Navigation links (rendered in the desktop bar and in the phone menu). Vars: $ctaUrl, $ctaLabel
  * Classic layout: home icon · StudyMate · MindGames · TechKids · Resources · EdNet · Pricing | Log in · Start Free.
- * StudyMate and MindGames are the subscription modules, so their links are bold (site-nav__link--sub, PL-074) with a hint.
+ * StudyMate and MindGames are the subscription modules, so their links carry site-nav__link--sub (PL-074) with a hint; since PL-079 they are not bold.
  * EdNet is one page whose tabs switch Main EdTech, Parents, Schools and Teachers. Search lives at the end of the floating
  * social bar (partials/social-bar); the phone menu, where that bar is hidden, keeps a Search link. The product overview (/products) lives in the footer.
  */

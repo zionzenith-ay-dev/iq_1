@@ -8,6 +8,10 @@ require_post();
 require_role('learner');
 $profile = current_learner_profile();
 $code = (string) ($_POST['code'] ?? '');
+if ($profile !== null && !mg_free_use($profile, 'chess', 'puzzle:' . $code)) {
+    flash('error', mg_free_refusal($profile));
+    redirect('/play/chess/puzzles');
+}
 $move = trim((string) ($_POST['move'] ?? '')) !== '' ? (string) $_POST['move'] : (string) ($_POST['from'] ?? '') . (string) ($_POST['to'] ?? '');
 $r = $profile ? mg_puzzle_try($profile, $code, $move) : ['ok' => false, 'error' => t('learner.no_profile')];
 if ($r['ok']) {

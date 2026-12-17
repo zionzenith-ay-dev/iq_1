@@ -3862,6 +3862,18 @@ CREATE TABLE en_special_onboarding (
   CONSTRAINT chk_onb_track CHECK (track IS NULL OR track IN ('subject', 'general', 'both'))
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+-- 255_create_mg_free_plays
+CREATE TABLE mg_free_plays (
+  learner_id CHAR(36) NOT NULL,
+  week_start DATE NOT NULL,
+  play_key VARCHAR(80) NOT NULL,
+  game VARCHAR(8) NOT NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (learner_id, week_start, play_key),
+  KEY ix_mfp_week (learner_id, week_start, game),
+  CONSTRAINT chk_mfp_game CHECK (game IN ('chess', 'iqword', 'ninja', 'league'))
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 -- Mark these migrations as applied
 INSERT INTO sys_migrations (version, name, checksum) VALUES
   ('001', '001_create_sys_migrations', '5abb5fc363557394c78e7a0c7678f5b588d6bd4ff8998f158affb8f20e6258f4'),
@@ -4117,4 +4129,5 @@ INSERT INTO sys_migrations (version, name, checksum) VALUES
   ('251', '251_add_tk_courses_level', 'e17f49c06ea7f5dc48f109655b3a603d7e7168af4edd0e53b8024d00f3a7cf6d'),
   ('252', '252_fix_collation_new_tables', '49096ffddbac9939f9e003343588981e3637ba9e6696a36324c527fd5a243316'),
   ('253', '253_add_en_mentor_offers_summary', 'cff87a9ec8b6377a14060bc6c415d6f45951f287b13a77dc0725964cb603f303'),
-  ('254', '254_add_studymate_level_and_special_onboarding', '45cc950d8b03caae1ecb2ee67543f70ef187ca41a6c062d735a049230ac19283');
+  ('254', '254_add_studymate_level_and_special_onboarding', '45cc950d8b03caae1ecb2ee67543f70ef187ca41a6c062d735a049230ac19283'),
+  ('255', '255_create_mg_free_plays', '10c06bc5d33c89733406c921aa0acb2e70b7f03aa69973b0214cfbd3a6c8a825');

@@ -7,7 +7,11 @@ require __DIR__ . '/../../includes/bootstrap.php';
 require_post();
 require_login();
 $profile = current_learner_profile();
-if ($profile === null || !learner_has_tier((string) $profile['id'], 'pro') || !rate_limit('words:' . $profile['id'], 120, 3600)) {
+if ($profile === null || !rate_limit('words:' . $profile['id'], 120, 3600)) {
+    redirect('/play/words');
+}
+if (!mg_free_use($profile, 'ninja', 'words:' . gmdate('Y-m-d'))) {
+    flash('error', mg_free_refusal($profile));
     redirect('/play/words');
 }
 $word = strtolower(trim((string) ($_POST['word'] ?? '')));

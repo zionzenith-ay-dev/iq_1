@@ -7,11 +7,15 @@ require __DIR__ . '/../../includes/bootstrap.php';
 require_post();
 require_login();
 $profile = current_learner_profile();
-if ($profile === null || !learner_has_tier((string) $profile['id'], 'pro')) {
+if ($profile === null) {
     redirect('/play/wordgrid');
 }
 $action = (string) ($_POST['action'] ?? '');
 if ($action === 'new') {
+    if (!mg_free_use($profile, 'ninja', 'wordgrid:' . bin2hex(random_bytes(6)))) {
+        flash('error', mg_free_refusal($profile));
+        redirect('/play/wordgrid');
+    }
     $id = wg_start($profile, (string) ($_POST['mode'] ?? 'practice'));
     redirect('/play/wordgrid' . ($id ? '?game=' . rawurlencode($id) : ''));
 }

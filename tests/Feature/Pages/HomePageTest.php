@@ -140,7 +140,7 @@ final class HomePageTest extends PageTestCase
         $this->assertStringNotContainsString('class="site-nav__icon" href="/search"', $header, 'no search icon in the header bar');
         $this->assertStringContainsString('class="site-nav__link site-nav__link--search" href="/search"', $header, 'search stays as a text link in the phone menu (hidden on desktop)');
         $at = [];
-        // PL-074: the subscription modules (StudyMate, MindGames) are bold (site-nav__link--sub).
+        // PL-074: the subscription modules (StudyMate, MindGames) carry site-nav__link--sub and a hint (not bold since PL-079).
         foreach (['/studymate' => ' site-nav__link--sub', '/mindgames' => ' site-nav__link--sub', '/techkids' => '', '/resource-hub' => '', '/ednet' => '', '/pricing' => ''] as $href => $sub) {
             $this->assertStringContainsString('<a class="site-nav__link' . $sub . '" href="' . $href . '"', $header, "main menu: $href");
             $at[] = (int) strpos($header, '<a class="site-nav__link' . $sub . '" href="' . $href . '"');

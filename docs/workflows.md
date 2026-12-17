@@ -69,7 +69,7 @@ Report or AI flag → triage → DSL (≤ 1 h for risk of harm) → action → r
 
 Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ planned. Details per page: [page-features.md](./page-features.md).
 
-### Public, sign-in and checkout (82)
+### Public, sign-in and checkout (83)
 
 | | URL | Who | What it is for |
 |---|---|---|---|
@@ -128,6 +128,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/parent-consent` | public (token holder) | Guardian approves a teenager's self-registered account |
 | ✅ | `/parents` | public | Old EdNet parents page: moved into the EdNet hub |
 | ✅ | `/pricing` | public | Pricing |
+| ✅ | `/pricing-v2` | public | Pricing v2: a static proposal for the next pricing structure |
 | ✅ | `/products` | public | Products: every product on one page (replaces the Products drop-down menu) |
 | ✅ | `/q-fit-academy` | public | Q-fit Academy: the chess and taekwondo club for kids, from zero to hero (coming soon) |
 | ✅ | `/q-fit-academy/events` | public | Q-fit Academy Event Hub: upcoming events (default) and the archive of past events (?view=archive), with each past event's Facebook photos and YouTube video when they have been added |

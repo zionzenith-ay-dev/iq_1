@@ -18,6 +18,7 @@ dashboard_page('/play/ninja', function (array $user): void {
             }
         }
     } ?>
+  <?php view('partials/mg-free-allowance', ['profile' => $profile, 'upgrade' => learner_upgrade_url($user, $profile, 'pro')]); ?>
   <section class="panel ninja-hub">
     <h2 class="panel__title"><?= icon('zap') ?> <?= e(t('mindgames.ninja')) ?></h2>
     <p class="muted"><?= e(t('mindgames.ninja_page_lead')) ?></p>

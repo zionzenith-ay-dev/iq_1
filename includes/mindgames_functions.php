@@ -528,3 +528,59 @@ function mg_ninja_games(?array $profile): array
         ['icon' => 'grid', 'name' => t('play.wg_title'), 'lead' => t('mindgames.wordgrid_lead'), 'url' => '/play/wordgrid', 'meta' => $wgBest !== null ? t('play.wg_best', ['n' => $wgBest]) : ''],
     ];
 }
+
+/** Free onboarding plan (PL-079): plays a week and how many of the four games a free learner can use in one week. */
+const MG_FREE_WEEKLY_PLAYS = 5;
+const MG_FREE_WEEKLY_GAMES = 2;
+const MG_FREE_GAMES = ['chess', 'iqword', 'ninja', 'league'];
+
+/** Monday (UTC) of the current week, Y-m-d. */
+function mg_free_week(): string
+{
+    return gmdate('Y-m-d', strtotime('monday this week', time()));
+}
+
+/**
+ * This week's allowance for a learner on the free plan. Null when the plan has no limit (Pro and above).
+ * @return array{plays:int, max:int, games:list<string>, max_games:int, left:int}|null
+ */
+function mg_free_status(?array $profile): ?array
+{
+    if ($profile === null || learner_has_tier((string) $profile['id'], 'pro')) {
+        return null;
+    }
+    $rows = db_all('SELECT game, COUNT(*) AS n FROM mg_free_plays WHERE learner_id = ? AND week_start = ? GROUP BY game', [$profile['id'], mg_free_week()]);
+    $plays = (int) array_sum(array_column($rows, 'n'));
+    return ['plays' => $plays, 'max' => MG_FREE_WEEKLY_PLAYS, 'games' => array_values(array_map('strval', array_column($rows, 'game'))),
+        'max_games' => MG_FREE_WEEKLY_GAMES, 'left' => max(0, MG_FREE_WEEKLY_PLAYS - $plays)];
+}
+
+/**
+ * Count one play against the free allowance and say whether it may go ahead. Pro and above always may. A play with a
+ * key already counted this week (the same round, puzzle or board) is allowed again without counting twice. A free
+ * learner is refused once 5 plays are used, or when the game would be a third different game this week.
+ */
+function mg_free_use(?array $profile, string $game, string $key): bool
+{
+    $status = mg_free_status($profile);
+    if ($status === null) {
+        return true;
+    }
+    $week = mg_free_week();
+    if (db_one('SELECT 1 AS x FROM mg_free_plays WHERE learner_id = ? AND week_start = ? AND play_key = ?', [$profile['id'], $week, $key]) !== null) {
+        return true;
+    }
+    if ($status['left'] <= 0 || !in_array($game, MG_FREE_GAMES, true)
+        || (!in_array($game, $status['games'], true) && count($status['games']) >= MG_FREE_WEEKLY_GAMES)) {
+        return false;
+    }
+    db_exec('INSERT IGNORE INTO mg_free_plays (learner_id, week_start, play_key, game) VALUES (?, ?, ?, ?)', [$profile['id'], $week, mb_substr($key, 0, 80), $game]);
+    return true;
+}
+
+/** The message shown when a free learner's play is refused. */
+function mg_free_refusal(?array $profile): string
+{
+    $s = mg_free_status($profile);
+    return $s !== null && $s['left'] <= 0 ? t('mindgames.free_out') : t('mindgames.free_two_games');
+}
