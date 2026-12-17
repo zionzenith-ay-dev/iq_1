@@ -5,6 +5,13 @@
 
 ## Unreleased
 
+### Added (PL-083)
+- The Super plan can be bought: "Choose Super" on /pricing-v2 puts it in the cart; checkout offers 12 months only (₦349,250, $250). One student, everything in Genius, and every StudyMate class category from Elementary 1 to A-Level.
+
+### Changed (PL-083)
+- StudyMate opens every class category for a learner on Super (other plans still open only the learner's own category).
+- The cart names the plan's real term ("Super plan, 12 months"); /parent/billing lists Super with its yearly price. /pricing (v1 reference) does not show Super.
+
 ### Added (PL-082)
 - A Share button on /curriculum (WhatsApp, X, Facebook, LinkedIn, email, Copy link, the phone's share sheet).
 - /account/invite: an invite link with the products to show first (StudyMate, MindGames, TechKids, Resource Hub, EdNet), opening a new /invite page.

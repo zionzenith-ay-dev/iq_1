@@ -54,10 +54,10 @@
 | Support pages | 4 | 4 | 0 | 0 | 0 | 100% |
 | Teacher pages | 24 | 24 | 0 | 0 | 0 | 100% |
 | Templates and emails | 118 | 118 | 0 | 0 | 0 | 100% |
-| Tests | 221 | 188 | 0 | 33 | 0 | 85% |
+| Tests | 222 | 189 | 0 | 33 | 0 | 85% |
 | Translations | 115 | 43 | 0 | 72 | 0 | 37% |
 | Webhooks | 6 | 6 | 0 | 0 | 0 | 100% |
-| **All files** | **1983** | **1701** | **0** | **282** | **0** | **86%** |
+| **All files** | **1984** | **1702** | **0** | **282** | **0** | **86%** |
 
 The learner and tutor rows count their pages. The functions, handlers, templates, content and tests behind those pages are counted in their own areas below.
 
@@ -634,7 +634,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Tests</b> — 33 still needed of 221</summary>
+<details><summary><b>Tests</b> — 33 still needed of 222</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|

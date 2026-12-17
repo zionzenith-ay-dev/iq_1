@@ -1509,6 +1509,7 @@
 .pv2-super__body li .icon { width: 1rem; height: 1rem; color: #fcd34d; }
 .pv2-super__cta { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; }
 .pv2-super__cta small { color: #cbd5e1; }
+.pv2-super .pv2-card__ask { color: #e2e8f0; }   /* PL-083: a child sees "ask a parent" on the dark band */
 @media (max-width: 720px) { .pv2-super { grid-template-columns: 1fr; padding: var(--sp-5); } }
 
 /* PL-082: add-ons in one modal, as an accordion list */

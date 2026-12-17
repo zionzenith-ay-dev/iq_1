@@ -1981,4 +1981,5 @@ public/play/lab.php	page	2	2.2	MindGames Lab (Elite and Genius): game curricula 
 templates/partials/share.php	partial	0	0.5	Share button: social links, copy link, native share sheet
 lang/en/invite.php	lang	0	0.8	Copy for invite links and the invite page
 tests/Unit/InviteTest.php	test	0	0.8	Unit tests for invite links
+tests/Unit/SuperPlanTest.php	test	0	0.9	Unit tests for the Super plan (annual only, every class category)
 tests/Feature/Pages/InvitePageTest.php	test	0	0.6	Page test for /invite and the curriculum Share button

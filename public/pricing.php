@@ -33,7 +33,7 @@ require __DIR__ . '/../includes/bootstrap.php';
 const FEE_ROWS_SHOWN = 8;   // course fee rows shown before "Show all" (PL-076; a CSS-only toggle, so it works without JavaScript)
 
 $plans = catalog_plans_safe((string) config('app.region'));
-$individual = array_values(array_filter($plans, fn ($p) => $p['kind'] === 'plan' && $p['code'] !== 'plan.free'));
+$individual = array_values(array_filter($plans, fn ($p) => $p['kind'] === 'plan' && $p['code'] !== 'plan.free' && !in_array($p['code'], BILLING_ANNUAL_PLANS, true)));   // PL-083: v1 stays as it was (no Super)
 $bulk = array_values(array_filter($plans, fn ($p) => $p['kind'] !== 'plan'));
 $fees = array_values(array_filter(site_safe(fn () => techkids_courses(), []), fn ($c) => techkids_fee_label($c['fee_minor'] ?? null) !== ''));
 csrf_token();   // start the session before any output (the Select buttons post a CSRF token)

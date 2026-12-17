@@ -20,9 +20,10 @@ $cart = cart();
 $summary = site_safe(fn () => cart_summary(), ['courses' => [], 'items' => [], 'plan' => null, 'total' => 0]);
 $plans = [];
 foreach (CART_PLANS as $code) {
-    $p = site_safe(fn () => billing_price($code, 3), null);
+    $m = billing_plan_terms($code)[0];   // PL-083: Super is shown at its annual price
+    $p = site_safe(fn () => billing_price($code, $m), null);
     if ($p !== null) {
-        $plans[$code] = ['name' => (string) $p['name'], 'amount' => (int) $p['amount_minor']];
+        $plans[$code] = ['name' => (string) $p['name'], 'amount' => (int) $p['amount_minor'], 'months' => $m];
     }
 }
 
@@ -107,7 +108,7 @@ public_page(['key' => 'cart', 'title' => t('marketing.cart.meta.title'), 'descri
               <span class="plan-choice__body"><strong><?= e(t("$k.plan_none")) ?></strong></span></label>
             <?php foreach ($plans as $code => $p): ?>
               <label class="plan-choice__opt"><input type="radio" name="plan" value="<?= e($code) ?>"<?= $cart['plan'] === $code ? ' checked' : '' ?>>
-                <span class="plan-choice__body"><strong><?= e($p['name']) ?></strong><span class="plan-choice__price"><?= money_html($p['amount']) ?></span><small><?= e(t('billing.term_short.3')) ?></small></span>
+                <span class="plan-choice__body"><strong><?= e($p['name']) ?></strong><span class="plan-choice__price"><?= money_html($p['amount']) ?></span><small><?= e(t('billing.term_short.' . $p['months'])) ?></small></span>
                 <span class="plan-choice__tick" aria-hidden="true"><?= icon('check') ?></span></label>
             <?php endforeach; ?>
           </fieldset>
@@ -123,7 +124,7 @@ public_page(['key' => 'cart', 'title' => t('marketing.cart.meta.title'), 'descri
       <ul class="cart-summary__lines">
         <?php foreach ($summary['courses'] as $c): ?><li><span><span class="cart-summary__tag"><?= e(t("$k.course_badge")) ?></span><?= e($c['title']) ?></span><span><?= money_html($c['amount']) ?></span></li><?php endforeach; ?>
         <?php foreach ($summary['items'] as $it): ?><li><span><span class="cart-summary__tag cart-summary__tag--<?= e($it['kind']) ?>"><?= e(t("$k.badges." . $it['kind'])) ?></span><?= e($it['title']) ?></span><span><?= money_html($it['amount']) ?></span></li><?php endforeach; ?>
-        <?php if ($summary['plan']): ?><li><span><span class="cart-summary__tag cart-summary__tag--plan"><?= e(t("$k.plan_badge")) ?></span><?= e(t("$k.plan_in_cart", ['plan' => $summary['plan']['name']])) ?><?php if (($forLabel = cart_for_label($cart)) !== ''): ?><small class="cart-summary__for"><?= e(t('marketing.pricing.for.for_line', ['who' => $forLabel])) ?></small><?php endif; ?></span><span><?= money_html($summary['plan']['amount']) ?></span></li><?php endif; ?>
+        <?php if ($summary['plan']): ?><li><span><span class="cart-summary__tag cart-summary__tag--plan"><?= e(t("$k.plan_badge")) ?></span><?= e(t("$k.plan_in_cart", ['plan' => $summary['plan']['name'], 'months' => $summary['plan']['months']])) ?><?php if (($forLabel = cart_for_label($cart)) !== ''): ?><small class="cart-summary__for"><?= e(t('marketing.pricing.for.for_line', ['who' => $forLabel])) ?></small><?php endif; ?></span><span><?= money_html($summary['plan']['amount']) ?></span></li><?php endif; ?>
       </ul>
       <p class="cart-summary__total"><span><?= e(t("$k.total")) ?></span><strong><?= money_html($summary['total']) ?></strong></p>
       <a class="btn btn--primary btn--lg btn--block" href="/checkout?type=cart"><?= icon('lock') ?> <?= e(t("$k.checkout")) ?></a>

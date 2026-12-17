@@ -4,7 +4,7 @@
  * type=cart pays the cart (/cart): TechKids course add-ons and an optional plan. Courses and a single-learner plan are for one
  * learner (learner[]); a Family plan in the cart covers the ticked children (plan_learner[]). PL-070: EdNet courses in the
  * cart are for the buyer; Resource Hub items for the chosen child or "Myself"; specialist sessions for the chosen child.
- * Shows the order with term and learner choices; "Pay" posts to /handlers/checkout-create, which sends the payer to
+ * Shows the order with term and learner choices (an annual-only plan such as Super offers 12 months alone, PL-083); "Pay" posts to /handlers/checkout-create, which sends the payer to
  * Paystack. Roles: signed-in adults (children are asked to involve a parent) · Step 0.9 · docs/billing.md
  */
 declare(strict_types=1);
@@ -32,9 +32,14 @@ if ($type === 'cart') {
     }
 }
 $termless = in_array($type, ['tutoring', 'etutoring', 'mentoring', 'resource'], true) || ($type === 'cart' && $item['cart']['plan'] === null);
+// PL-083: an annual-only plan (Super) offers 12 months alone; any other term asked for becomes 12.
+$terms = billing_plan_terms($type === 'cart' ? $item['cart']['plan'] : ($type === 'plan' ? $item['code'] : null));
+if (!$termless && !in_array($months, $terms, true)) {
+    $months = $item['months'] = $terms[0];
+}
 $quote = empty($user['is_child']) ? billing_quote($user, $item) : ['ok' => false, 'error' => t('billing.ask_parent')];
 
-auth_page(['key' => 'checkout', 'title' => t('billing.checkout') . ' | IQSkool', 'aside' => 'none'], function () use ($type, $months, $item, $quote, $payable, $learnersChosen, $termless, $cartFamily): void { ?>
+auth_page(['key' => 'checkout', 'title' => t('billing.checkout') . ' | IQSkool', 'aside' => 'none'], function () use ($type, $months, $item, $quote, $payable, $learnersChosen, $termless, $cartFamily, $terms): void { ?>
   <h1><?= e(t('billing.checkout')) ?></h1>
   <p class="muted"><?= e(t('billing.checkout_lead')) ?></p>
   <form class="form" method="get" action="/checkout">
@@ -42,8 +47,8 @@ auth_page(['key' => 'checkout', 'title' => t('billing.checkout') . ' | IQSkool',
     <?php foreach (['code', 'slug', 'booking'] as $k): if ($item[$k] !== ''): ?><input type="hidden" name="<?= e($k) ?>" value="<?= e($item[$k]) ?>"><?php endif; endforeach; ?>
     <?php if (!$termless): ?>
       <fieldset class="role-picker"><legend><?= e(t('billing.term')) ?></legend>
-        <?php foreach (billing_terms() as $m): ?>
-          <label class="role-option"><input type="radio" name="months" value="<?= e($m) ?>"<?= $m === $months ? ' checked' : '' ?>><span><strong><?= e(t("billing.terms.$m")) ?></strong></span></label>
+        <?php foreach ($terms as $m): ?>
+          <label class="role-option"><input type="radio" name="months" value="<?= e($m) ?>"<?= $m === $months ? ' checked' : '' ?>><span><strong><?= e(count($terms) === 1 ? t("billing.term_short.$m") : t("billing.terms.$m")) ?></strong></span></label>
         <?php endforeach; ?>
       </fieldset>
     <?php endif; ?>

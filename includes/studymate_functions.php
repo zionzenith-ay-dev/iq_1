@@ -106,10 +106,27 @@ function sm_learner_level(?array $profile): string
     return sm_level_param($profile['studymate_level'] ?? null) ?? sm_level_for_band($profile['band'] ?? null);
 }
 
-/** May this learner open StudyMate content in $level? Only their own class category (other categories are shown locked). */
+/**
+ * May this learner open StudyMate content in $level? Only their own class category (other categories are shown locked),
+ * unless their plan opens every category (PL-083: the Super plan, Elementary 1 to A-Level).
+ */
 function sm_level_open(?array $profile, string $level): bool
 {
-    return $profile === null || $level === sm_learner_level($profile);
+    if ($profile === null || $level === sm_learner_level($profile)) {
+        return true;
+    }
+    return sm_all_levels_open($profile);
+}
+
+/** Does the learner's plan open every StudyMate class category (Super)? Remembered for the request. */
+function sm_all_levels_open(?array $profile): bool
+{
+    static $seen = [];
+    $id = is_string($profile['id'] ?? null) ? $profile['id'] : null;
+    if ($id === null) {
+        return false;
+    }
+    return $seen[$id] ??= (bool) site_safe(fn () => learner_plan($id)['all_levels'] ?? false, false);
 }
 
 /** Set a learner's class category (from checkout or the parent's child page). False for an unknown category. */

@@ -316,6 +316,32 @@
 
 ---
 
+#### PL-083 — Super plan checkout (annual only, every StudyMate class category)
+
+**Prompt (verbatim):**
+
+> Build Super checkout
+
+(Answer to the question after PL-082: "Should the Super plan be buyable in the cart ($250/year, all class categories)?")
+
+**Interpretation:** make the reserved Super plan a real product that goes through the same cart → checkout → Paystack → fulfilment path as the other plans. Super is for one student, annual only, at $250 (₦349,250 at the 1,397 ₦/$ rate in config/currency.php), with everything in Genius plus every StudyMate class category (Elementary 1 to A-Level) open at once. The `cat_products.tier` CHECK allows free/pro/elite/genius only, so Super is tier `genius` with the feature flag `studymate.all_levels`; no migration was needed.
+
+**What was built:**
+- Price book: `plan.super` (tier genius, Genius modules and features + `studymate.all_levels`) with a single 12-month NG price; the built-in fallback price book has the same row (`'annual'`).
+- Billing: `plan.super` in `billing_plan_codes()`; `BILLING_ANNUAL_PLANS` and `billing_plan_terms()` (12 only for Super); fulfilment stores `all_levels` on the entitlement; `learner_plan()` returns `all_levels` (true when any running plan has it).
+- StudyMate: `sm_level_open()` opens every class category when the plan has `all_levels` (`sm_all_levels_open()`).
+- Cart and checkout: Super in `CART_PLANS`; the cart prices it for 12 months and labels the term; checkout offers 12 months alone (any other term asked for becomes 12; the server also refuses other terms because no price exists).
+- /pricing-v2: the Super band shows the price book amount and a "Choose Super" form that adds it to the cart (children see "ask a parent"); /parent/billing lists Super with its 12-month price; /pricing (v1 reference) is unchanged.
+
+**Verification:**
+- PHPUnit 1060 tests OK (new tests/Unit/SuperPlanTest.php: annual-only price, cart at 12 months, all categories open with a Super entitlement); PricingV2PageTest checks the Super form and amount; PriceBookFallbackTest checks the fallback row.
+- Browser: parent → /pricing-v2 → Choose Super → /cart ("Super plan, 12 months ₦349,250") → /checkout shows 12 months only and Pay ₦349,250. Tolu's StudyMate showed 3 locked categories without Super and 0 locked with a Super entitlement (test row removed afterwards).
+- composer lint, php-cs-fixer, phpstan, architecture check, smoke test (89 URLs), link check (263 URLs), Playwright (17), auth-smoke (all pass), axe on /pricing-v2, /parent/billing and the Super checkout.
+
+**Outputs:** see the commit messages after the PL-083 reply
+
+---
+
 #### PL-082 — Curriculum filter colours and Share, footer links, invite links, pricing (Elite recommended, Genius special, Super plan, add-ons modal), MindGames Lab
 
 **Prompt (verbatim):**

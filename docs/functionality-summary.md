@@ -44,9 +44,9 @@ Every StudyMate topic and TechKids module — live or described — has a title,
 | Products: bulk plan | 3 | 0 |
 | Products: course addon | 23 | 0 |
 | Products: cpd course | 20 | 0 |
-| Products: plan | 4 | 0 |
+| Products: plan | 5 | 0 |
 | Products: seat license | 1 | 0 |
-| Prices (NGN, all terms) | 145 | — |
+| Prices (NGN, all terms) | 146 | — |
 | Exams with ExamPrep pages | 9 | — |
 | TechKids courses in the catalogue | 23 | — |
 | StudyMate levels / subjects | 4 / 38 | — |

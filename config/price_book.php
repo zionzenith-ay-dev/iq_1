@@ -6,7 +6,7 @@
  * fails if this copy and the seed drift apart.
  *
  * Amounts are in kobo. Monthly plans sell for 3 months (3 × monthly), 6 months (−10%) and 12 months (−20%);
- * seat.school is priced per learner per year.
+ * seat.school is priced per learner per year; plan.super has one 12-month price ('annual').
  */
 declare(strict_types=1);
 
@@ -23,5 +23,7 @@ return [
         ['code' => 'bulk.family_plus', 'kind' => 'bulk_plan', 'tier' => 'pro', 'name' => 'Family Plus', 'unit' => 'account', 'monthly' => 1250000, 'min' => 3, 'max' => 5],
         ['code' => 'bulk.teacher_pro', 'kind' => 'bulk_plan', 'tier' => null, 'name' => 'Teacher Pro', 'unit' => 'educator', 'monthly' => 500000, 'min' => null, 'max' => null],
         ['code' => 'seat.school', 'kind' => 'seat_license', 'tier' => null, 'name' => 'School', 'unit' => 'learner', 'yearly' => 350000, 'min' => null, 'max' => null],
+        // PL-083: Super, annual only — one 12-month price ($250 at 1,397 naira per dollar), every StudyMate class category.
+        ['code' => 'plan.super', 'kind' => 'plan', 'tier' => 'genius', 'name' => 'Super', 'unit' => 'learner', 'annual' => 34925000, 'min' => null, 'max' => null],
     ],
 ];

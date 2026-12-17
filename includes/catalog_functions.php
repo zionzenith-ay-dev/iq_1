@@ -90,6 +90,8 @@ function catalog_plans_fallback(): array
         ];
         if (isset($p['yearly'])) {
             $prices[] = $price((int) $p['yearly'], 'year', 1, 0);
+        } elseif (isset($p['annual'])) {   // PL-083: a 12-month-only plan (Super)
+            $prices[] = $price((int) $p['annual'], 'month', 12, 0);
         } elseif ((int) $p['monthly'] === 0) {
             $prices[] = $price(0, 'month', 1, 0);
         } else {

@@ -11,6 +11,7 @@
 | `plan.pro` | Pro | learner / month | ₦4,500 | StudyMate + MindGames (all subjects, ExamPrep, games, leagues) |
 | `plan.elite` | Elite | learner / month | ₦6,500 | + Olympiad qualifiers, tutor subjects |
 | `plan.genius` | Genius | learner / month | ₦9,000 | + Olympiad finals, 10% off live tutoring; 12-month price lock |
+| `plan.super` | Super | learner / year | ₦349,250 ($250) | Everything in Genius + **every StudyMate class category** (`studymate.all_levels`); **12 months only** (`billing_plan_terms()`), PL-083 |
 | `bulk.family` | Family | household / month | ₦7,500 | Exactly up to **2 children**, Pro-level access |
 | `bulk.family_plus` | Family Plus | household / month | ₦12,500 | **3–5 children**, Pro-level access + live clubs, tutor review credits |
 | `bulk.teacher_pro` | Teacher Pro | educator / month | ₦5,000 | EdNet Pro limits |

@@ -44,8 +44,9 @@ return [
         'period' => 'a year · annual only',
         'text' => 'For one student: every StudyMate class category, from Elementary 1 to A-Level, open at once — so they can learn freely between levels, catch up or move ahead.',
         'points' => ['All class categories in StudyMate', 'Everything in Genius', 'One student, 12 months'],
-        'cta' => 'Ask about Super',
-        'note' => 'Reserved: we set it up with you, it is not sold in the cart.',
+        'cta' => 'Choose Super',
+        'note' => 'Paid once a year for one student. At checkout you pick the student; the 12-month term is the only term.',
+        'ask' => 'Ask about Super',
     ],
     // PL-082: add-ons modal with a side list
     'addons_open' => 'Browse all add-ons',

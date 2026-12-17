@@ -15,7 +15,7 @@ const CART_MAX_COURSES = 12;
 const CART_ITEM_KINDS = ['ednet', 'resource', 'specialist'];
 const CART_MAX_ITEMS = 12;
 /** Plans that can go in the cart: the single-learner plans and the Family plans (2 and 3–5 children). The School plan is quoted. */
-const CART_PLANS = ['plan.pro', 'plan.elite', 'plan.genius', 'bulk.family', 'bulk.family_plus'];
+const CART_PLANS = ['plan.pro', 'plan.elite', 'plan.genius', 'plan.super', 'bulk.family', 'bulk.family_plus'];
 /** Cart plans that cover several children (checkout asks which children, and which child the TechKids courses are for). */
 const CART_FAMILY_PLANS = ['bulk.family', 'bulk.family_plus'];
 /** Student ages the pricing page's "Plan for" menu offers (PL-075). */
@@ -248,6 +248,9 @@ function cart_summary(int $months = 3): array
         }
     }
     $plan = null;
+    if ($c['plan'] !== null && !in_array($months, billing_plan_terms($c['plan']), true)) {
+        $months = billing_plan_terms($c['plan'])[0];   // PL-083: an annual-only plan (Super) is priced for 12 months
+    }
     if ($c['plan'] !== null && in_array($months, billing_terms(), true)) {
         $p = billing_price($c['plan'], $months, in_array($c['plan'], CART_FAMILY_PLANS, true) ? null : $c['for']['level']);   // PL-080: priced for the class category
         $plan = $p ? ['code' => $c['plan'], 'name' => (string) $p['name'], 'months' => $months, 'amount' => (int) $p['amount_minor']] : null;

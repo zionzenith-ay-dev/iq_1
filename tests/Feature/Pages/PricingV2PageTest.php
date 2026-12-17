@@ -29,6 +29,11 @@ final class PricingV2PageTest extends PageTestCase
         if (!db_available()) {
             return;   // prices come from the price book
         }
+        $this->assertStringContainsString('name="plan" value="plan.super"', $html, 'PL-083: Super goes in the cart');
+        $this->assertStringContainsString('data-money="34925000"', $html, 'Super at its annual price');
+        if (!db_available()) {
+            return;
+        }
         foreach (['el', 'jr', 'sr', 'al'] as $lv) {
             $this->assertStringContainsString('id="pv2-lv-' . $lv . '"', $html);
             foreach ([3, 6, 12] as $n) {

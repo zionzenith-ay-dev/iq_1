@@ -20,9 +20,13 @@ dashboard_page('/parent/billing', function (array $user): void {
       <div class="child-card__body"><h3><?= e($c['display_name']) ?></h3>
         <p class="muted"><?= e(t('billing.current_plan')) ?>: <strong><?= e($plan['name']) ?></strong><?= $plan['expires_at'] ? ' · ' . e(t('billing.until', ['date' => format_date($plan['expires_at'])])) : '' ?></p></div>
       <div class="child-card__actions">
-        <?php foreach ($plans as $p): $three = catalog_price($p, 'month', 3); ?>
-          <a class="btn btn--<?= $p['tier'] === $plan['tier'] ? 'primary' : 'secondary' ?> btn--sm" href="/checkout?type=plan&amp;code=<?= e($p['code']) ?>&amp;months=3&amp;learner[]=<?= e($c['id']) ?>">
-            <?= e(($p['tier'] === $plan['tier'] ? t('billing.renew') . ' ' : '') . $p['name']) ?> · <?= t_money('billing.from', ['amount' => (int) ($three['amount_minor'] ?? 0)]) ?></a>
+        <?php foreach ($plans as $p):
+            $m = billing_plan_terms($p['code'])[0];   // PL-083: Super is sold for 12 months only
+            $three = catalog_price($p, 'month', $m);
+            $annual = in_array($p['code'], BILLING_ANNUAL_PLANS, true) || in_array($plan['product'], BILLING_ANNUAL_PLANS, true);
+            $same = $annual ? $p['code'] === $plan['product'] : $p['tier'] === $plan['tier']; ?>
+          <a class="btn btn--<?= $same ? 'primary' : 'secondary' ?> btn--sm" href="/checkout?type=plan&amp;code=<?= e($p['code']) ?>&amp;months=<?= e($m) ?>&amp;learner[]=<?= e($c['id']) ?>">
+            <?= e(($same ? t('billing.renew') . ' ' : '') . $p['name']) ?> · <?= t_money('billing.from', ['amount' => (int) ($three['amount_minor'] ?? 0)]) ?></a>
         <?php endforeach; ?>
       </div>
     </article>

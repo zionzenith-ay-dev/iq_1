@@ -56,7 +56,19 @@ function billing_price(string $code, int $months, ?string $level = null): ?array
 /** Learner plans that can be bought at checkout. */
 function billing_plan_codes(): array
 {
-    return ['plan.pro', 'plan.elite', 'plan.genius', 'bulk.family', 'bulk.family_plus'];
+    return ['plan.pro', 'plan.elite', 'plan.genius', 'plan.super', 'bulk.family', 'bulk.family_plus'];
+}
+
+/** PL-083: plans sold for one term only (Super is annual: 12 months). */
+const BILLING_ANNUAL_PLANS = ['plan.super'];
+
+/**
+ * The terms (months) a plan can be bought for: 12 only for an annual plan, otherwise every term in config.
+ * @return list<int>
+ */
+function billing_plan_terms(?string $code): array
+{
+    return $code !== null && in_array($code, BILLING_ANNUAL_PLANS, true) ? [12] : array_map('intval', billing_terms());
 }
 
 /**
@@ -477,7 +489,8 @@ function billing_fulfil_line(array $invoice, array $line): array
             }
             db_exec("INSERT INTO bil_entitlements (id, org_id, learner_id, feature, limits, source, invoice_id, starts_at, expires_at) VALUES (?, ?, ?, 'plan', ?, 'purchase', ?, ?, ?)",
                 [uuid7(), $invoice['org_id'], $line['learner_id'], json_encode(['product' => $product['code'], 'name' => $product['name'], 'tier' => $tier,
-                 'modules' => $features['modules'] ?? [], 'tutor_subjects' => !empty($features['tutor_subjects']), 'monthly_revenue_minor' => $monthly]), $invoice['id'], $start, $end]);
+                 'modules' => $features['modules'] ?? [], 'tutor_subjects' => !empty($features['tutor_subjects']), 'all_levels' => !empty($features['studymate.all_levels']),   // PL-083: Super opens every class category
+                 'monthly_revenue_minor' => $monthly]), $invoice['id'], $start, $end]);
             $subId = uuid7();
             db_exec("INSERT INTO bil_subscriptions (id, org_id, status, provider, provider_ref, current_period_start, current_period_end) VALUES (?, ?, 'active', ?, ?, ?, ?)",
                 [$subId, $invoice['org_id'], billing_invoice_provider($invoice['id']), $invoice['checkout_ref'], $start, $end]);
@@ -532,20 +545,23 @@ function learner_plan(?string $learnerId): array
     static $free = null;
     $free ??= (function (): array {
         $f = db_one("SELECT features FROM cat_products WHERE code = 'plan.free'");
-        return ['tier' => 'free', 'name' => 'Free', 'product' => 'plan.free', 'modules' => (json_decode((string) ($f['features'] ?? '{}'), true)['modules'] ?? []), 'tutor_subjects' => false, 'expires_at' => null];
+        return ['tier' => 'free', 'name' => 'Free', 'product' => 'plan.free', 'modules' => (json_decode((string) ($f['features'] ?? '{}'), true)['modules'] ?? []), 'tutor_subjects' => false, 'all_levels' => false, 'expires_at' => null];
     })();
     if ($learnerId === null) {
         return $free;
     }
     $best = $free;
+    $allLevels = false;   // PL-083: any running plan with all_levels (Super) opens every StudyMate class category
     foreach (db_all("SELECT limits, expires_at FROM bil_entitlements WHERE learner_id = ? AND feature = 'plan' AND starts_at <= UTC_TIMESTAMP(3) AND (expires_at IS NULL OR expires_at > UTC_TIMESTAMP(3))", [$learnerId]) as $e) {
         $l = json_decode((string) $e['limits'], true) ?: [];
         $tier = (string) ($l['tier'] ?? 'pro');
+        $allLevels = $allLevels || !empty($l['all_levels']);
         if (BILLING_TIER_RANK[$tier] > BILLING_TIER_RANK[$best['tier']] || ($tier === $best['tier'] && $e['expires_at'] > $best['expires_at'])) {
             $best = ['tier' => $tier, 'name' => (string) ($l['name'] ?? ucfirst($tier)), 'product' => (string) ($l['product'] ?? ''), 'modules' => (array) ($l['modules'] ?? []),
-                     'tutor_subjects' => !empty($l['tutor_subjects']), 'expires_at' => $e['expires_at']];
+                     'tutor_subjects' => !empty($l['tutor_subjects']), 'all_levels' => false, 'expires_at' => $e['expires_at']];
         }
     }
+    $best['all_levels'] = $allLevels;
     // A plan bought from a later start date (renewal) extends the same plan: report the furthest expiry.
     if ($best['tier'] !== 'free') {
         $furthest = db_one("SELECT MAX(expires_at) AS e FROM bil_entitlements WHERE learner_id = ? AND feature = 'plan' AND JSON_VALUE(limits, '$.product') = ? AND expires_at > UTC_TIMESTAMP(3)", [$learnerId, $best['product']]);

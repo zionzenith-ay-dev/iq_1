@@ -9,6 +9,7 @@
  * plans (templates/partials/group-builder.php → /handlers/group-plan → /group-plan). /pricing keeps every fee table.
  * PL-082: Elite is Recommended and Genius Special; the builder starts closed; a Super plan footnote (reserved, $250 a
  * year, every class category) under the plans; the add-ons are also in one modal with an accordion list.
+ * PL-083: "Choose Super" adds plan.super to the cart (annual only: checkout offers 12 months alone).
  * Roles: public · Step 0.6 · Spec: docs/billing.md §1
  */
 declare(strict_types=1);
@@ -102,12 +103,22 @@ public_page(['key' => 'pricing', 'title' => t('pricingv2.meta.title'), 'descript
     <div class="pv2-super__head">
       <p class="pv2-super__eyebrow"><?= icon('star') ?> <?= e($sp['eyebrow']) ?></p>
       <h2 id="pv2-super"><?= e($sp['name']) ?></h2>
-      <p class="pv2-super__price"><strong><?= e($sp['price']) ?></strong> <span><?= e($sp['period']) ?></span></p>
+      <?php $superPrice = site_safe(fn () => billing_price('plan.super', 12), null);   // PL-083: annual only ?>
+      <p class="pv2-super__price"><strong><?= $superPrice !== null ? money_html((int) $superPrice['amount_minor']) : e($sp['price']) ?></strong> <span><?= e($sp['period']) ?></span></p>
     </div>
     <div class="pv2-super__body">
       <p><?= e($sp['text']) ?></p>
       <ul><?php foreach ($sp['points'] as $pt): ?><li><?= icon('check') ?> <?= e($pt) ?></li><?php endforeach; ?></ul>
-      <p class="pv2-super__cta"><a class="btn btn--light" href="/contact?topic=super-plan"><?= e($sp['cta']) ?></a> <small><?= e($sp['note']) ?></small></p>
+      <?php if ($shop && $superPrice !== null): ?>
+      <form class="pv2-super__cta" method="post" action="/handlers/cart"><?= csrf_field() ?>
+        <input type="hidden" name="action" value="plan"><input type="hidden" name="plan" value="plan.super"><input type="hidden" name="return" value="/cart">
+        <button class="btn btn--light" type="submit"><?= e($sp['cta']) ?></button> <small><?= e($sp['note']) ?></small>
+      </form>
+      <?php elseif ($shop): ?>
+      <p class="pv2-super__cta"><a class="btn btn--light" href="/contact?topic=super-plan"><?= e($sp['ask']) ?></a></p>
+      <?php else: ?>
+      <p class="pv2-super__cta pv2-card__ask"><?= e(t('billing.ask_parent')) ?></p>
+      <?php endif; ?>
     </div>
   </aside>
   </div>

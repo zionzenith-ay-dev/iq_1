@@ -177,3 +177,13 @@ INSERT INTO bil_group_discounts (id, kind, min_learners, discount_bps) VALUES ('
 INSERT INTO bil_group_discounts (id, kind, min_learners, discount_bps) VALUES ('6cad7a0f-3b23-5dd8-9a5d-f577f37cc9e1', 'family', 3, 1500) ON DUPLICATE KEY UPDATE discount_bps = VALUES(discount_bps);
 INSERT INTO bil_group_discounts (id, kind, min_learners, discount_bps) VALUES ('e5ec1269-54d5-5864-88e0-a3ba7a0b0267', 'school', 6, 2000) ON DUPLICATE KEY UPDATE discount_bps = VALUES(discount_bps);
 INSERT INTO bil_group_discounts (id, kind, min_learners, discount_bps) VALUES ('7d6d91c3-8239-53b9-9254-b7452415b8b5', 'school', 50, 2500) ON DUPLICATE KEY UPDATE discount_bps = VALUES(discount_bps);
+
+-- ---------------------------------------------------------------------------------------------------------------
+-- PL-083 (2026-12-17): Super, a reserved plan for one student. Everything in Genius (tier genius) plus every StudyMate
+-- class category, Elementary 1 to A-Level ("studymate.all_levels"), so the student can learn freely between them.
+-- Annual only: one 12-month price and no 3- or 6-month rows, so checkout offers 12 months alone. $250 at the
+-- config/currency.php rate of 1,397 naira per dollar = NGN 349,250.
+INSERT INTO cat_products (id, code, kind, tier, name, min_learners, max_learners, features, sort_order, active) VALUES ('4a271c99-2114-5716-bfc3-dab46020343c', 'plan.super', 'plan', 'genius', 'Super', NULL, NULL, '{"studymate.subjects": "all", "studymate.all_levels": true, "techkids.tier": "genius", "examprep.mocks_per_month": null, "ai.hints_per_day": 500, "price_lock_months": 12, "modules": {"studymate": "full", "examprep": "full", "mindgames": "full", "olympiad": "all"}, "tutor_subjects": true, "tutoring_discount_bps": 1000}', 45, 1)
+  ON DUPLICATE KEY UPDATE kind = VALUES(kind), tier = VALUES(tier), name = VALUES(name), min_learners = VALUES(min_learners), max_learners = VALUES(max_learners), features = VALUES(features), sort_order = VALUES(sort_order), active = VALUES(active);
+INSERT INTO cat_prices (id, product_id, region_code, currency, amount_minor, billing_interval, interval_count, unit, discount_bps, active_from) VALUES ('c385ebde-506a-5325-9cec-6cb8722a8d7d', '4a271c99-2114-5716-bfc3-dab46020343c', 'NG', 'NGN', 34925000, 'month', 12, 'learner', 0, '2026-12-17 00:00:00')
+  ON DUPLICATE KEY UPDATE amount_minor = VALUES(amount_minor), unit = VALUES(unit), discount_bps = VALUES(discount_bps);

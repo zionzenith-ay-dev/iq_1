@@ -815,7 +815,7 @@ return [
         'eyebrow' => 'Cart', 'title' => 'Your cart', 'lead' => 'Check what you picked, add a StudyMate + MindGames plan if you like, then pay for everything in one checkout.',
         'courses' => 'TechKids courses', 'course_note' => 'One-off fee per learner · yours to keep', 'remove' => 'Remove',
         'plan_title' => 'Add a plan (optional)', 'plan_lead' => 'A plan covers StudyMate and MindGames. Prices below are for 3 months; choose 3, 6 or 12 months at checkout.',
-        'plan_none' => 'No plan, just the courses', 'plan_save' => 'Update plan', 'plan_in_cart' => '{plan} plan, 3 months',
+        'plan_none' => 'No plan, just the courses', 'plan_save' => 'Update plan', 'plan_in_cart' => '{plan} plan, {months} months',
         'summary' => 'Summary', 'total' => 'Total', 'checkout' => 'Continue to checkout', 'clear' => 'Empty cart',
         'checkout_note' => 'Next: sign in or create a free parent account, add your child, choose who it is for, then pay securely with Paystack. You come straight back to checkout.', 'free_title' => 'Not ready to pay?', 'free_text' => 'Start free: StudyMate outlines and 5 MindGames a week. Your cart is kept.', 'free_cta' => 'Continue free',
         'edit' => 'Edit cart', 'added' => '{course} is in your cart.', 'removed' => '{course} was removed from your cart.',
