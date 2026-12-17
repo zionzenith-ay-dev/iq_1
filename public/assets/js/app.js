@@ -194,3 +194,27 @@
     }
   });
 })();
+
+/* Share menu (PL-082): the phone's share sheet when there is one, and Copy link. */
+(function () {
+  'use strict';
+  document.querySelectorAll('[data-share]').forEach(function (b) {
+    if (!navigator.share) { return; }
+    b.hidden = false;
+    b.addEventListener('click', function () {
+      navigator.share({ title: b.getAttribute('data-share-title') || document.title, url: b.getAttribute('data-share-url') || location.href }).catch(function () {});
+    });
+  });
+})();
+
+/* Copy-to-clipboard for share links on public pages (data-copy next to data-copy-source). */
+(function () {
+  'use strict';
+  document.querySelectorAll('[data-copy]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var src = b.parentNode.querySelector('[data-copy-source]');
+      if (!src || !navigator.clipboard) { return; }
+      navigator.clipboard.writeText(src.textContent.trim()).then(function () { b.textContent = b.getAttribute('data-copied-label') || 'Copied'; });
+    });
+  });
+})();

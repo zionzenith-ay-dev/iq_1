@@ -32,7 +32,7 @@ return [
     ],
     'footer' => [
         'products' => 'Products', 'company' => 'Company', 'qfit' => 'Q-fit Academy', 'curriculum' => 'Curriculum', 'new' => 'New', 'faq' => 'FAQ', 'contact_cta' => 'Send us a message', 'legal' => 'Legal',
-        'about' => 'About', 'careers' => 'Careers', 'contact' => 'Contact', 'blog' => 'Blog', 'how' => 'How it works',
+        'about' => 'About', 'careers' => 'Careers', 'contact' => 'Contact', 'blog' => 'Blog', 'study_forum' => 'Study Forum', 'specialists' => 'Specialists', 'how' => 'How it works',
         'help_centre' => 'Help centre', 'status' => 'Service status', 'changelog' => "What's new",
         'terms' => 'Terms', 'privacy' => 'Privacy', 'cookies' => 'Cookies', 'children_privacy' => "Children's privacy",
         'refunds' => 'Refunds', 'acceptable_use' => 'Acceptable use',
@@ -81,4 +81,9 @@ return [
         'offline_wait' => 'You are offline. Your notes are kept on this device; send them when you are back online.', 'back_online' => 'Back online — you can send now.',
     ],
     'open' => 'Open',
+    // PL-082: share button (templates/partials/share.php)
+    'share' => [
+        'button' => 'Share', 'native' => 'Share…', 'copy' => 'Copy link', 'copied' => 'Copied',
+        'whatsapp' => 'WhatsApp', 'x' => 'X (Twitter)', 'facebook' => 'Facebook', 'linkedin' => 'LinkedIn', 'email' => 'Email',
+    ],
 ];

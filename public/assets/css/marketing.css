@@ -1415,7 +1415,14 @@
 .cur-tabs a:hover { background: var(--c-surface-2); }
 .cur-tabs a[aria-current="page"] { background: var(--c-bg); color: var(--c-primary-strong); box-shadow: 0 1px 4px rgb(15 23 42 / .14); }
 .cur-tabs .icon { width: 18px; height: 18px; }
-.cur-pick { display: grid; gap: .4rem; margin: 0 0 var(--sp-5); }
+.cur-pick { display: grid; gap: var(--sp-3); margin: 0 0 var(--sp-5); }
+/* PL-082: each filter bar has its own colour — class in StudyMate blue, subject in TechKids green */
+.cur-bar { padding: var(--sp-3) var(--sp-4) var(--sp-2); border-radius: var(--radius); border: 1px solid var(--cur-bar-edge); background: var(--cur-bar-bg); }
+.cur-bar--class { --cur-bar-bg: linear-gradient(120deg, color-mix(in srgb, var(--c-studymate) 16%, var(--c-surface)), color-mix(in srgb, var(--c-studymate) 6%, var(--c-surface))); --cur-bar-edge: color-mix(in srgb, var(--c-studymate) 35%, transparent); }
+.cur-bar--subject { --cur-bar-bg: linear-gradient(120deg, color-mix(in srgb, var(--c-techkids) 16%, var(--c-surface)), color-mix(in srgb, var(--c-mindgames) 8%, var(--c-surface))); --cur-bar-edge: color-mix(in srgb, var(--c-techkids) 35%, transparent); }
+.cur-bar .cur-pick__label { display: flex; align-items: center; gap: .35rem; margin: 0 0 var(--sp-2); color: var(--c-text); }
+.cur-bar .cur-pick__label .icon { width: 1rem; height: 1rem; }
+.cur-bar .cur-pills { margin-bottom: var(--sp-2); }
 .cur-pick__label { margin: var(--sp-2) 0 0; font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--c-muted); }
 .cur-pills { display: flex; flex-wrap: wrap; gap: .45rem; margin: 0 0 var(--sp-3); padding: 0; list-style: none; }
 .cur-pill { display: inline-block; padding: .45rem .95rem; border: 1px solid var(--c-border); border-radius: var(--radius-pill); background: var(--c-bg); color: var(--c-text); font-size: .92rem; font-weight: 600; text-decoration: none; transition: border-color .15s var(--ease), background .15s var(--ease); }
@@ -1467,3 +1474,60 @@
 .cur-cta { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--sp-3); margin: var(--sp-6) 0 0; }
 :root[data-theme="dark"] .cur-level__code { color: #0f1115; }
 :root[data-theme="dark"] .cur-track--extreme .cur-level__code { background: #f3f4f6; }
+.cur-share { display: flex; justify-content: center; margin-top: var(--sp-3); }
+.cur-share .share__menu { left: 50%; right: auto; transform: translateX(-50%); }
+
+/* Invite page (PL-082, public/invite.php) */
+.inv__heading { margin: var(--sp-6) 0 var(--sp-3); font-size: 1.1rem; text-align: center; }
+.inv__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: var(--sp-4); margin: 0; padding: 0; list-style: none; }
+.inv-card { --inv: var(--c-primary-strong); display: flex; flex-direction: column; gap: var(--sp-2); padding: var(--sp-5); border: 1px solid var(--c-border); border-top: 4px solid var(--inv); border-radius: var(--radius); background: var(--c-surface); }
+.inv-card h3 { margin: 0; }
+.inv-card .btn { align-self: flex-start; margin-top: auto; }
+.inv-card__icon { display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: 12px; background: color-mix(in srgb, var(--inv) 14%, var(--c-surface)); color: var(--inv); }
+.inv-card__icon .icon { width: 22px; height: 22px; }
+.inv-card__tag { margin: 0; font-weight: 700; color: var(--inv); }
+.inv__grid--priority .inv-card { background: linear-gradient(160deg, color-mix(in srgb, var(--inv) 10%, var(--c-surface)), var(--c-surface) 60%); box-shadow: 0 10px 28px rgb(0 0 0 / .08); }
+.inv-card--studymate { --inv: var(--c-studymate); } .inv-card--mindgames { --inv: var(--c-mindgames); } .inv-card--techkids { --inv: var(--c-techkids); }
+.inv-card--resources { --inv: var(--c-resources); } .inv-card--ednet { --inv: var(--c-ednet); }
+
+/* PL-082: Genius "Special" badge */
+.pv2-card--special { border-color: #7c3aed; box-shadow: 0 12px 32px rgb(124 58 237 / .18); }
+.pv2-card__badge--special { display: inline-flex; align-items: center; gap: .25rem; background: linear-gradient(90deg, #7c3aed, #db2777); color: #fff; }
+.pv2-card__badge--special .icon { width: .8rem; height: .8rem; }
+
+/* PL-082: Super plan footnote under the plans — a dark, gold-edged band */
+.pv2-super { display: grid; grid-template-columns: minmax(200px, 1fr) 2fr; gap: var(--sp-5); align-items: center; margin: var(--sp-6) 0 0; padding: var(--sp-5) var(--sp-6); border: 1px solid #f59e0b; border-radius: 20px; background: radial-gradient(120% 140% at 0% 0%, #312e81 0%, #1e1b4b 45%, #0f172a 100%); color: #f8fafc; box-shadow: 0 18px 40px rgb(15 23 42 / .28); }
+.pv2-super h2 { margin: .2rem 0; color: #fff; font-size: 2rem; }
+.pv2-super__eyebrow { display: inline-flex; align-items: center; gap: .3rem; margin: 0; padding: .15rem .65rem; border-radius: 999px; background: rgb(245 158 11 / .18); color: #fcd34d; font-size: .72rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.pv2-super__eyebrow .icon { width: .85rem; height: .85rem; }
+.pv2-super__price { margin: 0; }
+.pv2-super__price strong { font-size: 1.9rem; color: #fcd34d; }
+.pv2-super__price span { color: #cbd5e1; font-size: .9rem; }
+.pv2-super__body p { margin: 0 0 var(--sp-3); color: #e2e8f0; }
+.pv2-super__body ul { display: flex; flex-wrap: wrap; gap: .4rem .9rem; margin: 0 0 var(--sp-3); padding: 0; list-style: none; }
+.pv2-super__body li { display: inline-flex; align-items: center; gap: .3rem; font-weight: 600; }
+.pv2-super__body li .icon { width: 1rem; height: 1rem; color: #fcd34d; }
+.pv2-super__cta { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; }
+.pv2-super__cta small { color: #cbd5e1; }
+@media (max-width: 720px) { .pv2-super { grid-template-columns: 1fr; padding: var(--sp-5); } }
+
+/* PL-082: add-ons in one modal, as an accordion list */
+.pv2-addons__more { display: flex; justify-content: center; margin: var(--sp-5) 0 0; }
+#pv2-addons-modal[open] > .modal__panel { width: min(94vw, 720px); }
+.pv2-acc { display: grid; gap: .5rem; }
+.pv2-acc__lead { margin: 0 0 .3rem; color: var(--c-muted); }
+.pv2-acc__item { border: 1px solid var(--c-border); border-left: 4px solid var(--c-primary-strong); border-radius: 12px; background: var(--c-surface); }
+.pv2-acc__item[open] { border-left-color: #7c3aed; background: var(--c-surface-2); }
+.pv2-acc__item > summary { display: flex; align-items: center; gap: .7rem; padding: .7rem .9rem; cursor: pointer; list-style: none; }
+.pv2-acc__item > summary::-webkit-details-marker { display: none; }
+.pv2-acc__name { display: grid; flex: 1; }
+.pv2-acc__name small { color: var(--c-muted); }
+.pv2-acc__chev { width: 18px; height: 18px; color: var(--c-muted); transition: transform .2s; }
+.pv2-acc__item[open] .pv2-acc__chev { transform: rotate(180deg); }
+.pv2-acc__body { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .6rem; padding: 0 .9rem .8rem 3.6rem; }
+.pv2-acc__body p { margin: 0; flex: 1 1 260px; }
+@media (max-width: 560px) { .pv2-acc__body { padding-left: .9rem; } }
+/* PL-082: the Family & school sidebar starts closed, so its button is coloured to be found */
+.gp:not([open]) .gp__toggle { border-radius: 14px; background: linear-gradient(160deg, #7c3aed, #4f46e5); color: #fff; }
+.gp:not([open]) .gp__toggle .icon { color: #fff; }
+.gp:not([open]) { border-top-width: 1px; }

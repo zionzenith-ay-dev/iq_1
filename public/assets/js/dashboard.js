@@ -95,3 +95,15 @@ window.IQS = window.IQS || {};
     try { window.localStorage.setItem(key, rail.open ? '0' : '1'); } catch (e) { /* private mode */ }
   });
 })();
+
+/* Share menu (PL-082): the phone's share sheet when there is one, and Copy link. */
+(function () {
+  'use strict';
+  document.querySelectorAll('[data-share]').forEach(function (b) {
+    if (!navigator.share) { return; }
+    b.hidden = false;
+    b.addEventListener('click', function () {
+      navigator.share({ title: b.getAttribute('data-share-title') || document.title, url: b.getAttribute('data-share-url') || location.href }).catch(function () {});
+    });
+  });
+})();

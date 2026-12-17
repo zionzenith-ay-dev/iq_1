@@ -35,14 +35,19 @@ final class CurriculumPageTest extends PageTestCase
         $this->assertStringContainsString('Black belt', $ninja);
     }
 
-    public function test_footer_link_after_qfit_and_public_url(): void
+    public function test_footer_links_and_public_url(): void
     {
         $html = $this->page('/')['html'];
         $footer = substr($html, (int) strpos($html, '<footer'));
         $q = strpos($footer, 'href="/q-fit-academy"');
         $c = strpos($footer, 'href="/curriculum"');
         $this->assertNotFalse($c);
-        $this->assertGreaterThan($q, $c, 'Curriculum comes right after Q-fit Academy');
+        $this->assertLessThan($q, $c, 'PL-082: Q-fit Academy is the last Products link');
+        $products = substr($footer, 0, (int) strpos($footer, 'aria-label="Services"'));
+        $this->assertSame(strrpos($products, '<li>'), strrpos(substr($products, 0, $q), '<li>'), 'nothing after Q-fit Academy in Products');
+        $this->assertStringContainsString('href="/learn/studybox?tab=forum"', $footer, 'Study Forum replaces Blog');
+        $this->assertStringNotContainsString('href="/blog"', $footer);
+        $this->assertStringContainsString('href="/ednet#specialists"', $footer, 'Specialists in Services');
         $this->assertContains('/curriculum', site_public_urls());
     }
 }

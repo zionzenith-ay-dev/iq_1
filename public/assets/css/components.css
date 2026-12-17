@@ -510,3 +510,19 @@ a.card:hover { border-color: var(--c-primary); }
 .mod-quote { margin: var(--sp-2) 0; padding: var(--sp-3); border-left: 4px solid var(--c-border); background: var(--c-surface-2); border-radius: var(--radius-sm); white-space: normal; }
 /* Developer-only error detail on the 500 page (APP_DEBUG on local and staging, PL-078) */
 .error-detail { margin: var(--sp-4) 0 var(--sp-2); padding: var(--sp-3); border: 1px solid var(--c-border); border-radius: 12px; background: var(--c-surface-2); color: var(--c-text); font-size: .85rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+
+/* Share button (PL-082, templates/partials/share.php): a small menu under the button. */
+.share { position: relative; display: inline-block; }
+.share > summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: .4rem; }
+.share > summary::-webkit-details-marker { display: none; }
+.share > summary .icon { width: 1rem; height: 1rem; }
+.share__menu { position: absolute; z-index: 30; top: calc(100% + 6px); right: 0; width: min(320px, 86vw); padding: var(--sp-3); border: 1px solid var(--c-border); border-radius: var(--radius); background: var(--c-surface); box-shadow: 0 12px 32px rgb(0 0 0 / .16); text-align: left; }
+.share__native { display: flex; align-items: center; gap: .4rem; width: 100%; margin: 0 0 var(--sp-2); padding: .5rem .7rem; border: 0; border-radius: var(--radius-sm); background: var(--c-primary-strong); color: var(--c-primary-ink); font: inherit; font-weight: 600; cursor: pointer; }
+.share__native[hidden] { display: none; }
+.share__list { display: grid; grid-template-columns: 1fr 1fr; gap: .25rem; margin: 0 0 var(--sp-2); padding: 0; list-style: none; }
+.share__list a { display: block; padding: .4rem .6rem; border-radius: var(--radius-sm); color: var(--c-text); font-size: .9rem; text-decoration: none; }
+.share__list a:hover, .share__list a:focus-visible { background: var(--c-surface-2); }
+.share__copy { display: flex; gap: .4rem; align-items: center; margin: 0; }
+.share__url { flex: 1; min-width: 0; padding: .35rem .5rem; border: 1px solid var(--c-border); border-radius: var(--radius-sm); background: var(--c-surface-2); font-size: .78rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.share__copy .btn { display: inline-flex; align-items: center; gap: .3rem; white-space: nowrap; }
+.share__copy .icon { width: .9rem; height: .9rem; }

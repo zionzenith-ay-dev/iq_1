@@ -29,6 +29,8 @@ public_page(['key' => 'curriculum', 'title' => t('curriculum.meta.title'), 'desc
     <p class="pv2-eyebrow"><?= e(t("$c.eyebrow")) ?></p>
     <h1><?= e(t("$c.title")) ?></h1>
     <p class="pv2-lead"><?= e(t("$c.lead")) ?></p>
+    <?php $q = $tab === 'mindgames' ? ['tab' => 'mindgames', 'game' => $game] : array_filter(['class' => $classKey, 'subject' => $subjectCode]); ?>
+    <div class="cur-share"><?php view('partials/share', ['url' => url($url($q)), 'title' => t("$c.share_title")]); ?></div>
   </header>
 
   <nav class="cur-tabs" aria-label="<?= e(t("$c.tabs")) ?>">
@@ -38,15 +40,19 @@ public_page(['key' => 'curriculum', 'title' => t('curriculum.meta.title'), 'desc
 
   <?php if ($tab === 'studymate'): ?>
   <div class="cur-pick">
-    <p class="cur-pick__label" id="cur-class"><?= e(t("$c.class")) ?></p>
-    <ul class="cur-pills" aria-labelledby="cur-class">
-      <?php foreach ($classes as $k => $cl): ?><li><a class="cur-pill" href="<?= e($url(['class' => $k])) ?>"<?= $k === $classKey ? ' aria-current="true"' : '' ?>><?= e($cl['label']) ?></a></li><?php endforeach; ?>
-    </ul>
+    <div class="cur-bar cur-bar--class">
+      <p class="cur-pick__label" id="cur-class"><?= icon('users') ?> <?= e(t("$c.class")) ?></p>
+      <ul class="cur-pills" aria-labelledby="cur-class">
+        <?php foreach ($classes as $k => $cl): ?><li><a class="cur-pill" href="<?= e($url(['class' => $k])) ?>"<?= $k === $classKey ? ' aria-current="true"' : '' ?>><?= e($cl['label']) ?></a></li><?php endforeach; ?>
+      </ul>
+    </div>
     <?php if ($subjects !== []): ?>
-    <p class="cur-pick__label" id="cur-subject"><?= e(t("$c.subject")) ?></p>
-    <ul class="cur-pills" aria-labelledby="cur-subject">
-      <?php foreach ($subjects as $s): ?><li><a class="cur-pill cur-pill--subject" href="<?= e($url(['class' => $classKey, 'subject' => $s['code']])) ?>"<?= $s['code'] === $subjectCode ? ' aria-current="true"' : '' ?>><?= e($s['name']) ?></a></li><?php endforeach; ?>
-    </ul>
+    <div class="cur-bar cur-bar--subject">
+      <p class="cur-pick__label" id="cur-subject"><?= icon('book') ?> <?= e(t("$c.subject")) ?></p>
+      <ul class="cur-pills" aria-labelledby="cur-subject">
+        <?php foreach ($subjects as $s): ?><li><a class="cur-pill cur-pill--subject" href="<?= e($url(['class' => $classKey, 'subject' => $s['code']])) ?>"<?= $s['code'] === $subjectCode ? ' aria-current="true"' : '' ?>><?= e($s['name']) ?></a></li><?php endforeach; ?>
+      </ul>
+    </div>
     <?php endif; ?>
   </div>
 

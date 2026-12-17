@@ -61,4 +61,5 @@ return [
     'admin_view_public' => 'View public page',
     'admin_error' => 'That could not be saved. Check the class and subject and try again.',
     'admin_off_note' => 'This subject is switched off: learners and the public page do not show it.',
+    'share_title' => 'IQSkool curriculum: every topic by class and term',
 ];
