@@ -5,6 +5,17 @@
 
 ## Unreleased
 
+### Added (PL-081)
+- /curriculum (footer, Products): every StudyMate topic by class and term, and the MindGames curricula (Chess 7 professional + 5 extreme levels, the licensed word-board game, IQ Ninja belts).
+- /admin/curriculum: switch subjects on/off and move or hide topics per class (migration 257 `cur_topic_settings`).
+- A Studybox box with a count in the learner top bar (Planner, My Diary, Capacity Builder, Study Forum, Roadmap).
+- ExamPrep: Set date for the next mock, Standard/Advanced/Genius/Super-kid levels with their own questions (`ep_items`), and one End-of-term mock card chosen by the learner's class and term.
+
+### Changed (PL-081)
+- ExamPrep: one self-started mock per calendar month.
+- Learner sidebar: Chess, IQ-Word, IQ Ninja and Olympiad (with the weekly league) are their own MindGames links.
+- /pricing (v1) is kept for reference in the developer dashboard; site links and the sitemap use /pricing-v2.
+
 ### Added (PL-080)
 - /pricing-v2 is live: Free, Pro, Elite and Genius priced per class category from the price book, with a collapsible Family & school builder in the right sidebar (per-student plan and add-ons, group discounts) and a review-and-pay page (/group-plan).
 - Payment-ready group subscriptions (migration 256): group plans, members, add-ons, discounts, USD transfer accounts (Grey, Cleva) for finance, and `bil_subscriptions.group_plan_id`. Paystack or Flutterwave online, or a USD invoice confirmed by finance.

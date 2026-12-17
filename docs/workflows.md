@@ -69,7 +69,7 @@ Report or AI flag → triage → DSL (≤ 1 h for risk of harm) → action → r
 
 Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ planned. Details per page: [page-features.md](./page-features.md).
 
-### Public, sign-in and checkout (84)
+### Public, sign-in and checkout (85)
 
 | | URL | Who | What it is for |
 |---|---|---|---|
@@ -94,6 +94,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/courses` | parent, teacher, tutor, school | Course catalogue: EdNet short courses for educators, parents, school leaders, children's homes, special-needs carers and managers, with my progress and CPD hours |
 | ✅ | `/courses/course` | parent, teacher, tutor, school | Course page: outcomes, lessons with progress, enrol or continue, certificate; without access, an "Add to cart" box (3, 6 or 12 months, PL-070) |
 | ✅ | `/courses/lesson` | parent, teacher, tutor, school | Course lesson: content, activity, reflection, practicum (what you did) and a three-question check |
+| ✅ | `/curriculum` | public | Curriculum: every StudyMate subject for a chosen class, term by term and topic by topic (the subject diary, sm_diary(), with the admin Curriculum manager's settings applied), and the MindGames level paths: Chess (7 professional + 5 extreme levels), Scrabble® (licensed) and IQ Ninja |
 | ✅ | `/dev` | public | Developer dashboard, overview page: machine facts at a glance, one-click demo sign-in, demo credentials, walkthroughs and the user guides |
 | ✅ | `/dev/environment` | public | Developer dashboard: Environment and commands |
 | ✅ | `/dev/guides` | public | Developer dashboard: user guides |
@@ -354,7 +355,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/sponsor/prizes` | sponsor | Olympiad prizes: the sponsor's prizes by contest with value, status and the winner's public name |
 | ✅ | `/sponsor/seats` | sponsor | Funded seats: Pro seats the sponsor pays for in each school or club, with how many are in use |
 
-### Staff (60)
+### Staff (61)
 
 | | URL | Who | What it is for |
 |---|---|---|---|
@@ -370,6 +371,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/admin/audit` | admin | Audit log: search by action, person, target and period |
 | ✅ | `/admin/broadcasts` | admin | Broadcasts: announcements to an audience's notification centre, now or scheduled |
 | ✅ | `/admin/catalog` | admin | Price book: current price of every product and term; changes start now and keep price history |
+| ✅ | `/admin/curriculum` | admin | Curriculum manager: for a chosen class (Elementary class group or category) and subject, every topic with its term in the subject diary |
 | ✅ | `/admin/data-requests` | admin | Data requests: deletions waiting with deadlines, erase or cancel; recent exports |
 | ✅ | `/admin/demo-pipeline` | admin | Demo pipeline: readiness checks for a demo, then the journey to walk |
 | ✅ | `/admin/ednet` | admin | EdNet administration: CPD course status, issued credentials (revoke), educator resources (publish or remove) |

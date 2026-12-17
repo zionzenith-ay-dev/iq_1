@@ -316,6 +316,39 @@
 
 ---
 
+#### PL-081 — Curriculum page and manager, MindGames curricula, Studybox box, MindGames sidebar, ExamPrep Set date, levels and end-of-term mock
+
+**Prompt (verbatim):**
+
+> Keep the v1 pricing page for reference purpose - in developer dashboard.
+>
+> now add the  curriculum page ( link in footer after Q-fit Academy  in products )for the public page as well as the admin dashboard to handle the curriculum for all subjects (all topics per subject for each selected class ). then  write the Mindgame Curriculum also (chess 7 professional levels + 5 extreme curriculum for extraordinary players ) then the "scrabble" curriculum (assume the licence is now available ) then do the same for the IQ Ninja also.  leave out the Olympiad (weekly or anuual as this is tournament by strict rules and officiating guide across all games )
+>
+> Add a box icon (with count) in learner top bar - dropdown for planner, My Diary, capacity building, study forum, roadmap
+>
+> learner sidebar - add mindgame, chess, IQ-word, IQNinja, Olympiad (weekly league & annual olympiad)
+>
+> ExamPrep - add the "Set Date" button next to  "About this exam" to set Mock date for students next attempt ( allow only 1 attempt per month ) then add dificulty level ( std, adv, genius, super-kid ) where the questions for each level will be different in the db . Also add just 1 card for the "end of term"  Mock Exam card (for student not in terminal classes - student class will determin the exam to take internally.
+
+**Interpretation and assumptions**
+- **Pricing v1 for reference:** /pricing stays reachable (noindex) and is listed with /pricing-v2 under "Reference pages" on the developer dashboard. General site links and the sitemap now point to /pricing-v2; deep links into /pricing sections (courses, resources, specialists) are kept.
+- **/curriculum** (footer, Products, after Q-fit Academy): a StudyMate tab with class pills (Primary 1–2, 3–4, 5–6, Junior Secondary, Senior Secondary, A-Level) and subject pills, showing every topic of the subject in three term columns with weeks; and a MindGames tab. Junior/Senior/A-Level topics are listed for the whole stage (the content has no per-year split yet).
+- **/admin/curriculum** (Catalogue): per class, switch subjects on/off and, per topic, move it to another term or hide it (new `cur_topic_settings`, migration 257). The public page, diary and lessons follow these settings. MindGames curricula are listed read-only (they are content files).
+- **MindGames curricula** in `content/mindgames/curriculum/`: Chess P1–P7 (professional, with rating bands) plus E1–E5 (extreme, for exceptional players); the licensed word-board game S1–S6 (the trademark name appears only in the language file, with a trademark line, as the licence is assumed); IQ Ninja belts N1–N7 across Q-Maths, Q-Code, word tiles and Word Grid. The Olympiad has no curriculum; the page says it runs under its own rules and officiating guide.
+- **Studybox box** in the learner top bar: a box icon with a count (today's planner items + open targets) and a dropdown to Planner, My Diary, Capacity Builder, Study Forum and Roadmap, each with its own count.
+- **Learner sidebar (MindGames):** MindGames, Chess, IQ-Word, IQ Ninja (with its games), Olympiad (with Weekly league and the Weekly Cup under it).
+- **ExamPrep:**
+  - **Set date** sits next to "About this exam" (and on the mocks page and the end-of-term card). The date must be on or after the date the next attempt opens and within a year (`ep_mock_plans`).
+  - **One attempt a month:** a learner can start one self-chosen mock per calendar month (an unfinished one can be resumed; mocks set by a school are exempt). The page shows when the next attempt opens.
+  - **Levels Standard, Advanced, Genius and Super-kid** draw different questions: Standard uses StudyMate practice; Advanced, Genius and Super-kid come from the new `ep_items` bank (Advanced imported from the topic quizzes; Genius and Super-kid written for Mathematics at Elementary, Junior and Senior Secondary). A level with fewer than 10 questions for the exam is shown as "Coming soon".
+  - **One End-of-term mock card** for learners not in a terminal class (not Primary 6, JSS 3, SS 3 or A-Level year 2). The class (from age and category) and the school term (Sep–Dec, Jan–Apr, May–Aug) choose the exam internally: 5 questions per live subject from that term's topics.
+
+**Verification:** new unit tests (Curriculum, ExamprepLevels) and the /curriculum page test; updated sidebar and pricing-link tests; auth-smoke checks for the monthly limit, Set date and a Genius mock; browser runs of /curriculum, /admin/curriculum, the Studybox box and the ExamPrep pages with axe; full check suite.
+
+**Outputs:** see the commit messages after the PL-080 reply.
+
+---
+
 #### PL-080 — Live pricing-v2 with family/school builder, payment-ready group subscriptions, dashboard right sidebar, premium StudyMate, My Studybox, Final Round
 
 **Prompt (verbatim):**

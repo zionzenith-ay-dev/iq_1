@@ -91,11 +91,11 @@ Every table below also has `created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIME
 | Consent | `cns_` | `cns_policy_versions`, `cns_consents`, `cns_consent_events` |
 | Catalogue | `cat_` | `cat_products`, `cat_prices`, `cat_regions`, `cat_tax_rates`, `cat_promotions` |
 | Billing | `bil_` | `bil_customers`, `bil_subscriptions`, `bil_subscription_items`, `bil_invoices`, `bil_invoice_lines`, `bil_payments`, `bil_refunds`, `bil_provider_events`, `bil_entitlements`, `bil_ledger_entries`, `bil_group_plans`, `bil_group_plan_members`, `bil_group_plan_addons`, `bil_group_discounts`, `bil_transfer_accounts` (PL-080) |
-| Curriculum | `cur_` | `cur_frameworks`, `cur_subjects`, `cur_skills`, `cur_skill_prerequisites`, `cur_skill_framework_map`, `cur_exam_specs` |
+| Curriculum | `cur_` | `cur_frameworks`, `cur_subjects`, `cur_skills`, `cur_skill_prerequisites`, `cur_skill_framework_map`, `cur_exam_specs`, `cur_topic_settings` (PL-081) |
 | Content | `cnt_` | `cnt_lessons`, `cnt_lesson_versions`, `cnt_items`, `cnt_item_versions`, `cnt_item_skills`, `cnt_item_exam_tags`, `cnt_labs`, `cnt_media_assets`, `cnt_content_packs` |
 | StudyMate | `sm_` | `sm_roadmaps`, `sm_roadmap_steps`, `sm_mastery_states`, `sm_practice_sessions`, `sm_attempts` (partitioned), `sm_srs_cards`, `sm_planner_items`, `sm_diary_entries`, `sm_capacity_items`, `sm_forum_posts` (My Studybox), `sm_final_rounds` (PL-080) |
 | TechKids | `tk_` | `tk_courses`, `tk_tracks`, `tk_track_courses`, `tk_course_modules`, `tk_enrollments`, `tk_exercises`, `tk_lab_runs`, `tk_projects`, `tk_project_tasks`, `tk_submissions`, `tk_reviews`, `tk_portfolio_items`, `tk_certificates` |
-| ExamPrep | `ep_` | `ep_exams`, `ep_mock_blueprints`, `ep_cbt_sessions`, `ep_cbt_responses`, `ep_score_predictions` |
+| ExamPrep | `ep_` | `ep_exams`, `ep_mock_blueprints`, `ep_cbt_sessions`, `ep_cbt_responses`, `ep_score_predictions`, `ep_items`, `ep_mock_plans` (PL-081) |
 | Olympiad | `ol_` | `ol_seasons`, `ol_contests`, `ol_contest_problems`, `ol_registrations`, `ol_submissions`, `ol_results`, `ol_teams`, `ol_integrity_flags` |
 | MindGames | `mg_` | `mg_ratings`, `mg_games`, `mg_game_participants`, `mg_puzzles`, `mg_puzzle_attempts`, `mg_tournaments`, `mg_tournament_pairings`, `mg_quest_worlds`, `mg_quest_levels`, `mg_quest_progress`, `mg_word_lists` |
 | EdNet | `en_` | `en_educator_profiles`, `en_appraisal_frameworks`, `en_appraisal_cycles`, `en_appraisals`, `en_observations`, `en_appraisal_evidence`, `en_development_goals`, `en_cpd_courses`, `en_cpd_enrollments`, `en_cpd_log`, `en_credential_definitions`, `en_credentials`, `en_resources`, `en_collections`, `en_communities`, `en_posts`, `en_mentorships`, `en_events`, `en_job_posts`, `en_applications`, `en_tutors`, `en_bookings`, `en_class_rates`, `en_class_bookings`, `en_payouts`, `en_lesson_plans`, `en_report_comments`, `en_time_saved_log` |
@@ -1527,4 +1527,24 @@ announcements as **Expired** (state is worked out from the dates: live, schedule
 announcements rotate in the bar (`ANNOUNCEMENT_MAX_LIVE`). Every change is written to the audit log. If the database is
 down the bar falls back to the launch message in `lang/en/marketing.php` (`prelaunch`). The launch message is seeded by
 `database/seeds/reference/announcements.sql`.
+
+## Addendum — curriculum settings and ExamPrep levels (migration 257, PL-081, 17 Dec 2026)
+
+**`cur_topic_settings`** — admin overrides for the StudyMate curriculum (`/admin/curriculum`, `includes/curriculum_functions.php`).
+PK `(level_code, subject_code, topic_code)`. `term` TINYINT NULL (1–3; NULL = the reviewed term), `hidden` BOOLEAN (topic left
+out of the curriculum, diary and lessons), `updated_by`, `updated_at`. A row that goes back to "as reviewed" and not hidden is
+deleted. Switching a whole subject on or off uses the existing subject switch. Every change is audited.
+
+**`ep_items`** — the ExamPrep question bank by difficulty. `id` CHAR(36), `level_code`, `subject_code`, `topic_code`,
+`difficulty` (`adv`, `genius`, `super-kid`), `question`, `options` JSON, `answer`, `explanation`, `source_ref` UNIQUE (makes the
+import idempotent), `active`, timestamps. Standard (`std`) uses the StudyMate practice items and is not stored here. `adv` is
+imported from the StudyMate topic quizzes; `genius` and `super-kid` from `content/examprep/bank/*.json` (`ep_bank_import()`,
+run by `scripts/db-seed.php`). A level is offered only when it has at least 10 items for the exam.
+
+**`ep_mock_plans`** — the learner's planned next mock date. PK `(learner_id, exam_code)`, `planned_for` DATE, `difficulty`.
+Deleted when the mock is started.
+
+**Changed columns:** `ep_cbt_sessions.difficulty` VARCHAR(10) default `std`, `ep_cbt_sessions.kind` VARCHAR(8) default `mock`,
+key `ix_cbt_month`; `ep_exams.kind` VARCHAR(8) default `external` (`term` for the four end-of-term mocks, which are hidden from
+the exam lists). One self-started mock per learner per calendar month (scheduled mocks are exempt).
 

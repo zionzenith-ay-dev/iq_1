@@ -57,7 +57,7 @@ Every StudyMate topic and TechKids module — live or described — has a title,
 
 | Area | Pages | Live | Shell | Not built | Live share | Live and journey-tested | Need a paid plan |
 |---|---|---|---|---|---|---|---|
-| Public website | 64 | 64 | 0 | 0 | 100% | 54 | — |
+| Public website | 65 | 65 | 0 | 0 | 100% | 56 | — |
 | Sign-in and consent | 13 | 13 | 0 | 0 | 100% | 13 | — |
 | Account (all adults) | 9 | 9 | 0 | 0 | 100% | 9 | — |
 | Learner dashboard | 46 | 46 | 0 | 0 | 100% | 43 | 14 |
@@ -74,20 +74,20 @@ Every StudyMate topic and TechKids module — live or described — has a title,
 | Safeguarding dashboard | 6 | 6 | 0 | 0 | 100% | 4 | — |
 | Support dashboard | 4 | 4 | 0 | 0 | 100% | 4 | — |
 | Finance dashboard | 9 | 9 | 0 | 0 | 100% | 8 | — |
-| Admin dashboard | 19 | 19 | 0 | 0 | 100% | 18 | — |
-| **All pages** | **274** | **274** | **0** | **0** | **100%** | **240** |  |
+| Admin dashboard | 20 | 20 | 0 | 0 | 100% | 18 | — |
+| **All pages** | **276** | **276** | **0** | **0** | **100%** | **242** |  |
 
 ### Form handlers, API and webhooks
 
 | Kind | Total | Live | Not built | Live share |
 |---|---|---|---|---|
-| Form handlers (`/handlers/*`) | 180 | 180 | 0 | 100% |
+| Form handlers (`/handlers/*`) | 182 | 182 | 0 | 100% |
 | API endpoints (`/api/*` and staff `/admin/api/*`, step 2.6) | 159 | 7 | 152 | 4% |
 | Webhooks (`/webhooks/*`) | 6 | 6 | 0 | 100% |
 
 ### Live pages by area
 
-- **Public website:** `/` · `/about` · `/blog` · `/blog/post` · `/careers` · `/cart` · `/certificate` · `/changelog` · `/checkout` · `/checkout/return` · `/contact` · `/developers` · `/ednet` · `/etutor/join` · `/examprep` · `/examprep/exam` · `/faq` · `/get-a-tutor` · `/group-plan` · `/healthz` · `/help` · `/help/article` · `/how-it-works` · `/leaderboard` · `/learn/techkids/lab-preview` · `/legal/acceptable-use` · `/legal/children-privacy` · `/legal/cookies` · `/legal/dpa` · `/legal/privacy` · `/legal/refunds` · `/legal/terms` · `/mindgames` · `/newsletter` · `/olympiad` · `/olympiad/event` · `/parent/mentoring` · `/parents` · `/pricing` · `/pricing-v2` · `/products` · `/q-fit-academy` · `/q-fit-academy/events` · `/q-fit-academy/media` · `/q-fit-academy/register` · `/report` · `/resource-hub` · `/resource-hub/item` · `/roadmap` · `/schools` · `/search` · `/sitemap.xml` · `/start` · `/status` · `/studymate` · `/studymate/a-level` · `/studymate/elementary` · `/studymate/high-school` · `/studymate/middle-school` · `/teachers` · `/techkids` · `/techkids/course` · `/techkids/courses` · `/verify-certificate`
+- **Public website:** `/` · `/about` · `/blog` · `/blog/post` · `/careers` · `/cart` · `/certificate` · `/changelog` · `/checkout` · `/checkout/return` · `/contact` · `/curriculum` · `/developers` · `/ednet` · `/etutor/join` · `/examprep` · `/examprep/exam` · `/faq` · `/get-a-tutor` · `/group-plan` · `/healthz` · `/help` · `/help/article` · `/how-it-works` · `/leaderboard` · `/learn/techkids/lab-preview` · `/legal/acceptable-use` · `/legal/children-privacy` · `/legal/cookies` · `/legal/dpa` · `/legal/privacy` · `/legal/refunds` · `/legal/terms` · `/mindgames` · `/newsletter` · `/olympiad` · `/olympiad/event` · `/parent/mentoring` · `/parents` · `/pricing` · `/pricing-v2` · `/products` · `/q-fit-academy` · `/q-fit-academy/events` · `/q-fit-academy/media` · `/q-fit-academy/register` · `/report` · `/resource-hub` · `/resource-hub/item` · `/roadmap` · `/schools` · `/search` · `/sitemap.xml` · `/start` · `/status` · `/studymate` · `/studymate/a-level` · `/studymate/elementary` · `/studymate/high-school` · `/studymate/middle-school` · `/teachers` · `/techkids` · `/techkids/course` · `/techkids/courses` · `/verify-certificate`
 - **Sign-in and consent:** `/2fa` · `/auth/oauth` · `/auth/oauth/callback` · `/auth/social-complete` · `/child-login` · `/class-login` · `/forgot-password` · `/login` · `/parent-consent` · `/register` · `/reset-password` · `/verify-email` · `/verify-phone`
 - **Account (all adults):** `/account/achievements` · `/account/api-tokens` · `/account/billing` · `/account/devices` · `/account/notifications` · `/account/privacy` · `/account/profile` · `/account/security` · `/notifications`
 - **Learner dashboard:** `/learn` · `/learn/assignments` · `/learn/etutoring` · `/learn/examprep` · `/learn/examprep/cbt` · `/learn/examprep/mocks` · `/learn/examprep/report` · `/learn/growth` · `/learn/olympiad` · `/learn/olympiad/contest` · `/learn/reports` · `/learn/rewards` · `/learn/studybox` · `/learn/studymate` · `/learn/studymate/diagnostic` · `/learn/studymate/final-round` · `/learn/studymate/helper` · `/learn/studymate/labs` · `/learn/studymate/lesson` · `/learn/studymate/practice` · `/learn/studymate/quiz` · `/learn/studymate/review` · `/learn/studymate/roadmap` · `/learn/studymate/subject` · `/learn/studymate/tutor-subjects` · `/learn/techkids` · `/learn/techkids/course` · `/learn/techkids/lab` · `/learn/techkids/portfolio` · `/learn/techkids/project` · `/library` · `/library/read` · `/library/tool` · `/play` · `/play/chess` · `/play/chess/game` · `/play/chess/puzzles` · `/play/leagues` · `/play/ninja` · `/play/qcode` · `/play/qlang` · `/play/qmaths` · `/play/tournaments` · `/play/wordduel` · `/play/wordgrid` · `/play/words`
@@ -104,7 +104,7 @@ Every StudyMate topic and TechKids module — live or described — has a title,
 - **Safeguarding dashboard:** `/safeguarding` · `/safeguarding/ai-review` · `/safeguarding/consents` · `/safeguarding/incidents` · `/safeguarding/moderation` · `/safeguarding/reports`
 - **Support dashboard:** `/support` · `/support/help-articles` · `/support/schools` · `/support/users`
 - **Finance dashboard:** `/finance` · `/finance/affiliates` · `/finance/escrow` · `/finance/invoices` · `/finance/kyc` · `/finance/orders` · `/finance/payouts` · `/finance/refunds` · `/finance/transfer-accounts`
-- **Admin dashboard:** `/admin` · `/admin/ai` · `/admin/announcements` · `/admin/audit` · `/admin/broadcasts` · `/admin/catalog` · `/admin/data-requests` · `/admin/demo-pipeline` · `/admin/ednet` · `/admin/etutor-pricing` · `/admin/features` · `/admin/layout` · `/admin/mentors` · `/admin/orgs` · `/admin/preview` · `/admin/resource-hub` · `/admin/testimonials` · `/admin/ui` · `/admin/users`
+- **Admin dashboard:** `/admin` · `/admin/ai` · `/admin/announcements` · `/admin/audit` · `/admin/broadcasts` · `/admin/catalog` · `/admin/curriculum` · `/admin/data-requests` · `/admin/demo-pipeline` · `/admin/ednet` · `/admin/etutor-pricing` · `/admin/features` · `/admin/layout` · `/admin/mentors` · `/admin/orgs` · `/admin/preview` · `/admin/resource-hub` · `/admin/testimonials` · `/admin/ui` · `/admin/users`
 
 ## 4. Spec coverage (build maps)
 

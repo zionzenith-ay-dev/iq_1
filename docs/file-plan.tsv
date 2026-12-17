@@ -1958,3 +1958,19 @@ tests/Unit/GroupPlanTest.php	test	0	0.9	Unit tests for group plans
 tests/Unit/LayoutTest.php	test	0	0.5	Unit tests for the dashboard right sidebar
 tests/Unit/StudyboxTest.php	test	1	1.2	Unit tests for My Studybox
 tests/Unit/FinalRoundTest.php	test	1	1.2	Unit tests for the Final Round
+public/curriculum.php	page	1	1.2	Public curriculum: StudyMate topics by class and term, MindGames curricula
+public/admin/curriculum.php	page	0	0.10	Admin curriculum manager: subjects on/off, topic terms and hiding per class
+public/handlers/admin-curriculum.php	handler	0	0.10	Saves curriculum subject switches and topic settings
+public/handlers/examprep-plan.php	handler	1	1.3	Sets or clears the learner's next mock date
+templates/partials/ep-set-date.php	partial	1	1.3	Set date popover for the next mock
+lang/en/curriculum.php	lang	1	1.2	Copy for the curriculum pages
+content/mindgames/curriculum/chess.json	content	2	2.4	Chess curriculum: 7 professional and 5 extreme levels
+content/mindgames/curriculum/scrabble.json	content	2	2.4	Licensed word-board curriculum, levels S1–S6
+content/mindgames/curriculum/iq-ninja.json	content	2	2.4	IQ Ninja belt curriculum N1–N7
+content/examprep/bank/elementary-mathematics.json	content	1	1.3	Genius and super-kid maths items, Elementary
+content/examprep/bank/middle-school-mathematics.json	content	1	1.3	Genius and super-kid maths items, Junior Secondary
+content/examprep/bank/high-school-mathematics.json	content	1	1.3	Genius and super-kid maths items, Senior Secondary
+database/migrations/257_pl081_curriculum_examprep_bank.sql	migration	0	0.4	Curriculum topic settings, ExamPrep bank, mock plans, difficulty
+tests/Unit/CurriculumTest.php	test	1	1.2	Unit tests for curriculum settings and MindGames curricula
+tests/Unit/ExamprepLevelsTest.php	test	1	1.3	Unit tests for ExamPrep levels, monthly rule and term mocks
+tests/Feature/Pages/CurriculumPageTest.php	test	1	1.2	Page test for /curriculum
