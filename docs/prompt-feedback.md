@@ -88,7 +88,8 @@
 | [PL-080](#pl-080) | Now ensure the pricing page is actually premium and easy to use without too much text that will distract  | 2026-12-16 12:11 | 2 |
 | [PL-081](#pl-081) | can you retain the pricing page as before in the image provided  | 2026-12-16 12:35 | 5 |
 | [PL-082](#pl-082) | Demo error - 419 or 500 and so on is showing in developer mode preventing logout oe login page until composer  | 2026-12-16 18:29 | 3 |
-| [PL-083](#pl-083) | can you put all these filter in pricing in one line  | 2026-12-17 08:10 | 0 |
+| [PL-083](#pl-083) | can you put all these filter in pricing in one line  | 2026-12-17 08:10 | 3 |
+| [PL-084](#pl-084) | activate and use the price v2 page - Remove the std plan ( split it's offer into free and pro ). then in a col | 2026-12-17 11:04 | 0 |
 
 ---
 
@@ -9373,9 +9374,7 @@ The local test web server stopped because it reached its time limit. Nothing is 
 >
 > Now keep the pricing page intact - but write a new static pricing-v2  page - no db for this yet ( to add standard plan before pro, plan and also include new pricing structure for elem, jr, sr, A'level ) according to ideal pricing for the various plan. ensure it is also premium and easy to use without confusing the users - also include all other features in a more simplified format.
 
-_No finished reply recorded._
-
-### Reply · 2026-12-17 08:33 UTC
+### Reply after a context continuation · 2026-12-17 08:12 UTC
 
 All four parts of the request are done and pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1). All checks pass.
 
@@ -9413,3 +9412,108 @@ These are my proposed monthly prices, for you to review:
 | Genius | ₦8,500 | ₦9,000 | ₦10,500 | ₦12,500 |
 
 Pro for Elementary matches today's Pro price. Older classes cost more because they have more content and exam preparation. To make /pricing-v2 live, these prices would go into the price book and Standard would need its own access rules.
+
+### Reply after a CI or GitHub notice · 2026-12-17 08:45 UTC
+
+CI finished on the latest push to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1). GitHub reports no failed or still-running checks for that commit. Nothing more is needed from me for this request.
+
+### Reply after a CI or GitHub notice · 2026-12-17 10:15 UTC
+
+The local PHP dev server I started for testing was stopped when it reached its background time limit. This doesn't affect anything: all of PL-079 was tested, committed and pushed before it stopped, and CI is green. I've left it stopped, and I'll start it again if more work needs it.
+
+---
+
+## PL-084
+
+**Prompt** (2026-12-17 11:04 UTC):
+
+> activate and use  the price v2 page - Remove the std plan ( split it's offer into free and pro ).  then in a collapsible  right sidebar -  add the bulk plan for family/school to effectively handle each student in the bulk plan with Subscription and any add on. Then ensure the DB can handle the subscriptions effectively in readiness for payment with paystack or flutterwave or directly to USD account with grey or cleva 
+>
+>
+>
+> Add collapsible resonsive right sidebar to the dashboard - disbale when not needed in specific dashboards via admin Layout manager page
+>
+> in the studymate page ensure it is desinged in a premium format that is engaging and attractive for each category of student. show the name, age, class of student in the right sidebar with the plan and quick study metrics and trackers. then change the subjects to pills to ensure space management with progress at basic, adv and mastery level in %.
+>
+> change the Roadmap page to "My Studybox " with very attractive and interactive engine for student engagement
+> 	- planner Tool + schedule, reminder, and tracker(for study progress in formal and informal levels as well as cognitive and associateive and any mode ideal for each category of student )
+> 	- My Diary ( Objective,  challenge, special study momemts and Target )
+> 	- Capacity Builder ( Skill, talent, hobby and Project )
+> 	- Study Forum 
+>
+> In practice page - add the serious "Final Round" with just 2 attempts ( complete topics for a term ) to test coverage and mastery of the topics 
+>
+> then move  the tutor subject in the studymate to eTutor in the sidebar
+
+_No finished reply recorded._
+
+### Reply · 2026-12-17 11:52 UTC
+
+Everything in PL-080 is built and pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1), and all checks pass.
+
+A correction to my last reply: Elementary Pro is **₦4,500 a month**, not ₦4,000.
+
+**Pricing v2 is now the live pricing page**
+- The Pricing link in the nav and footer opens it. The old /pricing page stays as the full list of courses, resources and specialists.
+- Standard is gone. Its outlines and curriculum are in Free, and its study activities are in Pro.
+- Prices now come from the database and depend on the class category. Checkout charges each learner the price for their own category. Monthly prices:
+
+  | Plan | Elementary | Junior Secondary | Senior Secondary | A-Level |
+  |---|---|---|---|---|
+  | Pro | ₦4,500 | ₦5,000 | ₦6,000 | ₦7,000 |
+  | Elite | ₦6,500 | ₦7,000 | ₦8,000 | ₦9,500 |
+  | Genius | ₦9,000 | ₦9,500 | ₦11,000 | ₦13,000 |
+
+  6 months is 10% off and 12 months is 20% off.
+- **Family & school builder:** a collapsible right sidebar on the pricing page.
+  - Each student gets one row: name, class category, plan, and optional TechKids or Resource Hub add-ons.
+  - Group discounts apply to plans only: families get 10% off for 2 learners and 15% for 3 or more; schools get 20% off for 6 or more and 25% for 50 or more.
+  - The buyer reviews the group on /group-plan, links each row to a child profile, then pays or asks for a quote.
+
+**Database ready for payments**
+- New database update (migration 256) adds tables for group plans, one row per student (list and discounted price), add-ons, discounts and USD transfer accounts. Each child's subscription is linked to its group.
+- **Paystack or Flutterwave:** payment goes through the normal checkout. A provider is only offered once it is switched on.
+- **USD to Grey or Cleva:**
+  - The buyer gets an invoice in dollars at the site's exchange rate, rounded up to whole dollars, with the account details.
+  - Finance confirms the transfer on /finance/invoices. That activates the group and one subscription per child.
+  - Finance enters the account details on the new /finance/transfer-accounts page. They are never stored in the repository.
+
+**Right sidebar on dashboards**
+- It folds open and closed on every dashboard. It starts closed below 1280 px wide and remembers each person's choice.
+- Admins can turn it off for any dashboard on /admin/layout (under Design system).
+
+**StudyMate**
+- Each class category has its own banner.
+- Subjects are now compact pills with three bars: Basic (lessons read), Advanced (practised) and Mastery (mastered), each as a %.
+- In Elementary, each class group keeps a row of Gap check links.
+- The right sidebar shows the learner's name, age, class (e.g. SS 1, worked out from age), category, plan and end date. It also shows streak, minutes this week, topics mastered, accuracy, a Basic/Advanced/Mastery tracker and Studybox counts.
+
+**My Studybox** (/learn/studybox, Pro and above) replaces "My roadmap" in the menu:
+- **Planner:** a week view of study sessions, each with a study mode, optional time and reminder, and Done, Skip, Undo and Remove buttons.
+  - Modes suit the category. Elementary gets learn, play, create, explore and read. Older learners get formal, informal, cognitive, associative, exam practice and research.
+  - A tracker shows planned against done minutes for each mode, plus the week's % in the banner.
+- **My Diary:** objectives, challenges, special study moments and targets. Targets and objectives can be marked achieved.
+- **Capacity Builder:** skills, talents, hobbies and projects, each with progress % and a next step.
+- **Study Forum:** questions and answers with other learners in the same category, first names only.
+  - Every post waits in the safeguarding moderation queue until a moderator approves it.
+  - Links, emails and phone numbers are refused, and each learner can post 10 times a day.
+- **Roadmap:** the old roadmap page is the last tab.
+
+**Final Round in Practice**
+- There is one per subject and term, using the terms from the subject diary. Each round has 2 questions from every topic of the term, taken from the topic quizzes, and no hints.
+- Each learner gets 2 attempts, and attempt 2 uses different questions. The pass mark is 70%.
+- It opens once every lesson of the term has been read. Results are shown by topic.
+- I tested it in the browser: two attempts were scored and saved, and the term then locked.
+
+**Menu:** Tutor subjects moved from StudyMate to eTutoring.
+
+**Not done yet:**
+- Studybox reminders show on the page and in the sidebar, but are not sent by email or push notification.
+- Flutterwave appears only once its keys are set up.
+- No USD method appears until finance adds a Grey or Cleva account.
+
+**Checks run:**
+- PHPUnit: 1,033 tests pass, including new tests for group plans, Studybox, Final Round and the sidebar.
+- Playwright: 17 tests pass.
+- Smoke test, auth smoke (with new Studybox and Final Round checks), link check and axe accessibility checks pass.
+- Lint, code style, PHPStan, the architecture check and docs drift pass.
