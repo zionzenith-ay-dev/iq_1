@@ -54,7 +54,7 @@ final class DashboardFunctionsTest extends TestCase
         $nav = dashboard_nav('learner');
         $top = array_merge(...array_map(fn ($g) => array_column($g['items'], 'path'), $nav));
         $this->assertSame(['/learn', '/learn/assignments', '/learn/rewards', '/learn/growth', '/learn/reports', '/learn/studymate', '/learn/techkids', '/learn/examprep',
-            '/learn/etutoring', '/play', '/learn/olympiad', '/play/ninja', '/library'], $top, 'one link per area');
+            '/learn/etutoring', '/play', '/play/chess', '/play/wordduel', '/play/ninja', '/learn/olympiad', '/library'], $top, 'one link per area');
         $studymate = array_values(array_filter($nav[1]['items'], fn ($i) => $i['path'] === '/learn/studymate'))[0];
         // PL-080: My Studybox replaces My roadmap in the menu (the roadmap is a tab of it); tutor subjects sit under eTutoring
         $this->assertContains('/learn/studybox', array_column($studymate['children'], 'path'));
@@ -63,7 +63,10 @@ final class DashboardFunctionsTest extends TestCase
         $etutor = array_values(array_filter($nav[1]['items'], fn ($i) => $i['path'] === '/learn/etutoring'))[0];
         $this->assertContains('/learn/studymate/tutor-subjects', array_column($etutor['children'], 'path'));
         $games = array_values(array_filter($nav[2]['items'], fn ($i) => $i['path'] === '/play'))[0];
-        $this->assertContains('/play/wordduel', array_column($games['children'], 'path'));
+        // PL-081: Chess and IQ-Word are their own links; the weekly league sits under Olympiad
+        $olympiad = array_values(array_filter($nav[2]['items'], fn ($i) => $i['path'] === '/learn/olympiad'))[0];
+        $this->assertContains('/play/leagues', array_column($olympiad['children'], 'path'));
+        $this->assertNotContains('/play/wordduel', array_column($games['children'], 'path'));
         // PL-076: the IQ Ninja games sit under IQ Ninja, so the MindGames entry stays short
         $ninja = array_values(array_filter($nav[2]['items'], fn ($i) => $i['path'] === '/play/ninja'))[0];
         $this->assertSame(['/play/qmaths', '/play/qcode', '/play/words', '/play/wordgrid'], array_column($ninja['children'], 'path'));

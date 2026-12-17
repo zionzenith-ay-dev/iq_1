@@ -11,6 +11,7 @@ return [
     'hero_line' => 'Plan your week, keep your diary, grow your talents and learn together.',
     'week_done' => '{done} of {planned} planned minutes done this week',
     'tabs' => ['planner' => 'Planner', 'diary' => 'My Diary', 'capacity' => 'Capacity Builder', 'forum' => 'Study Forum', 'roadmap' => 'Roadmap'],
+    'box_label' => 'My Studybox', 'box_label_n' => 'My Studybox, {n} waiting for you', 'box_lead' => 'Planner, diary, capacity, forum and roadmap', 'box_item_n' => '{n} waiting',
     'tab_icons' => ['planner' => 'calendar', 'diary' => 'edit', 'capacity' => 'trophy', 'forum' => 'message', 'roadmap' => 'map'],
 
     // Planner

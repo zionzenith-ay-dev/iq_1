@@ -131,6 +131,22 @@ function sb_counts(string $learnerId): array
     ];
 }
 
+/**
+ * The learner top bar's Studybox box (PL-081): what is waiting in each part of My Studybox — sessions planned for
+ * today, open diary targets, capacity items still in progress — and the total shown on the box. Never throws.
+ */
+function sb_topbar(string $learnerId): array
+{
+    try {
+        $c = sb_counts($learnerId);
+        $open = (int) (db_one('SELECT COUNT(*) AS n FROM sm_capacity_items WHERE learner_id = ? AND progress_pct < 100', [$learnerId])['n'] ?? 0);
+        $by = ['planner' => $c['today'], 'diary' => $c['targets'], 'capacity' => $open, 'forum' => 0, 'roadmap' => 0];
+    } catch (Throwable) {
+        $by = ['planner' => 0, 'diary' => 0, 'capacity' => 0, 'forum' => 0, 'roadmap' => 0];
+    }
+    return ['by' => $by, 'total' => $by['planner'] + $by['diary']];
+}
+
 /** Diary entries, newest first, optionally of one kind. */
 function sb_diary(string $learnerId, ?string $kind = null, int $limit = 40): array
 {

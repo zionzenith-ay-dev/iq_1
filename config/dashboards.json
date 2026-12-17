@@ -387,55 +387,6 @@
        ]
       },
       {
-       "path": "/learn/olympiad",
-       "label": "Olympiad",
-       "icon": "medal",
-       "step": "3.1",
-       "summary": "The IQSkool Olympiad in MindGames: contests for my age division, results and certificates",
-       "features": [
-        "Daily challenge",
-        "Registered contests",
-        "Certificates"
-       ]
-      },
-      {
-       "path": "/learn/olympiad/contest",
-       "label": "Contest",
-       "icon": "medal",
-       "step": "3.1",
-       "summary": "Live contest in secure mode",
-       "features": [
-        "Secure mode",
-        "Timer"
-       ],
-       "hidden": true,
-       "requires": "pro"
-      },
-      {
-       "path": "/play/tournaments",
-       "label": "Weekly Cup",
-       "icon": "trophy",
-       "step": "2.2",
-       "summary": "The Weekly Cup: MindGames' weekly tournament for my age group — Q-Maths sprint, Word Grid cup board and chess puzzles, with standings and gold, silver and bronze",
-       "features": [
-        "Three events a week",
-        "Combined standings (first names only)",
-        "Gold, silver and bronze with bonus XP",
-        "My past Cup results"
-       ]
-      },
-      {
-       "path": "/play/leagues",
-       "label": "Leagues",
-       "icon": "trophy",
-       "step": "2.2",
-       "summary": "Weekly leagues",
-       "features": [
-        "League table",
-        "Promotion and relegation"
-       ]
-      },
-      {
        "path": "/play/chess",
        "label": "Chess",
        "icon": "chess",
@@ -444,7 +395,8 @@
        "features": [
         "Play the self-hosted engine",
         "Rated games with friends"
-       ]
+       ],
+       "nav_top": true
       },
       {
        "path": "/play/chess/game",
@@ -470,6 +422,20 @@
         "Themes"
        ],
        "hidden": true
+      },
+      {
+       "path": "/play/wordduel",
+       "label": "IQ-Word",
+       "icon": "grid",
+       "step": "2.2",
+       "summary": "IQ-Word: IQSkool's own two-player word board game against the computer — take turns building words, bonus squares, three levels",
+       "features": [
+        "11 × 11 board with bonus squares",
+        "Computer opponent at three levels",
+        "Every word checked on the server",
+        "Win, loss and draw record"
+       ],
+       "nav_top": true
       },
       {
        "path": "/play/ninja",
@@ -520,19 +486,6 @@
        "parent": "/play/ninja"
       },
       {
-       "path": "/play/wordduel",
-       "label": "IQ-Word",
-       "icon": "grid",
-       "step": "2.2",
-       "summary": "IQ-Word: IQSkool's own two-player word board game against the computer — take turns building words, bonus squares, three levels",
-       "features": [
-        "11 × 11 board with bonus squares",
-        "Computer opponent at three levels",
-        "Every word checked on the server",
-        "Win, loss and draw record"
-       ]
-      },
-      {
        "path": "/play/wordgrid",
        "label": "Word Grid",
        "icon": "grid",
@@ -545,6 +498,57 @@
         "Weekly Cup board"
        ],
        "parent": "/play/ninja"
+      },
+      {
+       "path": "/learn/olympiad",
+       "label": "Olympiad",
+       "icon": "medal",
+       "step": "3.1",
+       "summary": "The weekly league and the annual IQSkool Olympiad",
+       "features": [
+        "Daily challenge",
+        "Registered contests",
+        "Certificates"
+       ]
+      },
+      {
+       "path": "/learn/olympiad/contest",
+       "label": "Contest",
+       "icon": "medal",
+       "step": "3.1",
+       "summary": "Live contest in secure mode",
+       "features": [
+        "Secure mode",
+        "Timer"
+       ],
+       "hidden": true,
+       "requires": "pro"
+      },
+      {
+       "path": "/play/leagues",
+       "label": "Weekly league",
+       "icon": "trophy",
+       "step": "2.2",
+       "summary": "Weekly leagues",
+       "features": [
+        "League table",
+        "Promotion and relegation"
+       ],
+       "parent": "/learn/olympiad"
+      },
+      {
+       "path": "/play/tournaments",
+       "label": "Weekly Cup",
+       "icon": "trophy",
+       "step": "2.2",
+       "summary": "The Weekly Cup: MindGames' weekly tournament for my age group — Q-Maths sprint, Word Grid cup board and chess puzzles, with standings and gold, silver and bronze",
+       "features": [
+        "Three events a week",
+        "Combined standings (first names only)",
+        "Gold, silver and bronze with bonus XP",
+        "My past Cup results"
+       ],
+       "parent": "/learn/olympiad"
       },
       {
        "path": "/play/qlang",
@@ -2555,6 +2559,19 @@
         "Plans",
         "Discounts",
         "Regions"
+       ]
+      },
+      {
+       "path": "/admin/curriculum",
+       "label": "Curriculum",
+       "icon": "book",
+       "step": "1.1",
+       "summary": "Every subject's topics by class and term: move or hide topics, switch subjects on or off; MindGames level paths",
+       "features": [
+        "Topics per subject and class",
+        "Term placement and hidden topics",
+        "Subjects on or off",
+        "MindGames curricula"
        ]
       },
       {
