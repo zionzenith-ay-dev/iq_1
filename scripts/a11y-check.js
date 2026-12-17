@@ -27,7 +27,10 @@ const groups = [
       '/learn/studymate/diagnostic', '/learn/studymate/diagnostic?level=middle-school&subject=mathematics', '/learn/studymate/diagnostic?level=elementary&subject=mathematics&stage=p3-4', '/learn/studymate/subject?level=elementary&subject=mathematics', '/learn/studymate?level=elementary&stage=p1-2', '/learn/studymate?level=a-level', '/learn/studymate/lesson?level=a-level&subject=physics&topic=mechanics', '/learn/studymate/roadmap', '/learn/studymate/review', '/learn/assignments', '/learn/rewards',
       '/learn/examprep', '/learn/examprep/mocks?exam=bece',
       // Steps that need a sitting: click Start (starts or resumes a mock), then open a report from the history list.
-      { from: '/learn/examprep/mocks?exam=bece', click: 'form[action="/handlers/examprep-cbt-start"] button', expect: '/learn/examprep/cbt' },
+      // One self-started mock a month (PL-081): move this month's finished sittings back first, so Start is enabled.
+      { from: '/learn/examprep/mocks?exam=bece', click: 'form[action="/handlers/examprep-cbt-start"] button', expect: '/learn/examprep/cbt',
+        reset: `$p = db_one('SELECT id FROM prf_learner_profiles WHERE user_id = ?', [auth_find_user_by_email('learner@demo.iqskool.com')['id']]);
+          db_exec("UPDATE ep_cbt_sessions SET started_at = DATE_SUB(started_at, INTERVAL 40 DAY) WHERE learner_id = ? AND scheduled_id IS NULL AND status <> 'in_progress' AND started_at >= DATE_FORMAT(UTC_TIMESTAMP(), '%Y-%m-01')", [$p['id']]);` },
       { from: '/learn/examprep/mocks?exam=bece', follow: 'a[href*="/learn/examprep/report"]', expect: '/learn/examprep/report' },
       '/play', '/play/chess', '/play/chess/puzzles', '/play/chess/puzzles?code=mate-back-rank', '/play/qmaths', '/play/qmaths?world=add&level=1',
       { from: '/play/chess', click: 'form[action="/handlers/chess-new"] button', expect: '/play/chess/game' },
@@ -91,6 +94,7 @@ async function signIn(page, group) {
       for (const entry of group.pages) {
         let p = entry;
         if (typeof entry === 'object') {   // an action: click a button or follow a link, then check the page it lands on
+          if (entry.reset) { execFileSync('php', ['-r', `require ${JSON.stringify(path.join(root, 'includes/bootstrap.php'))}; ${entry.reset}`], { cwd: root }); }
           await page.goto(base + entry.from, { waitUntil: 'networkidle' });
           const target = page.locator(entry.click || entry.follow).first();
           if (await target.count() === 0) { console.log(`skip ${entry.expect}: nothing to ${entry.click ? 'click' : 'follow'} on ${entry.from}`); continue; }
