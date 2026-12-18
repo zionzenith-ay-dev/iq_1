@@ -23,10 +23,9 @@ dashboard_page('/teach/etutor/classroom', function (array $user): void {
     $minutes = [];
     foreach (TUTORING_MINUTES as $m) {
         $minutes[$m] = t('etutor.minutes_n', ['n' => $m]);
-    } ?>
-  <section class="panel"><p class="eyebrow"><a href="/teach/etutor"><?= e(t('etutor.back_hub')) ?></a></p>
-    <h2 class="panel__title"><?= icon('video') ?> <?= e(t('etutor.classroom_title', ['month' => $monthName])) ?></h2>
-    <p class="muted"><?= e(t('etutor.classroom_lead')) ?></p>
+    }
+    view('partials/etutor-head', ['role' => 'teach', 'active' => 'classroom', 'educatorId' => $user['id'], 'title' => t('etutor.classroom_title', ['month' => $monthName]), 'lead' => t('etutor.classroom_lead')]); ?>
+  <section class="panel">
     <nav class="chips" aria-label="<?= e(t('etutor.month_nav')) ?>">
       <a class="btn btn--ghost btn--sm" href="/teach/etutor/classroom?month=<?= e(etutor_period_shift($period, -1)) ?>"><?= e(t('etutor.prev_month')) ?></a>
       <a class="btn btn--ghost btn--sm" href="/teach/etutor/classroom"><?= e(t('etutor.this_month')) ?></a>

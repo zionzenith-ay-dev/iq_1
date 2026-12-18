@@ -334,6 +334,18 @@
        ]
       },
       {
+       "path": "/learn/examprep/overview",
+       "label": "Overview",
+       "icon": "book",
+       "step": "2.1",
+       "summary": "Exam overview: key concepts, formulas, subtopics, practicals, key points and sample questions for each subject",
+       "features": [
+        "Everything for one exam and subject",
+        "Sample questions with answers",
+        "My, IQSkool and real-exam results"
+       ]
+      },
+      {
        "path": "/learn/examprep/mocks",
        "label": "Mocks",
        "icon": "clock",

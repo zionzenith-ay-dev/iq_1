@@ -53,6 +53,14 @@
           ],
           "answer": "12"
         },
+        "media": [
+          {
+            "type": "image",
+            "src": "/assets/lessons/studymate/middle-school/mathematics/place-value-bases.svg",
+            "title": "Place values in base ten and base two",
+            "caption": "Read 1011₂ place by place: 8 + 0 + 2 + 1 = 11."
+          }
+        ],
         "key_points": [
           "Primes have exactly two factors.",
           "HCF ≤ smaller number; LCM ≥ larger number.",

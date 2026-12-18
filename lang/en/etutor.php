@@ -120,4 +120,13 @@ return [
     'rate_field' => ['max_students' => 'Max students', 'own_bps' => 'Own students %', 'assigned_bps' => 'Assigned students %', 'register_plan_bps' => 'Registered only: plan %', 'register_addon_bps' => 'Registered only: add-on %', 'register_months' => 'Registered only: for months'],
     'bonus_rule' => 'Bonus: every {every}th month of payouts, an educator whose classes parents rated at least {rating}% (with {min} or more ratings) earns {pct}% more on that month’s eTutoring payout.',
     'pricing_save' => 'Save prices and shares', 'pricing_saved' => 'Prices and shares saved.', 'err_pricing' => 'Check these values: {what}. Shares plus the registered-only add-on share must stay under 90%.',
+    // PL-086: eTutoring header band
+    'head_title' => 'eTutoring', 'head_tabs' => 'eTutoring sections', 'head_join' => 'Join an educator with a link code', 'head_money' => 'Earnings and tier',
+    'head_lead_learner' => 'Live classes with your educators. Join when a lesson is live and keep up with homework.',
+    'head_lead_parent' => 'Your children’s educators, live classes, lessons this month and specialist support.',
+    'head_lead_teach' => 'Share your link, run live classes and get paid for the lessons you deliver.',
+    'head_stat_educators' => 'Educators', 'head_stat_classes' => 'Active classes', 'head_stat_month' => 'Lessons this month', 'head_stat_upcoming' => 'Coming up',
+    'head_stat_students' => 'Students', 'head_stat_open' => 'Open classes', 'head_stat_delivered' => 'Delivered this month',
+    'head_tab_classes' => 'Classes', 'head_tab_lessons' => 'Lessons', 'head_tab_subjects' => 'Tutor subjects', 'head_tab_find' => 'Find a class',
+    'head_tab_specialists' => 'Specialists', 'head_tab_hub' => 'Hub', 'head_tab_students' => 'Students', 'head_tab_classroom' => 'Live classroom',
 ];

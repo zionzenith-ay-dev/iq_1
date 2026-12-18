@@ -1,0 +1,44 @@
+{
+  "level": "high-school",
+  "subject": "physics",
+  "formulas": [
+    {"group": "Motion", "name": "Equations of uniform acceleration", "formula": "v = u + at,  s = ut + ½at²,  v² = u² + 2as,  s = ½(u + v)t"},
+    {"group": "Motion", "name": "Newton's second law", "formula": "F = ma"},
+    {"group": "Motion", "name": "Momentum and impulse", "formula": "p = mv,  Impulse = Ft = mv − mu"},
+    {"group": "Motion", "name": "Weight", "formula": "W = mg", "note": "Take g = 10 m/s² unless told otherwise."},
+    {"group": "Energy", "name": "Work", "formula": "W = Fs"},
+    {"group": "Energy", "name": "Kinetic and potential energy", "formula": "KE = ½mv²,  PE = mgh"},
+    {"group": "Energy", "name": "Power", "formula": "P = W/t"},
+    {"group": "Energy", "name": "Efficiency of a machine", "formula": "Efficiency = (MA / VR) × 100%,  MA = load/effort"},
+    {"group": "Circular motion", "name": "Centripetal force", "formula": "F = mv²/r"},
+    {"group": "Matter", "name": "Density", "formula": "ρ = m/V"},
+    {"group": "Matter", "name": "Pressure", "formula": "P = F/A,  P = hρg (in a fluid)"},
+    {"group": "Matter", "name": "Hooke's law", "formula": "F = ke"},
+    {"group": "Heat", "name": "Heat capacity", "formula": "Q = mcΔθ"},
+    {"group": "Heat", "name": "Latent heat", "formula": "Q = mL"},
+    {"group": "Heat", "name": "Gas laws", "formula": "P₁V₁/T₁ = P₂V₂/T₂", "note": "Temperature in kelvin."},
+    {"group": "Heat", "name": "Linear expansivity", "formula": "α = (L₂ − L₁) / (L₁Δθ)"},
+    {"group": "Waves", "name": "Wave equation", "formula": "v = fλ,  T = 1/f"},
+    {"group": "Light", "name": "Refractive index", "formula": "n = sin i / sin r = real depth / apparent depth"},
+    {"group": "Light", "name": "Lens and mirror formula", "formula": "1/f = 1/u + 1/v,  Magnification = v/u"},
+    {"group": "Electricity", "name": "Ohm's law", "formula": "V = IR"},
+    {"group": "Electricity", "name": "Resistors", "formula": "Series: R = R₁ + R₂ + …  Parallel: 1/R = 1/R₁ + 1/R₂ + …"},
+    {"group": "Electricity", "name": "Electrical power and energy", "formula": "P = IV = I²R = V²/R,  E = IVt"},
+    {"group": "Electricity", "name": "Charge", "formula": "Q = It"},
+    {"group": "Electricity", "name": "E.m.f. and internal resistance", "formula": "E = I(R + r)"},
+    {"group": "Electricity", "name": "Transformer", "formula": "Vs/Vp = Ns/Np"},
+    {"group": "Modern physics", "name": "Photon energy", "formula": "E = hf"},
+    {"group": "Modern physics", "name": "Mass–energy", "formula": "E = mc²"}
+  ],
+  "practicals": [
+    {"title": "Simple pendulum", "aim": "Find g from the period of a simple pendulum.", "apparatus": "Bob, thread, retort stand, stopwatch, metre rule", "steps": ["Set length l and displace the bob through a small angle.", "Time 20 oscillations; find the period T.", "Repeat for at least five lengths and tabulate l, T and T².", "Plot T² against l; g = 4π² / slope."], "record": "Table of l, t for 20 oscillations, T, T²; graph; value of g; two precautions."},
+    {"title": "Refraction through a glass block", "aim": "Find the refractive index of glass.", "apparatus": "Glass block, optical pins, drawing board, protractor", "steps": ["Trace the block; draw a normal and an incident ray at angle i.", "Place pins on the incident ray and locate the emergent ray with two more pins.", "Join the points to draw the refracted ray and measure r.", "Repeat for five angles; plot sin i against sin r; n = slope."], "record": "Table of i, r, sin i, sin r; graph; n; precautions (pins upright, view bases)."},
+    {"title": "Ohm's law", "aim": "Show that V is proportional to I for a resistor and find R.", "apparatus": "Cell, ammeter, voltmeter, rheostat, resistor, key, wires", "steps": ["Connect the resistor with the ammeter in series and the voltmeter across it.", "Close the key and adjust the rheostat; read I and V.", "Take at least five readings.", "Plot V against I; R = slope."], "record": "Circuit diagram; table of I and V; graph; R; precautions (open the key between readings)."},
+    {"title": "Specific heat capacity by mixtures", "aim": "Find the specific heat capacity of a metal.", "apparatus": "Calorimeter, thermometer, metal block, water, beam balance, heater", "steps": ["Weigh the calorimeter with and without water.", "Heat the metal in boiling water; record its temperature.", "Transfer it quickly to the water; record the highest temperature.", "Heat lost by metal = heat gained by water and calorimeter."], "record": "Masses and temperatures; calculation; precautions (lag the calorimeter, stir)."}
+  ],
+  "tips": [
+    "Always write units and convert to SI units before you calculate.",
+    "In practicals, label graph axes with quantity and unit and use a sensible scale that fills at least half the page.",
+    "State two precautions that apply to the experiment you did, not general ones."
+  ]
+}

@@ -210,6 +210,7 @@ const DASH_PAGE_SCRIPTS = [
     '/learn/olympiad/contest' => ['contest.js'],
     '/learn/studymate/practice' => ['practice.js'],
     '/learn/studymate/lesson' => ['lesson-player.js'],
+    '/learn/techkids/course' => ['lesson-player.js'],   // PL-086: read aloud and "got it" ticks on module lessons
     '/learn/studymate/helper' => ['ai-stream.js'],
     '/learn/techkids/project' => ['kanban.js'],
     '/learn/techkids/lab' => ['sandbox-preview.js', 'pyodide-runner.js', 'blockly-loader.js'],

@@ -13,12 +13,13 @@ dashboard_page('/learn/etutoring', function (array $user): void {
     if ($profile === null) {
         echo '<section class="panel"><p>' . e(t('etutor.no_profile')) . '</p></section>';
         return;
-    } ?>
-  <section class="panel"><h2 class="panel__title"><?= icon('video') ?> <?= e(t('etutor.learner_title')) ?></h2><p class="muted"><?= e(t('etutor.learner_lead')) ?></p>
-    <?php if (empty($user['is_child'])): ?>
+    }
+    view('partials/etutor-head', ['role' => 'learner', 'active' => 'classes', 'learnerIds' => [$profile['id']], 'lead' => t('etutor.learner_lead')]); ?>
+  <?php if (empty($user['is_child'])): ?>
+  <section class="panel"><h2 class="panel__title"><?= icon('link') ?> <?= e(t('etutor.head_join')) ?></h2>
     <form class="form form--inline" method="get" action="/etutor/join"><div class="field"><label for="et-code"><?= e(t('etutor.enter_code')) ?></label><input id="et-code" name="code" autocomplete="off" maxlength="12" required></div>
       <div class="form-actions"><button class="btn btn--secondary" type="submit"><?= e(t('etutor.continue')) ?></button></div></form>
-    <?php endif; ?>
   </section>
+  <?php endif; ?>
   <?php view('partials/etutor-learner', ['learnerId' => $profile['id'], 'name' => $profile['display_name'], 'canPay' => billing_can_pay_for($user, $profile['id']), 'heading' => false]); ?>
 <?php });

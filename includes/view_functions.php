@@ -372,3 +372,36 @@ function svg_meter(int $pct, string $tone, string $label = ''): string
     return '<svg class="meter meter--' . e($tone) . '" viewBox="0 0 100 6" preserveAspectRatio="none"' . ($label !== '' ? ' role="img" aria-label="' . e($label) . '"' : ' aria-hidden="true"') . '>'
          . '<rect class="meter__track" width="100" height="6" rx="3"/><rect class="meter__bar" width="' . $pct . '" height="6" rx="3"/></svg>';
 }
+
+// --- lesson media (PL-086) -------------------------------------------------------------------------------------------
+
+/** Kinds of file a lesson can list under "media" in its content JSON. */
+const LESSON_MEDIA_TYPES = ['image', 'video', 'audio', 'pdf', 'link'];
+
+/**
+ * The media a lesson lists ("media" in a StudyMate topic's lesson or a TechKids module), keeping only entries that will
+ * work: a known type, a title, and a file under /assets/lessons/ that exists — or, for a PDF or a link, an https
+ * address. An empty result means the lesson shows no media block at all.
+ * @return list<array{type:string, src:string, title:string, caption:string, external:bool}>
+ */
+function lesson_media(mixed $list): array
+{
+    $out = [];
+    foreach (is_array($list) ? $list : [] as $m) {
+        if (!is_array($m)) {
+            continue;
+        }
+        $type = (string) ($m['type'] ?? '');
+        $src = (string) ($m['src'] ?? '');
+        $title = trim((string) ($m['title'] ?? ''));
+        if (!in_array($type, LESSON_MEDIA_TYPES, true) || $title === '') {
+            continue;
+        }
+        $local = preg_match('#^/assets/lessons/[a-z0-9/_.-]+$#', $src) === 1 && !str_contains($src, '..') && is_file(IQS_ROOT . '/public' . $src);
+        $external = !$local && in_array($type, ['pdf', 'link'], true) && preg_match('#^https://[^\s"<>]+$#', $src) === 1;
+        if ($local || $external) {
+            $out[] = ['type' => $type, 'src' => $src, 'title' => $title, 'caption' => trim((string) ($m['caption'] ?? '')), 'external' => $external];
+        }
+    }
+    return $out;
+}

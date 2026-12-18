@@ -127,14 +127,14 @@ function ep_pick_items(array $blueprint): array
 /**
  * Start a mock, or resume the sitting already in progress for this exam. $difficulty: std, adv, genius or super-kid.
  * The end-of-term mock uses its exam code ("term-<level>"). One new sitting per exam per calendar month; scheduled
- * mocks are exempt. @return array{ok:bool, error?:string, id?:string}
+ * mocks are exempt. $termNo (1–3) picks the term for the end-of-term mock (0: this term). @return array{ok:bool, error?:string, id?:string}
  */
-function ep_cbt_start(?array $profile, string $examCode, string $scheduledId = '', string $difficulty = 'std'): array
+function ep_cbt_start(?array $profile, string $examCode, string $scheduledId = '', string $difficulty = 'std', int $termNo = 0): array
 {
     $difficulty = in_array($difficulty, EP_DIFFICULTIES, true) ? $difficulty : 'std';
     $term = null;
     if (str_starts_with($examCode, 'term-')) {
-        $term = ep_term_mock($profile);
+        $term = ep_term_mock($profile, $termNo ?: null);
         $exam = $term !== null && $term['exam']['code'] === $examCode ? $term['exam'] : null;
         $bp = $term === null ? null : ['sections' => $term['sections'], 'items' => $term['items'], 'minutes' => $term['minutes']];
         $scheduledId = '';
@@ -764,7 +764,7 @@ function ep_school_term(?int $ts = null): int
  * The end-of-term mock for this learner, or null when they are in a terminal class (they take their external exam's
  * mocks instead) or nothing is ready: ['exam', 'term', 'year', 'sections' => [[level, subject, title, items, topics]], 'items', 'minutes'].
  */
-function ep_term_mock(?array $profile): ?array
+function ep_term_mock(?array $profile, ?int $term = null): ?array
 {
     if ($profile === null) {
         return null;
@@ -775,7 +775,7 @@ function ep_term_mock(?array $profile): ?array
     if ($exam === null || ($exam['kind'] ?? '') !== 'term') {
         return null;
     }
-    $term = ep_school_term();
+    $term = in_array($term, [1, 2, 3], true) ? $term : ep_school_term();   // PL-086: the learner may pick 1st, 2nd or 3rd term
     $stage = sm_stage_for($profile, $level);
     $sections = [];
     foreach (sm_live_subjects()[$level] ?? [] as $code => $title) {
@@ -880,4 +880,113 @@ function ep_bank_import(): array
         }
     });
     return $counts;
+}
+
+/* ------------------------------------------------------------------------------------------------------------------
+ * PL-086: exam overview (key concepts, formulas, subtopics, practicals, key points per exam subject), sample questions,
+ * performance (mine, the platform's best and average, and the real exam's last official results), and a choice of term
+ * for the end-of-term mock.
+ * ---------------------------------------------------------------------------------------------------------------- */
+
+/** Curated overview extras for a subject (content/examprep/overview/<level>/<subject>.json): formulas, practicals, tips. */
+function ep_overview_extras(string $level, string $subject): array
+{
+    $file = IQS_ROOT . '/content/examprep/overview/' . basename($level) . '/' . basename($subject) . '.json';
+    $d = is_file($file) ? json_decode((string) file_get_contents($file), true) : null;
+    return ['formulas' => (array) ($d['formulas'] ?? []), 'practicals' => (array) ($d['practicals'] ?? []), 'tips' => (array) ($d['tips'] ?? []), 'curated' => is_array($d)];
+}
+
+/**
+ * Everything needed for one exam subject, from its StudyMate lessons plus the curated extras: subtopics (each topic with
+ * its lesson parts), key concepts (each topic's big idea), formulas and rules (curated, plus lesson key points that are
+ * formulas), practicals and key points. Null when the subject does not prepare for this exam.
+ */
+function ep_overview(array $exam, string $subject): ?array
+{
+    $sub = null;
+    foreach (ep_mock_subjects($exam) as $s) {
+        if ($s['subject'] === $subject) {
+            $sub = $s;
+        }
+    }
+    $data = $sub ? sm_subject($sub['level'], $subject) : null;
+    if ($data === null) {
+        return null;
+    }
+    $topics = [];
+    $rules = [];
+    foreach ($data['topics'] as $t) {
+        $l = (array) ($t['lesson'] ?? []);
+        $topics[] = ['code' => (string) $t['code'], 'title' => (string) $t['title'], 'summary' => (string) ($t['summary'] ?? ''),
+                     'parts' => array_values(array_map(fn ($x) => (string) $x['heading'], (array) ($l['sections'] ?? []))),
+                     'idea' => (string) ($l['intro'] ?? ''), 'key_points' => array_values(array_map('strval', (array) ($l['key_points'] ?? []))),
+                     'ready' => sm_topic_has_content($t)];
+        foreach ((array) ($l['key_points'] ?? []) as $kp) {
+            if (preg_match('/[=≤≥×÷√²³]/u', (string) $kp) === 1) {
+                $rules[] = ['topic' => (string) $t['title'], 'rule' => (string) $kp];
+            }
+        }
+    }
+    $extras = ep_overview_extras($sub['level'], $subject);
+    return ['level' => $sub['level'], 'subject' => $subject, 'title' => $sub['title'], 'summary' => (string) ($data['summary'] ?? ''),
+            'outcomes' => (array) ($data['outcomes'] ?? []), 'topics' => $topics, 'rules' => $rules] + $extras;
+}
+
+/**
+ * Sample questions for an exam subject: one IQSkool practice question from each of up to $n topics spread across the
+ * course, always the same ones (so the page is stable), with the answer and explanation for a reveal.
+ * @return list<array{topic:string, q:string, options:list<string>, answer:int, explain:string}>
+ */
+function ep_samples(string $level, string $subject, int $n = 6): array
+{
+    $ready = array_values(array_filter(sm_subject($level, $subject)['topics'] ?? [], 'sm_topic_has_content'));
+    if ($ready === []) {
+        return [];
+    }
+    $step = max(1, intdiv(count($ready), $n));
+    $out = [];
+    for ($i = 0; $i < count($ready) && count($out) < $n; $i += $step) {
+        $t = $ready[$i];
+        $q = $t['practice'][count($out) % count($t['practice'])];
+        $out[] = ['topic' => (string) $t['title'], 'q' => (string) $q['q'], 'options' => array_values(array_map('strval', $q['options'])),
+                  'answer' => (int) $q['answer'], 'explain' => (string) ($q['explain'] ?? '')];
+    }
+    return $out;
+}
+
+/** The learner's own results in an exam: finished sittings, best, average and last score (null when none). */
+function ep_my_stats(array $profile, string $examCode): ?array
+{
+    $r = db_one("SELECT COUNT(*) AS n, MAX(pct) AS best, AVG(pct) AS avg FROM ep_cbt_sessions WHERE learner_id = ? AND exam_code = ? AND status <> 'in_progress' AND pct IS NOT NULL",
+        [$profile['id'], $examCode]);
+    if ((int) ($r['n'] ?? 0) === 0) {
+        return null;
+    }
+    $last = db_one("SELECT pct, submitted_at FROM ep_cbt_sessions WHERE learner_id = ? AND exam_code = ? AND status <> 'in_progress' AND pct IS NOT NULL ORDER BY started_at DESC LIMIT 1",
+        [$profile['id'], $examCode]);
+    return ['sittings' => (int) $r['n'], 'best' => (int) $r['best'], 'avg' => (int) round((float) $r['avg']), 'last' => (int) $last['pct']];
+}
+
+/** Minimum finished sittings before platform-wide figures are shown (fewer would say little and could point to a person). */
+const EP_PLATFORM_MIN = 5;
+
+/** Best and average score on IQSkool for an exam, across all learners (anonymous totals), or null under EP_PLATFORM_MIN sittings. */
+function ep_platform_stats(string $examCode): ?array
+{
+    $r = db_one("SELECT COUNT(*) AS n, COUNT(DISTINCT learner_id) AS learners, MAX(pct) AS best, AVG(pct) AS avg FROM ep_cbt_sessions
+                 WHERE exam_code = ? AND status <> 'in_progress' AND pct IS NOT NULL", [$examCode]);
+    if ((int) ($r['n'] ?? 0) < EP_PLATFORM_MIN) {
+        return null;
+    }
+    return ['sittings' => (int) $r['n'], 'learners' => (int) $r['learners'], 'best' => (int) $r['best'], 'avg' => (int) round((float) $r['avg'])];
+}
+
+/** The real exam's official results (content/examprep/real-results.json), newest first; empty when none are recorded. */
+function ep_real_results(string $examCode): array
+{
+    static $all = null;
+    $all ??= json_decode((string) @file_get_contents(IQS_ROOT . '/content/examprep/real-results.json'), true) ?: [];
+    $rows = array_values(array_filter((array) ($all[$examCode] ?? []), fn ($r) => is_array($r) && isset($r['year'], $r['pct'], $r['metric'], $r['source'], $r['url'])));
+    usort($rows, fn ($a, $b) => $b['year'] <=> $a['year']);
+    return $rows;
 }

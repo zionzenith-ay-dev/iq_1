@@ -10,6 +10,7 @@ require __DIR__ . '/../../includes/bootstrap.php';
 
 dashboard_page('/play/ninja', function (array $user): void {
     $profile = current_learner_profile();
+    view('partials/mg-head', ['profile' => $profile, 'active' => 'ninja', 'title' => t('mindgames.ninja'), 'lead' => t('mindgames.ninja_page_lead')]);
     $needs = [];
     foreach (dashboards_config()['roles']['learner']['groups'] as $g) {
         foreach ($g['items'] as $i) {
@@ -20,8 +21,7 @@ dashboard_page('/play/ninja', function (array $user): void {
     } ?>
   <?php view('partials/mg-free-allowance', ['profile' => $profile, 'upgrade' => learner_upgrade_url($user, $profile, 'pro')]); ?>
   <section class="panel ninja-hub">
-    <h2 class="panel__title"><?= icon('zap') ?> <?= e(t('mindgames.ninja')) ?></h2>
-    <p class="muted"><?= e(t('mindgames.ninja_page_lead')) ?></p>
+    <h2 class="visually-hidden"><?= e(t('mindgames.ninja')) ?></h2>
     <ul class="ninja-hub__grid">
       <?php foreach (mg_ninja_games($profile) as $g):
           $tier = $needs[$g['url']] ?? null;

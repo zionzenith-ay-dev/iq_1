@@ -9,6 +9,7 @@ require __DIR__ . '/../../../includes/bootstrap.php';
 
 dashboard_page('/play/chess', function (array $user): void {
     $profile = current_learner_profile();
+    view('partials/mg-head', ['profile' => $profile, 'active' => 'chess', 'title' => t('mindgames.chess'), 'lead' => t('mindgames.chess_lead')]);
     view('partials/mg-free-allowance', ['profile' => $profile, 'upgrade' => learner_upgrade_url($user, $profile, 'pro')]);
     $games = $profile ? mg_chess_games($profile) : [];
     $rating = $profile ? mg_chess_rating($profile) : null; ?>

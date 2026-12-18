@@ -23,7 +23,8 @@ dashboard_page('/learn/examprep/mocks', function (array $user): void {
     $plan = $profile ? ep_plan($profile, $exam['code']) : null;
     $next = $profile ? ep_next_allowed($profile, $exam['code']) : gmdate('Y-m-d');
     $locked = !$open && $next > gmdate('Y-m-d');
-    $pick = $plan['difficulty'] ?? 'std'; ?>
+    $pick = $plan['difficulty'] ?? 'std';
+    view('partials/ep-head', ['profile' => $profile, 'active' => 'mocks', 'exam' => $exam['code'], 'title' => (string) ($exam['full_name'] ?? $exam['name'])]); ?>
   <section class="panel"><p class="eyebrow"><a href="/learn/examprep"><?= e(t('examprep.hub_title')) ?></a></p>
     <h2 class="panel__title"><?= e(t('examprep.mocks_title', ['exam' => $exam['name']])) ?></h2><p class="muted"><?= e(t('examprep.mocks_lead')) ?></p>
     <div class="grid grid--2">

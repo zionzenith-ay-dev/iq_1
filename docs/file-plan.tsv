@@ -2006,3 +2006,20 @@ templates/partials/tk-portfolio.php	partial	1	1.3	TechKids portfolio cards: stor
 templates/partials/tk-share.php	partial	1	1.3	Read-only portfolio link controls: create, copy, views, expiry, turn off
 tests/Feature/Pages/PortfolioPageTest.php	test	1	1.3	Read-only portfolio link opens with first name only, no forms; replaced and revoked links 404; children cannot share
 tests/Feature/Pages/Techkids_LearnerPagesTest.php	test	1	1.3	TechKids header on every page, accordions on both course pages, Activity in the sidebar, activity newest first
+public/learn/examprep/overview.php	page	2	2.1	ExamPrep Overview: key concepts, formulas, subtopics, practicals, key points, tips, sample questions and score cards for an exam and subject
+templates/partials/mod-head.php	partial	2	2.1	Module header band (title, numbers, tabs) shared by ExamPrep, eTutoring and MindGames
+templates/partials/ep-head.php	partial	2	2.1	ExamPrep header band: exams, mocks taken, best and last score; Exams · Overview · Mocks · Term exams tabs
+templates/partials/ep-samples.php	partial	2	2.1	ExamPrep sample questions with hidden answers (Overview page and public exam pages)
+templates/partials/etutor-head.php	partial	2	2.4	eTutoring header band for learners, families and educators: this month's numbers and tabs
+templates/partials/mg-head.php	partial	2	2.2	MindGames header band: chess rating, puzzles, Sqrabble wins, Olympiad streak and game tabs
+templates/partials/lesson-media.php	partial	1	1.2	Lesson files (pictures, video, audio, PDFs, links), shown only when a lesson lists media
+content/examprep/overview/high-school/mathematics.json	content	2	2.1	WAEC/NECO mathematics formula sheet and exam tips for the ExamPrep Overview
+content/examprep/overview/high-school/physics.json	content	2	2.1	WAEC/NECO physics formulas, practicals and tips for the ExamPrep Overview
+content/examprep/overview/high-school/chemistry.json	content	2	2.1	WAEC/NECO chemistry formulas, practicals and tips for the ExamPrep Overview
+content/examprep/overview/high-school/biology.json	content	2	2.1	WAEC/NECO biology formulas, practicals and tips for the ExamPrep Overview
+content/examprep/overview/middle-school/mathematics.json	content	2	2.1	BECE mathematics formula sheet and tips for the ExamPrep Overview
+content/examprep/overview/middle-school/basic-science.json	content	2	2.1	BECE basic science formulas, practicals and tips for the ExamPrep Overview
+content/examprep/real-results.json	content	2	2.1	Published exam pass rates with their sources (WAEC and NECO 2025), shown as "Last real exam"
+public/assets/lessons/studymate/middle-school/mathematics/place-value-bases.svg	content	1	1.2	Lesson media example: place value in base ten and base two
+public/assets/lessons/techkids/web-design/html-page-structure.svg	content	1	1.3	Lesson media example: the parts of an HTML page
+tests/Feature/Pages/Learn_ModulePagesTest.php	test	2	2.1	Module header bands, ExamPrep Overview, samples, cited results, term choice, lesson media and boxes, word list sizes

@@ -827,3 +827,42 @@ function etutor_earnings(string $educatorId): array
     }
     return $out;
 }
+
+/* --- PL-086: numbers for the eTutoring header band ------------------------------------------------------------------- */
+
+/**
+ * Figures for partials/etutor-head.php. For learners and families ($learnerIds): educators joined, active classes,
+ * lessons this month (not cancelled) and upcoming lessons. For educators ($educatorId): students, open classes, lessons
+ * this month and lessons delivered this month.
+ */
+function etutor_head_stats(?string $educatorId, array $learnerIds = []): array
+{
+    $period = etutor_period();
+    if ($educatorId !== null) {
+        $lessons = etutor_month_lessons($educatorId, $period);
+        return ['students' => count(etutor_students($educatorId)),
+                'classes' => count(array_filter(etutor_offers($educatorId), fn ($o) => $o['status'] === 'open')),
+                'lessons' => count(array_filter($lessons, fn ($l) => $l['status'] !== 'cancelled')),
+                'delivered' => count(array_filter($lessons, fn ($l) => $l['status'] === 'completed'))];
+    }
+    $eds = [];
+    $classes = 0;
+    $month = 0;
+    $upcoming = 0;
+    $now = gmdate('Y-m-d H:i:s');
+    [$a, $b] = etutor_period_range($period);
+    foreach ($learnerIds as $id) {
+        foreach (etutor_educators_for($id) as $ed) {
+            $eds[$ed['educator_user_id']] = true;
+        }
+        $classes += count(array_filter(etutor_subscriptions_for_learner($id), fn ($s) => $s['status'] === 'active'));
+        foreach (etutor_lessons_for_learner($id, $period) as $l) {
+            if ($l['status'] === 'cancelled') {
+                continue;
+            }
+            $month += (int) ($l['starts_at'] >= $a && $l['starts_at'] < $b);
+            $upcoming += (int) ($l['starts_at'] >= $now && in_array($l['status'], ['scheduled', 'live'], true));
+        }
+    }
+    return ['educators' => count($eds), 'classes' => $classes, 'lessons' => $month, 'upcoming' => $upcoming];
+}

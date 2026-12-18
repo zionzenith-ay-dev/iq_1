@@ -19,7 +19,8 @@ dashboard_page('/teach/etutor/lesson', function (array $user): void {
     $marks = [];
     foreach (ETUTOR_ATTENDANCE as $a) {
         $marks[$a] = t('etutor.att_' . $a);
-    } ?>
+    }
+    view('partials/etutor-head', ['role' => 'teach', 'active' => 'classroom', 'educatorId' => $user['id'], 'title' => (string) $l['class_title']]); ?>
   <section class="panel"><?= $back ?>
     <h2 class="panel__title"><?= icon('video') ?> <?= e($l['class_title']) ?> — <?= e($l['topic']) ?></h2>
     <p><?= e(tutoring_local($l['starts_at'])) ?> · <?= e(t('etutor.minutes_n', ['n' => $l['minutes']])) ?> <span class="chip"><?= e(t('etutor.lesson_' . $l['status'])) ?></span></p>

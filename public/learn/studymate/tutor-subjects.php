@@ -7,9 +7,9 @@ require __DIR__ . '/../../../includes/bootstrap.php';
 dashboard_page('/learn/studymate/tutor-subjects', function (array $user): void {
     $profile = current_learner_profile();
     $subjects = market_published_subjects();
-    $done = $profile ? market_units_done($profile) : []; ?>
-  <section class="panel"><h2 class="panel__title"><?= e(t('market.learn_title')) ?></h2><p class="muted"><?= e(t('market.learn_lead')) ?></p>
-    <?php if ($subjects === []): ?><p class="muted"><?= e(t('market.none_published')) ?></p><?php endif; ?></section>
+    $done = $profile ? market_units_done($profile) : [];
+    view('partials/etutor-head', ['role' => 'learner', 'active' => 'subjects', 'learnerIds' => $profile ? [$profile['id']] : [], 'title' => t('market.learn_title'), 'lead' => t('market.learn_lead')]); ?>
+  <?php if ($subjects === []): ?><section class="panel"><p class="muted"><?= e(t('market.none_published')) ?></p></section><?php endif; ?>
   <?php foreach ($subjects as $s): ?>
     <article class="panel"><p class="eyebrow"><?= e(t('market.by', ['name' => $s['tutor_name']])) ?><?= $s['tier'] ? ' · ' . e(t('market.tier_short.' . $s['tier'])) : '' ?></p>
       <h3><?= e($s['title']) ?></h3><p class="muted"><?= e($s['summary']) ?></p>

@@ -28,6 +28,14 @@
           ]
         }
       ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/assets/lessons/techkids/web-design/html-page-structure.svg",
+          "title": "How an HTML page is built",
+          "caption": "The head holds facts about the page; the body holds everything you see."
+        }
+      ],
       "challenge": {
         "title": "Map a web request",
         "steps": [

@@ -176,7 +176,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/account/security` | learner, parent, teacher, tutor, specialist, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | Account security: linked Google / Facebook / LinkedIn sign-in (link and unlink), password reset link, two-step verification status |
 | ✅ | `/notifications` | learner, parent, teacher, tutor, specialist, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | Notification centre: in-app messages for adults and children, mark as read |
 
-### Learner (36)
+### Learner (37)
 
 | | URL | Who | What it is for |
 |---|---|---|---|
@@ -186,6 +186,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/learn/examprep` | learner | ExamPrep hub: exams for the learner's level first, whether a mock is ready for each, and the last score |
 | ✅ | `/learn/examprep/cbt` | learner | CBT simulator: one question at a time with a question navigator, flags and a countdown to the server deadline |
 | ✅ | `/learn/examprep/mocks` | learner | ExamPrep mocks for one exam: what the mock contains, the rules, start or resume, and past sittings with their reports |
+| ✅ | `/learn/examprep/overview` | learner | ExamPrep overview: for one exam and one of its subjects, everything to revise — key concepts, formulas and rules, subtopics, practicals, key points and exam tips — then sample questions with answers, and how results look: mine, IQSkool's best and average, and the real exam's last official results (with their source) |
 | ✅ | `/learn/examprep/report` | learner | Mock report: score, time used, readiness, results by subject, topics to revise (links to their lessons) and every question with the right answer and explanation |
 | ✅ | `/learn/growth` | learner | My growth plan: the learner's own read-only view of the plan their mentor keeps (PL-071): what they are good at, what they hope for, and the next steps |
 | ✅ | `/learn/olympiad` | learner | Olympiad: daily challenge with streak; contests for the learner's age group grouped as the annual Olympiad (qualifiers and final), special competitions and practice rounds; results and certificates |
@@ -199,7 +200,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/learn/studymate/final-round` | learner | StudyMate Final Round: the serious end-of-term test in Practice |
 | ✅ | `/learn/studymate/helper` | learner | Study helper: Socratic hints for practice questions (8+), and questions about a topic for 12–17 when a guardian has switched it on; never answers |
 | ✅ | `/learn/studymate/labs` | learner | Labs: interactive labs for the learner's level, drawn on the server and checked straight away |
-| ✅ | `/learn/studymate/lesson` | learner | StudyMate lesson: opened from the subject diary (term and week shown, previous and next diary lessons); explanation, worked example, key points |
+| ✅ | `/learn/studymate/lesson` | learner | StudyMate lesson: opened from the subject diary (term and week shown, previous and next diary lessons); a lesson map, the big idea and numbered colour-coded parts, a try-first worked example, key points and (PL-086) lesson files when the lesson lists any |
 | ✅ | `/learn/studymate/practice` | learner | StudyMate practice: a topic's questions with hints, answered in rounds of 5 and marked with explanations; ≥ 80% in a round masters the topic |
 | ✅ | `/learn/studymate/quiz` | learner | StudyMate end-of-topic quiz: 8–10 new questions on the whole topic, no hints, marked with explanations; ≥ 80% passes |
 | ✅ | `/learn/studymate/review` | learner | StudyMate spaced review: practice questions come back when they are due (Leitner boxes 1–5: 1, 3, 7, 14 and 30 days); right answers move up a box, wrong ones go back to box 1 |

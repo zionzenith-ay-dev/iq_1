@@ -12,6 +12,7 @@ require __DIR__ . '/../../includes/bootstrap.php';
 
 dashboard_page('/play', function (array $user): void {
     $profile = current_learner_profile();
+    view('partials/mg-head', ['profile' => $profile, 'active' => 'hub']);
     $rating = $profile ? mg_chess_rating($profile) : null;
     $puzzles = $profile ? mg_puzzles($profile) : [];
     $solved = count(array_filter($puzzles, fn ($p) => $p['solved_at'] !== null));
@@ -22,8 +23,7 @@ dashboard_page('/play', function (array $user): void {
     $duel = $profile ? wd_record($profile) : null;
     $ninja = mg_ninja_games($profile); ?>
   <?php view('partials/mg-free-allowance', ['profile' => $profile, 'upgrade' => learner_upgrade_url($user, $profile, 'pro')]); ?>
-  <section class="panel"><h2 class="panel__title"><?= e(t('mindgames.hub_title')) ?></h2><p class="muted"><?= e(t('mindgames.hub_lead')) ?></p>
-    <nav aria-label="<?= e(t('mindgames.sections')) ?>"><p class="form-actions">
+  <section class="panel mg-jump"><nav aria-label="<?= e(t('mindgames.jump')) ?>"><p class="form-actions">
       <a class="chip" href="#mg-chess"><?= e(t('mindgames.chess')) ?></a> <a class="chip" href="#mg-duel"><?= e(t('play.wd_title')) ?></a> <a class="chip" href="#mg-ninja"><?= e(t('mindgames.ninja')) ?></a>
       <a class="chip" href="#mg-league"><?= e(t('mindgames.league')) ?></a> <a class="chip" href="#mg-olympiad"><?= e(t('mindgames.olympiad')) ?></a></p></nav></section>
   <div class="grid grid--2">

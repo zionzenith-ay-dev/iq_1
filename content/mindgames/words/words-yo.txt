@@ -1,7 +1,20 @@
-# Yorùbá (starter pack). Written without tone marks; ẹ, ọ and ṣ are tiles of their own.
+# Yorùbá (beta pack). Written without tone marks; ẹ, ọ and ṣ are tiles of their own.
 # One lower-case word per line group (3–7 tiles). Starter list for native-speaker review before launch (docs/content-guide.md).
 aga aja alẹ ana ara ata awo ayọ aṣọ ejo eku epo ere eso eti ewe ifẹ igi ijo ile ilu ilẹ imu ina iwe iya iyọ iṣu iṣẹ odo ojo oju oke oko omi ori owo oṣu ẹfọ ẹja ẹjẹ ẹkọ ẹnu ẹsẹ ẹwa ẹyẹ ọba ọbẹ ọbọ ọja ọjọ ọka ọkọ ọla ọmọ ọna ọrẹ ọsẹ ọwọ
 aago adiẹ baba bata dudu ehin erin fila ikun irun loni meje meji mẹfa mẹjọ mẹta mẹwa okun orin oyin pupa ṣibi ẹbun ẹran ẹṣin ọdun ọkan ọrun ọsan
 aburo afẹfẹ akara amala apata ayaba bọọlu ewurẹ igbin ijapa ikoko ilera irawọ iresi maalu marun mẹrin mẹsan ododo olukọ oorun owurọ oṣupa ẹgbọn ọgbọn ọgẹdẹ ọmọge
 agbado ferese funfun ibusun ilẹkun kiniun kọkọrọ ologbo tabili
 aguntan alaafia
+# PL-086 additions: body, family, animals, food, numbers, places, objects, nature, time, actions, school and values.
+apa ẹhin ahọn ẹdọ egungun awọ ika ọfun orunkun igunpa ejika itan ẹrẹkẹ agbọn
+iyawo mama ẹbi ibatan ọmọde agba arugbo
+ekute ẹkun ikooko akukọ pepeye ẹlẹdẹ kokoro ẹfọn ẹyẹle igun owiwi ọpọlọ alangba ooni erinmi ehoro
+iyan ẹba ẹyin wara buredi obi orogbo agbon ọdunkun
+ogun ogoji aadọta ọgọrun ofeefee aro
+ṣọọṣi igbo aginju afara ibudo
+ikọwe apo ago kẹkẹ agogo digi atupa okuta
+iyanrin ẹfuufu yinyin eruku koriko ẹgbẹ aarọ irọlẹ oru igba
+jẹun sun rin sare kawe korin ṣere sọrọ ronu kọwe ṣiṣẹ dide joko wọle jade mura duro fẹran bẹrẹ pari ranti gbagbe
+dara buru tobi kere gun kukuru tutu gbona titun atijọ rere pupọ diẹ gbogbo otitọ irọ ireti igboya suuru ọpẹ
+akẹkọ dokita nọọsi agbẹ ọdẹ olori alejo ọlọpa awakọ
+kilasi idanwo ibeere idahun nọmba ọrọ lẹta

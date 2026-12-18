@@ -14,6 +14,7 @@ require __DIR__ . '/../../includes/bootstrap.php';
 
 dashboard_page('/play/wordduel', function (array $user): void {
     $profile = current_learner_profile();
+    view('partials/mg-head', ['profile' => $profile, 'active' => 'duel', 'title' => t('play.wd_title'), 'lead' => t('mindgames.wordduel_lead')]);
     view('partials/mg-free-allowance', ['profile' => $profile, 'upgrade' => learner_upgrade_url($user, $profile, 'pro')]);
     if ($profile === null) {
         echo '<section class="panel"><p>' . e(t('learner.no_profile')) . '</p></section>';

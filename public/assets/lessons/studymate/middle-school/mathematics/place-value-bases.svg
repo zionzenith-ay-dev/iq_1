@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="t d">
+  <title id="t">Place values in base ten and base two</title>
+  <desc id="d">Base ten places are 1000, 100, 10 and 1. Base two places are 8, 4, 2 and 1. The number 1011 in base two is 8 + 0 + 2 + 1 = 11.</desc>
+  <rect width="640" height="400" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="320" y="38" font-size="22" font-weight="700" fill="#1e3a8a">Place values: base ten and base two</text>
+    <text x="96" y="104" font-size="16" font-weight="700" fill="#1e40af" text-anchor="start">Base 10</text>
+    <g font-size="20" font-weight="700">
+      <rect x="200" y="74" width="96" height="48" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="248" y="105" fill="#1e3a8a">1000</text>
+      <rect x="306" y="74" width="96" height="48" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="354" y="105" fill="#1e3a8a">100</text>
+      <rect x="412" y="74" width="96" height="48" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="460" y="105" fill="#1e3a8a">10</text>
+      <rect x="518" y="74" width="96" height="48" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="566" y="105" fill="#1e3a8a">1</text>
+    </g>
+    <text x="408" y="146" font-size="14" fill="#374151">each place is 10 times the one on its right</text>
+    <text x="96" y="204" font-size="16" font-weight="700" fill="#115e59" text-anchor="start">Base 2</text>
+    <g font-size="20" font-weight="700">
+      <rect x="200" y="174" width="96" height="48" rx="8" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/><text x="248" y="205" fill="#134e4a">8</text>
+      <rect x="306" y="174" width="96" height="48" rx="8" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/><text x="354" y="205" fill="#134e4a">4</text>
+      <rect x="412" y="174" width="96" height="48" rx="8" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/><text x="460" y="205" fill="#134e4a">2</text>
+      <rect x="518" y="174" width="96" height="48" rx="8" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/><text x="566" y="205" fill="#134e4a">1</text>
+    </g>
+    <text x="408" y="246" font-size="14" fill="#374151">each place is 2 times the one on its right</text>
+    <text x="96" y="304" font-size="16" font-weight="700" fill="#9a3412" text-anchor="start">1011₂ =</text>
+    <g font-size="26" font-weight="700" fill="#9a3412">
+      <text x="248" y="306">1</text><text x="354" y="306">0</text><text x="460" y="306">1</text><text x="566" y="306">1</text>
+    </g>
+    <g font-size="16" fill="#374151">
+      <text x="248" y="334">1 × 8</text><text x="354" y="334">0 × 4</text><text x="460" y="334">1 × 2</text><text x="566" y="334">1 × 1</text>
+    </g>
+    <text x="408" y="378" font-size="20" font-weight="700" fill="#166534">8 + 0 + 2 + 1 = 11</text>
+  </g>
+</svg>

@@ -316,6 +316,55 @@
 
 ---
 
+#### PL-086 — Larger Yoruba, Hausa and Igbo word lists, header bands for ExamPrep, eTutoring and MindGames, lesson colour boxes and media, ExamPrep Overview, samples, performance and term choice
+
+**Prompt (verbatim):**
+
+> Extend the Yoruba, Hausa and Igbo word lists
+>
+> now ensure the ExamPrep, etutoring and Mindgames pages also be classic and attractive as well 
+>
+> In the dashboard, make the main link dropdown icons slightly different colour 
+>
+> Add colour boxes and unique sectioning to the Studymate Weekly sesson pages ( to make the lessson interesting and i nteractive ) then add media files to the lesson page for essential file support when needed in some lessons (not to distract when no media file exist ). Then s=do the same for the lesson page in Techkids as well.
+>
+> ExamPrep in dashboard
+> 	A. Add another link to the ExamPrep - "Overview" for Key concepts, all formula, subtopics, practicals, all keypoints and everything needed in the selected exam & specific subject. 
+> 	B.Add sample Questions to each exam 
+>
+> Ensure you add sample questions for some of the exams in the ExamPrep. Then add student performance as well as best  and average performance on the platform as well as last real exam performance metrics 
+>
+> Then add a new card in the Exam Prep for 1st or 2nd or 3rd term for non terminal classes. 
+>
+> Now add the eTutorig overview header as well to the ideal pages and all needed sub pages
+
+**Interpretation:**
+- "Classic and attractive" = the same header band TechKids got in PL-085 (title, the learner's numbers, tabs), in each module's colours, on every page of ExamPrep, eTutoring (learner, parent and educator pages) and MindGames; plus tidier cards.
+- "Main link dropdown icons" = icons of sidebar links that open a sub-menu get their own colour (soft sky blue; pink when open or active).
+- "Weekly session pages" = the StudyMate lesson page (each diary week opens a lesson); TechKids = the module view of a course.
+- Media "when needed" = a lesson lists files in an optional `media` field; only local files that exist (or https PDFs and links) are shown, and the section is left out when there are none.
+- "Overview" = a new ExamPrep page per exam and subject. Formulas and practicals are curated for the main WAEC/NECO and BECE subjects; other subjects use the "rules" found in the lesson key points.
+- Sample questions = IQSkool's own practice items in the exam's style, labelled as not past papers.
+- Performance = the learner's own mocks; IQSkool-wide best and average only as anonymous totals once 5 sittings exist; last real exam only where a published figure has a source we can link (WAEC and NECO 2025).
+- Term card = the end-of-term mock can be taken for the 1st, 2nd or 3rd term (non-exam classes only, as before).
+
+**What was built:**
+- Word lists: Yoruba 259 (was 126), Hausa 291 (was 126), Igbo 219 (was 101) everyday words, still beta packs for native review.
+- Sidebar: coloured icons and chevrons on main links with a sub-menu.
+- Lessons: a lesson map with "Got it" ticks and a progress count (`lesson-player.js`), coloured boxes for the big idea, each part, the worked example (answer behind "Try it yourself first"), key points and finish; the same on TechKids modules (with "Try this code" and a code-lab challenge box). `lesson_media()` and `partials/lesson-media.php` show pictures, video, audio, PDFs and links; content validators report media that would be dropped; two example SVGs.
+- ExamPrep: `partials/ep-head.php` (Exams · Overview · Mocks · Term exams) on the hub, Overview, Mocks and Report pages; `/learn/examprep/overview` (exam and subject pickers, performance cards, accordions for key concepts, formulas and rules, topics and subtopics, practicals, key points, tips; sample questions with hidden answers); `content/examprep/overview/*.json` and `content/examprep/real-results.json`; `ep_overview()`, `ep_samples()`, `ep_my_stats()`, `ep_platform_stats()`, `ep_real_results()`; the term card picks 1st, 2nd or 3rd term (`ep_term_mock($profile, $term)`); the public exam page shows two sample questions for three core subjects and the last cited result; fixed the exam card's "About this exam" link (`?slug=`).
+- eTutoring: `partials/etutor-head.php` with educators, classes, lessons this month and upcoming (learner, parent) or students, open classes, lessons and delivered (educator), on /learn/etutoring, tutor subjects, /parent/etutoring and the three /teach/etutor pages (`etutor_head_stats()`).
+- MindGames: `partials/mg-head.php` (chess rating, puzzles, Sqrabble wins, Olympiad streak; tabs All games · Chess · Sqrabble · IQ Ninja · Leagues · Weekly Challenge) on the hub, Chess, Sqrabble, IQ Ninja, Leagues, Weekly Challenge and Lab pages; repeated titles removed.
+
+**Verification:**
+- PHPUnit 1091 tests OK (new Learn_ModulePagesTest).
+- php -l, php-cs-fixer, phpstan, architecture check, smoke test (89 URLs), link check (263 URLs), Playwright (17), auth-smoke all pass; scripts/a11y-check.js also covers the Overview page, the WAEC exam page and the two lessons with media; its one finding (lesson code blocks that scroll on phones were not keyboard-reachable) is fixed and re-checked.
+- Screenshots at 1280 of the Overview, hub, term card (with a temporarily younger demo learner), mocks, public exam page, eTutoring (learner, parent, educator) and MindGames pages.
+
+**Outputs:** see the commit messages after the PL-086 reply
+
+---
+
 #### PL-085 — Sqrabble language packs, Q-fit media centre and stale files, TechKids redesign, shareable portfolio, Activity page
 
 **Prompt (verbatim):**

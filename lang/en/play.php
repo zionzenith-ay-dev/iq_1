@@ -67,7 +67,7 @@ return [
     'wd_add_letter' => 'Add {letter}', 'wd_accents' => 'Accents are not needed: type É as E.',
     'wd_history' => 'Recent duels', 'wd_no_moves' => 'No moves yet: you go first.', 'wd_no_history' => 'No finished duels yet.', 'wd_vs' => '{me}–{cpu} vs {level}', 'wd_results' => ['won' => 'Won', 'lost' => 'Lost', 'draw' => 'Draw'],
     // The Weekly Challenge
-    'cup_title' => 'Weekly Challenge', 'cup_lead' => 'MindGames’ weekly tournament for your age group. Three events count: the Q-Maths sprint, the Word Grid cup board and Chess puzzles you solve this week. The top three on Monday win gold, silver and bronze with bonus XP.',
+    'cup_title' => 'Weekly Challenge', 'cup_my_title' => 'Your week so far', 'cup_lead' => 'MindGames’ weekly tournament for your age group. Three events count: the Q-Maths sprint, the Word Grid cup board and Chess puzzles you solve this week. The top three on Monday win gold, silver and bronze with bonus XP.',
     'cup_closes' => 'This week’s Cup closes {date} UTC', 'cup_events' => 'This week’s events', 'cup_my_points' => 'Your Cup points: {n}', 'cup_place' => 'You are {n} in your age group',
     'cup_event_sprint' => 'Q-Maths sprint', 'cup_event_sprint_lead' => '10 points for each right answer (one go, ten minutes).',
     'cup_event_wordgrid' => 'Word Grid cup board', 'cup_event_wordgrid_lead' => 'Your cup board score counts (up to {max}).', 'cup_play_board' => 'Play the cup board',

@@ -1,0 +1,28 @@
+{
+  "level": "high-school",
+  "subject": "chemistry",
+  "formulas": [
+    {"group": "Mole concept", "name": "Amount of substance", "formula": "n = mass / molar mass"},
+    {"group": "Mole concept", "name": "Particles", "formula": "Number of particles = n × 6.02 × 10²³"},
+    {"group": "Mole concept", "name": "Molar volume of a gas", "formula": "n = volume / 22.4 dm³ at s.t.p."},
+    {"group": "Solutions", "name": "Concentration", "formula": "C (mol/dm³) = n / V (dm³),  mass concentration (g/dm³) = C × molar mass"},
+    {"group": "Solutions", "name": "Titration", "formula": "CₐVₐ / C_bV_b = nₐ / n_b", "note": "nₐ and n_b come from the balanced equation."},
+    {"group": "Gas laws", "name": "General gas equation", "formula": "P₁V₁/T₁ = P₂V₂/T₂,  PV = nRT"},
+    {"group": "Gas laws", "name": "Graham's law of diffusion", "formula": "r₁/r₂ = √(M₂/M₁)"},
+    {"group": "Electrolysis", "name": "Faraday's laws", "formula": "Q = It,  1 F = 96 500 C mol⁻¹", "note": "Mass deposited = (Q × molar mass) / (charge on ion × 96 500)."},
+    {"group": "Acids and bases", "name": "pH", "formula": "pH = −log[H⁺],  pH + pOH = 14 at 25 °C"},
+    {"group": "Energy", "name": "Heat of reaction", "formula": "ΔH = Σ(products) − Σ(reactants)"},
+    {"group": "Yield", "name": "Percentage yield", "formula": "% yield = (actual ÷ theoretical) × 100"},
+    {"group": "Atoms", "name": "Mass number", "formula": "A = protons + neutrons"}
+  ],
+  "practicals": [
+    {"title": "Acid–base titration", "aim": "Find the concentration of an acid using a standard base.", "apparatus": "Burette, pipette, conical flask, indicator (methyl orange or phenolphthalein)", "steps": ["Rinse the burette with the acid and the pipette with the base.", "Pipette 25.0 cm³ of base into the flask and add two drops of indicator.", "Titrate until the colour just changes; record the burette readings.", "Repeat until two titres agree within 0.10 cm³; use their average."], "record": "Table of initial reading, final reading and titre to two decimal places; average titre; calculation of concentration."},
+    {"title": "Qualitative analysis", "aim": "Identify cations and anions in a salt.", "apparatus": "Test tubes, NaOH(aq), NH₃(aq), dilute acids, BaCl₂(aq), AgNO₃(aq)", "steps": ["Note the appearance of the salt and dissolve it in water.", "Add NaOH(aq) dropwise then in excess; note the precipitate and whether it dissolves.", "Repeat with NH₃(aq).", "Test for anions with acid (gas), BaCl₂ (sulfate) and AgNO₃ (chloride)."], "record": "Three columns: test, observation, inference."},
+    {"title": "Rate of reaction", "aim": "Show how concentration affects rate.", "apparatus": "Sodium thiosulfate, dilute HCl, conical flask, stopwatch, paper with a cross", "steps": ["Mix thiosulfate and acid over a cross.", "Time how long until the cross disappears.", "Repeat with diluted thiosulfate.", "Plot 1/time against concentration."], "record": "Table of concentration and time; graph; conclusion."}
+  ],
+  "tips": [
+    "Balance every equation and include state symbols when asked.",
+    "In titration, record burette readings to two decimal places.",
+    "For qualitative analysis, write observation and inference in separate columns."
+  ]
+}

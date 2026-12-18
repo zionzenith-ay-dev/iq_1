@@ -1,0 +1,23 @@
+{
+  "level": "middle-school",
+  "subject": "mathematics",
+  "formulas": [
+    {"group": "Number", "name": "Percentage", "formula": "Percentage = (part ÷ whole) × 100"},
+    {"group": "Number", "name": "Profit and loss", "formula": "Profit % = (profit ÷ cost price) × 100"},
+    {"group": "Number", "name": "Simple interest", "formula": "I = PRT/100"},
+    {"group": "Algebra", "name": "Expanding brackets", "formula": "a(b + c) = ab + ac,  (a + b)² = a² + 2ab + b²"},
+    {"group": "Geometry", "name": "Angles", "formula": "Angles on a straight line = 180°,  angles in a triangle = 180°,  angles at a point = 360°"},
+    {"group": "Geometry", "name": "Pythagoras", "formula": "a² + b² = c²"},
+    {"group": "Mensuration", "name": "Rectangle and triangle", "formula": "Rectangle: A = lb, P = 2(l + b);  Triangle: A = ½bh"},
+    {"group": "Mensuration", "name": "Circle", "formula": "C = 2πr = πd,  A = πr²"},
+    {"group": "Mensuration", "name": "Cuboid and cylinder", "formula": "Cuboid: V = lbh;  Cylinder: V = πr²h"},
+    {"group": "Statistics", "name": "Mean", "formula": "Mean = sum of values ÷ number of values"},
+    {"group": "Probability", "name": "Probability", "formula": "P(E) = favourable outcomes ÷ total outcomes"}
+  ],
+  "practicals": [],
+  "tips": [
+    "Read each question twice and underline what it asks for.",
+    "Show working: marks are given for the method.",
+    "Check that your answer is sensible (a price cannot be negative)."
+  ]
+}

@@ -17,7 +17,7 @@
 
 | Area | Planned | ✅ Built | 🟦 Shell | ⬜ Placeholder | ❌ Missing | Built share |
 |---|---|---|---|---|---|---|
-| **Learner pages** | 49 | 49 | 0 | 0 | 0 | 100% |
+| **Learner pages** | 50 | 50 | 0 | 0 | 0 | 100% |
 | **Tutor pages** | 10 | 10 | 0 | 0 | 0 | 100% |
 | Account pages (all adults) | 10 | 10 | 0 | 0 | 0 | 100% |
 | Admin pages | 20 | 20 | 0 | 0 | 0 | 100% |
@@ -33,11 +33,11 @@
 | Exam-manager pages | 6 | 6 | 0 | 0 | 0 | 100% |
 | Finance pages | 9 | 9 | 0 | 0 | 0 | 100% |
 | Form handlers | 183 | 183 | 0 | 0 | 0 | 100% |
-| Front-end assets (CSS, JS, images) | 44 | 44 | 0 | 0 | 0 | 100% |
+| Front-end assets (CSS, JS, images) | 46 | 46 | 0 | 0 | 0 | 100% |
 | Game-manager pages | 10 | 10 | 0 | 0 | 0 | 100% |
 | Infrastructure and deployment | 23 | 23 | 0 | 0 | 0 | 100% |
 | Judge pages | 4 | 4 | 0 | 0 | 0 | 100% |
-| Learning content | 204 | 204 | 0 | 0 | 0 | 100% |
+| Learning content | 211 | 211 | 0 | 0 | 0 | 100% |
 | Parent pages | 18 | 18 | 0 | 0 | 0 | 100% |
 | Public website | 78 | 78 | 0 | 0 | 0 | 100% |
 | Repository root | 17 | 17 | 0 | 0 | 0 | 100% |
@@ -53,11 +53,11 @@
 | Staff API | 6 | 0 | 0 | 6 | 0 | 0% |
 | Support pages | 4 | 4 | 0 | 0 | 0 | 100% |
 | Teacher pages | 24 | 24 | 0 | 0 | 0 | 100% |
-| Templates and emails | 121 | 121 | 0 | 0 | 0 | 100% |
-| Tests | 225 | 192 | 0 | 33 | 0 | 85% |
+| Templates and emails | 127 | 127 | 0 | 0 | 0 | 100% |
+| Tests | 226 | 193 | 0 | 33 | 0 | 85% |
 | Translations | 115 | 43 | 0 | 72 | 0 | 37% |
 | Webhooks | 6 | 6 | 0 | 0 | 0 | 100% |
-| **All files** | **2007** | **1725** | **0** | **282** | **0** | **86%** |
+| **All files** | **2024** | **1742** | **0** | **282** | **0** | **86%** |
 
 The learner and tutor rows count their pages. The functions, handlers, templates, content and tests behind those pages are counted in their own areas below.
 
@@ -634,7 +634,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Tests</b> — 33 still needed of 225</summary>
+<details><summary><b>Tests</b> — 33 still needed of 226</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|

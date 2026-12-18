@@ -50,7 +50,7 @@ $canJoin = !empty($heading) || ($profileRow !== null && learner_age($profileRow)
       <?php endif; ?></li>
   <?php endforeach; ?></ul><?php endif; ?>
 
-  <?php if ($lessons !== []): ?><h3><?= e(t('etutor.lessons_heading')) ?></h3>
+  <?php if ($lessons !== []): ?><h3<?= empty($heading) ? ' id="et-lessons"' : '' ?>><?= e(t('etutor.lessons_heading')) ?></h3>
   <ul class="list-plain"><?php foreach ($lessons as $l): ?>
     <li class="row-card"><span><strong><?= e(tutoring_local($l['starts_at'])) ?></strong> · <?= e($l['class_title']) ?> — <?= e($l['topic']) ?>
       <span class="chip"><?= e(t('etutor.lesson_' . $l['status'])) ?></span><?= $l['attendance'] ? ' <span class="chip">' . e(t('etutor.att_' . $l['attendance'])) . '</span>' : '' ?>

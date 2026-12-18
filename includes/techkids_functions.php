@@ -307,6 +307,9 @@ function techkids_validate_content(): array
             if (empty($m['title']) || mb_strlen((string) ($m['summary'] ?? '')) < 20 || empty($m['minutes'])) {
                 $problems[] = "$slug#$i: every module needs a title, a description and minutes";
             }
+            if (isset($m['media']) && count(lesson_media($m['media'])) !== count((array) $m['media'])) {
+                $problems[] = "$slug#$i: a media entry has an unknown type, no title or a missing file (PL-086)";
+            }
         }
         if ($d['status'] === 'outline') {
             continue;

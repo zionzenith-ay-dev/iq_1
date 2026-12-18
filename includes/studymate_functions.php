@@ -483,6 +483,9 @@ function sm_validate_content(): array
             if (mb_strlen((string) ($t['summary'] ?? '')) < 20 || empty($t['minutes'])) {
                 $problems[] = "$name/{$t['code']}: every topic needs a description and minutes";
             }
+            if (isset($t['lesson']['media']) && count(lesson_media($t['lesson']['media'])) !== count((array) $t['lesson']['media'])) {
+                $problems[] = "$name/{$t['code']}: a media entry has an unknown type, no title or a missing file (PL-086)";
+            }
             if ($d['status'] === 'full' && !sm_topic_has_content($t)) {
                 $problems[] = "$name/{$t['code']}: full subject topic without lesson and practice";
             }

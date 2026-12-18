@@ -49,4 +49,7 @@ return [
     'free_two_games' => 'On the Free plan you can play 2 different games a week, and you have used both. Play one of them, or choose Pro for every game.',
     'free_upgrade' => 'Unlimited games with Pro',
     'free_game_chess' => 'Chess', 'free_game_iqword' => 'Sqrabble', 'free_game_ninja' => 'IQ Ninja', 'free_game_league' => 'IQ League',
+    // PL-086: MindGames header band
+    'head_tab_hub' => 'All games', 'jump' => 'Jump to a game', 'head_tab_leagues' => 'Leagues', 'head_tab_cup' => 'Weekly Challenge',
+    'head_stat_rating' => 'Chess rating', 'head_stat_puzzles' => 'Puzzles solved', 'head_stat_duels' => 'Sqrabble wins', 'head_stat_streak' => 'Olympiad streak',
 ];

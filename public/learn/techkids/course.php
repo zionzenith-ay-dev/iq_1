@@ -31,15 +31,30 @@ dashboard_page('/learn/techkids/course', function (array $user): void {
         $result = $_SESSION['tk_result'][$slug][$m] ?? null;
         unset($_SESSION['tk_result'][$slug][$m]);
         $hasNext = isset($content['modules'][$m + 1]); ?>
-  <article class="panel lesson-body" id="lesson">
+  <?php view('partials/tk-head', ['active' => 'courses', 'profile' => $profile, 'compact' => true, 'title' => $c['title']]);
+    $media = lesson_media($module['media'] ?? []);   // PL-086: lesson map, colour-coded parts, challenge box, optional lesson files ?>
+  <article class="panel lesson-body lesson" id="lesson" data-lesson data-got="<?= e(t('learner.lesson_got_it')) ?>" data-got-done="<?= e(t('learner.lesson_got_it_done')) ?>">
     <?php view('partials/band-theme', ['target' => '#lesson']); ?>
     <p class="eyebrow"><a href="/learn/techkids/course?slug=<?= e($slug) ?>"><?= e($c['title']) ?></a> · <?= e(t('learner.module_n', ['n' => $m + 1])) ?> · <?= e(t('learner.minutes', ['n' => $module['minutes']])) ?></p>
     <h2 class="panel__title"><?= e($module['title']) ?></h2>
-    <?php foreach ($module['lessons'] as $l): ?><h3><?= e($l['heading']) ?></h3><?php foreach ($l['body'] as $p): ?><p><?= e($p) ?></p><?php endforeach; ?>
-      <?php if (!empty($l['code'])): ?><pre class="code-block"><code><?= e($l['code']) ?></code></pre><?php endif; ?><?php endforeach; ?>
-    <div class="callout"><h3><?= icon('target') ?> <?= e(t('learner.challenge')) ?>: <?= e($module['challenge']['title']) ?></h3>
+    <nav class="lesson-map" aria-label="<?= e(t('learner.lesson_map')) ?>"><ol>
+      <?php foreach ($module['lessons'] as $i => $l): ?><li><a href="#l-part-<?= e($i + 1) ?>"><?= e($l['heading']) ?></a></li><?php endforeach; ?>
+      <li><a href="#l-challenge"><?= e(t('learner.challenge')) ?></a></li>
+      <?php if ($media !== []): ?><li><a href="#lesson-files"><?= e(t('learner.lesson_files')) ?></a></li><?php endif; ?>
+      <li><a href="#quiz"><?= e(t('learner.quiz')) ?></a></li></ol>
+      <p class="lesson-map__progress" data-lesson-progress hidden><span data-lesson-count>0</span>/<span data-lesson-total>0</span> <?= e(t('learner.lesson_parts_done')) ?></p></nav>
+    <?php foreach ($module['lessons'] as $i => $l): ?>
+      <section class="lesson-box lesson-box--c<?= e($i % 4) ?>" id="l-part-<?= e($i + 1) ?>" data-lesson-step>
+        <h3 class="lesson-box__head"><span class="lesson-box__num" aria-hidden="true"><?= e($i + 1) ?></span><span><span class="visually-hidden"><?= e(t('learner.lesson_part', ['n' => $i + 1])) ?>: </span><?= e($l['heading']) ?></span></h3>
+        <?php foreach ($l['body'] as $p): ?><p><?= e($p) ?></p><?php endforeach; ?>
+        <?php if (!empty($l['code'])): ?><p class="lesson-box__label"><?= icon('code') ?> <?= e(t('learner.lesson_code')) ?></p><pre class="code-block" tabindex="0" aria-label="<?= e(t('learner.lesson_code')) ?>"><code><?= e($l['code']) ?></code></pre><?php endif; ?>
+      </section>
+    <?php endforeach; ?>
+    <section class="lesson-box lesson-box--challenge" id="l-challenge" data-lesson-step><h3 class="lesson-box__head"><?= icon('target') ?> <?= e(t('learner.challenge')) ?>: <?= e($module['challenge']['title']) ?></h3>
       <ol class="lesson-steps"><?php foreach ($module['challenge']['steps'] as $st): ?><li><?= e($st) ?></li><?php endforeach; ?></ol>
-      <p><strong><?= e(t('learner.challenge_check')) ?>:</strong> <?= e($module['challenge']['check']) ?></p></div>
+      <p class="lesson-answer"><strong><?= e(t('learner.challenge_check')) ?>:</strong> <?= e($module['challenge']['check']) ?></p>
+      <p><a class="btn btn--secondary btn--sm" href="/learn/techkids/lab?new=1"><?= icon('terminal') ?> <?= e(t('learner.lesson_open_lab')) ?></a></p></section>
+    <?php view('partials/lesson-media', ['media' => $media]); ?>
   </article>
   <section class="panel" id="quiz"><h2 class="panel__title"><?= e(t('learner.quiz')) ?></h2>
     <?php if ($result): ?><div class="alert alert--<?= $result['passed'] ? 'success' : 'warning' ?>" role="status"><?= e(t($result['passed'] ? 'learner.quiz_passed' : 'learner.quiz_failed', ['correct' => $result['correct'], 'total' => $result['total']])) ?></div>

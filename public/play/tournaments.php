@@ -12,6 +12,7 @@ require __DIR__ . '/../../includes/bootstrap.php';
 
 dashboard_page('/play/tournaments', function (array $user): void {
     $profile = current_learner_profile();
+    view('partials/mg-head', ['profile' => $profile, 'active' => 'cup', 'title' => t('play.cup_title'), 'lead' => t('play.cup_lead')]);
     view('partials/mg-free-allowance', ['profile' => $profile, 'upgrade' => learner_upgrade_url($user, $profile, 'pro')]);
     if ($profile === null) {
         echo '<section class="panel"><p>' . e(t('learner.no_profile')) . '</p></section>';
@@ -28,9 +29,7 @@ dashboard_page('/play/tournaments', function (array $user): void {
     $little = ($profile['band'] ?? '') === 'little';
     $podium = $little ? [] : mg_cup_podium((string) $profile['band']);
     $awards = (array) trans_raw('play.cup_awards'); ?>
-  <section class="panel panel--hero"><div><p class="eyebrow"><a href="/play"><?= e(t('play.back_hub')) ?></a></p>
-    <h2 class="panel__title"><?= icon('trophy') ?> <?= e(t('play.cup_title')) ?></h2>
-    <p class="muted"><?= e(t('play.cup_lead')) ?></p>
+  <section class="panel panel--hero"><div><h2 class="panel__title"><?= icon('trophy') ?> <?= e(t('play.cup_my_title')) ?></h2>
     <p><small><?= e(t('play.cup_closes', ['date' => format_date($t['ends_at'], 'D j M H:i')])) ?></small></p></div>
     <p><strong><?= e(t('play.cup_my_points', ['n' => $me['points']])) ?></strong><?= $me['rank'] && !$little ? '<br><small>' . e(t('play.cup_place', ['n' => $me['rank']])) . '</small>' : '' ?></p>
   </section>

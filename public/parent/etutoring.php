@@ -12,8 +12,9 @@ declare(strict_types=1);
 require __DIR__ . '/../../includes/bootstrap.php';
 
 dashboard_page('/parent/etutoring', function (array $user): void {
-    $children = child_list_for_guardian($user['id']); ?>
-  <section class="panel"><h2 class="panel__title"><?= icon('video') ?> <?= e(t('etutor.parent_title')) ?></h2><p class="muted"><?= e(t('etutor.parent_lead')) ?></p>
+    $children = child_list_for_guardian($user['id']);
+    view('partials/etutor-head', ['role' => 'parent', 'active' => 'classes', 'learnerIds' => array_column($children, 'id'), 'lead' => t('etutor.parent_lead')]); ?>
+  <section class="panel"><h2 class="panel__title"><?= icon('link') ?> <?= e(t('etutor.head_join')) ?></h2>
     <form class="form form--inline" method="get" action="/etutor/join"><div class="field"><label for="et-code"><?= e(t('etutor.enter_code')) ?></label><input id="et-code" name="code" autocomplete="off" maxlength="12" required></div>
       <div class="form-actions"><button class="btn btn--secondary" type="submit"><?= e(t('etutor.continue')) ?></button></div></form>
   </section>

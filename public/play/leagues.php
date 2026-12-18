@@ -6,15 +6,13 @@ require __DIR__ . '/../../includes/bootstrap.php';
 
 dashboard_page('/play/leagues', function (array $user): void {
     $profile = current_learner_profile();
+    view('partials/mg-head', ['profile' => $profile, 'active' => 'leagues', 'title' => t('play.leagues_title'), 'lead' => t('play.leagues_lead')]);
     if ($profile === null) {
         echo '<section class="panel"><p>' . e(t('learner.no_profile')) . '</p></section>';
         return;
     }
     $v = gm_league_view($profile); ?>
-  <section class="panel"><p class="eyebrow"><a href="/play"><?= e(t('play.back_hub')) ?></a></p>
-    <h2 class="panel__title"><?= icon('trophy') ?> <?= e(t('play.leagues_title')) ?></h2>
-    <p class="muted"><?= e(t('play.leagues_lead')) ?> <?= e(t('play.week_ends', ['date' => format_date($v['ends'], 'j M')])) ?></p>
-  </section>
+  <section class="panel"><p class="muted"><?= icon('clock') ?> <?= e(t('play.week_ends', ['date' => format_date($v['ends'], 'j M')])) ?></p></section>
   <?php if ($v['mode'] !== 'private' && !learner_has_tier($profile['id'] ?? null, 'elite')): // PL-082: league tables are Elite and Genius; the Weekly Cup is on every plan ?>
   <section class="panel"><p class="alert alert--info"><?= e(t('play.league_locked')) ?></p>
     <a class="btn btn--primary" href="<?= e(learner_upgrade_url($user, $profile, 'elite')) ?>"><?= e(t('learner.upgrade')) ?></a> <a class="btn btn--secondary" href="/play/tournaments"><?= e(t('play.league_cup')) ?></a></section>

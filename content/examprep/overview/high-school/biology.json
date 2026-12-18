@@ -1,0 +1,23 @@
+{
+  "level": "high-school",
+  "subject": "biology",
+  "formulas": [
+    {"group": "Cells", "name": "Magnification", "formula": "Magnification = image size ÷ actual size", "note": "Microscope: total magnification = eyepiece × objective."},
+    {"group": "Photosynthesis", "name": "Word and symbol equation", "formula": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ (light, chlorophyll)"},
+    {"group": "Respiration", "name": "Aerobic respiration", "formula": "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy"},
+    {"group": "Respiration", "name": "Anaerobic respiration (yeast)", "formula": "C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂ + energy"},
+    {"group": "Genetics", "name": "Monohybrid cross ratios", "formula": "Tt × Tt → 3 : 1 phenotype,  1 TT : 2 Tt : 1 tt genotype"},
+    {"group": "Ecology", "name": "Population estimate (capture–recapture)", "formula": "N = (first catch × second catch) ÷ marked in second catch"},
+    {"group": "Ecology", "name": "Energy transfer", "formula": "About 10% of energy passes from one trophic level to the next"}
+  ],
+  "practicals": [
+    {"title": "Food tests", "aim": "Test foods for starch, reducing sugar, protein and fat.", "apparatus": "Iodine solution, Benedict's solution, biuret reagent, ethanol, test tubes, water bath", "steps": ["Starch: add iodine — blue-black means starch.", "Reducing sugar: add Benedict's and heat — brick-red precipitate.", "Protein: add biuret — purple colour.", "Fat: shake with ethanol then add water — cloudy white emulsion."], "record": "Test, observation, inference for each food."},
+    {"title": "Observing and drawing specimens", "aim": "Draw and label a specimen accurately.", "apparatus": "Specimen, hand lens, pencil, ruler", "steps": ["Draw with clean single lines, no shading.", "Make the drawing a reasonable size and state the magnification.", "Label with ruled lines that do not cross.", "Give the drawing a title."], "record": "Labelled drawing with title and magnification."},
+    {"title": "Osmosis in potato strips", "aim": "Show osmosis in plant tissue.", "apparatus": "Potato strips, salt solutions, distilled water, ruler, beakers", "steps": ["Measure the length of equal strips.", "Place them in water and in salt solutions of different strengths.", "After 30 minutes measure them again.", "Explain changes in terms of water potential."], "record": "Table of initial and final length; conclusion."}
+  ],
+  "tips": [
+    "Use the biological terms from the syllabus in your answers.",
+    "In drawings, label lines must touch the part and must not cross.",
+    "When asked to 'explain', give the reason, not only the description."
+  ]
+}

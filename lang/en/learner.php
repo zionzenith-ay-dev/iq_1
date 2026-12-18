@@ -145,6 +145,14 @@ return [
     'portfolio_none' => 'Nothing in your portfolio yet. Finish a project or a course, then add it here.', 'portfolio_add_title' => 'Ready to add',
     'portfolio_note' => 'A short note about it (optional)', 'portfolio_add' => 'Add to portfolio', 'portfolio_remove' => 'Remove',
     'portfolio_kind_project' => 'Project', 'portfolio_kind_course' => 'Course completed', 'portfolio_kind_page' => 'Code-lab page',
+    // PL-086: lesson pages (lesson map, colour-coded parts, try-first example, "got it" ticks) and lesson files
+    'lesson_map' => 'In this lesson', 'lesson_big_idea' => 'The big idea', 'lesson_part' => 'Part {n}', 'lesson_parts_done' => 'parts ticked',
+    'lesson_try_first' => 'Try it yourself first, then show the steps', 'lesson_finish_title' => 'Finish and practise',
+    'lesson_finish_lead' => 'Mark the lesson done, then practise to make it stick.', 'lesson_got_it' => 'I’ve got this', 'lesson_got_it_done' => 'Got it ✓',
+    'lesson_code' => 'Try this code', 'lesson_open_lab' => 'Try it in the code lab',
+    'lesson_files' => 'Lesson files', 'lesson_files_n' => '{n} to use with this lesson', 'lesson_file_full' => 'Open full size',
+    'lesson_file_open_pdf' => 'Open the PDF', 'lesson_file_open_link' => 'Open the link',
+    'lesson_file_type' => ['image' => 'Picture', 'video' => 'Video', 'audio' => 'Audio', 'pdf' => 'PDF', 'link' => 'Link'],
     // PL-085: TechKids header, Activity, the richer portfolio and its read-only link
     'tk_eyebrow' => 'TechKids', 'tk_hub_lead' => 'Learn to code, design and build. Module 1 of every course is free; your projects and pages go in your portfolio.',
     'tk_tabs_label' => 'TechKids pages', 'tk_tabs' => ['courses' => 'Courses', 'lab' => 'Code lab', 'project' => 'Project board', 'portfolio' => 'Portfolio', 'activity' => 'Activity'],

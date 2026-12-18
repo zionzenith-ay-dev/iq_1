@@ -47,9 +47,9 @@ dashboard_page('/teach/etutor', function (array $user): void {
     $minutes = [];
     foreach (TUTORING_MINUTES as $m) {
         $minutes[$m] = t('etutor.minutes_n', ['n' => $m]);
-    } ?>
-  <section class="panel"><h2 class="panel__title"><?= icon('link') ?> <?= e(t('etutor.hub_title')) ?></h2>
-    <p class="muted"><?= e(t('etutor.hub_lead')) ?></p>
+    }
+    view('partials/etutor-head', ['role' => 'teach', 'active' => 'hub', 'educatorId' => $user['id'], 'title' => t('etutor.hub_title'), 'lead' => t('etutor.hub_lead')]); ?>
+  <section class="panel"><h2 class="panel__title"><?= icon('wallet') ?> <?= e(t('etutor.head_money')) ?></h2>
     <div class="stats stats--small">
       <div class="stat"><p class="stat__label"><?= e(t('etutor.stat_students')) ?></p><p class="stat__value"><?= e((string) count($students)) ?></p></div>
       <div class="stat"><p class="stat__label"><?= e(t('etutor.stat_classes')) ?></p><p class="stat__value"><?= e((string) count(array_filter($offers, fn ($o) => $o['status'] === 'open'))) ?></p></div>

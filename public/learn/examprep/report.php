@@ -16,7 +16,8 @@ dashboard_page('/learn/examprep/report', function (array $user): void {
         return;
     }
     $s = $r['session'];
-    $exam = $s['exam']['name'] ?? $s['exam_code']; ?>
+    $exam = $s['exam']['name'] ?? $s['exam_code'];
+    view('partials/ep-head', ['profile' => $profile, 'active' => 'mocks', 'exam' => (string) $s['exam_code'], 'title' => (string) $exam]); ?>
   <section class="panel"><p class="eyebrow"><a href="/learn/examprep/mocks?exam=<?= e(rawurlencode($s['exam_code'])) ?>"><?= e(t('examprep.mocks_title', ['exam' => $exam])) ?></a> · <?= e(t('examprep.status_' . $s['status'])) ?></p>
     <h2 class="panel__title"><?= e(t('examprep.report_title', ['exam' => $exam])) ?></h2>
     <p class="lead"><?= e(t('examprep.report_score', ['correct' => $s['correct'], 'total' => $s['total'], 'pct' => $s['pct'], 'minutes' => $r['minutes_used']])) ?></p>

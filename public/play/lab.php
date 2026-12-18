@@ -14,15 +14,12 @@ const LAB_PRACTICE = ['chess' => '/play/chess/puzzles', 'scrabble' => '/play/wor
 
 dashboard_page('/play/lab', function (array $user): void {
     $profile = current_learner_profile();
+    view('partials/mg-head', ['profile' => $profile, 'active' => 'hub', 'title' => t('play.lab_title'), 'lead' => t('play.lab_lead')]);
     if ($profile === null) {
         echo '<section class="panel"><p>' . e(t('learner.no_profile')) . '</p></section>';
         return;
     }
     $game = in_array($_GET['game'] ?? '', CUR_MG_GAMES, true) ? (string) $_GET['game'] : CUR_MG_GAMES[0]; ?>
-  <section class="panel lab-hero"><p class="eyebrow"><a href="/play"><?= e(t('play.back_hub')) ?></a></p>
-    <h2 class="panel__title"><?= icon('flask') ?> <?= e(t('play.lab_title')) ?></h2>
-    <p class="muted"><?= e(t('play.lab_lead')) ?></p>
-  </section>
 <?php
     if (!learner_has_tier($profile['id'] ?? null, 'elite')) { ?>
   <section class="panel"><p class="alert alert--info"><?= e(t('play.lab_locked')) ?></p>

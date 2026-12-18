@@ -5,6 +5,19 @@
 
 ## Unreleased
 
+### Added (PL-086)
+- ExamPrep Overview (/learn/examprep/overview): key concepts, formulas and rules, topics and subtopics, practicals, key points and tips for an exam and subject, with sample questions and three score cards (your mocks, IQSkool best and average from 5 sittings, last real exam with its source).
+- Sample questions on public exam pages, and the latest real WAEC and NECO pass rates with links to their sources.
+- End-of-term mock: choose the 1st, 2nd or 3rd term.
+- Lesson files: a lesson can list pictures, video, audio, PDFs or links; the section only shows when it has files.
+- Header bands with numbers and tabs on every ExamPrep, eTutoring (learner, parent, educator) and MindGames page.
+
+### Changed (PL-086)
+- Yoruba, Hausa and Igbo Sqrabble word lists roughly doubled (259, 291 and 219 words).
+- StudyMate lessons and TechKids modules: a lesson map with "Got it" ticks and coloured boxes for each part, the worked example, key points and the finish.
+- Sidebar links that open a sub-menu have their own icon colour.
+- ExamPrep exam cards: Mocks and Overview side by side; "About this exam" opens the right page.
+
 ### Added (PL-085)
 - Sqrabble language packs: English, French, Yoruba, Hausa, Igbo and Nigerian Pidgin, each with its own letters, tile values and bag. Letters with marks (ẹ, ọ, ṣ, ɓ, ɗ, ƙ, ị, ụ, ṅ) are one tile and have their own buttons. The non-English packs are beta word lists waiting for native-speaker review.
 - A read-only TechKids portfolio link (/portfolio?t=…): first name, project stories, milestones and skills. A parent (or an adult learner) creates it for 7, 30 or 90 days, sees how often it was opened and can turn it off.
