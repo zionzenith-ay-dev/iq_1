@@ -95,6 +95,7 @@
 | [PL-087](#pl-087) | Something went wrong while you were working. Please continue from where you left off. | 2026-12-18 08:39 | 1 |
 | [PL-088](#pl-088) | Add Super to the pricing compare table | 2026-12-18 08:40 | 1 |
 | [PL-089](#pl-089) | Build Qcrabble multi-language word packs now as Sqrabble | 2026-12-18 10:05 | 1 |
+| [PL-090](#pl-090) | Extend the Yoruba, Hausa and Igbo word lists | 2026-12-18 12:10 | 1 |
 
 ---
 
@@ -9806,3 +9807,86 @@ The current code doesn't have that key any more. Your server still has the old f
 - Children can't create a public link themselves (same rule as shared reports). Their page says to ask a parent.
 
 **Not verified:** I checked everything on my local copy only, not on your live server. The CI run on the new push hasn't finished yet.
+
+---
+
+## PL-090
+
+**Prompt** (2026-12-18 12:10 UTC):
+
+> Extend the Yoruba, Hausa and Igbo word lists
+>
+> now ensure the ExamPrep, etutoring and Mindgames pages also be classic and attractive as well 
+>
+> In the dashboard, make the main link dropdown icons slightly different colour 
+>
+> Add colour boxes and unique sectioning to the Studymate Weekly sesson pages ( to make the lessson interesting and i nteractive ) then add media files to the lesson page for essential file support when needed in some lessons (not to distract when no media file exist ). Then s=do the same for the lesson page in Techkids as well.
+>
+> ExamPrep in dashboard
+> 	A. Add another link to the ExamPrep - "Overview" for Key concepts, all formula, subtopics, practicals, all keypoints and everything needed in the selected exam & specific subject. 
+> 	B.Add sample Questions to each exam 
+>
+> Ensure you add sample questions for some of the exams in the ExamPrep. Then add student performance as well as best  and average performance on the platform as well as last real exam performance metrics 
+>
+> Then add a new card in the Exam Prep for 1st or 2nd or 3rd term for non terminal classes. 
+>
+> Now add the eTutorig overview header as well to the ideal pages and all needed sub pages
+
+### Reply · 2026-12-18 13:40 UTC
+
+Everything you asked for is built and pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1). On my local copy, the full test suite (1091 tests), the browser tests, the link and smoke checks and the accessibility check all pass. The accessibility check found one problem, which is now fixed: on phones, code boxes in TechKids lessons scrolled sideways but couldn't be reached with the keyboard.
+
+**Yoruba, Hausa and Igbo word lists**
+- Yoruba now has 259 words (was 126), Hausa 291 (was 126) and Igbo 219 (was 101), all everyday words.
+- They are still marked "beta". A native speaker should review them before launch.
+
+**Header bands and a more polished look**
+- Every ExamPrep, eTutoring and MindGames page now has a header band like the TechKids one: a title, your numbers and tabs, each in its module's colours.
+- **ExamPrep:** shows exams at your level, mocks taken, best score and last score. Tabs: Exams · Overview · Mocks · Term exams. It's on the hub, Overview, Mocks and Report pages.
+- **eTutoring:**
+  - Learners and parents see educators, active classes, lessons this month and lessons coming up.
+  - Educators see students, open classes, lessons this month and lessons delivered.
+  - It's on /learn/etutoring, Tutor subjects, /parent/etutoring and all three /teach/etutor pages.
+- **MindGames:** shows chess rating, puzzles solved, Sqrabble wins and Olympiad streak. Tabs: All games · Chess · Sqrabble · IQ Ninja · Leagues · Weekly Challenge. It's on every /play page, and titles that were shown twice are gone.
+
+**Dashboard sidebar**
+- Main links that open a sub-menu now have soft sky-blue icons and arrows. They turn pink when open or active.
+
+**StudyMate weekly lessons and TechKids modules**
+- Each lesson starts with a numbered "lesson map". Each part has a "Got it" tick, and a counter shows how many parts are done. Ticks are saved in the browser.
+- Coloured boxes for:
+  - the big idea
+  - each part (four colours in turn)
+  - the worked example, with the answer behind "Try it yourself first"
+  - key points
+  - a finish box
+- TechKids modules get the same boxes, plus "Try this code" and a challenge box with a link to the code lab.
+- **Lesson files:** a lesson can list pictures, video, audio, PDFs or links. The "Lesson files" section only appears when a lesson has some, so other lessons stay clean.
+- **How to add lesson files:**
+  - Put the file under `public/assets/lessons/…`.
+  - Add a `media` entry to the topic (StudyMate `subject.json`) or the module (TechKids `course.json`), for example `{"type": "image", "src": "/assets/lessons/…/file.svg", "title": "…", "caption": "…"}`.
+  - The types are image, video, audio, pdf and link. PDFs and links can also be https web addresses.
+  - Files that don't exist are left out, and the content check reports them.
+  - There are two examples: number bases (JSS Mathematics) and HTML page structure (Web design, module 1).
+
+**ExamPrep**
+- **Overview** (new sidebar link under ExamPrep, plus a button on every exam card): pick an exam and a subject. You get:
+  - key concepts
+  - formulas and rules
+  - topics with their subtopics
+  - practicals
+  - key points by topic
+  - exam tips
+- Most sections fold away. Formula sheets and practicals are written by hand for WAEC/NECO Mathematics, Physics, Chemistry and Biology, and for BECE Mathematics and Basic Science. Other subjects show the rules taken from their lessons.
+- **Sample questions:** six per subject on the Overview page, and two each for three core subjects on every public exam page, with answers hidden until asked. They are IQSkool's own practice questions in the exam's style, labelled as not past papers.
+- **Score cards:**
+  - your own mocks (best, average, last)
+  - best and average on IQSkool: anonymous totals, shown only once at least 5 mocks are finished for that exam
+  - the last real exam result, shown only where a published figure has a source. These are WAEC WASSCE 2025, 62.96% with credits in 5 subjects including English and Mathematics ([ThisDay, corrected release](https://www.thisdaylive.com/2025/08/09/waec-releases-corrected-results-with-62-96-in-english-maths/)), and NECO SSCE 2025 internal, 60.26% ([Nairametrics](https://nairametrics.com/2025/09/17/neco-releases-2025-ssce-results-records-60-pass-rate/)).
+  - Other exams say there's no cited result yet. To add one, put it in `content/examprep/real-results.json` with its source link.
+- **Term card:** learners in a non-exam class choose the 1st, 2nd or 3rd term. The mock then covers that term's topics.
+- I also fixed the "About this exam" link on the exam cards, which went to a missing page.
+
+**Please check:** the formula sheets, practicals and sample answers should get a quick read from a subject teacher.
+
+**Not verified:** I checked everything on my local copy only, not on your live server. The CI run on this push hasn't finished yet.
