@@ -36,7 +36,7 @@ final class PortfolioPageTest extends PageTestCase
             $first = (string) strtok((string) $child['display_name'], ' ');
             $this->assertStringContainsString(e(self::copy('learner.portfolio_public_title', ['name' => $first])), $html);
             $this->assertStringContainsString('noindex', $html);
-            $this->assertStringContainsString('tk-pf', $html);
+            $this->assertStringContainsString(tk_portfolio_view($profile)['items'] === [] ? e(self::copy('learner.portfolio_public_empty')) : 'class="tk-pf"', $html);
             $main = substr($html, (int) strpos($html, '<main'), (int) strpos($html, '</main>') - (int) strpos($html, '<main'));
             $this->assertStringNotContainsString('<form', $main, 'read-only: no remove buttons or forms');
             $this->assertSame(1, (int) tk_portfolio_share_active($profile['id'])['view_count'], 'the view is counted');
