@@ -1,0 +1,7 @@
+# Igbo (starter pack). ị, ọ, ụ and ṅ are tiles of their own; ch, gb, gh, gw, kp, kw, nw, ny and sh are spelled with two tiles.
+# One lower-case word per line group (3–7 tiles). Starter list for native-speaker review before launch (docs/content-guide.md).
+afọ aha ahụ aka ala anọ anụ atọ azụ ede ego ehi eke ewu eze ihe imi iri ise isi ite izu mma ndụ nna nne nnu nri ntị nwa obi oji ose otu taa ubi udo ugo uwe ọka ọkụ ọma ọnụ ọrụ ọṅụ ụlọ ụmụ ụzọ
+abụọ agwọ ahịa akpụ akwa anya asaa echi egwu enwe enyi isii oche ugwu uhie ọcha ọchị ọdụm ọnwa ụgbọ ụkwụ
+abalị akụkọ asatọ atụrụ bọọlụ efere ifuru ikuku mmadụ mmanụ mmiri ngaji nkume nkịta nnụnụ ntutu nwata nwoke obodo oroma osisi unere ọbara ọkụkọ ụtụtụ
+nwamba nwanne ụbọchị
+akwụkwọ anyanwụ nwaanyị ịnyịnya

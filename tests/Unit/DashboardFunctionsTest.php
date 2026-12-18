@@ -65,7 +65,7 @@ final class DashboardFunctionsTest extends TestCase
         $etutor = array_values(array_filter($nav[1]['items'], fn ($i) => $i['path'] === '/learn/etutoring'))[0];
         $this->assertContains('/learn/studymate/tutor-subjects', array_column($etutor['children'], 'path'));
         $games = array_values(array_filter($nav[2]['items'], fn ($i) => $i['path'] === '/play'))[0];
-        // PL-081: Chess and Qcrabble are their own links; the weekly league sits under Olympiad
+        // PL-081: Chess and Sqrabble are their own links; the weekly league sits under Olympiad
         $olympiad = array_values(array_filter($nav[2]['items'], fn ($i) => $i['path'] === '/learn/olympiad'))[0];
         $this->assertContains('/play/leagues', array_column($olympiad['children'], 'path'));
         $this->assertNotContains('/play/wordduel', array_column($games['children'], 'path'));

@@ -1,0 +1,7 @@
+# Yorùbá (starter pack). Written without tone marks; ẹ, ọ and ṣ are tiles of their own.
+# One lower-case word per line group (3–7 tiles). Starter list for native-speaker review before launch (docs/content-guide.md).
+aga aja alẹ ana ara ata awo ayọ aṣọ ejo eku epo ere eso eti ewe ifẹ igi ijo ile ilu ilẹ imu ina iwe iya iyọ iṣu iṣẹ odo ojo oju oke oko omi ori owo oṣu ẹfọ ẹja ẹjẹ ẹkọ ẹnu ẹsẹ ẹwa ẹyẹ ọba ọbẹ ọbọ ọja ọjọ ọka ọkọ ọla ọmọ ọna ọrẹ ọsẹ ọwọ
+aago adiẹ baba bata dudu ehin erin fila ikun irun loni meje meji mẹfa mẹjọ mẹta mẹwa okun orin oyin pupa ṣibi ẹbun ẹran ẹṣin ọdun ọkan ọrun ọsan
+aburo afẹfẹ akara amala apata ayaba bọọlu ewurẹ igbin ijapa ikoko ilera irawọ iresi maalu marun mẹrin mẹsan ododo olukọ oorun owurọ oṣupa ẹgbọn ọgbọn ọgẹdẹ ọmọge
+agbado ferese funfun ibusun ilẹkun kiniun kọkọrọ ologbo tabili
+aguntan alaafia

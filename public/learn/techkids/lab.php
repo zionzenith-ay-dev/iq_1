@@ -11,10 +11,7 @@ dashboard_page('/learn/techkids/lab', function (array $user): void {
         return;
     }
     $p = isset($_GET['id']) ? tk_lab_project($profile, (string) $_GET['id']) : null; ?>
-  <section class="panel">
-    <h2 class="panel__title"><?= icon('code') ?> <?= e(t('techkids.lab_title')) ?></h2>
-    <p class="muted"><?= e(t('techkids.lab_lead')) ?></p>
-  </section>
+  <?php view('partials/tk-head', ['active' => 'lab', 'profile' => $profile, 'title' => t('techkids.lab_title'), 'lead' => t('techkids.lab_lead'), 'compact' => true]); ?>
   <?php if ($p !== null || isset($_GET['new'])):
       [$errors, $old] = form_state('tk-lab');
       $val = $old + ($p ? ['title' => $p['title'], 'html' => $p['code']] : ['title' => '', 'html' => TK_LAB_STARTER]); ?>

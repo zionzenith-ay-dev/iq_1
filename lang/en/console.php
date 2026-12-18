@@ -13,7 +13,7 @@ return [
         'qm' => 'Q-Maths worlds', 'qc' => 'Q-Code levels', 'ql' => 'Q-Lang decks', 'level_n' => 'Level {n}',
         'quest_cols' => ['level' => 'Level', 'players' => 'Players', 'stars' => 'Average stars', 'done' => 'Completed'],
         'deck_cols' => ['deck' => 'Deck', 'band' => 'Band', 'cards' => 'Cards', 'players' => 'Players'],
-        'words_title' => 'Word lists', 'words_lead' => 'The child-safe word list used by Word Tiles, Qcrabble and Word Grid. Every word is checked before it is added; band lists add age-appropriate extras.',
+        'words_title' => 'Word lists', 'words_lead' => 'The child-safe word list used by Word Tiles, Sqrabble and Word Grid. Every word is checked before it is added; band lists add age-appropriate extras.',
         'words_total' => '{n} words in the game list', 'word_cols' => ['len' => 'Letters', 'n' => 'Words', 'sample' => 'Examples'], 'bands' => 'Reviewed band lists', 'band_none' => 'No extra band lists yet; every band uses the main list.',
         'leagues_title' => 'Weekly leagues', 'leagues_lead' => 'Learners join a league of their age band each week; the top move up a tier and the bottom move down. Leagues close on Monday.',
         'league_cols' => ['week' => 'Week', 'band' => 'Band', 'tier' => 'Tier', 'members' => 'Members', 'promoted' => 'Promoted', 'relegated' => 'Moved down', 'status' => 'Status'],
@@ -32,7 +32,7 @@ return [
         'flag_saved' => 'Decision saved.', 'flag_failed' => 'That flag could not be updated.', 'flags_none' => 'Nothing to review. New flags appear here as contests run.',
         'ratings_title' => 'Ratings and leaderboards', 'ratings_lead' => 'Glicko ratings per game pool. Public boards show first name and initial only, and only learners whose parents allow it.',
         'rating_cols' => ['rank' => '#', 'name' => 'Player', 'rating' => 'Rating', 'games' => 'Games'], 'pool_line' => '{players} players · average {avg} · peak {peak} · {games} games',
-        'pools' => ['chess:vs_ai' => 'Chess vs computer', 'chess:rapid' => 'Chess rapid', 'qmaths:duel' => 'Q-Maths duels', 'wordduel' => 'Qcrabble'],
+        'pools' => ['chess:vs_ai' => 'Chess vs computer', 'chess:rapid' => 'Chess rapid', 'qmaths:duel' => 'Q-Maths duels', 'wordduel' => 'Sqrabble'],
         'ratings_none' => 'No rated games yet.',
     ],
     'sponsor' => [

@@ -68,9 +68,12 @@ public_page(['key' => 'qfit', 'title' => t('marketing.qfit.meta.title'), 'descri
   </div>
 </div></section>
 
-<section class="section qfit-hub" id="media-events" aria-label="<?= e(t("$k.media.title")) ?> · <?= e(t("$k.events.eyebrow")) ?>"><div class="container qfit-hub__grid">
-  <?php view('partials/qfit-media', ['media' => qfit_media()]); ?>
-  <article class="qfit-panel qfit-panel--events" aria-labelledby="h-qfit-events">
+<section class="section qfit-media-centre" id="media"><div class="container">
+  <?php view('partials/qfit-media', ['media' => qfit_media(), 'wide' => true]); ?>
+</div></section>
+
+<section class="section section--tight qfit-events-sec" id="events"><div class="container">
+  <article class="qfit-panel qfit-panel--events qfit-panel--wide" aria-labelledby="h-qfit-events">
     <header class="qfit-panel__head">
       <p class="qfit-panel__eyebrow"><?= icon('calendar') ?><?= e(t("$k.events.eyebrow")) ?></p>
       <h2 id="h-qfit-events"><?= e(t("$k.events.title")) ?></h2>

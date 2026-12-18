@@ -26,13 +26,14 @@ CGIPassAuth On
     RewriteCond %{REQUEST_FILENAME} -f
     RewriteRule ^ - [L]
 
+    # /path → path/index.php (checked first, so a page that moved into a folder wins over an old path.php
+    # left on the server by an upload that does not delete files; scripts/stale-files.php removes those)
+    RewriteCond %{REQUEST_FILENAME}/index.php -f
+    RewriteRule ^(.+?)/?$ $1/index.php [L]
+
     # /path → path.php
     RewriteCond %{REQUEST_FILENAME}.php -f
     RewriteRule ^(.+?)/?$ $1.php [L]
-
-    # /path → path/index.php
-    RewriteCond %{REQUEST_FILENAME}/index.php -f
-    RewriteRule ^(.+?)/?$ $1/index.php [L]
 </IfModule>
 
 ErrorDocument 404 /errors/404.php

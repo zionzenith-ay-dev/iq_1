@@ -1,7 +1,7 @@
 <?php
 /**
  * IQSkool — Unit tests for the free onboarding plan's MindGames allowance (PL-079, includes/mindgames_functions.php):
- * 5 plays a week in at most 2 of Chess, Qcrabble, IQ Ninja and IQ League; repeats of the same play count once; Pro and
+ * 5 plays a week in at most 2 of Chess, Sqrabble, IQ Ninja and IQ League; repeats of the same play count once; Pro and
  * above have no limit. Uses the demo seed (Ada is on Free, Tolu on Elite).
  */
 declare(strict_types=1);

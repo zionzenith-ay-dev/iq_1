@@ -62,11 +62,13 @@ function wg_cell(string $board, int $r, int $c): string
     return ($r < 0 || $c < 0 || $r >= WG_SIZE || $c >= WG_SIZE) ? '.' : $board[$r * WG_SIZE + $c];
 }
 
-function wg_word_points(string $word): int
+/** @param array<string,int>|null $values a Sqrabble pack's letter values (default: the English WG_VALUES) */
+function wg_word_points(string $word, ?array $values = null): int
 {
+    $values ??= WG_VALUES;
     $p = 0;
     foreach (str_split($word) as $ch) {
-        $p += WG_VALUES[$ch] ?? 0;
+        $p += $values[$ch] ?? 0;
     }
     return $p;
 }
@@ -75,11 +77,16 @@ function wg_word_points(string $word): int
  * Check and score a move on a board (pure: no database). $row and $col are 0-based; $dir is 'a' (across) or 'd' (down).
  * @return array{ok:bool, reason?:string, board?:string, rack?:string, used?:int, points?:int, words?:list<string>}
  * reasons: format, off_board, not_word, clash, no_tiles, not_connected, extends, cross_word, too_many
+ * @param array<string,true>|null $words  a Sqrabble pack's words (default: the English word list)
+ * @param array<string,int>|null  $values a Sqrabble pack's letter values (default: WG_VALUES)
  */
-function wg_check(string $board, string $rack, string $word, int $row, int $col, string $dir): array
+function wg_check(string $board, string $rack, string $word, int $row, int $col, string $dir, ?array $words = null, ?array $values = null): array
 {
-    $word = strtolower(trim($word));
-    if (!preg_match('/^[a-z]{3,7}$/', $word) || !in_array($dir, ['a', 'd'], true)) {
+    // PL-085: Sqrabble passes a language pack's words and values; its words are already engine codes (a–z plus
+    // upper-case codes for letters such as ẹ or ƙ), so they are not lower-cased.
+    $word = $words === null ? strtolower(trim($word)) : trim($word);
+    $words ??= wt_words();
+    if (!preg_match($values === null ? '/^[a-z]{3,7}$/' : '/^[a-zA-Z]{3,7}$/', $word) || !in_array($dir, ['a', 'd'], true)) {
         return ['ok' => false, 'reason' => 'format'];
     }
     [$dr, $dc] = $dir === 'a' ? [0, 1] : [1, 0];
@@ -87,7 +94,7 @@ function wg_check(string $board, string $rack, string $word, int $row, int $col,
     if ($row < 0 || $col < 0 || $row + $dr * ($len - 1) >= WG_SIZE || $col + $dc * ($len - 1) >= WG_SIZE) {
         return ['ok' => false, 'reason' => 'off_board'];
     }
-    if (!isset(wt_words()[$word])) {
+    if (!isset($words[$word])) {
         return ['ok' => false, 'reason' => 'not_word'];
     }
     // The word must not run on into letters before or after it (that would make a longer, different word).
@@ -132,7 +139,7 @@ function wg_check(string $board, string $rack, string $word, int $row, int $col,
         $next[$r * WG_SIZE + $c] = $ch;
     }
     $words = [$word];
-    $points = wg_word_points($word);
+    $points = wg_word_points($word, $values);
     foreach ($new as [$r, $c]) {   // the word each new tile makes in the other direction
         [$pr, $pc] = [$dc, $dr];
         $sr = $r;
@@ -146,11 +153,11 @@ function wg_check(string $board, string $rack, string $word, int $row, int $col,
             $cross .= wg_cell($next, $er, $ec);
         }
         if (strlen($cross) > 1) {
-            if (strlen($cross) > 7 || !isset(wt_words()[$cross])) {
+            if (strlen($cross) > 7 || !isset($words[$cross])) {
                 return ['ok' => false, 'reason' => 'cross_word', 'cross' => $cross];
             }
             $words[] = $cross;
-            $points += wg_word_points($cross);
+            $points += wg_word_points($cross, $values);
         }
     }
     if (count($new) === WG_RACK) {

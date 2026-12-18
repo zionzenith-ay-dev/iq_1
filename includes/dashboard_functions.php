@@ -217,6 +217,7 @@ const DASH_PAGE_SCRIPTS = [
     '/play/chess/puzzles' => ['chess-board.js'],
     '/play/qmaths' => ['qmaths.js'],
     '/play/words' => ['words.js'],
+    '/play/wordduel' => ['sqrabble.js'],   // PL-085: tap-to-add letters with marks
     '/play/qcode' => ['qcode.js'],
     '/play/qlang' => ['qlang.js'],
     '/school/appraisal/observe' => ['observation-offline.js'],

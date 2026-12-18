@@ -280,7 +280,7 @@ return [
         ],
     ],
     'mindgames' => [
-        'meta' => ['title' => 'MindGames and the Olympiad — safe brain games for ages 5–18', 'description' => 'Chess, Qcrabble, Q-Maths Quest, Q-Code Quest and an original word-tile game, with ratings, leagues and the IQSkool Olympiad.'],
+        'meta' => ['title' => 'MindGames and the Olympiad — safe brain games for ages 5–18', 'description' => 'Chess, Sqrabble, Q-Maths Quest, Q-Code Quest and an original word-tile game, with ratings, leagues and the IQSkool Olympiad.'],
         'engage' => [
             'photo' => 'A chess king toppling over on a chessboard',
             'cards' => [['icon' => 'trophy', 'label' => 'Weekly league', 'value' => 'Silver league · week 3'], ['icon' => 'puzzle', 'label' => 'Puzzle of the day', 'value' => 'Mate in 2 · solved'], ['icon' => 'star', 'label' => 'XP today', 'value' => '+80 XP']],
@@ -310,10 +310,10 @@ return [
                  'text' => 'Learn from your first moves, solve a puzzle a day and play rated games against the computer.',
                  'points' => ['Lessons from the very first moves', 'Daily puzzles with hints', 'Rated games, easy to hard'],
                  'skills' => ['Strategy', 'Focus', 'Patience'], 'cta' => 'Play Chess', 'href' => '/play/chess'],
-                ['key' => 'wordduel', 'icon' => 'type', 'game' => 'Qcrabble', 'title' => 'Build your English vocabulary',
-                 'text' => 'Our word board game for growing English vocabulary: build words across and down from seven tiles, land on bonus squares and beat the computer. English first — more languages are coming.',
-                 'points' => ['English vocabulary and spelling, word by word', 'Every word checked against a reviewed, child-safe list', 'Easy, medium and hard opponents'],
-                 'skills' => ['Spelling', 'Vocabulary', 'Planning'], 'cta' => 'Play Qcrabble', 'href' => '/play/wordduel'],
+                ['key' => 'wordduel', 'icon' => 'type', 'game' => 'Sqrabble', 'title' => 'Build your vocabulary in six languages',
+                 'text' => 'Our own word board game: build words across and down from seven tiles, land on bonus squares and beat the computer — in English, French, Yorùbá, Hausa, Igbo or Naija Pidgin, each with its own tiles and letter values.',
+                 'points' => ['Vocabulary and spelling, word by word', 'Every word checked against a child-safe list (new languages in beta)', 'Easy, medium and hard opponents'],
+                 'skills' => ['Spelling', 'Vocabulary', 'Planning'], 'cta' => 'Play Sqrabble', 'href' => '/play/wordduel'],
                 ['key' => 'ninja', 'icon' => 'zap', 'game' => 'IQ Ninja', 'title' => 'Become an IQ Ninja',
                  'text' => 'Quick games that sharpen school skills, from maths duels to coding quests and word puzzles.',
                  'points' => ['Q-Maths Quest: maths worlds and duels', 'Q-Code Quest: coding levels', 'Word Grid and word tiles'],
@@ -560,7 +560,7 @@ return [
             'lead' => 'Get to know IQSkool before you choose a plan.', 'cta' => 'Start free',
             'items' => [
                 ['icon' => 'book', 'title' => 'StudyMate, limited', 'text' => 'The curriculum and every subject outline. Lessons, practice and quizzes come with a paid plan.'],
-                ['icon' => 'chess', 'title' => 'MindGames, limited', 'text' => '5 games a week, in any 2 of Chess, Qcrabble, IQ Ninja and IQ League.'],
+                ['icon' => 'chess', 'title' => 'MindGames, limited', 'text' => '5 games a week, in any 2 of Chess, Sqrabble, IQ Ninja and IQ League.'],
             ]],
         'per_month' => '/month', 'free_price' => '₦0', 'free_period' => 'free forever', 'free_cta' => 'Start free', 'per_learner_year' => 'per learner / year', 'billed' => '{total} for {n} months', 'unavailable' => 'Prices are temporarily unavailable. Please try again shortly.',
         'cta' => 'Join the pilot', 'buy_cta' => 'Choose this plan', 'buy_label' => 'Add the {plan} plan to your cart', 'in_cart' => 'In your cart', 'school_cta' => 'Request a school quote',
@@ -624,7 +624,7 @@ return [
             'note' => 'Paid only for lessons delivered (held in escrow).',
         ],
         'plans' => [
-            'plan.free' => ['tagline' => 'Onboarding plan', 'features' => ['StudyMate: the curriculum and subject outlines only (no lessons, practice or quizzes)', 'MindGames: 5 games a week, in any 2 of Chess, Qcrabble, IQ Ninja and IQ League']],
+            'plan.free' => ['tagline' => 'Onboarding plan', 'features' => ['StudyMate: the curriculum and subject outlines only (no lessons, practice or quizzes)', 'MindGames: 5 games a week, in any 2 of Chess, Sqrabble, IQ Ninja and IQ League']],
             'plan.pro' => ['tagline' => 'Most families start here', 'features' => ['All StudyMate subjects', 'All MindGames', 'Unlimited ExamPrep mocks', '100 guided hints a day']],
             'plan.elite' => ['tagline' => 'For serious learners', 'features' => ['Everything in Pro', 'Olympiad qualifiers', 'Subject tutoring', '200 guided hints a day']],
             'plan.genius' => ['tagline' => 'Everything, price-locked', 'features' => ['Everything in Elite', 'Every Olympiad round', '10% off live tutoring', 'Price locked for 12 months']],
@@ -969,6 +969,7 @@ return [
             'facebook_chips' => ['Event albums', 'Club news', 'Grading days'],
             'youtube_chips' => ['Match highlights', 'Grading clips', 'Coaching tips'],
             'more' => 'More photos and videos',
+            'centre_eyebrow' => 'Media centre',   // PL-085
             'opens_new' => '(opens in a new tab)',
             'filters' => ['all' => 'All', 'chess' => 'Chess', 'taekwondo' => 'Taekwondo', 'awards' => 'Awards', 'club' => 'Club life'],
             'page' => [

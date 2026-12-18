@@ -35,7 +35,7 @@ const groups = [
       '/play', '/play/chess', '/play/chess/puzzles', '/play/chess/puzzles?code=mate-back-rank', '/play/qmaths', '/play/qmaths?world=add&level=1',
       { from: '/play/chess', click: 'form[action="/handlers/chess-new"] button', expect: '/play/chess/game' },
       { from: '/play/chess/puzzles?code=mate-scholars', follow: 'a.is-movable', expect: '/play/chess/puzzles' },
-      '/library', '/library/read?item=sample-jss1-maths-workbook', '/learn/techkids/project', '/learn/techkids/portfolio',
+      '/library', '/library/read?item=sample-jss1-maths-workbook', '/learn/techkids/project', '/learn/techkids/portfolio', '/learn/techkids/activity',
       { from: '/learn/techkids/project', follow: 'a[href*="/learn/techkids/project?id="]', expect: '/learn/techkids/project' },
       { from: '/learn/studymate/helper', click: 'form[action="/learn/studymate/helper"] button', expect: '/learn/studymate/helper' },
       { from: '/learn/techkids/lab', follow: 'a[href*="/learn/techkids/lab?id="]', expect: '/learn/techkids/lab' },

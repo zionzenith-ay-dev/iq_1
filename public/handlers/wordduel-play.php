@@ -1,5 +1,5 @@
 <?php
-/** IQSkool — POST /handlers/wordduel-play: start a Qcrabble game (action=new with a level), play a word, swap tiles or resign. Roles: learner · Step 2.2 */
+/** IQSkool — POST /handlers/wordduel-play: start a Sqrabble game (action=new with a level and a language pack), play a word, swap tiles or resign. Roles: learner · Step 2.2 */
 declare(strict_types=1);
 
 require __DIR__ . '/../../includes/bootstrap.php';
@@ -16,7 +16,7 @@ if ($action === 'new') {
         flash('error', mg_free_refusal($profile));
         redirect('/play/wordduel');
     }
-    $id = wd_start($profile, (string) ($_POST['level'] ?? 'easy'));
+    $id = wd_start($profile, (string) ($_POST['level'] ?? 'easy'), (string) ($_POST['lang'] ?? SQ_DEFAULT));
     redirect('/play/wordduel' . ($id ? '?game=' . rawurlencode($id) : ''));
 }
 $id = (string) ($_POST['game'] ?? '');

@@ -1985,3 +1985,24 @@ lang/en/invite.php	lang	0	0.8	Copy for invite links and the invite page
 tests/Unit/InviteTest.php	test	0	0.8	Unit tests for invite links
 tests/Unit/SuperPlanTest.php	test	0	0.9	Unit tests for the Super plan (annual only, every class category)
 tests/Feature/Pages/InvitePageTest.php	test	0	0.6	Page test for /invite and the curriculum Share button
+config/removed_files.php	config	0	0.2	Files deleted or moved by past releases, for the stale-file check on upgraded servers (PL-085)
+scripts/stale-files.php	script	0	0.9	Lists (or with --delete removes) old files left on a server after an upgrade, so they cannot shadow new pages (PL-085)
+tests/Unit/StaleFilesTest.php	test	0	0.9	Stale-file list is valid; a folder's index.php wins over an old file; the script finds and deletes leftovers
+includes/games/sqrabble_functions.php	include	2	2.2	Sqrabble language packs: letters, tile values and bags, words, letters with marks as one tile (PL-085)
+content/mindgames/words/sqrabble-packs.json	content	3	3.3	Sqrabble language packs: English, French, Yoruba, Hausa, Igbo, Pidgin letters, values and tile counts
+content/mindgames/words/words-fr.txt	content	3	3.3	Sqrabble word list: French (beta, for native-speaker review)
+content/mindgames/words/words-yo.txt	content	3	3.3	Sqrabble word list: Yoruba (beta, for native-speaker review)
+content/mindgames/words/words-ha.txt	content	3	3.3	Sqrabble word list: Hausa (beta, for native-speaker review)
+content/mindgames/words/words-ig.txt	content	3	3.3	Sqrabble word list: Igbo (beta, for native-speaker review)
+content/mindgames/words/words-pcm.txt	content	3	3.3	Sqrabble word list: Nigerian Pidgin extras (beta, for native-speaker review)
+database/migrations/258_pl085_sqrabble_lang.sql	migration	2	2.2	Sqrabble: the language of each word duel
+database/migrations/259_pl085_tk_portfolio_shares.sql	migration	1	1.3	Read-only TechKids portfolio links (hashed token, expiry, views, turn off)
+public/assets/js/sqrabble.js	js	2	2.2	Sqrabble: buttons that type letters with marks (ẹ, ọ, ṣ, ɓ, ɗ, ƙ, ị, ụ, ṅ)
+public/learn/techkids/activity.php	page	1	1.3	My TechKids activity: a timeline by day of modules, projects, pages and portfolio items
+public/portfolio.php	page	1	1.3	Public read-only TechKids portfolio from a guardian's link: first name, project stories, skills
+public/handlers/portfolio-share.php	handler	1	1.3	Guardian (or adult learner) creates or turns off the read-only portfolio link
+templates/partials/tk-head.php	partial	1	1.3	TechKids header band: title, numbers and the Courses · Code lab · Projects · Portfolio · Activity tabs
+templates/partials/tk-portfolio.php	partial	1	1.3	TechKids portfolio cards: story, milestones, skills, plus a skills summary
+templates/partials/tk-share.php	partial	1	1.3	Read-only portfolio link controls: create, copy, views, expiry, turn off
+tests/Feature/Pages/PortfolioPageTest.php	test	1	1.3	Read-only portfolio link opens with first name only, no forms; replaced and revoked links 404; children cannot share
+tests/Feature/Pages/Techkids_LearnerPagesTest.php	test	1	1.3	TechKids header on every page, accordions on both course pages, Activity in the sidebar, activity newest first

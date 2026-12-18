@@ -32,7 +32,7 @@ return [
     'free_period' => 'no card needed',
     'plans' => [
         'free' => ['name' => 'Free', 'tagline' => 'Onboarding plan', 'features' => ['StudyMate: curriculum and subject outlines', 'MindGames: 5 games a week, any 2 games', 'Weekly parent report']],
-        'pro' => ['name' => 'Pro', 'tagline' => 'Most families start here', 'features' => ['StudyMate: every subject — lessons, practice and quizzes', 'My Studybox: planner, diary and capacity builder', 'Chess, Qcrabble, IQ Ninja and every game', 'ExamPrep mocks, Final Round and spaced review', 'The Weekly Cup challenge']],
+        'pro' => ['name' => 'Pro', 'tagline' => 'Most families start here', 'features' => ['StudyMate: every subject — lessons, practice and quizzes', 'My Studybox: planner, diary and capacity builder', 'Chess, Sqrabble, IQ Ninja and every game', 'ExamPrep mocks, Final Round and spaced review', 'The Weekly Cup challenge']],
         'elite' => ['name' => 'Elite', 'tagline' => 'For serious learners', 'features' => ['Everything in Pro', 'MindGames Lab: the game curricula level by level', 'IQ League tables', 'Olympiad qualifiers', 'eTutor subject tutoring', 'Priority support']],
         'genius' => ['name' => 'Genius', 'tagline' => 'Everything, price-locked', 'features' => ['Everything in Elite', 'MindGames Lab, every level', 'Every Olympiad round', '10% off live tutoring', 'Price locked for 12 months']],
     ],

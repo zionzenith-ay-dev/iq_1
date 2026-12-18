@@ -4135,6 +4135,26 @@ CREATE TABLE ep_mock_plans (
 
 ALTER TABLE ep_exams ADD COLUMN kind VARCHAR(8) NOT NULL DEFAULT 'external' AFTER is_cbt;
 
+-- 258_pl085_sqrabble_lang
+ALTER TABLE mg_wordduel_games ADD COLUMN lang VARCHAR(8) NOT NULL DEFAULT 'en' AFTER level;
+
+-- 259_pl085_tk_portfolio_shares
+CREATE TABLE IF NOT EXISTS tk_portfolio_shares (
+  id CHAR(36) NOT NULL PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
+  token_hash BINARY(32) NOT NULL,
+  created_by CHAR(36) NOT NULL,
+  expires_at DATETIME(3) NOT NULL,
+  revoked_at DATETIME(3) NULL,
+  view_count INT NOT NULL DEFAULT 0,
+  last_viewed_at DATETIME(3) NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_tkps_token (token_hash),
+  KEY ix_tkps_learner (learner_id, revoked_at),
+  CONSTRAINT fk_tkps_learner FOREIGN KEY (learner_id) REFERENCES prf_learner_profiles(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 -- Mark these migrations as applied
 INSERT INTO sys_migrations (version, name, checksum) VALUES
   ('001', '001_create_sys_migrations', '5abb5fc363557394c78e7a0c7678f5b588d6bd4ff8998f158affb8f20e6258f4'),
@@ -4393,4 +4413,6 @@ INSERT INTO sys_migrations (version, name, checksum) VALUES
   ('254', '254_add_studymate_level_and_special_onboarding', '45cc950d8b03caae1ecb2ee67543f70ef187ca41a6c062d735a049230ac19283'),
   ('255', '255_create_mg_free_plays', '10c06bc5d33c89733406c921aa0acb2e70b7f03aa69973b0214cfbd3a6c8a825'),
   ('256', '256_pl080_pricing_groups_layout_studybox', '75568beb9580b85445d18f84041dbdf5469538474f335b7166e3fef1e7aae341'),
-  ('257', '257_pl081_curriculum_examprep_bank', '6f32afaa33efe3677b1972e0dd6b9eb908c13979a7142bb5b36ba4e9a702d279');
+  ('257', '257_pl081_curriculum_examprep_bank', '6f32afaa33efe3677b1972e0dd6b9eb908c13979a7142bb5b36ba4e9a702d279'),
+  ('258', '258_pl085_sqrabble_lang', 'e3d46acf36ee2049cccec1da2bce93a40ee742fec7bfe2b500311460d0d78583'),
+  ('259', '259_pl085_tk_portfolio_shares', '634e3d56bb0134604f605e04a7d2ef6dfa2f69744d1e364fa0a7f210b0dce041');

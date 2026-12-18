@@ -561,3 +561,177 @@ function tk_lab_document(string $code): string
     ], ['', '', '', '$1="#"'], $code) ?? '';
     return "<!doctype html>\n<html lang=\"en\"><head><meta charset=\"utf-8\"><title>Preview</title></head><body>\n" . $clean . "\n</body></html>\n";
 }
+
+// --- PL-085: TechKids at a glance, Activity, and the read-only portfolio link ---------------------------------------
+
+const TK_SHARE_DAYS = [7, 30, 90];
+
+/**
+ * Counts for the TechKids header: courses in progress and completed, modules passed, projects finished, code-lab pages
+ * and portfolio items.
+ * @return array{courses:int, completed:int, modules:int, projects:int, pages:int, portfolio:int}
+ */
+function tk_stats(?array $profile): array
+{
+    $out = ['courses' => 0, 'completed' => 0, 'modules' => 0, 'projects' => 0, 'pages' => 0, 'portfolio' => 0];
+    if ($profile === null) {
+        return $out;
+    }
+    foreach (techkids_enrollments_for($profile['id']) as $e) {
+        $out[$e['status'] === 'completed' ? 'completed' : 'courses']++;
+        $out['modules'] += count($e['completed_modules']);
+    }
+    $id = $profile['id'];
+    $out['projects'] = (int) (db_one("SELECT COUNT(*) AS n FROM tk_projects WHERE learner_id = ? AND status = 'done'", [$id])['n'] ?? 0);
+    $out['pages'] = (int) (db_one('SELECT COUNT(*) AS n FROM tk_lab_runs WHERE learner_id = ?', [$id])['n'] ?? 0);
+    $out['portfolio'] = (int) (db_one('SELECT COUNT(*) AS n FROM tk_portfolio_items WHERE learner_id = ?', [$id])['n'] ?? 0);
+    return $out;
+}
+
+/**
+ * The learner's TechKids activity, newest first, from their own TechKids records: courses started and completed,
+ * module quizzes passed, projects started and finished, project tasks done, code-lab pages made and shared, portfolio
+ * items added and certificates.
+ * @return list<array{at:string, kind:string, icon:string, title:string, detail:string, href:string}>
+ */
+function tk_activity(array $profile, int $limit = 60): array
+{
+    $id = $profile['id'];
+    $rows = [];
+    $add = function (?string $at, string $kind, string $icon, string $title, string $detail = '', string $href = '') use (&$rows): void {
+        if ($at !== null && $at !== '') {
+            $rows[] = ['at' => substr($at, 0, 19), 'kind' => $kind, 'icon' => $icon, 'title' => $title, 'detail' => $detail, 'href' => $href];
+        }
+    };
+    foreach (techkids_enrollments_for($id) as $slug => $e) {
+        $c = techkids_course((string) $slug);
+        $name = $c['title'] ?? (string) $slug;
+        $href = '/learn/techkids/course?slug=' . rawurlencode((string) $slug);
+        $add($e['started_at'], 'course_started', 'play', $name, '', $href);
+        if ($e['status'] === 'completed') {
+            $add($e['completed_at'], 'course_completed', 'award', $name, '', $href);
+        }
+        $mods = techkids_modules((string) $slug)['modules'];
+        foreach ($e['completed_modules'] as $i => $m) {
+            $add((string) ($m['at'] ?? ''), 'module_passed', 'check', (string) ($mods[(int) $i]['title'] ?? t('learner.module_n', ['n' => (int) $i + 1])),
+                $name . ' · ' . t('learner.tk_act_score', ['n' => (int) ($m['score'] ?? 0)]), $href . '&m=' . (int) $i);
+        }
+    }
+    foreach (db_all("SELECT id, title, status, created_at, done_at FROM tk_projects WHERE learner_id = ? AND status <> 'archived'", [$id]) as $p) {
+        $href = '/learn/techkids/project?id=' . rawurlencode((string) $p['id']);
+        $add($p['created_at'], 'project_started', 'kanban', (string) $p['title'], '', $href);
+        if ($p['status'] === 'done') {
+            $add($p['done_at'], 'project_done', 'flag', (string) $p['title'], '', $href);
+        }
+    }
+    foreach (db_all("SELECT t.title, t.updated_at, p.id, p.title AS project FROM tk_project_tasks t JOIN tk_projects p ON p.id = t.project_id
+                     WHERE p.learner_id = ? AND p.status <> 'archived' AND t.column_code = 'done' ORDER BY t.updated_at DESC LIMIT 30", [$id]) as $t) {
+        $add($t['updated_at'], 'task_done', 'target', (string) $t['title'], (string) $t['project'], '/learn/techkids/project?id=' . rawurlencode((string) $t['id']));
+    }
+    foreach (db_all('SELECT id, title, created_at, shared_at FROM tk_lab_runs WHERE learner_id = ?', [$id]) as $l) {
+        $href = '/learn/techkids/lab?id=' . rawurlencode((string) $l['id']);
+        $add($l['created_at'], 'page_made', 'code', (string) $l['title'], '', $href);
+        $add($l['shared_at'], 'page_shared', 'share', (string) $l['title'], '', '/learn/techkids/portfolio');
+    }
+    foreach (db_all('SELECT title, created_at FROM tk_portfolio_items WHERE learner_id = ?', [$id]) as $it) {
+        $add($it['created_at'], 'portfolio_added', 'star', (string) $it['title'], '', '/learn/techkids/portfolio');
+    }
+    foreach (db_all('SELECT c.title, x.issued_at FROM tk_certificates x JOIN tk_courses c ON c.id = x.course_id WHERE x.learner_id = ? AND x.revoked_at IS NULL', [$id]) as $x) {
+        $add($x['issued_at'], 'certificate', 'award', (string) $x['title']);
+    }
+    // a lab page shared to the portfolio is listed once, as shared
+    $rows = array_values(array_filter($rows, fn ($r) => !($r['kind'] === 'portfolio_added' && in_array($r['title'], array_column(array_filter($rows, fn ($x) => $x['kind'] === 'page_shared'), 'title'), true))));
+    usort($rows, fn ($a, $b) => [$b['at'], $a['kind']] <=> [$a['at'], $b['kind']]);
+    return array_slice($rows, 0, max(1, $limit));
+}
+
+/**
+ * The portfolio as it is shown (to the learner, their adults and a read-only link): each item with its story, and the
+ * skills the learner has shown. A project's story is its goal and the milestones finished on its board; a code-lab
+ * page's story is the learner's note; a completed course lists its learning outcomes as skills.
+ * @return array{items:list<array<string,mixed>>, skills:list<string>, stats:array<string,int>}
+ */
+function tk_portfolio_view(array $profile): array
+{
+    $items = [];
+    $skills = [];
+    foreach (db_all('SELECT * FROM tk_portfolio_items WHERE learner_id = ? ORDER BY created_at DESC', [$profile['id']]) as $it) {
+        $it['story'] = [];
+        $it['milestones'] = [];
+        $it['skills'] = [];
+        $it['kind_label'] = $it['kind'];
+        if ($it['kind'] === 'course') {
+            $c = techkids_course((string) $it['ref']);
+            $it['skills'] = array_values((array) (techkids_outline((string) $it['ref'])['Learning outcomes'] ?? []));
+            $it['subtitle'] = $c !== null ? techkids_level_label($c) : '';
+            $skills = array_merge($skills, $it['skills']);
+        } elseif (str_starts_with((string) $it['ref'], 'lab:')) {
+            $it['kind_label'] = 'page';
+            $it['subtitle'] = '';
+        } else {
+            $p = db_one('SELECT goal, done_at, course_slug FROM tk_projects WHERE id = ? AND learner_id = ?', [$it['ref'], $profile['id']]);
+            if ($p !== null) {
+                if (!empty($p['goal'])) {
+                    $it['story'][] = (string) $p['goal'];
+                }
+                $it['milestones'] = array_column(db_all("SELECT title FROM tk_project_tasks WHERE project_id = ? AND column_code = 'done' ORDER BY position, created_at LIMIT 12", [$it['ref']]), 'title');
+                $course = $p['course_slug'] ? techkids_course((string) $p['course_slug']) : null;
+                $it['subtitle'] = $course['title'] ?? '';
+            }
+        }
+        $items[] = $it;
+    }
+    $stats = tk_stats($profile);
+    return ['items' => $items, 'skills' => array_values(array_unique($skills)), 'stats' => $stats];
+}
+
+/** Who may create or turn off a read-only portfolio link: a guardian, or the learner when they are an adult (as for reports). */
+function tk_portfolio_can_share(array $user, array $profile): bool
+{
+    return can($user, 'report.share', ['learner' => (string) $profile['id']]);
+}
+
+/** The learner's live portfolio link (one at a time), or null. */
+function tk_portfolio_share_active(string $learnerId): ?array
+{
+    return db_one('SELECT id, expires_at, view_count, last_viewed_at, created_at FROM tk_portfolio_shares
+                   WHERE learner_id = ? AND revoked_at IS NULL AND expires_at > CURRENT_TIMESTAMP(3) ORDER BY created_at DESC LIMIT 1', [$learnerId]);
+}
+
+/** Create a read-only portfolio link (any older one is turned off). Returns the raw token; only its hash is stored. */
+function tk_portfolio_share_create(array $user, array $profile, int $days): string
+{
+    $token = rtrim(strtr(base64_encode(random_bytes(24)), '+/', '-_'), '=');
+    $days = in_array($days, TK_SHARE_DAYS, true) ? $days : 30;
+    db_tx(function () use ($user, $profile, $token, $days): void {
+        db_exec('UPDATE tk_portfolio_shares SET revoked_at = CURRENT_TIMESTAMP(3) WHERE learner_id = ? AND revoked_at IS NULL', [$profile['id']]);
+        db_exec('INSERT INTO tk_portfolio_shares (id, org_id, learner_id, token_hash, created_by, expires_at) VALUES (?, ?, ?, ?, ?, DATE_ADD(CURRENT_TIMESTAMP(3), INTERVAL ? DAY))',
+            [uuid7(), $profile['org_id'], $profile['id'], hash('sha256', $token, true), $user['id'], $days]);
+    });
+    audit('portfolio.shared', 'user', $user['id'], 'learner', $profile['id'], ['expires_days' => $days], $profile['org_id']);
+    return $token;
+}
+
+/** Turn off the learner's portfolio link. */
+function tk_portfolio_share_revoke(array $user, array $profile): bool
+{
+    $n = db_exec('UPDATE tk_portfolio_shares SET revoked_at = CURRENT_TIMESTAMP(3) WHERE learner_id = ? AND revoked_at IS NULL', [$profile['id']]);
+    if ($n > 0) {
+        audit('portfolio.share_revoked', 'user', $user['id'], 'learner', $profile['id'], [], $profile['org_id']);
+    }
+    return $n > 0;
+}
+
+/** The active learner behind a live portfolio token (the view is counted), or null. */
+function tk_portfolio_share_open(string $token): ?array
+{
+    if (!preg_match('/^[A-Za-z0-9_-]{32}$/', $token)) {
+        return null;
+    }
+    $share = db_one('SELECT * FROM tk_portfolio_shares WHERE token_hash = ? AND revoked_at IS NULL AND expires_at > CURRENT_TIMESTAMP(3)', [hash('sha256', $token, true)]);
+    if ($share === null) {
+        return null;
+    }
+    db_exec('UPDATE tk_portfolio_shares SET view_count = view_count + 1, last_viewed_at = CURRENT_TIMESTAMP(3) WHERE id = ?', [$share['id']]);
+    return db_one("SELECT * FROM prf_learner_profiles WHERE id = ? AND status = 'active'", [$share['learner_id']]);
+}

@@ -65,4 +65,11 @@ dashboard_page('/parent/child', function (array $user): void {
       <h3><?= e(t('parent.rw_title')) ?></h3>
       <p><?= e(t('parent.rw_row', ['level' => $o['rewards']['level']['level'], 'xp' => $o['rewards']['level']['xp'], 'badges' => $o['rewards']['earned']])) ?></p></section>
   </div>
-<?php });
+  <?php $pf = tk_portfolio_view($child);   // PL-085: the child's TechKids portfolio and its read-only link
+  if ($pf['items'] !== []): ?>
+  <section class="panel" aria-labelledby="pc-pf"><h2 class="panel__title" id="pc-pf"><?= icon('folder') ?> <?= e(t('learner.portfolio_parent_title')) ?></h2>
+    <p class="muted"><?= e(t('learner.portfolio_parent_lead', ['name' => strtok((string) $child['display_name'], ' '), 'n' => count($pf['items'])])) ?></p>
+    <?php view('partials/tk-portfolio', ['view' => $pf, 'headingLevel' => 3]); ?></section>
+  <?php view('partials/tk-share', ['profile' => $child, 'return' => '/parent/child?id=' . $child['id']]);
+  endif;
+});

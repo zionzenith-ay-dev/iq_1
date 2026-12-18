@@ -1,0 +1,7 @@
+# Naija Pidgin words added to the English list for the Pidgin pack.
+# One lower-case word per line group (3–7 tiles). Starter list for native-speaker review before launch (docs/content-guide.md).
+abi dey don oga oya sef sha una wan wey
+abeg chop dash ehen gbam gist japa keke mama nawa papa sabi suya tori waka yawa
+akara belle comot danfo gbege madam okada oyibo pikin sotey wetin
+ginger jollof palava wahala
+ogbonge shakara

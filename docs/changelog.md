@@ -5,6 +5,17 @@
 
 ## Unreleased
 
+### Added (PL-085)
+- Sqrabble language packs: English, French, Yoruba, Hausa, Igbo and Nigerian Pidgin, each with its own letters, tile values and bag. Letters with marks (ẹ, ọ, ṣ, ɓ, ɗ, ƙ, ị, ụ, ṅ) are one tile and have their own buttons. The non-English packs are beta word lists waiting for native-speaker review.
+- A read-only TechKids portfolio link (/portfolio?t=…): first name, project stories, milestones and skills. A parent (or an adult learner) creates it for 7, 30 or 90 days, sees how often it was opened and can turn it off.
+- /learn/techkids/activity: a TechKids activity timeline, under TechKids in the learner sidebar.
+- `php scripts/stale-files.php --delete` removes old files that an upgrade left on a server.
+
+### Changed (PL-085)
+- Qcrabble is now called Sqrabble.
+- Q-fit: a full-width media centre (photos, Facebook, YouTube) after the tracks, with a link to the photo page; events have their own section. A folder's index page now wins over an old file of the same name (this was why the live page showed "marketing.qfit.features_title").
+- TechKids learner pages share one header with numbers and tabs; the course list is a compact photo grid with "Keep going" cards; course overview, what you will learn, projects and price fold away as accordions on the learner and public course pages; portfolio items show their story, milestones and skills.
+
 ### Added (PL-084)
 - /pricing-v2: Super in the compare table, with a "StudyMate class categories" row.
 - The add-ons modal is a checklist: tick a TechKids course, an EdNet course (3 months) or a Resource Hub item and it goes straight into the cart; untick to take it out.

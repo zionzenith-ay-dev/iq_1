@@ -20,7 +20,7 @@ if ($path !== '/' && is_file($public . $path) && !str_ends_with($path, '.php')) 
     return false;   // static asset: let the built-in server send it
 }
 $path = rtrim($path, '/');
-$candidates = $path === '' ? ['/index.php'] : [$path . '.php', $path . '/index.php'];
+$candidates = $path === '' ? ['/index.php'] : [$path . '/index.php', $path . '.php'];   // a folder's index.php wins over a stale path.php
 if ($path === '/sitemap.xml') {
     $candidates = ['/sitemap.xml.php'];
 }

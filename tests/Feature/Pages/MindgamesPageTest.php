@@ -60,7 +60,7 @@ final class MindgamesPageTest extends PageTestCase
                 $this->assertStringContainsString(e($sk), $section);
             }
         }
-        $this->assertStringContainsString('Qcrabble', $section);
+        $this->assertStringContainsString('Sqrabble', $section);
         $this->assertStringNotContainsStringIgnoringCase('scrabble', $html, 'never the trademarked name');
         $this->assertSame(1, substr_count($html, 'class="card feature-special game-pick--flagship"'), 'one flagship card');
         $special = substr($html, (int) strpos($html, 'game-pick--flagship'), 1500);

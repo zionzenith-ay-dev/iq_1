@@ -646,10 +646,10 @@ if (db_available()) {
     // PL-079: the Free plan is an onboarding plan — curriculum and subject outlines only, no lessons, practice or quizzes.
     check('Free learner sees the subject outline with the onboarding note', str_contains($so = get(sm_url('subject', 'middle-school', 'mathematics'))['body'], 'Free onboarding plan')
         && str_contains($so, e($t0['title'])) && !str_contains($so, 'Open lesson'));
-    // PL-079: MindGames on Free — 5 games a week in any 2 of Chess, Qcrabble, IQ Ninja and IQ League.
+    // PL-079: MindGames on Free — 5 games a week in any 2 of Chess, Sqrabble, IQ Ninja and IQ League.
     db_exec('DELETE FROM mg_free_plays WHERE learner_id = (SELECT id FROM prf_learner_profiles WHERE user_id = (SELECT id FROM acc_users WHERE email = ?))', [$student]);
     check('Free learner sees the weekly games allowance', str_contains(get('/play')['body'], 'Free plan: 5 of 5 games left this week'));
-    check('Qcrabble is open on Free (within the allowance)', !str_contains(get('/play/wordduel')['body'], 'This needs the'));
+    check('Sqrabble is open on Free (within the allowance)', !str_contains(get('/play/wordduel')['body'], 'This needs the'));
     submit('/play/chess', '/handlers/chess-new', ['level' => 1, 'color' => 'w']);
     submit('/play/wordduel', '/handlers/wordduel-play', ['action' => 'new', 'level' => 'easy']);
     submit('/play/wordgrid', '/handlers/wordgrid-play', ['action' => 'new', 'mode' => 'practice']);
@@ -945,6 +945,9 @@ if (db_available()) {
     submit('/learn/techkids/portfolio', '/handlers/portfolio-visibility', ['action' => 'add', 'kind' => 'project', 'ref' => '00000000-0000-0000-0000-000000000000']);
     check('only your own finished work can be added', (int) db_one('SELECT COUNT(*) AS n FROM tk_portfolio_items WHERE learner_id = ?', [$demoId])['n'] >= 1
         && db_one("SELECT 1 AS x FROM tk_portfolio_items WHERE ref = '00000000-0000-0000-0000-000000000000'") === null);
+    check('the activity page lists the finished project', str_contains(get('/learn/techkids/activity')['body'], "Smoke game $run"));   // PL-085
+    submit('/learn/techkids/portfolio', '/handlers/portfolio-share', ['child' => $demoId, 'action' => 'create', 'days' => '7']);
+    check('a child cannot make a public portfolio link', db_one('SELECT 1 AS x FROM tk_portfolio_shares WHERE learner_id = ? AND revoked_at IS NULL', [$demoId]) === null);
     db_exec("UPDATE tk_projects SET status = 'archived' WHERE id = ?", [$pid]);   // keep the demo board tidy
     db_exec('DELETE FROM tk_portfolio_items WHERE learner_id = ? AND ref = ?', [$demoId, $pid]);
     fresh_session();
@@ -1585,7 +1588,7 @@ check('the sidebar has a My progress dropdown, closed away from its pages', str_
 $rw = get('/learn/rewards')['body'];
 check('on Rewards the My progress dropdown is open', str_contains($rw, 'aria-expanded="true" aria-controls="sub-learn-progress"') && str_contains($rw, 'id="sub-learn-progress">'));
 check('My progress lists the four pages with open work and the level', str_contains($pr = get('/learn/progress')['body'], 'href="/learn/assignments"') && str_contains($pr, 'href="/learn/growth"') && str_contains($pr, 'XP'));
-check('the word board game is Qcrabble in the sidebar', str_contains($home, '<span>Qcrabble</span>'));
+check('the word board game is Sqrabble in the sidebar', str_contains($home, '<span>Sqrabble</span>'));
 $tour = mg_tournament_current((string) $tolu['band']);
 db_exec('DELETE FROM mg_tournament_entries WHERE tournament_id = ? AND learner_id = ?', [$tour['id'], $tolu['id']]);   // test only: replay this week's sprint
 submit('/play/tournaments', '/handlers/tournament-sprint', ['action' => 'start']);
@@ -2417,14 +2420,14 @@ check('each class group lists every Elementary subject with a gap check', substr
 check('the whole-subject view is one tab away', str_contains($wv = get('/learn/studymate?level=elementary&stage=all')['body'], 'sm-pill__lv') && !str_contains($wv, 'sm-gap__link'));
 db_exec("UPDATE prf_learner_profiles SET studymate_level = NULL WHERE user_id = (SELECT id FROM acc_users WHERE email = 'learner@demo.iqskool.com')");   // test only: back to the band's category
 
-// 38. MindGames sections, Qcrabble against the computer, and the Olympiad's annual and special competitions (step 2.2)
-echo "Qcrabble and the MindGames sections\n";
+// 38. MindGames sections, Sqrabble against the computer, and the Olympiad's annual and special competitions (step 2.2)
+echo "Sqrabble and the MindGames sections\n";
 fresh_session();
 submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
 $wdLearner = db_one('SELECT * FROM prf_learner_profiles WHERE user_id = ?', [auth_find_user_by_email('learner@demo.iqskool.com')['id']]);
 $hub38 = get('/play')['body'];
 $order = array_map(fn ($id) => strpos($hub38, 'id="' . $id . '"'), ['mg-chess', 'mg-duel', 'mg-ninja', 'mg-league', 'mg-olympiad']);
-check('the hub has Chess, Qcrabble, IQ Ninja, League and Olympiad sections in that order', !in_array(false, $order, true) && $order[0] < $order[1] && $order[1] < $order[2] && $order[2] < $order[3] && $order[3] < $order[4]);
+check('the hub has Chess, Sqrabble, IQ Ninja, League and Olympiad sections in that order', !in_array(false, $order, true) && $order[0] < $order[1] && $order[1] < $order[2] && $order[2] < $order[3] && $order[3] < $order[4]);
 check('IQ Ninja holds Q-Maths Quest, Q-Code Quest, word tiles and Word Grid (Q-Lang taken out, PL-076)', (bool) preg_match('/id="mg-ninja".*href="\/play\/qmaths".*href="\/play\/qcode".*href="\/play\/words".*href="\/play\/wordgrid".*id="mg-league"/s', $hub38) && !str_contains($hub38, 'href="/play/qlang"'));
 $ninja38 = get('/play/ninja')['body'];
 check('the IQ Ninja page lists its four games and the sidebar groups them under IQ Ninja', substr_count($ninja38, 'class="ninja-hub__card') === 4 && (bool) preg_match('#href="/play/ninja".*?<ul.*?href="/play/qmaths"#s', $ninja38));

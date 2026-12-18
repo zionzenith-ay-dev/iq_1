@@ -62,22 +62,42 @@ dashboard_page('/learn/techkids/course', function (array $user): void {
     if ($module !== null) {   // locked module
         echo '<p class="alert alert--warning">' . t_money('learner.tk_locked', ['fee' => (int) $c['fee_minor']]) . '</p>';
     }
-    $mods = techkids_modules($slug);
+    $mods = techkids_modules($slug);   // PL-085: modules on the left; overview, outcomes, projects and price fold away on the right
     $pct = $content ? (int) round(100 * count($done) / count($content['modules'])) : 0; ?>
-  <section class="panel panel--hero">
-    <div><p class="eyebrow"><span class="chip chip--<?= e($c['tier']) ?>"><?= e(techkids_level_label($c)) ?></span> <?= e(t('learner.ages', ['min' => $c['min_age'], 'max' => $c['max_age']])) ?> · <?= e(t('learner.weeks', ['n' => $c['duration_weeks']])) ?></p>
-      <h2 class="panel__title"><?= e($c['title']) ?></h2><p class="muted"><?= e($c['summary']) ?></p>
-      <p><small><?= e(t('learner.runtime')) ?>: <?= e($c['runtime']) ?></small></p></div>
-    <div class="hero-stats"><?php if ($content): ?><?= svg_progress($pct, t('learner.progress', ['pct' => $pct])) ?><p><strong><?= e(t('learner.progress', ['pct' => $pct])) ?></strong></p><?php endif; ?>
-      <p><?= $inc ? e(t('learner.tk_owned')) : t_money('learner.tk_taster', ['fee' => (int) ($c['fee_minor'] ?? 0)]) ?></p>
+  <?php view('partials/tk-head', ['active' => 'courses', 'profile' => $profile, 'compact' => true, 'title' => $c['title']]); ?>
+  <section class="tk-course-hero">
+    <div class="tk-course-hero__img"><?php view('partials/photo', techkids_course_image($slug) + ['alt' => '', 'width' => 320, 'height' => 180, 'lazy' => false]); ?></div>
+    <div class="tk-course-hero__facts"><p class="chips"><span class="chip chip--<?= e($c['tier']) ?>"><?= e(techkids_level_label($c)) ?></span>
+        <span class="chip"><?= icon('users') ?> <?= e(t('learner.ages', ['min' => $c['min_age'], 'max' => $c['max_age']])) ?></span>
+        <span class="chip"><?= icon('clock') ?> <?= e(t('learner.weeks', ['n' => $c['duration_weeks']])) ?></span>
+        <span class="chip"><?= icon('layers') ?> <?= e(count($mods['modules'])) ?> <?= e(t('learner.modules')) ?></span></p>
+      <?php if ($content): ?><div class="tk-course-hero__progress"><?= svg_progress($pct, t('learner.progress', ['pct' => $pct])) ?><strong><?= e(t('learner.progress', ['pct' => $pct])) ?></strong></div><?php endif; ?></div>
+    <div class="tk-course-hero__buy"><p><?= $inc ? e(t('learner.tk_owned')) : t_money('learner.tk_taster', ['fee' => (int) ($c['fee_minor'] ?? 0)]) ?></p>
       <?php if (!$inc && $canBuy && $fee !== ''): ?><form method="post" action="/handlers/cart"><?= csrf_field() ?><input type="hidden" name="action" value="add"><input type="hidden" name="course" value="<?= e($slug) ?>"><input type="hidden" name="return" value="/cart">
         <button class="btn btn--primary btn--sm" type="submit"><?= icon('cart') ?> <?= e(t('learner.tk_add')) ?></button></form>
       <?php elseif (!$inc): ?><small class="muted"><?= e(t('learner.tk_ask_parent')) ?></small><?php endif; ?></div>
   </section>
-  <section class="panel"><h2 class="panel__title"><?= e(t('learner.what_you_learn')) ?></h2>
-    <ul class="feature-list"><?php foreach ($outline['Learning outcomes'] ?? [] as $o): ?><li class="feature-list__item"><?= icon('check') ?><span><?= e($o) ?></span></li><?php endforeach; ?></ul>
-    <?php if (!$content): ?><div class="callout"><p><?= e(t('learner.outline_course')) ?></p></div><?php endif; ?></section>
-  <section class="panel"><h2 class="panel__title"><?= e(t('learner.modules')) ?></h2><ol class="list-plain">
+  <div class="tk-course">
+  <div class="tk-course__side tk-accs">
+    <details class="tk-acc" open><summary><?= icon('book') ?> <?= e(t('learner.tk_overview')) ?></summary><div class="tk-acc__body">
+      <p><?= e($c['summary']) ?></p>
+      <dl class="tk-facts"><div><dt><?= e(t('learner.tk_level')) ?></dt><dd><?= e(techkids_level_label($c)) ?></dd></div>
+        <div><dt><?= e(t('marketing.course.ages')) ?></dt><dd><?= e($c['min_age']) ?>–<?= e($c['max_age']) ?></dd></div>
+        <div><dt><?= e(t('learner.tk_length')) ?></dt><dd><?= e(t('learner.weeks', ['n' => $c['duration_weeks']])) ?></dd></div>
+        <div><dt><?= e(t('learner.tk_runs')) ?></dt><dd><?= e($c['runtime']) ?></dd></div></dl>
+      <?php if (!$content): ?><p class="callout"><?= e(t('learner.outline_course')) ?></p><?php endif; ?></div></details>
+    <details class="tk-acc"><summary><?= icon('target') ?> <?= e(t('learner.what_you_learn')) ?></summary><div class="tk-acc__body">
+      <ul class="feature-list"><?php foreach ($outline['Learning outcomes'] ?? [] as $o): ?><li class="feature-list__item"><?= icon('check') ?><span><?= e($o) ?></span></li><?php endforeach; ?></ul></div></details>
+    <?php if (!empty($outline['Projects (Kanban milestones)'])): ?><details class="tk-acc"><summary><?= icon('kanban') ?> <?= e(t('learner.projects')) ?></summary><div class="tk-acc__body">
+      <ul class="feature-list"><?php foreach ($outline['Projects (Kanban milestones)'] as $p): ?><li class="feature-list__item"><?= icon('kanban') ?><span><?= e($p) ?></span></li><?php endforeach; ?></ul></div></details><?php endif; ?>
+    <details class="tk-acc"><summary><?= icon('tag') ?> <?= e(t('learner.price_title')) ?></summary><div class="tk-acc__body">
+      <ul class="feature-list">
+        <li class="feature-list__item"><?= icon('gift') ?><span><strong><?= e(t('learner.price_free')) ?></strong> <?= e(t('learner.price_free_course')) ?></span></li>
+        <?php if ($fee !== ''): ?><li class="feature-list__item"><?= icon('tag') ?><span><strong><?= t_money('learner.tk_fee', ['fee' => (int) $c['fee_minor']]) ?></strong> <?= e(t('learner.tk_fee_note')) ?></span></li><?php endif; ?>
+      </ul>
+      <?php if ($inc): ?><p class="alert alert--success"><?= e(t('learner.tk_owned')) ?></p><?php endif; ?></div></details>
+  </div>
+  <section class="panel tk-course__main"><h2 class="panel__title"><?= e(t('learner.modules')) ?></h2><ol class="list-plain">
     <?php foreach ($mods['modules'] as $i => $mod): $passed = isset($done[(string) $i]); $open = $content && techkids_can_open($profile, $c, $i); ?>
       <li class="topic-row"><span class="topic-row__num<?= $passed ? ' is-met' : '' ?>"><?= $passed ? icon('check') : e($i + 1) ?></span>
         <div class="topic-row__body"><div><h3><?= e($mod['title']) ?></h3>
@@ -87,16 +107,8 @@ dashboard_page('/learn/techkids/course', function (array $user): void {
           <?php else: ?><?php if ($passed): ?><span class="chip chip--win"><?= e(t('learner.module_passed')) ?></span><?php endif; ?>
             <a class="btn btn--<?= $passed ? 'secondary' : 'primary' ?> btn--sm" href="/learn/techkids/course?slug=<?= e($slug) ?>&amp;m=<?= e($i) ?>"><?= e(t($passed ? 'learner.module_open' : 'learner.module_start')) ?></a><?php endif; ?>
         </div></div></li>
-    <?php endforeach; ?></ol></section>
-  <section class="panel"><h2 class="panel__title"><?= e(t('learner.price_title')) ?></h2>
-    <ul class="feature-list">
-      <li class="feature-list__item"><?= icon('gift') ?><span><strong><?= e(t('learner.price_free')) ?></strong> <?= e(t('learner.price_free_course')) ?></span></li>
-      <?php if ($fee !== ''): ?><li class="feature-list__item"><?= icon('tag') ?><span><strong><?= t_money('learner.tk_fee', ['fee' => (int) $c['fee_minor']]) ?></strong> <?= e(t('learner.tk_fee_note')) ?></span></li><?php endif; ?>
-    </ul>
-    <?php if ($inc): ?><p class="alert alert--success"><?= e(t('learner.tk_owned')) ?></p><?php endif; ?>
+    <?php endforeach; ?></ol>
     <?php if (!empty($mods['coming_later'])): ?><h3><?= e(t('learner.coming_later')) ?></h3>
-      <ul class="list-plain"><?php foreach ($mods['coming_later'] as $later): ?><li class="row-card"><span><?= icon('clock') ?> <?= e($later) ?></span><span class="chip chip--draw"><?= e(t('learner.topic_soon')) ?></span></li><?php endforeach; ?></ul><?php endif; ?>
-  </section>
-  <?php if (!empty($outline['Projects (Kanban milestones)'])): ?><section class="panel"><h2 class="panel__title"><?= e(t('learner.projects')) ?></h2>
-    <ul class="feature-list"><?php foreach ($outline['Projects (Kanban milestones)'] as $p): ?><li class="feature-list__item"><?= icon('kanban') ?><span><?= e($p) ?></span></li><?php endforeach; ?></ul></section><?php endif; ?>
+      <ul class="list-plain"><?php foreach ($mods['coming_later'] as $later): ?><li class="row-card"><span><?= icon('clock') ?> <?= e($later) ?></span><span class="chip chip--draw"><?= e(t('learner.topic_soon')) ?></span></li><?php endforeach; ?></ul><?php endif; ?></section>
+  </div>
 <?php });

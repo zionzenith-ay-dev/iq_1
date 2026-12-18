@@ -51,11 +51,14 @@ final class QFitAcademyPageTest extends PageTestCase
         $this->assertContains('/faq', site_public_urls());
     }
 
-    public function test_media_card_beside_the_event_hub(): void
+    public function test_media_centre_then_the_event_hub(): void
     {
         $html = $this->page('/q-fit-academy')['html'];
-        $hub = substr($html, (int) strpos($html, 'id="media-events"'));
-        $this->assertStringContainsString('class="container qfit-hub__grid"', $hub, 'two columns');
+        $hub = substr($html, (int) strpos($html, 'id="media"'));
+        $this->assertLessThan(strpos($html, 'id="media"'), strpos($html, 'qfit-track'), 'PL-085: the Media centre follows the two tracks');
+        $this->assertStringContainsString('qfit-panel--media qfit-panel--wide', $hub, 'full width');
+        $this->assertStringContainsString(self::copy('marketing.qfit.media.centre_eyebrow'), $hub);
+        $this->assertStringContainsString('id="events"', $hub, 'the Event Hub has its own section');
         $this->assertLessThan(strpos($hub, 'qfit-panel--events'), strpos($hub, 'qfit-panel--media'), 'media first, Event Hub second');
         foreach (['photos', 'facebook', 'youtube'] as $tab) {
             $this->assertStringContainsString('id="qfit-media-' . $tab . '"', $hub, "$tab tab");

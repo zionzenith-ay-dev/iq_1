@@ -139,6 +139,7 @@ For example, the *Common Settings* "Once Per Minute" with the command above. Rep
 2. Run `php scripts/db-migrate.php` in the new folder (Terminal), or import `database/upgrade.sql` in phpMyAdmin (no terminal).
 3. Change the document root (or the `public_html` link) to the new folder's `public`.
 4. To roll back, point the document root back. Migrations only add things, so the old code still works.
+5. **Uploaded over the old folder instead?** Extracting a zip over an existing copy never deletes files that a release removed or moved, and an old page can then shadow its new version (an old `public/q-fit-academy.php` once showed a raw copy key on the Q-fit page). Run `php scripts/stale-files.php` (Terminal) to list them and `php scripts/stale-files.php --delete` to remove them; without a terminal, delete the paths listed in `config/removed_files.php` in File Manager.
 
 ## 3. cPanel/WHM on a VPS
 

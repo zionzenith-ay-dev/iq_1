@@ -316,6 +316,45 @@
 
 ---
 
+#### PL-085 — Sqrabble language packs, Q-fit media centre and stale files, TechKids redesign, shareable portfolio, Activity page
+
+**Prompt (verbatim):**
+
+> Build Qcrabble multi-language word packs now as Sqrabble
+>
+> Then ensure the media section shows in the Qfit page as well as a link to the inner photo page
+>
+> now make the techkids page, the portfolio and any sub-page more attractive for smartkids with very effective space manegement and premium layout , 
+> 	- also make the portfolio sharable (readonly) to share portfolio project stories and competence 
+> 	- also make the Course overview and the "what you will learn" collapsible like accordion
+>
+> make the "marketing.qfit.features_title" section in the Q-fit a media center for pictures, facebook and youtuve 
+>
+> now change the Qcrabble to Sqrabble for the Unique multilangage word-board game 
+>
+> Add activity link to the Techkids Dropdown for the Activity Page
+
+(With a screenshot of the live Q-fit page showing a raw "marketing.qfit.features_title" heading after the tracks.)
+
+**Interpretation:** the raw key on the live site could not come from the current code (the key is gone); it comes from the old `public/q-fit-academy.php`, still on the server after the page moved to `public/q-fit-academy/index.php`, and the old file won over the folder. So: make a folder's index.php win, list files that releases removed, and give hosts a script to delete leftovers. Then turn the media card into a full-width media centre (photos, Facebook, YouTube) with a link to /q-fit-academy/media. Rename Qcrabble to Sqrabble and build real language packs (English, French, Yoruba, Hausa, Igbo, Pidgin). Redesign the learner TechKids pages for space and a premium look; add a read-only portfolio link (guardian or adult learner only, like shared reports); make the course overview and outcomes accordions; add an Activity page under TechKids.
+
+**What was built:**
+- Stale files: `.htaccess`, both nginx configs and the dev router try `path/index.php` before `path.php`; `config/removed_files.php` lists 26 removed paths; `php scripts/stale-files.php [--delete]` lists or deletes leftovers; hosting guide §2.7 step 5.
+- Q-fit: a full-width "Media centre" section (#media) after the tracks — photo stage with thumbnails, Facebook and YouTube centres — with "More photos and videos" linking to /q-fit-academy/media; the events hub is its own section (#events).
+- Sqrabble: renamed everywhere; `content/mindgames/words/sqrabble-packs.json` with six packs (letters, values, 100-tile bags; letters with marks such as ẹ, ọ, ṣ, ɓ, ɗ, ƙ, ị, ụ, ṅ are single tiles; tone marks and French accents are ignored); starter word lists for fr, yo, ha, ig, pcm (beta, for native-speaker review); `includes/games/sqrabble_functions.php`; the duel takes a language (migration 258 adds `mg_wordduel_games.lang`), the computer plays in that language, and buttons type the special letters (sqrabble.js).
+- TechKids: one header band on every learner TechKids page (title, numbers, tabs Courses · Code lab · Project board · Portfolio · Activity); the hub has "Keep going" progress cards and a dense photo course grid; the learner course page has a compact hero with chips, progress and buy, then Course overview (open), What you will learn, Projects and Price as accordions, then the modules; the public course page has a compact hero, the same accordions (plus Modules) and a sticky price card.
+- Portfolio: cards with each item's story, milestones and skills, a skills summary and counts; a read-only link (`/portfolio?t=`, migration 259 `tk_portfolio_shares`: hashed token, 7/30/90 days, view count, one live link, turn off) made by a guardian on /parent/child or an adult learner on their portfolio page (`/handlers/portfolio-share`); children see "ask your parent". The public page shows first name only, no forms, noindex, no referrer.
+- Activity: /learn/techkids/activity, a timeline by day (courses, modules with scores, projects and milestones, code-lab pages, portfolio items, certificates), listed under TechKids in the learner sidebar.
+
+**Verification:**
+- PHPUnit 1078 tests OK (new StaleFilesTest, PortfolioPageTest, Techkids_LearnerPagesTest; Sqrabble pack tests in WordduelFunctionsTest; QFitAcademyPageTest updated).
+- Browser: Sqrabble duels in Yoruba, Hausa and French with the letter buttons; parent creates a 7-day link, the public page opens (200, noindex) and a revoke turns it into a 404; screenshots of every TechKids page at 1280.
+- php -l, php-cs-fixer, phpstan, architecture check, smoke test (89 URLs), link check (263 URLs), Playwright (17), auth-smoke (new: activity lists the finished project; a child cannot make a public link) all pass; scripts/a11y-check.js now also covers /learn/techkids/activity.
+
+**Outputs:** see the commit messages after the PL-085 reply
+
+---
+
 #### PL-084 — Super in the compare table, learner My progress dropdown, Qcrabble, Q-fit media, curriculum sidebar, add-ons checklist, footer
 
 **Prompt (verbatim):**

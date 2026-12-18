@@ -1,0 +1,7 @@
+# Hausa (starter pack). ɓ, ɗ and ƙ are tiles of their own; sh and ts are spelled with two tiles.
+# One lower-case word per line group (3–7 tiles). Starter list for native-speaker review before launch (docs/content-guide.md).
+ido kai sha uba uku uwa yau
+aiki baki baƙi biri biyu dare doki doya fari fure gado gari gida giwa gobe goma gona gudu hula huɗu iska jiki jiya kada kaka kare kawu kaza kifi kore kuɗi lemu mace mota nama rafi rana rawa riga ruwa safe sama taga tara teku tudu wake wasa wata waƙa wuta wuƙa yaji yaro zaki zuma ƙafa ƙasa ƙofa ɓera ɗaya
+aboki agogo akuya ayaba barci biyar dabba dutse gashi hanci hannu hanya ilimi itace kunne murna sannu sarki shida shuɗi tebur yamma
+abinci bakwai cokali haƙori jariri karatu kasuwa kujera kunama kurege kyanwa kyauta lafiya maciji malami masara mujiya namiji rubutu saniya tafiya takwas zuciya ƙwallo ɗalibi
+gaggafa gishiri kunkuru littafi soyayya takalmi tauraro tsuntsu tukunya tunkiya yarinya

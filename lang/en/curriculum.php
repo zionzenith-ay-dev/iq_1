@@ -34,7 +34,7 @@ return [
     'game_chess' => 'Chess',
     'game_scrabble' => 'Scrabble®',
     'game_iq_ninja' => 'IQ Ninja',
-    'scrabble_tm' => 'Scrabble® is a trademark of its owners, used under licence. The Qcrabble game is separate and original.',
+    'scrabble_tm' => 'Scrabble® is a trademark of its owners, used under licence. The Sqrabble game is separate and original.',
     'levels_n' => '{n} levels',
     'weeks' => '{n} weeks',
     'outcome' => 'By the end',

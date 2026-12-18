@@ -15,6 +15,7 @@ dashboard_page('/learn/techkids/project', function (array $user): void {
         return;
     }
     $p = tk_project($profile, (string) ($_GET['id'] ?? ''));
+    view('partials/tk-head', ['active' => 'project', 'profile' => $profile, 'title' => t('learner.tk_tabs.project'), 'compact' => true]);
     if ($p === null) {
         [$errors, $old] = form_state('tk-project');
         $projects = tk_projects_for($profile);

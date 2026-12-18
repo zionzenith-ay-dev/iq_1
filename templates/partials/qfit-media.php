@@ -6,16 +6,19 @@
  * and the media centre: Facebook (the page, what is posted, its albums) and YouTube (what is posted, video thumbnails
  * that open on YouTube; no embedded player). The tabs are radio buttons, so they work without
  * JavaScript. Ends with the "More" button to /q-fit-academy/media.
- * Vars: $media (qfit_media()), $photoLimit? (default 6)
+ * PL-085: on /q-fit-academy it is the full-width Media centre ($wide): the stage beside a 2-column thumbnail grid, and
+ * the "More photos and videos" button to /q-fit-academy/media.
+ * Vars: $media (qfit_media()), $photoLimit? (default 6), $wide? (default false)
  */
 declare(strict_types=1);
 $m = 'marketing.qfit.media';
 $photos = array_slice($media['photos'], 0, $photoLimit ?? 6);
 $newTab = ' target="_blank" rel="noopener noreferrer"';
 ?>
-<article class="qfit-panel qfit-panel--media" aria-labelledby="h-qfit-media">
+<?php $wide = (bool) ($wide ?? false); ?>
+<article class="qfit-panel qfit-panel--media<?= $wide ? ' qfit-panel--wide' : '' ?>" aria-labelledby="h-qfit-media">
   <header class="qfit-panel__head">
-    <p class="qfit-panel__eyebrow"><?= icon('video') ?><?= e(t("$m.eyebrow")) ?></p>
+    <p class="qfit-panel__eyebrow"><?= icon('video') ?><?= e(t($wide ? "$m.centre_eyebrow" : "$m.eyebrow")) ?></p>
     <h2 id="h-qfit-media"><?= e(t("$m.title")) ?></h2>
     <p><?= e(t("$m.text")) ?></p>
   </header>

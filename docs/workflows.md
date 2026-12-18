@@ -69,7 +69,7 @@ Report or AI flag → triage → DSL (≤ 1 h for risk of harm) → action → r
 
 Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ planned. Details per page: [page-features.md](./page-features.md).
 
-### Public, sign-in and checkout (86)
+### Public, sign-in and checkout (87)
 
 | | URL | Who | What it is for |
 |---|---|---|---|
@@ -130,6 +130,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/olympiad/event` | public | Public Olympiad event: what the contest is, who it is for, when it runs, how it is marked, sponsors, and once results are final the leaderboard (first names only) |
 | ✅ | `/parent-consent` | public (token holder) | Guardian approves a teenager's self-registered account |
 | ✅ | `/parents` | public | Old EdNet parents page: moved into the EdNet hub |
+| ✅ | `/portfolio` | public (link holder) | Public read-only TechKids portfolio, opened from a link a guardian (or adult learner) created: first name only, project stories, milestones, skills and counts; noindex; expires; can be turned off |
 | ✅ | `/pricing` | public | Pricing |
 | ✅ | `/pricing-v2` | public | Pricing: Free (onboarding), Pro, Elite and Genius, each priced for the learner's class category (Elementary, Junior Secondary, Senior Secondary, A-Level) from the price book (cat_prices.level_code; billing_price()) |
 | ✅ | `/products` | public | Products: every product on one page (replaces the Products drop-down menu) |
@@ -175,7 +176,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/account/security` | learner, parent, teacher, tutor, specialist, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | Account security: linked Google / Facebook / LinkedIn sign-in (link and unlink), password reset link, two-step verification status |
 | ✅ | `/notifications` | learner, parent, teacher, tutor, specialist, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | Notification centre: in-app messages for adults and children, mark as read |
 
-### Learner (35)
+### Learner (36)
 
 | | URL | Who | What it is for |
 |---|---|---|---|
@@ -206,10 +207,11 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/learn/studymate/subject` | learner | StudyMate subject: outcomes, topics with status and next step |
 | ✅ | `/learn/studymate/tutor-subjects` | learner | Learner: subjects by IQSkool tutors |
 | ✅ | `/learn/techkids` | learner | Learner TechKids: my courses with progress, then courses for my age (or all) with plan tier, ages, length and whether the full course is published |
+| ✅ | `/learn/techkids/activity` | learner | My TechKids activity: a timeline, grouped by day, of what the learner did in TechKids — courses started and completed, modules passed, projects and milestones, code-lab pages, portfolio items and certificates — each linking back to the item |
 | ✅ | `/learn/techkids/course` | learner | TechKids course: overview (outcomes, modules, projects) or one module (lessons with code, a challenge and a 3-question quiz) |
 | ✅ | `/learn/techkids/lab` | learner | Code lab: HTML and CSS projects, saved to the account, previewed without scripts, shared to the portfolio |
 | ✅ | `/learn/techkids/lab-preview` | the project's learner | Code-lab preview: the learner's own page as a standalone document, shown in a sandboxed frame on /learn/techkids/lab |
-| ✅ | `/learn/techkids/portfolio` | learner | My portfolio: finished projects and completed courses the learner chose to show, private to them and their adults |
+| ✅ | `/learn/techkids/portfolio` | learner | My portfolio: finished projects and completed courses the learner chose to show, with project stories and skills; a guardian (or an adult learner) can share it read-only |
 | ✅ | `/learn/techkids/project` | learner | TechKids projects: start a project (optionally from a course) and plan it on a board — To do, Doing, Done |
 | ✅ | `/library` | learner, parent, teacher | My library: eBooks, eWorkbooks and tools the learner's plan includes for their age, plus items a parent or school added (until their end date), with reading progress |
 | ✅ | `/library/read` | learner | Reader: one chapter at a time with contents, read-aloud for younger bands and "Try it" questions with answers to reveal; the furthest chapter is saved |
@@ -219,7 +221,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 
 | | URL | Who | What it is for |
 |---|---|---|---|
-| ✅ | `/play` | learner | MindGames hub, in five sections: Chess (games and puzzles), Qcrabble (IQSkool's own word board game against the computer), IQ Ninja, League (the Weekly Cup tournament and weekly XP leagues) and the Olympiad (the annual Olympiad and special competitions, plus the daily challenge and practice rounds) |
+| ✅ | `/play` | learner | MindGames hub, in five sections: Chess (games and puzzles), Sqrabble (IQSkool's own word board game against the computer), IQ Ninja, League (the Weekly Cup tournament and weekly XP leagues) and the Olympiad (the annual Olympiad and special competitions, plus the daily challenge and practice rounds) |
 | ✅ | `/play/chess` | learner | Chess: start a game against the computer (three levels, either colour), continue or review games, rating against the computer |
 | ✅ | `/play/chess/game` | learner | Chess game against the computer: the board from the learner's side, legal moves only (checked on the server), the move list and resign |
 | ✅ | `/play/chess/puzzles` | learner | Chess puzzles: checkmate in one; any mating move solves it |
@@ -230,7 +232,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/play/qlang` | learner | Q-Lang: language decks for the learner's band, eight-question rounds checked on the server |
 | ✅ | `/play/qmaths` | learner | Q-Maths Quest: five worlds × five levels of mental maths sized to the learner's age band; ten typed answers a round, stars open the next level |
 | ✅ | `/play/tournaments` | learner | The Weekly Cup: MindGames' weekly tournament for the learner's age group |
-| ✅ | `/play/wordduel` | learner | Qcrabble: IQSkool's own word board game against the computer (easy, medium or hard) |
+| ✅ | `/play/wordduel` | learner | Sqrabble: IQSkool's own word board game against the computer (easy, medium or hard) |
 | ✅ | `/play/wordgrid` | learner | Word Grid: IQSkool's own word board game |
 | ✅ | `/play/words` | learner | Word tiles: today's seven tiles, make words, server-checked against the reviewed word list |
 

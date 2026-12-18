@@ -49,17 +49,22 @@ return [
         'clash' => 'A letter on the board doesn’t match your word.', 'no_tiles' => 'You don’t have the tiles for that word (and it must use at least one of yours).',
         'not_connected' => 'Your word must touch or cross a word already on the board.', 'extends' => 'Your word runs into letters before or after it — try the whole word.',
         'cross_word' => 'That would also make “{cross}”, which isn’t a word.', 'finished' => 'This game has finished.'],
-    // Qcrabble (shown as "Qcrabble"; code name wordduel): IQSkool's own crossword-style tile word game for English vocabulary (PL-072: one
-    // language now, more later). Not branded with any other game's trademark; IQSkool's own board and tile values.
-    'wd_title' => 'Qcrabble', 'wd_language' => 'Language: English. Qcrabble is IQSkool’s own word board game; more language packs are coming.', 'wd_lead' => 'Play the computer on the word board. Take turns to build words across and down from your seven tiles, crossing the words already there. Gold squares (2×W) double a word; blue squares (2×L) double a letter — but only for tiles you place this turn. Using all seven tiles adds {bonus}. A duel lasts {rounds} rounds; the higher score wins.',
+    // Sqrabble (code name wordduel): IQSkool's own crossword-style tile word game (PL-072 English; PL-085 language packs:
+    // English, French, Yorùbá, Hausa, Igbo, Naija Pidgin). IQSkool's own board and tile values.
+    'wd_title' => 'Sqrabble', 'wd_language' => 'Language: {lang}', 'wd_lead' => 'Play the computer on the word board. Take turns to build words across and down from your seven tiles, crossing the words already there. Gold squares (2×W) double a word; blue squares (2×L) double a letter — but only for tiles you place this turn. Using all seven tiles adds {bonus}. A duel lasts {rounds} rounds; the higher score wins.',
     'wd_level' => 'Computer level', 'wd_levels' => ['easy' => 'Easy', 'medium' => 'Medium', 'hard' => 'Hard'], 'wd_new' => 'Start a new duel', 'wd_continue' => 'Continue your duel',
     'wd_record' => 'Your record: {won} won · {lost} lost · {drawn} drawn', 'wd_board' => 'Board', 'wd_you' => 'You: {n}', 'wd_cpu' => 'Computer: {n}', 'wd_round' => 'Round {n} of {max}',
-    'wd_caption' => 'Qcrabble board: rows 1 to 11 down the side, columns 1 to 11 across the top. Bonus squares are marked 2×W (double word) and 2×L (double letter).',
+    'wd_caption' => 'Sqrabble board: rows 1 to 11 down the side, columns 1 to 11 across the top. Bonus squares are marked 2×W (double word) and 2×L (double letter).',
     'wd_dw' => '2×W', 'wd_dl' => '2×L', 'wd_dw_long' => 'double word', 'wd_dl_long' => 'double letter',
     'wd_rack' => 'Your tiles', 'wd_cpu_tiles' => 'The computer has {n} tiles', 'wd_swap' => 'Swap all tiles (uses your turn)', 'wd_resign' => 'Resign', 'wd_resign_confirm' => 'Resign this duel? It counts as a loss.',
     'wd_ok' => '{words} — {n} points!', 'wd_swap_ok' => 'You swapped your tiles.', 'wd_cpu_play' => 'The computer played {word} for {n} points.', 'wd_cpu_swap' => 'The computer swapped its tiles.', 'wd_cpu_pass' => 'The computer passed.',
     'wd_over' => ['won' => 'You won {me} to {cpu}! Well played.', 'lost' => 'The computer won {cpu} to {me}. Try again!', 'draw' => 'A draw: {me} each.'],
     'wd_who' => ['me' => 'You', 'cpu' => 'Computer'], 'wd_swapped' => 'swapped tiles', 'wd_passed' => 'passed', 'wd_moves' => 'Moves',
+    // PL-085: language packs (includes/games/sqrabble_functions.php)
+    'wd_lang' => 'Language', 'wd_lang_lead' => 'Sqrabble is IQSkool’s own word board game, in six languages. Each language has its own tiles, letter values and word list.',
+    'wd_beta' => 'beta', 'wd_beta_note' => 'Beta packs are starter word lists that native speakers are still reviewing; tell us a word that is missing or wrong.',
+    'wd_special' => 'Letters with marks', 'wd_special_hint' => 'Tap a letter to add it to your word. Tone marks are not needed on tiles.',
+    'wd_add_letter' => 'Add {letter}', 'wd_accents' => 'Accents are not needed: type É as E.',
     'wd_history' => 'Recent duels', 'wd_no_moves' => 'No moves yet: you go first.', 'wd_no_history' => 'No finished duels yet.', 'wd_vs' => '{me}–{cpu} vs {level}', 'wd_results' => ['won' => 'Won', 'lost' => 'Lost', 'draw' => 'Draw'],
     // The Weekly Challenge
     'cup_title' => 'Weekly Challenge', 'cup_lead' => 'MindGames’ weekly tournament for your age group. Three events count: the Q-Maths sprint, the Word Grid cup board and Chess puzzles you solve this week. The top three on Monday win gold, silver and bronze with bonus XP.',
