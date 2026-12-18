@@ -9832,7 +9832,7 @@ The current code doesn't have that key any more. Your server still has the old f
 >
 > Now add the eTutorig overview header as well to the ideal pages and all needed sub pages
 
-### Reply · 2026-12-18 13:40 UTC
+### Reply · 2026-12-18 13:06 UTC
 
 Everything you asked for is built and pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1). On my local copy, the full test suite (1091 tests), the browser tests, the link and smoke checks and the accessibility check all pass. The accessibility check found one problem, which is now fixed: on phones, code boxes in TechKids lessons scrolled sideways but couldn't be reached with the keyboard.
 
