@@ -94,6 +94,7 @@
 | [PL-086](#pl-086) | Build Super checkout | 2026-12-17 14:25 | 0 |
 | [PL-087](#pl-087) | Something went wrong while you were working. Please continue from where you left off. | 2026-12-18 08:39 | 1 |
 | [PL-088](#pl-088) | Add Super to the pricing compare table | 2026-12-18 08:40 | 1 |
+| [PL-089](#pl-089) | Build Qcrabble multi-language word packs now as Sqrabble | 2026-12-18 10:05 | 1 |
 
 ---
 
@@ -9750,3 +9751,58 @@ All nine changes are built and pushed to [zionzenith-ay-dev/iq_1#1](https://gith
 - The accessibility check found two dark-mode colour problems in the new design (topic numbers and a Q-fit photo label). Both are fixed.
 - One existing test could fail because of data left behind by earlier test runs. It now picks data that can't go stale.
 - Docker Hub was blocked in this container, so the local database for testing is MariaDB 10.11, installed directly. Nothing in the repo changed for that.
+
+---
+
+## PL-089
+
+**Prompt** (2026-12-18 10:05 UTC):
+
+> Build Qcrabble multi-language word packs now as Sqrabble
+>
+> Then ensure the media section shows in the Qfit page as well as a link to the inner photo page
+>
+> now make the techkids page, the portfolio and any sub-page more attractive for smartkids with very effective space manegement and premium layout , 
+> 	- also make the portfolio sharable (readonly) to share portfolio project stories and competence 
+> 	- also make the Course overview and the "what you will learn" collapsible like accordion
+>
+> make the "marketing.qfit.features_title" section in the Q-fit a media center for pictures, facebook and youtuve 
+>
+> now change the Qcrabble to Sqrabble for the Unique multilangage word-board game 
+>
+> Add activity link to the Techkids Dropdown for the Activity Page
+
+### Reply · 2026-12-18 11:55 UTC
+
+Everything you asked for is built and pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1). All checks pass: the full test suite (1,078 tests), lint, style, static analysis, the smoke and link checks, browser tests, sign-in checks, and the accessibility check in light and dark mode.
+
+**Why your live Q-fit page shows "marketing.qfit.features_title"**
+The current code doesn't have that key any more. Your server still has the old file `public/q-fit-academy.php` from before the page moved to `public/q-fit-academy/index.php`, and the old file was winning. To fix it:
+- Upload the new `.htaccess` (or the nginx config). It now always prefers the folder's `index.php`.
+- On the server, run `php scripts/stale-files.php --delete`. It removes the old file and 25 other leftovers from earlier releases. Run it without `--delete` first to see the list.
+
+**Q-fit**
+- The old features section is now a full-width **Media centre** right after the tracks. It has a photo stage with thumbnails, a Facebook centre and a YouTube centre.
+- "More photos and videos" links to the photo page (/q-fit-academy/media).
+- Events now have their own section below the media centre.
+
+**Sqrabble (renamed from Qcrabble) with language packs**
+- When starting a duel you pick a language: English, Français, Yorùbá, Hausa, Igbo or Naijá (Pidgin). Each pack has its own letters, tile values and 100-tile bag.
+- Letters with marks (ẹ ọ ṣ, ɓ ɗ ƙ, ị ụ ṅ) are single tiles, and buttons under the word box type them. Tone marks and French accents are ignored, so "Élève" plays as ELEVE.
+- The computer opponent plays in the same language. Each duel stores its language (migration 258).
+- **Please note:** the French, Yoruba, Hausa, Igbo and Pidgin word lists are short starter lists (about 40–420 words) and are labelled "beta". They need a native speaker to review and extend them before launch.
+- "Sqrabble" is even closer to the Scrabble® trademark than Qcrabble was. Please get a quick legal check before launch.
+
+**TechKids (learner pages)**
+- **Shared header:** every TechKids page now has one purple header band with your numbers (courses, modules passed, projects, code-lab pages, portfolio items). It also has tabs: Courses · Code lab · Project board · Portfolio · Activity.
+- **Courses page:** "Keep going" cards with progress bars, then a compact photo grid of courses (three across on a laptop).
+- **Course page:** a short hero with chips, progress and the buy button. Below it are four accordions: **Course overview** (starts open), **What you will learn**, Projects, and Price. The modules list follows. The public course page (/techkids/course) uses the same accordions, plus Modules, with a sticky price card.
+- **Activity page:** a new page at /learn/techkids/activity, listed under TechKids in the sidebar next to Portfolio. It's a timeline by day of courses started, modules passed (with scores), projects and milestones, code-lab pages, portfolio items and certificates.
+
+**Shareable portfolio (read-only)**
+- Portfolio cards now show each item's story, the milestones finished, and skills, with a skills summary.
+- A parent can create a read-only link from the child's page (/parent/child), lasting 7, 30 or 90 days. They can see how often it was opened and turn it off. An adult learner can do the same from their own portfolio.
+- The link opens /portfolio?t=…, which shows the first name only. It has no forms, isn't indexed by search engines, and doesn't send a referrer. A new link replaces the old one.
+- Children can't create a public link themselves (same rule as shared reports). Their page says to ask a parent.
+
+**Not verified:** I checked everything on my local copy only, not on your live server. The CI run on the new push hasn't finished yet.
