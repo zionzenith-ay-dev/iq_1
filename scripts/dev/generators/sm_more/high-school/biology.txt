@@ -1,0 +1,456 @@
+# cell-biology
+P The control centre of the cell is the… | nucleus | ribosome ~ vacuole ~ cell wall | Organelles. | Nucleus.
+P Proteins are made on… | ribosomes | lysosomes ~ vacuoles ~ cell walls | Organelles. | Ribosomes.
+P The cell wall of plants is made of… | cellulose | chitin ~ protein ~ fat | Structure. | Cellulose.
+P Movement of particles from high to low concentration is… | diffusion | osmosis only ~ active transport ~ pinocytosis | Transport. | Diffusion.
+P A cell placed in pure water swells because water enters by… | osmosis | diffusion of salt ~ active transport ~ phagocytosis | Osmosis. | Osmosis.
+P A plant cell that loses water and whose membrane pulls away from the wall is… | plasmolysed | turgid ~ lysed ~ dividing | Osmosis. | Plasmolysis.
+P Red blood cells in pure water… | burst (haemolysis) | shrink ~ stay the same ~ divide | Osmosis. | Burst.
+P The jelly-like fluid of the cell is the… | cytoplasm | nucleus ~ cell wall ~ chlorophyll | Structure. | Cytoplasm.
+P Chloroplasts contain the green pigment… | chlorophyll | haemoglobin ~ melanin ~ carotene only | Organelles. | Chlorophyll.
+P Prokaryotic cells lack… | a true nucleus | ribosomes ~ cytoplasm ~ a cell membrane | Cell types. | No nucleus.
+Q The cell membrane is… | partially permeable | fully permeable ~ impermeable ~ made of cellulose | It controls what enters.
+Q The organelle that packages and secretes proteins is the… | Golgi apparatus | mitochondrion ~ chloroplast ~ nucleolus | Golgi modifies and exports.
+Q A turgid plant cell is one that is… | firm and full of water | shrunken ~ dead ~ dividing | Water presses on the wall.
+Q Which is found in both plant and animal cells? | mitochondria | cell wall ~ chloroplasts ~ large central vacuole | Both respire.
+Q Root hair cells absorb mineral salts against a concentration gradient by… | active transport | osmosis ~ diffusion ~ plasmolysis | It needs energy.
+Q The smallest unit of life is the… | cell | organ ~ tissue ~ system | Cells are basic units.
+Q Lysosomes contain… | digestive enzymes | chlorophyll ~ DNA only ~ starch | They break down waste.
+Q A group of similar cells performing one function is a… | tissue | organ ~ system ~ organism | Cells → tissues.
+# classification
+P The largest group in classification is the… | kingdom | species ~ genus ~ family | Hierarchy. | Kingdom.
+P Organisms that can interbreed to give fertile offspring belong to the same… | species | kingdom ~ phylum ~ class | Hierarchy. | Species.
+P Viruses are not classified in any kingdom because they… | are not made of cells | are too large ~ make their own food ~ have many cells | Viruses. | Acellular.
+P Animals with a backbone are… | vertebrates | invertebrates ~ arthropods ~ fungi | Groups. | Vertebrates.
+P Spiders have… | eight legs | six legs ~ ten legs ~ no legs | Arthropods. | 8 legs.
+P Frogs are… | amphibians | reptiles ~ mammals ~ fish | Vertebrates. | Amphibians.
+P Ferns reproduce by… | spores | seeds ~ fruits ~ flowers | Plants. | Spores.
+P Mammals are distinguished by… | hair and mammary glands | feathers ~ scales only ~ gills | Vertebrates. | Mammary glands.
+P Monocot plants have… | parallel leaf veins | net veins ~ two cotyledons ~ taproots | Plants. | Parallel veins.
+P Binomial nomenclature was introduced by… | Carolus Linnaeus | Charles Darwin ~ Gregor Mendel ~ Robert Hooke | History. | Linnaeus.
+Q In the name Panthera leo, Panthera is the… | genus | species ~ family ~ order | Genus comes first.
+Q Insects have… | six legs and three body parts | eight legs ~ ten legs ~ two body parts | Insects: 3 pairs of legs.
+Q Which kingdom includes yeast? | Fungi | Plantae ~ Monera ~ Animalia | Yeast is a fungus.
+Q Snakes and lizards are… | reptiles | amphibians ~ mammals ~ fish | They have dry scaly skin.
+Q Plants with naked seeds (e.g. pine) are… | gymnosperms | angiosperms ~ ferns ~ mosses | Gymnosperm = naked seed.
+Q Dicot plants have… | two cotyledons | one cotyledon ~ parallel veins ~ fibrous roots only | Di = two.
+Q Amoeba belongs to the kingdom… | Protista (Protoctista) | Monera ~ Fungi ~ Plantae | Amoeba is a protist.
+Q Animals without a backbone are… | invertebrates | vertebrates ~ mammals ~ reptiles | No vertebral column.
+# nutrition
+P The raw materials for photosynthesis are carbon dioxide and… | water | oxygen ~ glucose ~ nitrogen | Photosynthesis. | Water.
+P Carbohydrates are mainly needed for… | energy | growth only ~ vision ~ clotting | Food classes. | Energy.
+P Kwashiorkor is caused by lack of… | protein | vitamin A ~ iron ~ fat | Deficiency. | Protein.
+P Rickets is caused by lack of… | vitamin D | vitamin C ~ iodine ~ protein | Deficiency. | Vitamin D.
+P Anaemia can result from lack of… | iron | iodine ~ vitamin D ~ carbohydrate | Deficiency. | Iron.
+P Organisms that make their own food are… | autotrophs | heterotrophs ~ parasites ~ saprophytes | Nutrition. | Autotrophs.
+P Benedict’s solution tests for… | reducing sugars | starch ~ protein ~ fat | Food tests. | Sugars.
+P Biuret test is for… | protein | starch ~ sugar ~ fat | Food tests. | Protein.
+P Roughage helps to… | prevent constipation | build muscle ~ give energy only ~ form bones | Food classes. | Fibre.
+P An organism that feeds on dead matter is a… | saprophyte | parasite ~ autotroph ~ predator | Nutrition. | Saprophyte.
+Q The pigment that traps light energy is… | chlorophyll | haemoglobin ~ melanin ~ keratin | Chlorophyll absorbs light.
+Q Night blindness is caused by lack of… | vitamin A | vitamin C ~ vitamin D ~ vitamin K | Vitamin A aids vision.
+Q The test for fat is the… | grease spot or emulsion test | iodine test ~ Benedict’s test ~ Biuret test | Fat leaves a translucent spot.
+Q Beriberi is caused by lack of… | vitamin B1 (thiamine) | vitamin C ~ iron ~ calcium | Thiamine deficiency.
+Q An organism living on a host and harming it is a… | parasite | saprophyte ~ autotroph ~ producer | Parasites harm hosts.
+Q Goitre is linked to lack of… | iodine | iron ~ calcium ~ vitamin C | Iodine is needed by the thyroid.
+Q A balanced diet contains… | all food classes in the right amounts | only protein ~ only carbohydrates ~ only fats | Balance is key.
+Q Starch is made of many units of… | glucose | amino acids ~ fatty acids ~ glycerol only | Starch is a glucose polymer.
+# transport-and-respiration
+P Phloem transports… | manufactured food | water only ~ oxygen ~ urine | Plants. | Food.
+P Loss of water vapour from leaves is… | transpiration | translocation ~ guttation ~ respiration | Plants. | Transpiration.
+P Veins carry blood… | to the heart | away from the heart ~ only to lungs ~ only to legs | Vessels. | To the heart.
+P Capillaries are… | very thin-walled vessels for exchange | thick muscular arteries ~ heart valves ~ lymph nodes | Vessels. | Capillaries.
+P Aerobic respiration releases energy and produces carbon dioxide and… | water | lactic acid ~ alcohol ~ oxygen | Respiration. | Water.
+P Anaerobic respiration in muscles produces… | lactic acid | alcohol ~ oxygen ~ urea | Respiration. | Lactic acid.
+P White blood cells protect the body by… | fighting infection | carrying oxygen ~ clotting only ~ making urea | Blood. | Defence.
+P The movement of food in phloem is… | translocation | transpiration ~ osmosis only ~ guttation | Plants. | Translocation.
+P The heart chamber that pumps blood to the body is the… | left ventricle | right atrium ~ right ventricle ~ left atrium | Heart. | Left ventricle.
+P Wind increases the rate of… | transpiration | photosynthesis only ~ germination ~ pollination only | Plants. | Transpiration.
+Q Water moves up the xylem mainly due to… | transpiration pull | gravity ~ phloem pressure ~ active pumping by leaves | Evaporation pulls water.
+Q The liquid part of blood is… | plasma | platelets ~ haemoglobin ~ lymph only | Plasma carries dissolved substances.
+Q Red blood cells carry… | oxygen | antibodies ~ hormones only ~ urea only | Haemoglobin binds oxygen.
+Q Which releases the most energy per glucose? | aerobic respiration | anaerobic respiration in yeast ~ anaerobic respiration in muscle ~ fermentation | Oxygen allows full breakdown.
+Q The potometer measures… | rate of water uptake (transpiration) | blood pressure ~ heart rate ~ light | It tracks water uptake.
+Q The main artery of the body is the… | aorta | vena cava ~ pulmonary vein ~ carotid vein | The aorta leaves the left ventricle.
+Q Oxygen debt after exercise is repaid by… | breathing deeply to break down lactic acid | sleeping only ~ eating salt ~ drinking alcohol | Extra oxygen removes lactic acid.
+Q Guard cells control the opening of… | stomata | lenticels ~ root hairs ~ xylem | They open and close stomata.
+# reproduction
+P The female part of a flower is the… | carpel (pistil) | stamen ~ petal ~ sepal | Flower. | Carpel.
+P Pollen is produced in the… | anther | stigma ~ ovary ~ style | Flower. | Anther.
+P After fertilisation, the ovary becomes the… | fruit | seed ~ flower ~ leaf | Development. | Fruit.
+P After fertilisation, the ovule becomes the… | seed | fruit ~ petal ~ anther | Development. | Seed.
+P Insect-pollinated flowers usually have… | bright petals and nectar | no petals ~ feathery stigmas ~ light, dry pollen in huge amounts | Pollination. | Bright.
+P Male gametes in humans are made in the… | testes | ovaries ~ uterus ~ placenta | Human. | Testes.
+P The fetus develops in the… | uterus | ovary ~ oviduct ~ vagina | Human. | Uterus.
+P Asexual reproduction produces offspring that are… | genetically identical to the parent | always different ~ sterile ~ larger | Types. | Clones.
+P Binary fission occurs in… | bacteria and amoeba | humans ~ flowering plants ~ birds | Asexual. | Fission.
+P The fluid that protects the fetus is… | amniotic fluid | bile ~ plasma ~ lymph | Human. | Amniotic fluid.
+Q Wind-pollinated flowers have… | feathery stigmas and light pollen | bright petals ~ nectar ~ scent | Wind needs exposed parts.
+Q Ovulation is the release of an egg from the… | ovary | uterus ~ oviduct ~ placenta | Eggs leave the ovary.
+Q Self-pollination is transfer of pollen… | to a stigma of the same flower or plant | between different species ~ by water only ~ to a leaf | Same plant.
+Q Budding is a form of asexual reproduction seen in… | yeast and hydra | humans ~ maize ~ birds | They grow buds.
+Q The umbilical cord connects the fetus to the… | placenta | ovary ~ oviduct ~ cervix | It carries blood to the placenta.
+Q In humans, the sperm duct is also called the… | vas deferens | oviduct ~ urethra only ~ ureter | It carries sperm.
+Q Germination needs water, oxygen and… | a suitable temperature | light always ~ soil always ~ fertiliser | Seeds need warmth.
+Q The embryo in a seed is protected by the… | testa (seed coat) | stigma ~ anther ~ petal | The testa protects.
+# genetics-and-evolution
+P A gene is a… | section of DNA that controls a trait | whole chromosome ~ cell organelle ~ protein only | Terms. | DNA segment.
+P Alternative forms of a gene are… | alleles | chromosomes ~ genotypes ~ phenotypes | Terms. | Alleles.
+P An organism with Aa is… | heterozygous | homozygous ~ recessive ~ haploid | Terms. | Hetero.
+P Human females have sex chromosomes… | XX | XY ~ YY ~ XO | Sex. | XX.
+P The father of genetics is… | Gregor Mendel | Charles Darwin ~ Louis Pasteur ~ Robert Hooke | History. | Mendel.
+P Aa × aa gives a phenotype ratio of… | 1 : 1 | 3 : 1 ~ 1 : 2 : 1 ~ all dominant | Cross. | 1:1.
+P A trait shown only when two copies of the allele are present is… | recessive | dominant ~ codominant ~ lethal always | Terms. | Recessive.
+P Sickle cell anaemia occurs in people with genotype… | SS | AA ~ AS ~ AO | Genetics. | SS.
+P A sudden change in genetic material is a… | mutation | adaptation ~ selection ~ variation only | Terms. | Mutation.
+P Lamarck’s theory is based on… | use and disuse of organs | natural selection ~ mutation ~ genetics | Evolution. | Use/disuse.
+Q Two AS parents have what chance of an SS child? | 1 in 4 (25%) | 1 in 2 ~ 0% ~ 100% | AS × AS gives 1 SS in 4.
+Q The genotype AA × aa gives offspring that are all… | Aa | AA ~ aa ~ a mixture of AA and aa | Each parent gives one allele.
+Q The physical expression of genes is the… | phenotype | genotype ~ allele ~ chromosome | What you see.
+Q The sex of a child is determined by the… | father’s sperm (X or Y) | mother’s egg only ~ diet ~ climate | Sperm carries X or Y.
+Q Haemophilia is an example of a… | sex-linked trait | blood group ~ continuous variation ~ acquired trait | It is carried on the X chromosome.
+Q DNA is found mainly in the… | nucleus | cell wall ~ vacuole ~ cytoplasm only | Chromosomes are in the nucleus.
+Q Fossils provide evidence for… | evolution | photosynthesis ~ digestion ~ osmosis | They show change over time.
+Q In blood groups, A and B alleles are… | codominant | recessive ~ mutations ~ sex-linked | Both are expressed in AB.
+# ecology
+P The place where an organism lives is its… | habitat | niche ~ population ~ community | Terms. | Habitat.
+P All the organisms of one species in an area form a… | population | community ~ ecosystem ~ biome | Terms. | Population.
+P All the populations in an area form a… | community | species ~ habitat ~ niche | Terms. | Community.
+P Energy flow in an ecosystem begins with… | the sun | decomposers ~ carnivores ~ soil | Energy. | Sun.
+P A carnivore that eats herbivores is a… | secondary consumer | producer ~ primary consumer ~ decomposer | Food chain. | Secondary.
+P About ___ of energy passes from one trophic level to the next. | 10% | 50% ~ 90% ~ 100% | Energy. | 10%.
+P Converting nitrogen gas into nitrates in the soil is… | nitrogen fixation | denitrification ~ decay ~ respiration | Cycle. | Fixation.
+P Converting nitrates back to nitrogen gas is… | denitrification | nitrification ~ fixation ~ photosynthesis | Cycle. | Denitrification.
+P The greenhouse effect is increased by… | carbon dioxide and methane | oxygen only ~ nitrogen ~ argon | Pollution. | CO₂.
+P Conservation of wildlife protects… | biodiversity | pollution ~ deforestation ~ erosion | Conservation. | Biodiversity.
+Q A food web is made of… | many interlinked food chains | one food chain ~ only producers ~ only decomposers | Chains link into webs.
+Q The role of an organism in its habitat is its… | niche | population ~ biome ~ community | Niche = role.
+Q Plants take in carbon dioxide during… | photosynthesis | respiration ~ transpiration ~ decay | CO₂ is fixed into sugar.
+Q Nitrifying bacteria convert ammonia into… | nitrites and nitrates | nitrogen gas ~ urea ~ proteins | Nitrification makes nitrates.
+Q Acid rain is mainly caused by… | sulphur dioxide and nitrogen oxides | oxygen ~ water vapour ~ argon | These gases form acids.
+Q A pyramid of numbers shows… | numbers of organisms at each trophic level | energy only ~ rainfall ~ soil types | It counts organisms.
+Q Eutrophication is caused by… | excess fertiliser entering water | low rainfall ~ cold weather ~ planting trees | Nutrients cause algal blooms.
+Q Which is a renewable resource? | forests (if managed) | coal ~ crude oil ~ natural gas | Trees can be replanted.
+# practical-biology
+P Eyepiece ×10 and objective ×10 give… | ×100 | ×20 ~ ×1 ~ ×1,000 | Magnification. | 10 × 10.
+P Drawing 12 cm, specimen 3 cm. Magnification = | ×4 | ×36 ~ ×9 ~ ×15 | Formula. | 12 ÷ 3.
+P Label lines in a drawing should be… | ruled and not crossing | wavy ~ crossing ~ shaded | Drawing. | Ruled.
+P A control in an experiment is used to… | compare results | change the variable ~ cause errors ~ save time only | Design. | Comparison.
+P The variable you measure is the… | dependent variable | independent variable ~ controlled variable ~ constant | Design. | Dependent.
+P Repeating an experiment improves… | reliability | colour ~ error ~ bias | Design. | Reliability.
+P A slide specimen is covered with a… | cover slip | test tube ~ petri dish lid ~ beaker | Equipment. | Cover slip.
+P Iodine stains onion cells to show the… | nucleus | chloroplasts ~ mitochondria ~ cell wall only | Staining. | Nucleus.
+P In a table, units should be placed in the… | column headings | each cell ~ the title only ~ nowhere | Tables. | Headings.
+P On a graph, the independent variable goes on the… | x-axis | y-axis ~ title ~ key | Graphs. | x-axis.
+Q Eyepiece ×5 and objective ×40 give… | ×200 | ×45 ~ ×8 ~ ×400 | 5 × 40.
+Q Drawing 20 cm, magnification ×4. Actual size = | 5 cm | 80 cm ~ 24 cm ~ 16 cm | 20 ÷ 4.
+Q Variables kept the same in a fair test are… | controlled variables | dependent variables ~ independent variables ~ results | They are held constant.
+Q A hand lens is used to… | magnify small specimens | heat specimens ~ cut specimens ~ weigh specimens | It enlarges objects.
+Q The fine adjustment knob is used to… | sharpen the focus | move the slide ~ change the lens ~ switch on the light | It focuses finely.
+Q A specimen preserved in formalin is usually kept in a… | specimen bottle | Bunsen burner ~ crucible ~ funnel | Bottles hold preserved specimens.
+Q A good biological drawing should have a… | title and magnification | shaded background ~ colours ~ arrows everywhere | Titles and scale are required.
+Q An anomalous result is one that… | does not fit the pattern | is the average ~ is the control ~ is always correct | Anomalies stand out.
+# cell-division-mitosis-and-meiosis
+P The stage where the nuclear membrane breaks down and chromosomes condense is… | prophase | anaphase ~ telophase ~ interphase | Stages. | Prophase.
+P Two new nuclei form during… | telophase | prophase ~ metaphase ~ anaphase | Stages. | Telophase.
+P Division of the cytoplasm is… | cytokinesis | karyokinesis ~ crossing over ~ replication | Term. | Cytokinesis.
+P DNA replicates during… | interphase | metaphase ~ anaphase ~ telophase | Stages. | Interphase.
+P Mitosis is important for… | growth and repair | making gametes only ~ variation only ~ halving chromosomes | Role. | Growth.
+P Meiosis takes place in the… | reproductive organs | skin ~ liver ~ heart | Location. | Gonads.
+P A human body cell has… | 46 chromosomes | 23 chromosomes ~ 92 chromosomes ~ 12 chromosomes | Number. | 46.
+P A human gamete has… | 23 chromosomes | 46 ~ 92 ~ 2 | Number. | 23.
+P Pairing of homologous chromosomes occurs in… | meiosis I | mitosis ~ interphase only ~ cytokinesis | Meiosis. | Meiosis I.
+P The spindle fibres attach to chromosomes at the… | centromere | nucleolus ~ cell wall ~ ribosome | Structure. | Centromere.
+Q Mitosis produces… | two diploid identical cells | four haploid cells ~ two haploid cells ~ one cell | Mitosis copies cells.
+Q Meiosis produces how many daughter cells? | four | two ~ one ~ eight | Two divisions give four.
+Q The diploid number is represented as… | 2n | n ~ 3n ~ 4n | Diploid = two sets.
+Q Uncontrolled mitosis can lead to… | cancer | variation ~ gamete formation ~ fertilisation | Tumours grow.
+Q Independent assortment occurs during… | meiosis | mitosis ~ interphase ~ cytokinesis only | It shuffles chromosomes.
+Q Fertilisation restores the… | diploid number | haploid number ~ triploid number ~ zero | n + n = 2n.
+Q Asexual reproduction relies on… | mitosis | meiosis ~ fertilisation ~ crossing over | Offspring are copies.
+Q In plant cells, cytokinesis forms a… | cell plate | cleavage furrow ~ spindle ~ nucleolus | A new wall forms.
+# enzymes
+P Enzymes speed up reactions by… | lowering activation energy | raising temperature ~ being used up ~ adding energy | Mechanism. | Activation energy.
+P The substance an enzyme acts on is the… | substrate | product ~ inhibitor ~ cofactor | Terms. | Substrate.
+P The part of an enzyme where the substrate binds is the… | active site | nucleus ~ cell wall ~ ribosome | Terms. | Active site.
+P Human enzymes work best at about… | 37 °C | 0 °C ~ 100 °C ~ 60 °C | Temperature. | Body temperature.
+P Enzymes can be used again because they are… | not used up in the reaction | destroyed each time ~ made of fat ~ living | Property. | Reusable.
+P Trypsin digests… | proteins | starch ~ fats ~ cellulose | Enzyme. | Proteins.
+P Maltase breaks maltose into… | glucose | amino acids ~ fatty acids ~ sucrose | Enzyme. | Glucose.
+P Low temperature makes enzymes… | work slowly (inactive) | denatured permanently ~ work faster ~ explode | Temperature. | Slow.
+P Salivary amylase works best in… | neutral to slightly alkaline conditions | strong acid ~ strong alkali ~ boiling water | pH. | Neutral.
+P Enzymes used in washing powders are… | biological detergents | inorganic catalysts ~ antibiotics ~ hormones | Use. | Biological.
+Q The lock-and-key model explains enzyme… | specificity | denaturation ~ temperature range ~ colour | One enzyme fits one substrate.
+Q Increasing temperature above the optimum causes enzymes to… | denature | work faster forever ~ multiply ~ split cells | Shape is lost.
+Q Protease breaks proteins into… | amino acids | glucose ~ fatty acids ~ glycerol only | Proteins are made of amino acids.
+Q Enzymes are… | biological catalysts | hormones ~ vitamins ~ minerals | They speed up reactions.
+Q Catalase breaks down hydrogen peroxide into… | water and oxygen | carbon dioxide ~ glucose ~ ammonia | 2H₂O₂ → 2H₂O + O₂.
+Q Pepsin is produced in the… | stomach | mouth ~ small intestine ~ liver | Gastric glands make pepsin.
+Q A substance that slows enzyme activity is an… | inhibitor | activator ~ substrate ~ product | Inhibitors block activity.
+Q Enzymes that work inside cells are… | intracellular | extracellular ~ inorganic ~ synthetic | They act within cells.
+# photosynthesis-in-depth
+P The light stage produces ATP, NADPH and… | oxygen | glucose ~ carbon dioxide ~ starch | Light stage. | Oxygen.
+P The light stage takes place in the… | grana (thylakoids) | stroma ~ nucleus ~ cytoplasm | Location. | Grana.
+P The dark stage fixes… | carbon dioxide | oxygen ~ water ~ nitrogen | Dark stage. | CO₂.
+P The dark stage is also called the… | Calvin cycle | Krebs cycle ~ glycolysis ~ urea cycle | Name. | Calvin.
+P Glucose made in photosynthesis is stored as… | starch | glycogen ~ fat only ~ protein | Storage. | Starch.
+P Destarching a plant is done by… | keeping it in the dark for 48 hours | watering it ~ adding fertiliser ~ exposing it to light | Experiment. | Darkness.
+P Variegated leaves show that photosynthesis needs… | chlorophyll | water ~ oxygen ~ soil | Experiment. | Chlorophyll.
+P Sodium hydroxide in an experiment removes… | carbon dioxide | oxygen ~ water ~ light | Experiment. | Absorbs CO₂.
+P Palisade cells are found in the… | upper part of the leaf | roots ~ stem ~ flower | Leaf. | Upper leaf.
+P Increasing light intensity raises the rate of photosynthesis until… | another factor becomes limiting | the plant dies ~ it reaches zero ~ water boils | Limiting factors. | Plateau.
+Q The oxygen released in photosynthesis comes from… | water | carbon dioxide ~ glucose ~ chlorophyll | Photolysis splits water.
+Q The enzyme that fixes CO₂ in the Calvin cycle is… | RuBisCO | amylase ~ pepsin ~ catalase | RuBisCO fixes carbon.
+Q Starch in a leaf is tested with… | iodine solution | Benedict’s solution ~ Biuret reagent ~ limewater | Iodine turns blue-black.
+Q The dark stage needs products of the light stage: ATP and… | NADPH | oxygen ~ glucose ~ water | They power the Calvin cycle.
+Q The overall equation of photosynthesis produces glucose and… | oxygen | carbon dioxide ~ water only ~ nitrogen | 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂.
+Q Why is a leaf boiled in alcohol during the starch test? | to remove chlorophyll | to add starch ~ to kill iodine ~ to add colour | Decolourising shows the result.
+Q The gas that limits photosynthesis on a bright warm day is usually… | carbon dioxide | oxygen ~ nitrogen ~ argon | CO₂ is often limiting.
+Q Stomata are mostly found on the… | lower surface of leaves | upper surface only ~ roots ~ flowers | This reduces water loss.
+# human-digestive-system
+P Digestion begins in the… | mouth | stomach ~ small intestine ~ large intestine | Start. | Mouth.
+P Salivary amylase digests… | starch | protein ~ fat ~ cellulose | Enzyme. | Starch.
+P Hydrochloric acid in the stomach… | kills germs and activates pepsin | digests fat ~ absorbs water ~ makes bile | Stomach. | Kills germs.
+P Bile is stored in the… | gall bladder | pancreas ~ stomach ~ appendix | Bile. | Gall bladder.
+P Villi increase the… | surface area for absorption | acidity ~ length of the stomach ~ size of teeth | Absorption. | Surface area.
+P The pancreas releases enzymes into the… | duodenum | stomach ~ oesophagus ~ rectum | Pancreas. | Duodenum.
+P Chewing food is… | mechanical digestion | chemical digestion ~ absorption ~ egestion | Type. | Mechanical.
+P Removal of undigested food is… | egestion | excretion ~ absorption ~ ingestion | Process. | Egestion.
+P The food pipe is the… | oesophagus | trachea ~ duodenum ~ colon | Structure. | Oesophagus.
+P Glucose is absorbed into the… | blood capillaries of the villi | lacteals only ~ stomach wall only ~ colon only | Absorption. | Capillaries.
+Q The ring of muscle that controls food leaving the stomach is the… | pyloric sphincter | epiglottis ~ diaphragm ~ uvula | The pyloric sphincter opens to the duodenum.
+Q Bile emulsifies… | fats | proteins ~ starch ~ vitamins | It breaks fat into droplets.
+Q Absorbed nutrients go to the liver through the… | hepatic portal vein | aorta ~ pulmonary vein ~ renal artery | The portal vein drains the gut.
+Q The flap that stops food entering the windpipe is the… | epiglottis | uvula ~ tongue ~ sphincter | It covers the trachea.
+Q The enamel of teeth is made mainly of… | calcium salts | protein ~ fat ~ starch | Enamel is mineralised.
+Q Lacteals in villi absorb… | fatty acids and glycerol | glucose ~ amino acids ~ water only | Fats enter the lymph.
+Q Teeth used for grinding are… | molars | incisors ~ canines ~ none | Molars grind food.
+Q Ingestion means… | taking food into the mouth | removing faeces ~ absorbing food ~ digesting food | Ingestion = eating.
+# circulatory-system
+P Blood leaves the right ventricle through the… | pulmonary artery | aorta ~ vena cava ~ pulmonary vein | Heart. | To lungs.
+P Oxygenated blood returns to the heart through the… | pulmonary vein | pulmonary artery ~ vena cava ~ aorta | Heart. | From lungs.
+P The valve between the left atrium and left ventricle is the… | bicuspid (mitral) valve | tricuspid valve ~ semilunar valve only ~ pyloric valve | Valves. | Bicuspid.
+P The heart muscle is supplied by the… | coronary arteries | pulmonary veins ~ hepatic vein ~ renal artery | Supply. | Coronary.
+P Blood group AB can receive blood from… | all groups (universal recipient) | only AB ~ only O ~ only A | Groups. | Universal recipient.
+P Antibodies are made by… | lymphocytes | red blood cells ~ platelets ~ plasma proteins only | Immunity. | Lymphocytes.
+P A normal resting heart rate for adults is about… | 72 beats per minute | 20 ~ 200 ~ 5 | Heart. | 72.
+P Blood pressure is highest in the… | arteries | veins ~ capillaries ~ lymph vessels | Vessels. | Arteries.
+P Lymph returns tissue fluid to the… | blood | lungs ~ kidneys ~ stomach | Lymph. | Blood.
+P Fibrinogen is a plasma protein involved in… | clotting | carrying oxygen ~ digestion ~ immunity only | Blood. | Clotting.
+Q Blood passes through the heart twice in one circuit of the body; this is… | double circulation | single circulation ~ open circulation ~ portal circulation | Lungs and body loops.
+Q The valve on the right side of the heart is the… | tricuspid valve | bicuspid valve ~ mitral valve ~ pyloric valve | Three flaps.
+Q The vena cava carries… | deoxygenated blood to the heart | oxygenated blood to the body ~ blood to the lungs ~ lymph | Main vein to right atrium.
+Q Which wall is thickest? | left ventricle | right atrium ~ left atrium ~ right ventricle | It pumps to the whole body.
+Q Exchange of materials between blood and tissues takes place in… | capillaries | arteries ~ veins ~ the aorta | Thin walls allow exchange.
+Q A person with group O blood can receive blood from group… | O only | A ~ B ~ AB | O has anti-A and anti-B.
+Q The pacemaker of the heart is the… | sinoatrial (SA) node | aorta ~ tricuspid valve ~ septum | It starts each beat.
+Q Phagocytes destroy germs by… | engulfing them | making haemoglobin ~ clotting ~ carrying oxygen | Phagocytosis.
+# respiratory-system-and-gaseous-exchange
+P Air passes from the trachea into the… | bronchi | alveoli directly ~ oesophagus ~ stomach | Pathway. | Bronchi.
+P During inhalation the ribcage moves… | up and out | down and in ~ not at all ~ backwards | Breathing. | Up and out.
+P Cilia in the airways… | sweep mucus and dust out | absorb oxygen ~ digest food ~ make blood | Defence. | Sweep.
+P Gas exchange happens by… | diffusion | active transport ~ osmosis ~ filtration | Process. | Diffusion.
+P Exhaled air contains more… | carbon dioxide | oxygen ~ nitrogen gas as a percentage ~ argon | Composition. | CO₂.
+P Plants exchange gases through stomata and… | lenticels | xylem ~ phloem ~ root caps | Plants. | Lenticels.
+P Smoking damages the… | alveoli and cilia | stomach ~ kidneys ~ bones | Health. | Lungs.
+P The ribs are moved by the… | intercostal muscles | biceps ~ diaphragm only ~ abdominal muscles only | Breathing. | Intercostals.
+P The windpipe is supported by rings of… | cartilage | bone ~ muscle ~ fat | Structure. | Cartilage.
+P Alveoli are surrounded by… | many capillaries | thick bone ~ fat layers ~ cartilage | Adaptation. | Capillaries.
+Q During inhalation the diaphragm… | contracts and flattens | relaxes and domes ~ stays still ~ moves up | It lowers pressure in the chest.
+Q Limewater turns milky with… | carbon dioxide | oxygen ~ nitrogen ~ hydrogen | CO₂ test.
+Q Earthworms exchange gases through their… | moist skin | gills ~ lungs ~ spiracles | Skin is the surface.
+Q Tadpoles breathe using… | gills | lungs ~ tracheae ~ spiracles | Young frogs have gills.
+Q The lungs are enclosed in the… | pleural membranes | pericardium ~ peritoneum ~ meninges | Pleura reduce friction.
+Q Bronchitis is inflammation of the… | bronchi | alveoli ~ stomach ~ heart | Bronchi become inflamed.
+Q Tidal volume is the volume of air… | breathed in or out in a normal breath | in the lungs after full exhalation ~ breathed in a day ~ in one alveolus | Normal quiet breathing.
+Q Alveoli walls are… | one cell thick | very thick ~ made of bone ~ waxy | Short diffusion distance.
+# cellular-respiration
+P The products of aerobic respiration are carbon dioxide, water and… | energy (ATP) | lactic acid ~ alcohol ~ oxygen | Products. | Energy.
+P Respiration releases energy from… | food (glucose) | sunlight directly ~ oxygen alone ~ water | Source. | Glucose.
+P Glycolysis breaks glucose into… | pyruvate | lactic acid only ~ amino acids ~ starch | Stage. | Pyruvate.
+P The Krebs cycle occurs in the… | mitochondrial matrix | cytoplasm ~ nucleus ~ chloroplast | Location. | Matrix.
+P Aerobic respiration yields about… | 38 ATP per glucose | 2 ATP ~ 100 ATP ~ 0 ATP | Yield. | 36–38.
+P Anaerobic respiration yields about… | 2 ATP per glucose | 38 ATP ~ 100 ATP ~ 10 ATP | Yield. | 2.
+P Yeast is used in baking because it produces… | carbon dioxide that makes dough rise | oxygen ~ lactic acid ~ protein | Use. | CO₂.
+P Muscle fatigue after hard exercise is due to… | lactic acid build-up | excess oxygen ~ too much glucose ~ water | Anaerobic. | Lactic acid.
+P Respiratory quotient (RQ) = | CO₂ produced ÷ O₂ used | O₂ used ÷ CO₂ produced ~ glucose ÷ ATP ~ ATP ÷ glucose | RQ. | CO₂/O₂.
+P ATP stands for… | adenosine triphosphate | amino tri-protein ~ active transport protein ~ acid triphosphate | Terms. | ATP.
+Q Respiration takes place in… | all living cells | only leaves ~ only lungs ~ only muscles | Every cell respires.
+Q The RQ for carbohydrate is about… | 1.0 | 0.7 ~ 0.9 ~ 2.0 | CO₂ equals O₂ for glucose.
+Q Anaerobic respiration in yeast is used to make… | bread and alcoholic drinks | yoghurt only ~ cheese only ~ vinegar only | Fermentation.
+Q The electron transport chain is located on the… | inner mitochondrial membrane | cell wall ~ nucleus ~ ribosome | Cristae hold it.
+Q Which process uses oxygen? | aerobic respiration | anaerobic respiration ~ fermentation ~ glycolysis alone | Aerobic needs O₂.
+Q Germinating seeds release heat because they… | respire | photosynthesise ~ transpire ~ absorb light | Respiration releases heat.
+Q Breathing differs from respiration because breathing is… | movement of air in and out of the lungs | release of energy in cells ~ digestion ~ excretion | Breathing is ventilation.
+Q Mitochondria are numerous in cells that… | need a lot of energy, like muscle | store fat ~ are dead ~ make starch | Active cells need ATP.
+# excretion-and-the-kidney
+P The kidneys remove urea, excess water and… | excess salts | glucose normally ~ proteins ~ red blood cells | Function. | Salts.
+P Urine is carried from the kidney to the bladder by the… | ureter | urethra ~ renal vein ~ aorta | Structure. | Ureter.
+P Urine leaves the body through the… | urethra | ureter ~ renal artery ~ bladder wall | Structure. | Urethra.
+P Selective reabsorption happens in the… | renal tubules | glomerulus ~ bladder ~ urethra | Kidney. | Tubules.
+P The skin excretes… | sweat (water, salts, urea) | urine ~ bile ~ carbon dioxide mainly | Organs. | Sweat.
+P ADH makes the kidney… | reabsorb more water | lose more water ~ make glucose ~ stop working | Hormone. | Water.
+P The liver breaks down excess amino acids by… | deamination | photosynthesis ~ filtration ~ fermentation | Liver. | Deamination.
+P Blood enters the kidney through the… | renal artery | renal vein ~ ureter ~ urethra | Blood supply. | Renal artery.
+P A kidney machine treats kidney failure by… | dialysis | transfusion ~ vaccination ~ surgery only | Treatment. | Dialysis.
+P Plants excrete waste through… | stomata and leaf fall | kidneys ~ lungs ~ skin | Plants. | Leaves.
+Q The cup-shaped structure around the glomerulus is the… | Bowman’s capsule | loop of Henle ~ ureter ~ collecting duct | It collects filtrate.
+Q Proteins are not found in normal urine because they are… | too large to pass the filter | always reabsorbed ~ broken down in the bladder ~ destroyed by ADH | Large molecules stay in blood.
+Q The excretory product of the liver from haemoglobin is… | bile pigments | urea only ~ sweat ~ carbon dioxide | Bile pigments come from old red cells.
+Q Excretion means… | removal of metabolic waste | removal of undigested food ~ taking in food ~ breathing in | Egestion is different.
+Q The loop of Henle helps to… | conserve water | filter blood ~ make urea ~ store urine | It concentrates urine.
+Q In very hot weather, urine is… | small in volume and concentrated | large and dilute ~ absent ~ full of protein | Water is lost as sweat.
+Q The kidneys help control blood… | water and salt balance | sugar only ~ clotting ~ colour | They regulate fluids.
+Q Kidney stones can block the… | ureter | trachea ~ oesophagus ~ aorta | Stones block urine flow.
+# nervous-coordination
+P A neurone carrying impulses from receptors to the CNS is a… | sensory neurone | motor neurone ~ relay neurone ~ effector | Types. | Sensory.
+P A neurone that links sensory and motor neurones is a… | relay (intermediate) neurone | effector ~ receptor ~ synapse | Types. | Relay.
+P The fatty layer around nerve fibres is the… | myelin sheath | cell wall ~ cuticle ~ dendrite | Structure. | Myelin.
+P The cerebellum controls… | balance and coordination | thinking ~ heartbeat ~ hunger | Brain. | Balance.
+P The hypothalamus controls… | body temperature and hunger | balance ~ vision ~ hearing | Brain. | Temperature.
+P Muscles and glands that respond to impulses are… | effectors | receptors ~ neurones ~ synapses | Terms. | Effectors.
+P Impulses cross synapses using… | chemical neurotransmitters | blood ~ light ~ sound | Synapse. | Chemicals.
+P The spinal cord is protected by the… | vertebral column | skull ~ ribs ~ pelvis | Protection. | Vertebrae.
+P The knee-jerk is a… | spinal reflex | voluntary action ~ hormone response ~ learned skill | Reflex. | Spinal.
+P The brain is protected by the… | skull (cranium) | ribs ~ vertebrae only ~ pelvis | Protection. | Skull.
+Q The path of a reflex action is called a… | reflex arc | synapse ~ neurone ~ cortex | Receptor → CNS → effector.
+Q The central nervous system consists of the… | brain and spinal cord | nerves only ~ heart and lungs ~ eyes and ears | CNS = brain + cord.
+Q Blinking when dust enters the eye is a… | reflex action | voluntary action ~ hormone action ~ conditioned reflex only | It is automatic.
+Q The long fibre carrying impulses away from the cell body is the… | axon | dendrite ~ synapse ~ myelin | Axons carry impulses away.
+Q Voluntary actions are controlled by the… | cerebrum | medulla ~ spinal cord only ~ cerebellum only | Conscious control.
+Q Nervous responses are faster than hormonal ones because… | impulses travel along nerves | hormones are slow to make only ~ nerves use blood ~ hormones travel by air | Electrical impulses are fast.
+Q The peripheral nervous system is made of… | nerves outside the brain and spinal cord | the brain only ~ the spinal cord only ~ the heart | PNS links CNS to the body.
+Q Damage to the medulla can be fatal because it controls… | breathing and heartbeat | memory ~ balance ~ vision | It controls vital functions.
+# hormones-and-homeostasis
+P Insulin is produced by the… | pancreas | liver ~ thyroid ~ adrenal gland | Gland. | Pancreas.
+P Glucagon raises blood… | glucose | oxygen ~ urea ~ calcium | Hormone. | Glucose.
+P Thyroxine controls… | metabolic rate | blood clotting ~ hearing ~ digestion only | Hormone. | Metabolism.
+P Testosterone is produced in the… | testes | ovaries ~ pancreas ~ thyroid | Gland. | Testes.
+P Oestrogen is produced in the… | ovaries | testes ~ pituitary ~ adrenal gland | Gland. | Ovaries.
+P Hormones are carried in the… | blood | nerves ~ lymph only ~ air | Transport. | Blood.
+P Diabetes mellitus results from lack of… | insulin | adrenaline ~ thyroxine ~ oestrogen | Disorder. | Insulin.
+P Sweating cools the body by… | evaporation | conduction ~ shivering ~ vasoconstriction | Temperature. | Evaporation.
+P Shivering helps to… | generate heat | lose heat ~ lose water ~ lose salt | Temperature. | Heat.
+P Negative feedback means a change triggers a response that… | reverses the change | increases the change ~ stops the body ~ has no effect | Homeostasis. | Reverses.
+Q Adrenaline is produced by the… | adrenal glands | pituitary ~ thyroid ~ pancreas | Adrenals sit on the kidneys.
+Q Insulin lowers blood glucose by… | causing the liver to store glucose as glycogen | releasing more glucose ~ stopping digestion ~ raising temperature | Excess glucose is stored.
+Q In cold weather, skin blood vessels… | constrict | dilate ~ burst ~ disappear | Less heat is lost.
+Q Growth hormone is produced by the… | pituitary gland | thyroid ~ pancreas ~ testes | The pituitary makes it.
+Q Endocrine glands are… | ductless | always with ducts ~ found only in the gut ~ muscles | They secrete into the blood.
+Q The hormone that prepares the uterus wall for pregnancy is… | progesterone | insulin ~ adrenaline ~ glucagon | Progesterone maintains the lining.
+Q Excess thyroxine may cause… | high metabolic rate and weight loss | goitre from lack of iodine ~ dwarfism ~ diabetes | Overactive thyroid speeds metabolism.
+Q Body temperature is monitored by the… | hypothalamus | cerebellum ~ medulla ~ thyroid | It acts as a thermostat.
+# sense-organs
+P The lens is held by… | suspensory ligaments | ciliary hairs ~ tendons ~ cartilage | Eye. | Ligaments.
+P Light-sensitive cells are found in the… | retina | cornea ~ iris ~ lens | Eye. | Retina.
+P The pupil gets smaller in… | bright light | dim light ~ darkness ~ sleep | Eye. | Bright.
+P The optic nerve carries impulses to the… | brain | ear ~ heart ~ spinal cord only | Eye. | Brain.
+P Cone cells detect… | colour | dim light only ~ sound ~ smell | Eye. | Colour.
+P Long sight is corrected with a… | convex (converging) lens | concave lens ~ plane mirror ~ prism | Defects. | Convex.
+P The eardrum is also called the… | tympanic membrane | cochlea ~ pinna ~ oval window | Ear. | Tympanum.
+P The cochlea is responsible for… | hearing | balance ~ smell ~ sight | Ear. | Hearing.
+P The Eustachian tube connects the middle ear to the… | throat | brain ~ outer ear ~ eye | Ear. | Pharynx.
+P The blind spot has no… | rods or cones | blood vessels ~ nerves ~ lens | Eye. | No receptors.
+Q The transparent front of the eye is the… | cornea | iris ~ retina ~ sclera | Light enters through the cornea.
+Q The tough white outer coat of the eye is the… | sclera | choroid ~ retina ~ lens | Sclera protects the eye.
+Q Focusing on near objects makes the lens… | thicker (more convex) | thinner ~ flat ~ opaque | Ciliary muscles contract.
+Q The area of sharpest vision is the… | fovea (yellow spot) | blind spot ~ iris ~ cornea | Cones are packed there.
+Q Sound waves are collected by the… | pinna | cochlea ~ semicircular canals ~ eardrum only | The outer ear funnels sound.
+Q Taste buds are found on the… | tongue | nose ~ ear ~ skin | Taste receptors are on the tongue.
+Q Cataract is clouding of the… | lens | retina ~ cornea only ~ iris | A cloudy lens blurs vision.
+Q The semicircular canals detect… | head movement (balance) | sound pitch ~ light ~ taste | They sense rotation.
+# support-and-movement
+P Earthworms have a… | hydrostatic skeleton | exoskeleton ~ endoskeleton ~ no support | Types. | Fluid.
+P Humans have an… | endoskeleton | exoskeleton ~ hydrostatic skeleton ~ shell | Types. | Internal.
+P The elbow is a… | hinge joint | ball-and-socket joint ~ fixed joint ~ gliding joint | Joints. | Hinge.
+P Bones of the skull are joined by… | fixed (immovable) joints | hinge joints ~ ball-and-socket joints ~ pivot joints | Joints. | Fixed.
+P Synovial fluid… | lubricates joints | makes bone ~ carries oxygen ~ forms blood | Joints. | Lubricant.
+P The biceps and triceps are… | antagonistic muscles | the same muscle ~ tendons ~ ligaments | Muscles. | Antagonistic.
+P Contracting the biceps… | bends the arm | straightens the arm ~ rotates the head ~ moves the leg | Muscles. | Flexion.
+P Woody plants are supported by… | lignified xylem (wood) | turgor only ~ bones ~ cartilage | Plants. | Lignin.
+P Red blood cells are made in the… | bone marrow | liver in adults only ~ kidneys ~ heart | Bone. | Marrow.
+P Cartilage at joint ends… | reduces friction and absorbs shock | makes blood ~ joins muscles ~ stores fat | Joints. | Cushion.
+Q The shoulder is a… | ball-and-socket joint | hinge joint ~ fixed joint ~ pivot joint | It allows rotation.
+Q Insects and crabs have an… | exoskeleton made of chitin | endoskeleton ~ hydrostatic skeleton ~ bony skeleton | External skeleton.
+Q Tendons attach… | muscles to bones | bones to bones ~ skin to muscle ~ nerves to bones | Tendons connect muscle.
+Q The joint between the atlas and axis vertebrae is a… | pivot joint | hinge joint ~ fixed joint ~ ball-and-socket joint | It lets the head turn.
+Q The triceps contracts to… | straighten the arm | bend the arm ~ raise the shoulder ~ close the hand | It extends the elbow.
+Q Bones are strong because they contain… | calcium phosphate | cellulose ~ chitin ~ starch | Minerals harden bone.
+Q The vertebral column protects the… | spinal cord | heart ~ lungs ~ brain | It encloses the cord.
+Q Arthritis is inflammation of the… | joints | muscles only ~ skin ~ stomach | Joints become painful.
+# variation-and-heredity
+P Weight is an example of… | continuous variation | discontinuous variation ~ mutation ~ sex linkage | Type. | Continuous.
+P Ability to roll the tongue is… | discontinuous variation | continuous variation ~ acquired trait ~ environmental only | Type. | Discontinuous.
+P Continuous variation is shown on a… | histogram (normal curve) | bar chart of categories only ~ pie chart only ~ map | Graph. | Histogram.
+P Variation can be caused by genes and the… | environment | moon ~ calendar ~ colour of clothes | Causes. | Environment.
+P A scar from an injury is an… | acquired (environmental) characteristic | inherited trait ~ mutation ~ allele | Causes. | Acquired.
+P TT is… | homozygous dominant | heterozygous ~ homozygous recessive ~ haploid | Genotype. | TT.
+P Crossing two short plants (tt) gives offspring that are all… | tt | TT ~ Tt ~ a mixture | Cross. | tt.
+P A test cross uses a… | homozygous recessive individual | homozygous dominant ~ heterozygous ~ wild animal | Cross. | Recessive.
+P Identical twins come from… | one fertilised egg | two eggs ~ three eggs ~ no egg | Twins. | One zygote.
+P Fingerprints are an example of… | variation | homeostasis ~ excretion ~ respiration | Variation. | Unique.
+Q Ear lobe shape (attached or free) is… | discontinuous variation | continuous variation ~ acquired variation ~ no variation | Clear categories.
+Q Crossing a heterozygous tall plant (Tt) with a short one (tt) gives a phenotypic ratio of… | 1 : 1 | 3 : 1 ~ all tall ~ all short | Half Tt, half tt.
+Q TT × tt gives offspring that are all… | Tt (tall) | TT ~ tt ~ half short | All heterozygous.
+Q Variation is important because it… | allows natural selection and adaptation | stops evolution ~ makes all organisms the same ~ prevents breeding | Diversity aids survival.
+Q The genetic make-up of an organism is its… | genotype | phenotype ~ habitat ~ niche | Genotype = alleles.
+Q Skin colour shows… | continuous variation | discontinuous variation only ~ no variation ~ sex linkage | It has a range.
+Q Non-identical twins come from… | two eggs fertilised by two sperm | one egg splitting ~ one sperm only ~ no fertilisation | Fraternal twins.
+Q In a cross between two Tt plants, the fraction that is tt is… | ¼ | ½ ~ ¾ ~ 0 | 1 in 4.
+# evolution-and-natural-selection
+P Evolution is… | gradual change in organisms over generations | sudden creation ~ growth of one animal ~ daily change | Meaning. | Change.
+P Darwin travelled on the ship… | HMS Beagle | Titanic ~ Mayflower ~ Victory | History. | Beagle.
+P Darwin studied finches on the… | Galápagos Islands | Canary Islands ~ Madagascar ~ Iceland | History. | Galápagos.
+P Structures with different functions but similar origin are… | homologous | analogous ~ vestigial ~ fossil | Evidence. | Homologous.
+P Structures with the same function but different origins are… | analogous | homologous ~ vestigial ~ embryonic | Evidence. | Analogous.
+P The human appendix is a… | vestigial organ | homologous limb ~ fossil ~ new organ | Evidence. | Vestigial.
+P Lamarck said giraffes got long necks by… | stretching and passing on the trait | natural selection ~ mutation ~ breeding by humans | Lamarck. | Use.
+P Selective breeding by humans is… | artificial selection | natural selection ~ mutation ~ extinction | Type. | Artificial.
+P Bacteria becoming resistant to antibiotics is an example of… | natural selection | Lamarckism ~ extinction ~ photosynthesis | Example. | Resistance.
+P The peppered moth shows… | natural selection due to pollution | Lamarck’s theory ~ artificial selection ~ mutation only | Example. | Industrial melanism.
+Q Bird wings and insect wings are… | analogous structures | homologous structures ~ vestigial ~ fossils | Same job, different origin.
+Q Darwin’s theory states that individuals with helpful traits are more likely to… | survive and reproduce | die early ~ stop breeding ~ change on purpose | Fit individuals pass on genes.
+Q Organisms that no longer exist anywhere are… | extinct | endangered ~ vestigial ~ adapted | Extinct species are gone.
+Q Fossils are commonly found in… | sedimentary rocks | igneous rocks ~ the atmosphere ~ ice only always | Sediments preserve remains.
+Q Developing new breeds of cattle by choosing parents is… | artificial selection | natural selection ~ mutation ~ isolation | Humans choose traits.
+Q Variation among offspring is the raw material for… | natural selection | photosynthesis ~ respiration ~ excretion | Selection acts on variation.
+Q Acquired characteristics are NOT inherited, which disproves… | Lamarck’s theory | Darwin’s theory ~ Mendel’s laws ~ cell theory | Changes in life don’t pass on.
+Q Similar early embryos of vertebrates support… | common ancestry | spontaneous creation ~ Lamarck only ~ extinction | Embryology is evidence.
+# ecology-populations-and-succession
+P Mark 30, recapture 40, 6 marked. Population = | 200 | 120 ~ 76 ~ 180 | Lincoln index. | 30 × 40 ÷ 6.
+P Population density is… | number of organisms per unit area | total weight ~ birth rate ~ death rate | Term. | Density.
+P Factors such as disease and predation that depend on population size are… | density-dependent | density-independent ~ abiotic only ~ unrelated | Factors. | Density-dependent.
+P A flood that kills animals regardless of numbers is… | density-independent | density-dependent ~ predation ~ competition | Factors. | Independent.
+P Succession on bare rock is… | primary succession | secondary succession ~ climax ~ decay | Type. | Primary.
+P Succession after a forest fire is… | secondary succession | primary succession ~ extinction ~ climax only | Type. | Secondary.
+P Lichens are… | pioneer organisms | climax species ~ predators ~ decomposers only | Succession. | Pioneers.
+P The maximum population an environment can support is its… | carrying capacity | birth rate ~ niche ~ habitat | Term. | Carrying capacity.
+P A population growth curve is usually… | S-shaped (sigmoid) | straight ~ circular ~ V-shaped | Growth. | Sigmoid.
+P Quadrat size should be… | the same for every sample | different each time ~ as small as possible always ~ random | Sampling. | Consistent.
+Q Mark 20, recapture 30, 5 marked. Population = | 120 | 150 ~ 100 ~ 55 | 20 × 30 ÷ 5.
+Q Placing quadrats randomly helps to… | avoid bias | increase bias ~ count animals only ~ catch insects | Random sampling is fair.
+Q A pitfall trap is used to sample… | small ground-dwelling animals | flying birds ~ fish ~ trees | Animals fall in.
+Q A sweep net is used to catch… | insects in grass | fish in deep water ~ soil worms ~ birds | It sweeps through vegetation.
+Q During succession, plant diversity usually… | increases | decreases ~ stays at zero ~ disappears | Communities become richer.
+Q The phase of rapid population increase is the… | exponential (log) phase | lag phase ~ stationary phase ~ death phase | Numbers rise fast.
+Q Grassland left ungrazed and unburnt in southern Nigeria will slowly become… | forest | desert ~ bare rock ~ a lake | Succession moves toward forest.
+Q Competition between members of the same species is… | intraspecific | interspecific ~ mutualism ~ predation | Intra = within.
+# microorganisms-and-disease
+P Malaria is caused by… | Plasmodium (a protozoan) | a virus ~ a bacterium ~ a fungus | Cause. | Plasmodium.
+P Malaria is spread by the female… | Anopheles mosquito | tsetse fly ~ housefly ~ Aedes only | Vector. | Anopheles.
+P Tuberculosis is caused by a… | bacterium | virus ~ fungus ~ protozoan | Cause. | Bacterium.
+P Ringworm is caused by a… | fungus | worm ~ virus ~ bacterium | Cause. | Fungus.
+P Cholera is spread mainly through… | contaminated water | mosquito bites ~ air only ~ handshakes only | Spread. | Water.
+P Antibiotics kill… | bacteria | viruses ~ all germs ~ worms only | Treatment. | Bacteria.
+P Bacteria used to make yoghurt include… | Lactobacillus | Plasmodium ~ HIV ~ Trypanosoma | Use. | Lactobacillus.
+P Vaccines work by… | stimulating the body to make antibodies | killing all bacteria directly ~ adding blood ~ removing viruses | Immunity. | Antibodies.
+P Pasteurisation of milk… | kills harmful microorganisms | adds bacteria ~ adds sugar ~ removes fat | Use. | Heat treatment.
+P Decomposers return nutrients to the soil by… | breaking down dead matter | photosynthesis ~ pollination ~ eating soil | Role. | Decay.
+Q Yellow fever is caused by a… | virus | bacterium ~ protozoan ~ fungus | Yellow fever is viral.
+Q The vector of yellow fever is the… | Aedes mosquito | Anopheles mosquito ~ tsetse fly ~ housefly | Aedes spreads it.
+Q Typhoid is caused by… | Salmonella typhi bacteria | a virus ~ a fungus ~ a worm | Salmonella typhi.
+Q HIV attacks the body’s… | immune system (T-helper cells) | bones ~ skin only ~ liver only | It weakens immunity.
+Q Using bed nets helps prevent… | malaria | cholera ~ typhoid ~ ringworm | Nets stop mosquito bites.
+Q Sleeping sickness is caused by… | Trypanosoma | Plasmodium ~ HIV ~ Salmonella | It is a protozoan disease.
+Q Boiling drinking water prevents… | waterborne diseases like cholera | malaria ~ HIV ~ ringworm | Heat kills germs.
+Q Penicillin was discovered by… | Alexander Fleming | Louis Pasteur ~ Edward Jenner ~ Robert Koch | Fleming found it in 1928.

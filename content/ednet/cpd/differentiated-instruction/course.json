@@ -1,0 +1,196 @@
+{
+ "slug": "differentiated-instruction",
+ "title": "Differentiated Instruction in Large Classes",
+ "audience": "educators",
+ "category": "ed-management",
+ "hours": 4,
+ "summary": "Practical differentiation for classes of 40 or more.",
+ "status": "published",
+ "outcomes": [
+  "Find out quickly what each learner already knows",
+  "Plan one lesson with support and stretch for a class of 40 or more",
+  "Use grouping, tiered tasks and data to help every learner progress"
+ ],
+ "modules": [
+  {
+   "title": "Know your learners in a large class",
+   "minutes": 15,
+   "summary": "Differentiation starts with knowing where learners are. In large classes, quick checks give you that picture without hours of marking.",
+   "key_points": [
+    "Use a 5-question entry check or exit ticket to sort learners into secure, nearly there and not yet.",
+    "Mini whiteboards, show-me cards or fingers (1–4) give instant whole-class feedback.",
+    "Use StudyMate placement and gap checks to see each learner's gaps by topic and class group.",
+    "Record results in a simple tracker, not long notes: three columns are enough."
+   ],
+   "activity": "Give tomorrow's class a 5-question exit ticket and sort the results into three groups.",
+   "reflection": "How do you currently know who has understood a lesson before you move on?",
+   "quiz": [
+    {
+     "q": "A quick way to check a whole class is…",
+     "options": [
+      "Mini whiteboards or show-me cards",
+      "Marking every book every night",
+      "Asking only the front row"
+     ],
+     "answer": 0,
+     "why": "Everyone responds at once."
+    },
+    {
+     "q": "An exit ticket is…",
+     "options": [
+      "A short check at the end of a lesson",
+      "A punishment slip",
+      "A school trip pass"
+     ],
+     "answer": 0,
+     "why": "It shows what learners understood."
+    },
+    {
+     "q": "Grouping learners after a check helps you…",
+     "options": [
+      "Target support and stretch",
+      "Label learners permanently",
+      "Avoid teaching"
+     ],
+     "answer": 0,
+     "why": "Groups should change often."
+    }
+   ]
+  },
+  {
+   "title": "One lesson, three routes",
+   "minutes": 15,
+   "summary": "You do not need 40 lesson plans. Plan one clear objective with tasks at three levels: support, core and stretch.",
+   "key_points": [
+    "Keep the same learning goal for everyone; vary the support and challenge.",
+    "Support: worked examples, sentence starters, word banks, concrete objects.",
+    "Core: the standard task. Stretch: an open problem, \"explain why\" or apply to a new context.",
+    "Let learners choose a level and move up when ready; avoid fixed \"low\" groups."
+   ],
+   "activity": "Take one lesson you teach next week and write a support, a core and a stretch version of its main task.",
+   "reflection": "How could learners choose their own level without always choosing the easiest?",
+   "quiz": [
+    {
+     "q": "In differentiated lessons, the learning goal should…",
+     "options": [
+      "Stay the same for everyone",
+      "Be different for every learner",
+      "Be removed for weaker learners"
+     ],
+     "answer": 0,
+     "why": "Routes differ; the goal does not."
+    },
+    {
+     "q": "Sentence starters are an example of…",
+     "options": [
+      "Support",
+      "Stretch",
+      "Assessment only"
+     ],
+     "answer": 0,
+     "why": "They scaffold writing."
+    },
+    {
+     "q": "Fixed ability groups for the whole year…",
+     "options": [
+      "Can lower expectations and should be avoided",
+      "Are always best",
+      "Are required by law"
+     ],
+     "answer": 0,
+     "why": "Keep grouping flexible."
+    }
+   ]
+  },
+  {
+   "title": "Grouping, peers and classroom routines",
+   "minutes": 15,
+   "summary": "In a class of 40 or more, learners must help one another. Good routines make group and peer work productive.",
+   "key_points": [
+    "Mix groups (to learn from peers) and match groups (for targeted teaching), and change them often.",
+    "Train peer tutors and give each group roles: leader, timekeeper, recorder, reporter.",
+    "Teach a short group with the teacher while others work on independent tasks.",
+    "Use clear signals and timings so transitions take seconds, not minutes."
+   ],
+   "activity": "Plan a 10-minute teacher-led group for the \"not yet\" learners while the rest do a core task with roles.",
+   "reflection": "Which routine would most improve group work in your class?",
+   "quiz": [
+    {
+     "q": "Giving each group member a role…",
+     "options": [
+      "Keeps everyone involved",
+      "Wastes time",
+      "Stops learning"
+     ],
+     "answer": 0,
+     "why": "Roles prevent passengers."
+    },
+    {
+     "q": "A teacher-led small group works best when…",
+     "options": [
+      "Other learners have clear independent tasks",
+      "The rest of the class waits",
+      "It lasts the whole lesson"
+     ],
+     "answer": 0,
+     "why": "Plan the rest of the room."
+    },
+    {
+     "q": "Groups should…",
+     "options": [
+      "Change often based on evidence",
+      "Never change",
+      "Be chosen only by friendship"
+     ],
+     "answer": 0,
+     "why": "Flexibility keeps them useful."
+    }
+   ]
+  },
+  {
+   "title": "Feedback, data and inclusion",
+   "minutes": 15,
+   "summary": "Differentiation continues after the lesson: feedback and data decide what each learner does next, including learners with special educational needs.",
+   "key_points": [
+    "Give short, specific feedback: one strength and one next step.",
+    "Use whole-class feedback sheets to address common errors in five minutes.",
+    "Use StudyMate roadmaps to give each learner their own next topics.",
+    "Adapt for SEN: seating, larger print, extra time, visual timetables, chunked instructions."
+   ],
+   "activity": "Write a whole-class feedback sheet for your last piece of marking: strengths, common errors, and next steps.",
+   "reflection": "Which learner in your class needs an adjustment you have not yet made?",
+   "quiz": [
+    {
+     "q": "Good feedback gives…",
+     "options": [
+      "A strength and a clear next step",
+      "Only a mark",
+      "A long essay"
+     ],
+     "answer": 0,
+     "why": "Specific next steps drive progress."
+    },
+    {
+     "q": "Whole-class feedback is useful because…",
+     "options": [
+      "It fixes common errors quickly",
+      "It replaces teaching",
+      "It names weak learners publicly"
+     ],
+     "answer": 0,
+     "why": "It saves time and helps all."
+    },
+    {
+     "q": "Chunked instructions help…",
+     "options": [
+      "Learners with attention or memory difficulties",
+      "No one",
+      "Only the fastest learners"
+     ],
+     "answer": 0,
+     "why": "Smaller steps reduce overload."
+    }
+   ]
+  }
+ ]
+}

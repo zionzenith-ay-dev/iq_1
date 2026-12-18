@@ -1,0 +1,196 @@
+{
+ "slug": "classroom-management",
+ "title": "Classroom Management Essentials",
+ "audience": "educators",
+ "category": "ed-management",
+ "hours": 4,
+ "summary": "Build a calm, respectful classroom where every learner can focus — without shouting or corporal punishment.",
+ "status": "published",
+ "outcomes": [
+  "Set and teach clear routines and expectations",
+  "Respond to low-level disruption calmly and consistently",
+  "Build relationships that prevent most behaviour problems"
+ ],
+ "modules": [
+  {
+   "title": "Routines that run the room",
+   "minutes": 15,
+   "summary": "Most behaviour problems happen in gaps: lesson starts, transitions and endings. Clear routines fill those gaps so learners know exactly what to do.",
+   "key_points": [
+    "Plan routines for entering, starting work, handing out materials, transitions and leaving.",
+    "Teach each routine explicitly: explain, model, practise, and praise when it is done well.",
+    "Keep routines the same every lesson — consistency is what makes them automatic.",
+    "Use a short 'do now' task on the board so learning starts the moment learners sit down."
+   ],
+   "activity": "Write your three most important routines as short numbered steps. Teach one of them tomorrow and practise it twice.",
+   "reflection": "Which part of your lesson loses the most time today, and which routine would fix it?",
+   "quiz": [
+    {
+     "q": "When is low-level disruption most likely?",
+     "options": [
+      "During transitions and lesson starts",
+      "Only during tests",
+      "Only with older learners"
+     ],
+     "answer": 0,
+     "why": "Gaps without clear instructions invite off-task behaviour."
+    },
+    {
+     "q": "What is the best way to make a routine stick?",
+     "options": [
+      "Explain it once at the start of term",
+      "Model it and practise it repeatedly",
+      "Punish learners who forget it"
+     ],
+     "answer": 1,
+     "why": "Routines become habits through modelling and practice."
+    },
+    {
+     "q": "What is a 'do now' task?",
+     "options": [
+      "Homework set at the end of class",
+      "A short task learners start immediately on arrival",
+      "A punishment exercise"
+     ],
+     "answer": 1,
+     "why": "It focuses the class from the first minute."
+    }
+   ]
+  },
+  {
+   "title": "Clear expectations and positive language",
+   "minutes": 15,
+   "summary": "Learners meet expectations they understand. State them positively, keep them few, and notice the behaviour you want to see.",
+   "key_points": [
+    "Agree no more than five class expectations, written positively (\"We listen when others speak\").",
+    "Give instructions that say what to do, not only what to stop.",
+    "Use specific praise: name the behaviour (\"Thank you for starting straight away, Ada\").",
+    "Aim for far more positive than corrective comments — catch learners doing the right thing."
+   ],
+   "activity": "Rewrite three 'don't' rules in your classroom as positive 'we do' expectations.",
+   "reflection": "Think of a learner you correct often. What could you praise them for this week?",
+   "quiz": [
+    {
+     "q": "Which expectation is written positively?",
+     "options": [
+      "No talking",
+      "We raise a hand to speak",
+      "Don't run"
+     ],
+     "answer": 1,
+     "why": "It tells learners what to do."
+    },
+    {
+     "q": "What makes praise effective?",
+     "options": [
+      "Saying 'good' often",
+      "Naming the specific behaviour",
+      "Giving sweets"
+     ],
+     "answer": 1,
+     "why": "Specific praise teaches what was done well."
+    },
+    {
+     "q": "How many class expectations work best?",
+     "options": [
+      "About three to five",
+      "As many as possible",
+      "None — learners should know"
+     ],
+     "answer": 0,
+     "why": "A few clear expectations are easier to remember and apply."
+    }
+   ]
+  },
+  {
+   "title": "Responding to disruption calmly",
+   "minutes": 15,
+   "summary": "Use the least intrusive response that works, stay calm, and keep the lesson moving. Escalate step by step and repair the relationship afterwards.",
+   "key_points": [
+    "Start small: a look, moving closer, a quiet name, a gesture.",
+    "Give a calm private reminder of the expectation and a simple choice.",
+    "Apply a fair, pre-agreed consequence consistently — never physical or humiliating punishment.",
+    "Follow up later in private and restart each day fresh."
+   ],
+   "activity": "Write your step-by-step response ladder (four steps) and share it with a colleague.",
+   "reflection": "Which of your responses tend to escalate situations, and what calmer response could you try?",
+   "quiz": [
+    {
+     "q": "What should you try first for low-level disruption?",
+     "options": [
+      "Send the learner out",
+      "A non-verbal cue such as moving closer",
+      "Shout to stop it quickly"
+     ],
+     "answer": 1,
+     "why": "The least intrusive response keeps the lesson flowing."
+    },
+    {
+     "q": "Which consequence is acceptable?",
+     "options": [
+      "Caning",
+      "Making the learner kneel in public",
+      "A short, pre-agreed loss of a privilege"
+     ],
+     "answer": 2,
+     "why": "Consequences must be fair and never physical or humiliating."
+    },
+    {
+     "q": "Why follow up privately after an incident?",
+     "options": [
+      "To repair the relationship and agree a plan",
+      "To punish again",
+      "It is not needed"
+     ],
+     "answer": 0,
+     "why": "Restoring the relationship prevents repeat problems."
+    }
+   ]
+  },
+  {
+   "title": "Relationships and large classes",
+   "minutes": 15,
+   "summary": "In classes of 40 to 80 learners, relationships and structure matter even more. Small daily habits help every learner feel known.",
+   "key_points": [
+    "Learn and use names quickly — use a seating plan.",
+    "Greet learners at the door and check in with a few each day.",
+    "Use class monitors and group roles to share routine tasks.",
+    "Use whole-class response methods (mini whiteboards, hands-up signals) so everyone participates."
+   ],
+   "activity": "Make a seating plan for your largest class and use it to call learners by name for one week.",
+   "reflection": "Which learners have you spoken to least this term? How will you reach them?",
+   "quiz": [
+    {
+     "q": "Why use a seating plan in a large class?",
+     "options": [
+      "To learn names and manage groupings",
+      "To punish talkative learners",
+      "It is required by law"
+     ],
+     "answer": 0,
+     "why": "Names build relationships and accountability."
+    },
+    {
+     "q": "What helps all learners participate in a large class?",
+     "options": [
+      "Asking only volunteers",
+      "Whole-class response methods",
+      "Lecturing the whole lesson"
+     ],
+     "answer": 1,
+     "why": "Everyone answers, not just a few."
+    },
+    {
+     "q": "Class monitors are useful for…",
+     "options": [
+      "Punishing classmates",
+      "Handling routine tasks like materials",
+      "Marking tests"
+     ],
+     "answer": 1,
+     "why": "Shared roles save time and build responsibility."
+    }
+   ]
+  }
+ ]
+}

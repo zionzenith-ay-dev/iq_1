@@ -1,0 +1,475 @@
+# agricultural-ecology
+P Rainfall and temperature are… | climatic factors | edaphic factors ~ biotic factors ~ economic factors | Factors. | Climatic.
+P Soil texture is a… | edaphic factor | climatic factor ~ biotic factor ~ social factor | Factors. | Edaphic.
+P An ecosystem is made up of… | living and non-living things interacting | only animals ~ only plants ~ only soil | Meaning. | Interaction.
+P Earthworms improve soil by… | aerating and mixing it | removing nutrients ~ compacting it ~ killing plants | Biotic. | Aeration.
+P Relative humidity affects… | disease spread and evaporation | soil colour only ~ tractor speed ~ market prices | Climatic. | Humidity.
+P Animals that eat plants are… | herbivores (primary consumers) | producers ~ decomposers ~ carnivores | Food chain. | Herbivores.
+P Fungi and bacteria that break down dead matter are… | decomposers | producers ~ herbivores ~ predators | Roles. | Decomposers.
+P Sunlight is needed by plants for… | photosynthesis | respiration only ~ transpiration only ~ germination only | Climate. | Photosynthesis.
+P Wind can damage crops by… | lodging (bending them over) | adding nutrients ~ killing pests ~ irrigating | Climate. | Lodging.
+P Rotating crops helps break… | pest and disease cycles | soil structure ~ tractors ~ rainfall | Practice. | Pest cycles.
+Q Which is a biotic factor? | earthworms | rainfall ~ soil pH ~ temperature | Living things are biotic.
+Q In the chain grass → goat → man, the goat is a… | primary consumer | producer ~ decomposer ~ secondary consumer | It eats the producer.
+Q Soil temperature is an example of a… | edaphic factor | biotic factor ~ economic factor ~ social factor | It is a soil property.
+Q A relationship where both organisms benefit is… | mutualism (symbiosis) | parasitism ~ predation ~ competition | Rhizobium and legumes both gain.
+Q Light intensity affects crop… | rate of photosynthesis | soil texture ~ market price ~ tractor use | More light, more food made.
+Q Bush burning harms the farm ecosystem by… | destroying soil organisms and organic matter | adding nitrogen ~ improving structure ~ increasing rain | Fire kills soil life.
+Q Which climatic factor is measured with a rain gauge? | rainfall | humidity ~ wind speed ~ sunshine | A rain gauge collects rain.
+Q Two crops fighting for the same water and light show… | competition | mutualism ~ predation ~ commensalism | They compete for resources.
+# soil-science
+P Sandy soil… | drains quickly and holds little water | holds too much water ~ is sticky ~ is waterlogged | Texture. | Drains fast.
+P The weathering of rock to form soil is… | soil formation (weathering) | erosion ~ leaching ~ irrigation | Process. | Weathering.
+P Potassium mainly helps plants with… | disease resistance and fruit quality | leaf growth only ~ root growth only ~ colour only | Nutrients. | K.
+P The four components of soil are minerals, organic matter, water and… | air | sand only ~ rock ~ plastic | Composition. | Air.
+P Soil pH below 7 is… | acidic | alkaline ~ neutral ~ saline | pH. | Acidic.
+P Lime is added to soil to… | reduce acidity | increase acidity ~ add nitrogen ~ remove water | Amendment. | Raise pH.
+P Humus improves soil… | structure and water retention | acidity only ~ compaction ~ salinity | Organic matter. | Structure.
+P The subsoil layer is known as the… | B horizon | A horizon ~ C horizon ~ O horizon | Profile. | B.
+P A soil with good amounts of sand, silt and clay is… | loam | clay ~ sand ~ gravel | Texture. | Loam.
+P The capillary rise of water helps… | bring water up to roots | wash away soil ~ dry the soil ~ add salt | Water. | Upward movement.
+Q Which soil holds the most water? | clay | sand ~ gravel ~ sandy loam | Fine particles hold water.
+Q Phosphorus mainly helps… | root development | leaf colour only ~ fruit sweetness only ~ stem hardness | P promotes roots.
+Q The layer of weathered parent rock is the… | C horizon | A horizon ~ B horizon ~ O horizon | C is weathered rock.
+Q A soil pH of 7 is… | neutral | acidic ~ alkaline ~ saline | 7 is neutral.
+Q Agents of weathering include… | water, temperature and living organisms | tractors only ~ fertilisers ~ markets | Physical, chemical and biological.
+Q Yellowing of older leaves often shows a shortage of… | nitrogen | calcium ~ zinc ~ boron | N deficiency yellows leaves.
+Q Waterlogged soils lack… | air (oxygen) | water ~ minerals ~ clay | Water fills pore spaces.
+Q Soil fertility is the ability of soil to… | supply nutrients for plant growth | resist tractors ~ change colour ~ dry quickly | Fertility = nutrient supply.
+# crop-production
+P Maize is classified as a… | cereal | legume ~ root crop ~ fibre crop | Class. | Cereal.
+P Cotton is a… | fibre crop | cereal ~ legume ~ tuber | Class. | Fibre.
+P Planting at the right spacing reduces… | competition between plants | yield ~ sunlight ~ rainfall | Husbandry. | Competition.
+P Rubber is grown for its… | latex | grain ~ fibre ~ leaves | Use. | Latex.
+P Yam is a… | tuber crop | cereal ~ legume ~ fibre crop | Class. | Tuber.
+P Ginger is grown mainly as a… | spice | fibre crop ~ beverage ~ cereal | Class. | Spice.
+P Harvesting crops at the right time ensures… | good quality and yield | more pests ~ lower prices ~ spoilage | Husbandry. | Quality.
+P Storing grains dry helps prevent… | moulds and weevils | growth ~ ripening ~ germination only | Storage. | Pests.
+P Cocoa and coffee are… | beverage crops | cereals ~ root crops ~ spices | Class. | Beverages.
+P Choosing improved varieties increases… | yield | pests ~ diseases ~ costs only | Husbandry. | Yield.
+Q Cowpea is a… | legume | cereal ~ tuber ~ fibre crop | Cowpea fixes nitrogen.
+Q Sorghum is a… | cereal | legume ~ root crop ~ beverage | Sorghum is a grain.
+Q Oil palm is grown mainly for… | palm oil and kernels | latex ~ fibre ~ grain | It is an oil crop.
+Q Rice is planted on raised seedbeds in a nursery and then… | transplanted | eaten ~ burned ~ dried | Rice seedlings are transplanted.
+Q Removing weeds from crops is called… | weeding | thinning ~ pruning ~ mulching | Weeding reduces competition.
+Q Kenaf and jute are… | fibre crops | cereals ~ legumes ~ beverages | They yield fibre.
+Q Which is a root crop? | carrot | rice ~ cowpea ~ maize | Carrot is a root.
+Q Applying manure to crops supplies… | nutrients | pests ~ weeds ~ diseases | Manure feeds the soil.
+# animal-production
+P A goat is a… | ruminant | monogastric ~ poultry ~ rodent | Class. | Ruminant.
+P Chickens raised mainly for eggs are… | layers | broilers ~ cockerels ~ capons | Purpose. | Layers.
+P The first stomach chamber of a ruminant is the… | rumen | abomasum ~ omasum ~ reticulum | Anatomy. | Rumen.
+P A battery cage system is used for… | laying hens | goats ~ pigs ~ cattle | Housing. | Layers.
+P Vaccination protects animals against… | specific diseases | all hunger ~ heat ~ ticks only | Health. | Disease.
+P Deep litter is a housing system for… | poultry | cattle grazing ~ fish ~ bees | Housing. | Poultry.
+P Good animal housing should be… | well ventilated and clean | dark and wet ~ crowded ~ airless | Housing. | Ventilated.
+P A castrated male cattle is a… | bullock (steer) | heifer ~ cow ~ calf | Terms. | Steer.
+P Cattle are kept for meat, milk and… | hides and draught power | eggs ~ wool only ~ feathers | Uses. | Hides.
+P Clean drinking water for animals helps prevent… | disease | growth ~ eating ~ breeding | Health. | Disease.
+Q Which animal is monogastric? | pig | goat ~ sheep ~ cow | Pigs have one stomach.
+Q The true stomach of a ruminant is the… | abomasum | rumen ~ reticulum ~ omasum | The abomasum digests with enzymes.
+Q Tsetse flies spread… | trypanosomiasis | Newcastle disease ~ coccidiosis ~ foot rot | They transmit trypanosomes.
+Q A young female cow that has not calved is a… | heifer | bull ~ steer ~ ewe | Heifer.
+Q Free range system means animals… | roam freely to find food | are kept in cages ~ never go out ~ are fed only in pens | Animals move freely.
+Q Which animal is mainly kept for wool? | sheep | pig ~ rabbit ~ chicken | Sheep give wool.
+Q A male goat is a… | buck | ram ~ boar ~ cock | Buck (billy).
+Q Isolating sick animals helps to… | stop disease spreading | increase disease ~ feed them less ~ breed them | Isolation limits spread.
+# farm-mechanisation
+P A tractor is mainly a… | source of power for implements | storage building ~ irrigation pipe ~ fertiliser | Role. | Power.
+P A disc plough is used for… | primary tillage | harvesting ~ spraying ~ planting only | Implement. | Tillage.
+P A planter is used to… | sow seeds | harvest crops ~ plough ~ spray | Implement. | Sowing.
+P A sprayer is used to apply… | chemicals like pesticides | seeds ~ soil ~ water only for fish | Implement. | Chemicals.
+P Small, scattered farms make mechanisation… | difficult | easy ~ free ~ unnecessary | Limit. | Fragmentation.
+P Greasing tractor parts reduces… | friction and wear | speed ~ power ~ fuel | Maintenance. | Friction.
+P A ridger is used to… | make ridges | harvest grain ~ thresh ~ spray | Implement. | Ridges.
+P A disadvantage of mechanisation is that it may… | reduce farm labour jobs | increase labour needs ~ slow work ~ reduce output | Effect. | Unemployment.
+P A sheller removes… | grains from cobs or pods | weeds ~ soil ~ water | Implement. | Shelling.
+P Mechanisation allows farmers to… | cultivate larger areas | farm less ~ work slower ~ avoid planting | Benefit. | Scale.
+Q A harrow is used for… | breaking clods and levelling soil | ploughing virgin land ~ harvesting ~ spraying | It is secondary tillage.
+Q Checking tractor oil levels daily is… | routine maintenance | overhaul ~ repair ~ replacement | Daily checks prevent damage.
+Q A boom sprayer is mounted on a… | tractor | bicycle ~ wheelbarrow ~ hoe | It is tractor-drawn.
+Q A cultivator is used for… | loosening soil and weeding between rows | harvesting rice ~ milking cows ~ threshing | It works between crops.
+Q The high cost of tractors limits mechanisation because… | most farmers cannot afford them | tractors are too small ~ land is too big ~ fuel is free | Cost is a barrier.
+Q A thresher separates… | grains from the stalks | soil from water ~ weeds from crops ~ eggs from shells | Threshing removes grain.
+Q Tractor tyres should be kept at the correct… | pressure | colour ~ length ~ weight | Proper pressure prevents damage.
+Q Hiring tractors from a government scheme helps… | small farmers mechanise | stop farming ~ raise costs ~ reduce yields | Hiring spreads costs.
+# agricultural-economics
+P Land rent is a… | fixed cost | variable cost ~ revenue ~ profit | Cost type. | Fixed.
+P Revenue ₦800,000, costs ₦600,000. Profit = | ₦200,000 | ₦1,400,000 ~ ₦600,000 ~ ₦800,000 | Profit. | 200,000.
+P Labour paid per day for harvesting is a… | variable cost | fixed cost ~ revenue ~ asset | Cost type. | Variable.
+P Middlemen in marketing… | buy from farmers and sell to consumers | grow crops ~ make laws ~ lend money only | Role. | Intermediaries.
+P Agricultural credit helps farmers to… | buy inputs and expand | stop farming ~ pay fines ~ sell land | Finance. | Inputs.
+P Collateral is… | security pledged for a loan | interest ~ profit ~ a farm tool | Finance. | Security.
+P Supply of farm produce rises after harvest, so prices… | fall | rise ~ stay fixed ~ vanish | Market. | Fall.
+P Packaging produce helps to… | protect it and attract buyers | spoil it ~ hide it ~ reduce price | Marketing. | Protect.
+P Interest is the… | cost of borrowing money | price of crops ~ farm rent ~ wage | Finance. | Cost of loan.
+P Total cost = | fixed cost + variable cost | revenue − profit only ~ fixed cost only ~ variable cost only | Formula. | FC + VC.
+Q Seeds bought each season are a… | variable cost | fixed cost ~ revenue ~ asset | They change with output.
+Q Revenue ₦900,000, total cost ₦720,000. Profit = | ₦180,000 | ₦1,620,000 ~ ₦720,000 ~ ₦90,000 | 900 − 720.
+Q A tractor bought by the farm is… | capital | land ~ labour ~ revenue | Man-made aids are capital.
+Q Storing produce until prices rise is… | a marketing function | erosion ~ irrigation ~ ploughing | Storage adds time value.
+Q The Bank of Agriculture mainly gives… | loans to farmers | free seeds only ~ tractors only ~ salaries | It lends to agriculture.
+Q Fixed costs ₦100,000 and variable costs ₦250,000. Total cost = | ₦350,000 | ₦150,000 ~ ₦250,000 ~ ₦100,000 | 100 + 250.
+Q A problem in marketing farm produce is… | poor roads and storage | too many buyers ~ high demand ~ good prices | Transport and storage limit markets.
+Q The reward for land is… | rent | wages ~ interest ~ profit | Land earns rent.
+# meaning-and-importance-of-agriculture
+P Agriculture is the… | cultivation of crops and rearing of animals | building of houses ~ mining of oil ~ selling of cars | Meaning. | Crops and animals.
+P Farming mainly to feed one’s family is… | subsistence farming | commercial farming ~ plantation farming ~ mechanised farming | Type. | Subsistence.
+P Growing flowers for sale is… | floriculture | apiculture ~ aquaculture ~ pomology | Branch. | Floriculture.
+P Agriculture provides raw materials for… | industries | only banks ~ only schools ~ nothing | Importance. | Industry.
+P Agricultural exports earn… | foreign exchange | debts ~ taxes only ~ fines | Importance. | Forex.
+P Rearing of poultry is… | poultry production | aquaculture ~ apiculture ~ silviculture | Branch. | Poultry.
+P Growing forest trees is… | silviculture (forestry) | floriculture ~ apiculture ~ horticulture only | Branch. | Forestry.
+P A problem of Nigerian agriculture is… | poor storage facilities | too many tractors ~ excess credit ~ perfect roads | Problem. | Storage.
+P Agriculture employs… | a large share of Nigeria’s workforce | very few people ~ only foreigners ~ only civil servants | Importance. | Employment.
+P Before the oil boom, Nigeria’s economy depended mainly on… | agriculture | oil ~ banking ~ tourism | History. | Agriculture.
+Q Growing fruit trees is… | pomology | apiculture ~ aquaculture ~ silviculture | Pomology = fruit growing.
+Q Which branch deals with animals? | animal husbandry | agronomy ~ horticulture ~ pomology | Husbandry deals with livestock.
+Q Agronomy deals with… | field crop production and soil management | bees ~ fish ~ flowers only | Agronomy = field crops.
+Q Commercial farming is mainly for… | sale and profit | family use only ~ hobby ~ religious use | It aims for profit.
+Q Which is a problem facing agriculture in Nigeria? | inadequate credit | too much rainfall everywhere ~ excess roads ~ too many extension workers | Many farmers lack finance.
+Q Agriculture contributes to industry by providing… | raw materials such as cotton and cocoa | oil only ~ cement only ~ steel only | Farms supply factories.
+Q Plantation agriculture involves… | large estates of one cash crop | tiny gardens ~ only animals ~ fish ponds only | Plantations grow one crop at scale.
+Q Agriculture improves rural life by providing… | income and employment | pollution ~ unemployment ~ migration only | Farming supports rural livelihoods.
+# land-and-its-uses
+P Land for building houses is used for… | settlement | agriculture ~ forestry ~ recreation | Use. | Settlement.
+P Under the Land Use Act, land in a state is held in trust by the… | governor | local chief only ~ the President ~ the Senate | Law. | Governor.
+P Land used for parks is used for… | recreation | mining ~ farming ~ industry | Use. | Recreation.
+P A Certificate of Occupancy (C of O) is issued by the… | state government | community head ~ farmer ~ bank | Law. | State.
+P Inheritance of land among many children causes… | fragmentation | consolidation ~ erosion ~ irrigation | Cause. | Fragmentation.
+P Land used for building factories is used for… | industry | recreation ~ forestry ~ grazing | Use. | Industry.
+P Leasehold means… | using land for a fixed period | owning land forever ~ stealing land ~ borrowing money | Tenure. | Lease.
+P A problem of communal land ownership is… | difficulty using land as collateral | too much security ~ high productivity always ~ no disputes | Problem. | No title.
+P Consolidation of land means… | joining scattered plots into one | dividing land ~ selling land ~ burning land | Reform. | Joining.
+P Land used for roads and railways is used for… | transport | agriculture ~ forestry ~ recreation | Use. | Transport.
+Q Land used to grow crops and rear animals is used for… | agriculture | industry ~ settlement ~ recreation | Farming uses land.
+Q The Land Use Act vests land in the… | state governor | village head only ~ landlord ~ federal court | Governors hold land in trust.
+Q Renting land for a fixed fee is… | leasehold (tenancy) | freehold ~ communal ~ inheritance | Leasing gives temporary use.
+Q Land acquired by buying it outright is… | purchase (freehold) | inheritance ~ gift only ~ lease | Buying gives ownership.
+Q Which is a factor affecting land availability for farming? | population growth | weather forecasts ~ market songs ~ tractors | More people need more land.
+Q A landless farmer can gain land by… | leasing or renting | stealing ~ burning bush ~ erosion | Leasing gives access.
+Q Land used for mining tin is used for… | mining (industry) | forestry ~ recreation ~ grazing | Mining is extractive use.
+Q Land disputes are often caused by… | unclear boundaries and titles | good records ~ C of O ~ surveys | Unclear titles cause conflict.
+# farm-tools-and-machinery
+P A hoe is used for… | weeding and making ridges | cutting grass only ~ milking ~ spraying | Tool. | Hoe.
+P A cutlass is used for… | clearing bush | digging wells ~ measuring rain ~ spraying | Tool. | Clearing.
+P A rake is used for… | levelling soil and gathering debris | felling trees ~ milking ~ threshing | Tool. | Levelling.
+P A wheelbarrow is used for… | carrying materials on the farm | ploughing ~ spraying ~ harvesting rice | Tool. | Carrying.
+P A secateur is used for… | pruning | digging ~ planting ~ weeding | Tool. | Pruning.
+P A shovel is used for… | moving soil and sand | cutting grass ~ pruning ~ milking | Tool. | Moving soil.
+P A watering can is used for… | watering seedlings | weeding ~ ploughing ~ felling | Tool. | Watering.
+P A pick-axe is used for… | breaking hard ground | pruning ~ watering ~ spraying | Tool. | Hard soil.
+P After use, tools should be… | cleaned and stored | left in the rain ~ thrown away ~ buried | Care. | Clean.
+P A knapsack sprayer is carried on the… | back | head ~ tractor ~ wheelbarrow | Tool. | Back.
+Q A sickle is a… | hand tool for cutting grass and grain | tractor-drawn implement ~ irrigation pump ~ sprayer | It is a curved blade.
+Q Which tool is used to dig holes for fence posts? | post-hole digger | rake ~ sickle ~ watering can | It digs narrow holes.
+Q A garden fork is used to… | loosen soil and turn compost | cut trees ~ spray ~ milk | Forks loosen soil.
+Q Sharpening cutlasses regularly makes them… | work efficiently | rust ~ break ~ heavy | Sharp tools cut better.
+Q A spade is mainly used for… | digging | spraying ~ harvesting rice ~ pruning | Spades dig.
+Q Ploughing is an example of… | primary tillage | secondary tillage ~ harvesting ~ weeding only | It is the first tillage.
+Q A dibber is used for… | making holes for planting seeds | cutting grass ~ watering ~ threshing | Dibbers make planting holes.
+Q Rusting of tools is prevented by… | oiling and keeping them dry | leaving them wet ~ painting the handle only ~ burying them | Oil blocks moisture.
+# soil-fertility-and-fertilisers
+P Nitrogen mainly promotes… | leafy (vegetative) growth | root growth only ~ fruit colour ~ hard stems | Nutrient. | Leaves.
+P Animal dung is a… | organic manure | inorganic fertiliser ~ herbicide ~ pesticide | Type. | Organic.
+P Applying fertiliser in a ring around a plant is… | ring placement | broadcasting ~ foliar application ~ fertigation | Method. | Ring.
+P Scattering fertiliser evenly over the field is… | broadcasting | ring placement ~ side dressing ~ foliar spray | Method. | Broadcast.
+P Micro nutrients are needed in… | small amounts | large amounts ~ no amount ~ only in sand | Nutrients. | Small.
+P Zinc and iron are… | micro nutrients | macro nutrients ~ fertilisers only ~ pesticides | Nutrients. | Micro.
+P Too much fertiliser can cause… | water pollution and plant scorching | better water ~ more fish ~ cooler soil | Risk. | Pollution.
+P Compost is made from… | decomposed organic waste | plastic ~ glass ~ metal | Type. | Organic waste.
+P Green manure is made by… | ploughing in green plants | burning plants ~ adding urea ~ removing plants | Method. | Green plants.
+P Single superphosphate mainly supplies… | phosphorus | nitrogen ~ potassium ~ zinc | Fertiliser. | P.
+Q Potassium deficiency often shows as… | scorched leaf edges | purple stems only ~ very green leaves ~ fast growth | K shortage burns edges.
+Q NPK 15:15:15 contains… | equal parts of N, P and K | only nitrogen ~ only phosphorus ~ no potassium | Ratio is equal.
+Q Which is an inorganic fertiliser? | muriate of potash | poultry droppings ~ compost ~ green manure | MOP is a chemical fertiliser.
+Q Applying fertiliser beside growing crops is… | side dressing | broadcasting before planting ~ foliar spray ~ fertigation | Side dressing feeds growing plants.
+Q Calcium and magnesium are… | macro (secondary) nutrients | micro nutrients ~ pesticides ~ herbicides | Needed in fairly large amounts.
+Q An advantage of organic manure is that it… | improves soil structure | acts very fast always ~ has very high nutrient content ~ is always sterile | Organic matter builds structure.
+Q Sulphate of ammonia mainly supplies… | nitrogen | potassium ~ calcium ~ iron | It is a nitrogen fertiliser.
+Q Fertiliser applied through irrigation water is… | fertigation | broadcasting ~ ring placement ~ mulching | Fertigation uses water.
+# soil-conservation-and-erosion-control
+P Removal of a thin even layer of topsoil by water is… | sheet erosion | gully erosion ~ rill erosion ~ wind erosion | Type. | Sheet.
+P Small channels formed by running water are… | rills | gullies ~ terraces ~ windbreaks | Type. | Rills.
+P Ploughing across the slope is… | contour ploughing | up-and-down ploughing ~ burning ~ overgrazing | Method. | Contour.
+P Cover crops protect soil by… | shielding it from rain impact | exposing it ~ removing water ~ compacting it | Method. | Cover.
+P Overgrazing causes erosion by… | removing plant cover | adding grass ~ planting trees ~ mulching | Cause. | Bare soil.
+P Wind erosion is common in… | dry northern areas | swamps ~ rainforest ~ mangroves | Type. | North.
+P Strip cropping means… | alternating strips of crops across a slope | planting one crop only ~ burning strips ~ ploughing downhill | Method. | Strips.
+P Gabions and check dams help to… | slow water in gullies | speed erosion ~ remove soil ~ dry crops | Method. | Slow water.
+P Afforestation reduces erosion by… | holding soil with roots | loosening soil ~ removing cover ~ increasing runoff | Method. | Roots.
+P Splash erosion is caused by… | raindrops hitting bare soil | wind only ~ tractors ~ animals | Type. | Raindrops.
+Q Removing topsoil reduces… | soil fertility | runoff ~ erosion ~ flooding | Topsoil holds nutrients.
+Q Ploughing up and down a slope… | increases erosion | prevents erosion ~ has no effect ~ adds nutrients | Water runs down furrows.
+Q Grass strips across a slope help to… | trap soil | remove soil ~ increase runoff ~ dry crops | Strips slow water.
+Q Leaving crop residues on the field after harvest helps to… | protect the soil from erosion | increase runoff ~ expose topsoil ~ cause gullies | Residues cover the soil.
+Q Which reduces wind erosion? | keeping soil covered | bush burning ~ overgrazing ~ removing trees | Cover holds soil.
+Q Deforestation increases erosion because… | roots no longer hold the soil | trees add soil ~ rain stops ~ wind slows | Bare soil erodes.
+Q A good way to control gully erosion is to… | plant vegetation and build check dams | dig deeper gullies ~ burn the bush ~ remove grass | Slow water and cover soil.
+Q Mixing organic matter into soil reduces erosion by… | improving soil structure | loosening it into dust ~ removing water ~ making it bare | Better aggregates resist erosion.
+# irrigation-and-drainage
+P Flooding the whole field with water is… | flood (basin) irrigation | drip irrigation ~ sprinkler irrigation ~ drainage | Method. | Flood.
+P Spraying water over crops like rain is… | sprinkler irrigation | drip irrigation ~ furrow irrigation ~ drainage | Method. | Sprinkler.
+P Water flowing in channels between ridges is… | furrow irrigation | sprinkler ~ drip ~ basin | Method. | Furrow.
+P Drip irrigation saves… | water | labour only ~ seeds ~ fertiliser only | Benefit. | Water.
+P Waterlogging reduces… | soil air | soil water ~ rainfall ~ temperature | Effect. | Air.
+P Open ditches that remove excess water are… | surface drains | sprinklers ~ terraces ~ windbreaks | Drainage. | Ditches.
+P Pipes buried to remove excess water are… | subsurface (tile) drains | sprinklers ~ furrows ~ check dams | Drainage. | Tile.
+P The Bakolori Dam irrigation project is in… | Zamfara State | Lagos State ~ Enugu State ~ Rivers State | Scheme. | Zamfara.
+P A disadvantage of flood irrigation is… | water wastage | very low cost ~ no labour ~ high efficiency | Problem. | Waste.
+P Fadama farming uses… | low-lying floodplains | mountain tops ~ deserts ~ rooftops | Practice. | Floodplains.
+Q Which irrigation method is the most water-efficient? | drip | flood ~ furrow ~ basin | Water goes straight to roots.
+Q Irrigation is most needed in… | the dry season and dry areas | swamps ~ the wettest months ~ mangroves | Plants need water when rain fails.
+Q Poor drainage leads to… | waterlogging | drought ~ erosion only ~ wind damage | Water collects in the soil.
+Q The Kano River Irrigation Project is in… | Kano State | Oyo State ~ Delta State ~ Ondo State | It serves Kano farmers.
+Q Excess salts on soil from poor irrigation cause… | salinity damage to crops | better yields ~ more air ~ fewer pests | Salts harm roots.
+Q Sprinkler irrigation is suitable for… | uneven land | only flat basins ~ only rice paddies ~ only swamps | Sprinklers work on slopes.
+Q Drainage improves crop growth by… | allowing air into the soil | removing nutrients ~ adding salts ~ flooding roots | Roots need oxygen.
+Q Rice in lowland fields uses… | controlled flooding | drip only ~ no water ~ desert irrigation | Paddy rice is flooded.
+# crop-propagation-and-planting
+P Propagation by seeds is… | sexual propagation | vegetative propagation ~ grafting ~ budding | Type. | Sexual.
+P Yam is propagated by… | setts (tuber pieces) | seeds only ~ grafting ~ leaves | Method. | Setts.
+P Sugarcane is propagated by… | stem cuttings | seeds ~ bulbs ~ grafting | Method. | Cuttings.
+P Inserting a bud into a rootstock is… | budding | grafting ~ layering ~ cutting | Method. | Budding.
+P Bending a branch into soil to root while still on the parent is… | layering | budding ~ grafting ~ seeding | Method. | Layering.
+P Seed dormancy means… | a seed does not germinate even in good conditions | it is dead ~ it is planted ~ it is roasted | Term. | Rest.
+P Seed rate is the… | amount of seed sown per hectare | price of seed ~ seed colour ~ seed size | Term. | Quantity.
+P An advantage of vegetative propagation is that offspring are… | true to type | always weaker ~ always different ~ seedless | Advantage. | Identical.
+P Sowing seeds in rows is… | drilling | broadcasting ~ grafting ~ layering | Method. | Drilling.
+P Pineapple is propagated by… | suckers and crowns | seeds only ~ grafting ~ tubers | Method. | Suckers.
+Q Planting seeds directly where they will grow is… | direct seeding | transplanting ~ budding ~ layering | No nursery is used.
+Q Citrus trees are often improved by… | budding | seeds only ~ tubers ~ suckers only | Budding gives good fruit varieties.
+Q Scattering seeds by hand over the field is… | broadcasting | drilling ~ dibbling ~ transplanting | Seeds are thrown evenly.
+Q Moving seedlings from a nursery to the field is… | transplanting | thinning ~ hardening ~ pruning | Transplanting moves seedlings.
+Q Sweet potato is propagated by… | vine cuttings | seeds only ~ grafting ~ bulbs | Vines root easily.
+Q A disadvantage of sexual propagation is that offspring… | may differ from the parent | are always identical ~ never grow ~ have no roots | Seeds vary genetically.
+Q Testing seeds for germination before planting is… | viability testing | hardening ~ thinning ~ grafting | It checks seed quality.
+Q Planting at the start of the rains helps crops to… | get enough water to establish | dry out ~ be eaten ~ rot immediately | Timing matters.
+# cereal-and-legume-crops
+P Rice is mainly a source of… | carbohydrate | protein only ~ fat only ~ vitamins only | Nutrition. | Starch.
+P Upland rice is grown on… | well-drained land with good rainfall | swamps only ~ deserts ~ rocks | Variety. | Upland.
+P Groundnut pods develop… | underground | on top of stems ~ in flowers only ~ on leaves | Biology. | Underground.
+P Millet is grown mainly in… | northern Nigeria | coastal swamps ~ rainforest ~ Lagos | Region. | North.
+P Cowpea is a good source of… | protein | fat only ~ fibre only ~ sugar only | Nutrition. | Protein.
+P Maize streak is a… | viral disease | fungal disease ~ insect ~ weed | Disease. | Virus.
+P Soybean is a… | legume | cereal ~ tuber ~ fibre crop | Class. | Legume.
+P Stem borers attack… | maize and sorghum | yam ~ cassava ~ cocoa | Pest. | Cereals.
+P Legumes improve soil by… | adding nitrogen | removing nitrogen ~ adding salt ~ compacting | Benefit. | N fixation.
+P Maize is harvested when the husks… | turn dry and brown | are green and wet ~ have flowers ~ are small | Harvest. | Dry husks.
+Q Sorghum is also known as… | guinea corn | maize ~ millet ~ rice | Guinea corn.
+Q The cereal grown in swamps and floodplains is… | rice | millet ~ sorghum ~ wheat | Lowland rice needs water.
+Q Which crop is a legume? | soybean | maize ~ rice ~ millet | Soybean fixes nitrogen.
+Q Groundnut is processed to produce… | groundnut oil and cake | garri ~ latex ~ cocoa butter | Groundnuts give oil.
+Q Cowpea pods are damaged by… | pod borers | weevils only in yam ~ tsetse flies ~ ticks | Pod borers attack cowpea.
+Q Wheat is grown in Nigeria mainly in… | the north during the cool dry season | the coastal swamps ~ the rainforest ~ the Niger Delta | Wheat needs cool conditions.
+Q Grains should be dried before storage to… | prevent mould and pests | make them heavy ~ cause germination ~ change colour | Moisture causes spoilage.
+Q Intercropping maize with cowpea benefits maize because cowpea… | fixes nitrogen | removes nitrogen ~ shades maize ~ attracts weevils | Legumes enrich soil.
+# root-tuber-and-tree-crops
+P Yam is planted on… | mounds or ridges | flat swamps ~ trees ~ rocks | Practice. | Mounds.
+P Cassava contains… | cyanide that is removed by processing | no starch ~ only protein ~ fat only | Processing. | HCN.
+P Cocoa beans are fermented to… | develop flavour | make them grow ~ add weight ~ kill trees | Processing. | Flavour.
+P Rubber latex is collected by… | tapping | budding ~ pruning ~ grafting | Practice. | Tapping.
+P Oil palm fruit yields… | palm oil and palm kernel oil | latex ~ cocoa butter ~ sugar | Products. | Oils.
+P Staking yam helps the vines… | reach sunlight | rot ~ fall ~ dry | Practice. | Support.
+P Cassava mosaic is spread by… | whiteflies | tsetse flies ~ ticks ~ birds | Vector. | Whitefly.
+P Cocoa grows best under… | shade in humid areas | full desert sun ~ snow ~ swamp water | Climate. | Shade.
+P Fufu and lafun are made from… | cassava | maize ~ rice ~ cowpea | Product. | Cassava.
+P Kola nut is grown mainly in the… | South-West | far North ~ Sahel ~ Lake Chad basin | Region. | South-West.
+Q Yam tubers are stored in a… | yam barn | silo for grain ~ fish pond ~ battery cage | Barns keep yams airy.
+Q Cocoa pods are harvested with a… | cutlass or cocoa hook | plough ~ combine harvester ~ sickle only | Pods are cut from trees.
+Q Rubber is grown mainly in… | Edo and Delta States | Kano and Sokoto ~ Borno ~ Kebbi | Rubber needs humid lowlands.
+Q The oil palm hybrid tenera comes from crossing dura and… | pisifera | tenera ~ cocoa ~ rubber | Dura × pisifera = tenera.
+Q Cassava is harvested by… | uprooting the stems | cutting fruit ~ tapping latex ~ shaking trees | Roots are pulled up.
+Q Cocoa is processed into… | chocolate and cocoa butter | garri ~ latex ~ palm wine | Cocoa makes chocolate.
+Q A pest that bores into stored yam is the… | yam beetle | stem borer ~ tsetse fly ~ tick | Yam beetles damage tubers.
+Q Coffee is a… | beverage tree crop | cereal ~ root crop ~ fibre crop | Coffee is a beverage.
+# pests-and-diseases-of-crops
+P Locusts are… | insect pests that eat leaves | fungi ~ weeds ~ viruses | Pest. | Insects.
+P Fungal diseases are often controlled with… | fungicides | herbicides ~ insecticides only ~ fertilisers | Control. | Fungicide.
+P Rodents such as rats attack… | stored produce | only live animals ~ only soil ~ water | Pest. | Stores.
+P Crop rotation controls pests by… | breaking their life cycle | feeding them ~ spreading them ~ hiding them | Cultural. | Life cycle.
+P Biting and chewing insects damage… | leaves and stems | only roots ~ nothing ~ only soil | Damage. | Leaves.
+P Rust disease is caused by a… | fungus | virus ~ bacterium ~ nematode | Cause. | Fungus.
+P Nematodes attack plant… | roots | fruits only ~ flowers only ~ air | Pest. | Roots.
+P Burning infected crop debris is a… | cultural (sanitation) control | biological control ~ chemical control ~ genetic control | Method. | Cultural.
+P Insecticides kill… | insects | weeds ~ fungi ~ bacteria only | Control. | Insects.
+P Bacterial blight is caused by… | bacteria | fungi ~ viruses ~ insects | Cause. | Bacteria.
+Q Which pest sucks plant sap? | aphid | grasshopper ~ locust ~ beetle larva | Aphids are sap-suckers.
+Q Black pod disease of cocoa is caused by a… | fungus | virus ~ insect ~ bacterium | Phytophthora is a fungus-like organism.
+Q Spraying chemicals to kill pests is a ___ method. | chemical | biological ~ cultural ~ physical | Pesticides are chemical.
+Q Picking pests off by hand is a ___ method. | physical (mechanical) | chemical ~ biological ~ genetic | Hand-picking is physical.
+Q Maize weevils damage… | stored grain | standing yam ~ cocoa pods ~ cassava leaves | They bore into stored maize.
+Q Viral diseases are often spread by… | insect vectors | rainfall only ~ tractors only ~ fertiliser | Insects carry viruses.
+Q A danger of overusing pesticides is… | pests becoming resistant | more yield forever ~ cleaner water ~ more bees | Resistance develops.
+Q Which is a biological control? | releasing natural enemies of pests | spraying insecticide ~ burning fields ~ hand-picking | Predators control pests.
+# weeds-and-weed-control
+P A weed is a plant… | growing where it is not wanted | that is always poisonous ~ that is a crop ~ that cannot grow | Meaning. | Unwanted.
+P Hand weeding with a hoe is ___ control. | mechanical (physical) | chemical ~ biological ~ genetic | Method. | Mechanical.
+P Weeds reduce crop yield by… | competing for nutrients, water and light | adding nutrients ~ shading weeds ~ fixing nitrogen | Effect. | Competition.
+P Weeds can harbour… | pests and diseases | only bees ~ only fertiliser ~ nothing | Effect. | Hosts.
+P Spear grass (Imperata) spreads by… | rhizomes | seeds only ~ grafting ~ budding | Weed. | Rhizomes.
+P Mulching controls weeds by… | blocking light | adding weeds ~ watering weeds ~ feeding weeds | Method. | Smothering.
+P A selective herbicide kills… | certain weeds but not the crop | all plants ~ only crops ~ insects | Type. | Selective.
+P A non-selective herbicide kills… | all green plants it touches | only grasses ~ only crops ~ only insects | Type. | Non-selective.
+P Herbicides applied after weeds emerge are… | post-emergence | pre-emergence ~ pre-planting only ~ fungicides | Timing. | Post.
+P Using goats to graze weeds is a ___ method. | biological | chemical ~ mechanical ~ genetic | Method. | Biological.
+Q Striga is a parasitic weed of… | sorghum and maize | yam ~ cocoa ~ rubber | Striga attacks cereals.
+Q Which is a cultural method of weed control? | crop rotation and close spacing | spraying herbicide ~ releasing insects ~ hand-pulling | Good husbandry suppresses weeds.
+Q Water hyacinth blocks… | rivers and canals | maize fields ~ yam barns ~ poultry houses | It clogs waterways.
+Q A weed that is very hard to control because of underground stems is… | spear grass | maize ~ cowpea ~ rice | Imperata spreads by rhizomes.
+Q Glyphosate is a… | non-selective herbicide | fungicide ~ insecticide ~ fertiliser | It kills most plants.
+Q A beneficial use of some weeds is… | animal feed and medicine | blocking rivers ~ hosting pests ~ reducing yield | Some weeds have uses.
+Q Pre-emergence herbicides are applied… | before weeds come up | after harvest ~ on mature weeds only ~ in stores | They stop germination.
+Q Burning weeds can damage… | soil organic matter | weeds only ~ nothing ~ the rain | Fire harms the soil.
+# forestry-and-agro-forestry
+P Planting trees on land that had no forest is… | afforestation | deforestation ~ reforestation ~ logging | Term. | New forest.
+P Cutting down forests without replacing them is… | deforestation | afforestation ~ agroforestry ~ taungya | Term. | Loss.
+P The taungya system combines… | food crops with young forest trees | fish with rice ~ bees with cattle ~ only trees | System. | Taungya.
+P Timber from forests is used for… | building and furniture | eating ~ fuel only ~ medicine only | Use. | Timber.
+P Forest reserves are protected by the… | government | farmers only ~ hunters ~ loggers | Management. | Government.
+P Forests regulate climate by… | absorbing carbon dioxide | releasing smoke ~ causing floods ~ drying rivers | Benefit. | Carbon.
+P Gum arabic is obtained from… | acacia trees | cocoa trees ~ rubber trees ~ oil palm | Product. | Acacia.
+P Selective logging means… | cutting only mature trees | cutting all trees ~ burning forests ~ planting only | Practice. | Selective.
+P Teak and gmelina are… | timber trees planted in plantations | food crops ~ weeds ~ grasses | Trees. | Timber species.
+P Illegal logging leads to… | forest loss | more forests ~ better wildlife ~ cooler air | Effect. | Loss.
+Q The Forestry Research Institute of Nigeria (FRIN) is in… | Ibadan | Kano ~ Port Harcourt ~ Maiduguri | FRIN is based in Ibadan.
+Q Agro-forestry combines… | trees with crops or livestock | only trees ~ only crops ~ only fish | Trees and farming together.
+Q Bush meat hunting without control threatens… | wildlife populations | timber prices ~ rainfall ~ soil pH | Overhunting reduces wildlife.
+Q Forests help prevent erosion because… | tree roots hold the soil | trees remove soil ~ forests cause runoff ~ leaves dry soil | Roots bind soil.
+Q Shelterbelts are rows of trees that protect against… | strong winds | rainfall ~ sunlight ~ insects only | They reduce wind speed.
+Q Which is a forest product used as fuel? | firewood | latex ~ cocoa ~ honey | Wood is burned for fuel.
+Q Alley cropping uses leguminous trees because they… | add nitrogen and give mulch | remove nutrients ~ shade crops completely ~ kill crops | They enrich soil.
+Q Forests provide habitat for… | wildlife | cars ~ factories ~ markets | Animals live in forests.
+# farm-animals-classification-and-breeds
+P Ndama is a breed of… | cattle | goat ~ sheep ~ pig | Breed. | Cattle.
+P West African Dwarf is a breed of… | goat (and sheep) | cattle only ~ pig ~ chicken | Breed. | Goat.
+P Large White is a breed of… | pig | cattle ~ goat ~ sheep | Breed. | Pig.
+P Uda and Yankasa are breeds of… | sheep | cattle ~ goat ~ pig | Breed. | Sheep.
+P A rabbit is a… | pseudo-ruminant (monogastric herbivore) | true ruminant ~ poultry ~ fish | Class. | Rabbit.
+P Muturu is a… | small trypanotolerant cattle breed | sheep ~ pig ~ goat | Breed. | Cattle.
+P Animals kept for draught power pull… | ploughs and carts | eggs ~ milk ~ wool | Use. | Draught.
+P Turkeys and ducks are… | poultry | ruminants ~ rodents ~ fish | Class. | Poultry.
+P Exotic breeds are… | imported from other countries | local breeds ~ wild animals ~ crossbreeds only | Type. | Imported.
+P Local breeds are usually… | well adapted to local conditions | very high yielding always ~ disease-prone always ~ imported | Type. | Adapted.
+Q Ndama cattle are valued for being… | resistant to trypanosomiasis | very tall ~ woolly ~ egg-laying | They tolerate trypanosomes.
+Q Sokoto Gudali is a breed of… | cattle | goat ~ pig ~ sheep | Gudali is zebu cattle.
+Q Rhode Island Red is a breed of… | chicken | goat ~ cattle ~ pig | It is poultry.
+Q Which is a ruminant? | sheep | pig ~ chicken ~ rabbit | Sheep chew the cud.
+Q Landrace is a breed of… | pig | cattle ~ sheep ~ goat | Landrace pigs are long-bodied.
+Q Animals reared for milk are… | dairy animals | draught animals ~ layers ~ broilers | Dairy = milk.
+Q Friesian cattle are known for… | high milk yield | trypanotolerance ~ small size ~ wool | Friesians are dairy cattle.
+Q A crossbreed is produced by mating… | two different breeds | the same breed ~ two males ~ two females | Crossing combines breeds.
+# animal-nutrition-and-feeds
+P Concentrates are feeds that are… | high in nutrients and low in fibre | high in fibre ~ only water ~ only grass | Feed type. | Concentrates.
+P Grass and hay are… | roughages | concentrates ~ supplements ~ vaccines | Feed type. | Roughage.
+P Carbohydrates in feed provide… | energy | bones ~ eggs shells only ~ vitamins | Nutrient. | Energy.
+P Maize is used in feed mainly as a source of… | energy | protein only ~ minerals ~ vitamins | Feedstuff. | Energy.
+P Layers need extra calcium for… | strong eggshells | feathers ~ beak colour ~ weight loss | Mineral. | Shells.
+P Dried grass stored for feeding is… | hay | silage ~ concentrate ~ salt lick | Feed. | Hay.
+P A salt lick provides… | minerals | protein ~ fat ~ fibre | Supplement. | Minerals.
+P Vitamin A deficiency in animals may cause… | poor vision and growth | strong bones ~ more eggs ~ fast growth | Deficiency. | Vision.
+P Feed additives such as antibiotics are added to… | promote growth and health | colour feed ~ make feed heavy ~ replace water | Additive. | Growth.
+P Water is essential because it… | aids digestion and body temperature control | has no use ~ causes disease ~ replaces feed | Nutrient. | Water.
+Q Fish meal is a source of… | protein | carbohydrate ~ fibre ~ vitamin C | Fish meal is high in protein.
+Q Silage is made by… | fermenting green fodder in airtight conditions | drying grass in the sun ~ burning grass ~ soaking grain | It ferments anaerobically.
+Q Bone meal supplies… | calcium and phosphorus | protein only ~ energy only ~ vitamin C | Bones are rich in minerals.
+Q Rickets in young animals is caused by lack of… | vitamin D (and calcium) | vitamin C ~ protein ~ water | Vitamin D helps bones.
+Q Groundnut cake is a source of… | protein | fibre only ~ calcium only ~ water | It is an oilseed cake.
+Q A maintenance ration supplies nutrients for… | body upkeep without production | growth and eggs ~ milk only ~ fattening | It keeps the animal as it is.
+Q Ruminants can digest fibre because of… | microbes in the rumen | sharp teeth only ~ one stomach ~ eating sand | Rumen microbes break down cellulose.
+Q Rotational grazing helps to… | allow pasture to recover | overgraze pasture ~ remove grass ~ increase worms | Paddocks rest in turn.
+# animal-health-and-diseases
+P A healthy animal is… | alert with a shiny coat | dull and weak ~ coughing ~ not eating | Signs. | Alert.
+P Foot-and-mouth disease is caused by a… | virus | fungus ~ bacterium ~ worm | Cause. | Virus.
+P Anthrax is caused by a… | bacterium | virus ~ fungus ~ protozoan | Cause. | Bacterium.
+P Deworming controls… | internal parasites | ticks ~ lice only ~ flies | Control. | Worms.
+P Dipping or spraying controls… | external parasites like ticks | worms in the gut ~ viruses ~ bacteria inside | Control. | Ticks.
+P Coccidiosis is common in… | poultry | fish ~ bees ~ trees | Disease. | Poultry.
+P Rinderpest affected… | cattle | poultry ~ fish ~ bees | Disease. | Cattle.
+P Mastitis is inflammation of the… | udder | foot ~ eye ~ ear | Disease. | Udder.
+P Signs of disease include… | loss of appetite and fever | shiny coat ~ alertness ~ normal droppings | Signs. | Appetite loss.
+P A veterinary doctor treats… | animals | crops ~ soil ~ machines | Health. | Animals.
+Q Which disease is caused by a protozoan? | trypanosomiasis | anthrax ~ foot-and-mouth disease ~ Newcastle disease | Trypanosomes are protozoa.
+Q Lice are… | external parasites | internal parasites ~ viruses ~ bacteria | They live on the skin.
+Q Tapeworms are… | internal parasites | external parasites ~ fungi ~ viruses | They live in the gut.
+Q Vaccines are mainly used to prevent… | viral diseases | broken bones ~ hunger ~ heat | Vaccines build immunity.
+Q Gumboro disease affects… | poultry | cattle ~ goats ~ fish | It is a poultry disease.
+Q Bloody droppings in chicks often show… | coccidiosis | Newcastle disease ~ fowl pox ~ anthrax | Coccidiosis damages the gut.
+Q Disinfecting animal houses helps to… | kill disease organisms | feed animals ~ heat houses ~ breed animals | Disinfectants kill germs.
+Q Burning or burying carcasses of animals that died of anthrax prevents… | spread of the disease | breeding ~ growth ~ grazing | Spores survive in carcasses.
+# animal-reproduction-and-breeding
+P Gestation in cattle is about… | 9 months (283 days) | 3 months ~ 5 months ~ 21 days | Period. | 9 months.
+P Gestation in goats is about… | 5 months (150 days) | 9 months ~ 21 days ~ 1 year | Period. | 5 months.
+P Mating closely related animals is… | inbreeding | crossbreeding ~ outbreeding ~ grading up | Method. | Inbreeding.
+P The male sex cell is the… | sperm | egg ~ ovary ~ uterus | Biology. | Sperm.
+P Giving birth in pigs is called… | farrowing | kidding ~ lambing ~ calving | Terms. | Farrowing.
+P Giving birth in goats is called… | kidding | farrowing ~ calving ~ lambing | Terms. | Kidding.
+P Hybrid vigour is also called… | heterosis | inbreeding ~ dormancy ~ oestrus | Term. | Heterosis.
+P An advantage of artificial insemination is… | one good male can serve many females | it needs no males at all ever ~ it spreads disease ~ it is impossible | Advantage. | Spread genes.
+P An incubator is used to… | hatch eggs | store milk ~ dry grain ~ feed pigs | Equipment. | Hatching.
+P Selection in breeding means… | choosing the best animals as parents | killing all animals ~ random mating ~ feeding animals | Method. | Choosing.
+Q Gestation in rabbits is about… | 31 days | 9 months ~ 5 months ~ 114 days | Rabbits breed fast.
+Q Giving birth in cattle is called… | calving | kidding ~ farrowing ~ kindling | Cows calve.
+Q Gestation in sheep is about… | 5 months | 9 months ~ 31 days ~ 2 years | Ewes carry about 150 days.
+Q A disadvantage of inbreeding is… | weak offspring with defects | hybrid vigour ~ faster growth ~ more vigour | Inbreeding concentrates bad genes.
+Q Repeatedly crossing local females with an exotic breed is… | grading up | inbreeding ~ line breeding ~ self-mating | Grading up improves local stock.
+Q The female organ that produces eggs is the… | ovary | testis ~ udder ~ rumen | Ovaries make ova.
+Q Giving birth in sheep is called… | lambing | calving ~ farrowing ~ kidding | Ewes lamb.
+Q Signs of heat (oestrus) in a cow include… | restlessness and mounting other cows | sleeping all day ~ refusing water ~ losing hair | Heat signs show readiness.
+# fisheries-and-aquaculture
+P Tilapia is a… | fish commonly farmed in ponds | sea mammal ~ crustacean ~ water weed | Species. | Tilapia.
+P Catfish (Clarias) are popular in Nigerian fish farms because they… | grow fast and tolerate poor water | live only in the sea ~ are tiny ~ cannot be eaten | Species. | Hardy.
+P Fish ponds should be… | free of predators and well aerated | full of weeds ~ always dry ~ polluted | Management. | Clean.
+P Smoking fish helps to… | preserve it | spoil it ~ grow it ~ raise water quality | Preservation. | Preserve.
+P Gill nets catch fish by… | trapping them by the gills | poisoning them ~ baiting only ~ electric shock | Method. | Gills.
+P Fertilising a pond increases… | plankton for fish food | predators ~ toxins ~ weeds only | Management. | Plankton.
+P Oxygen shortage in ponds causes fish to… | gasp at the surface | grow faster ~ breed more ~ sink calmly | Problem. | Gasping.
+P Stocking density means… | number of fish per unit area | pond depth ~ water colour ~ fish price | Term. | Density.
+P Artisanal fishing uses… | small boats and simple gear | large trawlers only ~ satellites ~ factory ships | Type. | Small-scale.
+P Fish are a good source of… | protein | carbohydrate only ~ fibre ~ starch | Nutrition. | Protein.
+Q Very small newly hatched fish are… | fry | fingerlings ~ adults ~ spawn only | Fry come before fingerlings.
+Q Drying, smoking, salting and freezing are methods of… | fish preservation | fish breeding ~ pond liming ~ fish feeding | They stop spoilage.
+Q Rearing fish together with rice is… | integrated rice–fish farming | monoculture ~ apiculture ~ taungya | Fish and rice share the field.
+Q Fishing with hooks and lines is… | angling | trawling ~ netting ~ trapping | Angling uses hooks.
+Q A method to prevent overfishing is… | setting catch limits and closed seasons | using finer nets ~ fishing all year ~ using poisons | Limits let stocks recover.
+Q Fishing with poisons is harmful because it… | kills all aquatic life | is selective ~ improves water ~ saves fish | Poison destroys ecosystems.
+Q Water quality in ponds is checked by testing… | pH, oxygen and temperature | soil texture ~ wind speed ~ sunshine hours | These affect fish.
+Q Large boats that drag nets along the sea are… | trawlers | canoes ~ rafts ~ dugouts | Trawlers fish commercially.
+# agricultural-extension-and-marketing
+P Agricultural extension is the… | education of farmers on improved practices | sale of farms ~ taxation of farms ~ building roads | Meaning. | Education.
+P An extension agent… | teaches farmers new methods | buys all produce ~ collects taxes ~ makes laws | Role. | Teacher.
+P Radio programmes for farmers are a ___ extension method. | mass | individual ~ group only ~ personal | Method. | Mass media.
+P A farm visit is an ___ extension method. | individual | mass ~ group ~ media | Method. | Individual.
+P The stages of adoption are awareness, interest, evaluation, trial and… | adoption | rejection only ~ harvest ~ sale | Process. | Adoption.
+P Agricultural shows help farmers to… | see new technologies | stop farming ~ pay taxes ~ sell land | Method. | Exhibitions.
+P A marketing board buys produce at… | fixed prices | auction only ~ no price ~ random prices | History. | Fixed price.
+P Co-operative societies help farmers to… | buy inputs and sell produce together | compete harshly ~ pay higher prices ~ farm alone | Role. | Collective.
+P A problem of extension in Nigeria is… | too few extension agents | too many agents ~ excess funding ~ perfect roads | Problem. | Few agents.
+P Grading produce helps to… | fetch better prices | lower quality ~ waste produce ~ hide produce | Marketing. | Price.
+Q Agricultural extension mainly helps farmers to… | adopt improved practices | stop farming ~ avoid technology ~ sell land | It spreads innovation.
+Q A method of extension involving a group meeting is… | a farmers’ field school | a radio jingle ~ a newspaper ~ a phone call | Group method.
+Q The NAIC insures… | farmers against losses | only cars ~ only houses ~ only banks | Nigerian Agricultural Insurance Corporation.
+Q The stage where a farmer tries an innovation on a small scale is… | trial | awareness ~ interest ~ adoption | Small test first.
+Q A middleman who buys from farmers to sell to retailers is a… | wholesaler | consumer ~ extension agent ~ producer | Wholesalers buy in bulk.
+Q The Anchor Borrowers Programme was set up by the… | Central Bank of Nigeria | WHO ~ UNESCO ~ INEC | CBN lends to smallholders.
+Q A co-operative society is owned by its… | members | the government only ~ banks ~ foreign investors | Members own it.
+Q Poor rural roads make marketing… | difficult and costly | easy ~ free ~ faster | Transport costs rise.
+# farm-records-and-farm-management
+P Farm records help farmers to… | plan and measure performance | forget costs ~ hide profits ~ avoid taxes illegally | Purpose. | Planning.
+P A record of farm purchases and sales is a… | sales and purchases record | inventory record ~ health record ~ breeding record | Type. | Sales.
+P Gross margin = revenue − … | variable costs | fixed costs ~ total costs ~ profit | Formula. | Variable costs.
+P Revenue ₦600,000, variable costs ₦250,000. Gross margin = | ₦350,000 | ₦850,000 ~ ₦250,000 ~ ₦600,000 | Formula. | 350,000.
+P A record of births and mating is a… | breeding record | sales record ~ inventory ~ diary only | Type. | Breeding.
+P Depreciation of farm machinery is a… | fixed cost | variable cost ~ revenue ~ profit | Cost. | Fixed.
+P A farm diary records… | daily farm activities | only sales ~ only births ~ only debts | Type. | Daily events.
+P Farm management involves… | planning, organising and controlling farm resources | only harvesting ~ only selling ~ only buying | Meaning. | Managing.
+P Profit = revenue − … | total costs | variable costs only ~ fixed costs only ~ gross margin | Formula. | Total costs.
+P Feed bought for broilers is a… | variable cost | fixed cost ~ asset ~ revenue | Cost. | Variable.
+Q A record of farm assets and their values is an… | inventory record | breeding record ~ health record ~ sales record | Inventory lists assets.
+Q Revenue ₦750,000, total cost ₦500,000. Profit = | ₦250,000 | ₦1,250,000 ~ ₦500,000 ~ ₦750,000 | 750 − 500.
+Q Revenue ₦400,000, variable costs ₦150,000. Gross margin = | ₦250,000 | ₦550,000 ~ ₦150,000 ~ ₦400,000 | 400 − 150.
+Q Salaries of permanent farm staff are a… | fixed cost | variable cost ~ revenue ~ gross margin | They are paid regardless of output.
+Q A record of feed given to animals is a… | feeding record | breeding record ~ inventory ~ sales record | It tracks feeding.
+Q Farm records are useful when applying for… | loans | weather ~ rainfall ~ pests | Banks want evidence.
+Q A farm manager’s main role is to… | make decisions on resource use | only drive tractors ~ only feed animals ~ only sell crops | Managers decide and plan.
+Q Total revenue is calculated as… | quantity sold × price | price − quantity ~ costs + profit only ~ fixed costs × 2 | Revenue = Q × P.

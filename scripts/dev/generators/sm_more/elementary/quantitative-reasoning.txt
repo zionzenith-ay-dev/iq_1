@@ -1,0 +1,456 @@
+# counting-and-comparing-groups
+P Which number is even: 7, 9, 12 or 15? | 12 | 7 ~ 9 ~ 15 | Even numbers end in 0, 2, 4, 6 or 8. | 12 ends in 2, so it is even.
+P Which sign makes 4 __ 10 true? | < | > ~ = ~ + | The small end points to the smaller number. | 4 is less than 10, so 4 < 10.
+P Bola has 9 sweets and Kemi has 6. How many more does Bola have? | 3 | 15 ~ 2 ~ 6 | Take the smaller from the bigger. | 9 − 6 = 3.
+P Which group has more: 7 apples or 5 apples? | 7 apples | 5 apples ~ they are equal ~ neither | Compare the numbers. | 7 is more than 5.
+P Which number is odd: 4, 6, 11 or 14? | 11 | 4 ~ 6 ~ 14 | Odd numbers cannot be shared into pairs. | 11 ends in 1, so it is odd.
+P Which sign makes 8 __ 8 true? | = | < ~ > ~ − | Both sides are the same. | 8 equals 8.
+P 4 + 4 = __ + 2 | 6 | 8 ~ 10 ~ 4 | Both sides must be equal. | 4 + 4 = 8 and 6 + 2 = 8.
+P How many pairs can you make with 10 socks? | 5 | 10 ~ 2 ~ 20 | A pair is two. | 10 ÷ 2 = 5 pairs.
+P Which group has fewer: 12 pens or 15 pens? | 12 pens | 15 pens ~ they are equal ~ neither | Fewer means less. | 12 is less than 15.
+P Which number is greater than 19 but less than 21? | 20 | 18 ~ 22 ~ 19 | Between 19 and 21. | 20 is between them.
+Q Which number is even: 3, 5, 8 or 13? | 8 | 3 ~ 5 ~ 13 | 8 ends in 8, so it is even.
+Q Which sign makes 15 __ 11 true? | > | < ~ = ~ × | 15 is greater than 11.
+Q Musa has 4 balls and Ade has 9. How many more does Ade have? | 5 | 13 ~ 4 ~ 6 | 9 − 4 = 5.
+Q Which number is odd: 10, 16, 17 or 20? | 17 | 10 ~ 16 ~ 20 | 17 ends in 7, so it is odd.
+Q 5 + 3 = __ + 4 | 4 | 8 ~ 3 ~ 5 | 5 + 3 = 8 and 4 + 4 = 8.
+Q Which is the biggest group: 6 cups, 9 cups, 3 cups or 8 cups? | 9 cups | 6 cups ~ 3 cups ~ 8 cups | 9 is the largest number.
+Q How many pairs of shoes are 8 shoes? | 4 | 8 ~ 2 ~ 16 | 8 ÷ 2 = 4 pairs.
+Q Which sign makes 6 + 1 __ 7 true? | = | < ~ > ~ − | 6 + 1 = 7, so the sides are equal.
+# shape-patterns
+P Square, star, square, star, … What comes next? | square | star ~ circle ~ triangle | The unit is square, star. | After star comes square.
+P A pattern has 1, 3, 5, 7 dots. How many dots next? | 9 | 8 ~ 10 ~ 11 | Add 2 each time. | 7 + 2 = 9.
+P An arrow points up, then right, then down. Where next (quarter turn clockwise)? | left | up ~ right ~ down | Up → right → down → left. | After down comes left.
+P Big circle, small circle, big circle, … What comes next? | small circle | big circle ~ square ~ triangle | Big and small repeat. | After big comes small.
+P A tower has 2 blocks, then 4, then 6. How many next? | 8 | 7 ~ 10 ~ 12 | Add 2. | 6 + 2 = 8.
+P Blue, green, green, blue, green, green, … What comes next? | blue | green ~ red ~ yellow | The unit is blue, green, green. | Blue starts the unit again.
+P A shape has 6 sides, then 5, then 4. How many sides next? | 3 | 2 ~ 5 ~ 7 | One fewer each time. | 4 − 1 = 3.
+P Triangle, triangle, circle, triangle, triangle, … What comes next? | circle | triangle ~ square ~ star | Unit: triangle, triangle, circle. | Circle comes next.
+P In a repeating pattern, the part that repeats is called the… | unit | answer ~ total ~ corner | It repeats again and again. | The repeating part is the unit.
+P A pattern of squares grows 1, 4, 9, … How many next? | 16 | 12 ~ 13 ~ 18 | 1×1, 2×2, 3×3, … | 4 × 4 = 16.
+Q Circle, square, circle, square, … What comes next? | circle | square ~ triangle ~ star | The unit is circle, square.
+Q A pattern has 3, 6, 9, 12 stars. How many next? | 15 | 13 ~ 14 ~ 18 | Add 3: 12 + 3 = 15.
+Q An arrow points down, then left, then up. Where next (quarter turn clockwise)? | right | down ~ left ~ up | Down → left → up → right.
+Q Yellow, yellow, red, yellow, yellow, red, yellow, … What comes next? | yellow | red ~ blue ~ green | The unit is yellow, yellow, red.
+Q A shape has 4 sides, then 5, then 6. How many sides next? | 7 | 8 ~ 6 ~ 5 | One more each time: 7.
+Q Star, moon, sun, star, moon, … What comes next? | sun | star ~ moon ~ cloud | The unit is star, moon, sun.
+Q A pattern has 10, 8, 6, 4 dots. How many dots next? | 2 | 3 ~ 0 ~ 1 | Take away 2 each time.
+Q An arrow pointing up makes a half turn. Where does it point? | down | up ~ left ~ right | A half turn faces the opposite way.
+# sorting-and-matching
+P Which does NOT belong with cat, dog, goat, chair? | chair | cat ~ dog ~ goat | Three are animals. | A chair is not an animal.
+P Which pair goes together: pen and paper, or pen and spoon? | pen and paper | pen and spoon ~ neither ~ both | Think about use. | We write with a pen on paper.
+P Which does NOT belong with red, blue, yellow, table? | table | red ~ blue ~ yellow | Three are colours. | Table is not a colour.
+P Match 6 dots to a number. | 6 | 5 ~ 7 ~ 9 | Count the dots. | Six dots show 6.
+P Which shape does NOT belong with square, rectangle, triangle, ball? | ball | square ~ rectangle ~ triangle | Three are flat shapes. | A ball is a solid shape.
+P Sort these: 2, 7, 4, 9. Which are even? | 2 and 4 | 7 and 9 ~ 2 and 7 ~ 4 and 9 | Even numbers end in 0, 2, 4, 6, 8. | 2 and 4 are even.
+P Which goes with shoe: sock, hat, cup or spoon? | sock | hat ~ cup ~ spoon | Both worn on the feet. | Socks go with shoes.
+P Which does NOT belong with 10, 20, 30, 35? | 35 | 10 ~ 20 ~ 30 | Three are tens. | 35 is not a multiple of 10.
+P A group has a bus, a car and a lorry. What rule sorts them? | vehicles | fruits ~ animals ~ colours | What are they all? | They are all vehicles.
+P Which item is the smallest: ant, goat, cow or elephant? | ant | goat ~ cow ~ elephant | Sort by size. | The ant is the smallest.
+Q Which does NOT belong with mango, orange, banana, hammer? | hammer | mango ~ orange ~ banana | Three are fruits; a hammer is a tool.
+Q Which pair goes together: key and lock, or key and plate? | key and lock | key and plate ~ neither ~ both | A key opens a lock.
+Q Match 9 dots to a number. | 9 | 8 ~ 6 ~ 10 | Nine dots show 9.
+Q Which does NOT belong with 5, 15, 25, 30? | 30 | 5 ~ 15 ~ 25 | 5, 15 and 25 end in 5; 30 does not.
+Q Which goes with toothbrush? | toothpaste | pillow ~ ruler ~ ball | You use toothpaste with a toothbrush.
+Q Sort these: 3, 8, 5, 10. Which are odd? | 3 and 5 | 8 and 10 ~ 3 and 8 ~ 5 and 10 | 3 and 5 are odd.
+Q Which is the largest: mouse, cat, horse or goat? | horse | mouse ~ cat ~ goat | A horse is the biggest of the four.
+Q A group has a circle, a square and a triangle. What rule sorts them? | flat shapes | animals ~ foods ~ numbers | They are all flat (2D) shapes.
+# number-lines
+P Start at 7, jump 4 right. You land on… | 11 | 3 ~ 10 ~ 12 | Right means add. | 7 + 4 = 11.
+P Start at 15, jump 6 left. You land on… | 9 | 21 ~ 8 ~ 10 | Left means take away. | 15 − 6 = 9.
+P 5, 10, 15, __, 25 | 20 | 16 ~ 18 ~ 30 | Jumps of 5. | 15 + 5 = 20.
+P Which number is further left on the line: 18 or 13? | 13 | 18 ~ both the same ~ neither | Left = smaller. | 13 is smaller.
+P 3, 6, 9, __, 15 | 12 | 10 ~ 11 ~ 13 | Jumps of 3. | 9 + 3 = 12.
+P From 0, how many jumps of 2 reach 10? | 5 | 2 ~ 10 ~ 8 | Count the jumps. | 2, 4, 6, 8, 10: five jumps.
+P Start at 20, jump 10 left. You land on… | 10 | 30 ~ 0 ~ 12 | Take away 10. | 20 − 10 = 10.
+P Which number is halfway between 10 and 20? | 15 | 12 ~ 18 ~ 14 | The middle. | 15 is 5 from each.
+P 30, 25, 20, __, 10 | 15 | 5 ~ 18 ~ 12 | Jumps back of 5. | 20 − 5 = 15.
+P Start at 9, jump 3 right, then 2 left. You land on… | 10 | 14 ~ 8 ~ 12 | Do one jump at a time. | 9 + 3 = 12, 12 − 2 = 10.
+Q Start at 6, jump 7 right. You land on… | 13 | 1 ~ 12 ~ 14 | 6 + 7 = 13.
+Q Start at 18, jump 5 left. You land on… | 13 | 23 ~ 12 ~ 14 | 18 − 5 = 13.
+Q 4, 8, 12, __, 20 | 16 | 14 ~ 15 ~ 18 | Jumps of 4: 12 + 4 = 16.
+Q Which number is further right on the line: 27 or 72? | 72 | 27 ~ both the same ~ neither | Right = bigger, and 72 is bigger.
+Q 50, 40, 30, __, 10 | 20 | 25 ~ 15 ~ 0 | Jumps back of 10: 30 − 10 = 20.
+Q Which number is halfway between 0 and 8? | 4 | 2 ~ 6 ~ 3 | 4 is 4 from each end.
+Q From 0, how many jumps of 5 reach 20? | 4 | 5 ~ 20 ~ 3 | 5, 10, 15, 20: four jumps.
+Q Start at 12, jump 4 left, then 6 right. You land on… | 14 | 10 ~ 2 ~ 22 | 12 − 4 = 8, then 8 + 6 = 14.
+# picture-graphs-and-tallies
+P One tally gate (four lines crossed by one) and 3 lines show… | 8 | 7 ~ 9 ~ 5 | Each gate is 5. | 5 + 3 = 8.
+P How many tally gates are needed to show 15? | 3 | 5 ~ 15 ~ 2 | Each gate is 5. | 15 ÷ 5 = 3.
+P A picture graph shows 4 mangoes and 7 oranges. How many fruits altogether? | 11 | 3 ~ 10 ~ 12 | Add the rows. | 4 + 7 = 11.
+P Each picture means 5 pupils. There are 4 pictures. How many pupils? | 20 | 9 ~ 4 ~ 15 | Multiply. | 4 × 5 = 20.
+P A graph shows 6 red cars and 2 blue cars. How many more red cars? | 4 | 8 ~ 2 ~ 6 | Take away. | 6 − 2 = 4.
+P Two tally gates show… | 10 | 8 ~ 2 ~ 5 | Each gate is 5. | 5 + 5 = 10.
+P Which is easier to count quickly: tallies in fives or loose lines? | tallies in fives | loose lines ~ both are the same ~ neither | Grouping helps. | Fives can be counted 5, 10, 15…
+P A picture graph shows 3 umbrellas on Monday and 1 on Tuesday. Which day had more? | Monday | Tuesday ~ both the same ~ neither | Compare rows. | 3 is more than 1.
+P Each picture means 10 books. Half a picture means… | 5 books | 10 books ~ 1 book ~ 2 books | Half of 10. | Half of 10 is 5.
+P The title of a graph tells you… | what the graph is about | the answer ~ the biggest number ~ nothing | Read it first. | The title explains the graph.
+Q Three tally gates and 1 line show… | 16 | 15 ~ 13 ~ 31 | 5 + 5 + 5 + 1 = 16.
+Q A graph shows 5 cows and 8 goats. How many more goats? | 3 | 13 ~ 5 ~ 8 | 8 − 5 = 3.
+Q Each picture means 2 children and there are 6 pictures. How many children? | 12 | 8 ~ 6 ~ 3 | 6 × 2 = 12.
+Q How many tally gates show 20? | 4 | 5 ~ 2 ~ 20 | 20 ÷ 5 = 4.
+Q A graph shows 2 rainy days, 4 sunny days and 1 cloudy day. How many days in all? | 7 | 6 ~ 5 ~ 8 | 2 + 4 + 1 = 7.
+Q A graph shows 9 boys and 9 girls. Which is true? | There are as many boys as girls | There are more boys ~ There are more girls ~ There are no girls | 9 and 9 are equal.
+Q Each picture means 10 eggs. There are 3 pictures. How many eggs? | 30 | 13 ~ 10 ~ 3 | 3 × 10 = 30.
+Q Why do we cross the fifth tally line? | To group tallies in fives | To make a mistake ~ To start again ~ To show zero | Grouping in fives makes counting quick.
+# position-and-direction-puzzles
+P The opposite of up is… | down | left ~ right ~ forward | Opposites. | Up and down are opposites.
+P From square 7, move 4 left. You are on square… | 3 | 11 ~ 4 ~ 2 | Left means back. | 7 − 4 = 3.
+P To undo “3 right”, you move… | 3 left | 3 right ~ 3 up ~ 3 down | Reverse the step. | Left undoes right.
+P Facing north, you make a half turn. You now face… | south | north ~ east ~ west | Half turn = opposite. | Opposite of north is south.
+P On a grid, from (1, 1) move 2 across and 3 up. You reach… | (3, 4) | (4, 3) ~ (2, 3) ~ (3, 3) | Across first, then up. | 1 + 2 = 3 across, 1 + 3 = 4 up.
+P Which is the opposite of clockwise? | anticlockwise | upwards ~ sideways ~ forwards | Turning the other way. | Anticlockwise is the reverse.
+P Facing the door, you turn right once. Turning left once now faces you… | the door again | away from the door ~ the floor ~ the ceiling | Turns cancel. | Right then left brings you back.
+P From square 10, move 3 right then 5 left. You are on square… | 8 | 18 ~ 12 ~ 2 | One move at a time. | 10 + 3 = 13, 13 − 5 = 8.
+P How many quarter turns make a full turn? | 4 | 2 ~ 3 ~ 1 | 90° each. | 4 × 90° = 360°.
+P The book is ___ the table if it rests on top of it. | on | under ~ beside ~ behind | Position words. | On top means on.
+Q The opposite of right is… | left | up ~ down ~ forward | Right and left are opposites.
+Q From square 5, move 6 right. You are on square… | 11 | 1 ~ 10 ~ 12 | 5 + 6 = 11.
+Q Going back from “4 down” means… | 4 up | 4 down ~ 4 left ~ 4 right | Up undoes down.
+Q Facing east, you make a half turn. You now face… | west | east ~ north ~ south | West is opposite east.
+Q How many quarter turns make a half turn? | 2 | 1 ~ 3 ~ 4 | Two quarter turns make a half turn.
+Q From (2, 3) move 1 across and 2 down. You reach… | (3, 1) | (1, 3) ~ (3, 5) ~ (4, 1) | 2 + 1 = 3 across, 3 − 2 = 1 up.
+Q A cat sits below the table. It is ___ the table. | under | on ~ above ~ over | Below means under.
+Q Clock hands turning the usual way move… | clockwise | anticlockwise ~ backwards ~ up and down only | Clock hands turn clockwise.
+# before-after-and-between
+P What comes just after 29? | 30 | 28 ~ 39 ~ 31 | One more. | 29 + 1 = 30.
+P What comes just before 50? | 49 | 51 ~ 40 ~ 48 | One less. | 50 − 1 = 49.
+P Between 47 and 49 is… | 48 | 46 ~ 50 ~ 47 | In the middle. | 47, 48, 49.
+P How many numbers are between 20 and 24? | 3 | 4 ~ 2 ~ 5 | Don’t count the ends. | 21, 22 and 23.
+P What comes just after 99? | 100 | 98 ~ 90 ~ 101 | One more. | 99 + 1 = 100.
+P Which is NOT between 60 and 65? | 66 | 61 ~ 63 ~ 64 | Between means inside. | 66 is outside.
+P What comes two after 18? | 20 | 19 ~ 16 ~ 21 | Count on twice. | 18, 19, 20.
+P What comes just before 81? | 80 | 82 ~ 71 ~ 79 | One less. | 81 − 1 = 80.
+P Which number is between 38 and 42 and is even? | 40 | 39 ~ 41 ~ 43 | Between and even. | 40 is even and between.
+P What comes two before 33? | 31 | 32 ~ 35 ~ 30 | Count back twice. | 33, 32, 31.
+Q What comes just after 59? | 60 | 58 ~ 69 ~ 61 | 59 + 1 = 60.
+Q What comes just before 40? | 39 | 41 ~ 30 ~ 38 | 40 − 1 = 39.
+Q Between 76 and 78 is… | 77 | 75 ~ 79 ~ 76 | 76, 77, 78.
+Q How many numbers are between 30 and 36? | 5 | 6 ~ 4 ~ 7 | 31, 32, 33, 34, 35.
+Q Which is NOT between 12 and 18? | 19 | 13 ~ 15 ~ 17 | 19 is outside 12–18.
+Q What comes two after 48? | 50 | 49 ~ 46 ~ 51 | 48, 49, 50.
+Q Which odd number is between 52 and 54? | 53 | 51 ~ 55 ~ 52 | 53 is the only number between, and it is odd.
+Q What comes just before 100? | 99 | 101 ~ 90 ~ 98 | 100 − 1 = 99.
+# adding-and-taking-away-stories
+P 6 boys and 5 girls play. How many children altogether? | 11 | 1 ~ 10 ~ 12 | Altogether means add. | 6 + 5 = 11.
+P 12 mangoes; 4 are eaten. How many are left? | 8 | 16 ~ 6 ~ 9 | Left means take away. | 12 − 4 = 8.
+P Ada has 7 sweets. She gets 6 more. How many now? | 13 | 1 ~ 12 ~ 14 | More means add. | 7 + 6 = 13.
+P A bus has 15 people. 7 get off. How many stay on? | 8 | 22 ~ 7 ~ 9 | Get off means take away. | 15 − 7 = 8.
+P Tolu has 9 pens and Ola has 4. How many fewer does Ola have? | 5 | 13 ~ 4 ~ 6 | Find the difference. | 9 − 4 = 5.
+P Which word means add? | total | left ~ fewer ~ difference | Think of putting together. | Total means add.
+P 8 birds sit on a tree. 8 more come. How many birds now? | 16 | 0 ~ 8 ~ 18 | Double 8. | 8 + 8 = 16.
+P A shop has 20 eggs. 9 break. How many are not broken? | 11 | 29 ~ 9 ~ 12 | Take away. | 20 − 9 = 11.
+P Mum buys 5 yams on Monday and 4 on Tuesday. How many yams? | 9 | 1 ~ 20 ~ 10 | Altogether. | 5 + 4 = 9.
+P Kemi had some beads. She got 3 more and now has 10. How many did she have? | 7 | 13 ~ 3 ~ 10 | Work backwards. | 10 − 3 = 7.
+Q 4 hens and 9 ducks. How many birds altogether? | 13 | 5 ~ 12 ~ 14 | 4 + 9 = 13.
+Q 14 balloons; 5 pop. How many are left? | 9 | 19 ~ 10 ~ 8 | 14 − 5 = 9.
+Q Sam has 8 marbles and wins 7 more. How many now? | 15 | 1 ~ 14 ~ 16 | 8 + 7 = 15.
+Q Ali has 12 books and Ben has 5. How many more does Ali have? | 7 | 17 ~ 5 ~ 8 | 12 − 5 = 7.
+Q Which word in a story tells you to subtract? | fewer | altogether ~ total ~ sum | “How many fewer” asks for the difference.
+Q 18 pupils are in class. 6 go home. How many remain? | 12 | 24 ~ 6 ~ 13 | 18 − 6 = 12.
+Q Dayo had some sweets. He ate 4 and has 6 left. How many did he have? | 10 | 2 ~ 4 ~ 6 | 6 + 4 = 10.
+Q 3 bags have 5 oranges each. How many oranges altogether? | 15 | 8 ~ 10 ~ 18 | 5 + 5 + 5 = 15.
+# number-patterns
+P What comes next: 4, 9, 14, 19, …? | 24 | 23 ~ 25 ~ 29 | Add 5. | 19 + 5 = 24.
+P What comes next: 2, 4, 8, 16, …? | 32 | 18 ~ 24 ~ 20 | Double each time. | 16 × 2 = 32.
+P What comes next: 60, 54, 48, 42, …? | 36 | 38 ~ 40 ~ 34 | Subtract 6. | 42 − 6 = 36.
+P What comes next: 1, 4, 9, 16, …? | 25 | 20 ~ 23 ~ 32 | Square numbers. | 5 × 5 = 25.
+P What comes next: 100, 50, 25, …? | 12.5 | 10 ~ 20 ~ 15 | Halve each time. | 25 ÷ 2 = 12.5.
+P What comes next: 1, 2, 4, 7, 11, …? | 16 | 14 ~ 15 ~ 22 | Differences grow by 1. | +1, +2, +3, +4, then +5: 16.
+P What comes next: 7, 14, 21, 28, …? | 35 | 32 ~ 34 ~ 42 | Multiples of 7. | 28 + 7 = 35.
+P What comes next: 1, 1, 2, 3, 5, 8, …? | 13 | 11 ~ 10 ~ 16 | Add the two before. | 5 + 8 = 13.
+P What comes next: 90, 80, 71, 63, …? | 56 | 55 ~ 57 ~ 54 | Differences 10, 9, 8, … | 63 − 7 = 56.
+P What is the missing term: 5, __, 15, 20? | 10 | 8 ~ 12 ~ 11 | Add 5. | 5 + 5 = 10.
+Q What comes next: 3, 7, 11, 15, …? | 19 | 18 ~ 20 ~ 21 | Add 4: 15 + 4 = 19.
+Q What comes next: 5, 10, 20, 40, …? | 80 | 45 ~ 60 ~ 50 | Double: 40 × 2 = 80.
+Q What comes next: 64, 32, 16, 8, …? | 4 | 2 ~ 6 ~ 0 | Halve: 8 ÷ 2 = 4.
+Q What comes next: 2, 3, 5, 8, 12, …? | 17 | 15 ~ 16 ~ 18 | Differences +1, +2, +3, +4, then +5: 17.
+Q What comes next: 99, 88, 77, 66, …? | 55 | 56 ~ 44 ~ 65 | Subtract 11: 66 − 11 = 55.
+Q What comes next: 1, 8, 27, 64, …? | 125 | 100 ~ 81 ~ 128 | Cube numbers: 5 × 5 × 5 = 125.
+Q What is the missing term: 12, 24, __, 48? | 36 | 30 ~ 34 ~ 40 | Add 12: 24 + 12 = 36.
+Q What comes next: 2, 6, 18, 54, …? | 162 | 108 ~ 72 ~ 156 | Multiply by 3: 54 × 3 = 162.
+# missing-numbers
+P 24 + ? = 50 | 26 | 74 ~ 24 ~ 36 | Subtract to undo adding. | 50 − 24 = 26.
+P ? − 15 = 30 | 45 | 15 ~ 35 ~ 50 | Add to undo subtracting. | 30 + 15 = 45.
+P 7 × ? = 63 | 9 | 8 ~ 7 ~ 56 | Divide to undo multiplying. | 63 ÷ 7 = 9.
+P ? ÷ 4 = 9 | 36 | 13 ~ 5 ~ 32 | Multiply to undo dividing. | 9 × 4 = 36.
+P 100 − ? = 37 | 63 | 73 ~ 137 ~ 67 | Subtract to find it. | 100 − 37 = 63.
+P A row reads 2, 4, 6. Another reads 7, 14, ?. Using the same rule, find ? | 21 | 16 ~ 18 ~ 28 | 1×, 2×, 3× the first number. | 7 × 3 = 21.
+P ? × 6 = 72 | 12 | 11 ~ 13 ~ 66 | 72 ÷ 6. | 72 ÷ 6 = 12.
+P 45 + ? = 45 | 0 | 45 ~ 1 ~ 90 | Adding nothing. | 45 + 0 = 45.
+P ? + 18 = 41 | 23 | 59 ~ 33 ~ 21 | 41 − 18. | 41 − 18 = 23.
+P 81 ÷ ? = 9 | 9 | 8 ~ 72 ~ 90 | What times 9 is 81? | 9 × 9 = 81.
+Q 19 + ? = 40 | 21 | 59 ~ 29 ~ 11 | 40 − 19 = 21.
+Q ? − 12 = 25 | 37 | 13 ~ 27 ~ 35 | 25 + 12 = 37.
+Q 9 × ? = 54 | 6 | 5 ~ 7 ~ 45 | 54 ÷ 9 = 6.
+Q ? ÷ 3 = 11 | 33 | 14 ~ 8 ~ 30 | 11 × 3 = 33.
+Q 60 − ? = 28 | 32 | 42 ~ 88 ~ 38 | 60 − 28 = 32.
+Q A row reads 4, 8, 12. Another reads 6, 12, ?. Using the same rule, find ? | 18 | 16 ~ 24 ~ 14 | 1×, 2×, 3×: 6 × 3 = 18.
+Q ? × 8 = 96 | 12 | 11 ~ 14 ~ 88 | 96 ÷ 8 = 12.
+Q 50 ÷ ? = 10 | 5 | 10 ~ 40 ~ 500 | 5 × 10 = 50.
+# measures-and-money-reasoning
+P How many kobo are in ₦5? | 500 | 50 ~ 5 ~ 5,000 | ₦1 = 100 kobo. | 5 × 100 = 500.
+P Which is longer: 3 m or 250 cm? | 3 m | 250 cm ~ they are equal ~ neither | 1 m = 100 cm. | 3 m = 300 cm, which is longer.
+P A pen is ₦150 and a ruler ₦200. How much for both? | ₦350 | ₦50 ~ ₦300 ~ ₦400 | Add the prices. | 150 + 200 = 350.
+P You pay ₦1,000 for a ₦650 bag. Your change is… | ₦350 | ₦450 ~ ₦1,650 ~ ₦250 | Paid − cost. | 1,000 − 650 = 350.
+P Which is heavier: 2 kg or 1,800 g? | 2 kg | 1,800 g ~ they are equal ~ neither | 1 kg = 1,000 g. | 2 kg = 2,000 g.
+P How many cm are in 4 m? | 400 | 40 ~ 4 ~ 4,000 | 1 m = 100 cm. | 4 × 100 = 400.
+P 3 bottles of water cost ₦100 each. Total? | ₦300 | ₦103 ~ ₦30 ~ ₦3,000 | Multiply. | 3 × 100 = 300.
+P Which is cheaper: ₦250 or ₦2.50? | ₦2.50 | ₦250 ~ they are equal ~ neither | Compare amounts. | ₦2.50 is much less.
+P Half a kilogram is… | 500 g | 50 g ~ 250 g ~ 5,000 g | 1 kg = 1,000 g. | 1,000 ÷ 2 = 500 g.
+P Ade saves ₦200 each week. How much after 4 weeks? | ₦800 | ₦600 ~ ₦204 ~ ₦1,000 | Multiply. | 4 × 200 = 800.
+Q How many kobo are in ₦7? | 700 | 70 ~ 7 ~ 7,000 | 7 × 100 = 700.
+Q Which is longer: 1 m or 90 cm? | 1 m | 90 cm ~ they are equal ~ neither | 1 m = 100 cm, which is more than 90 cm.
+Q A book is ₦600 and a pencil ₦50. How much for both? | ₦650 | ₦550 ~ ₦610 ~ ₦700 | 600 + 50 = 650.
+Q You pay ₦500 for a ₦275 snack. Your change is… | ₦225 | ₦325 ~ ₦275 ~ ₦775 | 500 − 275 = 225.
+Q Which is heavier: 3 kg or 3,500 g? | 3,500 g | 3 kg ~ they are equal ~ neither | 3 kg = 3,000 g, which is less than 3,500 g.
+Q How many metres are in 600 cm? | 6 | 60 ~ 600 ~ 0.6 | 600 ÷ 100 = 6.
+Q 5 oranges cost ₦40 each. Total? | ₦200 | ₦45 ~ ₦400 ~ ₦240 | 5 × 40 = 200.
+Q A 1 kg bag of rice is shared into 4 equal bags. Each bag holds… | 250 g | 400 g ~ 25 g ~ 500 g | 1,000 ÷ 4 = 250 g.
+# times-tables-puzzles
+P 6 × 7 = | 42 | 36 ~ 48 ~ 13 | Six sevens. | 6 × 7 = 42.
+P __ × 5 = 45 | 9 | 8 ~ 40 ~ 50 | 45 ÷ 5. | 9 × 5 = 45.
+P 8 rows of 3 chairs make… | 24 | 11 ~ 21 ~ 27 | Multiply. | 8 × 3 = 24.
+P 9 × 9 = | 81 | 18 ~ 72 ~ 99 | Nine nines. | 9 × 9 = 81.
+P 56 ÷ 7 = | 8 | 7 ~ 9 ~ 49 | What × 7 = 56? | 8 × 7 = 56.
+P 11 × 12 = | 132 | 121 ~ 122 ~ 144 | 11 twelves. | 11 × 12 = 132.
+P 4 × 12 = 12 × __ | 4 | 12 ~ 48 ~ 3 | Order doesn’t change a product. | 4 × 12 = 12 × 4.
+P 7 bags with 6 mangoes each hold… | 42 | 13 ~ 36 ~ 48 | Multiply. | 7 × 6 = 42.
+P 63 ÷ 9 = | 7 | 6 ~ 8 ~ 54 | What × 9 = 63? | 7 × 9 = 63.
+P __ × 8 = 64 | 8 | 7 ~ 9 ~ 56 | 64 ÷ 8. | 8 × 8 = 64.
+Q 7 × 9 = | 63 | 56 ~ 72 ~ 16 | Seven nines are 63.
+Q __ × 6 = 54 | 9 | 8 ~ 48 ~ 7 | 54 ÷ 6 = 9.
+Q 5 rows of 8 desks make… | 40 | 13 ~ 35 ~ 45 | 5 × 8 = 40.
+Q 12 × 12 = | 144 | 124 ~ 132 ~ 122 | 12 × 12 = 144.
+Q 72 ÷ 8 = | 9 | 8 ~ 7 ~ 64 | 9 × 8 = 72.
+Q 3 × 11 = 11 × __ | 3 | 11 ~ 33 ~ 14 | Order does not change the product.
+Q 6 boxes with 12 pencils each hold… | 72 | 18 ~ 66 ~ 84 | 6 × 12 = 72.
+Q 121 ÷ 11 = | 11 | 10 ~ 12 ~ 110 | 11 × 11 = 121.
+# odd-one-out-with-numbers
+P Odd one out: 6, 12, 18, 23, 30 | 23 | 6 ~ 12 ~ 18 | The others are multiples of 6. | 23 is not a multiple of 6.
+P Odd one out: 2, 3, 5, 7, 9 | 9 | 2 ~ 3 ~ 5 | The others are prime. | 9 = 3 × 3, so it is not prime.
+P Odd one out: 1, 4, 9, 16, 20 | 20 | 1 ~ 4 ~ 9 | The others are square numbers. | 20 is not a square number.
+P Odd one out: 14, 21, 28, 34, 35 | 34 | 14 ~ 21 ~ 28 | The others are multiples of 7. | 34 is not a multiple of 7.
+P Odd one out: 25, 35, 45, 52, 65 | 52 | 25 ~ 35 ~ 45 | The others end in 5. | 52 does not end in 5.
+P Odd one out: 10, 20, 30, 45, 50 | 45 | 10 ~ 20 ~ 30 | The others are multiples of 10. | 45 is not a multiple of 10.
+P Odd one out: 2, 4, 6, 9, 10 | 9 | 2 ~ 4 ~ 6 | The others are even. | 9 is odd.
+P Odd one out: 12, 24, 36, 40, 48 | 40 | 12 ~ 24 ~ 36 | The others are multiples of 12. | 40 is not a multiple of 12.
+P Odd one out: 11, 22, 33, 44, 54 | 54 | 11 ~ 22 ~ 33 | The others have repeated digits. | 54 does not have two equal digits.
+P Odd one out: 8, 16, 24, 30, 32 | 30 | 8 ~ 16 ~ 24 | The others are multiples of 8. | 30 is not a multiple of 8.
+Q Odd one out: 3, 6, 9, 13, 15 | 13 | 3 ~ 6 ~ 9 | The others are multiples of 3; 13 is not.
+Q Odd one out: 4, 9, 16, 25, 27 | 27 | 4 ~ 9 ~ 16 | The others are square numbers; 27 is not.
+Q Odd one out: 5, 7, 11, 13, 15 | 15 | 5 ~ 7 ~ 11 | The others are prime; 15 = 3 × 5.
+Q Odd one out: 18, 27, 36, 44, 45 | 44 | 18 ~ 27 ~ 36 | The others are multiples of 9; 44 is not.
+Q Odd one out: 1, 3, 5, 8, 9 | 8 | 1 ~ 3 ~ 5 | The others are odd; 8 is even.
+Q Odd one out: 20, 40, 60, 75, 80 | 75 | 20 ~ 40 ~ 60 | The others are multiples of 20; 75 is not.
+Q Odd one out: 33, 55, 77, 88, 91 | 91 | 33 ~ 55 ~ 77 | The others have repeated digits; 91 does not.
+Q Odd one out: 16, 32, 48, 60, 64 | 60 | 16 ~ 32 ~ 48 | The others are multiples of 16; 60 is not.
+# shapes-and-symmetry
+P A hexagon has how many sides? | 6 | 5 ~ 7 ~ 8 | Hex means six. | A hexagon has 6 sides.
+P Lines of symmetry in a rectangle (not a square): | 2 | 4 ~ 1 ~ 0 | Fold it each way. | Across the middle both ways: 2 lines.
+P Total corners of 2 triangles: | 6 | 3 ~ 5 ~ 8 | Each triangle has 3. | 2 × 3 = 6.
+P Which letter has a horizontal line of symmetry: B, F, G or J? | B | F ~ G ~ J | Fold top to bottom. | B’s top and bottom match.
+P Lines of symmetry in an equilateral triangle: | 3 | 1 ~ 2 ~ 0 | Regular shape. | Three sides, three lines.
+P A shape with 4 equal sides and 4 right angles is a… | square | rhombus only ~ rectangle only ~ kite | Equal sides and right angles. | That is a square.
+P How many sides do a pentagon and a hexagon have altogether? | 11 | 10 ~ 12 ~ 9 | 5 + 6. | 5 + 6 = 11.
+P Which shape has no straight sides? | circle | square ~ triangle ~ hexagon | Curved. | A circle has a curved edge only.
+P Lines of symmetry in a regular hexagon: | 6 | 3 ~ 4 ~ 12 | Same as number of sides. | A regular hexagon has 6.
+P Which letter has NO line of symmetry: A, H, R or O? | R | A ~ H ~ O | Try folding. | R cannot be folded into matching halves.
+Q A hexagon has how many corners? | 6 | 5 ~ 8 ~ 7 | A hexagon has 6 corners.
+Q Lines of symmetry in a regular pentagon: | 5 | 1 ~ 2 ~ 10 | A regular shape has as many as its sides.
+Q Total sides of 4 triangles: | 12 | 7 ~ 9 ~ 16 | 4 × 3 = 12.
+Q Which letter has a vertical line of symmetry: F, L, M or S? | M | F ~ L ~ S | M’s left and right halves match.
+Q Lines of symmetry in a circle: | infinitely many | 1 ~ 2 ~ 4 | Any diameter is a line of symmetry.
+Q A triangle with all sides equal is… | equilateral | scalene ~ right-angled only ~ obtuse | Equilateral means equal sides.
+Q How many sides do a square and an octagon have altogether? | 12 | 10 ~ 11 ~ 14 | 4 + 8 = 12.
+Q Which letter has both a vertical and a horizontal line of symmetry: H, E, K or P? | H | E ~ K ~ P | H matches when folded either way.
+# time-and-calendar-puzzles
+P How long from 9:45 to 10:30? | 45 minutes | 30 minutes ~ 1 hour ~ 15 minutes | Count to 10:00, then add. | 15 + 30 = 45 minutes.
+P How many days are in September? | 30 | 31 ~ 28 ~ 29 | “30 days has September…” | September has 30 days.
+P Wednesday + 7 days is a… | Wednesday | Thursday ~ Tuesday ~ Monday | A week repeats. | 7 days later is the same day.
+P 3 hours = __ minutes | 180 | 120 ~ 300 ~ 160 | 1 hour = 60 min. | 3 × 60 = 180.
+P A lesson starts at 11:20 and lasts 50 minutes. It ends at… | 12:10 | 11:70 ~ 12:20 ~ 12:00 | 40 min to 12:00, 10 more. | 12:10.
+P How many months have 31 days? | 7 | 6 ~ 5 ~ 12 | Jan, Mar, May, Jul, Aug, Oct, Dec. | Seven months.
+P Friday + 3 days is a… | Monday | Sunday ~ Tuesday ~ Saturday | Count on. | Sat, Sun, Mon.
+P 120 minutes = __ hours | 2 | 12 ~ 1 ~ 3 | Divide by 60. | 120 ÷ 60 = 2.
+P How many days are in 3 weeks? | 21 | 14 ~ 24 ~ 18 | 7 days each. | 3 × 7 = 21.
+P Which month comes after October? | November | September ~ December ~ January | Month order. | October, then November.
+Q How long from 2:40 to 3:25? | 45 minutes | 35 minutes ~ 55 minutes ~ 1 hour | 20 min to 3:00, then 25 more = 45 minutes.
+Q How many days are in April? | 30 | 31 ~ 28 ~ 29 | April has 30 days.
+Q Tuesday + 21 days is a… | Tuesday | Wednesday ~ Monday ~ Thursday | 21 days is exactly 3 weeks.
+Q 5 hours = __ minutes | 300 | 250 ~ 500 ~ 360 | 5 × 60 = 300.
+Q A match starts at 3:45 pm and lasts 1 hour 30 minutes. It ends at… | 5:15 pm | 4:75 pm ~ 5:45 pm ~ 4:15 pm | 3:45 + 1 h = 4:45, + 30 min = 5:15 pm.
+Q Sunday + 4 days is a… | Thursday | Wednesday ~ Friday ~ Monday | Mon, Tue, Wed, Thu.
+Q How many days are in a leap year? | 366 | 365 ~ 364 ~ 360 | A leap year has 29 February, so 366 days.
+Q 90 minutes = | 1 hour 30 minutes | 1 hour 9 minutes ~ 9 hours ~ 1 hour 60 minutes | 90 − 60 = 30, so 1 h 30 min.
+# reading-tables-and-charts
+P A bar reaches 20. Another reaches 12. The difference is… | 8 | 32 ~ 12 ~ 10 | Subtract. | 20 − 12 = 8.
+P On a scale where each line is 2, a bar at the 6th line shows… | 12 | 6 ~ 8 ~ 18 | Multiply. | 6 × 2 = 12.
+P The least popular item in a bar chart has the… | shortest bar | tallest bar ~ widest label ~ brightest colour | Compare heights. | The shortest bar is least popular.
+P A table shows Kano 35°C and Enugu 28°C. How much hotter is Kano? | 7°C | 63°C ~ 8°C ~ 6°C | Subtract. | 35 − 28 = 7.
+P A timetable shows Maths at 9:00 and Science at 10:00. Which comes first? | Maths | Science ~ both together ~ neither | Earlier time first. | 9:00 comes before 10:00.
+P Bars show 5, 8 and 7 pupils. Total pupils? | 20 | 15 ~ 18 ~ 21 | Add them. | 5 + 8 + 7 = 20.
+P The labels on a chart’s axes tell you… | what is being measured | the answer ~ who drew it ~ the date only | Read labels. | Labels name the data.
+P A table shows ₦300 for rice and ₦150 for beans. How much more is rice? | ₦150 | ₦450 ~ ₦300 ~ ₦100 | Subtract. | 300 − 150 = 150.
+P Where a row and column meet in a table gives… | the value for both | nothing ~ the title ~ the scale | Cross reference. | The cell holds the answer.
+P A bar chart’s scale goes up in tens. A bar halfway between 30 and 40 shows… | 35 | 30 ~ 40 ~ 34 | Halfway. | Halfway between 30 and 40 is 35.
+Q A bar reaches 18. Another reaches 11. The difference is… | 7 | 29 ~ 6 ~ 8 | 18 − 11 = 7.
+Q On a scale where each line is 10, a bar at the 3rd line shows… | 30 | 3 ~ 13 ~ 300 | 3 × 10 = 30.
+Q In a bar chart of favourite fruits, the tallest bar is mango. This means… | mango is the most popular | mango is the least popular ~ nobody likes mango ~ mango is cheapest | The tallest bar shows the most votes.
+Q A table shows Abuja 31°C and Jos 19°C. How much hotter is Abuja? | 12°C | 50°C ~ 11°C ~ 13°C | 31 − 19 = 12.
+Q Bars show 9, 6 and 4 votes. Total votes? | 19 | 18 ~ 15 ~ 20 | 9 + 6 + 4 = 19.
+Q Before reading a chart, you should first check the… | title, labels and scale | answer ~ colour only ~ last bar | They tell you what the chart shows.
+Q A bus timetable says 7:15, 7:45, 8:15. How often does the bus come? | every 30 minutes | every 15 minutes ~ every hour ~ every 45 minutes | Each time is 30 minutes after the last.
+Q Bars show 12 boys and 15 girls. How many more girls? | 3 | 27 ~ 5 ~ 2 | 15 − 12 = 3.
+# number-analogies
+P 3 : 9 as 5 : ? | 15 | 25 ~ 10 ~ 8 | Multiply by 3. | 5 × 3 = 15.
+P 2 : 4 as 9 : ? | 18 | 81 ~ 11 ~ 16 | Double. | 9 × 2 = 18.
+P 7 : 49 as 8 : ? | 64 | 56 ~ 16 ~ 72 | Square it. | 8 × 8 = 64.
+P 15 : 10 as 30 : ? | 25 | 20 ~ 35 ~ 15 | Subtract 5. | 30 − 5 = 25.
+P 20 : 5 as 36 : ? | 9 | 6 ~ 31 ~ 12 | Divide by 4. | 36 ÷ 4 = 9.
+P 6 : 13 as 10 : ? | 21 | 20 ~ 17 ~ 23 | Double, add 1. | 10 × 2 + 1 = 21.
+P 9 : 3 as 81 : ? | 9 | 27 ~ 3 ~ 18 | Square root. | √81 = 9.
+P 4 : 12 as 6 : ? | 18 | 14 ~ 24 ~ 36 | Multiply by 3. | 6 × 3 = 18.
+P 11 : 22 as 13 : ? | 26 | 24 ~ 15 ~ 39 | Double. | 13 × 2 = 26.
+P 2 : 8 as 3 : ? | 27 | 9 ~ 12 ~ 24 | Cube. | 3 × 3 × 3 = 27.
+Q 6 : 12 as 8 : ? | 16 | 14 ~ 10 ~ 64 | Double: 8 × 2 = 16.
+Q 4 : 16 as 9 : ? | 81 | 18 ~ 36 ~ 27 | Square: 9 × 9 = 81.
+Q 25 : 20 as 40 : ? | 35 | 30 ~ 32 ~ 45 | Subtract 5: 40 − 5 = 35.
+Q 18 : 6 as 45 : ? | 15 | 9 ~ 39 ~ 5 | Divide by 3: 45 ÷ 3 = 15.
+Q 2 : 5 as 7 : ? | 15 | 10 ~ 14 ~ 17 | Double, add 1: 7 × 2 + 1 = 15.
+Q 5 : 35 as 9 : ? | 63 | 45 ~ 81 ~ 54 | Multiply by 7: 9 × 7 = 63.
+Q 100 : 10 as 49 : ? | 7 | 4.9 ~ 9 ~ 39 | Square root: √49 = 7.
+Q 3 : 12 as 7 : ? | 28 | 21 ~ 16 ~ 49 | Multiply by 4: 7 × 4 = 28.
+# simple-operations-puzzles
+P What is 3 + 5 × 2? | 13 | 16 ~ 10 ~ 30 | × before +. | 5 × 2 = 10, then 3 + 10 = 13.
+P What is (3 + 5) × 2? | 16 | 13 ~ 10 ~ 11 | Brackets first. | 8 × 2 = 16.
+P If ● + ● = 18, what is ●? | 9 | 8 ~ 18 ~ 36 | Halve. | 18 ÷ 2 = 9.
+P If ◆ means “double then add 3”, what is 4 ◆? | 11 | 10 ~ 14 ~ 7 | Do it in order. | 4 × 2 = 8, 8 + 3 = 11.
+P 30 − 6 × 4 = ? | 6 | 96 ~ 24 ~ 120 | × first. | 6 × 4 = 24, 30 − 24 = 6.
+P 18 ÷ 3 + 4 = ? | 10 | 2 ~ 6 ~ 7 | ÷ first. | 18 ÷ 3 = 6, 6 + 4 = 10.
+P If ▲ × 3 = 21, what is ▲? | 7 | 6 ~ 18 ~ 63 | Divide. | 21 ÷ 3 = 7.
+P (10 − 4) × (2 + 1) = ? | 18 | 9 ~ 12 ~ 24 | Both brackets first. | 6 × 3 = 18.
+P If ★ = 4 and ★ + ■ = 10, what is ■? | 6 | 14 ~ 4 ~ 40 | Substitute. | 10 − 4 = 6.
+P 2 × 3 + 4 × 5 = ? | 26 | 50 ~ 70 ~ 45 | Both × first. | 6 + 20 = 26.
+Q What is 6 + 4 × 3? | 18 | 30 ~ 13 ~ 22 | 4 × 3 = 12, then 6 + 12 = 18.
+Q What is (6 + 4) × 3? | 30 | 18 ~ 13 ~ 24 | Brackets first: 10 × 3 = 30.
+Q If ■ + ■ + ■ = 24, what is ■? | 8 | 6 ~ 12 ~ 21 | 24 ÷ 3 = 8.
+Q If ♦ means “times 2 then take 1”, what is 6 ♦? | 11 | 12 ~ 10 ~ 13 | 6 × 2 = 12, 12 − 1 = 11.
+Q 25 − 15 ÷ 5 = ? | 22 | 2 ~ 20 ~ 8 | 15 ÷ 5 = 3, 25 − 3 = 22.
+Q 8 × 2 − 3 × 4 = ? | 4 | 52 ~ 16 ~ 12 | 16 − 12 = 4.
+Q If ● = 5 and ● × ▲ = 35, what is ▲? | 7 | 30 ~ 40 ~ 5 | 35 ÷ 5 = 7.
+Q 40 ÷ (2 + 3) = ? | 8 | 23 ~ 20 ~ 5 | Brackets first: 40 ÷ 5 = 8.
+# number-machines-and-codes
+P Rule: ×3 − 1. Input 5 gives… | 14 | 15 ~ 12 ~ 16 | Do × first. | 5 × 3 = 15, 15 − 1 = 14.
+P 1 → 3, 2 → 5, 3 → 7. What is the rule? | ×2 + 1 | +2 ~ ×3 ~ +3 | Test every pair. | 1×2+1 = 3, 2×2+1 = 5, 3×2+1 = 7.
+P If A = 1, B = 2, … what does 3 1 20 spell? | CAT | BAT ~ CAR ~ COT | C = 3, A = 1, T = 20. | 3-1-20 = CAT.
+P A machine multiplies by 4. The output is 36. The input was… | 9 | 32 ~ 40 ~ 144 | Work backwards. | 36 ÷ 4 = 9.
+P Rule: +5 then ×2. Input 3 gives… | 16 | 11 ~ 13 ~ 10 | In order. | 3 + 5 = 8, 8 × 2 = 16.
+P If A = 1, what number is the letter J? | 10 | 9 ~ 11 ~ 12 | Count A to J. | J is the 10th letter.
+P A machine subtracts 8. The output is 15. The input was… | 23 | 7 ~ 15 ~ 22 | Add 8 back. | 15 + 8 = 23.
+P Rule: ÷3 + 2. Input 27 gives… | 11 | 9 ~ 7 ~ 81 | ÷ first. | 27 ÷ 3 = 9, 9 + 2 = 11.
+P In a code each letter moves 1 forward (A→B). What is “DOG” in code? | EPH | CNF ~ DOG ~ FQI | Shift each by 1. | D→E, O→P, G→H.
+P If A = 1, B = 2, what is the total for “BAD”? | 7 | 6 ~ 8 ~ 5 | 2 + 1 + 4. | B=2, A=1, D=4: 7.
+Q Rule: ×4 + 2. Input 5 gives… | 22 | 20 ~ 24 ~ 11 | 5 × 4 = 20, 20 + 2 = 22.
+Q 1 → 5, 2 → 8, 3 → 11. What is the rule? | ×3 + 2 | +4 ~ ×5 ~ +3 | 1×3+2 = 5, 2×3+2 = 8, 3×3+2 = 11.
+Q If A = 1, B = 2, … what does 4 15 7 spell? | DOG | DIG ~ BOG ~ COG | D = 4, O = 15, G = 7.
+Q A machine adds 12. The output is 30. The input was… | 18 | 42 ~ 12 ~ 28 | 30 − 12 = 18.
+Q Rule: −4 then ×3. Input 10 gives… | 18 | 26 ~ 30 ~ 6 | 10 − 4 = 6, 6 × 3 = 18.
+Q If A = 1, what number is the letter T? | 20 | 19 ~ 21 ~ 18 | T is the 20th letter.
+Q In a code each letter moves 2 forward (A→C). What is “BAG” in code? | DCI | CBH ~ ZYE ~ DBI | B→D, A→C, G→I.
+Q A machine doubles, then adds 5. The output is 25. The input was… | 10 | 15 ~ 20 ~ 12 | Undo: 25 − 5 = 20, 20 ÷ 2 = 10.
+# fractions-decimals-and-percentages
+P 0.5 as a percentage is… | 50% | 5% ~ 0.5% ~ 500% | × 100. | 0.5 × 100 = 50%.
+P ¾ as a decimal is… | 0.75 | 0.34 ~ 0.3 ~ 7.5 | 3 ÷ 4. | 3 ÷ 4 = 0.75.
+P Which is largest: 0.6, 55%, ½ or 0.45? | 0.6 | 55% ~ ½ ~ 0.45 | Change all to decimals. | 0.6 > 0.55 > 0.5 > 0.45.
+P 20% as a fraction in simplest form is… | ⅕ | ⅖ ~ ¼ ~ 2/100 | 20/100 simplified. | 20/100 = ⅕.
+P Which is equal to ½? | 0.5 | 0.2 ~ 0.12 ~ 5% | Half. | ½ = 0.5 = 50%.
+P 10% of 200 is… | 20 | 10 ~ 2 ~ 200 | 10% = divide by 10. | 200 ÷ 10 = 20.
+P ⅒ as a percentage is… | 10% | 1% ~ 0.1% ~ 100% | 1 ÷ 10 × 100. | ⅒ = 10%.
+P 0.25 is the same as… | ¼ | ½ ~ ⅕ ~ ⅖ | Quarter. | 0.25 = ¼.
+P Which is smallest: ⅓, 0.3, 35% or 0.4? | 0.3 | ⅓ ~ 35% ~ 0.4 | ⅓ ≈ 0.33. | 0.3 is the smallest.
+P 50% of 90 is… | 45 | 50 ~ 40 ~ 90 | Half. | 90 ÷ 2 = 45.
+Q 0.25 as a percentage is… | 25% | 2.5% ~ 0.25% ~ 250% | 0.25 × 100 = 25%.
+Q ⅗ as a decimal is… | 0.6 | 0.35 ~ 0.53 ~ 3.5 | 3 ÷ 5 = 0.6.
+Q Which is largest: ⅔, 0.6, 65% or 0.55? | ⅔ | 0.6 ~ 65% ~ 0.55 | ⅔ ≈ 0.667, the largest.
+Q 75% as a fraction in simplest form is… | ¾ | ⅗ ~ 7/5 ~ ⅞ | 75/100 = ¾.
+Q Which is equal to ⅕? | 0.2 | 0.5 ~ 0.15 ~ 5% | 1 ÷ 5 = 0.2.
+Q 25% of 80 is… | 20 | 25 ~ 40 ~ 16 | 80 ÷ 4 = 20.
+Q 0.9 as a fraction is… | 9⁄10 | 9⁄100 ~ 1⁄9 ~ 90⁄10 | 0.9 = 9 tenths.
+Q 1% of 500 is… | 5 | 50 ~ 1 ~ 0.5 | 500 ÷ 100 = 5.
+# ratio-and-proportion
+P Simplify 4 : 10. | 2 : 5 | 1 : 5 ~ 4 : 5 ~ 2 : 10 | Divide both by 2. | 4 : 10 = 2 : 5.
+P Share 20 in the ratio 1 : 3. The smaller share is… | 5 | 15 ~ 4 ~ 10 | 4 parts in total. | 20 ÷ 4 = 5.
+P If 3 pens cost ₦150, 5 pens cost… | ₦250 | ₦200 ~ ₦300 ~ ₦750 | Find one first. | ₦50 each, so 5 × 50 = ₦250.
+P A recipe for 4 uses 2 cups of flour. For 8 people use… | 4 cups | 2 cups ~ 6 cups ~ 8 cups | Double the people. | Double: 4 cups.
+P Boys : girls = 1 : 2 in a group of 12. Number of boys: | 4 | 8 ~ 6 ~ 3 | 3 parts. | 12 ÷ 3 = 4 boys.
+P Simplify 12 : 18. | 2 : 3 | 3 : 4 ~ 4 : 6 ~ 6 : 9 | Divide by 6. | 12 : 18 = 2 : 3.
+P 2 kg of rice costs ₦1,600. How much does 1 kg cost? | ₦800 | ₦3,200 ~ ₦1,600 ~ ₦400 | Halve. | 1,600 ÷ 2 = 800.
+P Share ₦60 in the ratio 2 : 1. The larger share is… | ₦40 | ₦20 ~ ₦30 ~ ₦50 | 3 parts of ₦20. | 2 × 20 = ₦40.
+P A car uses 1 litre per 12 km. How far on 5 litres? | 60 km | 17 km ~ 50 km ~ 72 km | Multiply. | 5 × 12 = 60 km.
+P Red : blue beads = 3 : 1. If there are 9 red beads, how many blue? | 3 | 1 ~ 9 ~ 12 | 3 red for every 1 blue. | 9 ÷ 3 = 3.
+Q Simplify 8 : 12. | 2 : 3 | 4 : 6 ~ 1 : 2 ~ 3 : 4 | Divide both by 4.
+Q Share 40 in the ratio 3 : 5. The larger share is… | 25 | 15 ~ 20 ~ 24 | 8 parts of 5: 5 × 5 = 25.
+Q If 5 mangoes cost ₦250, 8 mangoes cost… | ₦400 | ₦350 ~ ₦500 ~ ₦2,000 | ₦50 each: 8 × 50 = ₦400.
+Q A recipe for 3 uses 6 eggs. For 9 people use… | 18 eggs | 12 eggs ~ 9 eggs ~ 27 eggs | 3 times the people: 18 eggs.
+Q Boys : girls = 3 : 4 in a class of 28. Number of boys: | 12 | 16 ~ 7 ~ 21 | 7 parts of 4: 3 × 4 = 12.
+Q Simplify 15 : 25. | 3 : 5 | 5 : 3 ~ 1 : 5 ~ 3 : 4 | Divide both by 5.
+Q 4 workers finish a job in 6 days. At the same rate, 8 workers take… | 3 days | 12 days ~ 6 days ~ 2 days | Twice the workers, half the time.
+Q Share ₦90 in the ratio 1 : 2. The smaller share is… | ₦30 | ₦45 ~ ₦60 ~ ₦10 | 3 parts of ₦30.
+# symbols-and-unknowns
+P □ + 7 = 19. □ = | 12 | 26 ~ 13 ~ 11 | Subtract 7. | 19 − 7 = 12.
+P 4 × y = 36. y = | 9 | 8 ~ 32 ~ 40 | Divide by 4. | 36 ÷ 4 = 9.
+P ● + ● + ● + ● = 20. ● = | 5 | 4 ~ 16 ~ 80 | Divide by 4. | 20 ÷ 4 = 5.
+P a = 5, b = 2. a × b − 3 = | 7 | 10 ~ 4 ~ 13 | Substitute. | 5 × 2 = 10, 10 − 3 = 7.
+P 3n − 2 = 13. n = | 5 | 4 ~ 6 ~ 3 | Add 2, then divide by 3. | 15 ÷ 3 = 5.
+P x ÷ 6 = 7. x = | 42 | 13 ~ 1 ~ 36 | Multiply. | 7 × 6 = 42.
+P If ▲ = 3, what is ▲ × ▲ + 1? | 10 | 7 ~ 9 ~ 12 | Square then add. | 9 + 1 = 10.
+P 2p + 5 = 17. p = | 6 | 11 ~ 7 ~ 5 | Subtract 5, then halve. | 12 ÷ 2 = 6.
+P m − 8 = 8. m = | 16 | 0 ~ 8 ~ 64 | Add 8. | 8 + 8 = 16.
+P ■ + ■ = 14 and ■ + ● = 10. ● = | 3 | 7 ~ 4 ~ 10 | Find ■ first. | ■ = 7, so ● = 3.
+Q □ + 13 = 30. □ = | 17 | 43 ~ 27 ~ 13 | 30 − 13 = 17.
+Q 6 × y = 48. y = | 8 | 7 ~ 42 ~ 54 | 48 ÷ 6 = 8.
+Q ▲ + ▲ + ▲ + ▲ + ▲ = 35. ▲ = | 7 | 5 ~ 30 ~ 175 | 35 ÷ 5 = 7.
+Q a = 6, b = 4. a + b × 2 = | 14 | 20 ~ 12 ~ 16 | 4 × 2 = 8, then 6 + 8 = 14.
+Q 4n + 3 = 23. n = | 5 | 6 ~ 4 ~ 20 | 23 − 3 = 20, 20 ÷ 4 = 5.
+Q x ÷ 5 = 9. x = | 45 | 14 ~ 4 ~ 40 | 9 × 5 = 45.
+Q ● × ● = 49. ● = | 7 | 6 ~ 8 ~ 24.5 | 7 × 7 = 49.
+Q 3k − 4 = 11. k = | 5 | 7 ~ 3 ~ 15 | 11 + 4 = 15, 15 ÷ 3 = 5.
+# spatial-reasoning
+P A quarter turn is… | 90° | 180° ~ 45° ~ 360° | A right angle. | A quarter turn is 90°.
+P The mirror image of “d” in a vertical mirror is… | b | p ~ q ~ d | Flip left to right. | d flips to b.
+P A cube has how many edges? | 12 | 6 ~ 8 ~ 4 | Count lines. | A cube has 12 edges.
+P A cube has how many corners (vertices)? | 8 | 6 ~ 12 ~ 4 | Count points. | A cube has 8 vertices.
+P Three quarter turns clockwise equal one quarter turn… | anticlockwise | clockwise ~ upside down ~ forward | 270° vs 90°. | 270° clockwise = 90° anticlockwise.
+P How many squares are in the net of a cube? | 6 | 4 ~ 5 ~ 8 | One per face. | A cube net has 6 squares.
+P The mirror image of “p” in a vertical mirror is… | q | b ~ d ~ p | Flip left to right. | p flips to q.
+P A triangular prism has how many faces? | 5 | 6 ~ 3 ~ 4 | 2 triangles + 3 rectangles. | 2 + 3 = 5 faces.
+P An arrow pointing right turns 180°. It points… | left | right ~ up ~ down | Half turn. | Opposite of right is left.
+P A cylinder has how many flat faces? | 2 | 1 ~ 3 ~ 0 | Top and bottom. | Two circles.
+Q A three-quarter turn is… | 270° | 90° ~ 180° ~ 360° | 3 × 90° = 270°.
+Q The mirror image of “q” in a vertical mirror is… | p | b ~ d ~ q | q flips to p.
+Q A triangular-based pyramid has how many faces? | 4 | 3 ~ 5 ~ 6 | Four triangles.
+Q How many degrees is three-quarters of a turn? | 270° | 90° ~ 180° ~ 360° | 3 × 90°.
+Q A square-based pyramid has how many faces? | 5 | 4 ~ 6 ~ 8 | 1 square + 4 triangles = 5.
+Q An arrow pointing up turns 90° clockwise. It points… | right | left ~ down ~ up | Up → right is a quarter turn clockwise.
+Q A cuboid has how many faces? | 6 | 4 ~ 8 ~ 12 | A cuboid has 6 faces.
+Q How many edges does a square-based pyramid have? | 8 | 5 ~ 6 ~ 12 | 4 round the base + 4 to the top = 8.
+# speed-distance-and-time
+P A car at 60 km/h for 2 hours travels… | 120 km | 30 km ~ 62 km ~ 180 km | Distance = speed × time. | 60 × 2 = 120 km.
+P A runner covers 20 km in 4 hours. Speed: | 5 km/h | 80 km/h ~ 16 km/h ~ 24 km/h | Speed = distance ÷ time. | 20 ÷ 4 = 5 km/h.
+P How long to drive 150 km at 50 km/h? | 3 hours | 2 hours ~ 100 hours ~ 4 hours | Time = distance ÷ speed. | 150 ÷ 50 = 3 hours.
+P A bus at 40 km/h for 30 minutes travels… | 20 km | 40 km ~ 80 km ~ 10 km | 30 min = ½ hour. | 40 × ½ = 20 km.
+P Which is faster: 60 km/h or 1 km per minute? | they are the same | 60 km/h ~ 1 km per minute ~ neither moves | 1 km/min × 60. | 1 km/min = 60 km/h.
+P A cyclist rides 45 km in 3 hours. Speed: | 15 km/h | 135 km/h ~ 42 km/h ~ 48 km/h | Divide. | 45 ÷ 3 = 15.
+P Walking at 6 km/h, how far in 2 hours? | 12 km | 3 km ~ 8 km ~ 4 km | Multiply. | 6 × 2 = 12.
+P How long to walk 10 km at 5 km/h? | 2 hours | 50 hours ~ 5 hours ~ 15 hours | Divide. | 10 ÷ 5 = 2 hours.
+P A train goes 300 km in 5 hours. Speed: | 60 km/h | 1,500 km/h ~ 305 km/h ~ 50 km/h | Divide. | 300 ÷ 5 = 60.
+P A car at 80 km/h for 1½ hours travels… | 120 km | 80 km ~ 160 km ~ 100 km | 80 + 40. | 80 × 1.5 = 120 km.
+Q A lorry at 40 km/h for 3 hours travels… | 120 km | 43 km ~ 13 km ~ 160 km | 40 × 3 = 120 km.
+Q A boat goes 36 km in 3 hours. Speed: | 12 km/h | 108 km/h ~ 33 km/h ~ 39 km/h | 36 ÷ 3 = 12 km/h.
+Q How long to travel 240 km at 60 km/h? | 4 hours | 3 hours ~ 180 hours ~ 6 hours | 240 ÷ 60 = 4 hours.
+Q Walking at 4 km/h for 15 minutes covers… | 1 km | 4 km ~ 60 km ~ 2 km | 15 min = ¼ hour; 4 × ¼ = 1 km.
+Q Which unit is a unit of speed? | m/s | kg ~ cm² ~ litres | Metres per second measures speed.
+Q A car travels 90 km in 1½ hours. Its speed is… | 60 km/h | 90 km/h ~ 135 km/h ~ 45 km/h | 90 ÷ 1.5 = 60 km/h.
+Q Two towns are 100 km apart. At 50 km/h the trip takes… | 2 hours | 5 hours ~ 50 hours ~ 150 hours | 100 ÷ 50 = 2 hours.
+Q A cyclist rides at 20 km/h for 2½ hours. Distance? | 50 km | 40 km ~ 45 km ~ 22.5 km | 20 × 2.5 = 50 km.

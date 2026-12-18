@@ -1,0 +1,488 @@
+{
+  "slug": "data-science",
+  "title": "Data Science",
+  "status": "full",
+  "coming_later": [
+    "Interactive labs in the browser with automatic checks",
+    "Projects with rubric review and portfolio",
+    "Verifiable course certificate"
+  ],
+  "modules": [
+    {
+      "code": "data-and-questions",
+      "title": "Data and questions",
+      "summary": "Asking answerable questions and finding suitable, ethical data.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Start with a question",
+          "body": [
+            "Data science turns data into answers. Start with a clear question (“Which day has the longest canteen queue?”), then find data that can answer it.",
+            "Data types: numerical (continuous or discrete) and categorical. Tidy data has one row per observation and one column per variable."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Ask a good question",
+        "steps": [
+          "Write three questions about your school you could answer with data.",
+          "For one, list the columns you would need.",
+          "Collect 20 rows of data (with permission, no personal details)."
+        ],
+        "check": "A clear question, a column plan and 20 tidy rows."
+      },
+      "quiz": [
+        {
+          "q": "Data science should start with…",
+          "options": [
+            "A random dataset",
+            "A machine learning model",
+            "A clear question",
+            "A big chart"
+          ],
+          "answer": 2,
+          "explain": "Purpose first."
+        },
+        {
+          "q": "“Favourite subject” is which type of data?",
+          "options": [
+            "Categorical",
+            "Continuous",
+            "Discrete numerical",
+            "Time"
+          ],
+          "answer": 0,
+          "explain": "Categories."
+        },
+        {
+          "q": "In tidy data each row is…",
+          "options": [
+            "A chart",
+            "Empty",
+            "One observation",
+            "One variable"
+          ],
+          "answer": 2,
+          "explain": "Rows = observations."
+        }
+      ]
+    },
+    {
+      "code": "python-for-data-pandas",
+      "title": "Python for data (pandas)",
+      "summary": "Loading, exploring and summarising data with Python and pandas.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "DataFrames",
+          "body": [
+            "pandas loads tables into a DataFrame. Use head() to preview, describe() for summaries, filter rows with conditions and group with groupby()."
+          ],
+          "code": "import pandas as pd\ndf = pd.read_csv(\"scores.csv\")\nprint(df.head())\nprint(df[\"score\"].mean())\nprint(df[df[\"score\"] >= 70])\nprint(df.groupby(\"class\")[\"score\"].mean())"
+        }
+      ],
+      "challenge": {
+        "title": "Explore scores",
+        "steps": [
+          "Load the practice scores.csv.",
+          "Find the mean score and the highest score.",
+          "Show the average for each class."
+        ],
+        "check": "Correct mean, maximum and per-class averages."
+      },
+      "quiz": [
+        {
+          "q": "pandas stores tables in a…",
+          "options": [
+            "Image",
+            "Function",
+            "DataFrame",
+            "Dictionary only"
+          ],
+          "answer": 2,
+          "explain": "Rows and columns."
+        },
+        {
+          "q": "df.head() shows…",
+          "options": [
+            "The first rows",
+            "The last rows",
+            "Column types only",
+            "A chart"
+          ],
+          "answer": 0,
+          "explain": "Preview."
+        },
+        {
+          "q": "Average score per class uses…",
+          "options": [
+            "drop()",
+            "to_csv()",
+            "groupby(\"class\")",
+            "sort_values only"
+          ],
+          "answer": 2,
+          "explain": "Group then aggregate."
+        }
+      ]
+    },
+    {
+      "code": "cleaning-data",
+      "title": "Cleaning data",
+      "summary": "Handling missing values, duplicates and errors in real data.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Fixing messy data",
+          "body": [
+            "Real data has missing values, duplicates, typos and wrong types. Find them with isna(), duplicated() and value_counts().",
+            "Decide carefully: drop, fill (e.g. with the median) or fix. Record every change so the work can be repeated."
+          ],
+          "code": "df = df.drop_duplicates()\ndf[\"age\"] = pd.to_numeric(df[\"age\"], errors=\"coerce\")\ndf[\"age\"] = df[\"age\"].fillna(df[\"age\"].median())\ndf[\"state\"] = df[\"state\"].str.strip().str.title()"
+        }
+      ],
+      "challenge": {
+        "title": "Clean the survey",
+        "steps": [
+          "Load the messy survey file.",
+          "Remove duplicates, fix the state names and fill missing ages.",
+          "Write a cleaning log of each step."
+        ],
+        "check": "A clean dataset and a step-by-step cleaning log."
+      },
+      "quiz": [
+        {
+          "q": "Which finds missing values?",
+          "options": [
+            "mean()",
+            "isna()",
+            "head()",
+            "plot()"
+          ],
+          "answer": 1,
+          "explain": "Is NA."
+        },
+        {
+          "q": "Filling missing ages with the median is useful because…",
+          "options": [
+            "It is always zero",
+            "It deletes rows",
+            "It is random",
+            "It is not pulled by extreme values"
+          ],
+          "answer": 3,
+          "explain": "Robust."
+        },
+        {
+          "q": "Why keep a cleaning log?",
+          "options": [
+            "To hide errors",
+            "So others can repeat your steps",
+            "To make files larger",
+            "It is decoration"
+          ],
+          "answer": 1,
+          "explain": "Reproducibility."
+        }
+      ]
+    },
+    {
+      "code": "visualisation",
+      "title": "Visualisation",
+      "summary": "Charts with matplotlib that reveal patterns honestly.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Choosing charts",
+          "body": [
+            "Bar charts compare categories; line charts show change over time; histograms show distributions; scatter plots show relationships.",
+            "Label axes with units, add a clear title, start bar axes at zero and use colour with purpose."
+          ],
+          "code": "import matplotlib.pyplot as plt\ndf.groupby(\"class\")[\"score\"].mean().plot(kind=\"bar\")\nplt.title(\"Average score by class\")\nplt.ylabel(\"Score (%)\")\nplt.show()"
+        }
+      ],
+      "challenge": {
+        "title": "Tell it with a chart",
+        "steps": [
+          "Make a bar chart of average score by class.",
+          "Make a histogram of all scores.",
+          "Write one sentence that each chart shows."
+        ],
+        "check": "Two correctly labelled charts with one insight each."
+      },
+      "quiz": [
+        {
+          "q": "To show change over time use a…",
+          "options": [
+            "Table only",
+            "Line chart",
+            "Pie chart",
+            "Histogram"
+          ],
+          "answer": 1,
+          "explain": "Trend."
+        },
+        {
+          "q": "A scatter plot shows…",
+          "options": [
+            "Only categories",
+            "One number",
+            "Text",
+            "The relationship between two variables"
+          ],
+          "answer": 3,
+          "explain": "x against y."
+        },
+        {
+          "q": "Bar chart axes should usually start at…",
+          "options": [
+            "100",
+            "Zero",
+            "The smallest value",
+            "Any number"
+          ],
+          "answer": 1,
+          "explain": "Avoid exaggeration."
+        }
+      ]
+    },
+    {
+      "code": "statistics",
+      "title": "Statistics",
+      "summary": "Averages, spread, correlation and simple hypothesis testing.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Summarising data",
+          "body": [
+            "Centre: mean, median, mode. Spread: range, interquartile range, standard deviation.",
+            "Correlation (from −1 to +1) measures how two variables move together, but correlation is not causation."
+          ],
+          "code": "print(df[\"score\"].median())\nprint(df[\"score\"].std())\nprint(df[\"study_hours\"].corr(df[\"score\"]))"
+        }
+      ],
+      "challenge": {
+        "title": "Study hours and scores",
+        "steps": [
+          "Compute the mean, median and standard deviation of scores.",
+          "Find the correlation between study hours and scores.",
+          "Explain one reason the link might not be causal."
+        ],
+        "check": "Correct statistics and a sensible explanation of correlation versus causation."
+      },
+      "quiz": [
+        {
+          "q": "The middle value of sorted data is the…",
+          "options": [
+            "Mode",
+            "Range",
+            "Median",
+            "Mean"
+          ],
+          "answer": 2,
+          "explain": "Middle."
+        },
+        {
+          "q": "A correlation of −0.9 shows…",
+          "options": [
+            "A strong negative relationship",
+            "No relationship",
+            "A weak positive one",
+            "Causation"
+          ],
+          "answer": 0,
+          "explain": "Close to −1."
+        },
+        {
+          "q": "Correlation does not prove…",
+          "options": [
+            "A pattern",
+            "A number",
+            "Causation",
+            "A relationship"
+          ],
+          "answer": 2,
+          "explain": "Other factors may explain it."
+        }
+      ]
+    },
+    {
+      "code": "intro-to-machine-learning",
+      "title": "Intro to machine learning",
+      "summary": "Training and evaluating a first prediction model.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Learning from examples",
+          "body": [
+            "Supervised learning learns from labelled examples to predict labels (classification) or numbers (regression). Unsupervised learning finds groups (clustering).",
+            "Split data into training and test sets; judge the model on test data it has never seen to avoid overfitting."
+          ],
+          "code": "from sklearn.model_selection import train_test_split\nfrom sklearn.linear_model import LinearRegression\nX_train, X_test, y_train, y_test = train_test_split(df[[\"study_hours\"]], df[\"score\"], test_size=0.2)\nmodel = LinearRegression().fit(X_train, y_train)\nprint(model.score(X_test, y_test))"
+        }
+      ],
+      "challenge": {
+        "title": "Predict a score",
+        "steps": [
+          "Split the data 80/20.",
+          "Train a linear regression on study hours.",
+          "Report the test score and one limitation."
+        ],
+        "check": "A trained model, its test score and a stated limitation."
+      },
+      "quiz": [
+        {
+          "q": "Predicting a number such as a score is…",
+          "options": [
+            "Cleaning",
+            "Regression",
+            "Classification",
+            "Clustering"
+          ],
+          "answer": 1,
+          "explain": "Continuous output."
+        },
+        {
+          "q": "Why keep a test set?",
+          "options": [
+            "To train faster",
+            "To hide data",
+            "To make charts",
+            "To check the model on unseen data"
+          ],
+          "answer": 3,
+          "explain": "Fair evaluation."
+        },
+        {
+          "q": "A model that memorises training data but fails on new data is…",
+          "options": [
+            "Sampling",
+            "Overfitting",
+            "Underfitting",
+            "Cleaning"
+          ],
+          "answer": 1,
+          "explain": "Too specific."
+        }
+      ]
+    },
+    {
+      "code": "ethics-and-privacy",
+      "title": "Ethics and privacy",
+      "summary": "Privacy, consent and fairness when working with people’s data.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Responsible data",
+          "body": [
+            "Collect only what you need, get consent, anonymise personal data and store it securely. Nigeria’s Data Protection Act 2023 protects personal data.",
+            "Biased data gives biased results; check who is missing from your data and how a decision could harm people."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Ethics review",
+        "steps": [
+          "Take your project dataset.",
+          "List the personal data it holds and how to remove or protect it.",
+          "Name one group that might be under-represented and the effect."
+        ],
+        "check": "A short ethics review covering privacy, consent and bias."
+      },
+      "quiz": [
+        {
+          "q": "Removing names and identifiers from data is…",
+          "options": [
+            "Regression",
+            "Sampling",
+            "Anonymisation",
+            "Visualisation"
+          ],
+          "answer": 2,
+          "explain": "Protect identity."
+        },
+        {
+          "q": "Nigeria’s main data protection law is the…",
+          "options": [
+            "Data Protection Act 2023",
+            "Cybercrimes Act only",
+            "Companies Act",
+            "Electoral Act"
+          ],
+          "answer": 0,
+          "explain": "NDPA 2023."
+        },
+        {
+          "q": "If a group is missing from training data, the model may be…",
+          "options": [
+            "Unaffected",
+            "Faster",
+            "Biased against them",
+            "More accurate for them"
+          ],
+          "answer": 2,
+          "explain": "Unrepresentative data."
+        }
+      ]
+    },
+    {
+      "code": "capstone",
+      "title": "Capstone",
+      "summary": "An end-to-end analysis project presented as a short report.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Your data story",
+          "body": [
+            "Pick a question, gather or choose an open dataset, clean it, analyse it, visualise it and present findings with limitations.",
+            "Share a notebook with clear headings and a one-page summary for a non-technical reader."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Capstone project",
+        "steps": [
+          "Write your question and data source.",
+          "Clean and analyse the data with at least two charts.",
+          "Present three findings, one limitation and one recommendation."
+        ],
+        "check": "A complete notebook and a one-page summary with findings, a limitation and a recommendation."
+      },
+      "quiz": [
+        {
+          "q": "A good capstone summary is written for…",
+          "options": [
+            "A non-technical reader",
+            "Only programmers",
+            "Nobody",
+            "The computer"
+          ],
+          "answer": 0,
+          "explain": "Clear communication."
+        },
+        {
+          "q": "Stating limitations shows…",
+          "options": [
+            "Bad analysis",
+            "Nothing",
+            "Honesty about what the data can tell",
+            "Weakness to hide"
+          ],
+          "answer": 2,
+          "explain": "Good practice."
+        },
+        {
+          "q": "The first step of the project is…",
+          "options": [
+            "Writing the question",
+            "Making charts",
+            "Training a model",
+            "Presenting"
+          ],
+          "answer": 0,
+          "explain": "Purpose first."
+        }
+      ]
+    }
+  ]
+}

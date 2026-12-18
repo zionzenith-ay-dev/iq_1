@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="t d">
+  <title id="t">How an HTML page is built</title>
+  <desc id="d">An html element holds a head and a body. The head holds the title and links to CSS. The body holds what you see: a header with an h1, a main area with paragraphs and images, and a footer.</desc>
+  <rect width="640" height="400" fill="#ffffff"/>
+  <g font-family="Consolas, Menlo, monospace" font-size="16" font-weight="700">
+    <rect x="20" y="20" width="600" height="360" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+    <text x="36" y="46" fill="#5b21b6">&lt;html&gt;</text>
+    <rect x="40" y="60" width="240" height="300" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+    <text x="56" y="86" fill="#075985">&lt;head&gt;</text>
+    <rect x="58" y="102" width="204" height="40" rx="8" fill="#ffffff" stroke="#0284c7"/><text x="72" y="128" fill="#075985">&lt;title&gt;</text>
+    <rect x="58" y="154" width="204" height="40" rx="8" fill="#ffffff" stroke="#0284c7"/><text x="72" y="180" fill="#075985">&lt;link&gt; CSS</text>
+    <rect x="58" y="206" width="204" height="40" rx="8" fill="#ffffff" stroke="#0284c7"/><text x="72" y="232" fill="#075985">&lt;meta&gt;</text>
+    <text x="56" y="290" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#374151">Not shown on the page:</text>
+    <text x="56" y="310" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#374151">facts about the page.</text>
+    <rect x="300" y="60" width="300" height="300" rx="10" fill="#fdf2f8" stroke="#db2777" stroke-width="2"/>
+    <text x="316" y="86" fill="#9d174d">&lt;body&gt;</text>
+    <rect x="318" y="100" width="264" height="52" rx="8" fill="#ffffff" stroke="#db2777"/><text x="332" y="124" fill="#9d174d">&lt;header&gt;</text><text x="332" y="144" font-size="14" fill="#9d174d">&lt;h1&gt; Big title</text>
+    <rect x="318" y="164" width="264" height="120" rx="8" fill="#ffffff" stroke="#db2777"/><text x="332" y="188" fill="#9d174d">&lt;main&gt;</text>
+    <text x="332" y="214" font-size="14" fill="#9d174d">&lt;h2&gt; Section</text><text x="332" y="238" font-size="14" fill="#9d174d">&lt;p&gt; Paragraph</text><text x="332" y="262" font-size="14" fill="#9d174d">&lt;img&gt; Picture</text>
+    <rect x="318" y="296" width="264" height="44" rx="8" fill="#ffffff" stroke="#db2777"/><text x="332" y="324" fill="#9d174d">&lt;footer&gt;</text>
+  </g>
+</svg>

@@ -1,0 +1,196 @@
+{
+ "slug": "lesson-planning-that-works",
+ "title": "Lesson Planning that Works",
+ "audience": "educators",
+ "category": "ed-productivity",
+ "hours": 3,
+ "summary": "Plan clear, engaging lessons in less time with a simple, repeatable structure.",
+ "status": "published",
+ "outcomes": [
+  "Write measurable lesson objectives",
+  "Structure lessons with I do / we do / you do",
+  "Plan for different abilities quickly"
+ ],
+ "modules": [
+  {
+   "title": "Start with the objective",
+   "minutes": 12,
+   "summary": "A lesson plan starts with what learners will know or be able to do by the end — and how you will check.",
+   "key_points": [
+    "Write objectives with action verbs: solve, explain, compare, write.",
+    "Link each objective to the curriculum or exam specification.",
+    "Decide how you will check the objective at the end (exit ticket, task).",
+    "Share the objective with learners in simple words."
+   ],
+   "activity": "Rewrite tomorrow's lesson objective so it starts with an action verb and includes how you will check it.",
+   "reflection": "Could a visitor tell what your learners should learn today from your board?",
+   "quiz": [
+    {
+     "q": "Which is a measurable objective?",
+     "options": [
+      "Understand fractions",
+      "Add two fractions with different denominators",
+      "Learn about fractions"
+     ],
+     "answer": 1,
+     "why": "It names an observable action."
+    },
+    {
+     "q": "Objectives should be linked to…",
+     "options": [
+      "The curriculum or specification",
+      "The textbook cover",
+      "Nothing"
+     ],
+     "answer": 0,
+     "why": "Alignment keeps teaching on track."
+    },
+    {
+     "q": "How do you know an objective was met?",
+     "options": [
+      "Plan a check at the end",
+      "Hope",
+      "Ask if learners understood"
+     ],
+     "answer": 0,
+     "why": "Evidence beats assumption."
+    }
+   ]
+  },
+  {
+   "title": "I do, we do, you do",
+   "minutes": 12,
+   "summary": "Gradual release moves learners from watching to independent work with support in between.",
+   "key_points": [
+    "I do: model and think aloud with a worked example.",
+    "We do: solve together, asking learners for each step.",
+    "You do: learners practise alone or in pairs while you circulate.",
+    "Check understanding before moving from one stage to the next."
+   ],
+   "activity": "Plan a 40-minute lesson with timings for each of the three stages.",
+   "reflection": "Which stage do you usually rush, and what happens when you do?",
+   "quiz": [
+    {
+     "q": "In the 'I do' stage, the teacher…",
+     "options": [
+      "Models and thinks aloud",
+      "Marks books",
+      "Lets learners work alone"
+     ],
+     "answer": 0,
+     "why": "Modelling shows how experts think."
+    },
+    {
+     "q": "'We do' means…",
+     "options": [
+      "Learners and teacher solve together",
+      "Group punishment",
+      "Homework"
+     ],
+     "answer": 0,
+     "why": "Guided practice builds confidence."
+    },
+    {
+     "q": "Before moving to 'you do' you should…",
+     "options": [
+      "Check understanding",
+      "Give a test",
+      "Change topic"
+     ],
+     "answer": 0,
+     "why": "Independent work needs a secure base."
+    }
+   ]
+  },
+  {
+   "title": "Planning for different learners",
+   "minutes": 12,
+   "summary": "Every class has a range of learners. Simple planned adjustments help all of them succeed.",
+   "key_points": [
+    "Plan a core task for everyone, plus support and stretch versions.",
+    "Use scaffolds: sentence starters, worked examples, word banks.",
+    "Group learners flexibly for part of the lesson.",
+    "Plan for learners with special educational needs from the start, not as an afterthought."
+   ],
+   "activity": "Take one task and write a supported version and a stretch version.",
+   "reflection": "Which learners in your class are not challenged enough?",
+   "quiz": [
+    {
+     "q": "A scaffold is…",
+     "options": [
+      "Temporary support such as a worked example",
+      "A punishment",
+      "Extra homework"
+     ],
+     "answer": 0,
+     "why": "Scaffolds are removed as learners improve."
+    },
+    {
+     "q": "Stretch tasks are for…",
+     "options": [
+      "Learners ready for more challenge",
+      "Learners who misbehave",
+      "Nobody"
+     ],
+     "answer": 0,
+     "why": "Everyone deserves challenge."
+    },
+    {
+     "q": "Planning for SEN should happen…",
+     "options": [
+      "From the start",
+      "Only after problems appear",
+      "Never"
+     ],
+     "answer": 0,
+     "why": "Inclusive planning prevents barriers."
+    }
+   ]
+  },
+  {
+   "title": "Plan faster with templates and EdNet",
+   "minutes": 12,
+   "summary": "A short template and a resource bank make good planning quick and consistent.",
+   "key_points": [
+    "Use a one-page template: objective, starter, I/we/you do, check, homework.",
+    "Save and tag plans so you can reuse them next year.",
+    "Use EdNet lesson-plan drafts as a start, then edit for your class.",
+    "Plan sequences of lessons, not single lessons, to save time."
+   ],
+   "activity": "Plan your next three lessons on one topic using the one-page template.",
+   "reflection": "How much time would a reusable plan bank save you each term?",
+   "quiz": [
+    {
+     "q": "A one-page template helps because…",
+     "options": [
+      "It keeps plans focused and quick",
+      "It is longer",
+      "It is required by law"
+     ],
+     "answer": 0,
+     "why": "Short templates save time."
+    },
+    {
+     "q": "Planning a sequence of lessons…",
+     "options": [
+      "Saves time and builds coherence",
+      "Wastes time",
+      "Is only for inspectors"
+     ],
+     "answer": 0,
+     "why": "Sequences connect learning."
+    },
+    {
+     "q": "AI lesson drafts must be…",
+     "options": [
+      "Checked and adapted by you",
+      "Used as is",
+      "Shared without reading"
+     ],
+     "answer": 0,
+     "why": "You remain responsible for quality."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "iqskool-dev-tools",
+  "private": true,
+  "description": "IQSkool dev tools only (never shipped to production): accessibility checks with axe-core in Playwright (scripts/a11y-check.js) and browser journeys (tests/E2E, playwright.config.js).",
+  "scripts": {
+    "a11y": "node scripts/a11y-check.js",
+    "e2e": "playwright test --trace off"
+  },
+  "devDependencies": {
+    "axe-core": "4.10.2",
+    "playwright": "1.63.0"
+  }
+}

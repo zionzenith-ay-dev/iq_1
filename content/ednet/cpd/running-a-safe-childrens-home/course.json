@@ -1,0 +1,196 @@
+{
+ "slug": "running-a-safe-childrens-home",
+ "title": "Running a Safe and Caring Children's Home",
+ "audience": "childrens_homes",
+ "category": "childrens-homes",
+ "hours": 3,
+ "summary": "For managers and carers in children's homes, orphanages and residential care: safety, routines, records and learning support.",
+ "status": "published",
+ "outcomes": [
+  "Put core safety and safeguarding systems in place",
+  "Create daily routines that support every child",
+  "Keep good records and support education"
+ ],
+ "modules": [
+  {
+   "title": "Safety and safeguarding systems",
+   "minutes": 12,
+   "summary": "Children in residential care are more vulnerable. Clear systems keep them safe and protect staff.",
+   "key_points": [
+    "Register with your state's social welfare authority and follow its standards.",
+    "Appoint a safeguarding lead; train every staff member and volunteer.",
+    "Safer recruitment: references, identity checks and supervision of new staff.",
+    "Clear rules on visitors, photos and social media — never post identifiable photos of children."
+   ],
+   "activity": "Check that every staff member and volunteer has completed safeguarding training.",
+   "reflection": "Who can enter your home, and how do you know?",
+   "quiz": [
+    {
+     "q": "Every staff member and volunteer should…",
+     "options": [
+      "Receive safeguarding training",
+      "Only be friendly",
+      "Work alone"
+     ],
+     "answer": 0,
+     "why": "Training is essential."
+    },
+    {
+     "q": "Photos of children should…",
+     "options": [
+      "Not be posted in identifiable ways online",
+      "Be shared to raise funds freely",
+      "Include full names"
+     ],
+     "answer": 0,
+     "why": "Online photos can put children at risk."
+    },
+    {
+     "q": "Safer recruitment includes…",
+     "options": [
+      "References and identity checks",
+      "Hiring without checks",
+      "Interviews only"
+     ],
+     "answer": 0,
+     "why": "Checks keep unsafe adults out."
+    }
+   ]
+  },
+  {
+   "title": "Daily routines and wellbeing",
+   "minutes": 12,
+   "summary": "Predictable routines help children feel secure, especially after loss or trauma.",
+   "key_points": [
+    "Consistent times for waking, meals, school, homework, play and bed.",
+    "Key-worker system: each child has a named adult who knows them well.",
+    "Healthy food, clean water, sleep and health check-ups.",
+    "Time for play, friendship and celebrating birthdays and achievements."
+   ],
+   "activity": "Write your home's daily timetable and assign a key worker to each child.",
+   "reflection": "Does every child have an adult who knows their story and their needs?",
+   "quiz": [
+    {
+     "q": "Predictable routines help children…",
+     "options": [
+      "Feel secure",
+      "Get bored",
+      "Misbehave"
+     ],
+     "answer": 0,
+     "why": "Security supports healing."
+    },
+    {
+     "q": "A key worker is…",
+     "options": [
+      "A named adult responsible for a child",
+      "A door key holder",
+      "A cleaner"
+     ],
+     "answer": 0,
+     "why": "Consistency of relationships matters."
+    },
+    {
+     "q": "Celebrating birthdays and achievements…",
+     "options": [
+      "Builds belonging",
+      "Is a waste of money",
+      "Is not allowed"
+     ],
+     "answer": 0,
+     "why": "Belonging supports wellbeing."
+    }
+   ]
+  },
+  {
+   "title": "Records and care plans",
+   "minutes": 12,
+   "summary": "Good records protect children's histories, rights and future opportunities.",
+   "key_points": [
+    "Keep a confidential file for each child: background, health, education, contacts.",
+    "Write a care plan for each child and review it regularly.",
+    "Record incidents, injuries and concerns the same day.",
+    "Store records securely; share only with authorised people."
+   ],
+   "activity": "Review one child's file: is the care plan current and are incidents recorded?",
+   "reflection": "How would you find a child's medical information in an emergency?",
+   "quiz": [
+    {
+     "q": "Each child's file should be…",
+     "options": [
+      "Confidential and up to date",
+      "Public",
+      "Optional"
+     ],
+     "answer": 0,
+     "why": "Records protect children."
+    },
+    {
+     "q": "Incidents should be recorded…",
+     "options": [
+      "The same day",
+      "At the end of the year",
+      "Only if serious"
+     ],
+     "answer": 0,
+     "why": "Accurate records support decisions."
+    },
+    {
+     "q": "Care plans should be…",
+     "options": [
+      "Reviewed regularly",
+      "Written once",
+      "Kept secret from carers"
+     ],
+     "answer": 0,
+     "why": "Needs change over time."
+    }
+   ]
+  },
+  {
+   "title": "Supporting education",
+   "minutes": 12,
+   "summary": "Education is one of the strongest protective factors for children in care.",
+   "key_points": [
+    "Make sure every child is enrolled in school and attends.",
+    "Provide a quiet homework space and help with reading.",
+    "Work closely with teachers; attend school meetings as the child's carer.",
+    "Use IQSkool learning profiles so each child can practise at their level."
+   ],
+   "activity": "Check attendance for every child this term and follow up any absences.",
+   "reflection": "Which child needs extra help with learning, and who will provide it?",
+   "quiz": [
+    {
+     "q": "Education for children in care is…",
+     "options": [
+      "A strong protective factor",
+      "Less important than chores",
+      "Optional"
+     ],
+     "answer": 0,
+     "why": "School supports future outcomes."
+    },
+    {
+     "q": "Carers should attend school meetings…",
+     "options": [
+      "As the child's advocate",
+      "Never",
+      "Only if asked twice"
+     ],
+     "answer": 0,
+     "why": "Children need someone on their side."
+    },
+    {
+     "q": "A quiet homework space helps…",
+     "options": [
+      "Children focus and learn",
+      "Nothing",
+      "Only older children"
+     ],
+     "answer": 0,
+     "why": "Environment supports learning."
+    }
+   ]
+  }
+ ]
+}

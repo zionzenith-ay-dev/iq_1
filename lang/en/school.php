@@ -1,0 +1,86 @@
+<?php
+/** IQSkool — school and club dashboard copy: the home overview (step 0.8), classes, staff and roster import (step 1.7), seats, billing, reports and data (step 2.5). */
+declare(strict_types=1);
+
+return [
+    'home_title' => 'Your school', 'home_lead' => 'Classes, learners and staff at a glance, with the tools you use most.',
+    'no_org' => 'You aren’t an administrator of a school or club yet. Register your school, or ask its administrator to invite you.',
+    'verified' => 'Verified', 'unverified' => 'Waiting for IQSkool to verify — you can set up classes now; seats can be bought once verified.',
+    'classes' => 'Classes', 'learners' => 'Learners in classes', 'teachers' => 'Staff', 'assignments' => 'Open assignments', 'cycles' => 'Open appraisal cycles',
+    'staff_title' => 'Staff', 'staff_none' => 'No staff yet.', 'role_teacher' => 'Teacher', 'role_school_admin' => 'Administrator', 'role_appraiser' => 'Appraiser',
+    'role_owner' => 'Owner', 'role_guardian' => 'Guardian', 'role_tutor' => 'Tutor',
+    'q_classes' => 'Classes and codes', 'q_assignments' => 'Assignments', 'q_cycles' => 'Appraisal cycles', 'q_cpd' => 'Staff training', 'q_resources' => 'Resources',
+    'err_not_admin' => 'Only an administrator of this school can do that.', 'choose_school' => 'School',
+
+    // Classes (/school/classes)
+    'cl_title' => 'Classes', 'cl_lead' => 'Every class in your school, who teaches it and its join code. Teachers can also create classes from their own dashboard.',
+    'cl_none' => 'No classes yet. Create one here, or import a roster.', 'cl_teachers' => 'Teachers: {names}', 'cl_no_teacher' => 'No teacher yet',
+    'cl_learners' => '{n} learners', 'cl_code' => 'Code {code}', 'cl_open' => 'Open', 'cl_archive' => 'Archive', 'cl_archive_confirm' => 'Archive this class? Its code stops working; learners keep their progress.',
+    'cl_archived' => 'Class archived.', 'cl_new' => 'New class', 'cl_name' => 'Class name', 'cl_level' => 'StudyMate level', 'cl_level_none' => 'Not set', 'cl_create' => 'Create class',
+    'cl_created' => 'Class created.',
+
+    // Staff (/school/teachers)
+    'st_title' => 'Staff', 'st_lead' => 'Teachers, administrators and appraisers. Invite staff by email; they accept after signing in with that address.',
+    'st_classes' => '{n} classes', 'st_remove' => 'Remove', 'st_remove_confirm' => 'Remove this role from the school?', 'st_removed' => 'Removed.',
+    'st_remove_failed' => 'That role can’t be removed (a school needs at least one other administrator).',
+    'st_invite' => 'Invite staff', 'st_email' => 'Email address', 'st_role' => 'Role', 'st_send' => 'Send invitation', 'st_sent' => 'Invitation sent.',
+    'st_pending' => 'Invitations waiting', 'st_pending_none' => 'No invitations waiting.', 'st_expires' => 'until {date}', 'st_cancel' => 'Withdraw', 'st_cancelled' => 'Invitation withdrawn.',
+    'err_already_staff' => 'This person already has that role in your school.',
+    'inv_title' => 'Invitations for you', 'inv_row' => '{inviter} invited you to {school} as {role}.', 'inv_accept' => 'Accept', 'inv_decline' => 'Decline',
+    'inv_accepted' => 'Welcome to {school}.', 'inv_declined' => 'Invitation declined.', 'inv_missing' => 'That invitation is no longer open.',
+
+    // Roster import (/school/roster-import)
+    'ri_title' => 'Import a class roster', 'ri_lead' => 'Upload a CSV file with one learner per line. Each learner gets a picture password for class sign-in; print the sheet afterwards and hand each child their pictures. The school records consent as the parents’ agent, as when adding one learner.',
+    'ri_format' => 'Columns: first_name, birth_year, birth_month, class. A class that doesn’t exist yet is created.', 'ri_example' => 'Example',
+    'ri_file' => 'CSV file', 'ri_upload' => 'Import learners', 'ri_empty' => 'The file is empty.', 'ri_missing_column' => 'The file needs a "{column}" column.',
+    'ri_too_many' => 'Only the first {n} learners were read. Split larger rosters into several files.', 'ri_no_class' => 'no class given',
+    'ri_row' => 'Line {line}: {error}', 'ri_bad_file' => 'Choose a CSV file smaller than 1 MB.',
+    'ri_done' => '{added} learners added.', 'ri_failed_title' => 'Not imported', 'ri_sheet' => 'Picture passwords to hand out', 'ri_sheet_note' => 'Shown once. Print this page now; the pictures are not stored anywhere you can read them again.',
+    'ri_print' => 'Print', 'ri_th_name' => 'Learner', 'ri_th_class' => 'Class', 'ri_th_pictures' => 'Pictures (in order)',
+    // Billing and seats (step 2.5)
+    'bl_title' => 'Billing', 'bl_lead' => 'Seats are one learner for a year at the school price. Ask for an invoice, pay by bank transfer, and the seats open when the money arrives.',
+    'bl_price' => 'Per learner per year', 'bl_request' => 'Ask for an invoice', 'bl_seats' => 'Number of seats', 'bl_seats_hint' => 'At least {min}. You have {n} learners in your classes now.',
+    'bl_po' => 'Purchase order number (optional)', 'bl_send' => 'Get the invoice', 'bl_sent' => 'Invoice ready. We’ve emailed it to you too.',
+    'bl_invoices' => 'Invoices', 'bl_none' => 'No invoices yet.', 'bl_seats_n' => '{n} seats', 'bl_invoice' => 'Invoice {number}', 'bl_po_show' => 'Purchase order {po}',
+    'bl_issued' => 'Issued {date}', 'bl_due' => 'Due {date}', 'bl_item' => 'Item', 'bl_qty' => 'Quantity', 'bl_unit' => 'Unit price', 'bl_amount' => 'Amount',
+    'bl_vat' => 'VAT included (7.5%)', 'bl_total' => 'Total', 'bl_how_pay' => 'How to pay', 'bl_bank' => 'Bank transfer to {bank}, account name {name}, account number {number}.',
+    'bl_bank_tbc' => 'to be confirmed by IQSkool', 'bl_reference' => 'Use {number} as the payment reference so we can match your transfer.',
+    'bl_line' => 'School seats: {n} learners for 12 months',
+    'bl_status_draft' => 'Draft', 'bl_status_open' => 'Waiting for payment', 'bl_status_paid' => 'Paid', 'bl_status_void' => 'Cancelled', 'bl_status_uncollectible' => 'Unpaid',
+    'bl_err_seats' => 'Ask for at least {min} seats (and no more than 5,000).', 'bl_err_po' => 'Use letters, numbers, spaces, dots, slashes or dashes (up to 60).',
+    'bl_err_open' => 'You already have 3 invoices waiting for payment. Pay or ask us to cancel one first.',
+    'bl_err_verified' => 'We need to verify your school before it can buy seats. You can set up classes meanwhile.',
+    'se_title' => 'Seats', 'se_lead' => 'Give each learner a seat to unlock the school plan for them. Free a seat when a learner leaves and give it to someone else.',
+    'se_total' => 'Seats this year', 'se_assigned' => 'Seats in use', 'se_free' => 'Seats free', 'se_none' => 'No seats yet.',
+    'se_batch' => '{n} seats (invoice {invoice})', 'se_period' => '{from} to {to}', 'se_used' => '{used} of {n} in use',
+    'se_without' => 'Learners without a seat ({n})', 'se_with' => 'Learners with a seat ({n})', 'se_all_seated' => 'Every learner has a seat.', 'se_nobody' => 'Nobody has a seat yet.',
+    'se_choose' => 'Choose learners', 'se_choose_free' => 'Choose seats to free', 'se_give' => 'Give seats', 'se_release' => 'Free seats', 'se_until' => 'until {date}',
+    'se_free_confirm' => 'Free these seats? Those learners go back to the free plan now.', 'se_given' => '{n} seats given.', 'se_released' => '{n} seats freed.',
+    'se_err_none' => 'Choose learners from your classes.', 'se_err_full' => 'Not enough free seats: {n} given. Ask for an invoice for more.',
+    // Reports
+    'rp_title' => 'Reports', 'rp_lead' => 'How each class and subject is doing. Learners are shown only by class here.',
+    'rp_classes' => 'By class', 'rp_subjects' => 'By StudyMate subject', 'rp_class' => 'Class', 'rp_learners' => 'Learners', 'rp_active' => 'Active this week',
+    'rp_assignments' => 'Assignments', 'rp_completion' => 'Completion', 'rp_avg' => 'Average best score', 'rp_subject' => 'Subject', 'rp_mastered' => 'Topics mastered',
+    'rp_no_classes' => 'No classes yet.', 'rp_no_subjects' => 'No StudyMate practice yet.',
+    // Data, agreement and webhooks
+    'dt_title' => 'Data', 'dt_lead' => 'Your school’s data belongs to your school. Download it at any time.', 'dt_download' => 'Download',
+    'dt_export_learners' => 'Learners', 'dt_export_learners_hint' => 'First names, classes, year of birth and how they sign in (never passwords or pictures).',
+    'dt_export_classes' => 'Classes', 'dt_export_classes_hint' => 'Classes with level, year, teachers and number of learners.',
+    'dt_export_results' => 'Results', 'dt_export_results_hint' => 'Every learner’s best score on every assignment.',
+    'dt_oneroster' => 'OneRoster 1.1 package', 'dt_oneroster_hint' => 'Classes, users and enrolments as OneRoster CSV files, for your school information system.',
+    'dt_logged' => 'Every download is recorded with who made it and when.',
+    'dt_dpa' => 'Data-processing agreement', 'dt_dpa_lead' => 'The agreement sets out how IQSkool processes your learners’ and staff data on your behalf.', 'dt_dpa_read' => 'Read the agreement',
+    'dt_dpa_role' => 'Your role at the school', 'dt_dpa_role_hint' => 'For example Principal or Proprietor.',
+    'dt_dpa_agree' => 'I am authorised to accept the data-processing agreement (version {version}) on behalf of {school}.', 'dt_dpa_accept' => 'Accept the agreement',
+    'dt_dpa_done' => 'Version {version} accepted by {name} on {date}.', 'dt_dpa_new' => 'A new version ({version}) is ready. Please read and accept it.',
+    'dt_dpa_thanks' => 'Thank you. The agreement is accepted.', 'dt_err_agree' => 'Tick the box to accept.', 'dt_err_role' => 'Enter your role (3 to 80 characters).',
+    'wh_title' => 'Webhooks', 'wh_lead' => 'Send signed notices to your own systems when things happen at your school. Only ids are sent, never names or contact details.',
+    'wh_url' => 'Address (https)', 'wh_url_hint' => 'A public https address on port 443.', 'wh_events' => 'Events', 'wh_add' => 'Add webhook',
+    'wh_secret' => 'Your signing secret. Use it to check the X-IQS-Signature header (HMAC-SHA256 of "timestamp.body"):', 'wh_added' => 'Webhook added.', 'wh_updated' => 'Webhook updated.',
+    'wh_counts' => 'last 7 days: {ok} delivered, {failed} failed', 'wh_status_active' => 'Active', 'wh_status_paused' => 'Paused', 'wh_status_disabled' => 'Stopped after repeated failures',
+    'wh_pause' => 'Pause', 'wh_resume' => 'Resume', 'wh_delete' => 'Delete', 'wh_delete_confirm' => 'Delete this webhook?',
+    'wh_err_url' => 'Use a public https address (no IP addresses, private hosts or other ports).', 'wh_err_events' => 'Choose at least one event.', 'wh_err_max' => 'A school can have up to {n} webhooks.',
+    // Library grants (step 2.7)
+    'lg_class' => 'Give to a class', 'lg_give' => 'Give to learners', 'lg_done' => 'Added to {n} learners’ libraries ({skipped} outside the age range).',
+    'lg_err_item' => 'This item isn’t included in the school plan.',
+];

@@ -1,0 +1,196 @@
+{
+ "slug": "teacher-productivity",
+ "title": "Teacher Productivity: Plan, Prioritise and Protect Your Time",
+ "audience": "educators",
+ "category": "ed-productivity",
+ "hours": 3,
+ "summary": "Practical systems to plan your week, batch tasks, use digital tools wisely and avoid burnout.",
+ "status": "published",
+ "outcomes": [
+  "Plan a realistic teaching week",
+  "Batch and reuse work to save hours",
+  "Use digital tools (including IQSkool EdNet) to cut admin"
+ ],
+ "modules": [
+  {
+   "title": "Plan your week",
+   "minutes": 12,
+   "summary": "A simple weekly plan stops urgent tasks crowding out important ones like planning and feedback.",
+   "key_points": [
+    "Spend 20 minutes each Friday planning the next week.",
+    "Block time for lesson planning, marking and admin like appointments.",
+    "Sort tasks: important and urgent first, important but not urgent scheduled, the rest delegated or dropped.",
+    "Keep one task list, not scraps of paper."
+   ],
+   "activity": "Draw next week's timetable and block two planning slots and two marking slots.",
+   "reflection": "Which tasks this week were urgent but not important?",
+   "quiz": [
+    {
+     "q": "Why plan the week in advance?",
+     "options": [
+      "So important work gets protected time",
+      "To work longer hours",
+      "It is a school rule"
+     ],
+     "answer": 0,
+     "why": "Planning protects what matters."
+    },
+    {
+     "q": "Tasks that are important but not urgent should be…",
+     "options": [
+      "Ignored",
+      "Scheduled",
+      "Done immediately"
+     ],
+     "answer": 1,
+     "why": "Schedule them before they become urgent."
+    },
+    {
+     "q": "How many task lists should you keep?",
+     "options": [
+      "One trusted list",
+      "One per class",
+      "None"
+     ],
+     "answer": 0,
+     "why": "One list avoids missed tasks."
+    }
+   ]
+  },
+  {
+   "title": "Batch, template and reuse",
+   "minutes": 12,
+   "summary": "Doing similar tasks together and reusing good materials saves hours every week.",
+   "key_points": [
+    "Batch similar work: mark one assignment for all classes in one sitting.",
+    "Create templates for lesson plans, letters and reports.",
+    "Build a shared resource bank with colleagues instead of starting from scratch.",
+    "Improve and reuse lessons each year rather than rewriting them."
+   ],
+   "activity": "Turn one document you write often (a parent letter, a lesson plan) into a template.",
+   "reflection": "What do you write from scratch that a colleague might already have?",
+   "quiz": [
+    {
+     "q": "What is batching?",
+     "options": [
+      "Doing similar tasks together",
+      "Working in teams only",
+      "Skipping tasks"
+     ],
+     "answer": 0,
+     "why": "Fewer switches between tasks saves time."
+    },
+    {
+     "q": "A shared resource bank helps because…",
+     "options": [
+      "Teachers avoid duplicating work",
+      "It replaces teaching",
+      "It is required"
+     ],
+     "answer": 0,
+     "why": "Collaboration saves effort."
+    },
+    {
+     "q": "Good lessons should be…",
+     "options": [
+      "Discarded each year",
+      "Saved, improved and reused",
+      "Kept secret"
+     ],
+     "answer": 1,
+     "why": "Reuse builds quality over time."
+    }
+   ]
+  },
+  {
+   "title": "Digital tools that save time",
+   "minutes": 12,
+   "summary": "Use technology where it removes repetitive work — and keep human judgement where it matters.",
+   "key_points": [
+    "Use online quizzes that mark themselves for practice.",
+    "Use EdNet lesson-plan and worksheet drafts, then review and adapt them.",
+    "Keep class data in one place, not in several notebooks.",
+    "AI drafts are a starting point: you check accuracy, suitability and fairness."
+   ],
+   "activity": "Choose one weekly task and try a digital tool for it for two weeks. Measure the time saved.",
+   "reflection": "Where should you never hand judgement to a tool?",
+   "quiz": [
+    {
+     "q": "Self-marking quizzes are best for…",
+     "options": [
+      "Practice and quick checks",
+      "Final appraisal ratings",
+      "Safeguarding decisions"
+     ],
+     "answer": 0,
+     "why": "They save time on routine checking."
+    },
+    {
+     "q": "AI-generated lesson drafts should be…",
+     "options": [
+      "Used without checking",
+      "Reviewed and adapted by the teacher",
+      "Banned"
+     ],
+     "answer": 1,
+     "why": "The teacher stays responsible for quality."
+    },
+    {
+     "q": "Keeping class data in one place helps because…",
+     "options": [
+      "It is easier to find and use",
+      "It looks modern",
+      "It is required"
+     ],
+     "answer": 0,
+     "why": "One source saves time and errors."
+    }
+   ]
+  },
+  {
+   "title": "Wellbeing and sustainable workload",
+   "minutes": 12,
+   "summary": "A tired teacher cannot teach well. Boundaries and support are part of being professional.",
+   "key_points": [
+    "Set a finishing time for work on most days.",
+    "Say no to low-value extras, or offer an alternative.",
+    "Share workload concerns early with leaders, with suggestions.",
+    "Build peer support: a colleague to plan, share and talk with."
+   ],
+   "activity": "Write down your weekday finishing time and one task you will stop doing.",
+   "reflection": "What drains your energy most at work, and who could help?",
+   "quiz": [
+    {
+     "q": "Why set a finishing time?",
+     "options": [
+      "To protect rest and sustain quality",
+      "To work less carefully",
+      "It is not useful"
+     ],
+     "answer": 0,
+     "why": "Rest keeps teaching effective."
+    },
+    {
+     "q": "Workload concerns should be raised…",
+     "options": [
+      "Early, with suggestions",
+      "Never",
+      "Only when you resign"
+     ],
+     "answer": 0,
+     "why": "Early, constructive conversations work best."
+    },
+    {
+     "q": "Peer support helps with…",
+     "options": [
+      "Sharing load and ideas",
+      "Avoiding work",
+      "Competition"
+     ],
+     "answer": 0,
+     "why": "Colleagues make the work lighter."
+    }
+   ]
+  }
+ ]
+}

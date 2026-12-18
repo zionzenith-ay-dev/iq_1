@@ -1,0 +1,456 @@
+# pure-algebra-and-functions
+P log₃ 81 = | 4 | 3 ~ 27 ~ 9 | Logarithms. | 3⁴ = 81.
+P If f(x) = 5x + 2, f⁻¹(x) = | (x − 2)/5 | (x + 2)/5 ~ 5x − 2 ~ x/5 − 2 | Inverses. | Swap and rearrange.
+P Solve 2ˣ = 32. | x = 5 | x = 16 ~ x = 4 ~ x = 6 | Exponentials. | 2⁵.
+P The discriminant of x² + 4x + 7 is… | −12 | 12 ~ 44 ~ −28 | Quadratics. | 16 − 28.
+P Completing the square, x² + 6x + 1 = | (x + 3)² − 8 | (x + 3)² + 1 ~ (x + 6)² − 35 ~ (x − 3)² − 8 | Quadratics. | 9 − 1 = 8.
+P The range of f(x) = x² + 3 is… | f(x) ≥ 3 | f(x) ≤ 3 ~ all real numbers ~ f(x) > 0 only | Functions. | Minimum 3.
+P A one-to-one function has… | an inverse function | no inverse ~ two outputs per input ~ no domain | Functions. | Invertible.
+P The gradient of the line through (1, 3) and (4, 9) is… | 2 | 3 ~ 6 ~ 1/2 | Coordinate geometry. | 6 ÷ 3.
+P ln a + ln b = | ln(ab) | ln(a + b) ~ ln a × ln b ~ ln(a/b) | Logarithms. | Product law.
+P Rationalising 1/√3 gives… | √3/3 | 3/√3 ~ √3 ~ 1/3 | Surds. | Multiply by √3/√3.
+Q log₅ 1 = | 0 | 1 ~ 5 ~ undefined | 5⁰ = 1.
+Q Solve ln x = 2. | x = e² | x = 2e ~ x = ln 2 ~ x = 2 | Exponentiate.
+Q The inverse of f(x) = eˣ is… | ln x | e⁻ˣ ~ 1/eˣ ~ x^e | Reflection in y = x.
+Q If g(x) = x − 4 and h(x) = 3x, gh(2) = | 2 | −6 ~ 6 ~ 10 | g(6) = 2.
+Q 3 log x = | log x³ | log 3x ~ (log x)³ ~ log(x + 3) | Power law.
+Q A function's domain is… | the set of allowed inputs | the set of outputs ~ the gradient ~ the inverse | Inputs.
+Q A proof by counter-example needs… | one example where the statement fails | many examples where it works ~ algebra only ~ a diagram | Disproof.
+Q The equation of the line with gradient 3 through (0, −2) is… | y = 3x − 2 | y = −2x + 3 ~ y = 3x + 2 ~ y = x − 2 | y = mx + c.
+# pure-calculus
+P d/dx (x⁴) = | 4x³ | x³ ~ 4x⁴ ~ x⁵/5 | Power rule. | Bring down the power.
+P d/dx (cos x) = | −sin x | sin x ~ cos x ~ −cos x | Trig derivatives. | Standard.
+P ∫ x² dx = | x³/3 + c | 2x + c ~ x³ + c ~ 3x³ + c | Integration. | Add one, divide.
+P d/dx (eˣ) = | eˣ | xeˣ⁻¹ ~ 1 ~ e | Exponentials. | Itself.
+P ∫₁² 2x dx = | 3 | 4 ~ 2 ~ 1 | Definite integrals. | [x²]₁² = 4 − 1.
+P The chain rule gives d/dx f(g(x)) = | f′(g(x)) × g′(x) | f′(x)g′(x) ~ f(g′(x)) ~ f′(g(x)) only | Chain rule. | Outside × inside.
+P The product rule gives d/dx (uv) = | u dv/dx + v du/dx | du/dx × dv/dx ~ u/v ~ u dv/dx − v du/dx | Product rule. | Two terms.
+P ∫ cos x dx = | sin x + c | −sin x + c ~ cos x + c ~ −cos x + c | Trig integrals. | Reverse.
+P The area under y = x from 0 to 4 is… | 8 | 16 ~ 4 ~ 2 | Areas. | ½ × 4².
+P Stationary points occur where… | dy/dx = 0 | y = 0 ~ d²y/dx² = 0 always ~ x = 0 | Applications. | Flat gradient.
+Q d/dx (x³ − 2x) at x = 2 is… | 10 | 4 ~ 12 ~ 6 | 3x² − 2 = 12 − 2.
+Q ∫ eˣ dx = | eˣ + c | xeˣ + c ~ eˣ⁺¹ + c ~ ln x + c | Itself.
+Q d/dx (3x² + 5x) = | 6x + 5 | 3x + 5 ~ 6x ~ 6x² + 5 | Term by term.
+Q ∫ (2x + 1) dx = | x² + x + c | 2x² + x + c ~ x² + c ~ 2 + c | Term by term.
+Q The second derivative of x³ is… | 6x | 3x² ~ 6 ~ x | Differentiate twice.
+Q d/dx (sin 3x) = | 3 cos 3x | cos 3x ~ −3 cos 3x ~ 3 sin 3x | Chain rule.
+Q ∫ 1/x² dx = | −1/x + c | 1/x + c ~ ln x² + c ~ −2/x³ + c | x⁻² integrates to −x⁻¹.
+Q The quotient rule gives d/dx (u/v) = | (v du/dx − u dv/dx)/v² | (u dv/dx − v du/dx)/v² ~ du/dv ~ (du/dx)/(dv/dx) | Quotient rule.
+# pure-trigonometry-and-series
+P 60° in radians is… | π/3 | π/6 ~ π/4 ~ 2π/3 | Radians. | 60 × π/180.
+P Arc length s = | rθ | r²θ ~ ½r²θ ~ 2πr | Radians. | θ in radians.
+P Sector area = | ½r²θ | rθ ~ r²θ ~ πr² | Radians. | θ in radians.
+P sin²θ + cos²θ = | 1 | 0 ~ 2 ~ tan²θ | Identities. | Pythagorean.
+P tan θ = | sin θ / cos θ | cos θ / sin θ ~ 1/sin θ ~ sin θ cos θ | Identities. | Ratio.
+P The sum of an arithmetic series is… | (n/2)(2a + (n − 1)d) | n(a + d) ~ a rⁿ ~ a/(1 − r) | Series. | Sₙ.
+P The sum to infinity of a GP is… | a/(1 − r) | a(1 − rⁿ) ~ ar ~ a/(r − 1) always | Series. | |r| < 1.
+P cos 2A = | cos²A − sin²A | 2 sin A cos A ~ 2 cos A ~ cos²A + sin²A | Double angle. | Three forms.
+P sin(A + B) = | sin A cos B + cos A sin B | sin A + sin B ~ sin A sin B − cos A cos B ~ cos A cos B + sin A sin B | Compound angles. | Expansion.
+P Small-angle approximation: sin θ ≈ | θ | 1 ~ θ²/2 ~ 1 − θ | Approximations. | Radians.
+Q 270° in radians is… | 3π/2 | π/2 ~ 2π/3 ~ 3π | 270 × π/180.
+Q cos θ ≈ … for small θ (radians) | 1 − θ²/2 | θ ~ 1 ~ θ²/2 | Small angles.
+Q The nth term of a GP is… | arⁿ⁻¹ | a + (n − 1)d ~ arⁿ ~ a/rⁿ | Geometric.
+Q The sum to infinity of 8 + 4 + 2 + … is… | 16 | 14 ~ 8 ~ ∞ | 8 ÷ (1 − ½).
+Q sec θ = | 1/cos θ | 1/sin θ ~ 1/tan θ ~ cos θ | Reciprocal.
+Q cosec θ = | 1/sin θ | 1/cos θ ~ 1/tan θ ~ sin θ | Reciprocal.
+Q Solve sin x = 0.5 for 0° ≤ x ≤ 360°. | 30° and 150° | 30° and 210° ~ 60° and 120° ~ 30° only | Two solutions.
+Q The sum of the first 5 terms of 2, 5, 8, … is… | 40 | 35 ~ 14 ~ 50 | (5/2)(4 + 12).
+# statistics
+P The mean of 4, 6, 8, 10 is… | 7 | 6 ~ 8 ~ 28 | Averages. | 28 ÷ 4.
+P The median of 3, 7, 9, 12, 15 is… | 9 | 7 ~ 12 ~ 9.2 | Averages. | Middle value.
+P Simple random sampling gives every member… | an equal chance of selection | no chance ~ a chance based on age ~ a fixed order | Sampling. | Equal chance.
+P Systematic sampling selects… | every kth item from a list | items at random ~ only volunteers ~ by strata | Sampling. | Regular interval.
+P Mutually exclusive events have P(A ∩ B) = | 0 | 1 ~ P(A)P(B) ~ 0.5 | Probability. | Cannot both happen.
+P For B(n, p), the variance is… | np(1 − p) | np ~ n²p ~ p(1 − p) | Binomial. | Formula.
+P The interquartile range is… | Q₃ − Q₁ | Q₂ − Q₁ ~ max − min ~ Q₃ + Q₁ | Spread. | Middle 50%.
+P An outlier is often defined as more than… | 1.5 × IQR beyond the quartiles | 1 × mean ~ 10 units ~ the median | Data. | Rule.
+P A correlation coefficient near −1 shows… | strong negative correlation | no correlation ~ strong positive correlation ~ causation | Correlation. | Negative.
+P Quota sampling involves… | filling quotas for groups, chosen non-randomly | a random list ~ every kth item ~ a census | Sampling. | Non-random.
+Q P(A ∪ B) = | P(A) + P(B) − P(A ∩ B) | P(A) + P(B) ~ P(A)P(B) ~ P(A) − P(B) | Addition rule.
+Q The mode is… | the most frequent value | the middle value ~ the average ~ the range | Most common.
+Q For B(20, 0.5), the mean is… | 10 | 5 ~ 20 ~ 0.5 | np.
+Q A census surveys… | the whole population | a sample ~ only volunteers ~ one person | Everyone.
+Q Standard deviation is the… | square root of the variance | variance squared ~ mean ÷ n ~ range ÷ 2 | √Var.
+Q A large-data set should be checked for… | outliers and missing values | colour ~ fonts ~ spelling only | Cleaning.
+Q Correlation does not imply… | causation | association ~ a pattern ~ a trend | Caution.
+Q The critical region is… | the set of values that lead to rejecting H₀ | the mean ~ the sample ~ the population | Rejection region.
+# mechanics
+P Newton's second law states F = | ma | mv ~ m/a ~ ½mv² | Laws. | Force.
+P Weight = | mg | m/g ~ ma ~ g/m | Forces. | Gravity.
+P v = u + at is valid for… | constant acceleration | any motion ~ circular motion only ~ variable acceleration | SUVAT. | Constant a.
+P s = ut + ½at² gives the… | displacement | velocity ~ acceleration ~ time | SUVAT. | Distance travelled.
+P A particle in equilibrium has… | zero resultant force | zero mass ~ maximum speed ~ constant acceleration ≠ 0 | Statics. | Balanced.
+P The area under a velocity–time graph gives… | displacement | acceleration ~ speed only ~ force | Graphs. | Area.
+P The gradient of a velocity–time graph gives… | acceleration | displacement ~ force ~ time | Graphs. | Gradient.
+P Newton's third law says… | forces between two bodies are equal and opposite | F = ma ~ objects stay at rest ~ friction always acts | Laws. | Pairs.
+P A projectile's vertical acceleration is… | g downwards | zero ~ g upwards ~ varying | Projectiles. | Gravity only.
+P Velocity is found from displacement by… | differentiating with respect to time | integrating ~ multiplying by t ~ dividing by t² | Calculus. | v = ds/dt.
+Q A car slows from 20 m s⁻¹ to 0 in 4 s. Its deceleration is… | 5 m s⁻² | 80 m s⁻² ~ 4 m s⁻² ~ 16 m s⁻² | 20 ÷ 4.
+Q v² = | u² + 2as | u² + at ~ u + 2as ~ 2as only | SUVAT.
+Q Acceleration is found from velocity by… | differentiating with respect to time | integrating ~ squaring ~ dividing by mass | a = dv/dt.
+Q Displacement is found from velocity by… | integrating with respect to time | differentiating ~ multiplying by mass ~ squaring | s = ∫v dt.
+Q A 10 kg mass has weight (g = 9.8)… | 98 N | 10 N ~ 9.8 N ~ 980 N | mg.
+Q Tension in a light inextensible string is… | the same throughout | zero ~ different at each end ~ equal to weight always | Light string.
+Q A particle dropped from rest falls 4.9 m in… | 1 s | 2 s ~ 0.5 s ~ 4.9 s | s = ½gt².
+Q The time of flight of a projectile depends on its… | vertical motion | horizontal motion only ~ mass ~ colour | Vertical component.
+# proof
+P Proof by deduction… | uses logical steps from known facts | checks examples ~ assumes the opposite ~ uses a diagram only | Methods. | Logical chain.
+P An odd number can be written as… | 2n + 1 | 2n ~ n² ~ n + 2 | Notation. | Odd.
+P Proof by contradiction begins by… | assuming the statement is false | assuming it is true ~ checking one case ~ drawing a graph | Methods. | Assume opposite.
+P The sum of two even numbers is… | even | odd ~ prime ~ negative | Deduction. | 2m + 2n.
+P A counter-example to "all primes are odd" is… | 2 | 3 ~ 9 ~ 1 | Disproof. | Even prime.
+P n² − n is always… | even | odd ~ prime ~ a square | Deduction. | n(n − 1).
+P The infinitude of primes can be proved by… | contradiction | exhaustion ~ counter-example ~ trial | Classic. | Euclid.
+P "If n² is even then n is even" is best proved by… | contraposition or contradiction | counter-example ~ exhaustion over all n ~ drawing graphs | Methods. | Indirect.
+P The product of two consecutive integers is always… | even | odd ~ prime ~ a square | Deduction. | One is even.
+P "⇒" means… | implies | is equivalent to ~ is not equal to ~ for all | Notation. | If… then.
+Q "⇔" means… | if and only if | implies only ~ not ~ approximately | Equivalence.
+Q Proof by exhaustion is practical when… | there are a small number of cases | there are infinitely many cases ~ the statement is false ~ no cases exist | Finite cases.
+Q n³ − n is always divisible by… | 6 | 4 ~ 5 ~ 9 | (n − 1)n(n + 1).
+Q The square of an odd number is… | odd | even ~ prime ~ zero | (2n + 1)² = 4n² + 4n + 1.
+Q A counter-example to "x² > x for all real x" is… | x = 0.5 | x = 2 ~ x = 3 ~ x = 10 | 0.25 < 0.5.
+Q A rational number can be written as… | a/b with integers a, b and b ≠ 0 | a decimal that never repeats ~ π ~ any surd | Definition.
+Q ∴ means… | therefore | because ~ implies ~ equals | Notation.
+Q The sum of three consecutive integers is always divisible by… | 3 | 2 ~ 4 ~ 6 | 3(n + 1).
+# surds-indices-and-quadratics
+P √50 simplifies to… | 5√2 | 25√2 ~ 2√5 ~ 10√5 | Surds. | √25 × √2.
+P 27^(1/3) = | 3 | 9 ~ 27 ~ 1/3 | Indices. | Cube root.
+P a⁰ = (a ≠ 0) | 1 | 0 ~ a ~ undefined | Indices. | Zero power.
+P x⁻² = | 1/x² | −x² ~ −2x ~ x^(1/2) | Indices. | Reciprocal.
+P (√3 + 1)(√3 − 1) = | 2 | 4 ~ 3 ~ √3 | Surds. | Difference of squares.
+P The roots of x² − 9 = 0 are… | ±3 | 9 ~ 3 only ~ ±9 | Quadratics. | x² = 9.
+P x² − 7x + 12 = 0 factorises to… | (x − 3)(x − 4) = 0 | (x + 3)(x + 4) = 0 ~ (x − 2)(x − 6) = 0 ~ (x − 12)(x + 1) = 0 | Quadratics. | Sum 7, product 12.
+P If b² − 4ac > 0, the quadratic has… | two distinct real roots | no real roots ~ one repeated root ~ infinitely many roots | Discriminant. | Positive.
+P x² < 16 holds for… | −4 < x < 4 | x > 4 ~ x < −4 or x > 4 ~ x < 4 only | Inequalities. | Between roots.
+P The vertex of y = (x + 1)² − 5 is… | (−1, −5) | (1, −5) ~ (−1, 5) ~ (5, −1) | Completing the square. | Turning point.
+Q 16^(3/4) = | 8 | 12 ~ 4 ~ 64 | (⁴√16)³.
+Q 2/√2 simplifies to… | √2 | 2 ~ 1 ~ 2√2 | Rationalise.
+Q x³ × x⁵ = | x⁸ | x¹⁵ ~ x² ~ 2x⁸ | Add powers.
+Q (x²)³ = | x⁶ | x⁵ ~ x⁸ ~ 3x² | Multiply powers.
+Q If b² − 4ac < 0, the quadratic has… | no real roots | two real roots ~ one root ~ three roots | Negative discriminant.
+Q The solution of x² − x − 6 < 0 is… | −2 < x < 3 | x < −2 or x > 3 ~ x > 3 ~ −3 < x < 2 | Roots −2 and 3.
+Q 4^(−1/2) = | 1/2 | −2 ~ 2 ~ −1/2 | 1/√4.
+Q √8 + √18 = | 5√2 | √26 ~ 2√2 + 3 ~ 6√2 | 2√2 + 3√2.
+# coordinate-geometry-lines-and-circles
+P Lines with gradients m₁ and m₂ are perpendicular if… | m₁m₂ = −1 | m₁ = m₂ ~ m₁ + m₂ = 0 ~ m₁m₂ = 1 | Lines. | Negative reciprocal.
+P Parallel lines have… | equal gradients | gradients multiplying to −1 ~ equal intercepts ~ zero gradient always | Lines. | Same m.
+P The equation of a circle centre (a, b), radius r is… | (x − a)² + (y − b)² = r² | (x + a)² + (y + b)² = r ~ x² + y² = r ~ (x − a) + (y − b) = r² | Circles. | Standard form.
+P The circle x² + y² = 25 has radius… | 5 | 25 ~ 12.5 ~ 625 | Circles. | √25.
+P A tangent to a circle is… | perpendicular to the radius at the point of contact | parallel to the radius ~ through the centre ~ a diameter | Circle properties. | Right angle.
+P The angle in a semicircle is… | 90° | 180° ~ 45° ~ 60° | Circle properties. | Right angle.
+P The perpendicular bisector of a chord passes through… | the centre | the tangent point ~ the circumference only ~ nowhere specific | Circle properties. | Centre.
+P y − y₁ = m(x − x₁) is the… | point–gradient form of a line | equation of a circle ~ quadratic formula ~ gradient formula | Lines. | Form.
+P The gradient of 3x + 2y = 6 is… | −3/2 | 3/2 ~ 3 ~ 2/3 | Lines. | y = −1.5x + 3.
+P The y-intercept of y = 4x − 7 is… | −7 | 4 ~ 7 ~ 7/4 | Lines. | c.
+Q The circle (x + 2)² + (y − 5)² = 9 has centre… | (−2, 5) | (2, −5) ~ (−2, −5) ~ (5, −2) | Signs flip.
+Q The distance between (0, 0) and (5, 12) is… | 13 | 17 ~ 7 ~ 169 | √(25 + 144).
+Q A line meeting a circle with discriminant = 0 is a… | tangent | chord ~ diameter ~ secant | One point.
+Q The midpoint of (−4, 2) and (6, 8) is… | (1, 5) | (2, 10) ~ (5, 1) ~ (10, 6) | Average coordinates.
+Q A line perpendicular to gradient −1/3 has gradient… | 3 | −3 ~ 1/3 ~ −1/3 | Negative reciprocal.
+Q x² + y² − 6x + 4y = 3 has centre… | (3, −2) | (−3, 2) ~ (6, −4) ~ (3, 2) | Complete the square.
+Q The radius of x² + y² − 6x + 4y = 3 is… | 4 | 3 ~ 16 ~ √3 | 9 + 4 + 3 = 16.
+Q Two lines with gradients 2 and 2 are… | parallel | perpendicular ~ the same line always ~ intersecting at right angles | Equal gradients.
+# polynomials-and-the-factor-theorem
+P The factor theorem says (x − a) is a factor of f(x) if… | f(a) = 0 | f(0) = a ~ f(−a) = 0 ~ f(a) = 1 | Factor theorem. | Root.
+P The remainder theorem says the remainder on dividing f(x) by (x − a) is… | f(a) | f(−a) ~ 0 ~ a | Remainder theorem. | Evaluate.
+P If f(2) = 0 for a polynomial f, then a factor is… | (x − 2) | (x + 2) ~ (2x) ~ (x − 4) | Factor theorem. | Root at 2.
+P The degree of 4x³ − x + 9 is… | 3 | 4 ~ 1 ~ 9 | Polynomials. | Highest power.
+P A cubic can have at most how many real roots? | 3 | 2 ~ 1 ~ 4 | Roots. | Degree.
+P f(x) = x³ − 6x² + 11x − 6 has a factor… | (x − 1) | (x + 1) ~ (x + 6) ~ (x − 6) | Factor theorem. | f(1) = 0.
+P Algebraic long division of x² + 5x + 6 by (x + 2) gives… | x + 3 | x + 2 ~ x − 3 ~ x + 6 | Division. | (x + 2)(x + 3).
+P A double root means the graph… | touches the x-axis | crosses steeply ~ never meets the axis ~ is vertical | Graphs. | Tangent to the axis.
+P A cubic with negative leading coefficient goes from… | top left to bottom right | bottom left to top right ~ top left to top right ~ bottom left to bottom right | Graphs. | End behaviour.
+P The y-intercept of y = (x − 1)(x + 2)(x − 3) is… | 6 | −6 ~ 0 ~ 1 | Graphs. | Set x = 0.
+Q The remainder when x² + 3x + 1 is divided by (x − 2) is… | 11 | 7 ~ 1 ~ 3 | 4 + 6 + 1.
+Q The remainder when x³ − 4 is divided by (x + 1) is… | −5 | −3 ~ 3 ~ 5 | (−1)³ − 4.
+Q y = x(x − 2)(x + 5) crosses the x-axis at… | 0, 2 and −5 | 0, −2 and 5 ~ 2 and 5 only ~ −2 and −5 | Set each factor to 0.
+Q A quartic with positive leading coefficient has both ends pointing… | up | down ~ in opposite directions ~ sideways | Even degree.
+Q If (x − 3) is a factor of x² + kx − 6, then k = | −1 | 1 ~ 3 ~ −3 | 9 + 3k − 6 = 0.
+Q x³ − x factorises fully to… | x(x − 1)(x + 1) | x(x² − 1) only ~ (x − 1)³ ~ x²(x − 1) | Difference of squares.
+Q The sum of the roots of x² − 8x + 15 = 0 is… | 8 | −8 ~ 15 ~ 3 | Roots 3 and 5.
+Q A polynomial of degree n has at most how many turning points? | n − 1 | n ~ n + 1 ~ 2n | Derivative degree.
+# functions-and-graph-transformations
+P y = f(x) + 3 is a… | translation by 3 upwards | translation 3 right ~ stretch factor 3 ~ reflection | Transformations. | Vertical shift.
+P y = f(x + 2) is a translation… | 2 to the left | 2 to the right ~ 2 up ~ 2 down | Transformations. | Inside the bracket.
+P y = −f(x) is a reflection in the… | x-axis | y-axis ~ line y = x ~ origin | Transformations. | Negate output.
+P y = f(−x) is a reflection in the… | y-axis | x-axis ~ line y = x ~ origin | Transformations. | Negate input.
+P y = f(2x) is a stretch… | parallel to the x-axis, factor ½ | parallel to the y-axis, factor 2 ~ parallel to the x-axis, factor 2 ~ a reflection | Transformations. | Horizontal.
+P The modulus function |x| outputs… | non-negative values | negative values only ~ zero only ~ imaginary values | Modulus. | Distance from 0.
+P y = |f(x)| reflects parts of the graph that are… | below the x-axis | above the x-axis ~ left of the y-axis ~ at the origin | Modulus. | Flip up.
+P A many-to-one function… | has no inverse unless the domain is restricted | always has an inverse ~ has two outputs per input ~ is not a function | Functions. | Restriction.
+P fg(x) means… | apply g first, then f | apply f first ~ multiply f and g ~ add f and g | Composites. | Right to left.
+P The domain of f⁻¹ is… | the range of f | the domain of f ~ all real numbers always ~ empty | Inverses. | Swapped.
+Q If f(x) = 2x and g(x) = x², gf(3) = | 36 | 18 ~ 12 ~ 9 | f(3) = 6, g(6) = 36.
+Q y = 2f(x) is a stretch… | parallel to the y-axis, factor 2 | parallel to the x-axis, factor 2 ~ parallel to the x-axis, factor ½ ~ a translation | Vertical stretch.
+Q y = f(x) − 4 is a translation… | 4 down | 4 up ~ 4 left ~ 4 right | Vertical shift.
+Q |3 − 8| = | 5 | −5 ~ 11 ~ 3 | Absolute value.
+Q Solve |x| = 4. | x = ±4 | x = 4 only ~ x = −4 only ~ x = 16 | Two solutions.
+Q The range of f(x) = |x| − 2 is… | f(x) ≥ −2 | f(x) ≥ 0 ~ f(x) ≤ −2 ~ all real numbers | Minimum −2.
+Q The inverse of f(x) = (x + 1)/3 is… | 3x − 1 | 3x + 1 ~ (x − 1)/3 ~ x/3 + 1 | Swap and rearrange.
+Q f(x) = x³ is an… | odd function | even function ~ periodic function ~ constant function | f(−x) = −f(x).
+# binomial-expansion
+P ⁶C₃ = | 20 | 18 ~ 15 ~ 120 | Combinations. | 6!/(3!3!).
+P (a + b)³ = | a³ + 3a²b + 3ab² + b³ | a³ + b³ ~ a³ + 3ab + b³ ~ 3a³ + 3b³ | Expansion. | Pascal 1 3 3 1.
+P The 4th row of Pascal's triangle (n = 4) is… | 1 4 6 4 1 | 1 3 3 1 ~ 1 5 10 10 5 1 ~ 1 2 1 | Pascal. | Coefficients.
+P The coefficient of x² in (1 + x)⁵ is… | 10 | 5 ~ 20 ~ 25 | Coefficients. | ⁵C₂.
+P (1 + x)ⁿ for rational n is valid when… | |x| < 1 | x > 1 ~ all x ~ x = 0 only | Validity. | Convergence.
+P The first three terms of (1 + 2x)⁴ are… | 1 + 8x + 24x² | 1 + 4x + 6x² ~ 1 + 8x + 6x² ~ 1 + 2x + 4x² | Expansion. | ⁴C₂ × 4 = 24.
+P (1 − x)⁻¹ ≈ | 1 + x + x² | 1 − x + x² ~ 1 − x ~ x + x² | Rational powers. | Geometric.
+P (1 + x)^(1/2) ≈ | 1 + x/2 − x²/8 | 1 + x/2 + x²/8 ~ 1 − x/2 ~ 1 + 2x | Rational powers. | n = ½.
+P The general term of (a + b)ⁿ is… | ⁿCᵣ aⁿ⁻ʳ bʳ | ⁿCᵣ aʳ bʳ ~ n aⁿ b ~ aⁿ + bⁿ | General term. | Formula.
+P To expand (2 + x)⁻¹ you first write it as… | ½(1 + x/2)⁻¹ | 2(1 + x)⁻¹ ~ (1 + 2x)⁻¹ ~ 2⁻¹ + x⁻¹ | Rational powers. | Factor out 2.
+Q ⁸C₁ = | 8 | 1 ~ 7 ~ 56 | Choose one.
+Q (x + 2)² = | x² + 4x + 4 | x² + 4 ~ x² + 2x + 4 ~ x² + 4x + 2 | Expand.
+Q The coefficient of x³ in (1 + x)⁶ is… | 20 | 6 ~ 15 ~ 30 | ⁶C₃.
+Q (2x + 1)⁵ has how many terms? | 6 | 5 ~ 10 ~ 4 | n + 1.
+Q (1 + x)⁻² ≈ | 1 − 2x + 3x² | 1 + 2x + 3x² ~ 1 − 2x + x² ~ 1 + x | n = −2.
+Q The expansion of (1 + 3x)^(−1) is valid for… | |x| < 1/3 | |x| < 3 ~ |x| < 1 ~ all x | |3x| < 1.
+Q ⁿC₀ = | 1 | 0 ~ n ~ n! | Choose none.
+Q ⁷C₂ = | 21 | 14 ~ 42 ~ 7 | 7 × 6 ÷ 2.
+# sequences-and-series
+P The nth term of an arithmetic sequence is… | a + (n − 1)d | arⁿ⁻¹ ~ a + nd² ~ n(a + d) | Arithmetic. | Formula.
+P The common ratio of 5, 15, 45, … is… | 3 | 10 ~ 5 ~ 1/3 | Geometric. | 15 ÷ 5.
+P The common difference of 20, 17, 14, … is… | −3 | 3 ~ 17 ~ −17 | Arithmetic. | Subtract.
+P Σ from r = 1 to 4 of 2r = | 20 | 10 ~ 8 ~ 16 | Sigma. | 2 + 4 + 6 + 8.
+P A sequence uₙ₊₁ = uₙ + 5 with u₁ = 2 has u₄ = | 17 | 12 ~ 22 ~ 7 | Recurrence. | 2, 7, 12, 17.
+P An increasing sequence has… | uₙ₊₁ > uₙ for all n | uₙ₊₁ < uₙ ~ uₙ₊₁ = uₙ ~ alternating signs | Types. | Rising.
+P A decreasing sequence has… | uₙ₊₁ < uₙ for all n | uₙ₊₁ > uₙ ~ equal terms ~ periodic terms | Types. | Falling.
+P The sum of a geometric series is… | a(1 − rⁿ)/(1 − r) | n(a + l)/2 ~ a/(1 − r) only ~ arⁿ | Geometric. | Sₙ.
+P The sum of an arithmetic series with first term a and last term l is… | (n/2)(a + l) | n(a + l) ~ (a + l)/2 ~ al/n | Arithmetic. | Average × n.
+P A convergent sequence… | approaches a limit | grows forever ~ repeats ~ has no terms | Types. | Limit.
+Q The 8th term of 2, 6, 18, … is… | 4,374 | 1,458 ~ 486 ~ 13,122 | 2 × 3⁷.
+Q The sum to infinity of 1 + 1/3 + 1/9 + … is… | 3/2 | 3 ~ 1 ~ 4/3 | 1 ÷ (2/3).
+Q Σ from r = 1 to 10 of 3 = | 30 | 3 ~ 13 ~ 10 | 3 × 10.
+Q Sum of the first 20 odd numbers is… | 400 | 200 ~ 210 ~ 441 | n².
+Q The limit of uₙ = 3 + 1/n as n → ∞ is… | 3 | 4 ~ 0 ~ ∞ | 1/n → 0.
+Q A GP has a = 10 and r = 0.5. Its sum to infinity is… | 20 | 5 ~ 10 ~ 15 | 10 ÷ 0.5.
+Q The nth term of 7, 11, 15, … is… | 4n + 3 | 7n ~ 4n + 7 ~ 3n + 4 | a = 7, d = 4.
+Q In an AP, u₃ = 11 and u₇ = 23. The common difference is… | 3 | 4 ~ 12 ~ 6 | 12 ÷ 4.
+# exponentials-and-logarithms
+P logₐ a = | 1 | 0 ~ a ~ undefined | Laws. | Base to itself.
+P log 50 + log 2 = (base 10) | 2 | log 52 ~ 100 ~ 1 | Laws. | log 100.
+P ln 1 = | 0 | 1 ~ e ~ undefined | Values. | e⁰ = 1.
+P e^(ln 5) = | 5 | ln 5 ~ e⁵ ~ 1 | Inverses. | Cancel.
+P Exponential decay has the form… | y = Ae^(−kt) with k > 0 | y = Ae^(kt) with k > 0 ~ y = kt ~ y = A + kt | Models. | Decreasing.
+P Solve 3ˣ = 20 using logs: x = | log 20 / log 3 | log 3 / log 20 ~ 20/3 ~ log(20/3) | Equations. | Take logs.
+P The graph of y = eˣ passes through… | (0, 1) | (1, 0) ~ (0, 0) ~ (1, 1) | Graphs. | e⁰.
+P The graph of y = ln x has an asymptote at… | x = 0 | y = 0 ~ x = 1 ~ y = 1 | Graphs. | Vertical.
+P Plotting ln y against x for y = abˣ gives gradient… | ln b | ln a ~ b ~ a | Linearising. | ln y = ln a + x ln b.
+P The gradient of y = e^(kx) is… | k e^(kx) | e^(kx) ~ kx ~ e^k | Calculus. | Proportional to y.
+Q log₄ 64 = | 3 | 4 ~ 16 ~ 2 | 4³.
+Q log₂ (1/8) = | −3 | 3 ~ 1/3 ~ −1/3 | 2⁻³.
+Q Solve ln(2x) = ln 10. | x = 5 | x = 10 ~ x = 20 ~ x = 8 | 2x = 10.
+Q A population P = 200e^(0.05t) doubles when t ≈ | 13.9 | 20 ~ 10 ~ 40 | ln 2 ÷ 0.05.
+Q Solve e^(2x) = 9. | x = ln 3 | x = ln 9 ~ x = 4.5 ~ x = 3 | 2x = ln 9.
+Q y = 10ˣ is the inverse of… | log₁₀ x | ln x ~ 10x ~ x¹⁰ | Common log.
+Q The value of a car V = 12,000e^(−0.2t) at t = 0 is… | 12,000 | 0 ~ 9,600 ~ 2,400 | Initial value.
+Q log x − log y = | log(x/y) | log(x − y) ~ log x / log y ~ log(xy) | Quotient law.
+# differentiation-techniques
+P d/dx (cos 4x) = | −4 sin 4x | 4 sin 4x ~ −sin 4x ~ 4 cos 4x | Chain rule. | Trig.
+P d/dx (x² sin x) = | 2x sin x + x² cos x | 2x cos x ~ x² cos x ~ 2x sin x − x² cos x | Product rule. | Two terms.
+P d/dx (tan x) = | sec²x | cosec²x ~ −sec²x ~ tan²x | Trig. | Standard.
+P d/dx (e^(x²)) = | 2x e^(x²) | e^(x²) ~ x² e^(x²−1) ~ 2e^(x²) | Chain rule. | Inside derivative.
+P d/dx (ln(x² + 1)) = | 2x/(x² + 1) | 1/(x² + 1) ~ 2x ~ ln 2x | Chain rule. | f′/f.
+P d/dx (aˣ) = | aˣ ln a | x aˣ⁻¹ ~ aˣ ~ ln a | Exponentials. | Base a.
+P Implicitly, d/dx (xy) = | x dy/dx + y | dy/dx ~ x + y ~ y dy/dx | Implicit. | Product rule.
+P d/dx (√x) = | 1/(2√x) | 2√x ~ √x/2 ~ −1/(2√x) | Power rule. | x^(1/2).
+P d/dx ((2x + 1)³) = | 6(2x + 1)² | 3(2x + 1)² ~ 2(2x + 1)³ ~ 6(2x + 1) | Chain rule. | 3 × 2.
+P dx/dy = | 1 ÷ (dy/dx) | dy/dx ~ −dy/dx ~ (dy/dx)² | Rules. | Reciprocal.
+Q d/dx (sec x) = | sec x tan x | sec²x ~ −sec x tan x ~ tan x | Standard.
+Q d/dx (cot x) = | −cosec²x | cosec²x ~ sec²x ~ −sec²x | Standard.
+Q d/dx (x/(x + 1)) = | 1/(x + 1)² | x/(x + 1)² ~ 1/(x + 1) ~ −1/(x + 1)² | Quotient rule.
+Q d/dx (sin²x) = | 2 sin x cos x | 2 sin x ~ cos²x ~ −2 sin x cos x | Chain rule.
+Q d/dx (eˣ cos x) = | eˣ(cos x − sin x) | eˣ cos x ~ −eˣ sin x ~ eˣ(cos x + sin x) | Product rule.
+Q d/dx (x⁻³) = | −3x⁻⁴ | −3x⁻² ~ 3x⁻⁴ ~ x⁻⁴ | Power rule.
+Q Implicitly differentiating x² + y² = 25 gives dy/dx = | −x/y | x/y ~ −y/x ~ 2x | 2x + 2y dy/dx = 0.
+Q d/dx (2ˣ) = | 2ˣ ln 2 | x 2ˣ⁻¹ ~ 2ˣ ~ ln 2 | Base 2.
+# applications-of-differentiation
+P If f″(a) > 0 at a stationary point, it is a… | minimum | maximum ~ point of inflection always ~ discontinuity | Nature. | Concave up.
+P The gradient of the tangent at x = a is… | f′(a) | f(a) ~ f″(a) ~ −1/f′(a) | Tangents. | Derivative.
+P The normal is… | perpendicular to the tangent | parallel to the tangent ~ the x-axis ~ the curve | Normals. | Right angle.
+P A function is increasing where… | f′(x) > 0 | f′(x) < 0 ~ f(x) > 0 ~ f″(x) = 0 | Monotonic. | Positive gradient.
+P A curve is concave where… | f″(x) < 0 | f″(x) > 0 ~ f′(x) = 0 ~ f(x) = 0 | Concavity. | Bending down.
+P A curve is convex where… | f″(x) > 0 | f″(x) < 0 ~ f′(x) > 0 only ~ f(x) < 0 | Concavity. | Bending up.
+P y = x³ − 3x has stationary points at x = | ±1 | 0 only ~ ±3 ~ ±√3 | Stationary. | 3x² − 3 = 0.
+P In optimisation, you usually set… | the derivative equal to zero | the function equal to zero ~ x = 0 ~ the second derivative to 1 | Optimisation. | Stationary value.
+P Rates of change are linked using… | the chain rule | the product rule only ~ integration ~ the quotient rule only | Connected rates. | dy/dt = dy/dx × dx/dt.
+P The tangent to y = x² at (3, 9) has gradient… | 6 | 9 ~ 3 ~ 2 | Tangents. | 2x.
+Q The normal to y = x² at (3, 9) has gradient… | −1/6 | 6 ~ −6 ~ 1/6 | Negative reciprocal.
+Q y = 2x³ − 6x² has a stationary point at x = | 0 and 2 | 1 and 3 ~ 0 only ~ 2 only | 6x² − 12x = 0.
+Q If f′(x) = 0 and f″(x) = 0, the point… | needs further testing | is always a maximum ~ is always a minimum ~ is not stationary | Inconclusive.
+Q A box with fixed volume is optimised to minimise… | surface area | volume ~ weight only ~ colour | Typical problem.
+Q If dV/dt = 6 and dV/dr = 2, then dr/dt = | 3 | 12 ~ 1/3 ~ 8 | 6 ÷ 2.
+Q y = (x − 1)² has a minimum at… | (1, 0) | (0, 1) ~ (−1, 0) ~ (1, 1) | Vertex.
+Q The equation of the tangent to y = x² at (1, 1) is… | y = 2x − 1 | y = x ~ y = 2x + 1 ~ y = x − 1 | y − 1 = 2(x − 1).
+Q f(x) = x² − 4x is decreasing for… | x < 2 | x > 2 ~ x < 0 only ~ all x | f′(x) = 2x − 4 < 0.
+# integration-techniques
+P ∫ sin x dx = | −cos x + c | cos x + c ~ −sin x + c ~ sin x + c | Standard. | Reverse.
+P ∫ sec²x dx = | tan x + c | sec x + c ~ −tan x + c ~ cot x + c | Standard. | Reverse of tan.
+P ∫ e^(5x) dx = | e^(5x)/5 + c | 5e^(5x) + c ~ e^(5x) + c ~ e^(6x)/6 + c | Standard. | Divide by 5.
+P ∫ f′(x)/f(x) dx = | ln|f(x)| + c | f(x) + c ~ 1/f(x) + c ~ f′(x) + c | Standard. | Log rule.
+P Integration by parts: ∫ u dv = | uv − ∫ v du | uv + ∫ v du ~ ∫ u ∫ v ~ u′v′ | Parts. | Formula.
+P The area between a curve and the x-axis below the axis is… | negative as an integral | always positive ~ zero ~ undefined | Areas. | Take modulus.
+P ∫ 1/(x + 3) dx = | ln|x + 3| + c | 1/(x + 3)² + c ~ ln 3x + c ~ (x + 3) + c | Standard. | Log rule.
+P Integration by substitution replaces… | x with a new variable u | the integral with a derivative ~ limits with zero ~ dx with 1 | Substitution. | Change variable.
+P The trapezium rule approximates… | the area under a curve | the gradient ~ the roots ~ the maximum | Numerical. | Strips.
+P ∫ 2/(x² − 1) dx uses… | partial fractions | parts ~ trig identities only ~ the chain rule only | Partial fractions. | Split.
+Q ∫ cos 3x dx = | (1/3) sin 3x + c | 3 sin 3x + c ~ −(1/3) sin 3x + c ~ sin 3x + c | Divide by 3.
+Q ∫₀¹ eˣ dx = | e − 1 | e ~ 1 ~ 0 | [eˣ]₀¹.
+Q ∫ x cos x dx = | x sin x + cos x + c | x sin x − cos x + c ~ −x sin x + c ~ sin x + c | By parts.
+Q ∫ ln x dx = | x ln x − x + c | 1/x + c ~ x ln x + c ~ ln x² + c | Parts with dv = dx.
+Q ∫ 2x/(x² + 5) dx = | ln(x² + 5) + c | 2 ln x + c ~ 1/(x² + 5) + c ~ x² + 5x + c | f′/f.
+Q ∫₁³ 1/x dx = | ln 3 | 3 ~ 1/3 ~ ln 2 | ln 3 − ln 1.
+Q ∫ (3x + 1)⁴ dx = | (3x + 1)⁵/15 + c | (3x + 1)⁵/5 + c ~ 4(3x + 1)³ + c ~ (3x + 1)⁵/3 + c | Reverse chain rule.
+Q Area between y = x and y = x² from 0 to 1 is… | 1/6 | 1/2 ~ 1/3 ~ 1 | 1/2 − 1/3.
+# trigonometric-identities-and-equations
+P 45° in radians is… | π/4 | π/2 ~ π/3 ~ π/6 | Radians. | 45 × π/180.
+P cos(A − B) = | cos A cos B + sin A sin B | cos A cos B − sin A sin B ~ cos A − cos B ~ sin A cos B − cos A sin B | Compound angles. | Expansion.
+P tan 2A = | 2 tan A/(1 − tan²A) | 2 tan A ~ tan²A ~ (1 − tan²A)/2 tan A | Double angle. | Formula.
+P 1 + cot²θ = | cosec²θ | sec²θ ~ cot²θ ~ 1 | Identities. | Divide by sin²θ.
+P cos 2A = 2cos²A − … | 1 | 2 ~ sin²A ~ 0 | Double angle. | Using sin² + cos² = 1.
+P arcsin has range… | −π/2 ≤ y ≤ π/2 | 0 ≤ y ≤ π ~ −π ≤ y ≤ π ~ all real numbers | Inverse trig. | Principal values.
+P arccos has range… | 0 ≤ y ≤ π | −π/2 ≤ y ≤ π/2 ~ 0 ≤ y ≤ 2π ~ all real numbers | Inverse trig. | Principal values.
+P R cos(θ − α) form has R = | √(a² + b²) | a + b ~ a² + b² ~ ab | Harmonic form. | Pythagoras.
+P The period of sin x is… | 2π | π ~ π/2 ~ 4π | Graphs. | 360°.
+P The period of tan x is… | π | 2π ~ π/2 ~ 4π | Graphs. | 180°.
+Q Solve cos x = 0 for 0 ≤ x ≤ 2π. | π/2 and 3π/2 | 0 and π ~ π only ~ π/4 and 3π/4 | Zeros of cos.
+Q sin 30° = | 1/2 | √3/2 ~ 1 ~ √2/2 | Exact value.
+Q cos 60° = | 1/2 | √3/2 ~ 0 ~ 1 | Exact value.
+Q tan 45° = | 1 | 0 ~ √3 ~ 1/√3 | Exact value.
+Q sin 2θ = sin θ can be solved by factorising to… | sin θ(2 cos θ − 1) = 0 | sin θ(cos θ − 2) = 0 ~ 2 sin θ = 1 ~ cos θ = 2 | Double angle.
+Q The minimum value of 5 sin θ + 12 cos θ is… | −13 | −17 ~ −7 ~ 0 | −R.
+Q The period of sin 2x is… | π | 2π ~ 4π ~ π/2 | 2π ÷ 2.
+Q 150° in radians is… | 5π/6 | 3π/4 ~ 2π/3 ~ 5π/3 | 150 × π/180.
+# parametric-equations
+P x = t², y = 2t gives Cartesian equation… | y² = 4x | y = 4x² ~ x = y² ~ y² = 2x | Conversion. | t = y/2.
+P x = cos t, y = sin t describes a… | circle of radius 1 | line ~ parabola ~ ellipse with radius 2 | Curves. | cos² + sin² = 1.
+P dy/dx for parametric curves is… | (dy/dt) ÷ (dx/dt) | (dx/dt) ÷ (dy/dt) ~ dy/dt × dx/dt ~ dy/dt only | Calculus. | Chain rule.
+P x = 2 cos t, y = 3 sin t describes an… | ellipse | circle ~ hyperbola ~ line | Curves. | Different radii.
+P To find where a parametric curve meets the x-axis, set… | y = 0 | x = 0 ~ t = 0 ~ dy/dx = 0 | Intersections. | y = 0.
+P A stationary point on a parametric curve has… | dy/dt = 0 (with dx/dt ≠ 0) | dx/dt = 0 ~ t = 0 ~ x = y | Stationary. | Numerator zero.
+P The area under a parametric curve is… | ∫ y (dx/dt) dt | ∫ x (dy/dt) dt ~ ∫ y dt ~ ∫ dx/dt dt | Integration. | Substitution.
+P x = 3t, y = 6t − 1 gives the line… | y = 2x − 1 | y = 6x − 1 ~ y = 3x − 1 ~ y = x/2 − 1 | Conversion. | t = x/3.
+P Parametric equations are useful for modelling… | projectile paths | only straight lines ~ only circles ~ nothing | Applications. | Motion.
+P x = t + 1/t has domain restriction… | t ≠ 0 | t > 1 ~ t < 0 ~ none | Domains. | Division by t.
+Q For x = t², y = t³, dy/dx = | 3t/2 | 2t/3 ~ 3t² ~ t | 3t² ÷ 2t.
+Q x = 4 cos t, y = 4 sin t is a circle of radius… | 4 | 16 ~ 2 ~ 8 | x² + y² = 16.
+Q When t = 2, the point on x = t + 1, y = t² is… | (3, 4) | (2, 4) ~ (3, 2) ~ (4, 3) | Substitute.
+Q x = t, y = 1/t gives the Cartesian equation… | xy = 1 | y = x ~ y = x² ~ x + y = 1 | Hyperbola.
+Q For x = 2t, y = t², the gradient at t = 3 is… | 3 | 6 ~ 9 ~ 2 | 2t ÷ 2 = t.
+Q A vertical tangent occurs when… | dx/dt = 0 (with dy/dt ≠ 0) | dy/dt = 0 ~ t = 0 ~ x = 0 | Infinite gradient.
+Q x = sec t, y = tan t gives… | x² − y² = 1 | x² + y² = 1 ~ y = x ~ xy = 1 | sec² − tan² = 1.
+Q x = 1 + 2 cos t, y = 3 + 2 sin t is a circle centre… | (1, 3) | (2, 2) ~ (3, 1) ~ (0, 0) | Shifted circle.
+# numerical-methods
+P The change-of-sign method may fail when… | there is a repeated root or an asymptote | the function is continuous ~ the root is large ~ the interval is small | Roots. | Limitations.
+P Newton–Raphson: xₙ₊₁ = | xₙ − f(xₙ)/f′(xₙ) | xₙ + f(xₙ)/f′(xₙ) ~ f(xₙ)/f′(xₙ) ~ xₙ − f′(xₙ)/f(xₙ) | Newton–Raphson. | Formula.
+P The trapezium rule with strip width h uses… | (h/2)[y₀ + 2(y₁ + … + yₙ₋₁) + yₙ] | h(y₀ + yₙ) ~ h Σ yᵢ ~ (h/3)[y₀ + yₙ] | Trapezium rule. | Formula.
+P A cobweb diagram shows iteration that… | oscillates around the root | moves steadily in one direction ~ diverges always ~ has no root | Iteration. | Spiral.
+P A staircase diagram shows iteration that… | approaches the root from one side | oscillates ~ never moves ~ jumps randomly | Iteration. | Steps.
+P Rearranging f(x) = 0 as x = g(x) allows… | fixed-point iteration | Newton's method only ~ integration ~ differentiation | Iteration. | Rearrangement.
+P For a curve concave down, the trapezium rule gives an… | underestimate | overestimate ~ exact answer ~ negative value | Trapezium rule. | Chords below the curve.
+P A root lies in [a, b] if f is continuous and… | f(a) and f(b) have opposite signs | f(a) = f(b) ~ both are positive ~ f(a) = 0 only | Roots. | Sign change.
+P Using more strips in the trapezium rule usually makes the estimate… | more accurate | less accurate ~ exactly the same ~ negative | Trapezium rule. | Smaller h.
+P Newton–Raphson converges fastest when the starting value is… | close to the root | far from the root ~ at a stationary point ~ zero always | Newton–Raphson. | Good start.
+Q f(x) = x² − 2: f(1) = −1 and f(2) = 2 shows a root between… | 1 and 2 | 0 and 1 ~ 2 and 3 ~ −1 and 0 | Sign change.
+Q Using Newton–Raphson on x² − 2 with x₀ = 1 gives x₁ = | 1.5 | 2 ~ 1.25 ~ 1.4 | 1 − (−1)/2.
+Q Iteration xₙ₊₁ = g(xₙ) diverges when near the root… | |g′(x)| > 1 | |g′(x)| < 1 ~ g′(x) = 0 ~ g(x) = x | Divergence.
+Q Trapezium rule on y = x from 0 to 2 with one strip gives… | 2 | 4 ~ 1 ~ 0 | (2/2)(0 + 2).
+Q Newton–Raphson uses the… | tangent line | chord ~ normal ~ asymptote | Tangent intercept.
+Q A root to 2 d.p. of 1.4142 is… | 1.41 | 1.42 ~ 1.414 ~ 1.4 | Round.
+Q To confirm a root of 1.41 to 2 d.p., check the sign of f at… | 1.405 and 1.415 | 1.40 and 1.42 ~ 1.41 only ~ 0 and 2 | Bounds.
+Q The midpoint rule is another method for… | estimating areas | finding roots ~ differentiating ~ solving quadratics | Numerical integration.
+# vectors
+P The magnitude of 3i + 4j is… | 5 | 7 ~ 25 ~ 1 | Magnitude. | √(9 + 16).
+P The position vector of (2, −1) is… | 2i − j | −i + 2j ~ 2i + j ~ i − 2j | Position. | Coordinates.
+P AB = | b − a | a − b ~ a + b ~ ab | Vectors. | End minus start.
+P A unit vector in the direction of 3i + 4j is… | (3i + 4j)/5 | 3i + 4j ~ (3i + 4j)/7 ~ i + j | Unit vectors. | Divide by magnitude.
+P Two vectors are parallel if one is… | a scalar multiple of the other | perpendicular ~ equal in length ~ zero | Parallel. | Multiple.
+P The magnitude of (1, 2, 2) is… | 3 | 5 ~ 9 ~ √5 | 3D magnitude. | √(1 + 4 + 4).
+P The midpoint M of AB has position vector… | ½(a + b) | a + b ~ b − a ~ 2(a + b) | Geometry. | Average.
+P The direction of 2i + 2j makes an angle with i of… | 45° | 30° ~ 60° ~ 90° | Direction. | tan⁻¹(1).
+P The resultant of i + 2j and 3i − j is… | 4i + j | 2i + 3j ~ 4i + 3j ~ 3i − 2j | Addition. | Add components.
+P 3(2i − j) = | 6i − 3j | 5i + 2j ~ 6i − j ~ 2i − 3j | Scalar multiplication. | Multiply both.
+Q |−6i + 8j| = | 10 | 14 ~ 2 ~ 100 | √(36 + 64).
+Q If a = 4i + j and b = i + 3j, AB = | −3i + 2j | 3i − 2j ~ 5i + 4j ~ 4i + 3j | b − a.
+Q The vector 2i − 6j is parallel to… | i − 3j | i + 3j ~ 3i − j ~ 2i + 6j | Halve it.
+Q A velocity of 3i + 4j m s⁻¹ has speed… | 5 m s⁻¹ | 7 m s⁻¹ ~ 12 m s⁻¹ ~ 1 m s⁻¹ | Magnitude.
+Q The zero vector has magnitude… | 0 | 1 ~ undefined ~ infinity | No length.
+Q The distance between points with position vectors i + j and 4i + 5j is… | 5 | 7 ~ 25 ~ 3 | |3i + 4j|.
+Q i, j and k are unit vectors along the… | x, y and z axes | diagonals ~ origin only ~ planes | Basis.
+Q The bearing of a displacement j (north) is… | 000° | 090° ~ 180° ~ 270° | Due north.
+# probability-and-the-binomial-distribution
+P For independent events, P(A ∩ B) = | P(A) × P(B) | P(A) + P(B) ~ P(A) − P(B) ~ 0 | Independence. | Multiply.
+P P(A′) = | 1 − P(A) | P(A) − 1 ~ P(A) ~ 0 | Complements. | Not A.
+P P(A given B) = | P(A ∩ B)/P(B) | P(A)P(B) ~ P(B)/P(A ∩ B) ~ P(A) + P(B) | Conditional. | Given B.
+P The binomial distribution needs… | a fixed number of independent trials with constant p | varying p ~ dependent trials ~ unlimited trials | Conditions. | Assumptions.
+P For X ~ B(5, 0.5), P(X = 0) = | 1/32 | 1/5 ~ 1/2 ~ 0 | Binomial. | 0.5⁵.
+P P(X = r) for B(n, p) is… | ⁿCᵣ pʳ (1 − p)ⁿ⁻ʳ | pʳ ~ nCr p ~ (1 − p)ʳ | Binomial. | Formula.
+P The standard deviation of B(100, 0.5) is… | 5 | 25 ~ 50 ~ 10 | Binomial. | √25.
+P A tree diagram multiplies probabilities… | along branches | down columns ~ across all leaves ~ never | Trees. | And.
+P Probabilities of separate outcomes that cannot both happen are… | added | multiplied ~ subtracted ~ divided | Rules. | Or.
+P A Venn diagram region outside both circles represents… | neither A nor B | A and B ~ A only ~ B only | Venn. | Complement.
+Q For X ~ B(4, 0.5), P(X = 2) = | 3/8 | 1/2 ~ 1/4 ~ 1/16 | 6 × 1/16.
+Q P(A) = 0.6, P(B) = 0.5, P(A ∩ B) = 0.3. Are A and B independent? | yes | no ~ cannot tell ~ only if P(A ∪ B) = 1 | 0.6 × 0.5 = 0.3.
+Q For B(30, 0.1), the mean is… | 3 | 0.3 ~ 30 ~ 2.7 | np.
+Q Variance of B(50, 0.2) is… | 8 | 10 ~ 40 ~ 2 | 50 × 0.2 × 0.8.
+Q A fair coin tossed 3 times. P(exactly 2 heads) = | 3/8 | 1/8 ~ 1/2 ~ 2/3 | ³C₂ × (1/2)³.
+Q P(A ∪ B) when A and B are mutually exclusive is… | P(A) + P(B) | P(A)P(B) ~ 0 ~ 1 | No overlap.
+Q P(at least one six) in two dice rolls is… | 11/36 | 1/3 ~ 1/36 ~ 25/36 | 1 − (5/6)².
+Q Cumulative probability P(X ≤ 2) means… | P(X = 0) + P(X = 1) + P(X = 2) | P(X = 2) only ~ P(X > 2) ~ 1 − P(X = 2) | Sum up to 2.
+# the-normal-distribution
+P The standard normal has mean and variance… | 0 and 1 | 1 and 0 ~ 0 and 0 ~ 1 and 1 | Z. | N(0, 1).
+P z = | (x − μ)/σ | (x + μ)/σ ~ σ(x − μ) ~ (μ − x)/σ² | Standardising. | Formula.
+P Roughly 68% of data lie within… | 1σ of the mean | 2σ ~ 3σ ~ 0.5σ | Spread. | One SD.
+P About 99.7% of data lie within… | 3σ of the mean | 1σ ~ 2σ ~ 4σ | Spread. | Three SD.
+P The points of inflection of a normal curve are at… | μ ± σ | μ ± 2σ ~ μ only ~ μ ± 3σ | Shape. | One SD.
+P The normal distribution is… | continuous | discrete ~ uniform ~ skewed | Type. | Continuous.
+P X ~ N(100, 15²). The z-score of 130 is… | 2 | 1.5 ~ 30 ~ −2 | Standardising. | 30 ÷ 15.
+P For a normal approximation to B(n, p) to be suitable, n should be… | large with p close to 0.5 | small ~ 1 ~ any value with p near 0 | Approximation. | Symmetric.
+P The variance in the normal approximation to B(n, p) is… | np(1 − p) | np ~ n ~ p | Approximation. | Same as binomial.
+P A continuity correction for P(X < 8) uses… | P(Y < 7.5) | P(Y < 8.5) ~ P(Y < 8) ~ P(Y > 7.5) | Correction. | Discrete to continuous.
+Q P(−1 < Z < 1) ≈ | 0.68 | 0.95 ~ 0.5 ~ 0.997 | Within one SD.
+Q X ~ N(20, 4). The standard deviation is… | 2 | 4 ~ 16 ~ 20 | √4.
+Q P(Z < 1.96) ≈ | 0.975 | 0.95 ~ 0.5 ~ 0.025 | Common value.
+Q For a normal distribution, mean, median and mode are… | equal | all different ~ zero ~ undefined | Symmetric.
+Q A continuity correction for P(X ≥ 12) uses… | P(Y > 11.5) | P(Y > 12.5) ~ P(Y > 12) ~ P(Y < 11.5) | Include 12.
+Q X ~ N(50, 25). The z-score of 40 is… | −2 | 2 ~ −10 ~ −0.4 | (40 − 50) ÷ 5.
+Q For a normal distribution, P(X = a) is… | 0 | 0.5 ~ 1 ~ the mean | Continuous.
+Q Increasing σ makes the normal curve… | wider and flatter | narrower and taller ~ shift right ~ unchanged | Spread.
+# statistical-hypothesis-testing
+P The alternative hypothesis H₁ states… | what we suspect, e.g. a change in a parameter | no change ~ the sample mean ~ the data are wrong | Hypotheses. | Claim.
+P A one-tailed test checks for… | a change in one direction | any change ~ no change ~ two changes | Tails. | Direction.
+P The significance level is the probability of… | rejecting H₀ when it is true | accepting H₁ when true ~ getting the mean ~ a Type II error | Significance. | α.
+P The critical value is… | the boundary of the critical region | the sample mean ~ the p-value ~ the population | Critical region. | Boundary.
+P In a two-tailed 5% test, each tail has… | 2.5% | 5% ~ 10% ~ 1% | Tails. | Split.
+P The test statistic for a normal mean uses… | (x̄ − μ)/(σ/√n) | (x̄ − μ)/σ ~ x̄/n ~ μ − x̄ | Normal tests. | Standard error.
+P A correlation test checks whether ρ is… | zero | one ~ negative only ~ the mean | Correlation. | H₀: ρ = 0.
+P The actual significance level of a binomial test is… | the probability of the critical region | always exactly 5% ~ the p-value ~ the mean | Binomial tests. | Discrete.
+P If the test statistic lies in the critical region, you… | reject H₀ | accept H₀ ~ repeat the test ~ change α | Decision. | Significant.
+P Conclusions should be written… | in context | without context ~ as numbers only ~ as guesses | Conclusions. | Context.
+Q A p-value of 0.02 at 5% significance means… | reject H₀ | accept H₀ ~ the test is invalid ~ increase n | 0.02 < 0.05.
+Q H₀ for a binomial test of a fair coin is… | p = 0.5 | p ≠ 0.5 ~ p > 0.5 ~ p = 1 | Null value.
+Q A test with H₁: μ > 20 is… | one-tailed | two-tailed ~ not a test ~ a correlation test | One direction.
+Q Accepting H₀ when it is false is a… | Type II error | Type I error ~ correct decision ~ sampling error | False negative.
+Q The standard error of the mean is… | σ/√n | σ ~ σ²/n ~ √n/σ | Spread of x̄.
+Q A sample of 25 from N(μ, 100) gives x̄ ~ N(μ, …) | 4 | 100 ~ 10 ~ 25 | 100 ÷ 25.
+Q The p-value is… | the probability of a result at least as extreme as observed under H₀ | the probability H₀ is true ~ the sample size ~ the significance level | Evidence.
+Q For a two-tailed test at 5% with Z, the critical values are… | ±1.96 | ±1.645 ~ ±2.576 ~ ±1 | Standard.
+# moments-and-friction
+P A moment equals… | force × perpendicular distance | force ÷ distance ~ mass × velocity ~ force + distance | Moments. | Turning effect.
+P A body in equilibrium has total clockwise moment equal to… | total anticlockwise moment | zero always ~ total weight ~ total friction | Moments. | Balance.
+P The coefficient of friction μ satisfies F ≤ | μR | R/μ ~ μ/R ~ μ + R | Friction. | Inequality.
+P On a slope of angle θ, the weight component down the slope is… | mg sin θ | mg cos θ ~ mg tan θ ~ mg | Inclined planes. | Parallel.
+P Friction acts… | opposite to the direction of motion or tendency to move | in the direction of motion ~ vertically only ~ randomly | Friction. | Opposes.
+P Limiting equilibrium means the body is… | on the point of moving | moving fast ~ at rest with no friction ~ accelerating | Friction. | F = μR.
+P A uniform rod's weight acts at its… | midpoint | end ~ quarter point ~ random point | Rods. | Centre.
+P Taking moments about a pivot removes… | the reaction force at the pivot | the weight ~ all forces ~ friction always | Method. | Zero distance.
+P A ladder against a smooth wall has wall reaction that is… | horizontal | vertical ~ along the ladder ~ zero | Ladders. | Smooth wall.
+P The units of moment are… | N m | N ~ m ~ N s | Units. | Force × distance.
+Q A 20 N force acting 3 m from a pivot gives moment… | 60 N m | 23 N m ~ 6.7 N m ~ 17 N m | 20 × 3.
+Q R = 40 N and μ = 0.25. Maximum friction is… | 10 N | 160 N ~ 40.25 N ~ 4 N | 0.25 × 40.
+Q On a smooth slope, friction is… | zero | μR ~ mg ~ mg cos θ | No friction.
+Q A particle rests on a rough slope of 30°. On the point of slipping, μ = | tan 30° | sin 30° ~ cos 30° ~ 30 | μ = tan θ.
+Q A seesaw balances with 300 N at 2 m and W at 3 m on the other side. W = | 200 N | 450 N ~ 300 N ~ 150 N | 600 ÷ 3.
+Q Friction on a body at rest with no applied force is… | zero | μR ~ mg ~ maximum | Nothing to oppose.
+Q The normal reaction on a horizontal surface for mass m (no other vertical forces) is… | mg | mg sin θ ~ 0 ~ 2mg | Balances weight.
+Q A body on a rough horizontal floor pulled with 15 N against friction 10 N (mass 5 kg) accelerates at… | 1 m s⁻² | 3 m s⁻² ~ 5 m s⁻² ~ 2 m s⁻² | 5 ÷ 5.

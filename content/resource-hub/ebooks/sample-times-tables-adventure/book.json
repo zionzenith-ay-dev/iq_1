@@ -1,0 +1,99 @@
+{
+ "slug": "sample-times-tables-adventure",
+ "title": "Times Tables Adventure",
+ "creator": "IQSkool",
+ "level": "elementary",
+ "minutes": 25,
+ "summary": "Tolu helps her mother at the Saturday market and discovers that times tables make every job faster.",
+ "chapters": [
+  {
+   "title": "Market day",
+   "body": [
+    "It was Saturday, and Tolu woke early. Saturday meant market day, and market day meant helping Mama at her stall of oranges, tomatoes and peppers.",
+    "\"Today I need a fast helper,\" Mama said. \"Customers do not like waiting. Can you count quickly?\"",
+    "Tolu nodded. She could count. But could she count quickly? She was about to find out."
+   ],
+   "try": [
+    {
+     "q": "Mama puts oranges in bags of 2. How many oranges are in 4 bags?",
+     "a": "8 oranges (4 × 2 = 8)"
+    },
+    {
+     "q": "How many oranges are in 6 bags of 2?",
+     "a": "12 oranges (6 × 2 = 12)"
+    }
+   ]
+  },
+  {
+   "title": "Counting in twos and threes",
+   "body": [
+    "The first customer wanted 5 bags of tomatoes. Each bag had 3 tomatoes. Tolu started counting one by one: 1, 2, 3, 4… it took a long time.",
+    "Mama smiled. \"Count in threes: 3, 6, 9, 12, 15. Five bags of three is fifteen. That is the three times table.\"",
+    "Tolu tried it with the next customer. 3, 6, 9, 12. Four bags, twelve tomatoes. So much faster!"
+   ],
+   "try": [
+    {
+     "q": "Count in threes: 3, 6, 9, __, __",
+     "a": "12, 15"
+    },
+    {
+     "q": "7 bags with 3 tomatoes each. How many tomatoes?",
+     "a": "21 tomatoes (7 × 3 = 21)"
+    }
+   ]
+  },
+  {
+   "title": "Fives and tens",
+   "body": [
+    "At noon, Mr Musa came to buy peppers. Peppers were ₦5 each. He wanted 8 peppers.",
+    "Tolu remembered: count in fives. 5, 10, 15, 20, 25, 30, 35, 40. \"That is ₦40, sir,\" she said proudly.",
+    "\"And if I buy 10?\" asked Mr Musa. Tolu laughed. \"Ten fives make fifty — ₦50. Tens are the easiest: just add a zero!\""
+   ],
+   "try": [
+    {
+     "q": "6 peppers at ₦5 each cost how much?",
+     "a": "₦30 (6 × 5 = 30)"
+    },
+    {
+     "q": "What is 10 × 7?",
+     "a": "70 — add a zero to 7"
+    }
+   ]
+  },
+  {
+   "title": "Fours are double twos",
+   "body": [
+    "In the afternoon, oranges came in bags of 4. Tolu had a clever idea. \"Four is two and two. So I can double the two times table!\"",
+    "3 bags of 2 is 6, so 3 bags of 4 is double 6: 12. Mama clapped. \"You found a pattern. Patterns make maths easy.\""
+   ],
+   "try": [
+    {
+     "q": "5 × 2 = 10. So what is 5 × 4?",
+     "a": "20 — double 10"
+    },
+    {
+     "q": "8 × 4 = ?",
+     "a": "32 (8 × 2 = 16, doubled is 32)"
+    }
+   ]
+  },
+  {
+   "title": "The fastest helper",
+   "body": [
+    "By evening the stall was almost empty. Mama counted the money and smiled. \"We sold more today because you were so fast.\"",
+    "Tolu wrote the tables she had used on a piece of paper: twos, threes, fours, fives and tens. \"Next Saturday,\" she said, \"I will learn the sixes.\"",
+    "What will you learn next? Practise a little every day, and soon you will be the fastest helper at your market too."
+   ],
+   "try": [
+    {
+     "q": "Which table helps you count ₦10 notes?",
+     "a": "The ten times table"
+    },
+    {
+     "q": "Make your own question: a bag holds 3 mangoes. You buy 9 bags. How many mangoes?",
+     "a": "27 mangoes (9 × 3 = 27)"
+    }
+   ]
+  }
+ ]
+}

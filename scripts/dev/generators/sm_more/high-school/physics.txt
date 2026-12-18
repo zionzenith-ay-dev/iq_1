@@ -1,0 +1,494 @@
+# measurement-and-units
+P The SI unit of length is the… | metre | centimetre ~ kilometre ~ inch | SI units. | Metre.
+P The SI unit of time is the… | second | minute ~ hour ~ day | SI units. | Second.
+P The SI unit of temperature is the… | kelvin | degree Celsius ~ degree Fahrenheit ~ joule | SI units. | Kelvin.
+P The SI unit of electric current is the… | ampere | volt ~ ohm ~ coulomb | SI units. | Ampere.
+P A vernier caliper measures to about… | 0.01 cm (0.1 mm) | 1 m ~ 1 cm ~ 0.001 mm | Instruments. | 0.1 mm.
+P The joule is equivalent to… | N m | N/m ~ kg m/s ~ W/s | Derived units. | Force × distance.
+P Density has units of… | kg/m³ | kg/m² ~ kg m ~ N/m² | Derived. | Mass/volume.
+P A fundamental quantity is… | mass | velocity ~ force ~ pressure | Quantities. | Base quantity.
+P The dimension of velocity is… | LT⁻¹ | LT ~ MLT⁻² ~ L²T⁻¹ | Dimensions. | Length/time.
+P Zero error is corrected by… | subtracting or adding the zero reading | ignoring it ~ doubling the reading ~ using a new unit | Errors. | Correct reading.
+Q The SI unit of amount of substance is the… | mole | gram ~ litre ~ kelvin | Base unit.
+Q A micrometer screw gauge reads to… | 0.01 mm | 1 mm ~ 0.1 m ~ 1 cm | Fine measurement.
+Q The watt is equivalent to… | J/s | J s ~ N/s ~ kg m/s | Energy per time.
+Q The dimension of force is… | MLT⁻² | ML²T⁻² ~ MLT⁻¹ ~ LT⁻² | Mass × acceleration.
+Q Which is a fundamental quantity? | Time | Area ~ Speed ~ Energy | Base quantity.
+Q The pascal is equivalent to… | N/m² | N m ~ N/m ~ kg/m³ | Force per area.
+Q A measuring cylinder is read at the… | bottom of the meniscus (for water) | top of the cylinder ~ side of the scale at an angle ~ top of the meniscus for water | Eye level, meniscus.
+Q 1 kilometre equals… | 1,000 m | 100 m ~ 10,000 m ~ 10 m | Kilo = 1,000.
+# motion-and-forces
+P A body travels 100 m in 20 s. Its average speed is… | 5 m/s | 2,000 m/s ~ 0.2 m/s ~ 120 m/s | Speed = d/t. | 100/20.
+P A 5 kg mass accelerates at 4 m/s². The force is… | 20 N | 9 N ~ 1.25 N ~ 1 N | F = ma. | 20.
+P The gradient of a distance–time graph gives… | speed | acceleration ~ distance ~ force | Graphs. | Speed.
+P Inertia is the tendency of a body to… | resist changes in its motion | speed up ~ fall ~ rotate always | Newton's first law. | Resistance.
+P Friction is useful in… | walking | wearing out machines ~ causing heat loss in engines ~ slowing vehicles unnecessarily | Friction. | Grip.
+P A car moving at 15 m/s has momentum 15,000 kg m/s. Its mass is… | 1,000 kg | 225 kg ~ 15 kg ~ 1,500 kg | p = mv. | 15,000/15.
+P Weight of a 6 kg mass (g = 10 m/s²): | 60 N | 6 N ~ 0.6 N ~ 16 N | W = mg. | 60.
+P A body is in equilibrium when… | the resultant force is zero | it moves fast ~ it is heavy ~ it is hot | Equilibrium. | Balanced.
+P A ball thrown up at 15 m/s (g = 10) stops rising after… | 1.5 s | 15 s ~ 0.67 s ~ 150 s | v = u − gt. | 15/10.
+P Uniform velocity means… | constant speed in a straight line | increasing speed ~ moving in a circle ~ zero speed always | Motion. | Constant.
+Q A 3 kg mass accelerates at 5 m/s². The force is… | 15 N | 8 N ~ 0.6 N ~ 2 N | F = ma.
+Q Momentum of a 0.5 kg ball at 10 m/s: | 5 kg m/s | 20 kg m/s ~ 10.5 kg m/s ~ 0.05 kg m/s | p = mv.
+Q The gradient of a velocity–time graph gives… | acceleration | distance ~ speed ~ momentum | Change in velocity per time.
+Q A body falls from rest for 3 s (g = 10). Its speed is… | 30 m/s | 3 m/s ~ 10 m/s ~ 45 m/s | v = gt.
+Q The unit of momentum is… | kg m/s | kg m/s² ~ N/m ~ J | Mass × velocity.
+Q A car's speed rises from 10 to 30 m/s in 4 s. Its acceleration is… | 5 m/s² | 10 m/s² ~ 20 m/s² ~ 7.5 m/s² | 20/4.
+Q Newton's second law states that force equals… | rate of change of momentum | mass × speed ~ work/time ~ energy/distance | F = Δp/Δt.
+Q Mass of a body whose weight is 200 N (g = 10): | 20 kg | 2,000 kg ~ 200 kg ~ 2 kg | m = W/g.
+# work-energy-and-power
+P Work done pushing a box with 50 N through 4 m: | 200 J | 54 J ~ 12.5 J ~ 46 J | W = Fd. | 200.
+P KE of a 4 kg mass moving at 5 m/s: | 50 J | 20 J ~ 100 J ~ 10 J | ½mv². | ½ × 4 × 25.
+P PE of 10 kg at 3 m height (g = 10): | 300 J | 30 J ~ 13 J ~ 3,000 J | mgh. | 300.
+P A machine does 600 J in 10 s. Its power is… | 60 W | 6,000 W ~ 610 W ~ 6 W | P = W/t. | 60.
+P Energy can neither be created nor destroyed. This is the… | principle of conservation of energy | law of inertia ~ Hooke's law ~ Ohm's law | Laws. | Conservation.
+P Efficiency = | useful output ÷ input × 100% | input ÷ output ~ output × input ~ MA × VR | Formula. | Output/input.
+P A falling object's PE changes mainly into… | kinetic energy | chemical energy ~ nuclear energy ~ light only | Energy. | KE.
+P 1 kilowatt-hour equals… | 3.6 × 10⁶ J | 1,000 J ~ 3,600 J ~ 3.6 J | Units. | 1000 × 3600.
+P Work is done only when… | a force moves its point of application | a force is applied without movement ~ a body is at rest ~ there is no force | Work. | Movement.
+P Chemical energy in food is converted mainly into… | heat and kinetic energy in the body | nuclear energy ~ light only ~ sound only | Energy. | Body.
+Q Work done lifting a 10 N weight through 5 m: | 50 J | 15 J ~ 2 J ~ 500 J | W = Fd.
+Q KE of a 1 kg ball moving at 10 m/s: | 50 J | 10 J ~ 100 J ~ 5 J | ½ × 1 × 100.
+Q A 40 kg boy climbs 5 m in 10 s (g = 10). His power is… | 200 W | 2,000 W ~ 20 W ~ 400 W | mgh/t.
+Q The unit of energy is the… | joule | watt ~ newton ~ pascal | J.
+Q Efficiency 80% and input 500 J give useful output… | 400 J | 80 J ~ 625 J ~ 580 J | 0.8 × 500.
+Q A 2 kg stone dropped from 5 m (g = 10) hits the ground with KE… | 100 J | 10 J ~ 50 J ~ 20 J | PE lost = mgh.
+Q Solar cells convert… | light energy to electrical energy | heat to sound ~ chemical to nuclear ~ electrical to light | Photovoltaic.
+Q Doubling the speed of a body multiplies its KE by… | 4 | 2 ~ 8 ~ ½ | KE ∝ v².
+# heat
+P 100 °C in kelvin is… | 373 K | 100 K ~ 273 K ~ 173 K | Add 273. | 373.
+P Heat for 2 kg of water, rise 5 K (c = 4,200 J/kg K): | 42,000 J | 21,000 J ~ 8,400 J ~ 4,200 J | Q = mcΔθ. | 2 × 4,200 × 5.
+P During boiling, temperature… | stays constant | keeps rising ~ falls ~ doubles | Latent heat. | Constant.
+P Heat transfer through a solid is mainly by… | conduction | convection ~ radiation ~ evaporation | Transfer. | Conduction.
+P Heat from the sun reaches the Earth by… | radiation | conduction ~ convection ~ evaporation | Transfer. | Radiation.
+P Sea breezes are caused by… | convection | conduction ~ radiation only ~ evaporation only | Transfer. | Convection.
+P Evaporation causes… | cooling | heating ~ freezing always ~ melting | Effects. | Cooling.
+P A good absorber of radiant heat is a… | dull black surface | shiny white surface ~ silver surface ~ transparent glass | Radiation. | Black.
+P Charles's law relates volume and… | temperature at constant pressure | pressure at constant temperature ~ mass ~ density | Gas laws. | V ∝ T.
+P Specific latent heat of fusion is the heat to… | melt 1 kg of solid without temperature change | boil 1 kg of liquid ~ raise 1 kg by 1 K ~ freeze any mass | Definitions. | Melting.
+Q 0 °C in kelvin is… | 273 K | 0 K ~ 100 K ~ −273 K | Add 273.
+Q Heat for 0.5 kg of water, rise 30 K (c = 4,200): | 63,000 J | 126,000 J ~ 31,500 J ~ 6,300 J | 0.5 × 4,200 × 30.
+Q Heat transfer in liquids and gases mainly occurs by… | convection | conduction only ~ radiation only ~ friction | Moving fluid.
+Q A vacuum flask reduces heat loss by… | conduction, convection and radiation | only conduction ~ only radiation ~ increasing evaporation | All three.
+Q The pressure law relates pressure and… | temperature at constant volume | volume at constant temperature ~ mass ~ density | P ∝ T.
+Q A thermometer liquid that is opaque and expands uniformly is… | mercury | water ~ alcohol coloured only ~ oil | Mercury thermometer.
+Q Heat to boil away 2 kg of water at 100 °C (L = 2.26 × 10⁶ J/kg): | 4.52 × 10⁶ J | 2.26 × 10⁶ J ~ 1.13 × 10⁶ J ~ 4.52 × 10³ J | mL.
+Q The lowest possible temperature is… | 0 K (−273 °C) | 0 °C ~ −100 °C ~ 273 K | Absolute zero.
+# waves-light-and-sound
+P A wave of frequency 20 Hz and wavelength 5 m has speed… | 100 m/s | 4 m/s ~ 25 m/s ~ 15 m/s | v = fλ. | 100.
+P Light waves are… | transverse | longitudinal ~ mechanical only ~ stationary always | Wave types. | Transverse.
+P Echoes are caused by… | reflection of sound | refraction of light ~ diffraction only ~ absorption | Sound. | Reflection.
+P Bending of light as it passes into glass is… | refraction | reflection ~ dispersion only ~ diffraction | Light. | Refraction.
+P Splitting white light into colours is… | dispersion | reflection ~ polarisation ~ interference | Light. | Prism.
+P The image in a plane mirror is… | virtual, upright and laterally inverted | real and inverted ~ magnified ~ diminished and real | Mirrors. | Virtual.
+P Pitch of a sound depends on its… | frequency | amplitude ~ speed ~ wavelength only in vacuum | Sound. | Frequency.
+P Loudness depends on… | amplitude | frequency ~ wavelength ~ speed | Sound. | Amplitude.
+P A concave mirror is used as a… | shaving mirror | car side mirror ~ periscope only ~ plane mirror | Mirrors. | Magnifies.
+P Total internal reflection occurs when the angle of incidence exceeds the… | critical angle | angle of reflection ~ 90° always ~ refractive index | Light. | Critical angle.
+Q A wave of 50 Hz has wavelength 4 m. Its speed is… | 200 m/s | 12.5 m/s ~ 54 m/s ~ 46 m/s | 50 × 4.
+Q Sound travels fastest in… | solids | liquids ~ gases ~ a vacuum | Closely packed particles.
+Q A diverging lens is… | concave | convex ~ a plane mirror ~ a prism | Thinner in the middle.
+Q Optical fibres work by… | total internal reflection | dispersion ~ diffraction ~ absorption | Light trapped inside.
+Q A convex mirror is used as a… | car driving mirror | shaving mirror ~ torch reflector ~ dentist's mirror | Wide field of view.
+Q Refractive index n = | sin i / sin r | sin r / sin i ~ i × r ~ i − r | Snell's law.
+Q Ultrasound has frequency… | above 20,000 Hz | below 20 Hz ~ exactly 1,000 Hz ~ zero | Above hearing.
+Q The number of complete waves per second is the… | frequency | wavelength ~ amplitude ~ period | Hertz.
+# electricity-and-magnetism
+P V = IR. If I = 3 A and R = 4 Ω, V = | 12 V | 7 V ~ 0.75 V ~ 1.33 V | Ohm's law. | 12.
+P Resistors 6 Ω and 3 Ω in parallel give… | 2 Ω | 9 Ω ~ 18 Ω ~ 4.5 Ω | Parallel. | 18/9.
+P Electrical power P = | IV | I/V ~ V/I ~ I + V | Formula. | IV.
+P A 100 W bulb runs for 10 hours. Energy used: | 1 kWh | 10 kWh ~ 0.1 kWh ~ 1,000 kWh | kW × h. | 0.1 × 10.
+P A fuse protects a circuit by… | melting when the current is too high | increasing current ~ storing charge ~ raising voltage | Safety. | Melts.
+P Like magnetic poles… | repel | attract ~ do nothing ~ cancel | Magnetism. | Repel.
+P An ammeter is connected in… | series | parallel ~ either way ~ across the battery only | Meters. | Series.
+P A voltmeter is connected in… | parallel | series ~ either way ~ instead of the load | Meters. | Parallel.
+P A step-up transformer has… | more turns on the secondary | fewer turns on the secondary ~ equal turns ~ no coil | Transformers. | Ns > Np.
+P Soft iron is used in electromagnets because it… | magnetises and demagnetises easily | keeps magnetism permanently ~ is non-magnetic ~ is a conductor only | Magnetism. | Temporary.
+Q A 24 V supply drives 4 A. The resistance is… | 6 Ω | 96 Ω ~ 20 Ω ~ 0.17 Ω | R = V/I.
+Q Resistors 2 Ω, 3 Ω and 5 Ω in series give… | 10 Ω | 30 Ω ~ 0.97 Ω ~ 5 Ω | Add.
+Q Two 10 Ω resistors in parallel give… | 5 Ω | 20 Ω ~ 10 Ω ~ 100 Ω | Equal resistors halve.
+Q A 1.5 kW iron used for 4 hours uses… | 6 kWh | 5.5 kWh ~ 0.375 kWh ~ 60 kWh | 1.5 × 4.
+Q Power of a device drawing 5 A at 220 V: | 1,100 W | 44 W ~ 225 W ~ 215 W | P = IV.
+Q Np = 200, Ns = 50, Vp = 240 V. Vs = | 60 V | 960 V ~ 240 V ~ 30 V | Vs = Vp × Ns/Np.
+Q The magnetic field around a straight wire is… | circular | straight ~ zero ~ radial outward only | Concentric circles.
+Q Unlike charges… | attract | repel ~ cancel ~ do nothing | Opposites attract.
+# modern-physics
+P An alpha particle is a… | helium nucleus | an electron ~ a photon ~ a neutron | Radiation. | ⁴He.
+P A beta particle is a… | fast electron | helium nucleus ~ photon ~ proton | Radiation. | Electron.
+P Which radiation is the most penetrating? | Gamma | Alpha ~ Beta ~ All equal | Penetration. | Gamma.
+P The nucleus contains… | protons and neutrons | electrons only ~ photons ~ only protons | Atom. | Nucleons.
+P Mass number is the number of… | protons plus neutrons | protons only ~ electrons only ~ neutrons only | Atom. | A.
+P Isotopes have the same… | number of protons | number of neutrons ~ mass number ~ number of nucleons | Atom. | Proton number.
+P After 1 half-life, the fraction remaining is… | 1/2 | 1/4 ~ 1/8 ~ 0 | Half-life. | Half.
+P A transistor can act as… | a switch or amplifier | a fuse ~ a capacitor only ~ a magnet | Electronics. | Switch.
+P The photoelectric effect shows that light… | behaves as particles (photons) | is only a wave ~ has no energy ~ cannot move electrons | Quantum. | Photons.
+P Nuclear fission is the… | splitting of a heavy nucleus | joining of light nuclei ~ emission of light only ~ decay of electrons | Nuclear. | Splitting.
+Q Which radiation is stopped by a few mm of aluminium? | Beta | Alpha only ~ Gamma ~ None | Beta penetration.
+Q After 3 half-lives, the fraction left is… | 1/8 | 1/3 ~ 1/6 ~ 1/4 | (½)³.
+Q Atomic number is the number of… | protons | neutrons ~ nucleons ~ electrons plus neutrons | Z.
+Q Alpha particles have charge… | +2 | −1 ~ 0 ~ +1 | Two protons.
+Q Gamma rays have charge… | 0 | +1 ~ −1 ~ +2 | Electromagnetic waves.
+Q A Geiger–Müller tube detects… | radiation | sound ~ current only ~ heat | Radiation counter.
+Q Nuclear fusion is the… | joining of light nuclei | splitting of heavy nuclei ~ emission of alpha particles ~ capture of electrons | Combining.
+Q A diode allows current to flow… | in one direction only | in both directions ~ in neither direction ~ only in AC | One-way valve.
+# scalars-vectors-and-resolution
+P A scalar has… | magnitude only | magnitude and direction ~ direction only ~ neither | Definition. | Size only.
+P Velocity is a… | vector | scalar ~ unit ~ constant | Types. | Direction.
+P Distance is a… | scalar | vector ~ force ~ unit | Types. | No direction.
+P Vertical component of 20 N at 30° to the horizontal: | 10 N | 20 N ~ 17.3 N ~ 5 N | F sin θ. | 20 × ½.
+P Resultant of 3 N and 4 N at right angles: | 5 N | 7 N ~ 1 N ~ 12 N | Pythagoras. | 5.
+P Two forces of 5 N and 7 N in the same direction give… | 12 N | 2 N ~ 35 N ~ 8.6 N | Same direction. | Add.
+P The parallelogram law is used to… | add two vectors | multiply scalars ~ find mass ~ find density | Vectors. | Addition.
+P Acceleration is a… | vector | scalar ~ unit ~ dimensionless | Types. | Direction.
+P The horizontal component of F at angle θ to the horizontal is… | F cos θ | F sin θ ~ F tan θ ~ F/cos θ | Resolution. | Cos.
+P Energy is a… | scalar | vector ~ force ~ displacement | Types. | No direction.
+Q Displacement is a… | vector | scalar ~ unit ~ speed | Has direction.
+Q Resultant of 9 N and 12 N at right angles: | 15 N | 21 N ~ 3 N ~ 108 N | √(81 + 144).
+Q Horizontal component of 50 N at 60° to the horizontal: | 25 N | 43.3 N ~ 50 N ~ 30 N | 50 cos 60°.
+Q Forces of 8 N and 3 N acting in opposite directions give… | 5 N | 11 N ~ 24 N ~ 8.5 N | Subtract.
+Q Mass is a… | scalar | vector ~ force ~ direction | No direction.
+Q The maximum resultant of 6 N and 4 N is… | 10 N | 2 N ~ 24 N ~ 7.2 N | Same direction.
+Q The minimum resultant of 6 N and 4 N is… | 2 N | 10 N ~ 0 N ~ 4 N | Opposite directions.
+Q Weight is a… | vector | scalar ~ unit ~ energy | Acts downwards.
+# equations-of-motion
+P u = 5 m/s, a = 2 m/s², t = 3 s. v = | 11 m/s | 6 m/s ~ 10 m/s ~ 30 m/s | v = u + at. | 5 + 6.
+P u = 0, a = 4 m/s², t = 5 s. s = | 50 m | 20 m ~ 100 m ~ 10 m | s = ½at². | ½ × 4 × 25.
+P u = 10 m/s, v = 30 m/s, t = 4 s. a = | 5 m/s² | 10 m/s² ~ 20 m/s² ~ 2.5 m/s² | (v − u)/t. | 20/4.
+P u = 0, a = 2 m/s², s = 16 m. v = | 8 m/s | 32 m/s ~ 4 m/s ~ 16 m/s | v² = 2as. | √64.
+P A horizontal line on a v–t graph shows… | constant velocity | constant acceleration ~ rest only ~ deceleration | Graphs. | Flat.
+P A straight line sloping down on a v–t graph shows… | uniform deceleration | constant speed ~ rest ~ increasing acceleration | Graphs. | Negative slope.
+P s = ut + ½at² gives… | displacement | velocity ~ acceleration ~ time | Equations. | s.
+P A stone thrown up at 20 m/s reaches max height (g = 10)… | 20 m | 40 m ~ 10 m ~ 2 m | v² = u² − 2gh. | 400/20.
+P u = 12 m/s, v = 0, t = 3 s. The distance covered is… | 18 m | 36 m ~ 12 m ~ 4 m | s = (u + v)t/2. | 6 × 3.
+P Free-fall acceleration near Earth is about… | 10 m/s² | 1 m/s² ~ 100 m/s² ~ 0 | g. | 9.8.
+Q u = 2 m/s, a = 3 m/s², t = 4 s. v = | 14 m/s | 12 m/s ~ 9 m/s ~ 24 m/s | 2 + 12.
+Q u = 0, a = 6 m/s², t = 2 s. s = | 12 m | 6 m ~ 24 m ~ 36 m | ½ × 6 × 4.
+Q A stone dropped from rest falls for 3 s (g = 10). Distance = | 45 m | 30 m ~ 90 m ~ 15 m | ½ × 10 × 9.
+Q u = 30 m/s, v = 0, a = −10 m/s². s = | 45 m | 30 m ~ 90 m ~ 3 m | v² = u² + 2as.
+Q A car slows from 25 m/s to 5 m/s in 4 s. Its acceleration is… | −5 m/s² | 5 m/s² ~ −7.5 m/s² ~ −20 m/s² | (5 − 25)/4.
+Q The area of a v–t graph with v = 10 m/s for 6 s is… | 60 m | 16 m ~ 1.67 m ~ 600 m | 10 × 6.
+Q v² = u² + 2as. If u = 4, a = 3, s = 2, v² = | 28 | 22 ~ 16 ~ 10 | 16 + 12.
+Q A body uniformly accelerating from 0 to 20 m/s has average velocity… | 10 m/s | 20 m/s ~ 40 m/s ~ 5 m/s | (u + v)/2.
+# projectile-motion
+P A projectile's path is a… | parabola | straight line ~ circle ~ zigzag | Shape. | Parabola.
+P The horizontal acceleration of a projectile (no air resistance) is… | zero | g ~ 2g ~ variable | Components. | None.
+P The vertical acceleration of a projectile is… | g downwards | zero ~ g upwards ~ 2g | Components. | Gravity.
+P A ball thrown horizontally at 5 m/s from a height falls for 2 s. Its horizontal range is… | 10 m | 20 m ~ 2.5 m ~ 5 m | x = ut. | 5 × 2.
+P Time of flight T = | 2u sin θ / g | u sin θ / g ~ u² sin 2θ / g ~ u cos θ / g | Formula. | Up and down.
+P Range R = | u² sin 2θ / g | 2u sin θ / g ~ u² sin² θ / 2g ~ u cos θ | Formula. | Range.
+P Maximum height H = | u² sin² θ / 2g | u² sin 2θ / g ~ 2u sin θ / g ~ u/g | Formula. | Height.
+P Angles θ and (90° − θ) give the same… | range | height ~ time of flight ~ velocity at top | Range. | Complementary angles.
+P An object thrown horizontally from 45 m falls for (g = 10)… | 3 s | 4.5 s ~ 9 s ~ 2 s | h = ½gt². | √9.
+P The horizontal velocity component is u cos θ and it… | stays constant | increases ~ decreases to zero ~ reverses | Components. | Constant.
+Q u = 20 m/s at 30°. Maximum height (g = 10)? | 5 m | 10 m ~ 20 m ~ 2.5 m | 400 × ¼ / 20.
+Q u = 20 m/s at 45°. Range (g = 10)? | 40 m | 20 m ~ 80 m ~ 10 m | 400 × 1 / 10.
+Q A stone thrown horizontally at 8 m/s from 5 m height lands after (g = 10)… | 1 s | 0.5 s ~ 2 s ~ 8 s | 5 = 5t².
+Q In the same case, the horizontal distance is… | 8 m | 4 m ~ 16 m ~ 5 m | 8 × 1.
+Q The vertical component of u at angle θ is… | u sin θ | u cos θ ~ u tan θ ~ u | Resolution.
+Q u = 40 m/s at 30°. Time of flight (g = 10)? | 4 s | 2 s ~ 8 s ~ 6.9 s | 2 × 40 × ½ / 10.
+Q At the top of its path, a projectile's speed equals… | its horizontal velocity component | zero ~ its initial speed ~ g | Vertical part is zero.
+Q Air resistance reduces a projectile's… | range and height | mass ~ gravity ~ horizontal acceleration to zero | Drag.
+# newtons-laws-and-momentum
+P F = 30 N, m = 6 kg. a = | 5 m/s² | 180 m/s² ~ 24 m/s² ~ 36 m/s² | a = F/m. | 5.
+P The principle of conservation of momentum applies when… | no external force acts | friction is large ~ bodies are at rest ~ energy is lost | Momentum. | Isolated.
+P Impulse equals… | force × time | force × distance ~ mass × acceleration ~ momentum ÷ time | Impulse. | Ft.
+P A gun recoils when fired because of… | conservation of momentum | gravity ~ friction ~ heat | Momentum. | Recoil.
+P In a perfectly inelastic collision, the bodies… | stick together | bounce apart with no energy loss ~ pass through ~ vanish | Collisions. | Stick.
+P In an elastic collision… | kinetic energy is conserved | kinetic energy is all lost ~ momentum is lost ~ bodies stick | Collisions. | KE conserved.
+P A 2 kg ball at 3 m/s hits a 1 kg ball at rest and they stick. Common velocity: | 2 m/s | 3 m/s ~ 1 m/s ~ 6 m/s | Conservation. | 6/3.
+P A passenger jerks forward when a bus stops suddenly because of… | inertia | gravity ~ friction ~ magnetism | First law. | Inertia.
+P Impulse of 12 N s changes the momentum by… | 12 kg m/s | 6 kg m/s ~ 24 kg m/s ~ 0 | Impulse–momentum. | Equal.
+P Action and reaction forces act on… | different bodies | the same body ~ no body ~ only stationary bodies | Third law. | Different bodies.
+Q F = 50 N, m = 10 kg. a = | 5 m/s² | 500 m/s² ~ 60 m/s² ~ 0.2 m/s² | 50/10.
+Q A force of 8 N acts for 5 s. Impulse = | 40 N s | 13 N s ~ 1.6 N s ~ 3 N s | Ft.
+Q A 4 kg trolley at 5 m/s hits a 1 kg trolley at rest and they stick. Common velocity: | 4 m/s | 5 m/s ~ 20 m/s ~ 1 m/s | 20/5.
+Q Crumple zones in cars reduce injury by… | increasing collision time | increasing speed ~ increasing mass ~ reducing friction | Smaller force.
+Q A 0.2 kg ball at 10 m/s is stopped. Its change in momentum is… | 2 kg m/s | 20 kg m/s ~ 0.02 kg m/s ~ 50 kg m/s | 0.2 × 10.
+Q A swimmer pushes water backwards to move forwards. This illustrates Newton's… | third law | first law ~ second law ~ law of gravitation | Action–reaction.
+Q Total momentum before a collision equals… | total momentum after (no external force) | zero always ~ total KE ~ mass only | Conservation.
+Q A 60 kg skater pushes a 40 kg skater; the 40 kg skater moves at 3 m/s. The 60 kg skater moves at… | 2 m/s | 3 m/s ~ 4.5 m/s ~ 1 m/s | 60v = 120.
+# circular-motion-and-gravitation
+P Centripetal acceleration is directed… | towards the centre | away from the centre ~ along the tangent ~ upwards | Circular motion. | Inward.
+P Centripetal force F = | mv²/r | mv/r ~ mr²/v ~ mvr | Formula. | mv²/r.
+P Angular velocity is measured in… | rad/s | m/s ~ N ~ Hz only | Units. | Radians per second.
+P Newton's law of gravitation says F is proportional to… | m₁m₂/r² | m₁ + m₂ ~ r² ~ 1/r | Gravitation. | Inverse square.
+P If the distance between two masses halves, the force becomes… | 4 times larger | 2 times larger ~ half ~ a quarter | Inverse square. | ×4.
+P A body moving in a circle at constant speed is… | accelerating | in equilibrium ~ not accelerating ~ at rest | Circular motion. | Direction changes.
+P The period T of circular motion is related to ω by… | T = 2π/ω | T = ω/2π ~ T = 2πω ~ T = ω² | Formula. | Period.
+P g on the Moon is about… | one-sixth of g on Earth | twice Earth's g ~ the same as Earth ~ zero | Gravity. | 1/6.
+P Satellites stay in orbit because gravity provides… | centripetal force | thrust ~ friction ~ lift | Orbits. | Centripetal.
+P The universal gravitational constant is… | G | g ~ k ~ c | Constants. | G.
+Q v = ωr. If ω = 4 rad/s and r = 0.5 m, v = | 2 m/s | 8 m/s ~ 4.5 m/s ~ 0.125 m/s | 4 × 0.5.
+Q m = 3 kg, v = 2 m/s, r = 2 m. Centripetal force = | 6 N | 3 N ~ 12 N ~ 1.5 N | 3 × 4/2.
+Q If the distance between two masses triples, the force becomes… | one-ninth | one-third ~ 3 times ~ 9 times | 1/3².
+Q If one mass doubles, the gravitational force… | doubles | halves ~ quadruples ~ stays the same | F ∝ m₁.
+Q Escape velocity from Earth is about… | 11.2 km/s | 1 km/s ~ 300,000 km/s ~ 0.5 km/s | Escape speed.
+Q A body whirled in a circle flies off along the… | tangent | radius ~ centre ~ diameter | Released at a tangent.
+Q Weightlessness in orbit occurs because… | the astronaut and craft are in free fall together | gravity is zero ~ the craft has no mass ~ air pushes up | Free fall.
+Q ω for a wheel making 2 revolutions per second is… | 4π rad/s | 2 rad/s ~ π rad/s ~ 2π rad/s | 2π × 2.
+# simple-harmonic-motion
+P In SHM, acceleration is proportional to… | displacement and opposite in direction | velocity ~ time ~ mass | Definition. | a = −ω²x.
+P Period of a simple pendulum T = | 2π√(l/g) | 2π√(g/l) ~ 2πlg ~ l/g | Formula. | Length and g.
+P T = 0.5 s. f = | 2 Hz | 0.5 Hz ~ 5 Hz ~ 1 Hz | f = 1/T. | 2.
+P In SHM, speed is maximum at… | the equilibrium position | the extremes ~ halfway to extremes only ~ nowhere | Motion. | Centre.
+P In SHM, acceleration is maximum at… | the extremes | the equilibrium position ~ nowhere ~ halfway | Motion. | Ends.
+P Period of a mass on a spring T = | 2π√(m/k) | 2π√(k/m) ~ 2πmk ~ m/k | Formula. | Mass and stiffness.
+P Damping causes the amplitude to… | decrease over time | increase ~ stay constant ~ double | Damping. | Decays.
+P Frequency is measured in… | hertz | seconds ~ metres ~ joules | Units. | Hz.
+P A mass on a spring vibrates faster if the spring is… | stiffer | longer and softer ~ heavier ~ painted | Spring. | Larger k.
+P Natural frequency is the frequency at which a system… | vibrates freely | is forced ~ stops ~ resonates only when damped | Terms. | Free vibration.
+Q f = 1/T. If T = 0.2 s, f = | 5 Hz | 0.2 Hz ~ 2 Hz ~ 20 Hz | 1/0.2.
+Q The period of a pendulum does NOT depend on… | the mass of the bob (for small swings) | its length ~ g ~ the place on Earth | Mass-independent.
+Q Amplitude is the… | maximum displacement from equilibrium | time for one oscillation ~ number of oscillations per second ~ speed at centre | Largest displacement.
+Q A pendulum's period is 2 s. To make it 4 s, its length must be… | multiplied by 4 | doubled ~ halved ~ unchanged | T ∝ √l.
+Q In SHM, at maximum displacement the velocity is… | zero | maximum ~ equal to g ~ negative maximum | Momentarily at rest.
+Q Shock absorbers in cars use… | damping | resonance ~ amplification ~ magnetism | Reduce oscillations.
+Q Forced vibration at the natural frequency produces… | resonance | damping ~ zero amplitude ~ refraction | Large amplitude.
+Q If the mass on a spring is increased four times, the period… | doubles | halves ~ quadruples ~ stays the same | T ∝ √m.
+# machines-and-efficiency
+P Mechanical advantage MA = | load ÷ effort | effort ÷ load ~ distance moved by effort ÷ distance moved by load ~ work out ÷ work in | Formulae. | Force ratio.
+P Velocity ratio VR = | distance moved by effort ÷ distance moved by load | load ÷ effort ~ effort ÷ load ~ output ÷ input | Formulae. | Distance ratio.
+P Efficiency = | (MA ÷ VR) × 100% | (VR ÷ MA) × 100% ~ MA × VR ~ MA + VR | Formulae. | Ratio.
+P A lever with load 200 N and effort 50 N has MA… | 4 | 0.25 ~ 250 ~ 150 | MA. | 200/50.
+P A pulley system with 4 supporting strands has VR… | 4 | 2 ~ 8 ~ 1 | Pulleys. | Strands.
+P An inclined plane 8 m long and 2 m high has VR… | 4 | 16 ~ 6 ~ 0.25 | Inclined plane. | l/h.
+P A wheel of radius 30 cm on an axle of radius 5 cm has VR… | 6 | 25 ~ 150 ~ 35 | Wheel and axle. | R/r.
+P A screw jack with pitch 0.5 cm and handle radius 20 cm has VR about… | 251 | 40 ~ 10 ~ 125 | Screw. | 2πr/p.
+P A first-class lever has the fulcrum… | between effort and load | at one end with load in the middle ~ with effort in the middle ~ outside the lever | Levers. | Middle.
+P A wheelbarrow is a… | second-class lever | first-class lever ~ third-class lever ~ pulley | Levers. | Load in middle.
+Q MA = 3, VR = 4. Efficiency = | 75% | 133% ~ 12% ~ 25% | 3/4 × 100.
+Q A load of 600 N is lifted with an effort of 150 N. MA = | 4 | 450 ~ 0.25 ~ 750 | 600/150.
+Q An inclined plane 12 m long and 3 m high has VR… | 4 | 9 ~ 36 ~ 15 | 12/3.
+Q A single fixed pulley has VR… | 1 | 2 ~ 0 ~ 4 | It changes direction only.
+Q Tweezers are an example of a… | third-class lever | first-class lever ~ second-class lever ~ pulley | Effort in the middle.
+Q MA is less than VR in real machines because of… | friction and the weight of moving parts | too much efficiency ~ gravity being zero ~ perfect lubrication | Energy losses.
+Q Efficiency can be improved by… | lubrication | adding rust ~ increasing friction ~ heavier moving parts | Less friction.
+Q A pair of scissors is a… | first-class lever | second-class lever ~ third-class lever ~ wheel and axle | Pivot in the middle.
+# elasticity-and-hookes-law
+P Hooke's law states that extension is proportional to… | the applied force (within the elastic limit) | the length squared ~ the temperature ~ the time | Law. | F = kx.
+P k = 100 N/m, F = 25 N. Extension = | 0.25 m | 4 m ~ 2,500 m ~ 125 m | x = F/k. | 25/100.
+P A spring extends 4 cm under 8 N. Its spring constant is… | 200 N/m | 2 N/m ~ 32 N/m ~ 0.5 N/m | k = F/x. | 8/0.04.
+P Strain = | extension ÷ original length | force ÷ area ~ length ÷ extension ~ force × length | Definitions. | Ratio.
+P Young's modulus = | stress ÷ strain | strain ÷ stress ~ force × area ~ extension × length | Definitions. | E.
+P Elastic potential energy = | ½kx² | kx ~ kx² ~ ½kx | Formula. | Energy.
+P Stress is measured in… | N/m² (Pa) | N ~ m ~ no unit | Units. | Pressure units.
+P The elastic limit is the point beyond which a material… | does not return to its original shape | breaks immediately ~ becomes elastic ~ shrinks | Terms. | Permanent deformation.
+P Steel is described as… | elastic and strong | plastic and weak ~ brittle like glass ~ fluid | Materials. | Elastic.
+P Two identical springs in series have a combined spring constant of… | k/2 | 2k ~ k ~ k² | Springs. | Softer.
+Q k = 40 N/m, F = 8 N. Extension = | 0.2 m | 5 m ~ 320 m ~ 32 m | 8/40.
+Q A spring extends 0.1 m under 20 N. Its energy stored is… | 1 J | 2 J ~ 10 J ~ 0.5 J | ½Fx = ½ × 20 × 0.1.
+Q Two identical springs in parallel have a combined constant of… | 2k | k/2 ~ k ~ 4k | Stiffer.
+Q A material that breaks without much deformation is… | brittle | ductile ~ elastic ~ plastic | Like glass.
+Q A material that can be drawn into wires is… | ductile | brittle ~ elastic only ~ rigid | Like copper.
+Q Stress on a wire of area 2 × 10⁻⁶ m² carrying 100 N: | 5 × 10⁷ Pa | 2 × 10⁻⁴ Pa ~ 5 × 10⁵ Pa ~ 200 Pa | F/A.
+Q A wire 2 m long extends 1 mm. Its strain is… | 5 × 10⁻⁴ | 2 × 10³ ~ 0.5 ~ 1 × 10⁻³ | 0.001/2.
+Q Hooke's law fails… | beyond the elastic limit | at small forces ~ for all springs ~ at zero force | Limit of proportionality.
+# fluids-pressure-and-archimedes-principle
+P Pressure = | force ÷ area | force × area ~ area ÷ force ~ mass × area | Formula. | F/A.
+P Pressure in a liquid at depth h is… | hρg | h/ρg ~ ρ/hg ~ h + ρ + g | Formula. | Depth.
+P Pressure at 5 m depth in water (ρ = 1,000, g = 10): | 50,000 Pa | 5,000 Pa ~ 500 Pa ~ 50 Pa | hρg. | 5 × 1,000 × 10.
+P Archimedes' principle states the upthrust equals… | the weight of fluid displaced | the weight of the body ~ the volume of the body ~ the mass of the container | Principle. | Displaced fluid.
+P A body floats when its density is… | less than the fluid's | more than the fluid's ~ equal to zero ~ infinite | Flotation. | Less dense.
+P A hydrometer measures… | the relative density of liquids | air pressure ~ temperature ~ humidity | Instruments. | Density.
+P Pascal's principle states pressure in an enclosed fluid is… | transmitted equally in all directions | lost at the bottom ~ only upward ~ zero | Principle. | Equal transmission.
+P Dams are thicker at the bottom because… | pressure increases with depth | water is lighter there ~ the top is colder ~ fish live there | Applications. | Depth.
+P A body weighs 20 N in air and 15 N in water. The upthrust is… | 5 N | 35 N ~ 15 N ~ 20 N | Weight loss. | 20 − 15.
+P A manometer measures… | gas pressure | temperature ~ current ~ density of solids | Instruments. | Pressure.
+Q Pressure of 600 N on 3 m²: | 200 Pa | 1,800 Pa ~ 0.005 Pa ~ 603 Pa | F/A.
+Q Pressure at 2 m depth in water (ρ = 1,000, g = 10): | 20,000 Pa | 2,000 Pa ~ 200 Pa ~ 200,000 Pa | 2 × 1,000 × 10.
+Q A floating body displaces a weight of fluid equal to… | its own weight | half its weight ~ its volume in kg ~ zero | Law of flotation.
+Q A body weighs 12 N in air and 8 N in water. Its relative density is… | 3 | 1.5 ~ 4 ~ 0.67 | 12/(12 − 8).
+Q A ship floats higher in seawater than in fresh water because seawater is… | denser | less dense ~ warmer ~ saltless | More upthrust per volume.
+Q Hydraulic brakes work by… | transmitting pressure through a liquid | magnetism ~ heating ~ friction of air only | Pascal's principle.
+Q Atmospheric pressure decreases with… | altitude | depth ~ temperature only ~ humidity only | Less air above.
+Q A submarine dives by… | taking water into ballast tanks | releasing water ~ heating its hull ~ using sails | Increases weight.
+# gas-laws-and-kinetic-theory
+P 50 °C in kelvin is… | 323 K | 50 K ~ 223 K ~ 373 K | Add 273. | 323.
+P Boyle's law: P₁V₁ = | P₂V₂ | P₂/V₂ ~ V₂/P₂ ~ P₁ + V₁ | Gas laws. | Constant T.
+P A gas at 2 atm occupies 6 L. At 3 atm (same T), its volume is… | 4 L | 9 L ~ 2 L ~ 12 L | Boyle. | 12/3.
+P Charles's law: V/T = | constant (at constant pressure) | P ~ zero ~ VT | Gas laws. | V ∝ T.
+P A gas at 200 K, 4 L is heated to 400 K at constant pressure. New volume: | 8 L | 2 L ~ 4 L ~ 16 L | Charles. | Doubles.
+P Kinetic theory says gas molecules move… | randomly at high speed | in straight rows ~ not at all ~ only upward | Theory. | Random.
+P Heating a gas at constant volume increases its pressure because molecules… | hit the walls harder and more often | become larger ~ stop moving ~ lose mass | Theory. | Collisions.
+P The general gas equation is… | PV/T = constant | PVT = constant ~ P/VT = constant ~ P + V + T = constant | Gas laws. | Combined.
+P Brownian motion provides evidence for… | random molecular motion | gravity ~ magnetism ~ light waves | Evidence. | Smoke particles.
+P Temperature of a gas is related to the… | average kinetic energy of its molecules | number of molecules ~ container colour ~ volume only | Theory. | KE.
+Q 127 °C in kelvin is… | 400 K | 127 K ~ 146 K ~ 300 K | 127 + 273.
+Q A gas at 1 atm occupies 10 L. At 5 atm (same T), its volume is… | 2 L | 50 L ~ 5 L ~ 10 L | Boyle's law.
+Q A gas at 300 K and 2 atm is heated to 450 K at constant volume. New pressure: | 3 atm | 1.33 atm ~ 4.5 atm ~ 2 atm | Pressure law.
+Q −273 °C is the same as… | 0 K | 273 K ~ −273 K ~ 100 K | Absolute zero.
+Q Diffusion is faster in gases than liquids because gas molecules… | move faster and are farther apart | are heavier ~ do not move ~ stick together | Kinetic theory.
+Q An ideal gas assumes molecules have… | negligible volume and no attractions | large volume ~ strong attractions ~ no motion | Ideal model.
+Q Compressing a gas at constant temperature… | increases its pressure | decreases its pressure ~ lowers its temperature always ~ removes molecules | Boyle's law.
+Q A balloon shrinks in a freezer because… | gas volume decreases as temperature falls | air escapes through rubber ~ pressure rises ~ molecules grow | Charles's law.
+# thermal-expansion-and-heat-capacity
+P Linear expansivity is the increase in length per unit length per… | kelvin rise | metre ~ second ~ joule | Definition. | Per K.
+P Heat to raise 2 kg of aluminium by 10 K (c = 900 J/kg K): | 18,000 J | 9,000 J ~ 1,800 J ~ 180 J | Q = mcΔθ. | 2 × 900 × 10.
+P Heat capacity is the heat needed to raise… | a whole body by 1 K | 1 kg by 1 K ~ 1 g by 1 °C only ~ any mass to boiling | Definition. | Whole body.
+P Water is used in car radiators because of its… | high specific heat capacity | low boiling point ~ low density ~ colour | Applications. | Stores heat.
+P Anomalous expansion of water occurs between… | 0 °C and 4 °C | 4 °C and 100 °C ~ 50 °C and 60 °C ~ −10 °C and 0 °C | Water. | 0–4 °C.
+P Heat to boil away 0.2 kg of water at 100 °C (L = 2.26 × 10⁶ J/kg): | 4.52 × 10⁵ J | 2.26 × 10⁵ J ~ 4.52 × 10⁶ J ~ 1.13 × 10⁶ J | Q = mL. | 0.2 × 2.26 × 10⁶.
+P Water is densest at… | 4 °C | 0 °C ~ 100 °C ~ −4 °C | Water. | 4 °C.
+P A rod 2 m long with α = 1 × 10⁻⁵ /K heated by 50 K expands by… | 1 × 10⁻³ m | 1 × 10⁻⁵ m ~ 0.1 m ~ 2 × 10⁻³ m | ΔL = αLΔθ. | 2 × 50 × 10⁻⁵.
+P Cubic expansivity is about… | 3 times linear expansivity | equal to linear expansivity ~ half linear expansivity ~ 9 times linear expansivity | Relation. | γ ≈ 3α.
+P Lakes freeze from the top because… | ice is less dense than water | warm water rises ~ sunlight heats the bottom ~ fish keep water warm | Water. | Ice floats.
+Q Heat to raise 3 kg of water by 2 K (c = 4,200): | 25,200 J | 12,600 J ~ 8,400 J ~ 2,520 J | 3 × 4,200 × 2.
+Q Heat to melt 2 kg of ice (L = 336,000 J/kg): | 672,000 J | 336,000 J ~ 168,000 J ~ 1,344,000 J | mL.
+Q The specific heat capacity of water is about… | 4,200 J/kg K | 420 J/kg K ~ 42 J/kg K ~ 42,000 J/kg K | High value.
+Q Telephone wires sag in hot weather because of… | thermal expansion | contraction ~ magnetism ~ wind only | Wires lengthen.
+Q A thermostat uses a… | bimetallic strip | single copper wire ~ glass rod ~ rubber band | Bends with heat.
+Q Latent heat is absorbed during… | a change of state at constant temperature | a temperature rise only ~ cooling only ~ no change at all | Hidden heat.
+Q 1,680 J raises 0.1 kg of a liquid by 4 K. Its specific heat capacity is… | 4,200 J/kg K | 420 J/kg K ~ 1,680 J/kg K ~ 16,800 J/kg K | 1,680/(0.1 × 4).
+Q Hot water pipes have bends to allow for… | expansion | colour ~ water flow speed only ~ insulation | Avoid stress.
+# wave-properties
+P Transverse waves vibrate… | perpendicular to the direction of travel | parallel to travel ~ not at all ~ in circles only | Types. | Perpendicular.
+P Longitudinal waves vibrate… | parallel to the direction of travel | perpendicular to travel ~ randomly ~ not at all | Types. | Parallel.
+P f = 25 Hz, λ = 4 m. v = | 100 m/s | 29 m/s ~ 6.25 m/s ~ 21 m/s | v = fλ. | 25 × 4.
+P The period of a wave with frequency 50 Hz is… | 0.02 s | 50 s ~ 0.2 s ~ 2 s | T = 1/f. | 1/50.
+P A crest meeting a trough produces… | destructive interference | constructive interference ~ diffraction ~ refraction | Interference. | Cancel.
+P Diffraction is greatest when the gap size is… | similar to the wavelength | much larger than the wavelength ~ zero ~ infinite | Diffraction. | Comparable.
+P Mechanical waves need… | a medium | a vacuum ~ light ~ electric charge | Types. | Medium.
+P Stationary waves have points of zero displacement called… | nodes | antinodes ~ crests ~ troughs | Stationary waves. | Nodes.
+P The distance between two successive crests is the… | wavelength | amplitude ~ period ~ frequency | Terms. | λ.
+P Water waves slow down in shallow water, causing… | refraction | reflection only ~ dispersion ~ polarisation | Water waves. | Refraction.
+Q f = 100 Hz, λ = 3.4 m. v = | 340 m/s | 34 m/s ~ 103.4 m/s ~ 29.4 m/s | 100 × 3.4.
+Q The period of a wave with frequency 20 Hz is… | 0.05 s | 20 s ~ 0.5 s ~ 2 s | 1/20.
+Q Points of maximum displacement in a stationary wave are… | antinodes | nodes ~ troughs only ~ wavefronts | Antinodes.
+Q The distance between adjacent nodes is… | λ/2 | λ ~ 2λ ~ λ/4 | Half a wavelength.
+Q Polaroid sunglasses reduce glare by… | blocking light vibrating in one plane | absorbing all colours equally ~ magnifying light ~ reflecting all light | Polarisation filters.
+Q Amplitude is the… | maximum displacement from rest | distance between crests ~ time for one wave ~ wave speed | Height of a wave.
+Q Waves transfer… | energy without transferring matter | matter only ~ neither energy nor matter ~ mass | Energy transport.
+Q Two waves arriving in phase produce… | constructive interference | destructive interference ~ no wave ~ polarisation | Amplitudes add.
+# electromagnetic-spectrum
+P Which has the shortest wavelength? | Gamma rays | Radio waves ~ Microwaves ~ Infrared | Spectrum. | Gamma.
+P Infrared radiation is used in… | TV remote controls | X-ray imaging ~ sterilising ~ nuclear reactors | Uses. | Remotes.
+P Microwaves are used for… | cooking and satellite communication | sunbathing ~ X-ray images ~ treating cancer only | Uses. | Microwaves.
+P Ultraviolet radiation can cause… | sunburn and skin cancer | radio interference ~ heating only ~ nothing | Dangers. | UV.
+P All EM waves travel in a vacuum at… | 3 × 10⁸ m/s | 340 m/s ~ 3 × 10⁶ m/s ~ 1,500 m/s | Speed. | c.
+P Gamma rays are used to… | kill cancer cells and sterilise equipment | warm food ~ send TV signals ~ see in the dark | Uses. | Medical.
+P Visible light lies between… | infrared and ultraviolet | radio and microwaves ~ X-rays and gamma ~ microwaves and radio | Spectrum. | Order.
+P EM waves are… | transverse | longitudinal ~ mechanical ~ sound waves | Type. | Transverse.
+P Radio waves are used for… | broadcasting | sterilising ~ bone imaging ~ tanning | Uses. | Communication.
+P Excessive exposure to X-rays can cause… | cell damage and cancer | better eyesight ~ stronger bones ~ nothing | Dangers. | Ionising.
+Q Which has the highest frequency? | Gamma rays | Radio waves ~ Visible light ~ Infrared | Shortest wavelength.
+Q Thermal imaging cameras detect… | infrared | ultraviolet ~ X-rays ~ radio waves | Body heat.
+Q Fluorescent markers glow under… | ultraviolet light | radio waves ~ microwaves ~ infrared | UV causes fluorescence.
+Q The EM wave with frequency just below visible red is… | infrared | ultraviolet ~ X-ray ~ gamma | Below red.
+Q Radar uses… | microwaves | gamma rays ~ ultraviolet ~ X-rays | Short radio/microwaves.
+Q A radio wave of frequency 3 × 10⁶ Hz has wavelength… | 100 m | 10 m ~ 1,000 m ~ 1 m | λ = c/f.
+Q EM waves differ from sound waves because they… | can travel through a vacuum | need a medium ~ are longitudinal ~ are slower | No medium needed.
+Q Bone fractures are imaged with… | X-rays | radio waves ~ microwaves ~ infrared | X-ray imaging.
+# lenses-and-optical-instruments
+P The lens formula is… | 1/f = 1/u + 1/v | f = u + v ~ 1/f = u × v ~ f = uv | Formula. | Lens equation.
+P Magnification m = | v/u | u/v ~ u × v ~ f/v | Formula. | Image/object.
+P Power of a lens P = | 1/f (f in metres) | f ~ f² ~ 2f | Formula. | Dioptres.
+P A lens of focal length 0.25 m has power… | 4 D | 0.25 D ~ 25 D ~ 2 D | 1/f. | 1/0.25.
+P Long sight is corrected with a… | converging (convex) lens | diverging lens ~ plane mirror ~ prism | Eye defects. | Convex.
+P An object at 2F of a converging lens gives an image… | at 2F, real, inverted, same size | at F, virtual ~ at infinity ~ upright and magnified | Images. | Same size.
+P A projector uses a converging lens with the object… | between F and 2F | at F ~ inside F ~ at infinity | Instruments. | Magnified real image.
+P The eye focuses by changing the shape of the… | lens | retina ~ pupil ~ iris only | Eye. | Accommodation.
+P A camera forms an image that is… | real, inverted and diminished | virtual and upright ~ magnified always ~ laterally inverted only | Camera. | On film/sensor.
+P The iris controls… | the amount of light entering the eye | focus ~ colour vision ~ eye movement | Eye. | Pupil size.
+Q u = 30 cm, v = 15 cm. Magnification = | 0.5 | 2 ~ 45 ~ 15 | v/u.
+Q u = 20 cm, f = 10 cm (converging). v = | 20 cm | 10 cm ~ 6.7 cm ~ 30 cm | 1/v = 1/10 − 1/20.
+Q A lens of power −2 D has focal length… | −0.5 m (diverging) | 2 m ~ 0.5 m converging ~ −2 m | f = 1/P.
+Q A magnifying glass uses an object placed… | inside the focal length | beyond 2F ~ at 2F ~ at infinity | Virtual, magnified image.
+Q The image on the retina is… | real and inverted | virtual and upright ~ magnified ~ laterally inverted only | Brain corrects it.
+Q A compound microscope uses… | two converging lenses | two diverging lenses ~ one mirror ~ a prism only | Objective and eyepiece.
+Q The near point of a normal eye is about… | 25 cm | 2 cm ~ 1 m ~ infinity | Least distance of distinct vision.
+Q An astronomical telescope views… | distant objects | microscopic cells ~ objects at the near point ~ X-ray images | Far objects.
+# capacitors-and-electric-fields
+P Capacitance C = | Q/V | QV ~ V/Q ~ Q + V | Formula. | Charge per volt.
+P Two 3 μF capacitors in parallel give… | 6 μF | 1.5 μF ~ 9 μF ~ 3 μF | Parallel. | Add.
+P Two 6 μF capacitors in series give… | 3 μF | 12 μF ~ 36 μF ~ 6 μF | Series. | Half.
+P Energy stored in a capacitor = | ½CV² | CV ~ CV² ~ ½QV² | Formula. | Energy.
+P Coulomb's law says force is proportional to… | q₁q₂/r² | q₁ + q₂ ~ r² ~ 1/r | Electrostatics. | Inverse square.
+P Electric field lines go from… | positive to negative charges | negative to positive ~ nowhere ~ in circles only | Fields. | + to −.
+P A capacitor of 2 μF charged to 10 V stores a charge of… | 20 μC | 5 μC ~ 0.2 μC ~ 200 μC | Q = CV. | 2 × 10.
+P Electric field strength E = | F/q | qF ~ q/F ~ F + q | Formula. | Force per charge.
+P The unit of electric field strength is… | N/C (or V/m) | C/N ~ J ~ W | Units. | N/C.
+P Inserting a dielectric between capacitor plates… | increases capacitance | decreases capacitance ~ has no effect ~ discharges it | Capacitors. | Higher C.
+Q Two 5 μF capacitors in parallel give… | 10 μF | 2.5 μF ~ 25 μF ~ 5 μF | Add.
+Q Two 10 μF capacitors in series give… | 5 μF | 20 μF ~ 100 μF ~ 10 μF | Half.
+Q Energy stored in 4 F at 2 V: | 8 J | 16 J ~ 4 J ~ 2 J | ½ × 4 × 4.
+Q If the distance between two charges halves, the force becomes… | 4 times larger | 2 times larger ~ half ~ a quarter | Inverse square.
+Q A 5 μF capacitor holds 50 μC. Its voltage is… | 10 V | 250 V ~ 0.1 V ~ 55 V | V = Q/C.
+Q A use of capacitors is… | smoothing rectified voltage | measuring temperature ~ producing light ~ heating water | Filter circuits.
+Q Like charges… | repel | attract ~ neutralise ~ do nothing | Same sign.
+Q A lightning conductor works by… | providing a safe path for charge to earth | storing lightning ~ attracting rain ~ creating sparks | Discharge path.
+# electromagnetic-induction-and-ac
+P Faraday's law: induced e.m.f. is proportional to… | the rate of change of magnetic flux | current ~ resistance ~ mass | Laws. | Flux change.
+P Np = 50, Ns = 200, Vp = 10 V. Vs = | 40 V | 2.5 V ~ 10 V ~ 250 V | Vs/Vp = Ns/Np. | 10 × 4.
+P A step-down transformer… | reduces voltage | increases voltage ~ changes AC to DC ~ stores charge | Transformers. | Lower V.
+P A generator converts… | kinetic energy to electrical energy | electrical to kinetic ~ heat to light ~ chemical to nuclear | Devices. | Dynamo.
+P An electric motor converts… | electrical energy to kinetic energy | kinetic to electrical ~ light to heat ~ sound to electrical | Devices. | Motor.
+P Mains supply in Nigeria has a frequency of… | 50 Hz | 60 Hz ~ 100 Hz ~ 240 Hz | AC. | 50 Hz.
+P The r.m.s. value of an AC voltage is… | peak ÷ √2 | peak × 2 ~ peak ÷ 2 ~ peak² | AC. | Vrms.
+P Eddy currents in transformers are reduced by… | laminating the core | solid iron cores ~ copper cores ~ removing the core | Transformers. | Laminations.
+P Fleming's left-hand rule applies to… | motors | generators ~ transformers only ~ capacitors | Rules. | Motor effect.
+P A moving magnet near a coil induces… | an e.m.f. | a fixed charge ~ heat only ~ nothing | Induction. | e.m.f.
+Q Np = 400, Ns = 100, Vp = 240 V. Vs = | 60 V | 960 V ~ 240 V ~ 120 V | 240 × ¼.
+Q Fleming's right-hand rule applies to… | generators | motors ~ capacitors ~ resistors | Dynamo rule.
+Q Peak voltage of 340 V gives an r.m.s. voltage of about… | 240 V | 340 V ~ 170 V ~ 480 V | 340/√2.
+Q Lenz's law is a consequence of conservation of… | energy | mass ~ charge only ~ momentum only | Opposing change.
+Q An ideal transformer has… | power in equal to power out | more power out than in ~ zero output ~ no coils | 100% efficiency.
+Q A transformer will not work with… | steady DC | AC ~ alternating voltages ~ mains supply | Needs changing flux.
+Q Increasing the number of turns in a generator coil… | increases the induced e.m.f. | reduces e.m.f. ~ stops induction ~ changes it to DC | More flux linkage.
+Q Slip rings are used in an… | AC generator | DC motor only ~ capacitor ~ fuse | Keep AC output.
+# radioactivity-and-nuclear-energy
+P Radioactive decay is… | random and spontaneous | controlled by temperature ~ caused by light ~ predictable for each atom | Nature. | Random.
+P Half-life is the time for… | half the nuclei in a sample to decay | all nuclei to decay ~ one nucleus to decay ~ the mass to double | Definition. | Half.
+P Alpha decay reduces the mass number by… | 4 | 2 ~ 1 ~ 0 | Decay. | Helium nucleus.
+P Beta decay increases the atomic number by… | 1 | 2 ~ 4 ~ 0 | Decay. | Neutron → proton.
+P Gamma emission changes… | neither the mass number nor the atomic number | the mass number by 4 ~ the atomic number by 1 ~ both by 2 | Decay. | Energy only.
+P 64 g of a substance with half-life 2 days after 6 days: | 8 g | 16 g ~ 32 g ~ 4 g | Three half-lives. | 64 → 32 → 16 → 8.
+P Nuclear reactors use… | controlled fission | uncontrolled fusion ~ chemical burning ~ solar panels | Nuclear energy. | Fission.
+P Control rods in a reactor absorb… | neutrons | protons ~ electrons ~ gamma rays only | Reactors. | Neutrons.
+P Background radiation comes partly from… | rocks and cosmic rays | mobile phones only ~ light bulbs ~ fridges | Sources. | Natural.
+P Mass–energy equivalence is E = | mc² | mc ~ m/c² ~ ½mc | Einstein. | E = mc².
+Q Which radiation is most ionising? | Alpha | Beta ~ Gamma ~ Radio | Heavy and charged.
+Q After 4 half-lives, the fraction remaining is… | 1/16 | 1/4 ~ 1/8 ~ 1/32 | (½)⁴.
+Q 120 g of a substance with half-life 3 years after 9 years: | 15 g | 30 g ~ 40 g ~ 60 g | Three half-lives.
+Q ²³⁸₉₂U emits an alpha particle. The new mass number is… | 234 | 236 ~ 238 ~ 242 | 238 − 4.
+Q In beta decay, the mass number… | stays the same | falls by 4 ~ rises by 1 ~ falls by 1 | Electron has negligible mass.
+Q Moderators in reactors… | slow down neutrons | absorb all neutrons ~ speed up neutrons ~ cool the turbine | Graphite or water.
+Q Radioactive tracers are used to… | follow substances in the body or pipes | cook food ~ produce electricity directly ~ dye clothes | Detect movement.
+Q Carbon-14 dating is used to estimate… | the age of once-living materials | the age of rocks only ~ the speed of light ~ temperature | Radiocarbon dating.
+# photoelectric-effect-and-the-atom
+P Photon energy E = | hf | h/f ~ hλ ~ f/h | Formula. | Planck.
+P The threshold frequency is the minimum frequency to… | emit photoelectrons | heat a metal ~ make light visible ~ stop electrons | Photoelectric. | Minimum f.
+P Einstein's photoelectric equation is… | hf = W + KEmax | hf = W − KE ~ hf = KE only ~ W = hf + KE | Formula. | Energy balance.
+P Increasing light intensity above the threshold increases the… | number of photoelectrons | energy of each photoelectron ~ threshold frequency ~ work function | Photoelectric. | More electrons.
+P Increasing light frequency increases the photoelectrons'… | maximum kinetic energy | number only ~ charge ~ mass | Photoelectric. | KE.
+P An electron moving to a lower energy level… | emits a photon | absorbs a photon ~ gains mass ~ leaves the atom always | Energy levels. | Emission.
+P Rutherford's alpha-scattering experiment showed the atom has… | a small, dense, positive nucleus | no nucleus ~ evenly spread positive charge ~ electrons in the nucleus | Atom models. | Nucleus.
+P Bohr's model places electrons in… | fixed energy levels | random positions ~ the nucleus ~ a cloud with no levels | Atom models. | Orbits.
+P The electronvolt is a unit of… | energy | charge ~ voltage only ~ current | Units. | eV.
+P Hard X-rays have… | high penetrating power | low frequency ~ long wavelength ~ no energy | X-rays. | Penetrating.
+Q Photon energy is inversely proportional to… | wavelength | frequency ~ intensity ~ speed | E = hc/λ.
+Q A metal has work function 3 eV. Light of photon energy 2 eV… | emits no photoelectrons | emits 1 eV electrons ~ emits 5 eV electrons ~ melts the metal | Photon energy below work function.
+Q If hf = 5 eV and W = 2 eV, the maximum KE of photoelectrons is… | 3 eV | 7 eV ~ 2.5 eV ~ 10 eV | 5 − 2.
+Q Light of frequency below the threshold… | emits no photoelectrons | emits fast electrons ~ melts the metal ~ emits protons | No emission.
+Q Emission line spectra are produced when electrons… | fall to lower energy levels | are removed from nuclei ~ stay still ~ gain mass | Photon emission.
+Q In an X-ray tube, most of the electrons' energy becomes… | heat | X-rays ~ light ~ sound | Under 1% becomes X-rays.
+Q The ground state of an atom is its… | lowest energy state | highest energy state ~ ionised state ~ excited state | Most stable.
+Q Ionisation energy is the energy to… | remove an electron completely from an atom | add a neutron ~ split a nucleus ~ make an atom glow | Free the electron.
+# semiconductors-and-electronics
+P A pure semiconductor is called… | intrinsic | extrinsic ~ doped ~ superconducting | Types. | Pure.
+P An n-type semiconductor has extra… | electrons | holes ~ protons ~ neutrons | Doping. | Negative carriers.
+P A p-type semiconductor has majority carriers called… | holes | electrons ~ protons ~ ions | Doping. | Positive holes.
+P A forward-biased diode… | conducts | blocks current ~ stores charge ~ amplifies | Diodes. | Conducts.
+P Full-wave rectification uses… | four diodes in a bridge (or two with a centre-tap) | one capacitor only ~ a resistor only ~ a transformer only | Rectifiers. | Bridge.
+P An AND gate gives 1 when… | both inputs are 1 | either input is 1 ~ both inputs are 0 ~ inputs differ | Logic. | Both.
+P A NAND gate with inputs 1 and 1 gives… | 0 | 1 ~ 2 ~ undefined | Logic. | NOT AND.
+P A LED emits light when… | forward biased | reverse biased ~ heated ~ unconnected | Devices. | Forward.
+P The resistance of a semiconductor generally… | decreases as temperature rises | increases as temperature rises ~ never changes ~ becomes infinite | Properties. | More carriers.
+P A transistor has three terminals: emitter, base and… | collector | anode ~ cathode ~ gate only | Transistors. | Collector.
+Q An OR gate with inputs 0 and 0 gives… | 0 | 1 ~ 2 ~ undefined | No input high.
+Q A NOR gate with inputs 0 and 0 gives… | 1 | 0 ~ 2 ~ undefined | NOT OR.
+Q A reverse-biased diode… | blocks current | conducts freely ~ emits light always ~ amplifies | High resistance.
+Q Silicon is doped with phosphorus to make… | an n-type semiconductor | a p-type semiconductor ~ an insulator ~ a superconductor | Extra electrons.
+Q Half-wave rectification uses… | a single diode | four diodes ~ a transistor only ~ an inductor only | One diode.
+Q A capacitor after a rectifier is used to… | smooth the output | increase AC ~ reverse current ~ amplify the signal | Smoothing.
+Q An AND gate with inputs 1 and 0 gives… | 0 | 1 ~ 2 ~ undefined | Needs both.
+Q A thermistor's resistance… | changes with temperature | changes only with light ~ never changes ~ depends on sound | Temperature sensor.

@@ -1,0 +1,46 @@
+{
+  "game": "scrabble",
+  "status": "reviewed",
+  "licensed": true,
+  "summary": "Six levels for the classic crossword board game, from first words on the board to tournament play. Learners build vocabulary, spelling, mental arithmetic and strategy. Each level is about one school term of weekly sessions and rated club games.",
+  "assessment": "A level is passed with a word-knowledge test, a scored game review with the coach and a set of board puzzles.",
+  "tracks": [
+    {
+      "code": "levels",
+      "title": "Levels",
+      "summary": "For every learner. One level a term. Games are played face to face in class or online against the computer — no chat with strangers.",
+      "levels": [
+        {
+          "code": "S1", "title": "Tile starter", "band": "New to the game", "weeks": 10,
+          "topics": ["The board, the 100 tiles and the letter values", "Making the first word through the centre star", "Joining words across and down", "Double and triple letter and word squares", "Keeping score with a partner", "Taking turns and fair play"],
+          "outcome": "Plays a full game, places legal words and keeps an accurate score."
+        },
+        {
+          "code": "S2", "title": "Word builder", "band": "Vocabulary 1", "weeks": 10,
+          "topics": ["All the two-letter words", "Common three-letter words", "Front and back hooks (adding one letter to a word)", "Plurals and simple endings: -S, -ES, -ED, -ING", "Using the blank tiles well", "Checking words in the agreed word list"],
+          "outcome": "Knows every two-letter word and uses hooks to score in two directions."
+        },
+        {
+          "code": "S3", "title": "Board explorer", "band": "Vocabulary 2", "weeks": 12,
+          "topics": ["Placing J, Q, X and Z on premium squares", "Q-without-U words", "Parallel plays for many small words at once", "Rack balance: vowels, consonants and duplicates", "Exchanging tiles: when and how", "Scoring a 7-tile play for the 50-point bonus"],
+          "outcome": "Balances the rack, scores high-value tiles well and finds a first 7-tile play."
+        },
+        {
+          "code": "S4", "title": "Club player", "band": "Club play", "weeks": 12,
+          "topics": ["Common 6-letter stems for 7-tile plays", "Anagram practice and word families", "Keeping a good rack leave after each move", "Opening and closing the board", "Playing with a game clock", "Challenges and club rules"],
+          "outcome": "Plays timed club games, uses stems to find bingos and thinks about the leave."
+        },
+        {
+          "code": "S5", "title": "Tournament player", "band": "Rated play", "weeks": 14,
+          "topics": ["Tracking the tiles still unseen", "Defence: blocking hot spots and lanes", "Risk and equity: when to take a chance", "The endgame with an empty bag", "Tournament rules and word adjudication", "Reviewing your own scoresheets"],
+          "outcome": "Tracks tiles, plays a correct endgame and competes in rated tournaments."
+        },
+        {
+          "code": "S6", "title": "Expert", "band": "Expert", "weeks": 14,
+          "topics": ["Advanced word study: 7- and 8-letter words by probability", "Simulation thinking: comparing candidate moves", "Fishing, setups and threats", "Pre-endgame planning", "Studying expert games", "Coaching younger players"],
+          "outcome": "Plays at expert club level with a word-study routine and helps coach the club."
+        }
+      ]
+    }
+  ]
+}

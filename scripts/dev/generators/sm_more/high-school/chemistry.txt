@@ -1,0 +1,456 @@
+# particulate-nature-of-matter
+P Salt is recovered from salt water by… | evaporation | filtration ~ decantation ~ sublimation | Separation. | Evaporation.
+P Sand is separated from water by… | filtration | evaporation ~ distillation ~ chromatography | Separation. | Filtration.
+P Pure water is obtained from sea water by… | distillation | filtration ~ decantation ~ chromatography | Separation. | Distillation.
+P Iodine crystals can be separated from sand by… | sublimation | filtration ~ evaporation ~ magnetism | Separation. | Sublimation.
+P Particles in a gas… | move freely and are far apart | are fixed in place ~ are closely packed ~ do not move | States. | Gas.
+P Changing from solid directly to gas is… | sublimation | melting ~ condensation ~ freezing | Change. | Sublimation.
+P Brownian motion is evidence for… | random movement of particles | static particles ~ chemical bonding ~ radioactivity | Kinetic theory. | Brownian motion.
+P Iron filings are separated from sulphur by… | a magnet | a funnel ~ boiling ~ chromatography | Separation. | Magnetism.
+P Melting point of a pure substance is… | sharp (fixed) | over a wide range ~ always 0 °C ~ zero | Purity. | Sharp.
+P Liquid air is separated into oxygen and nitrogen by… | fractional distillation | filtration ~ chromatography ~ crystallisation | Separation. | Fractional distillation.
+Q Gases diffuse faster than liquids because their particles… | move faster and are far apart | are heavier ~ are bigger ~ are fixed | Gas particles move freely.
+Q When a gas is cooled to a liquid, the process is… | condensation | evaporation ~ sublimation ~ melting | Gas → liquid.
+Q Impurities in a solid usually make its melting point… | lower and over a range | higher and sharp ~ unchanged ~ zero | Impure solids melt over a range.
+Q Crystallisation is used to obtain… | pure crystals of a soluble solid | gases from liquids ~ insoluble solids ~ liquids from liquids | Crystals form on cooling.
+Q Which state has a fixed shape and fixed volume? | solid | liquid ~ gas ~ plasma | Solids keep their shape.
+Q Two miscible liquids with different boiling points are separated by… | fractional distillation | filtration ~ a separating funnel ~ magnetism | Boiling points differ.
+Q An Rf value is calculated in… | paper chromatography | distillation ~ filtration ~ sublimation | Rf = spot distance ÷ solvent distance.
+Q As temperature rises, the kinetic energy of particles… | increases | decreases ~ stays the same ~ becomes zero | Hotter particles move faster.
+# atomic-structure-and-bonding
+P Protons carry a ___ charge. | positive | negative ~ zero ~ variable | Particles. | Positive.
+P Neutrons are found in the… | nucleus | electron shells ~ outside the atom ~ bonds | Particles. | Nucleus.
+P Mass number = protons + … | neutrons | electrons ~ shells ~ ions | Definitions. | Neutrons.
+P An atom with 11 protons and 12 neutrons has mass number… | 23 | 11 ~ 12 ~ 1 | Calculation. | 11 + 12.
+P The electron arrangement of sodium (Z = 11) is… | 2, 8, 1 | 2, 9 ~ 2, 8, 2 ~ 8, 2, 1 | Configuration. | 2,8,1.
+P Chlorine (Z = 17) gains one electron to form… | Cl⁻ | Cl⁺ ~ Cl²⁻ ~ Cl₂⁺ | Ions. | Cl⁻.
+P Covalent bonds involve… | sharing electrons | transferring electrons ~ a sea of electrons ~ losing protons | Bonding. | Sharing.
+P Ionic compounds usually have… | high melting points | very low melting points ~ no charge ~ no structure | Properties. | High mp.
+P Noble gases are unreactive because they… | have full outer shells | have no electrons ~ are metals ~ have no protons | Stability. | Full shells.
+P Elements in the same period have the same number of… | electron shells | outer electrons ~ protons ~ neutrons | Periodic table. | Shells.
+Q The electron arrangement of oxygen (Z = 8) is… | 2, 6 | 2, 8 ~ 8 ~ 2, 4, 2 | 8 electrons: 2 then 6.
+Q An atom with 17 protons and 18 neutrons has mass number… | 35 | 17 ~ 18 ~ 1 | 17 + 18.
+Q Magnesium forms ions with charge… | 2+ | 1+ ~ 2− ~ 3+ | It loses two electrons.
+Q Ionic compounds conduct electricity when… | molten or dissolved | solid ~ cold ~ powdered dry | Ions must be free to move.
+Q The particle with negligible mass is the… | electron | proton ~ neutron ~ nucleus | Electrons are very light.
+Q Carbon-12 and carbon-14 are… | isotopes | allotropes ~ isomers ~ ions | Same protons, different neutrons.
+Q Methane (CH₄) has ___ bonds. | covalent | ionic ~ metallic ~ hydrogen only | C and H share electrons.
+Q Group 1 metals form ions with charge… | 1+ | 2+ ~ 1− ~ 3+ | They lose one electron.
+# stoichiometry
+P Molar mass of H₂O (H = 1, O = 16): | 18 g/mol | 17 g/mol ~ 10 g/mol ~ 34 g/mol | Molar mass. | 2 + 16.
+P Moles in 88 g of CO₂ (M = 44): | 2 mol | 0.5 mol ~ 44 mol ~ 4 mol | n = m/M. | 88 ÷ 44.
+P Mass of 3 mol of NaCl (M = 58.5): | 175.5 g | 58.5 g ~ 19.5 g ~ 117 g | m = nM. | 3 × 58.5.
+P Volume of 0.5 mol of gas at s.t.p.: | 11.2 dm³ | 22.4 dm³ ~ 44.8 dm³ ~ 5.6 dm³ | 22.4 × n. | 11.2.
+P In N₂ + 3H₂ → 2NH₃, moles of NH₃ from 3 mol H₂: | 2 mol | 3 mol ~ 6 mol ~ 1 mol | Ratio. | 3 : 2.
+P Concentration = moles ÷ … | volume (dm³) | mass ~ molar mass ~ temperature | Formula. | Volume.
+P 0.2 mol in 500 cm³ gives… | 0.4 mol/dm³ | 0.1 mol/dm³ ~ 0.2 mol/dm³ ~ 1 mol/dm³ | c = n/V. | 0.2 ÷ 0.5.
+P Molar mass of CaCO₃ (Ca 40, C 12, O 16): | 100 g/mol | 68 g/mol ~ 84 g/mol ~ 116 g/mol | Molar mass. | 40 + 12 + 48.
+P The empirical formula shows the… | simplest whole-number ratio of atoms | exact number of atoms ~ structure ~ mass only | Formula. | Simplest ratio.
+P A balanced equation has equal numbers of each… | atom on both sides | molecule on both sides ~ state symbol ~ mass number | Balancing. | Atoms.
+Q Moles in 10 g of CaCO₃ (M = 100): | 0.1 mol | 1 mol ~ 10 mol ~ 0.01 mol | 10 ÷ 100.
+Q Volume of 3 mol of gas at s.t.p.: | 67.2 dm³ | 22.4 dm³ ~ 44.8 dm³ ~ 7.47 dm³ | 3 × 22.4.
+Q Molar mass of H₂SO₄ (H 1, S 32, O 16): | 98 g/mol | 49 g/mol ~ 96 g/mol ~ 82 g/mol | 2 + 32 + 64.
+Q In CH₄ + 2O₂ → CO₂ + 2H₂O, moles of O₂ to burn 2 mol CH₄: | 4 mol | 2 mol ~ 1 mol ~ 8 mol | 1 : 2 ratio.
+Q 1 mol of NaOH in 2 dm³ gives a concentration of… | 0.5 mol/dm³ | 2 mol/dm³ ~ 1 mol/dm³ ~ 0.25 mol/dm³ | 1 ÷ 2.
+Q A compound has empirical formula CH₂ and molar mass 28. Molecular formula: | C₂H₄ | CH₂ ~ C₃H₆ ~ C₄H₈ | 28 ÷ 14 = 2.
+Q Moles of gas in 44.8 dm³ at s.t.p.: | 2 mol | 1 mol ~ 0.5 mol ~ 4 mol | 44.8 ÷ 22.4.
+Q Mass of 0.25 mol of NaOH (M = 40): | 10 g | 40 g ~ 160 g ~ 4 g | 0.25 × 40.
+# acids-bases-and-salts
+P Acids turn blue litmus… | red | blue ~ green ~ colourless | Indicators. | Red.
+P A solution with pH 12 is… | strongly alkaline | strongly acidic ~ neutral ~ weakly acidic | pH. | Alkaline.
+P Acid + metal (e.g. Zn) produces salt and… | hydrogen | oxygen ~ carbon dioxide ~ chlorine | Reactions. | H₂.
+P Acid + base produces salt and… | water | hydrogen ~ oxygen ~ carbon dioxide | Neutralisation. | Water.
+P The ion that makes solutions alkaline is… | OH⁻ | H⁺ ~ Cl⁻ ~ Na⁺ | Ions. | Hydroxide.
+P A weak acid is one that… | partially ionises in water | fully ionises ~ has pH 7 ~ is always dilute | Strength. | Partial.
+P Ethanoic acid is a… | weak acid | strong acid ~ strong base ~ salt | Example. | Weak.
+P Soluble salts from insoluble bases are made by… | adding excess base to acid and filtering | precipitation ~ titration only ~ electrolysis | Preparation. | Excess base.
+P Universal indicator turns ___ in neutral solution. | green | red ~ purple ~ orange | Indicators. | Green.
+P A salt formed when only some H⁺ of an acid is replaced is an… | acid salt | normal salt ~ basic salt ~ double salt | Types. | Acid salt.
+Q A solution with pH 7 is… | neutral | acidic ~ alkaline ~ corrosive | 7 is neutral.
+Q Hydrochloric acid is a… | strong acid | weak acid ~ base ~ salt | It fully ionises.
+Q Ammonia solution is a… | weak alkali | strong acid ~ strong alkali ~ salt | NH₃ partly ionises.
+Q NaHSO₄ is an example of an… | acid salt | normal salt ~ basic salt ~ alkali | It still has replaceable H.
+Q Soluble salts of Group 1 metals are often made by… | titration | precipitation ~ filtration of excess solid ~ sublimation | Both reactants are soluble.
+Q Bee stings (acidic) can be soothed with… | a mild alkali like baking soda | vinegar ~ lemon juice ~ hydrochloric acid | Alkali neutralises acid.
+Q Farmers add lime to soil that is too… | acidic | alkaline ~ neutral ~ dry | Lime neutralises acidity.
+Q Which salt is insoluble? | barium sulphate | sodium chloride ~ potassium nitrate ~ ammonium chloride | BaSO₄ is insoluble.
+# redox-and-electrochemistry
+P Reduction is… | gain of electrons | loss of electrons ~ gain of oxygen ~ loss of hydrogen only | OIL RIG. | Gain.
+P An oxidising agent… | accepts electrons | donates electrons ~ is oxidised ~ has no effect | Agents. | Accepts.
+P In Zn + Cu²⁺ → Zn²⁺ + Cu, zinc is… | oxidised | reduced ~ unchanged ~ a catalyst | Redox. | Oxidised.
+P The oxidation number of oxygen in most compounds is… | −2 | +2 ~ 0 ~ −1 | Oxidation number. | −2.
+P The oxidation number of an element in its free state is… | 0 | +1 ~ −1 ~ +2 | Oxidation number. | 0.
+P Negative ions move to the… | anode | cathode ~ salt bridge ~ voltmeter | Electrolysis. | Anode.
+P In a simple cell, the more reactive metal is the… | negative electrode | positive electrode ~ salt bridge ~ electrolyte | Cells. | Negative.
+P Rusting of iron is an example of… | oxidation | reduction only ~ neutralisation ~ distillation | Example. | Oxidation.
+P Galvanising protects iron with… | zinc | copper ~ tin ~ silver | Protection. | Zinc.
+P Sodium is extracted by electrolysis of… | molten sodium chloride | aqueous sodium chloride ~ sodium carbonate solution ~ sea water directly | Extraction. | Molten NaCl.
+Q Loss of electrons is… | oxidation | reduction ~ neutralisation ~ hydrolysis | OIL RIG.
+Q The oxidation number of Mn in KMnO₄ is… | +7 | +2 ~ +4 ~ −1 | 1 + Mn − 8 = 0.
+Q In electrolysis, the cathode is the… | negative electrode | positive electrode ~ electrolyte ~ salt bridge | Cations go to the cathode.
+Q A Daniell cell uses zinc and… | copper | iron ~ lead ~ silver | Zn/Cu cell.
+Q Sacrificial protection of ships uses blocks of… | magnesium or zinc | copper ~ gold ~ lead | More reactive metals corrode first.
+Q In 2Mg + O₂ → 2MgO, oxygen is… | reduced | oxidised ~ unchanged ~ a catalyst | Oxygen gains electrons.
+Q The oxidation number of S in H₂SO₄ is… | +6 | +4 ~ −2 ~ +2 | 2 + S − 8 = 0.
+Q Purifying copper by electrolysis uses an impure copper… | anode | cathode ~ electrolyte ~ voltmeter | Impure copper dissolves at the anode.
+# rates-and-equilibrium
+P Powdered marble reacts faster than lumps because of… | larger surface area | lower temperature ~ less mass ~ no collisions | Rates. | Surface area.
+P Increasing concentration increases rate by… | increasing collision frequency | slowing particles ~ removing energy ~ adding a product | Rates. | Collisions.
+P An endothermic reaction has ΔH that is… | positive | negative ~ zero ~ undefined | Energy. | Positive.
+P Enzymes are… | biological catalysts | inorganic acids ~ salts ~ fuels | Catalysts. | Enzymes.
+P At equilibrium, concentrations of reactants and products… | remain constant | are always equal ~ become zero ~ keep rising | Equilibrium. | Constant.
+P Rate can be measured by collecting… | gas produced over time | the colour of the label ~ the mass of the beaker only ~ the room temperature | Measuring. | Gas volume.
+P Light increases the rate of… | photochemical reactions | all reactions equally ~ no reactions ~ neutralisation only | Factors. | Photochemical.
+P A catalyst is… | not used up in the reaction | used up completely ~ a reactant ~ always a liquid | Catalysts. | Unchanged.
+P Lowering temperature makes reactions… | slower | faster ~ explosive ~ unchanged always | Rates. | Slower.
+P Removing product from an equilibrium shifts it… | to the right | to the left ~ nowhere ~ to stop | Le Chatelier. | Right.
+Q Raising temperature increases rate because particles… | collide more often and with more energy | slow down ~ stop colliding ~ lose energy | More effective collisions.
+Q The symbol ⇌ indicates a… | reversible reaction | complete reaction ~ precipitate ~ gas | Reactions go both ways.
+Q In 2SO₂ + O₂ ⇌ 2SO₃, increasing pressure favours… | SO₃ (fewer moles) | SO₂ ~ O₂ ~ no change | Fewer gas moles side.
+Q A catalyst lowers the… | activation energy | ΔH ~ yield ~ product mass | It offers an easier path.
+Q The rate of reaction is highest… | at the start | at the end ~ in the middle ~ when it stops | Reactants are most concentrated.
+Q Changing pressure has no effect on equilibria where… | gas moles are equal on both sides | there are gases ~ reactions are fast ~ catalysts are used | Equal moles, no shift.
+Q Burning fuel is… | exothermic | endothermic ~ neither ~ reversible only | Heat is released.
+Q Magnesium in 2 mol/dm³ acid reacts faster than in 1 mol/dm³ because… | concentration is higher | temperature is lower ~ surface area is less ~ no catalyst | More particles per volume.
+# organic-chemistry
+P The general formula of alkynes is… | CₙH₂ₙ₋₂ | CₙH₂ₙ₊₂ ~ CₙH₂ₙ ~ CₙH₂ₙ₊₁OH | Formula. | Alkynes.
+P Ethene has the formula… | C₂H₄ | C₂H₆ ~ C₂H₂ ~ CH₄ | Formula. | Ethene.
+P Alkanes react with halogens in light by… | substitution | addition ~ polymerisation ~ neutralisation | Reactions. | Substitution.
+P Alkenes react with hydrogen by… | addition (hydrogenation) | substitution ~ elimination ~ hydrolysis | Reactions. | Addition.
+P The functional group of alkanoic acids is… | –COOH | –OH ~ C=C ~ –COO– | Groups. | Carboxyl.
+P Complete combustion of hydrocarbons gives carbon dioxide and… | water | carbon monoxide ~ soot ~ hydrogen | Combustion. | Water.
+P The homologous series members differ by… | CH₂ | CH₄ ~ C₂H₂ ~ OH | Homologous series. | CH₂.
+P Natural gas is mainly… | methane | ethane ~ propane ~ butane | Fuels. | Methane.
+P Organic chemistry is the study of compounds of… | carbon | sodium ~ iron ~ chlorine | Meaning. | Carbon.
+P Ethanol is made industrially by hydration of… | ethene | ethane ~ methane ~ ethyne | Reactions. | Ethene.
+Q Ethane is… | saturated | unsaturated ~ an alkene ~ an alkyne | Single bonds only.
+Q Bromine water is decolourised by… | alkenes | alkanes ~ water ~ salt | C=C adds bromine.
+Q The fourth member of the alkane series is… | butane | propane ~ pentane ~ ethane | Methane, ethane, propane, butane.
+Q LPG is mainly… | propane and butane | methane only ~ ethanol ~ hydrogen | Liquefied petroleum gas.
+Q Addition polymers are made from… | alkenes | alkanes ~ alcohols ~ acids | C=C opens up.
+Q The functional group of esters is… | –COO– | –OH ~ –COOH ~ C≡C | Ester linkage.
+Q The molecular formula of propene is… | C₃H₆ | C₃H₈ ~ C₃H₄ ~ C₂H₄ | CₙH₂ₙ with n = 3.
+Q Incomplete combustion of hydrocarbons produces… | carbon monoxide and soot | only CO₂ ~ only water ~ hydrogen | Limited oxygen.
+# practical-chemistry
+P The pipette is used to measure… | a fixed volume accurately | any volume roughly ~ mass ~ temperature | Apparatus. | Fixed volume.
+P The pipette should be rinsed with… | the solution it will measure | distilled water last ~ acid always ~ ethanol | Technique. | Solution.
+P Burette readings are recorded to… | two decimal places | whole numbers ~ one significant figure ~ three decimal places | Technique. | 0.05 cm³.
+P Fe²⁺ with sodium hydroxide gives a… | green precipitate | blue precipitate ~ white precipitate ~ red-brown precipitate | Cations. | Green.
+P Fe³⁺ with sodium hydroxide gives a… | red-brown precipitate | green precipitate ~ blue precipitate ~ white precipitate | Cations. | Red-brown.
+P Chlorine gas… | bleaches damp litmus paper | relights a splint ~ pops ~ turns limewater milky | Gas tests. | Bleaches.
+P Ammonia gas turns damp red litmus… | blue | red ~ white ~ colourless | Gas tests. | Blue.
+P The conical flask is rinsed with… | distilled water only | the acid ~ the base ~ ethanol | Technique. | Water.
+P Reading the burette at eye level avoids… | parallax error | zero error ~ random error ~ titration error | Technique. | Parallax.
+P Zn²⁺ with excess NaOH gives… | a white precipitate that dissolves | a blue precipitate ~ a green precipitate ~ no change | Cations. | Amphoteric.
+Q Average titre from 24.10, 24.00 and 24.05 cm³ is… | 24.05 cm³ | 24.10 cm³ ~ 24.00 cm³ ~ 72.15 cm³ | Mean of concordant titres.
+Q Sulphur dioxide turns acidified potassium dichromate… | from orange to green | from green to orange ~ blue ~ colourless | SO₂ reduces dichromate.
+Q Ammonia is detected by… | turning damp red litmus blue | relighting a splint ~ squeaky pop ~ bleaching litmus | Ammonia is alkaline.
+Q A white precipitate with NaOH that does not dissolve in excess is… | Ca²⁺ (or Mg²⁺) | Zn²⁺ ~ Al³⁺ ~ Cu²⁺ | Ca(OH)₂ stays.
+Q Which apparatus measures volumes during titration? | burette and pipette | beaker ~ crucible ~ Bunsen burner | Both are precise.
+Q The gas that turns moist starch-iodide paper blue-black is… | chlorine | oxygen ~ hydrogen ~ carbon dioxide | Cl₂ frees iodine.
+Q Heating a substance strongly in a crucible is done to… | decompose or dry it | dissolve it ~ filter it ~ titrate it | Crucibles take heat.
+Q The first titration is usually a… | rough (trial) titration | final result ~ blank ~ control | It finds the approximate end point.
+# periodic-table-and-periodicity
+P The modern periodic table is arranged by… | atomic number | atomic mass ~ density ~ colour | Arrangement. | Z.
+P Group 1 elements are the… | alkali metals | halogens ~ noble gases ~ transition metals | Groups. | Alkali metals.
+P Group 0 (18) elements are the… | noble gases | halogens ~ alkali metals ~ metalloids | Groups. | Noble gases.
+P Down a group, atomic radius… | increases | decreases ~ stays the same ~ becomes zero | Trends. | Increases.
+P Across a period, electronegativity… | increases | decreases ~ stays the same ~ disappears | Trends. | Increases.
+P Down Group 7, reactivity… | decreases | increases ~ stays the same ~ disappears | Trends. | Decreases.
+P Ionisation energy generally ___ across a period. | increases | decreases ~ stays constant ~ falls to zero | Trends. | Increases.
+P Elements in the middle block (d-block) are… | transition metals | noble gases ~ halogens ~ alkali metals | Blocks. | Transition.
+P Silicon is a… | metalloid | metal ~ noble gas ~ halogen | Classes. | Metalloid.
+P The periodic law was developed by… | Mendeleev | Newton ~ Dalton ~ Rutherford | History. | Mendeleev.
+Q Group 2 elements are the… | alkaline earth metals | halogens ~ noble gases ~ chalcogens | Be, Mg, Ca…
+Q Down Group 1, melting point… | decreases | increases ~ stays the same ~ doubles | Metallic bonding weakens.
+Q Metallic character across a period… | decreases | increases ~ stays the same ~ doubles | Elements become non-metallic.
+Q Fluorine is in Group… | 7 (17) | 1 ~ 2 ~ 0 | It is a halogen.
+Q An element with configuration 2, 8, 2 is in Group… | 2 | 8 ~ 3 ~ 12 | Two outer electrons.
+Q An element with configuration 2, 8, 7 is in Period… | 3 | 7 ~ 2 ~ 8 | Three shells.
+Q Transition metals often form… | coloured compounds | only white compounds ~ no compounds ~ noble gases | Coloured ions are typical.
+Q Chlorine displaces bromine from bromide because chlorine is… | more reactive | less reactive ~ a metal ~ a noble gas | Higher halogens displace lower.
+# chemical-bonding-in-depth
+P Hydrogen bonding occurs between molecules containing H bonded to… | N, O or F | C only ~ Na ~ Cl only | H-bonds. | N/O/F.
+P The shape of H₂O is… | bent (V-shaped) | linear ~ tetrahedral ~ trigonal planar | Shapes. | Bent.
+P The bond angle in methane is about… | 109.5° | 90° ~ 120° ~ 180° | Angles. | 109.5°.
+P The shape of NH₃ is… | trigonal pyramidal | linear ~ tetrahedral exactly ~ bent | Shapes. | Pyramidal.
+P Van der Waals forces are… | weak intermolecular forces | strong ionic bonds ~ covalent bonds ~ metallic bonds | Forces. | Weak.
+P Diamond is very hard because of its… | giant covalent structure | metallic bonds ~ ionic lattice ~ weak forces | Structure. | Giant covalent.
+P Graphite conducts electricity because it has… | delocalised electrons | ions ~ no electrons ~ hydrogen bonds | Structure. | Delocalised.
+P A dative bond is formed when… | one atom provides both shared electrons | electrons are transferred ~ metals bond ~ ions attract | Bonding. | Coordinate.
+P The shape of BF₃ is… | trigonal planar | tetrahedral ~ bent ~ pyramidal | Shapes. | Planar.
+P Ice floats because hydrogen bonds make it… | less dense than water | heavier than water ~ ionic ~ metallic | H-bonds. | Open lattice.
+Q The bond angle in water is about… | 104.5° | 109.5° ~ 120° ~ 180° | Two lone pairs squeeze it.
+Q The shape of SF₆ is… | octahedral | tetrahedral ~ linear ~ trigonal planar | Six bonding pairs, 90° angles.
+Q Water has a high boiling point for its size because of… | hydrogen bonding | ionic bonding ~ metallic bonding ~ no forces | H-bonds hold molecules.
+Q The bond in H₃O⁺ formed by a lone pair from oxygen is… | dative (coordinate) | ionic ~ metallic ~ hydrogen | Oxygen donates both electrons.
+Q Graphite is used as a lubricant because its layers… | slide over each other | are very hard ~ are ionic ~ are metallic | Weak forces between layers.
+Q Simple molecular substances usually have… | low melting points | very high melting points ~ metallic lustre ~ ionic lattices | Weak forces between molecules.
+Q Which has a giant ionic lattice? | magnesium oxide | methane ~ iodine ~ water | Mg²⁺ and O²⁻.
+Q Lone pairs repel ___ than bonding pairs. | more | less ~ the same ~ not at all | So bond angles shrink.
+# the-mole-and-chemical-calculations
+P Moles in 8 g of oxygen gas O₂ (M = 32): | 0.25 mol | 0.5 mol ~ 4 mol ~ 2 mol | n = m/M. | 8 ÷ 32.
+P Number of molecules in 2 mol: | 1.204 × 10²⁴ | 6.02 × 10²³ ~ 3.01 × 10²³ ~ 12 | N = n × L. | 2 × 6.02 × 10²³.
+P Mass of 0.5 mol of CO₂ (M = 44): | 22 g | 44 g ~ 88 g ~ 11 g | m = nM. | 0.5 × 44.
+P Moles of gas in 5.6 dm³ at s.t.p.: | 0.25 mol | 0.5 mol ~ 2.5 mol ~ 4 mol | V ÷ 22.4. | 5.6 ÷ 22.4.
+P Percentage of N in NH₄NO₃ (M = 80; N = 14): | 35% | 17.5% ~ 28% ~ 50% | 28/80. | 35%.
+P Molar mass of Na₂CO₃ (Na 23, C 12, O 16): | 106 g/mol | 83 g/mol ~ 62 g/mol ~ 120 g/mol | Molar mass. | 46 + 12 + 48.
+P The mole is the amount containing… | 6.02 × 10²³ particles | 100 particles ~ 1 g ~ 22.4 particles | Definition. | Avogadro.
+P In CaCO₃ → CaO + CO₂, 100 g CaCO₃ gives CO₂ of… | 44 g | 56 g ~ 100 g ~ 22 g | Reacting mass. | 1 : 1.
+P 2 mol/dm³ × 0.1 dm³ = | 0.2 mol | 2 mol ~ 20 mol ~ 0.02 mol | n = cV. | 0.2.
+P Molar volume at room conditions is about… | 24 dm³ | 22.4 dm³ ~ 2.4 dm³ ~ 240 dm³ | rtp. | 24.
+Q Moles in 9 g of water (M = 18): | 0.5 mol | 2 mol ~ 9 mol ~ 0.18 mol | 9 ÷ 18.
+Q Number of molecules in 0.5 mol: | 3.01 × 10²³ | 6.02 × 10²³ ~ 1.204 × 10²⁴ ~ 0.5 | 0.5 × L.
+Q Mass of 2 mol of MgO (M = 40): | 80 g | 40 g ~ 20 g ~ 160 g | 2 × 40.
+Q In 2Mg + O₂ → 2MgO, mass of MgO from 48 g Mg (Mg = 24): | 80 g | 48 g ~ 40 g ~ 96 g | 2 mol Mg → 2 mol MgO.
+Q Percentage of C in CO₂ (C 12, O 16): | 27.3% | 12% ~ 72.7% ~ 50% | 12/44.
+Q Moles in 0.25 dm³ of 0.4 mol/dm³ solution: | 0.1 mol | 1.6 mol ~ 0.4 mol ~ 0.65 mol | 0.4 × 0.25.
+Q Molar mass of Ca(OH)₂ (Ca 40, O 16, H 1): | 74 g/mol | 57 g/mol ~ 58 g/mol ~ 114 g/mol | 40 + 34.
+Q Volume of 0.1 mol of gas at s.t.p.: | 2.24 dm³ | 22.4 dm³ ~ 0.224 dm³ ~ 224 dm³ | 0.1 × 22.4.
+# volumetric-analysis-titration
+P Methyl orange in acid is… | red | yellow ~ pink ~ colourless | Indicators. | Red.
+P Methyl orange in alkali is… | yellow | red ~ pink ~ blue | Indicators. | Yellow.
+P Phenolphthalein in acid is… | colourless | pink ~ yellow ~ red | Indicators. | Colourless.
+P For HCl + NaOH, the mole ratio nₐ/n_b is… | 1 | 2 ~ ½ ~ 3 | Ratio. | 1 : 1.
+P 25.0 cm³ of 0.1 mol/dm³ NaOH contains… | 0.0025 mol | 0.025 mol ~ 2.5 mol ~ 0.25 mol | n = cV. | 0.1 × 0.025.
+P For weak acid–strong base titrations, a good indicator is… | phenolphthalein | methyl orange ~ litmus ~ starch | Choice. | Phenolphthalein.
+P For strong acid–weak base titrations, a good indicator is… | methyl orange | phenolphthalein ~ litmus ~ starch | Choice. | Methyl orange.
+P A standard solution has… | an accurately known concentration | an unknown concentration ~ no solute ~ only water | Terms. | Known.
+P The volume of acid used in a titration is the… | titre | aliquot ~ end point ~ indicator | Terms. | Titre.
+P Titration results are reliable when titres are… | concordant | far apart ~ all rough ~ random | Reliability. | Concordant.
+Q For Na₂CO₃ + 2HCl, nₐ/n_b (acid/base) is… | 2 | 1 ~ ½ ~ 3 | 2 acid per carbonate.
+Q 20.0 cm³ of 0.1 mol/dm³ HCl neutralises 25.0 cm³ NaOH. NaOH concentration: | 0.08 mol/dm³ | 0.1 mol/dm³ ~ 0.125 mol/dm³ ~ 0.8 mol/dm³ | 0.002 mol ÷ 0.025 dm³.
+Q Phenolphthalein at the end point of an acid-into-base titration turns… | from pink to colourless | colourless to pink ~ red to yellow ~ yellow to red | Base is used up.
+Q The volume delivered by the pipette is called the… | aliquot | titre ~ burette reading ~ end point | Aliquot = pipetted volume.
+Q Which is NOT a primary standard? | sodium hydroxide | anhydrous sodium carbonate ~ potassium hydrogen phthalate ~ oxalic acid | NaOH absorbs moisture and CO₂.
+Q Concentration in g/dm³ = mol/dm³ × … | molar mass | volume ~ titre ~ 1,000 | Multiply by M.
+Q 0.1 mol/dm³ NaOH (M = 40) in g/dm³ is… | 4 g/dm³ | 40 g/dm³ ~ 0.4 g/dm³ ~ 400 g/dm³ | 0.1 × 40.
+Q A white tile under the flask helps to… | see the colour change clearly | heat the flask ~ measure volume ~ stir the mixture | Contrast shows the end point.
+# gas-laws-in-chemistry
+P Boyle’s law states that at constant temperature… | P × V is constant | P ÷ V is constant ~ V ÷ T is constant ~ P × T is constant | Laws. | PV = k.
+P Charles’s law states that at constant pressure… | V is proportional to absolute T | V is inversely proportional to T ~ P is constant ~ V = P | Laws. | V ∝ T.
+P 27 °C in kelvin is… | 300 K | 273 K ~ 27 K ~ 246 K | Conversion. | 27 + 273.
+P A gas at 300 K and 2 dm³ is heated to 600 K at constant P. New volume: | 4 dm³ | 1 dm³ ~ 2 dm³ ~ 6 dm³ | Charles. | Double T, double V.
+P R in PV = nRT is the… | molar gas constant | Rydberg constant ~ resistance ~ rate | Terms. | Gas constant.
+P Hydrogen diffuses ___ than oxygen. | faster | slower ~ at the same rate ~ not at all | Graham. | Lighter.
+P Graham’s law: rate of diffusion is inversely proportional to… | √(molar mass) | molar mass ~ temperature ~ volume | Law. | √M.
+P Absolute zero is… | 0 K (−273 °C) | 0 °C ~ 100 K ~ −100 °C | Temperature. | 0 K.
+P Avogadro’s law relates volume to… | number of moles | colour ~ mass only ~ density only | Law. | Moles.
+P An ideal gas assumes particles have… | no intermolecular forces | strong attractions ~ large volume ~ no motion | Ideal gas. | No forces.
+Q A gas at 1 atm and 6 dm³ is compressed to 2 dm³ (T constant). New pressure: | 3 atm | 2 atm ~ 6 atm ~ 0.33 atm | P₁V₁ = P₂V₂.
+Q −73 °C in kelvin is… | 200 K | 346 K ~ 73 K ~ −200 K | −73 + 273.
+Q Rate of diffusion of H₂ compared to O₂ is… | 4 times faster | 2 times faster ~ 16 times faster ~ the same | √(32/2) = 4.
+Q At constant volume, raising temperature raises… | pressure | volume ~ mass ~ moles | Pressure law.
+Q The partial pressure of a gas in a mixture with total 100 kPa and mole fraction 0.2 is… | 20 kPa | 80 kPa ~ 0.2 kPa ~ 100 kPa | 0.2 × 100.
+Q Real gases deviate from ideal behaviour most at… | high pressure and low temperature | low pressure and high temperature ~ room conditions only ~ never | Forces and volume matter.
+Q Doubling pressure at constant T makes volume… | halve | double ~ stay the same ~ quadruple | Boyle’s law.
+Q Ammonia (M = 17) diffuses ___ than hydrogen chloride (M = 36.5). | faster | slower ~ at the same rate ~ not at all | The white ring forms nearer HCl.
+# energy-changes-in-reactions
+P Respiration is… | exothermic | endothermic ~ neither ~ nuclear | Example. | Releases energy.
+P Photosynthesis is… | endothermic | exothermic ~ neither ~ explosive | Example. | Absorbs energy.
+P Making bonds… | releases energy | absorbs energy ~ needs no energy ~ destroys energy | Bonds. | Releases.
+P Bonds broken 800 kJ, bonds formed 1,000 kJ. ΔH = | −200 kJ | +200 kJ ~ +1,800 kJ ~ −1,800 kJ | ΔH = broken − formed. | −200.
+P Enthalpy of combustion is the heat change when 1 mol of a substance… | burns completely in oxygen | dissolves ~ melts ~ is neutralised | Definitions. | Combustion.
+P Enthalpy of neutralisation of strong acid and base is about… | −57 kJ/mol | +57 kJ/mol ~ −570 kJ/mol ~ 0 | Value. | −57.
+P In an exothermic reaction, the temperature of the surroundings… | rises | falls ~ stays the same ~ becomes zero | Observation. | Rises.
+P Hess’s law states that ΔH is… | independent of the route | dependent on the route ~ always zero ~ always positive | Law. | Route-independent.
+P Heat change q = m × c × … | ΔT | ΔH ~ n ~ V | Formula. | Temperature change.
+P An energy profile diagram shows… | energy changes during a reaction | rate only ~ colour ~ mass | Diagram. | Energy.
+Q Bonds broken 1,500 kJ, bonds formed 1,300 kJ. ΔH = | +200 kJ | −200 kJ ~ +2,800 kJ ~ −2,800 kJ | Endothermic.
+Q When 50 g of water warms by 6 °C during a reaction (c = 4.2 J/g°C), heat released is… | 1,260 J | 300 J ~ 2,520 J ~ 210 J | 50 × 4.2 × 6.
+Q The products of an exothermic reaction have ___ energy than the reactants. | less | more ~ the same ~ infinite | Energy is released.
+Q Heating 100 g of water by 10 °C (c = 4.2 J/g°C) needs… | 4,200 J | 420 J ~ 42,000 J ~ 1,000 J | 100 × 4.2 × 10.
+Q Standard conditions for ΔH are… | 298 K and 1 atm | 273 K and 2 atm ~ 0 K ~ 373 K | 25 °C, 1 atm.
+Q Melting ice is… | endothermic | exothermic ~ neither ~ a chemical reaction | Energy breaks forces.
+Q A catalyst changes the ___ but not ΔH. | activation energy | products ~ reactants ~ heat released | It lowers Ea only.
+Q Enthalpy of formation refers to forming 1 mol of a compound from its… | elements | ions ~ products ~ solutions | Elements in standard states.
+# electrolysis
+P Oxidation occurs at the… | anode | cathode ~ electrolyte ~ voltmeter | Electrodes. | Anode.
+P Charge (Q) = current × … | time | voltage ~ mass ~ resistance | Formula. | Q = It.
+P A current of 3 A for 200 s passes a charge of… | 600 C | 66.7 C ~ 203 C ~ 1,200 C | Q = It. | 3 × 200.
+P Electrolysis of brine gives hydrogen at the… | cathode | anode ~ electrolyte ~ diaphragm | Brine. | Cathode.
+P Inert electrodes are made of… | platinum or graphite | zinc ~ iron ~ copper always | Electrodes. | Inert.
+P During electrolysis of dilute H₂SO₄, oxygen forms at the… | anode | cathode ~ both ~ neither | Products. | Anode.
+P Faraday’s first law: mass deposited is proportional to… | quantity of electricity | colour ~ temperature only ~ time only | Law. | Charge.
+P Charge to deposit 1 mol of Ag⁺ as silver: | 1 F (96,500 C) | 2 F ~ 0.5 F ~ 3 F | Ag⁺ + e⁻. | 1 F.
+P Electrolytes conduct by movement of… | ions | electrons in solution ~ protons only ~ neutrons | Conduction. | Ions.
+P Electrolysis is used to extract… | reactive metals like sodium and aluminium | gold ~ copper only ~ silver only | Use. | Reactive metals.
+Q Charge to deposit 1 mol of Cu²⁺ as copper: | 2 F | 1 F ~ 0.5 F ~ 3 F | Cu²⁺ needs 2 electrons.
+Q A current of 5 A for 60 s passes… | 300 C | 12 C ~ 65 C ~ 3,000 C | 5 × 60.
+Q In electrolysis of molten lead(II) bromide, bromine forms at the… | anode | cathode ~ both ~ neither | Br⁻ is oxidised.
+Q Electrolysis of concentrated brine produces chlorine, hydrogen and… | sodium hydroxide | sodium metal ~ oxygen ~ hydrochloric acid | NaOH remains.
+Q Faraday’s constant is the charge on… | 1 mole of electrons | 1 electron ~ 1 proton ~ 1 atom | 96,500 C/mol.
+Q During electrolysis of CuSO₄ with copper electrodes, the anode… | dissolves | grows ~ releases oxygen ~ stays the same | Copper goes into solution.
+Q Cations are discharged at the cathode by… | gaining electrons | losing electrons ~ losing protons ~ gaining protons | Reduction at the cathode.
+Q Anodising aluminium makes its oxide layer… | thicker for protection | thinner ~ disappear ~ magnetic | It resists corrosion.
+# chemical-equilibrium-and-le-chateliers-principle
+P For an endothermic forward reaction, raising temperature shifts equilibrium… | to the right | to the left ~ nowhere ~ stops it | Temperature. | Right.
+P The Haber process catalyst is… | iron | vanadium(V) oxide ~ platinum ~ nickel | Catalysts. | Iron.
+P The contact process makes… | sulphuric acid | ammonia ~ nitric acid ~ sodium hydroxide | Process. | H₂SO₄.
+P Removing a reactant shifts equilibrium to the… | left | right ~ centre ~ nowhere | Concentration. | Left.
+P The Haber process typically uses a pressure of about… | 200 atm | 1 atm ~ 2,000 atm ~ 10 atm | Conditions. | 200 atm.
+P The Haber process uses a temperature of about… | 450 °C | 25 °C ~ 1,000 °C ~ 100 °C | Conditions. | 450 °C.
+P Equilibrium constant Kc depends only on… | temperature | pressure ~ catalyst ~ concentration | Kc. | Temperature.
+P A large Kc means the equilibrium lies… | to the right (products favoured) | to the left ~ in the middle ~ nowhere | Kc. | Products.
+P In the Ostwald process ammonia is oxidised to make… | nitric acid | sulphuric acid ~ hydrochloric acid ~ urea | Process. | HNO₃.
+P Le Chatelier’s principle says a system at equilibrium will… | oppose a change imposed on it | increase the change ~ stop ~ explode | Principle. | Oppose.
+Q Ammonia is removed from the Haber process by… | cooling to liquefy it | filtering ~ dissolving in oil ~ burning | Liquid ammonia is separated.
+Q A compromise temperature in the Haber process balances… | rate and yield | colour and smell ~ cost and colour ~ pressure and volume | Low T gives yield but slow rate.
+Q Increasing pressure favours the side with… | fewer gas molecules | more gas molecules ~ solids only ~ liquids only | It reduces pressure.
+Q In the contact process, SO₂ is oxidised to… | SO₃ | H₂S ~ S ~ SO₄²⁻ only | 2SO₂ + O₂ ⇌ 2SO₃.
+Q Adding a catalyst makes equilibrium… | reached faster | shift right ~ shift left ~ disappear | Position unchanged.
+Q For H₂ + I₂ ⇌ 2HI, increasing pressure… | has no effect on position | shifts right ~ shifts left ~ stops the reaction | Equal gas moles.
+Q Ammonia from the Haber process is mainly used to make… | fertilisers | plastics only ~ fuels ~ cosmetics | Fertilisers like urea.
+Q Lowering temperature in an exothermic equilibrium… | increases yield of products | decreases yield ~ has no effect ~ stops reaction | Shifts right.
+# hydrocarbons-alkanes-alkenes-and-alkynes
+P C₄H₁₀ is… | butane | propane ~ butene ~ pentane | Naming. | Butane.
+P Ethyne has the formula… | C₂H₂ | C₂H₄ ~ C₂H₆ ~ CH₄ | Formula. | Ethyne.
+P Alkenes contain at least one… | C=C double bond | C≡C triple bond ~ –OH group ~ –COOH group | Structure. | C=C.
+P Butane has ___ structural isomers. | 2 | 1 ~ 3 ~ 4 | Isomers. | n-butane and isobutane.
+P Hydrogenation of vegetable oils produces… | margarine | soap ~ alcohol ~ petrol | Use. | Margarine.
+P Methane reacts with chlorine in sunlight to form… | chloromethane and HCl | ethene ~ methanol ~ carbon only | Substitution. | CH₃Cl.
+P Acidified KMnO₄ is decolourised by… | alkenes | alkanes ~ water ~ noble gases | Test. | Alkenes.
+P The IUPAC name of CH₃CH=CH₂ is… | propene | propane ~ propyne ~ ethene | Naming. | Propene.
+P Alkanes are mainly used as… | fuels | dyes ~ fertilisers ~ medicines only | Use. | Fuels.
+P Ethene is used to make… | polythene | nylon ~ glass ~ cement | Use. | Polythene.
+Q C₂H₆ is… | ethane | ethene ~ ethyne ~ methane | Two carbons, all single bonds.
+Q The general formula of alkanes is CₙH₂ₙ₊₂, so pentane is… | C₅H₁₂ | C₅H₁₀ ~ C₅H₈ ~ C₄H₁₀ | n = 5.
+Q Alkynes contain a… | C≡C triple bond | C=C double bond ~ –OH group ~ only single bonds | Alkynes are triple-bonded.
+Q Ethene + bromine gives… | 1,2-dibromoethane | bromoethane and HBr ~ ethyne ~ ethanol | Addition across C=C.
+Q Which hydrocarbon is saturated? | propane | propene ~ ethyne ~ butene | Single bonds only.
+Q Ethene + steam (catalyst) gives… | ethanol | ethane ~ ethanoic acid ~ ethyne | Hydration.
+Q Carbide (CaC₂) + water produces… | ethyne | methane ~ ethene ~ ethanol | CaC₂ + 2H₂O → C₂H₂ + Ca(OH)₂.
+Q Isomers have the same ___ but different structures. | molecular formula | boiling point ~ shape ~ name | Same formula, different arrangement.
+# alkanols-alkanoic-acids-and-esters
+P Ethanol has the formula… | C₂H₅OH | CH₃COOH ~ CH₃OH ~ C₂H₄ | Formula. | Ethanol.
+P Ethanoic acid is found in… | vinegar | soap ~ petrol ~ sugar | Use. | Vinegar.
+P Oxidising ethanol with acidified dichromate gives… | ethanoic acid | ethene ~ methane ~ ethyl ethanoate | Oxidation. | Acid.
+P Ethanol + ethanoic acid gives… | ethyl ethanoate | methyl ethanoate ~ ethanal ~ ethene | Esterification. | Ethyl ethanoate.
+P The catalyst for esterification is… | concentrated sulphuric acid | iron ~ nickel ~ yeast | Catalyst. | Conc. H₂SO₄.
+P Alcohols with –OH on a carbon attached to one other carbon are… | primary | secondary ~ tertiary ~ quaternary | Types. | Primary.
+P Methanol is poisonous and can cause… | blindness | stronger eyes ~ better sleep ~ weight gain | Safety. | Blindness.
+P Ethanoic acid reacts with sodium carbonate to give… | carbon dioxide | hydrogen ~ oxygen ~ chlorine | Acid reactions. | CO₂.
+P Soaps are sodium salts of… | long-chain fatty acids | short alcohols ~ esters only ~ alkanes | Soap. | Fatty acids.
+P Dehydration of ethanol gives… | ethene | ethane ~ ethanoic acid ~ methanol | Reaction. | Ethene.
+Q Fermentation uses the enzyme zymase from… | yeast | bacteria in yoghurt ~ saliva ~ the liver | Yeast ferments sugar.
+Q Ethanoic acid is a… | weak acid | strong acid ~ base ~ salt | It partly ionises.
+Q The functional group of alkanoic acids is… | –COOH | –OH ~ –COO– ~ C=C | Carboxyl group.
+Q Hydrolysis of an ester gives… | an acid and an alcohol | an alkene ~ an alkane ~ a salt and hydrogen | Reverse of esterification.
+Q Soapless detergents work well in… | hard water | only soft water ~ oil only ~ no water | They don't form scum.
+Q Propan-2-ol is a… | secondary alcohol | primary alcohol ~ tertiary alcohol ~ carboxylic acid | –OH on the middle carbon.
+Q The formula of methanoic acid is… | HCOOH | CH₃COOH ~ CH₃OH ~ C₂H₅OH | One carbon acid.
+Q Ethanol is used as a… | fuel and solvent | fertiliser ~ metal ~ salt | It burns cleanly and dissolves.
+# polymers-and-petrochemicals
+P Polymers are large molecules made of repeating… | monomers | atoms of one element only ~ ions ~ salts | Terms. | Monomers.
+P Condensation polymerisation releases a small molecule such as… | water | oxygen ~ ethene ~ methane | Type. | Water.
+P Polythene is an… | addition polymer | condensation polymer ~ natural polymer ~ ionic compound | Type. | Addition.
+P Starch is a… | natural polymer | synthetic polymer ~ monomer ~ alkane | Natural. | Starch.
+P Proteins are polymers of… | amino acids | glucose ~ ethene ~ fatty acids | Natural. | Amino acids.
+P Thermoplastics… | soften when heated and can be reshaped | never soften ~ burn instantly ~ dissolve in water | Types. | Reshape.
+P Thermosetting plastics… | do not soften on reheating | melt easily ~ are elastic ~ dissolve in water | Types. | Rigid.
+P Petrol is obtained from the fraction called… | gasoline | bitumen ~ kerosene ~ diesel | Fractions. | Gasoline.
+P Kerosene is used as… | jet and lamp fuel | road tar ~ cooking gas ~ wax | Fractions. | Fuel.
+P Plastics cause pollution because they are… | non-biodegradable | biodegradable quickly ~ edible ~ water-soluble | Environment. | Persistent.
+Q Polystyrene is made from… | phenylethene (styrene) | ethene ~ propene ~ chloroethene | Styrene monomer.
+Q Nylon is formed by… | condensation polymerisation | addition polymerisation ~ cracking ~ fermentation | Water is released.
+Q The fraction with the lowest boiling point is… | refinery gas | bitumen ~ lubricating oil ~ diesel | Small molecules rise highest.
+Q Cracking is carried out to produce… | more petrol and alkenes | more bitumen ~ more crude oil ~ salts | Shorter, useful molecules.
+Q Natural rubber is a polymer of… | isoprene | ethene ~ glucose ~ amino acids | Isoprene monomers.
+Q Bakelite is an example of a… | thermosetting plastic | thermoplastic ~ natural polymer ~ monomer | It sets permanently.
+Q A Nigerian refinery is located at… | Port Harcourt | Kano ~ Jos ~ Sokoto | Port Harcourt, Warri and Kaduna.
+Q Lubricating oil fraction is used for… | reducing friction in engines | cooking gas ~ jet fuel ~ road surfaces | Lubricants reduce friction.
+# metals-and-extraction
+P The most reactive common metal listed is… | potassium | copper ~ gold ~ iron | Reactivity series. | K.
+P Metals below carbon can be extracted by… | reduction with carbon | electrolysis only ~ magnetism ~ dissolving | Extraction. | Carbon.
+P In the blast furnace, iron ore is reduced by… | carbon monoxide | oxygen ~ limestone ~ nitrogen | Blast furnace. | CO.
+P Limestone in the blast furnace removes… | impurities as slag | iron ~ carbon ~ air | Blast furnace. | Slag.
+P Steel is iron mixed with a small amount of… | carbon | copper ~ zinc ~ tin only | Alloys. | Carbon.
+P Bronze is an alloy of copper and… | tin | zinc ~ iron ~ lead | Alloys. | Tin.
+P Gold is found native because it is… | very unreactive | very reactive ~ magnetic ~ radioactive | Reactivity. | Unreactive.
+P Rusting requires… | water and oxygen | only water ~ only oxygen ~ only salt | Corrosion. | Both.
+P Aluminium resists corrosion because of its… | protective oxide layer | high reactivity ~ magnetism ~ low density | Property. | Oxide.
+P Duralumin is used in aircraft because it is… | light and strong | heavy ~ soft ~ magnetic | Alloys. | Light.
+Q Aluminium is extracted by electrolysis of… | molten alumina in cryolite | aqueous aluminium sulphate ~ bauxite with carbon ~ aluminium chloride solution | Hall–Héroult process.
+Q Pig iron from the blast furnace is brittle because it contains… | about 4% carbon | no carbon ~ copper ~ aluminium | Too much carbon.
+Q Which metal does NOT react with dilute HCl? | copper | zinc ~ magnesium ~ iron | Copper is below hydrogen.
+Q Iron ore in Nigeria is found at… | Itakpe (Kogi) | Lagos ~ Calabar ~ Sokoto | Itakpe supplies Ajaokuta.
+Q Solder is an alloy of tin and… | lead | copper ~ iron ~ aluminium | Traditional solder.
+Q Displacement happens when a metal is… | more reactive than the metal in the salt | less reactive ~ the same metal ~ a noble gas | Reactive metals push out others.
+Q Potassium and sodium are stored under… | oil | water ~ acid ~ air | They react with water and air.
+Q Stainless steel contains iron, carbon and… | chromium and nickel | copper only ~ tin only ~ lead | Chromium resists rust.
+# non-metals-nitrogen-sulphur-and-chlorine
+P Nitrogen makes up about ___ of air. | 78% | 21% ~ 1% ~ 50% | Air. | 78%.
+P Ammonia is made by the… | Haber process | contact process ~ Ostwald process ~ Solvay process | Process. | Haber.
+P Sulphur dioxide causes… | acid rain | ozone formation ~ fertile soil ~ clean air | Environment. | Acid rain.
+P Concentrated sulphuric acid is a… | dehydrating agent | reducing gas ~ neutral salt ~ fuel | Property. | Dehydrating.
+P Chlorine is prepared in the lab by oxidising concentrated… | hydrochloric acid | sulphuric acid ~ nitric acid ~ ethanoic acid | Preparation. | HCl.
+P Hydrogen chloride gas dissolves in water to form… | hydrochloric acid | chlorine water ~ bleach ~ salt | Property. | Acid.
+P Nitric acid is used to make… | fertilisers and explosives | soap only ~ glass ~ cement | Use. | Fertilisers.
+P Hydrogen sulphide smells like… | rotten eggs | roses ~ vinegar ~ nothing | Property. | Rotten eggs.
+P Chlorine is a ___ gas. | greenish-yellow | colourless ~ brown ~ purple | Property. | Greenish-yellow.
+P Nitrogen is unreactive because of its… | strong triple bond | weak single bond ~ ionic bond ~ metallic bond | Bonding. | N≡N.
+Q Ammonia is collected by… | upward delivery (downward displacement of air) | over water ~ downward delivery ~ in a syringe of acid | It is light and soluble.
+Q Sulphuric acid is used to make… | fertilisers and detergents | glass only ~ bread ~ steel only | It has many industrial uses.
+Q Chlorine water bleaches because it forms… | hypochlorous acid (HOCl) | hydrochloric acid only ~ water ~ oxygen gas only | HOCl oxidises dyes.
+Q The test for ammonia using HCl gives… | white fumes | brown fumes ~ green flame ~ blue solution | NH₄Cl forms.
+Q Burning sulphur produces… | sulphur dioxide | hydrogen sulphide ~ sulphuric acid ~ sulphur trioxide only | S + O₂ → SO₂.
+Q Nitrogen is used in food packaging because it is… | unreactive | highly reactive ~ poisonous ~ flammable | It prevents oxidation.
+Q The drying agent for ammonia is… | calcium oxide (quicklime) | concentrated sulphuric acid ~ calcium chloride ~ silica | Ammonia reacts with the others.
+Q Urea fertiliser supplies… | nitrogen | phosphorus ~ potassium ~ sulphur | Urea is nitrogen-rich.
+# water-hardness-and-solubility
+P Permanent hardness is caused by… | calcium and magnesium sulphates or chlorides | calcium hydrogencarbonate ~ sodium chloride ~ oxygen | Hardness. | Sulphates.
+P Boiling removes… | temporary hardness | permanent hardness ~ all salts ~ germs only | Hardness. | Temporary.
+P Washing soda is… | sodium carbonate | sodium chloride ~ calcium oxide ~ alum | Softener. | Na₂CO₃.
+P Hard water is good for… | strong teeth and bones (calcium) | wasting soap ~ kettles ~ boilers | Advantage. | Calcium.
+P A disadvantage of hard water is… | furring of kettles | strong bones ~ good taste ~ cheap soap use | Disadvantage. | Scale.
+P Solubility is the mass of solute that dissolves in… | 100 g of solvent at a given temperature | any amount of solvent ~ 1 kg of solute ~ air | Definition. | 100 g.
+P A saturated solution… | cannot dissolve more solute at that temperature | has no solute ~ is always hot ~ is always dilute | Terms. | Saturated.
+P Solubility of most solids ___ with temperature. | increases | decreases ~ stays the same ~ disappears | Trend. | Increases.
+P Solubility of gases in water ___ with temperature. | decreases | increases ~ stays the same ~ doubles | Trend. | Decreases.
+P Filtration in water treatment removes… | suspended particles | dissolved salts ~ germs only ~ hardness | Treatment. | Particles.
+Q Ion exchange removes… | both temporary and permanent hardness | only temporary hardness ~ only germs ~ only sand | Ions are swapped for Na⁺.
+Q Temporary hardness is removed on boiling because calcium hydrogencarbonate… | decomposes to insoluble calcium carbonate | evaporates ~ turns into gas ~ dissolves more | CaCO₃ precipitates.
+Q Chlorination of water… | kills germs | removes hardness ~ removes sand ~ adds calcium | Chlorine disinfects.
+Q If 40 g of a salt dissolves in 200 g water, its solubility per 100 g is… | 20 g | 40 g ~ 80 g ~ 10 g | 40 ÷ 2.
+Q A solution containing more solute than it normally can hold is… | supersaturated | unsaturated ~ dilute ~ neutral | It is unstable.
+Q Fish may die in warm water because… | less oxygen dissolves | more oxygen dissolves ~ water is softer ~ there is more salt | Gas solubility falls with heat.
+Q Rain water is naturally soft because it… | contains few dissolved minerals | contains lots of calcium ~ is salty ~ is acidic only | It has not passed through rocks.
+Q Sedimentation in water treatment allows… | particles to settle | germs to grow ~ salts to dissolve ~ hardness to increase | Heavy particles sink.
+# qualitative-analysis
+P Potassium gives a ___ flame. | lilac | yellow ~ brick-red ~ blue-green | Flame tests. | Lilac.
+P Calcium gives a ___ flame. | brick-red | lilac ~ yellow ~ blue-green | Flame tests. | Brick-red.
+P Copper gives a ___ flame. | blue-green | lilac ~ yellow ~ brick-red | Flame tests. | Blue-green.
+P A white precipitate with acidified barium chloride indicates… | sulphate (SO₄²⁻) | chloride ~ carbonate ~ nitrate | Anions. | Sulphate.
+P Carbonates with dilute acid give… | effervescence of CO₂ | chlorine ~ hydrogen ~ ammonia | Anions. | CO₂.
+P A cream precipitate with acidified silver nitrate indicates… | bromide | chloride ~ iodide ~ sulphate | Anions. | Bromide.
+P A yellow precipitate with acidified silver nitrate indicates… | iodide | chloride ~ bromide ~ carbonate | Anions. | Iodide.
+P Ammonium salts warmed with NaOH release… | ammonia | hydrogen ~ oxygen ~ chlorine | Cations. | NH₃.
+P Nitrates warmed with NaOH and aluminium foil release… | ammonia | nitrogen dioxide ~ oxygen ~ hydrogen chloride | Anions. | NH₃.
+P Hydrogen burns with a… | squeaky pop | relit splint ~ milky limewater ~ bleaching | Gas tests. | Pop.
+Q Lithium gives a ___ flame. | crimson red | yellow ~ lilac ~ blue-green | Lithium is crimson.
+Q A gelatinous white precipitate with NaOH that dissolves in excess is… | Al³⁺ (or Zn²⁺) | Ca²⁺ ~ Fe³⁺ ~ Cu²⁺ | Amphoteric hydroxides dissolve.
+Q Cu²⁺ with excess ammonia solution gives a… | deep blue solution | white precipitate ~ green precipitate ~ colourless solution | A complex ion forms.
+Q Brown fumes from heating a nitrate are… | nitrogen dioxide | chlorine ~ ammonia ~ hydrogen | NO₂ is brown.
+Q Acidifying with nitric acid before adding AgNO₃ removes… | carbonate ions that would interfere | chloride ions ~ sulphate ions ~ water | Carbonates would precipitate too.
+Q Sulphite ions with dilute acid release… | sulphur dioxide | hydrogen ~ chlorine ~ ammonia | SO₂ is released.
+Q Barium gives a ___ flame. | apple-green | lilac ~ brick-red ~ crimson | Ba²⁺ gives a pale green flame.
+Q Water turns anhydrous copper(II) sulphate… | from white to blue | blue to white ~ white to pink ~ green to red | Test for water.
+# environmental-chemistry
+P Carbon monoxide is poisonous because it… | binds to haemoglobin | dissolves bones ~ causes acid rain only ~ smells bad | Pollutant. | Haemoglobin.
+P Gas flaring in the Niger Delta releases… | greenhouse gases and soot | pure oxygen ~ fresh water ~ fertiliser | Pollution. | Emissions.
+P The ozone layer protects Earth from… | ultraviolet radiation | infrared only ~ radio waves ~ sound | Ozone. | UV.
+P Oil spills harm… | aquatic life and farmland | only cars ~ only air ~ nothing | Pollution. | Ecosystems.
+P Lead in old petrol caused… | air pollution and health damage | cleaner air ~ better engines only ~ ozone repair | Pollutant. | Lead.
+P Methane is released by… | rotting waste and livestock | solar panels ~ wind turbines ~ trees only | Sources. | Methane.
+P Acid rain damages… | buildings and plants | only plastic ~ nothing ~ clouds | Effect. | Damage.
+P Green chemistry aims to… | reduce waste and hazards | increase pollution ~ use more toxic solvents ~ burn more fuel | Aim. | Less waste.
+P Biodegradable materials… | break down naturally | last forever ~ are always toxic ~ cannot be recycled | Terms. | Decompose.
+P Global warming leads to… | rising sea levels | more ice everywhere ~ colder oceans ~ less rainfall everywhere | Effect. | Sea levels.
+Q Sulphur dioxide in the air mainly comes from… | burning fossil fuels containing sulphur | photosynthesis ~ evaporation ~ ocean waves | Coal and oil contain sulphur.
+Q The gas that damages the ozone layer is… | chlorofluorocarbons (CFCs) | oxygen ~ nitrogen ~ argon | CFCs release chlorine.
+Q Eutrophication leads to… | oxygen depletion and fish deaths | more fish ~ clearer water ~ less algae | Algal blooms use up oxygen.
+Q Which reduces air pollution? | using public transport | burning tyres ~ gas flaring ~ open burning of refuse | Fewer vehicles, less smoke.
+Q Particulates in air cause… | respiratory diseases | stronger lungs ~ ozone repair ~ better sight | Fine particles harm lungs.
+Q Recycling metals helps to… | conserve resources and energy | waste ores ~ increase mining ~ create more waste | Recycling saves resources.
+Q Nitrogen oxides from car engines form when… | nitrogen and oxygen react at high temperature | petrol evaporates ~ tyres wear ~ brakes are used | High heat combines N₂ and O₂.
+Q Carbon dioxide traps heat, causing the… | greenhouse effect | ozone hole ~ acid rain ~ eutrophication | CO₂ absorbs infrared.

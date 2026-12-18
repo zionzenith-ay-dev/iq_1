@@ -1,0 +1,435 @@
+{
+  "slug": "digital-marketing",
+  "title": "Digital Marketing for Young Entrepreneurs",
+  "status": "full",
+  "coming_later": [
+    "Interactive labs in the browser with automatic checks",
+    "Projects with rubric review and portfolio",
+    "Verifiable course certificate"
+  ],
+  "modules": [
+    {
+      "code": "marketing-basics",
+      "title": "Marketing basics",
+      "summary": "What marketing is, the marketing mix and customer journeys.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "What marketing is",
+          "body": [
+            "Marketing finds what customers need and shows how a product meets it. The 4 Ps: product, price, place, promotion.",
+            "A customer journey: aware → interested → decide → buy → recommend."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Map a customer journey",
+        "steps": [
+          "Pick a school tuck-shop product.",
+          "Write its 4 Ps.",
+          "Describe each step of a customer’s journey to buying it.",
+          "Suggest one improvement at the weakest step."
+        ],
+        "check": "The 4 Ps, a five-step journey, and one improvement linked to a step."
+      },
+      "quiz": [
+        {
+          "q": "The 4 Ps of marketing are…",
+          "options": [
+            "Product, price, place, promotion",
+            "People, pay, plan, profit",
+            "Price, profit, plan, place",
+            "Post, page, photo, poll"
+          ],
+          "answer": 0,
+          "explain": "The marketing mix."
+        },
+        {
+          "q": "The first step in a customer journey is…",
+          "options": [
+            "Recommendation",
+            "Refund",
+            "Awareness",
+            "Purchase"
+          ],
+          "answer": 2,
+          "explain": "They must know it exists."
+        },
+        {
+          "q": "Marketing starts with…",
+          "options": [
+            "Understanding customer needs",
+            "Lowering prices",
+            "Posting adverts",
+            "Printing flyers"
+          ],
+          "answer": 0,
+          "explain": "Needs come first."
+        }
+      ]
+    },
+    {
+      "code": "brand-and-audience",
+      "title": "Brand and audience",
+      "summary": "Defining a brand, its voice and the audience it serves.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Brand and voice",
+          "body": [
+            "A brand is what people think and feel about a product: its name, look, promise and voice (friendly, expert, playful)."
+          ]
+        },
+        {
+          "heading": "Audience",
+          "body": [
+            "A target audience is the group most likely to need the product. Describe them by age group, needs and where they spend time — never by collecting private data."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Define a brand",
+        "steps": [
+          "Name a pretend school club or business.",
+          "Write its promise in one sentence.",
+          "Choose three words for its voice.",
+          "Describe its target audience in three bullet points."
+        ],
+        "check": "A name, a one-sentence promise, three voice words and a clear audience description."
+      },
+      "quiz": [
+        {
+          "q": "A brand’s voice is…",
+          "options": [
+            "Its price",
+            "Its address",
+            "The personality of how it communicates",
+            "Its phone number"
+          ],
+          "answer": 2,
+          "explain": "Tone and style."
+        },
+        {
+          "q": "A target audience is…",
+          "options": [
+            "The people most likely to need the product",
+            "Everyone in the world",
+            "Only the owner’s friends",
+            "Competitors"
+          ],
+          "answer": 0,
+          "explain": "Focus beats everyone."
+        },
+        {
+          "q": "Which is a brand promise?",
+          "options": [
+            "“Price ₦200”",
+            "“Opens at 8”",
+            "“Fresh snacks in under 2 minutes”",
+            "“Founded 2024”"
+          ],
+          "answer": 2,
+          "explain": "It states the benefit."
+        }
+      ]
+    },
+    {
+      "code": "content-planning",
+      "title": "Content planning",
+      "summary": "Planning content with a calendar and clear goals.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Goals and calendar",
+          "body": [
+            "Set a goal (e.g. 50 sign-ups for a club). Plan content types: tips, stories, behind-the-scenes, announcements.",
+            "A content calendar lists date, channel, topic, format and who makes it."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Make a two-week calendar",
+        "steps": [
+          "Write one measurable goal.",
+          "Plan six posts over two weeks with date, topic and format.",
+          "Mix at least three content types."
+        ],
+        "check": "A calendar of six posts that clearly supports one measurable goal with varied content types."
+      },
+      "quiz": [
+        {
+          "q": "A content calendar shows…",
+          "options": [
+            "When and what you will post",
+            "Your passwords",
+            "Your budget only",
+            "Competitor names"
+          ],
+          "answer": 0,
+          "explain": "Planning ahead."
+        },
+        {
+          "q": "Which goal is measurable?",
+          "options": [
+            "Look nice",
+            "Post a lot",
+            "50 club sign-ups by Friday",
+            "Be popular"
+          ],
+          "answer": 2,
+          "explain": "It has a number and a date."
+        },
+        {
+          "q": "Why mix content types?",
+          "options": [
+            "To keep the audience interested",
+            "To confuse people",
+            "It is required",
+            "To save time"
+          ],
+          "answer": 0,
+          "explain": "Variety holds attention."
+        }
+      ]
+    },
+    {
+      "code": "social-media-simulated-safe",
+      "title": "Social media (simulated, safe)",
+      "summary": "Creating social posts in a safe, simulated environment with no real accounts.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Practise safely",
+          "body": [
+            "In this course you post only inside IQSkool’s simulated feed — no real accounts, no real names, no photos of people.",
+            "Good posts: one clear message, a strong first line, an image with alt text, and a call to action. Always be truthful and kind."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Create three simulated posts",
+        "steps": [
+          "Write three posts for your brand in the simulated feed.",
+          "Give each a strong first line and a call to action.",
+          "Add alt text to every image.",
+          "Check none includes personal information."
+        ],
+        "check": "Three posts with clear messages, calls to action and alt text, and no personal information."
+      },
+      "quiz": [
+        {
+          "q": "In this course, social posts are made…",
+          "options": [
+            "On your real accounts",
+            "With classmates’ photos",
+            "With your home address",
+            "In a safe simulated feed"
+          ],
+          "answer": 3,
+          "explain": "No real accounts for learners."
+        },
+        {
+          "q": "A call to action tells people…",
+          "options": [
+            "Your password",
+            "What to do next",
+            "Your age",
+            "The weather"
+          ],
+          "answer": 1,
+          "explain": "E.g. “Join on Friday”."
+        },
+        {
+          "q": "Before posting you should check…",
+          "options": [
+            "It is as long as possible",
+            "It has no image",
+            "It is in capitals",
+            "There is no personal information"
+          ],
+          "answer": 3,
+          "explain": "Protect privacy."
+        }
+      ]
+    },
+    {
+      "code": "seo-basics",
+      "title": "SEO basics",
+      "summary": "How search engines rank pages and writing for search.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "How search works",
+          "body": [
+            "Search engines crawl pages, index them and rank them by relevance and quality. Pages rank better with clear titles, useful content and fast loading.",
+            "Keywords are the words people type. Use them naturally in the title, headings and first paragraph."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Optimise a page",
+        "steps": [
+          "Pick a page about your club.",
+          "Find three keywords people would search for.",
+          "Rewrite the title and first paragraph using them naturally.",
+          "Add a meta description under 160 characters."
+        ],
+        "check": "A rewritten title, first paragraph and meta description that use the keywords naturally."
+      },
+      "quiz": [
+        {
+          "q": "Keywords are…",
+          "options": [
+            "Hashtags only",
+            "Colours",
+            "Words people type into search engines",
+            "Passwords"
+          ],
+          "answer": 2,
+          "explain": "What users search for."
+        },
+        {
+          "q": "A good page title is…",
+          "options": [
+            "Clear and includes the main keyword",
+            "Very long and random",
+            "Blank",
+            "All emojis"
+          ],
+          "answer": 0,
+          "explain": "Clarity helps ranking."
+        },
+        {
+          "q": "Stuffing a page with repeated keywords…",
+          "options": [
+            "Is required",
+            "Speeds loading",
+            "Hurts quality and ranking",
+            "Always helps"
+          ],
+          "answer": 2,
+          "explain": "Write for people first."
+        }
+      ]
+    },
+    {
+      "code": "measuring-results",
+      "title": "Measuring results",
+      "summary": "Reach, engagement and conversion: measuring what works.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Metrics",
+          "body": [
+            "Reach: how many saw it. Engagement: likes, comments, shares, clicks. Conversion: how many did the goal (signed up).",
+            "Conversion rate = conversions ÷ visitors × 100%."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Read your results",
+        "steps": [
+          "Use the simulated feed’s numbers for your three posts.",
+          "Calculate the engagement and conversion rate for each.",
+          "Decide which post worked best and why.",
+          "Write one change for next time."
+        ],
+        "check": "Correct rates for three posts, the best post with a reason, and one change for next time."
+      },
+      "quiz": [
+        {
+          "q": "200 visitors and 10 sign-ups gives a conversion rate of…",
+          "options": [
+            "2%",
+            "5%",
+            "10%",
+            "20%"
+          ],
+          "answer": 1,
+          "explain": "10 ÷ 200 × 100."
+        },
+        {
+          "q": "Reach measures…",
+          "options": [
+            "How many bought",
+            "How long it took",
+            "The cost",
+            "How many people saw the content"
+          ],
+          "answer": 3,
+          "explain": "Exposure."
+        },
+        {
+          "q": "Engagement includes…",
+          "options": [
+            "Server speed",
+            "Likes, comments and shares",
+            "Only views",
+            "Only sales"
+          ],
+          "answer": 1,
+          "explain": "Interaction."
+        }
+      ]
+    },
+    {
+      "code": "pitching",
+      "title": "Pitching",
+      "summary": "Presenting a marketing plan for a school or community project.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "A clear pitch",
+          "body": [
+            "Problem → solution → audience → plan → result you expect. Keep it to 2–3 minutes with simple slides and one key number.",
+            "Practise aloud, time yourself and prepare for two likely questions."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Pitch your plan",
+        "steps": [
+          "Prepare five slides: problem, solution, audience, plan, expected result.",
+          "Practise and time a 2-minute pitch.",
+          "Present to your group and answer two questions."
+        ],
+        "check": "A 2-minute pitch with five slides, one key number and two answered questions."
+      },
+      "quiz": [
+        {
+          "q": "A pitch usually begins with…",
+          "options": [
+            "The problem",
+            "The budget table",
+            "Thank-you slide",
+            "Team photos"
+          ],
+          "answer": 0,
+          "explain": "Why it matters."
+        },
+        {
+          "q": "A good pitch length for a class presentation is…",
+          "options": [
+            "10 seconds",
+            "An hour",
+            "2–3 minutes",
+            "30 minutes"
+          ],
+          "answer": 2,
+          "explain": "Short and focused."
+        },
+        {
+          "q": "Preparing for questions helps you…",
+          "options": [
+            "Answer confidently",
+            "Avoid speaking",
+            "Skip slides",
+            "Finish early"
+          ],
+          "answer": 0,
+          "explain": "Anticipation builds confidence."
+        }
+      ]
+    }
+  ]
+}

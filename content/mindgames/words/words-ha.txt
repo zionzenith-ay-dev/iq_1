@@ -1,0 +1,20 @@
+# Hausa (beta pack). ɓ, ɗ and ƙ are tiles of their own; sh and ts are spelled with two tiles.
+# One lower-case word per line group (3–7 tiles). Starter list for native-speaker review before launch (docs/content-guide.md).
+ido kai sha uba uku uwa yau
+aiki baki baƙi biri biyu dare doki doya fari fure gado gari gida giwa gobe goma gona gudu hula huɗu iska jiki jiya kada kaka kare kawu kaza kifi kore kuɗi lemu mace mota nama rafi rana rawa riga ruwa safe sama taga tara teku tudu wake wasa wata waƙa wuta wuƙa yaji yaro zaki zuma ƙafa ƙasa ƙofa ɓera ɗaya
+aboki agogo akuya ayaba barci biyar dabba dutse gashi hanci hannu hanya ilimi itace kunne murna sannu sarki shida shuɗi tebur yamma
+abinci bakwai cokali haƙori jariri karatu kasuwa kujera kunama kurege kyanwa kyauta lafiya maciji malami masara mujiya namiji rubutu saniya tafiya takwas zuciya ƙwallo ɗalibi
+gaggafa gishiri kunkuru littafi soyayya takalmi tauraro tsuntsu tukunya tunkiya yarinya
+# PL-086 additions: body, family, animals, food, numbers, places, objects, nature, time, actions, school and values.
+harshe wuya kafaɗa yatsa gwiwa ciki baya jini ƙashi fata fuska goshi kumatu leɓe ƙirji cibiya
+mahaifi ɗiya ƙane ƙanwa yaya jika miji mata iyali dangi baƙo
+zakara agwagwa damisa kura raƙumi jaki kwaɗo sauro ƙuda barewa zomo shaho hankaka
+gyaɗa madara nono kwai sukari mai burodi tuwo miya fura kunu dawa gero alkama gwanda kankana tumatur albasa barkono kabeji rogo dankali zogale
+ashirin talatin hamsin ɗari dubu rawaya launi
+coci kogi daji hamada birni ƙauye titi gada fili
+takarda wando jaka kofi keke jirgi ganga madubi fitila igiya allura tabarma buta kwalba waya rediyo
+yashi ƙanƙara hadari girgije ciyawa ganye bishiya mako shekara lokaci yanzu
+zauna tashi rubuta magana gani sani koya dafa wanka wanke saya sayar bayar ɗauka kawo fara gama tuna manta ƙauna taimaka buɗe rufe shiga fita dawo kira amsa tunani
+babba ƙarami dogo gajere sabo tsoho kyau sanyi zafi kaɗan duka gaskiya ƙarya haƙuri ƙarfi hikima
+likita manomi shugaba direba maƙeri mutum mutane yara
+kalma harafi lamba aji darasi labari

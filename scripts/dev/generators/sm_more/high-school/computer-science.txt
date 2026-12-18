@@ -1,0 +1,456 @@
+# computer-systems
+P The ALU performs… | arithmetic and logic operations | storage of files ~ printing ~ network routing | CPU. | ALU.
+P The control unit… | directs the operation of the processor | stores files permanently ~ displays images ~ prints documents | CPU. | Control.
+P RAM is… | volatile memory | permanent storage ~ an input device ~ an output device | Memory. | Volatile.
+P ROM stores… | the startup instructions (firmware) | user documents ~ temporary files ~ web pages | Memory. | Firmware.
+P An SSD is a… | storage device with no moving parts | printer ~ input device ~ processor | Storage. | Flash.
+P Operating systems are examples of… | system software | application software ~ hardware ~ firmware only | Software. | System.
+P A spreadsheet program is… | application software | system software ~ utility only ~ hardware | Software. | Application.
+P Integrated circuits were used in the… | third generation | first generation ~ second generation ~ fifth generation | Generations. | Third.
+P First-generation computers used… | vacuum tubes | transistors ~ microprocessors ~ AI chips | Generations. | Valves.
+P A scanner is an… | input device | output device ~ storage device ~ processor | Devices. | Input.
+Q A printer is an… | output device | input device ~ storage device ~ processor | It produces hard copy.
+Q Microprocessors appeared in the… | fourth generation | first generation ~ second generation ~ third generation | VLSI chips.
+Q Which memory loses its contents when power is off? | RAM | ROM ~ hard disk ~ flash drive | RAM is volatile.
+Q 1 GB is approximately… | 1,000 MB | 100 MB ~ 10 MB ~ 1,000 KB | Giga = 10⁹ bytes (or 1,024 MB).
+Q Antivirus software is an example of… | utility software | application software for writing ~ hardware ~ firmware | Utilities maintain the system.
+Q A touchscreen is both an… | input and output device | input device only ~ storage device ~ processor | It shows and senses.
+Q The motherboard… | connects all components of the computer | stores all data permanently ~ prints documents ~ cools the CPU only | It is the main circuit board.
+Q Secondary storage is used to… | keep data permanently | process instructions ~ display output ~ cool the CPU | Data survives power-off.
+# data-representation
+P 1010₂ in decimal is… | 10 | 8 ~ 12 ~ 5 | Binary. | 8 + 2.
+P 13 in binary is… | 1101 | 1011 ~ 1110 ~ 1001 | Binary. | 8 + 4 + 1.
+P The largest value in 4 bits is… | 15 | 16 ~ 8 ~ 7 | Bits. | 1111.
+P 110₂ + 11₂ = | 1001₂ | 1010₂ ~ 111₂ ~ 1100₂ | Binary addition. | 6 + 3 = 9.
+P The hexadecimal digit E means… | 14 | 13 ~ 15 ~ 12 | Hex. | 14.
+P A nibble has… | 4 bits | 8 bits ~ 2 bits ~ 16 bits | Units. | 4.
+P 1 KB is about… | 1,024 bytes | 100 bytes ~ 1,000,000 bytes ~ 8 bits | Units. | 1,024.
+P ASCII "a" (lowercase) is… | 97 | 65 ~ 32 ~ 48 | ASCII. | 97.
+P Increasing colour depth makes an image file… | larger | smaller ~ unchanged ~ black and white | Images. | Larger.
+P Higher sample rate in sound gives… | better quality and larger files | worse quality ~ smaller files ~ no sound | Sound. | Quality.
+Q 10011₂ in decimal is… | 19 | 17 ~ 21 ~ 35 | 16 + 2 + 1.
+Q 25 in binary is… | 11001 | 10101 ~ 11010 ~ 10011 | 16 + 8 + 1.
+Q How many different values can 8 bits represent? | 256 | 255 ~ 128 ~ 512 | 2⁸.
+Q 1111₂ + 1₂ = | 10000₂ | 1110₂ ~ 11111₂ ~ 1000₂ | 15 + 1 = 16.
+Q The ASCII code for the digit "0" is… | 48 | 0 ~ 65 ~ 30 | Digits start at 48.
+Q A pixel is… | the smallest element of a digital image | a sound sample ~ a byte ~ a character | Pixel = picture element.
+Q How many bits are in 2 bytes? | 16 | 8 ~ 2 ~ 32 | 2 × 8.
+Q 1 MB is about… | 1,024 KB | 1,000 bytes ~ 1,024 GB ~ 8 KB | Mega = 1,024 kilo.
+# algorithms-and-flowcharts
+P An algorithm is… | a step-by-step set of instructions to solve a problem | a computer part ~ a programming language ~ a type of virus | Meaning. | Steps.
+P In a flowchart, an oval represents… | start or end | a decision ~ a process ~ input/output | Symbols. | Terminator.
+P In a flowchart, a rectangle represents a… | process | decision ~ start ~ connector | Symbols. | Process.
+P A parallelogram in a flowchart represents… | input or output | a decision ~ start/end ~ a process | Symbols. | I/O.
+P An IF…ELSE statement is an example of… | selection | iteration ~ sequence ~ recursion | Constructs. | Selection.
+P Steps carried out one after another are… | sequence | selection ~ iteration ~ branching | Constructs. | Sequence.
+P Pseudocode is… | an informal way of writing an algorithm | a programming language compiler ~ machine code ~ a hardware device | Representation. | Informal code.
+P Linear search on n items needs at most… | n comparisons | log₂ n comparisons ~ 1 comparison ~ n² comparisons | Search. | n.
+P A FOR loop repeats… | a fixed number of times | until the computer stops ~ only once ~ randomly | Iteration. | Count-controlled.
+P Decomposition means… | breaking a problem into smaller parts | combining programs ~ deleting code ~ adding bugs | Thinking. | Smaller parts.
+Q A REPEAT…UNTIL loop checks its condition… | at the end | at the start ~ never ~ in the middle | It runs at least once.
+Q Arrows in a flowchart show… | the flow of control | data storage ~ decisions only ~ errors | Arrows link steps.
+Q Removing unnecessary detail to focus on what matters is… | abstraction | decomposition ~ iteration ~ selection | Abstraction simplifies.
+Q Which construct repeats instructions? | iteration | sequence ~ selection ~ declaration | Loops iterate.
+Q After one pass of bubble sort on [5, 1, 4, 2], the list is… | [1, 4, 2, 5] | [1, 2, 4, 5] ~ [5, 4, 2, 1] ~ [1, 5, 2, 4] | The largest bubbles to the end.
+Q Binary search first checks the… | middle item | first item ~ last item ~ smallest item | It halves the list.
+Q A dry run of an algorithm means… | tracing it by hand with test data | running it on a server ~ deleting it ~ compiling it | It checks logic manually.
+Q An algorithm must… | finish after a finite number of steps | run forever ~ have no input ~ use only loops | Finiteness.
+# programming-python
+P print(3 + 4 * 2) shows… | 11 | 14 ~ 10 ~ 24 | Precedence. | 4 × 2 first.
+P print(7 // 2) shows… | 3 | 3.5 ~ 4 ~ 1 | Integer division. | Floor.
+P print(7 % 2) shows… | 1 | 3 ~ 3.5 ~ 0 | Modulus. | Remainder.
+P x = "Ade"; print(x * 2) shows… | AdeAde | Ade2 ~ Ade Ade ~ error | Strings. | Repetition.
+P The == operator… | compares two values for equality | assigns a value ~ adds values ~ prints values | Operators. | Comparison.
+P list(range(3)) gives… | [0, 1, 2] | [1, 2, 3] ~ [0, 1, 2, 3] ~ [3] | range. | Stops before 3.
+P x = [4, 8, 12]; x.append(16) makes x… | [4, 8, 12, 16] | [16, 4, 8, 12] ~ [4, 8, 12] ~ [16] | Lists. | append adds to the end.
+P input() returns a… | string | integer always ~ float always ~ list | Input. | String.
+P A comment in Python starts with… | # | // ~ /* ~ -- | Syntax. | Hash.
+P print("Hi" + str(5)) shows… | Hi5 | Hi 5 ~ error ~ 5Hi | Strings. | Concatenation.
+Q print(2 ** 3) shows… | 8 | 6 ~ 9 ~ 5 | ** is power.
+Q x = [1, 2, 3, 4]; print(x[-1]) shows… | 4 | 1 ~ 3 ~ error | Negative index counts from the end.
+Q list(range(2, 8, 2)) gives… | [2, 4, 6] | [2, 4, 6, 8] ~ [2, 3, 4, 5, 6, 7] ~ [4, 6, 8] | Step 2, stops before 8.
+Q print(len("hello")) shows… | 5 | 4 ~ 6 ~ hello | Five characters.
+Q Which loop is best for repeating until a user types "stop"? | while | for over a fixed range ~ if ~ def | Condition-controlled.
+Q x = 10; x += 5; print(x) shows… | 15 | 5 ~ 105 ~ 10 | += adds.
+Q print(10 / 4) shows… | 2.5 | 2 ~ 3 ~ 2.0 | / gives a float.
+Q The keyword used to leave a loop early is… | break | stop ~ exit loop ~ end | break ends the loop.
+# databases
+P A column in a table is called a… | field | record ~ file ~ key | Terms. | Field.
+P A DBMS is… | software to manage databases | a type of printer ~ a network cable ~ a spreadsheet cell | Terms. | DBMS.
+P ORDER BY is used to… | sort results | filter rows ~ delete tables ~ join tables | SQL. | Sort.
+P DELETE FROM is used to… | remove records | add records ~ sort records ~ rename tables | SQL. | Delete.
+P UPDATE is used to… | change existing records | add tables ~ remove databases ~ print reports | SQL. | Modify.
+P A query is a… | request for information from a database | type of virus ~ table name ~ storage device | Terms. | Request.
+P Data redundancy means… | unnecessary repetition of data | data security ~ data backup ~ data encryption | Terms. | Repetition.
+P Validation checks that data is… | sensible and within rules | always true ~ encrypted ~ deleted | Data quality. | Valid.
+P Verification checks that data is… | entered correctly from the source | sensible ~ secret ~ sorted | Data quality. | Accurate copy.
+P A flat-file database stores data in… | a single table | many linked tables ~ the cloud only ~ images | Types. | One table.
+Q SELECT name FROM students WHERE age > 15 returns… | names of students older than 15 | all ages ~ only age 15 ~ nothing | WHERE filters rows.
+Q A relational database stores data in… | linked tables | one flat file only ~ images ~ audio | Tables relate by keys.
+Q Which data type is best for a phone number like 08031234567? | text (string) | integer ~ Boolean ~ float | Leading zeros must be kept.
+Q A presence check makes sure a field is… | not left empty | a number ~ unique ~ sorted | Required fields must be filled.
+Q Typing data twice to compare is a form of… | verification | validation ~ normalisation ~ encryption | Double entry verifies.
+Q A Boolean field can hold… | True or False | any number ~ text ~ dates only | Two values.
+Q ORDER BY score DESC sorts scores… | from highest to lowest | lowest to highest ~ randomly ~ alphabetically | DESC = descending.
+Q A table of students with fields Name, Class and Age has each student as a… | record | field ~ key ~ query | Each row is a record.
+# networks-and-the-internet
+P A network covering a city or country is a… | WAN | LAN ~ PAN ~ bus | Types. | WAN.
+P Bluetooth connections between a phone and earbuds form a… | PAN | WAN ~ MAN ~ LAN only | Types. | PAN.
+P DNS translates… | domain names into IP addresses | IP addresses into passwords ~ text into images ~ files into packets | Internet. | Names.
+P A switch connects devices within a… | LAN | WAN only ~ satellite ~ power grid | Devices. | LAN.
+P Wi-Fi is a… | wireless networking technology | cable type ~ web browser ~ search engine | Networks. | Wireless.
+P A firewall… | filters network traffic | speeds up the CPU ~ prints files ~ stores passwords | Security. | Filter.
+P The World Wide Web is… | a collection of linked web pages on the internet | the same as the internet ~ a cable ~ an email server | Web. | Pages.
+P A URL is… | the address of a web resource | a virus ~ a protocol only ~ a password | Web. | Address.
+P Bandwidth is… | the amount of data that can be sent per second | the length of a cable ~ the size of a screen ~ the speed of the CPU | Networks. | Data rate.
+P In a bus topology, devices share… | a single main cable | a central switch ~ a ring ~ satellites | Topology. | Backbone.
+Q A web browser is used to… | view web pages | design circuits ~ compile code ~ store hardware | Browsers display the web.
+Q A modem… | converts digital and analogue signals | prints documents ~ stores data ~ cools computers | Modulator-demodulator.
+Q Which topology fails completely if the central device fails? | star | mesh ~ fully connected ~ ad hoc | Everything depends on the hub/switch.
+Q Two-factor authentication requires… | two different proofs of identity | two passwords of the same kind ~ two computers ~ two browsers | Something you know and have.
+Q An ISP provides… | internet access | electricity ~ printers ~ antivirus only | Internet Service Provider.
+Q A mesh topology is… | reliable because there are many paths | cheap with one cable ~ dependent on one hub ~ wireless only | Multiple routes.
+Q Malware includes… | viruses, worms and trojans | firewalls ~ routers ~ browsers | Malicious software.
+Q The padlock symbol in a browser shows the site uses… | HTTPS (encryption) | no security ~ a virus ~ an ad blocker | A secure connection.
+# computer-ethics
+P Copyright protects… | original creative works | stolen goods ~ public roads ~ weather data | IP. | Works.
+P Plagiarism is… | presenting someone else’s work as your own | citing sources ~ writing your own essay ~ sharing open data | Ethics. | Copying.
+P The NDPC enforces… | data protection in Nigeria | road safety ~ elections ~ banking interest | Agency. | Data.
+P Cyberbullying is… | harassing someone using digital technology | helping online ~ coding ~ gaming fairly | Ethics. | Harassment.
+P Open-source software… | has publicly available source code | is always illegal ~ cannot be shared ~ has no licence | Licences. | Open code.
+P A digital footprint is… | the trail of data you leave online | a fingerprint scanner ~ a type of mouse ~ a password | Privacy. | Trail.
+P Hacking into a system without permission is… | illegal | ethical always ~ encouraged ~ required | Law. | Illegal.
+P Netiquette means… | polite behaviour online | network cabling ~ hacking ~ spam | Ethics. | Etiquette.
+P A software licence… | sets terms for using software | is a virus ~ is hardware ~ is a password | Licences. | Terms.
+P E-waste should be… | recycled properly | burned in the open ~ thrown in rivers ~ buried anywhere | Environment. | Recycle.
+Q Nigeria's Cybercrimes Act was passed in… | 2015 | 2003 ~ 2011 ~ 2023 | Cybercrimes (Prohibition, Prevention, etc.) Act 2015.
+Q Sharing a friend’s private photo without consent is… | a privacy violation | ethical ~ required ~ harmless | Consent is needed.
+Q Creative Commons licences allow creators to… | share work with chosen permissions | ban all use forever ~ hack others ~ remove copyright entirely always | Flexible sharing terms.
+Q Spam is… | unsolicited bulk messages | a security patch ~ a programming language ~ a printer error | Unwanted messages.
+Q Software piracy harms… | developers’ income | nobody ~ only buyers ~ only hardware makers | Creators lose revenue.
+Q A strong password should include… | letters, numbers and symbols | your name only ~ 1234 ~ your birthday | Complexity resists guessing.
+Q Fake news spreads faster when people… | share without checking | verify sources ~ read fully ~ report it | Verification stops spread.
+Q Collecting personal data requires… | consent and a lawful purpose | nothing ~ payment only ~ a printer | NDPA requirements.
+# computer-architecture-and-the-fetch-execute-cycle
+P The Program Counter holds… | the address of the next instruction | the current data value ~ the result of the ALU ~ the clock speed | Registers. | Next address.
+P The MDR holds… | data being transferred to or from memory | the next address ~ the clock speed ~ the OS | Registers. | Memory Data Register.
+P The data bus carries… | data between CPU and memory | only addresses ~ only power ~ only control signals | Buses. | Data.
+P The control bus carries… | control signals such as read/write | only data ~ only addresses ~ internet traffic | Buses. | Control.
+P In the von Neumann architecture, instructions and data are stored… | in the same memory | in separate memories ~ only in registers ~ on the internet | Architecture. | Shared memory.
+P The accumulator stores… | intermediate results of ALU operations | the next instruction address ~ the OS ~ files | Registers. | Results.
+P A higher clock speed means… | more instructions per second | fewer instructions ~ less heat ~ smaller memory | Performance. | Faster.
+P In the decode stage, the CPU… | works out what the instruction means | fetches data from the internet ~ prints output ~ stores files | Cycle. | Decode.
+P The Harvard architecture uses… | separate memories for instructions and data | one shared memory ~ no memory ~ only cache | Architecture. | Separate.
+P Cache memory is ___ than RAM. | faster but smaller | slower and larger ~ the same speed ~ permanent | Memory. | Faster.
+Q The three stages of the CPU cycle are… | fetch, decode, execute | input, output, store ~ load, save, quit ~ start, run, stop | Fetch–decode–execute.
+Q During fetch, the address in the PC is copied to the… | MAR | MDR ~ ALU ~ accumulator | MAR holds the address to read.
+Q After fetching an instruction, the PC is… | incremented | cleared ~ halved ~ deleted | It points to the next instruction.
+Q Increasing cache size improves performance because… | frequently used data is accessed faster | the CPU gets bigger ~ RAM is removed ~ disks spin faster | Less waiting for RAM.
+Q A dual-core processor has… | two processing units | two monitors ~ two hard disks ~ two keyboards | Two cores.
+Q The width of the address bus determines… | how much memory can be addressed | screen size ~ clock speed ~ keyboard layout | More lines, more addresses.
+Q The CIR holds… | the instruction currently being decoded or executed | the next address ~ the result only ~ cache data | Current Instruction Register.
+Q Embedded systems are… | computers built into other devices | large mainframes ~ servers only ~ cloud apps | E.g. washing machines.
+# number-systems-octal-hexadecimal-and-twos-complement
+P 2A₁₆ in decimal is… | 42 | 32 ~ 210 ~ 24 | Hex. | 2 × 16 + 10.
+P 255 in hexadecimal is… | FF | EE ~ F0 ~ 100 | Hex. | 255.
+P 1010 1100₂ in hex is… | AC | CA ~ A12 ~ 10C | Hex. | 1010 = A, 1100 = C.
+P 17₈ in decimal is… | 15 | 17 ~ 7 ~ 23 | Octal. | 8 + 7.
+P 64 in octal is… | 100₈ | 64₈ ~ 80₈ ~ 77₈ | Octal. | 8².
+P Octal digits range from… | 0 to 7 | 0 to 8 ~ 1 to 8 ~ 0 to 9 | Octal. | 0–7.
+P −5 in 8-bit two’s complement is… | 11111011 | 10000101 ~ 00000101 ~ 11111010 | Two’s complement. | Invert 00000101, add 1.
+P In two’s complement, the leftmost bit indicates… | the sign | the colour ~ the parity only ~ nothing | Sign bit. | 1 = negative.
+P 3F₁₆ in binary is… | 0011 1111 | 0011 1110 ~ 1111 0011 ~ 0010 1111 | Hex to binary. | 3 = 0011, F = 1111.
+P Hex is used in computing because it is… | a compact way to write binary | slower to read ~ used only for text ~ base 10 | Use. | Compact.
+Q 1C₁₆ in decimal is… | 28 | 112 ~ 22 ~ 12 | 16 + 12.
+Q 100₁₆ in decimal is… | 256 | 100 ~ 160 ~ 1,000 | 16².
+Q 25₈ in decimal is… | 21 | 25 ~ 17 ~ 13 | 2 × 8 + 5.
+Q 11111111 in 8-bit two’s complement is… | −1 | 255 ~ −127 ~ 0 | All ones = −1.
+Q 0110 1001₂ in hex is… | 69 | 96 ~ 6A ~ 105 | 0110 = 6, 1001 = 9.
+Q 10000000 in 8-bit two’s complement is… | −128 | 128 ~ −127 ~ 0 | Most negative value.
+Q Which is a valid hexadecimal number? | 7D | 7G ~ Z1 ~ H8 | Hex uses 0–9 and A–F.
+Q Colour #FF0000 in HTML represents… | red | green ~ blue ~ white | Full red, no green or blue.
+# representing-text-images-and-sound
+P Unicode can represent… | characters from most of the world’s languages | only English letters ~ only numbers ~ only images | Text. | Global.
+P Standard ASCII uses… | 7 bits | 16 bits ~ 32 bits ~ 4 bits | Text. | 7 bits.
+P Resolution of an image is the… | number of pixels | colour of the frame ~ file name ~ speed | Images. | Pixels.
+P A 1-bit colour depth gives… | 2 colours | 1 colour ~ 256 colours ~ 16 colours | Colour depth. | 2¹.
+P An 8-bit colour depth gives… | 256 colours | 8 colours ~ 16 colours ~ 1,024 colours | Colour depth. | 2⁸.
+P Lossless compression… | keeps all original data | removes some data permanently ~ always makes files bigger ~ deletes images | Compression. | Lossless.
+P JPEG uses… | lossy compression | lossless compression only ~ no compression ~ encryption | Formats. | Lossy.
+P PNG uses… | lossless compression | lossy compression ~ no compression ~ MP3 encoding | Formats. | Lossless.
+P Bit depth in sound is the… | number of bits per sample | number of samples per second ~ file name ~ volume | Sound. | Bits per sample.
+P Metadata in an image file stores… | information about the file (e.g. date, size) | the pixels only ~ a virus ~ the sound | Images. | Data about data.
+Q Image size in bits = width × height × … | colour depth | sample rate ~ file name ~ resolution in dpi | Pixels × bits per pixel.
+Q A 100 × 100 image with 8-bit colour needs… | 80,000 bits | 10,000 bits ~ 800 bits ~ 8,000 bits | 100 × 100 × 8.
+Q Sound file size = sample rate × bit depth × … | duration (× channels) | resolution ~ colour depth ~ pixels | Samples over time.
+Q Increasing the sample rate makes sound… | more accurate | less accurate ~ silent ~ shorter | More samples per second.
+Q A 24-bit colour depth gives about… | 16.7 million colours | 256 colours ~ 65,536 colours ~ 24 colours | 2²⁴.
+Q A vector image stores… | shapes as mathematical instructions | pixels only ~ sound waves ~ text only | Vectors scale cleanly.
+Q Lossy compression is suitable for… | photos and music for streaming | program source code ~ bank records ~ text documents | Small losses are acceptable.
+Q Run-length encoding compresses data by… | storing repeated values as a count and value | deleting colours ~ adding noise ~ encrypting text | E.g. 5W instead of WWWWW.
+# boolean-logic-and-logic-circuits
+P AND gives 1 only when… | both inputs are 1 | either input is 1 ~ both inputs are 0 ~ inputs differ | Gates. | Both 1.
+P OR gives 1 when… | at least one input is 1 | both inputs are 0 ~ inputs are equal ~ never | Gates. | Any 1.
+P NOT 1 = | 0 | 1 ~ 2 ~ undefined | Gates. | Invert.
+P NOR with inputs 0 and 0 gives… | 1 | 0 ~ 2 ~ undefined | Gates. | NOT OR.
+P XOR with inputs 1 and 1 gives… | 0 | 1 ~ 2 ~ undefined | Gates. | Same inputs.
+P A · 1 = | A | 1 ~ 0 ~ Ā | Laws. | Identity.
+P A + 0 = | A | 0 ~ 1 ~ Ā | Laws. | Identity.
+P A · Ā = | 0 | 1 ~ A ~ Ā | Laws. | Complement.
+P A truth table with 2 inputs has… | 4 rows | 2 rows ~ 8 rows ~ 3 rows | Truth tables. | 2².
+P The half adder’s sum output uses an… | XOR gate | AND gate ~ OR gate ~ NOT gate | Adders. | XOR.
+Q NAND with inputs 0 and 1 gives… | 1 | 0 ~ 2 ~ undefined | NOT (0 AND 1) = 1.
+Q OR with inputs 0 and 0 gives… | 0 | 1 ~ 2 ~ undefined | No input is 1.
+Q A + 1 = | 1 | A ~ 0 ~ Ā | Anything OR 1 is 1.
+Q A · A = | A | 0 ~ 1 ~ Ā | Idempotent law.
+Q A truth table with 4 inputs has… | 16 rows | 8 rows ~ 4 rows ~ 32 rows | 2⁴.
+Q Which gate is called a universal gate? | NAND | XOR ~ AND ~ OR | Any circuit can be built from NANDs.
+Q De Morgan’s law: NOT (A · B) = | Ā + B̄ | Ā · B̄ ~ A + B ~ A · B | Break the bar, change the sign.
+Q A full adder adds… | three bits (two inputs and a carry in) | two bits only ~ four bytes ~ decimal numbers | It includes carry in.
+# operating-systems
+P An operating system manages… | hardware and software resources | only printing ~ only games ~ only spreadsheets | Role. | Resources.
+P Memory management by the OS… | allocates RAM to programs | prints files ~ designs web pages ~ compiles code only | Functions. | Memory.
+P A GUI uses… | windows, icons, menus and pointers | only typed commands ~ punched cards ~ switches only | Interfaces. | WIMP.
+P Windows and macOS are… | operating systems | web browsers ~ word processors ~ databases | Examples. | OS.
+P Android is an OS for… | mobile devices | mainframes only ~ printers ~ calculators only | Examples. | Mobile.
+P A real-time OS is used where… | responses must be immediate, e.g. aircraft control | speed doesn't matter ~ only games run ~ there is no input | Types. | Real-time.
+P A batch processing system… | processes jobs in groups without user interaction | needs constant user input ~ works in real time ~ is a game | Types. | Batch.
+P File management by the OS includes… | creating, naming and organising files | designing logos ~ cooking ~ typing essays | Functions. | Files.
+P Booting is the process of… | starting up a computer | shutting down only ~ printing ~ browsing | Process. | Startup.
+P Virtual memory uses… | part of the disk as extra RAM | extra monitors ~ the cloud only ~ the keyboard | Memory. | Disk as RAM.
+Q A device driver allows the OS to… | communicate with hardware | browse the web ~ type documents ~ play music only | Drivers translate commands.
+Q Multi-user operating systems allow… | many users to share one system | only one user ever ~ no users ~ only printers | Shared access.
+Q The OS provides security through… | user accounts and passwords | free software ~ bright screens ~ louder speakers | Access control.
+Q A command-line interface is preferred by experts because it… | is powerful and uses fewer resources | is colourful ~ needs no typing ~ is for children | CLIs are efficient.
+Q Linux is an example of… | open-source operating system | closed-source application ~ hardware ~ web browser | Linux is open source.
+Q Thrashing occurs when… | the system spends too long swapping pages | the CPU is idle ~ RAM is unused ~ the screen is dim | Excessive paging.
+Q Interrupts allow… | devices to signal the CPU for attention | the CPU to sleep forever ~ programs to delete themselves ~ RAM to expand | Interrupts pause tasks.
+Q Which is NOT a function of an OS? | writing essays for the user | managing memory ~ managing files ~ handling input/output | That's application software.
+# programming-languages-and-translators
+P High-level languages are… | close to human language | written in binary only ~ hardware-specific always ~ machine code | Levels. | Human-like.
+P Assembly language uses… | mnemonics | English sentences ~ only 1s and 0s ~ pictures | Levels. | Mnemonics.
+P An assembler translates… | assembly language into machine code | Python into Java ~ machine code into English ~ images into text | Translators. | Assembler.
+P An interpreter… | translates and runs code line by line | translates the whole program at once into an executable ~ is hardware ~ is a database | Translators. | Line by line.
+P A compiled program runs… | faster than interpreted code generally | slower always ~ only on servers ~ never | Comparison. | Faster.
+P Python is usually… | interpreted | compiled to assembly only ~ machine code ~ a low-level language | Examples. | Interpreted.
+P Low-level languages are… | machine-dependent | portable everywhere ~ English-like ~ only for websites | Levels. | Hardware-specific.
+P Fourth-generation languages (4GLs) include… | SQL | assembly ~ machine code ~ binary | Generations. | SQL.
+P Source code is… | the program written by the programmer | the compiled output ~ hardware ~ a virus | Terms. | Source.
+P Object code is… | the translated machine code output | the original source ~ comments ~ documentation | Terms. | Output.
+Q A compiler reports errors… | after translating the whole program | line by line as it runs ~ never ~ only at the start | It scans everything.
+Q Machine code is executed directly by the… | CPU | printer ~ monitor ~ keyboard | CPUs run binary instructions.
+Q Which is a high-level language? | Java | assembly ~ machine code ~ binary | Java is high level.
+Q Interpreters are useful during development because they… | show errors immediately | produce faster programs ~ hide errors ~ need no source | Quick feedback.
+Q An advantage of high-level languages is that they are… | portable across different machines | tied to one CPU ~ hard to read ~ written in binary | Portability.
+Q HTML is a… | markup language | machine code ~ assembly language ~ compiler | It describes web pages.
+Q Translating code once and distributing the executable protects… | the source code from being seen | the printer ~ the keyboard ~ the RAM | Executables hide source.
+Q A linker… | combines object files into one executable | translates English ~ deletes bugs ~ formats disks | Linking joins modules.
+# data-structures
+P A stack follows… | LIFO (last in, first out) | FIFO ~ random order ~ sorted order | Stack. | LIFO.
+P Removing an item from a stack is… | pop | push ~ enqueue ~ dequeue | Stack. | Pop.
+P Adding an item to a queue is… | enqueue | dequeue ~ pop ~ push | Queue. | Enqueue.
+P Removing from the front of a queue is… | dequeue | push ~ pop ~ enqueue | Queue. | Dequeue.
+P A 2D array is like a… | table with rows and columns | single line ~ stack ~ tree | Arrays. | Grid.
+P A record stores… | related fields of different types | only numbers ~ only one value ~ only images | Records. | Fields.
+P A printer queue uses a… | queue | stack ~ tree ~ graph | Use. | FIFO.
+P A tuple in Python is… | immutable | always empty ~ changeable ~ a loop | Python. | Fixed.
+P In Python, len([2, 4, 6, 8, 10]) is… | 5 | 4 ~ 10 ~ 30 | Lists. | Five items.
+P A linked list stores items with… | pointers to the next item | fixed positions only ~ no order ~ labels only | Structures. | Pointers.
+Q Back button history in a browser uses a… | stack | queue ~ tree ~ table | Last page visited comes back first.
+Q In Python, x = (3, 4); x[0] = 5 causes… | an error because tuples are immutable | x to become (5, 4) ~ x to become [5, 4] ~ nothing | Tuples cannot be changed.
+Q In Python, a dictionary is written with… | curly braces {} | square brackets [] ~ parentheses () ~ angle brackets <> | Dicts use {}.
+Q grid = [[1, 2], [3, 4]]; grid[1][0] is… | 3 | 2 ~ 1 ~ 4 | Row 1, column 0.
+Q Push 3, push 5, pop. Stack top is… | 3 | 5 ~ empty ~ 8 | 5 was removed.
+Q Enqueue A, enqueue B, dequeue. Removed item is… | A | B ~ nothing ~ both | First in, first out.
+Q A static array has… | a fixed size | unlimited size ~ no elements ~ random size | Static = fixed.
+Q A binary tree node has at most… | two children | one child ~ three children ~ unlimited children | Binary = two.
+# searching-and-sorting-algorithms
+P Binary search on 16 items needs at most about… | 4 comparisons | 16 comparisons ~ 8 comparisons ~ 2 comparisons | Search. | log₂ 16.
+P Linear search is suitable for… | unsorted lists | only sorted lists ~ trees only ~ images | Search. | Unsorted.
+P Insertion sort builds the sorted list by… | inserting each item into its correct place | splitting in halves ~ swapping only neighbours from the end ~ choosing randomly | Sort. | Insert.
+P Merge sort uses a… | divide-and-conquer approach | brute-force approach only ~ random guess ~ linear scan only | Sort. | Divide and conquer.
+P Bubble sort is inefficient for… | large lists | very small lists ~ sorted lists only ~ empty lists | Sort. | Slow.
+P In the worst case, linear search on 100 items makes… | 100 comparisons | 7 comparisons ~ 50 comparisons ~ 1 comparison | Search. | n.
+P Bubble sort stops early when… | a pass makes no swaps | the list is empty ~ the first swap happens ~ never | Optimisation. | No swaps.
+P A sorting algorithm arranges data… | in order | randomly ~ in duplicate ~ in reverse only | Meaning. | Order.
+P Binary search eliminates ___ of the remaining items each step. | half | a quarter ~ one item ~ all | Search. | Half.
+P Merge sort is generally ___ than bubble sort on large lists. | faster | slower ~ the same ~ unusable | Comparison. | Faster.
+Q To use binary search, the list must first be… | sorted | reversed ~ empty ~ duplicated | Binary search needs order.
+Q Binary search on 128 items needs at most about… | 7 comparisons | 128 comparisons ~ 64 comparisons ~ 14 comparisons | log₂ 128 = 7.
+Q Searching for 9 in [3, 9, 12, 20] by linear search finds it on comparison… | 2 | 1 ~ 3 ~ 4 | It is the second item.
+Q After the first insertion step on [7, 3, 5], the list is… | [3, 7, 5] | [3, 5, 7] ~ [7, 5, 3] ~ [5, 3, 7] | 3 is inserted before 7.
+Q The best case for linear search is when the item is… | first in the list | last ~ missing ~ in the middle | Found immediately.
+Q Merge sort splits [8, 2, 6, 4] first into… | [8, 2] and [6, 4] | [8] and [2, 6, 4] ~ [2, 4] and [6, 8] ~ [8, 6] and [2, 4] | Split in halves.
+Q Which sort is easiest to code but slowest on large data? | bubble sort | merge sort ~ quicksort ~ heap sort | Simple but slow.
+Q A search returns −1 or "not found" when… | the item is not in the list | the item is first ~ the list is sorted ~ the list has one item | Unsuccessful search.
+# functions-procedures-and-modular-programming
+P A function that returns nothing is often called a… | procedure | constant ~ variable ~ array | Terms. | Procedure.
+P def area(l, w): return l * w; area(4, 5) = | 20 | 9 ~ 45 ~ 1 | Functions. | 4 × 5.
+P A global variable can be accessed… | throughout the program | only inside one function ~ never ~ only in loops | Scope. | Everywhere.
+P Values passed into a function call are… | arguments | returns ~ constants ~ modules | Terms. | Arguments.
+P The return statement… | sends a value back to the caller | prints text ~ starts a loop ~ deletes a variable | Functions. | Return.
+P Modular programming makes code… | easier to test and reuse | harder to read ~ longer always ~ slower always | Benefit. | Reuse.
+P def greet(name): return "Hi " + name; greet("Ola") = | Hi Ola | Ola Hi ~ Hi name ~ error | Strings. | Concatenation.
+P A library is… | a collection of pre-written functions | a single variable ~ a loop ~ a comment | Terms. | Library.
+P math.sqrt(16) returns… | 4.0 | 16 ~ 8 ~ 256 | Library. | Square root.
+P Using functions reduces… | repeated code | readability ~ testing ~ reuse | Benefit. | Repetition.
+Q def f(x): return x * x; f(6) = | 36 | 12 ~ 6 ~ 66 | 6 × 6.
+Q A parameter is… | a variable in the function definition | the value returned ~ a loop counter ~ a library | Parameters receive arguments.
+Q def add(a, b=2): return a + b; add(5) = | 7 | 5 ~ 2 ~ error | b defaults to 2.
+Q Local variables are destroyed when… | the function ends | the program starts ~ never ~ the computer restarts only | Their scope ends.
+Q A function that calls itself is… | recursive | iterative only ~ global ~ modular | Recursion.
+Q import random allows you to use… | random.randint() | math.pi only ~ print() only ~ input() only | random module functions.
+Q def h(n): return n % 3; h(10) = | 1 | 3 ~ 0 ~ 10 | 10 mod 3 = 1.
+Q Teams can work on separate modules in parallel because modules are… | independent units | one big block ~ undocumented ~ untestable | Modularity enables teamwork.
+# object-oriented-programming
+P A class is a… | blueprint for creating objects | single object ~ loop ~ variable type only | OOP. | Template.
+P Attributes are… | data stored in an object | functions only ~ loops ~ comments | OOP. | Data.
+P In class Dog(Animal):, Dog… | inherits from Animal | is the parent of Animal ~ deletes Animal ~ has no methods | Inheritance. | Child class.
+P self in a Python method refers to… | the current object | the class name only ~ a global variable ~ the module | OOP. | Instance.
+P Inheritance helps by… | reusing code from a parent class | deleting code ~ hiding all data ~ slowing programs | Benefit. | Reuse.
+P Private attributes support… | encapsulation | inheritance only ~ polymorphism only ~ recursion | Principle. | Hiding.
+P Creating an object from a class is called… | instantiation | inheritance ~ compilation ~ iteration | Terms. | Instantiation.
+P A getter method… | returns the value of an attribute | deletes an object ~ creates a class ~ prints the source | Methods. | Accessor.
+P A setter method… | changes the value of an attribute | returns nothing ever ~ deletes the class ~ prints errors | Methods. | Mutator.
+P OOP models programs as… | interacting objects | only functions ~ only loops ~ only tables | Paradigm. | Objects.
+Q In car = Car("red"), car is… | an object | a class ~ a method ~ a module | It is an instance of Car.
+Q A subclass is also called a… | child class | parent class ~ base class ~ superclass | It inherits from a parent.
+Q The parent class is also called the… | superclass | subclass ~ object ~ method | Base or superclass.
+Q def __init__(self, name): self.name = name sets… | an attribute when the object is created | a global variable ~ a loop ~ a return value | The constructor initialises attributes.
+Q Polymorphism allows a speak() method to… | behave differently in Dog and Cat classes | crash the program ~ be called only once ~ hide all data | Same name, different behaviour.
+Q Encapsulation protects data by… | controlling access through methods | sharing it globally ~ deleting it ~ printing it | Methods guard attributes.
+Q A method is… | a function defined inside a class | a variable outside a class ~ a loop ~ a file | Methods belong to classes.
+Q Overriding means a subclass… | provides its own version of a parent method | deletes the parent ~ copies the parent exactly ~ removes attributes | It replaces inherited behaviour.
+# testing-debugging-and-errors
+P A logic error causes a program to… | run but give wrong results | refuse to run ~ crash immediately always ~ delete files | Errors. | Wrong output.
+P Misspelling print as prnt is a… | syntax error | logic error ~ runtime error only ~ boundary error | Errors. | Syntax.
+P Normal test data is… | typical valid input | invalid input ~ edge values only ~ random noise | Test data. | Typical.
+P Erroneous test data is… | invalid input that should be rejected | typical valid data ~ boundary data ~ perfect data | Test data. | Invalid.
+P A breakpoint… | pauses a program at a chosen line | deletes code ~ speeds up code ~ hides errors | Debugging. | Pause.
+P Using < instead of <= in a loop condition may cause a… | logic error | syntax error ~ hardware error ~ network error | Errors. | Off-by-one.
+P Black-box testing checks… | inputs and outputs without looking at code | only the source code ~ only hardware ~ only comments | Testing. | External.
+P White-box testing checks… | the internal logic and paths of code | only outputs ~ only screens ~ only users | Testing. | Internal.
+P Accessing x[10] in a list of 5 items causes a… | runtime error | syntax error ~ logic error only ~ no error | Errors. | Index error.
+P A type check ensures data is… | the correct data type | within a range ~ present ~ unique | Validation. | Type.
+Q For ages 1–100, the value 101 is… | erroneous data | normal data ~ boundary data inside ~ extreme valid | It is outside the range.
+Q A program that adds instead of multiplying has a… | logic error | syntax error ~ runtime error ~ compilation error | Wrong operation.
+Q Alpha testing is done by… | developers in-house | the public ~ only customers ~ no one | Internal testing first.
+Q Beta testing is done by… | selected real users | the compiler ~ only developers ~ hardware | Users test before release.
+Q A length check ensures that data… | has the right number of characters | is a number ~ is present ~ is unique | E.g. 11-digit phone numbers.
+Q An infinite loop is usually a… | logic error | syntax error ~ hardware fault ~ network error | The exit condition is never met.
+Q A range check on exam scores rejects… | a score of 120 when the maximum is 100 | a score of 75 ~ a blank name ~ a misspelt name | Values outside limits fail.
+Q Debugging means… | finding and fixing errors | writing documentation ~ designing interfaces ~ buying hardware | Removing bugs.
+# sql-and-relational-databases
+P SELECT * FROM books returns… | all fields of all records | only the first record ~ only book names ~ nothing | SQL. | Everything.
+P The SQL command to delete a table entirely is… | DROP TABLE | DELETE TABLE ~ REMOVE ~ CLEAR | SQL. | DROP.
+P WHERE price < 500 returns records with… | price below 500 | price above 500 ~ all prices ~ price exactly 500 | SQL. | Filter.
+P A JOIN combines… | rows from two or more tables | two databases into one file ~ text and images ~ columns into one cell | SQL. | Join.
+P The aggregate function that adds values is… | SUM() | COUNT() ~ AVG() ~ MAX() | SQL. | SUM.
+P AVG(score) returns the… | average score | highest score ~ number of scores ~ lowest score | SQL. | Average.
+P A composite key is made of… | two or more fields | one field only ~ a password ~ a table name | Keys. | Combined.
+P First normal form (1NF) requires… | atomic values with no repeating groups | foreign keys only ~ no primary key ~ duplicate rows | Normalisation. | Atomic.
+P A one-to-many relationship means one record links to… | many records in another table | exactly one record ~ no records ~ itself only | Relationships. | One-to-many.
+P The LIKE operator is used for… | pattern matching | sorting ~ deleting ~ counting | SQL. | Patterns.
+Q SELECT MAX(age) FROM students returns… | the highest age | the lowest age ~ the number of students ~ all ages | MAX finds the largest.
+Q INSERT INTO students (name) VALUES ('Tobi') does what? | adds a new record | deletes Tobi ~ updates all names ~ sorts names | INSERT adds rows.
+Q WHERE name LIKE 'A%' matches names that… | start with A | end with A ~ contain no A ~ are exactly A | % matches any characters.
+Q Normalisation reduces… | data redundancy | security ~ queries ~ tables to one | It removes repetition.
+Q UPDATE students SET class = 'SS2' WHERE id = 4 changes… | the class of student 4 | all students ~ student names ~ nothing | It edits one record.
+Q GROUP BY is used with aggregate functions to… | summarise data by categories | delete groups ~ sort randomly ~ encrypt data | Totals per group.
+Q Referential integrity ensures foreign keys… | point to existing primary keys | are always empty ~ are duplicated ~ are passwords | Links must be valid.
+Q DISTINCT in a query removes… | duplicate results | all results ~ null tables ~ keys | Only unique values.
+# web-development-html-and-css
+P The <p> tag defines a… | paragraph | picture ~ page title ~ link | HTML. | Paragraph.
+P The <a> tag creates a… | hyperlink | heading ~ image ~ table | HTML. | Link.
+P The href attribute specifies the… | link destination | image size ~ font colour ~ page title | HTML. | Destination.
+P The <img> tag uses src to give the… | image file location | link text ~ heading size ~ list type | HTML. | Source.
+P An unordered list uses… | <ul> | <ol> ~ <li> only ~ <dl> | HTML. | Bullets.
+P CSS property color changes… | text colour | background image ~ font size ~ margin | CSS. | Text colour.
+P An ID selector in CSS starts with… | # | . ~ * ~ @ | CSS. | Hash.
+P Responsive design uses… | media queries | only fixed widths ~ tables for layout ~ images only | CSS. | Media queries.
+P The <title> tag appears in the… | browser tab | page footer ~ image caption ~ table | HTML. | Tab.
+P External CSS is linked with the… | <link> tag | <a> tag ~ <img> tag ~ <p> tag | CSS. | Link tag.
+Q The tag for a table row is… | <tr> | <td> ~ <th> ~ <table> | tr = table row.
+Q The CSS property to change text size is… | font-size | text-size ~ size ~ font-weight | font-size sets size.
+Q An ordered (numbered) list uses… | <ol> | <ul> ~ <li> only ~ <nl> | ol = ordered list.
+Q Inline CSS is written using the… | style attribute | class tag ~ <css> tag ~ head tag only | style="…" on an element.
+Q The box model includes content, padding, border and… | margin | font ~ colour ~ link | Margin is outside the border.
+Q The <br> tag creates a… | line break | bold text ~ button ~ border | Break line.
+Q Semantic tags like <nav> and <footer> help… | accessibility and search engines | slow pages ~ hide content ~ change colours only | They describe meaning.
+Q JavaScript is used on web pages to add… | interactivity | only colours ~ only structure ~ only fonts | Scripts make pages dynamic.
+# network-protocols-and-the-internet
+P HTTP is used for… | transferring web pages | sending email only ~ file compression ~ printing | Protocols. | Web.
+P FTP is used for… | transferring files | sending email ~ browsing only ~ video calls only | Protocols. | Files.
+P POP3 and IMAP are used for… | receiving email | sending web pages ~ file transfer ~ routing | Protocols. | Email retrieval.
+P An IP address identifies… | a device on a network | a user's password ~ a file type ~ a website colour | Addressing. | Device.
+P IPv6 addresses are… | 128 bits long | 32 bits ~ 64 bits ~ 8 bits | Addressing. | 128 bits.
+P A router uses ___ to forward packets. | IP addresses | MAC addresses only ~ file names ~ passwords | Routing. | IP.
+P UDP is suited to… | live streaming where speed matters | bank transfers ~ file downloads needing accuracy ~ email | Protocols. | Fast, no guarantee.
+P The TCP/IP model has ___ layers. | 4 | 7 ~ 2 ~ 10 | Models. | 4.
+P A packet contains a header with… | source and destination addresses | the full file always ~ only images ~ passwords | Packets. | Header.
+P DHCP automatically assigns… | IP addresses | passwords ~ file names ~ domain names | Protocols. | IP assignment.
+Q The application layer protocol for secure web pages is… | HTTPS | FTP ~ SMTP ~ UDP | HTTP over TLS.
+Q A MAC address is written in… | hexadecimal | decimal only ~ binary only ~ octal | E.g. 00:1A:2B:3C:4D:5E.
+Q DNS servers help a browser find… | the IP address of a domain | the user's password ~ the file size ~ the screen resolution | Name resolution.
+Q Packet switching is efficient because… | packets can take different routes | all data waits for one path ~ it needs a dedicated line ~ it never fails | Routes adapt.
+Q An IPv4 address like 192.168.1.10 has… | 4 octets | 6 octets ~ 8 octets ~ 2 octets | Four numbers.
+Q Port 80 is the default port for… | HTTP | HTTPS ~ SMTP ~ FTP | Unencrypted web traffic.
+Q Port 443 is commonly used for… | HTTPS | FTP ~ SMTP ~ DNS | Secure web traffic.
+Q A protocol is… | a set of rules for communication | a cable type ~ a computer brand ~ a virus | Rules for data exchange.
+# cybersecurity
+P Phishing tricks users into… | revealing personal information | updating antivirus ~ buying hardware ~ printing files | Threats. | Deception.
+P A trojan is malware that… | disguises itself as useful software | spreads only by cables ~ cleans viruses ~ speeds up PCs | Malware. | Disguise.
+P Ransomware… | encrypts files and demands payment | speeds up downloads ~ protects files ~ deletes adverts | Malware. | Extortion.
+P A worm spreads by… | copying itself across networks | being printed ~ user typing ~ powering off | Malware. | Self-replicating.
+P Software updates help security by… | fixing vulnerabilities | adding viruses ~ deleting files ~ slowing computers | Defence. | Patches.
+P Biometric authentication uses… | physical traits like fingerprints | passwords only ~ cookies ~ cables | Authentication. | Biometrics.
+P Spyware… | secretly collects user information | cleans the computer ~ blocks adverts ~ speeds up RAM | Malware. | Spying.
+P A backup protects against… | data loss | phishing only ~ slow internet ~ bright screens | Defence. | Recovery.
+P Public key encryption uses… | a public key and a private key | one shared key only ~ no keys ~ passwords only | Encryption. | Key pairs.
+P Shoulder surfing is… | watching someone enter a password | a sport ~ a firewall ~ encryption | Threat. | Observation.
+Q Which is a sign of a phishing email? | urgent request to click a link and log in | email from a known colleague with no links ~ a newsletter you subscribed to ~ a receipt for your purchase | Urgency and links are red flags.
+Q Antivirus software… | detects and removes malware | creates viruses ~ speeds up the internet ~ designs websites | It scans for threats.
+Q Multi-factor authentication makes accounts safer because… | a stolen password alone is not enough | it removes passwords ~ it shares passwords ~ it disables login | Extra proof is needed.
+Q A DDoS attack uses… | many computers to flood a server | one email ~ a USB stick only ~ a printer | Distributed denial of service.
+Q Encryption converts plaintext into… | ciphertext | binary only ~ HTML ~ images | Ciphertext is unreadable without a key.
+Q Pretending to be IT staff to get a password is… | social engineering | encryption ~ backup ~ patching | It manipulates people.
+Q A strong defence against brute-force attacks is… | locking accounts after failed attempts | short passwords ~ sharing passwords ~ disabling passwords | Limits stop guessing.
+Q Penetration testing is… | authorised testing to find security weaknesses | illegal hacking ~ installing games ~ printing reports | Ethical hackers test systems.
+# systems-development-life-cycle
+P The first stage of the SDLC is usually… | analysis (problem definition) | maintenance ~ testing ~ implementation | Stages. | Analysis.
+P Designing the user interface and data structures happens in the… | design stage | analysis stage ~ maintenance stage ~ evaluation | Stages. | Design.
+P Writing the code happens in the… | development (implementation) stage | analysis stage ~ feasibility stage ~ evaluation | Stages. | Coding.
+P Parallel running means… | running old and new systems together | switching off the old system immediately ~ testing in one branch ~ phasing in parts | Changeover. | Both run.
+P Phased changeover introduces… | the new system in parts | everything at once ~ only in one branch ~ never | Changeover. | Parts.
+P The waterfall model… | completes each stage before the next | repeats short cycles ~ skips testing ~ has no stages | Methods. | Sequential.
+P User documentation helps… | users operate the system | programmers only ~ hackers ~ printers | Documentation. | Users.
+P Interviews and questionnaires are used in… | fact-finding during analysis | coding ~ compiling ~ maintenance only | Analysis. | Fact-finding.
+P Evaluation checks whether… | the system meets its requirements | the code compiles ~ users type fast ~ the logo is nice | Stages. | Requirements.
+P A Gantt chart is used to… | plan project tasks over time | draw circuits ~ write SQL ~ design logos | Tools. | Scheduling.
+Q The technical documentation is mainly for… | programmers maintaining the system | end users only ~ customers' children ~ printers | It explains how the system works.
+Q Which changeover method is safest but most expensive? | parallel running | direct changeover ~ pilot ~ phased | Both systems run at once.
+Q A requirements specification lists… | what the system must do | the programmer's salary ~ the colour of computers ~ the office location | It defines needs.
+Q Agile development values… | working software and customer feedback | long documents only ~ no testing ~ fixed plans forever | Iterative feedback.
+Q Adaptive maintenance means changing software to… | suit new environments or needs | fix spelling ~ delete it ~ hide bugs | It adapts to change.
+Q Corrective maintenance means… | fixing bugs found after release | adding colours ~ changing hardware ~ writing manuals only | It corrects faults.
+Q A prototype is… | an early working model of a system | the final product ~ a user manual ~ a database | Prototypes gather feedback.
+Q Observation as a fact-finding method means… | watching users work with the current system | interviewing managers ~ reading code ~ testing software | It shows real practice.
+# artificial-intelligence-and-emerging-technologies
+P Artificial intelligence is… | computer systems performing tasks that need human-like intelligence | a type of cable ~ a database only ~ a printer | Meaning. | Intelligent tasks.
+P Machine learning systems improve by… | learning from data | rewriting hardware ~ turning off ~ deleting data | ML. | Data.
+P Unsupervised learning finds… | patterns in unlabelled data | labels given by humans ~ passwords ~ hardware faults only | ML. | Patterns.
+P Cloud computing provides… | on-demand computing resources over the internet | only local storage ~ printers ~ keyboards | Cloud. | On-demand.
+P A smart thermostat is an example of… | IoT | blockchain ~ a compiler ~ a database | IoT. | Connected device.
+P Bias in AI can come from… | biased training data | clean, balanced data ~ faster CPUs ~ bigger screens | Ethics. | Data bias.
+P Virtual reality creates… | an immersive simulated environment | paper printouts ~ sound only ~ spreadsheets | Tech. | Immersion.
+P Augmented reality… | overlays digital content on the real world | replaces the real world entirely ~ only plays music ~ prints images | Tech. | Overlay.
+P Robotics combines… | mechanical engineering and computing | only cooking ~ only farming ~ only music | Tech. | Robots.
+P Natural language processing helps computers to… | understand human language | cool down ~ print faster ~ store more files | AI. | Language.
+Q A chatbot that answers questions is an application of… | natural language processing | spreadsheets ~ compilers ~ operating systems only | It processes language.
+Q Training data for a supervised model must be… | labelled | random noise ~ encrypted only ~ deleted | Labels guide learning.
+Q Edge computing processes data… | close to where it is produced | only in distant data centres ~ never ~ on paper | Near the source.
+Q A drone delivering medical supplies is an example of… | emerging technology in logistics | spreadsheet software ~ a compiler ~ a database key | Drones are emerging tech.
+Q 5G networks offer… | faster speeds and lower latency | slower speeds ~ no wireless ~ only voice calls | Next-generation mobile.
+Q Cryptocurrencies like Bitcoin are based on… | blockchain | spreadsheets ~ HTML ~ printers | Blockchain records transactions.
+Q Automation may affect jobs by… | replacing some routine tasks | creating no change ~ banning computers ~ removing all jobs | Routine work is automated.
+Q Explaining how an AI made a decision supports… | transparency and trust | secrecy ~ bias ~ errors | Explainable AI builds trust.

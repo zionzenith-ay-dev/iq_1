@@ -1,0 +1,456 @@
+# safety-in-workshops
+P Which item protects your hands when handling hot metal? | leather gloves | sandals ~ a cap ~ a tie | Personal protective equipment. | Gloves protect hands.
+P A red circle with a line through it means… | something is not allowed | you must do something ~ first aid is here ~ a warning of danger | Prohibition sign. | Red circles prohibit.
+P A yellow triangle sign means… | warning of a hazard | safe exit ~ must wear goggles ~ no smoking | Warning signs. | Yellow triangles warn.
+P Why should you not wear loose clothing near machines? | It can get caught in moving parts | It gets dirty ~ It is hot ~ It looks bad | Entanglement. | Loose clothes can be pulled in.
+P What should you do first if a classmate is injured? | tell the teacher at once | hide it ~ carry on working ~ laugh | Report accidents. | Always report.
+P Which extinguisher should NOT be used on an electrical fire? | water | CO₂ ~ dry powder ~ none of them | Water conducts. | Water conducts electricity.
+P Ear defenders protect against… | loud noise | dust ~ sparks ~ chemicals | Hearing. | They reduce noise.
+P A dust mask protects your… | lungs | eyes ~ feet ~ hands | Breathing. | Masks filter dust.
+P Tools should be carried with… | sharp edges pointing down | blades pointing at people ~ points up ~ them swinging | Safe handling. | Points down is safe.
+P A workshop floor should be kept… | clean and free of spills | oily ~ cluttered with off-cuts ~ wet | Slips. | Clean floors prevent falls.
+Q Safety goggles protect your… | eyes | ears ~ feet ~ lungs | Goggles shield the eyes.
+Q Before using a workshop machine, you should… | get training and permission from the teacher | start it quickly ~ remove its guard ~ leave it running | Supervision.
+Q A green square sign with a white cross shows… | first aid | danger ~ no entry ~ wear a mask | Green signs show safe conditions such as first aid.
+Q Why must long hair be tied back near a drilling machine? | It could be caught in the drill | It gets wet ~ It blocks light ~ It is a fashion rule | Hair can be pulled into rotating parts.
+Q What should you do with an accident, however small? | report it to the teacher | ignore it ~ hide it ~ fix it yourself without telling | All accidents must be reported.
+Q Which shoes are safest in a workshop? | strong, closed shoes | slippers ~ sandals ~ bare feet | Closed shoes protect feet.
+Q Which extinguisher is suitable for an electrical fire? | carbon dioxide (CO₂) | water ~ wet sand only ~ foam always | CO₂ does not conduct electricity.
+Q Running in a workshop is dangerous because… | you may knock into tools or machines | it is boring ~ the floor is clean ~ it is too slow | Running causes accidents.
+# materials-and-their-uses
+P Aluminium is a… | non-ferrous metal | ferrous metal ~ plastic ~ ceramic | No iron. | Aluminium has no iron.
+P Which material is a good thermal insulator? | wood | copper ~ steel ~ aluminium | Poor heat conductor. | Wood insulates.
+P Glass is chosen for windows because it is… | transparent | flexible ~ magnetic ~ elastic | See through. | Glass lets light through.
+P Copper is used for electrical wires because it… | conducts electricity well | is cheap plastic ~ is magnetic ~ rusts easily | Conductivity. | Copper is a good conductor.
+P Which material is a ceramic? | porcelain | rubber ~ nylon ~ copper | Fired clay. | Porcelain is ceramic.
+P Rubber is used for car tyres because it is… | tough and elastic | brittle ~ transparent ~ magnetic | Grip and flexibility. | Rubber is elastic.
+P Which property means a material can be hammered into shape? | malleability | brittleness ~ transparency ~ elasticity | Hammering. | Malleable materials shape easily.
+P Which material is brittle? | glass | rubber ~ copper ~ leather | Breaks easily. | Glass shatters.
+P Which property describes a material that resists scratching? | hardness | elasticity ~ softness ~ ductility | Scratch test. | Hardness resists scratches.
+P Iron rusts because it is a… | ferrous metal | ceramic ~ plastic ~ rubber | Contains iron. | Ferrous metals rust.
+Q Which of these will be attracted to a magnet? | mild steel | copper ~ aluminium ~ plastic | Ferrous metals such as steel are magnetic.
+Q Which material conducts heat best? | copper | wood ~ plastic ~ rubber | Metals conduct heat.
+Q Which is a hardwood used in Nigeria? | mahogany | pine ~ plywood ~ PVC | Mahogany is a hardwood.
+Q Why are electrical plugs covered in plastic? | plastic is an electrical insulator | plastic conducts ~ plastic is magnetic ~ plastic is heavy | Plastic stops shocks.
+Q Bricks and tiles made from fired clay are… | ceramics | plastics ~ metals ~ textiles | Fired clay products are ceramics.
+Q The ability to be drawn into wire is… | ductility | brittleness ~ hardness ~ transparency | Ductile metals form wires.
+Q Which material is best for a raincoat? | PVC (plastic) | cotton ~ wool ~ paper | PVC is waterproof.
+Q Which material would make a good saucepan base? | stainless steel | glass ~ rubber ~ wood | Steel conducts heat and is strong.
+# technical-drawing-basics
+P Set squares are used to draw lines at… | 30°, 45°, 60° and 90° | any curve ~ only horizontal lines ~ circles | Triangle tools. | Set squares give fixed angles.
+P A protractor measures… | angles | lengths only ~ weight ~ temperature | Degrees. | Protractors measure angles.
+P Visible outlines are drawn with… | thick continuous lines | dashed lines ~ chain lines ~ dotted lines | Outlines. | Thick lines show visible edges.
+P A scale of 2:1 means the drawing is… | twice the real size | half the real size ~ the real size ~ ten times smaller | Enlargement. | 2:1 enlarges.
+P At scale 1:5, a 250 mm object is drawn… | 50 mm | 1,250 mm ~ 25 mm ~ 255 mm | Divide by 5. | 250 ÷ 5 = 50 mm.
+P The board used for technical drawing is the… | drawing board | chalkboard ~ notice board ~ keyboard | Base. | A drawing board.
+P Which pencil grade is best for fine construction lines? | 2H | 2B ~ 6B ~ HB only | Harder = lighter. | 2H makes thin light lines.
+P The box with the drawing title and name is the… | title block | border ~ margin ~ key | Bottom right. | The title block.
+P A French curve is used to draw… | irregular curves | straight lines ~ circles only ~ right angles | Curves. | French curves guide irregular curves.
+P Dividers are used to… | transfer measurements | draw horizontal lines ~ erase ~ shade | Two points. | Dividers step off distances.
+Q Which pencil grade is commonly used for general line work? | HB | 9H ~ 6B ~ 8B | Medium grade.
+Q Lines showing hidden edges are… | short dashes | thick continuous lines ~ chain lines ~ wavy lines | Dashed lines show hidden edges.
+Q At scale 1:10, a 500 mm table leg is drawn… | 50 mm | 5,000 mm ~ 5 mm ~ 510 mm | 500 ÷ 10 = 50 mm.
+Q A compass is used to draw… | circles and arcs | straight lines ~ angles only ~ letters | The compass draws circles.
+Q A long-dash–short-dash line shows… | a centre line | a hidden edge ~ an outline ~ a cutting plane only | Chain lines mark centres.
+Q A scale of 1:1 means the drawing is… | full size | half size ~ double size ~ ten times smaller | 1:1 is full size.
+Q Which pencil is softest and darkest? | 2B | 2H ~ H ~ 4H | B pencils are softer and darker.
+Q Which tool measures an angle of 75°? | protractor | T-square ~ ruler ~ compass | A protractor measures angles.
+# simple-tools-and-machines
+P A tenon saw is used for… | cutting accurate straight joints in wood | cutting metal ~ cutting curves in metal ~ drilling | Back saw. | It cuts joints in wood.
+P A coping saw is used to cut… | curves in wood | thick metal bars ~ glass ~ concrete | Thin blade. | Coping saws cut curves.
+P A mallet is used to strike… | chisels | nails into concrete ~ glass ~ screws | Wooden head. | Mallets drive chisels.
+P Mechanical advantage = | load ÷ effort | effort ÷ load ~ load × effort ~ load − effort | Formula. | MA = load ÷ effort.
+P A load of 600 N is lifted by 150 N effort. MA = | 4 | 450 ~ 0.25 ~ 750 | 600 ÷ 150. | MA = 4.
+P Velocity ratio = | distance moved by effort ÷ distance moved by load | load ÷ effort ~ effort ÷ load ~ work ÷ time | VR formula. | VR compares distances.
+P MA = 3 and VR = 4. Efficiency = | 75% | 133% ~ 12% ~ 7% | MA ÷ VR × 100. | 3 ÷ 4 × 100 = 75%.
+P A screwdriver is used to… | drive screws | cut wood ~ measure ~ mark metal | Turning. | It turns screws.
+P A G-clamp is used to… | hold work firmly | cut metal ~ drill holes ~ measure angles | Holding. | Clamps hold work.
+P Pliers are used to… | grip and bend wire | saw wood ~ draw circles ~ plane wood | Gripping. | Pliers grip.
+Q Which tool cuts thin sheet metal? | tin snips | tenon saw ~ mallet ~ plane | Shears.
+Q Which tool bores holes in wood by hand? | brace and bit | plane ~ mallet ~ try square | Boring.
+Q A load of 900 N is moved by an effort of 300 N. MA = | 3 | 600 ~ 0.33 ~ 1,200 | 900 ÷ 300 = 3.
+Q MA = 3 and VR = 5. Efficiency = | 60% | 15% ~ 167% ~ 8% | 3 ÷ 5 × 100 = 60%.
+Q Which tool removes nails from wood? | claw hammer (claw end) | try square ~ spirit level ~ scriber | The claw levers nails out.
+Q Which tool smooths and levels wood surfaces? | plane | hacksaw ~ pliers ~ scriber | A plane shaves wood smooth.
+Q Which tool drives nails into wood? | claw hammer | screwdriver ~ chisel ~ try square | A claw hammer drives and removes nails.
+Q Efficiency of a machine is always less than 100% because of… | friction | gravity only ~ colour ~ size | Friction wastes some energy.
+# electricity-basics
+P The unit of electric current is the… | ampere | volt ~ ohm ~ watt | A. | Current is in amperes.
+P The unit of voltage is the… | volt | ampere ~ ohm ~ joule | V. | Voltage is in volts.
+P Which is an insulator? | plastic | copper ~ aluminium ~ steel | Doesn’t conduct. | Plastic insulates.
+P In a parallel circuit, if one bulb blows, the others… | stay on | go off ~ get dimmer ~ explode | Separate branches. | Other branches still work.
+P A dry cell changes chemical energy into… | electrical energy | heat only ~ sound only ~ light only | Battery. | Chemical → electrical.
+P The device that measures current is an… | ammeter | voltmeter ~ thermometer ~ barometer | Amps. | An ammeter.
+P The device that measures voltage is a… | voltmeter | ammeter ~ speedometer ~ hygrometer | Volts. | A voltmeter.
+P Electric current is a flow of… | electrons (charge) | water ~ air ~ light | Moving charge. | Current is flowing charge.
+P Two cells joined in series give… | more voltage | less voltage ~ no voltage ~ the same voltage always | Adding. | Series cells add voltage.
+P Why should you not pull a plug out by its cable? | It can damage the wires | It makes it charge ~ It is faster ~ It is safer | Damage. | Pulling the cable damages it.
+Q A short circuit happens when current… | takes a path with very little resistance | stops completely ~ passes through a bulb ~ is measured | Bypass.
+Q A complete path for current is called a… | closed circuit | open circuit ~ short fuse ~ broken wire | Current flows only round a closed loop.
+Q In a series circuit with three bulbs, if one bulb blows… | all the bulbs go off | the others get brighter ~ only that bulb goes off ~ nothing happens | Series has only one path.
+Q Electrical power is measured in… | watts | volts ~ amperes ~ ohms | Power unit.
+Q Why must you never touch switches with wet hands? | water can conduct electricity to your body | water cools the switch ~ it rusts the switch at once ~ it makes the lamp dim | Wet skin makes shocks more likely.
+Q The unit of electrical resistance is the… | ohm | volt ~ ampere ~ watt | Resistance is in ohms.
+Q An ammeter is connected… | in series | in parallel ~ across the cell only ~ outside the circuit | Ammeters go in series.
+Q A voltmeter is connected… | in parallel | in series ~ outside the circuit ~ only to the switch | Voltmeters go across components.
+# maintenance
+P Maintenance done before a fault happens is… | preventive maintenance | corrective maintenance ~ breakdown repair ~ replacement | Before. | Preventive.
+P A blunt chisel should be… | sharpened | thrown at once ~ used harder ~ painted | Keep sharp. | Sharpen it.
+P Tools should be stored… | in a dry, tidy place | outside in the rain ~ on the floor ~ in water | Avoid rust. | Dry storage prevents rust.
+P Checking tyre pressure regularly is… | preventive maintenance | corrective maintenance ~ breakdown ~ overhaul only | Routine. | Routine checks prevent faults.
+P Why should machines be cleaned after use? | to remove dirt that causes wear | to make them heavier ~ to change colour ~ to make noise | Wear. | Dirt causes wear.
+P A logbook for a machine records… | maintenance done and faults | the owner’s birthday ~ jokes ~ prices of food | Records. | It tracks maintenance.
+P Lubricants reduce… | friction and wear | weight ~ colour ~ size | Oil and grease. | Lubricants reduce friction.
+P A cracked hammer handle should be… | replaced before use | used carefully ~ painted ~ ignored | Safety. | Replace damaged handles.
+P Greasing a bicycle’s wheel bearings helps them… | turn smoothly | rust faster ~ stop turning ~ get hot | Lubrication. | Grease reduces friction.
+P Corrective maintenance is done… | after a fault occurs | before buying ~ every second ~ never | After. | It fixes faults.
+Q Which of these is NOT a lubricant? | water | grease ~ engine oil ~ graphite | Water causes rust.
+Q Overhauling an engine means… | taking it apart, checking and repairing its parts | painting it ~ starting it ~ selling it | Full service.
+Q Ignoring maintenance can lead to… | breakdowns and accidents | longer tool life ~ lower costs ~ better safety | Neglect.
+Q Why are moving parts of machines oiled? | to reduce friction and wear | to make them slower ~ to make them rust ~ to add weight | Oil lets parts slide easily.
+Q Replacing a worn-out fan belt in a car is… | corrective maintenance | preventive maintenance only ~ designing ~ testing | Fixing a worn or failed part is corrective.
+Q Which is a sign that a machine needs attention? | unusual noise or vibration | quiet smooth running ~ clean surfaces ~ correct speed | Strange noises warn of faults.
+Q A blunt saw is dangerous because… | it needs more force and may slip | it is sharp ~ it is light ~ it is clean | Blunt tools slip.
+Q Rust on tools is prevented by keeping them… | dry and oiled | wet ~ in the sun all day ~ in salty water | Moisture causes rust.
+# wood-and-woodwork
+P Wood from broad-leaved trees is usually… | hardwood | softwood ~ plywood ~ metal | Broad leaves. | Hardwoods come from broad-leaved trees.
+P Pine is a… | softwood | hardwood ~ manufactured board ~ metal | Conifer. | Pine is softwood.
+P Seasoning timber removes… | moisture | colour ~ grain ~ knots | Drying. | It reduces moisture.
+P A butt joint is… | two pieces glued or nailed end to face | a joint with interlocking tails ~ a hole and a peg ~ a metal weld | Simplest. | Ends simply butt together.
+P Chipboard is made from… | wood chips and glue | solid logs ~ metal sheets ~ plastic only | Manufactured board. | Chips bonded with glue.
+P The pattern of fibres in wood is its… | grain | knot ~ ring ~ bark | Lines. | Grain is the fibre pattern.
+P Wood that is not seasoned may… | warp and crack | become stronger ~ turn into metal ~ never change | Shrinkage. | Unseasoned wood warps.
+P Termites damage wood by… | eating it | painting it ~ polishing it ~ drying it | Insects. | Termites eat wood.
+P A dovetail joint is often used in… | drawers | roof sheets ~ electric wires ~ glass panes | Strong corner. | Drawer corners use dovetails.
+P Obeche is a Nigerian… | light hardwood | metal ~ plastic ~ softwood from Europe | Local timber. | Obeche is a light hardwood.
+Q Which tool cuts a mortise (rectangular hole) in wood? | chisel | hacksaw ~ scriber ~ file | Chisels cut mortises.
+Q Air seasoning of timber is slower than… | kiln seasoning | sawing ~ planing ~ painting | Kilns dry faster.
+Q Hardboard and blockboard are examples of… | manufactured boards | natural hardwoods ~ metals ~ ceramics | They are man-made boards.
+Q A tool used to smooth curved wooden edges is a… | spokeshave | hacksaw ~ mallet ~ try square | Curves.
+Q Which wood is a softwood? | pine | iroko ~ mahogany ~ obeche | Pine comes from a conifer.
+Q Why are the layers in plywood glued with grain in alternate directions? | for strength and less warping | to make it heavier ~ for colour ~ to make it bend more | Cross-grain adds strength.
+Q A dark ring-shaped flaw where a branch grew is a… | knot | grain ~ veneer ~ joint | Knots are where branches were.
+Q Which is a manufactured board? | MDF | iroko ~ mahogany ~ obeche | MDF is medium-density fibreboard.
+# metals-and-metalwork
+P Metals that do not contain iron are… | non-ferrous | ferrous ~ alloys only ~ ceramics | No iron. | Non-ferrous.
+P Bronze is an alloy of copper and… | tin | zinc ~ iron ~ lead | Ancient alloy. | Copper + tin.
+P Steel is an alloy of iron and… | carbon | copper ~ tin ~ zinc | Small amount. | Iron + carbon.
+P Joining metals by melting them together is… | welding | riveting ~ screwing ~ gluing | Heat. | Welding fuses metals.
+P A file is used to… | smooth and shape metal | cut wood ~ mark lines ~ hold work | Abrasive teeth. | Files smooth metal.
+P A centre punch is used to… | mark the centre of a hole before drilling | cut metal ~ bend sheets ~ polish | Small dent. | It guides the drill.
+P Joining metal with a soft alloy that melts at low temperature is… | soldering | welding ~ forging ~ casting | Electronics. | Soldering uses solder.
+P Shaping hot metal by hammering is… | forging | casting ~ filing ~ painting | Blacksmith. | Forging.
+P Pouring molten metal into a mould is… | casting | forging ~ welding ~ riveting | Mould. | Casting.
+P Stainless steel resists rust because it contains… | chromium | carbon only ~ copper ~ lead | Alloying element. | Chromium protects.
+Q Cast iron is… | hard but brittle | soft and stretchy ~ non-ferrous ~ a plastic | Brittle.
+Q An alloy is… | a mixture of a metal with other elements | a pure metal ~ a type of plastic ~ a kind of wood | Alloys combine metals with other elements.
+Q Which tool smooths the edge of a metal plate? | file | tenon saw ~ plane ~ marking gauge | Files smooth metal edges.
+Q An anvil is used for… | supporting metal while it is hammered | cutting wood ~ measuring angles ~ painting | Forging.
+Q Aluminium is used for aircraft bodies because it is… | light and does not rust | heavy ~ magnetic ~ brittle | Aluminium is light and corrosion-resistant.
+Q Joining two metal sheets with a metal pin hammered flat is… | riveting | welding ~ casting ~ soldering | Rivets join sheets.
+Q Which tool marks lines on metal? | scriber | pencil ~ chalk ~ crayon | A scriber scratches fine lines.
+Q Food cans are made of steel coated with… | tin | lead ~ mercury ~ rust | Tin plate.
+# plastics-ceramics-and-rubber
+P Plastics that soften when heated and can be reshaped are… | thermoplastics | thermosets ~ ceramics ~ metals | Remouldable. | Thermoplastics.
+P Plastics that set hard and cannot be remoulded are… | thermosetting plastics | thermoplastics ~ rubbers ~ alloys | Permanent. | Thermosets.
+P Natural rubber comes from… | latex of the rubber tree | crude oil only ~ sand ~ iron ore | Tapped from trees. | Latex.
+P Ceramics are made by… | firing clay at high temperature | melting iron ~ weaving fibres ~ tapping trees | Kiln. | Fired clay.
+P Plastics are mostly made from… | crude oil | sand ~ clay ~ iron ore | Petrochemical. | Most plastics come from oil.
+P Which is a ceramic product? | a toilet basin | a car tyre ~ a PVC pipe ~ a nylon rope | Glazed clay. | Sanitary ware is ceramic.
+P Vulcanising rubber with sulfur makes it… | stronger and more durable | softer and stickier ~ transparent ~ magnetic | Cross-linking. | Vulcanised rubber is tougher.
+P A disadvantage of plastics is that they… | do not rot and pollute the environment | are heavy ~ conduct electricity ~ rust | Waste. | Plastic waste lasts long.
+P Electric switch covers are made of thermosetting plastic because it… | does not soften with heat | melts easily ~ conducts electricity ~ is elastic | Heat-resistant. | Thermosets resist heat.
+P Glass is made by melting sand with… | soda and limestone | iron and coal ~ wood ~ rubber | Raw materials. | Sand, soda and limestone.
+Q Rubber is a good electrical… | insulator | conductor ~ magnet ~ fuse | Stops current.
+Q Which product is made from a thermoplastic? | a plastic bottle | a ceramic tile ~ a clay brick ~ a glass cup | Bottles are thermoplastic.
+Q Which of these is made by firing clay in a kiln? | a clay pot | a plastic bucket ~ a rubber band ~ a steel nail | Fired clay pots are ceramics.
+Q Which property makes rubber suitable for erasers? | it is soft and flexible | it is hard ~ it is magnetic ~ it is transparent | Soft rubber rubs off pencil.
+Q Nylon is used to make… | ropes and fabrics | bricks ~ window glass ~ roof tiles | Nylon is strong and flexible.
+Q Which is a thermosetting plastic product? | an electric plug casing | a PVC bucket ~ a nylon rope ~ a plastic bag | Plug casings must not soften.
+Q Why are ceramics used for oven tiles? | they resist high temperatures | they are elastic ~ they are magnetic ~ they burn easily | Ceramics withstand heat.
+Q Recycling plastic bottles helps to… | reduce pollution | increase waste ~ make more oil spills ~ block drains | Recycling cuts plastic waste.
+# measuring-and-marking-out
+P A steel rule measures… | length | angles ~ weight ~ temperature | Straight measure. | Steel rules measure length.
+P A vernier caliper can measure to about… | 0.1 mm | 1 m ~ 10 cm ~ 1 km | Precision. | About 0.1 mm or better.
+P A marking knife is used to… | mark accurate cut lines on wood | cut metal sheets ~ measure angles ~ drill holes | Fine line. | It marks wood fibres.
+P Engineer’s blue (marking blue) is applied to metal to… | make scribed lines easy to see | stop rust ~ glue parts ~ polish | Contrast. | It shows lines clearly.
+P A spirit level checks if a surface is… | horizontal (level) | hot ~ heavy ~ smooth | Bubble. | It checks level.
+P Odd-leg calipers are used to… | mark lines parallel to an edge on metal | measure circles only ~ cut wood ~ drill | Metal gauge. | They scribe parallel lines.
+P Measuring from one fixed edge is called using a… | datum edge | random edge ~ curved edge ~ broken edge | Reference. | A datum gives accuracy.
+P A tape measure is best for… | long lengths | tiny diameters ~ angles ~ weights | Flexible. | Tapes measure long lengths.
+P A sliding bevel is used to mark… | angles other than 90° | circles ~ straight lengths only ~ weights | Adjustable. | It marks any angle.
+P Inside calipers measure… | internal diameters | external diameters only ~ weights ~ angles | Inside. | They measure bores.
+Q Which tool measures the thickness of a coin very accurately? | micrometer | tape measure ~ metre rule ~ try square | Micrometers measure small sizes.
+Q Which tool draws lines on wood for cutting? | pencil or marking knife | scriber only ~ centre punch ~ file | Wood is marked with a pencil or marking knife.
+Q A micrometer measures to about… | 0.01 mm | 1 mm ~ 1 cm ~ 0.5 mm | High precision.
+Q 1 metre is how many millimetres? | 1,000 | 100 ~ 10 ~ 10,000 | Units.
+Q Marking-out lines should be… | sharp and fine | thick and smudged ~ painted ~ in ink blots | Accuracy.
+Q A try square is used to check… | right angles | weights ~ temperatures ~ circles | Try squares check 90°.
+Q Which tool checks that a shelf is level? | spirit level | scriber ~ hacksaw ~ mallet | The bubble shows level.
+Q Before drilling metal, the hole centre is marked with a… | centre punch | marking gauge ~ chalk line ~ tape measure | A punch dent guides the drill.
+# orthographic-projection
+P The view from the side is the… | end (side) elevation | plan ~ front elevation ~ isometric view | Side. | End elevation.
+P How many main views are usually drawn in orthographic projection? | 3 | 1 ~ 2 ~ 6 | Front, side, plan. | Three views.
+P In first angle projection, the plan is drawn… | below the front view | above the front view ~ to the left only ~ nowhere | First angle. | Plan goes below.
+P Orthographic projection shows each view… | flat, without perspective | in 3D ~ in colour only ~ from far away | 2D. | Views are 2D.
+P Projection lines join… | matching points in different views | random points ~ the border ~ the title block | Alignment. | They align views.
+P The symbol of two circles and a cone in the title block shows the… | angle of projection | scale ~ date ~ material | Projection symbol. | It shows first or third angle.
+P A cylinder seen from the front is a… | rectangle | circle ~ triangle ~ hexagon | Side on. | A rectangle.
+P A cylinder seen from above (on its end) is a… | circle | rectangle ~ square ~ triangle | Plan. | A circle.
+P Third angle projection is common in… | the USA | only Nigeria ~ only Britain ~ nowhere | Regions. | It is used in the USA.
+P The front view is also called the… | front elevation | plan ~ end view ~ section | Name. | Front elevation.
+Q Looking straight down on an object gives the… | plan | front elevation ~ end elevation ~ isometric view | The plan is the top view.
+Q Centre lines in orthographic views are drawn as… | chain lines (long and short dashes) | thick continuous lines ~ zigzags ~ wavy lines | Symmetry.
+Q In third angle projection, the left end view is placed… | on the left of the front view | below the plan ~ on the right ~ above the front view | Drawn where you look from.
+Q How many views make up a standard orthographic drawing? | three | one ~ five ~ eight | Front, end and plan.
+Q The end (side) view shows an object’s… | height and depth | width only ~ colour ~ weight | Side view.
+Q A cube in orthographic projection shows each view as a… | square | circle ~ triangle ~ hexagon | Every face of a cube is a square.
+Q In first angle projection, the left end view is placed… | to the right of the front view | to the left of the front view ~ above the plan ~ below the plan | First angle places views opposite.
+Q Which view shows the height and width of an object? | front elevation | plan ~ title block ~ border | The front view shows height and width.
+# isometric-and-oblique-drawing
+P In isometric drawing, vertical lines stay… | vertical | at 45° ~ horizontal ~ curved | Upright. | Verticals stay vertical.
+P An isometric cube shows how many faces? | 3 | 1 ~ 2 ~ 6 | Pictorial. | Three faces are seen.
+P The face of an oblique drawing that is not distorted is the… | front face | top face ~ side face ~ back face | Front. | Front is true shape.
+P Cavalier oblique draws depth at… | full size | half size ~ quarter size ~ zero | Full depth. | Cavalier uses full depth.
+P The paper with a grid of 30° lines is… | isometric grid paper | graph paper ~ lined paper ~ tracing paper | Grid. | Isometric paper helps.
+P In isometric, all three axes are… | 120° apart | 90° apart ~ 45° apart ~ 60° apart | Equal angles. | 120° between axes.
+P Which drawing shows an object most like a photo? | perspective drawing | orthographic view ~ plan ~ section | Realism. | Perspective looks real.
+P In oblique drawing, circles on the front face are drawn as… | true circles | ellipses ~ squares ~ triangles | True front. | Front circles stay circles.
+P Isometric drawing is a type of… | pictorial drawing | orthographic projection ~ map ~ plan only | 3D picture. | Pictorial.
+P Cabinet oblique looks more realistic than cavalier because… | depth is halved | depth is doubled ~ it has no depth ~ it uses colour | Foreshortening. | Halving depth looks natural.
+Q Isometric drawing uses lines at… | 30° to the horizontal | 45° ~ 60° only ~ 90° only | Isometric axes rise at 30°.
+Q In isometric drawing, true lengths are measured along… | the three axes | any diagonal ~ curves only ~ hidden lines | Axes.
+Q An oblique drawing is best when the front has… | circles or curves | no features ~ only hidden lines ~ no edges | Front circles stay true circles.
+Q Which oblique drawing halves the depth? | cabinet | cavalier ~ isometric ~ orthographic | Cabinet uses half depth.
+Q Crating in pictorial drawing means… | drawing a box first and shaping inside it | adding colour ~ erasing lines ~ adding dimensions | Build from a box.
+Q Which tool helps draw 30° lines quickly? | 30°–60° set square | protractor only ~ compass ~ French curve | The 30°–60° set square gives 30° lines.
+Q Which oblique drawing keeps the depth full size? | cavalier | cabinet ~ isometric ~ perspective | Cavalier uses full depth.
+Q An isometric drawing shows the object… | in 3D, from a corner | from the front only ~ from above only ~ as a flat shape | Isometric is a 3D view.
+# lettering-lines-and-dimensioning
+P Hidden detail lines are… | thin dashed lines | thick continuous lines ~ chain lines ~ zigzag lines | Hidden. | Thin dashes.
+P Projection and construction lines are… | thin and light | thick and dark ~ chain lines ~ red | Faint. | Thin and light.
+P Lettering on drawings should be… | upright capitals of equal height | joined handwriting ~ tiny and random ~ in colour | Clarity. | Neat capitals.
+P Extension lines in dimensioning… | extend from the object to the dimension line | show hidden edges ~ show centres ~ cut through the object | Projection. | They extend from the feature.
+P A dimension should be shown… | once only | twice ~ on every view ~ never | Avoid repeats. | Each size once.
+P Cutting plane lines show… | where a section is taken | hidden edges ~ outlines ~ centres | Sectioning. | They mark the cut.
+P Hatching (diagonal lines) shows… | a cut surface in a section | hidden edges ~ centre lines ~ outline only | Sections. | Hatching shows cut material.
+P The diameter symbol is… | Ø | R ~ □ ~ ∠ | Circle with line. | Ø means diameter.
+P R before a number means… | radius | rotation ~ rectangle ~ right angle | Arc size. | R = radius.
+P The border on a drawing sheet is… | a thick line around the edge | a dashed line ~ a centre line ~ invisible | Frame. | It frames the sheet.
+Q Which pencil is best for outlines? | HB or H | 6B ~ 4H only ~ coloured pencil | HB gives a clear dark line.
+Q The lines used to show where a section is cut are… | cutting plane lines | hidden lines ~ border lines ~ hatching only | Cutting plane lines show the section.
+Q Dimensions on technical drawings are usually in… | millimetres | metres ~ centimetres only ~ inches | mm is the standard unit.
+Q Lettering on technical drawings is usually written in… | capital letters | joined handwriting ~ small letters only ~ code | Capitals are clearer.
+Q Where should dimensions be placed on a drawing? | outside the views where possible | inside every shape ~ in the title block ~ nowhere | Keep dimensions clear of the views.
+Q The symbol Ø 40 means… | a diameter of 40 mm | a radius of 40 mm ~ 40 holes ~ 40° | Ø stands for diameter.
+Q R15 on a drawing means… | radius 15 mm | 15 rows ~ 15 degrees ~ diameter 15 mm | R stands for radius.
+Q Diagonal hatching lines on a section show… | where material has been cut | hidden edges ~ centre lines ~ the border | Hatching marks cut surfaces.
+# plane-geometry-constructions
+P Bisecting a 60° angle gives… | 30° | 120° ~ 45° ~ 15° | Half. | 60 ÷ 2 = 30°.
+P To construct a 90° angle, you can bisect a… | straight line (180°) | 30° angle ~ circle ~ triangle | Half of 180. | 180 ÷ 2 = 90.
+P A regular pentagon has how many sides? | 5 | 6 ~ 4 ~ 8 | Penta. | Five sides.
+P A perpendicular line meets another at… | 90° | 45° ~ 60° ~ 180° | Right angle. | 90°.
+P The interior angles of a triangle add up to… | 180° | 360° ~ 90° ~ 270° | Triangle sum. | 180°.
+P Each interior angle of an equilateral triangle is… | 60° | 90° ~ 45° ~ 120° | Equal angles. | 180 ÷ 3 = 60°.
+P A line from the centre to the edge of a circle is the… | radius | diameter ~ chord ~ tangent | Half the diameter. | Radius.
+P A line touching a circle at one point is a… | tangent | radius ~ chord ~ diameter | Touches. | Tangent.
+P Each exterior angle of a regular hexagon is… | 60° | 120° ~ 90° ~ 45° | 360 ÷ 6. | 60°.
+P Bisecting a 120° angle gives… | 60° | 30° ~ 240° ~ 90° | Half. | 60°.
+Q Bisecting a 30° angle gives… | 15° | 60° ~ 45° ~ 10° | 30 ÷ 2 = 15°.
+Q An octagon has how many sides? | 8 | 6 ~ 7 ~ 10 | Octa = eight.
+Q The perpendicular bisector of a line… | cuts it in half at 90° | doubles its length ~ is parallel to it ~ is a curve | It halves the line at a right angle.
+Q An angle less than 90° is… | acute | obtuse ~ reflex ~ right | Acute.
+Q The main tools for geometric constructions are a compass and a… | straight edge (ruler) | protractor only ~ calculator ~ set of paints | Compass and straight edge.
+Q Each interior angle of a regular hexagon is… | 120° | 60° ~ 90° ~ 108° | (6 − 2) × 180 ÷ 6 = 120°.
+Q A line across a circle through its centre is the… | diameter | radius ~ tangent ~ arc | The diameter passes through the centre.
+Q Stepping the radius around a circle six times constructs a regular… | hexagon | pentagon ~ octagon ~ square | Six radius steps form a hexagon.
+# simple-machines-levers-and-pulleys
+P In a first-class lever, the fulcrum is… | between the effort and the load | at one end ~ beyond the load ~ nowhere | See-saw. | Fulcrum in the middle.
+P A pair of tweezers is a ___ lever. | third-class | first-class ~ second-class ~ fourth-class | Effort in the middle. | Third-class.
+P A single fixed pulley changes the… | direction of the force | size of the load ~ weight of the rope ~ colour | Pull down to lift up. | It changes direction.
+P A block and tackle with 4 rope sections has a VR of… | 4 | 2 ~ 8 ~ 1 | Count sections. | VR = 4.
+P A screw is an inclined plane… | wrapped around a cylinder | bent into a circle ~ cut in half ~ made of rubber | Thread. | A spiral ramp.
+P A lever lifts 500 N with 125 N effort. MA = | 4 | 375 ~ 0.25 ~ 625 | 500 ÷ 125. | 4.
+P In a second-class lever, the load is… | between the fulcrum and the effort | at the fulcrum ~ beyond the effort ~ absent | Wheelbarrow. | Load in the middle.
+P Moving the fulcrum closer to the load makes lifting… | easier | harder ~ impossible ~ the same | Longer effort arm. | Easier.
+P A ramp reduces the effort needed but increases the… | distance moved | load weight ~ friction to zero ~ height | Trade-off. | Effort moves further.
+P Efficiency = | MA ÷ VR × 100% | VR ÷ MA × 100% ~ MA × VR ~ load × effort | Formula. | MA ÷ VR × 100.
+Q A bottle opener is a ___ lever. | second-class | first-class ~ third-class ~ fourth-class | The load is between the fulcrum and effort.
+Q A load of 1,200 N is lifted with 300 N effort. MA = | 4 | 3 ~ 900 ~ 1,500 | 1,200 ÷ 300.
+Q In a third-class lever, the effort is… | between the fulcrum and the load | at the fulcrum ~ beyond the load ~ absent | e.g. a fishing rod.
+Q A sloping plank used to roll drums onto a lorry is an… | inclined plane | pulley ~ gear ~ wedge only | A ramp is an inclined plane.
+Q A simple machine helps us to… | do work more easily | create energy ~ stop all friction ~ avoid work | Machines make work easier.
+Q A see-saw is a ___ lever. | first-class | second-class ~ third-class ~ fourth-class | Its fulcrum is in the middle.
+Q A pulley system with VR 4 and MA 3 has efficiency… | 75% | 133% ~ 12% ~ 25% | 3 ÷ 4 × 100 = 75%.
+Q A pair of scissors is two ___ levers. | first-class | second-class ~ third-class ~ fourth-class | The pivot is between blade and handle.
+# gears-belts-and-mechanisms
+P When a small gear drives a large gear, the large gear turns… | more slowly | faster ~ at the same speed ~ backwards only | Ratio. | Large gears turn slower.
+P An idler gear between two gears makes them turn… | in the same direction | in opposite directions ~ faster ~ stop | Middle gear. | It keeps direction the same.
+P Driver 15 teeth, driven 45 teeth. Ratio = | 3:1 | 1:3 ~ 60:1 ~ 30:1 | Driven ÷ driver. | 45 ÷ 15 = 3.
+P A cam and follower change rotary motion into… | reciprocating motion | rotary motion only ~ no motion ~ oscillating light | Up and down. | The follower moves up and down.
+P A chain and sprocket is used on a… | bicycle | glass window ~ chair ~ book | Transmission. | Bicycles use chains.
+P Belt drives can slip if they are… | too loose | too tight only ~ new ~ clean | Tension. | Loose belts slip.
+P A crank and slider changes rotary motion to… | reciprocating motion | oscillating motion only ~ no motion ~ sound | Pistons. | Like a car engine.
+P The four types of motion are rotary, linear, reciprocating and… | oscillating | magnetic ~ electric ~ thermal | Swinging. | Oscillating.
+P A worm gear gives a… | large speed reduction | large speed increase ~ no change ~ reverse light | Worm and wheel. | Big reduction.
+P Bevel gears change the direction of rotation by… | 90° | 180° ~ 45° only ~ 0° | Angled teeth. | They turn corners at 90°.
+Q A bicycle transfers motion from the pedals to the wheel using a… | chain and sprockets | belt and pulley ~ rack and pinion ~ cam | Chains drive bicycles.
+Q Driver 10 teeth, driven 30 teeth. The driven gear turns… | 3 times slower | 3 times faster ~ at the same speed ~ 30 times slower | Ratio 3:1 slows it down.
+Q Driver 20 teeth, driven 80 teeth. Gear ratio = | 4:1 | 1:4 ~ 100:1 ~ 60:1 | 80 ÷ 20 = 4.
+Q A swinging pendulum shows… | oscillating motion | rotary motion ~ linear motion ~ reciprocating motion | It swings back and forth.
+Q A ratchet lets a wheel turn… | in one direction only | in both directions ~ not at all ~ in a straight line | One-way.
+Q Which mechanism changes rotary motion into up-and-down motion? | cam and follower | belt and pulley ~ chain drive ~ spur gears | The cam pushes the follower up and down.
+Q If a driver gear turns 60 rpm and the ratio is 3:1, the driven gear turns at… | 20 rpm | 180 rpm ~ 63 rpm ~ 57 rpm | 60 ÷ 3 = 20 rpm.
+Q Motion in a straight line is… | linear | rotary ~ oscillating ~ reciprocating | Linear means straight-line.
+# electronics-components
+P A resistor is used to… | limit current | store charge ~ make light ~ amplify sound only | Opposes current. | Resistors limit current.
+P LED stands for… | light-emitting diode | low energy device ~ large electric display ~ light energy driver | Acronym. | Light-emitting diode.
+P A thermistor’s resistance changes with… | temperature | light ~ sound ~ magnetism | Thermal. | Temperature-sensitive.
+P The coloured bands on a resistor show its… | resistance value | voltage ~ current ~ age | Colour code. | Bands give the value.
+P A buzzer changes electrical energy into… | sound | light ~ heat only ~ motion only | Output. | Buzzers make sound.
+P A variable resistor can be used to… | change the brightness of a lamp | store charge ~ convert AC ~ detect light only | Adjustable. | It varies current.
+P An LED must be connected… | the right way round | either way ~ only in parallel ~ without a resistor always | Polarity. | Diodes conduct one way.
+P The longer leg of an LED is the… | anode (+) | cathode (−) ~ earth ~ base | Polarity. | Long leg = positive.
+P A capacitor’s value is measured in… | farads | ohms ~ amperes ~ volts | Unit. | Farads (μF).
+P A transistor has three legs: base, collector and… | emitter | anode ~ cathode ~ gate only | Names. | Emitter.
+Q A diode’s arrow symbol points in the direction of… | conventional current | electron flow always ~ the battery’s negative ~ nowhere | Allowed direction.
+Q At the same voltage, a 100 µF capacitor stores ___ than a 10 µF capacitor. | more charge | less charge ~ no charge ~ the same charge | Q = CV.
+Q A common thermistor’s resistance falls when… | temperature rises | light falls ~ it is cooled ~ current stops | NTC thermistor.
+Q Which component changes resistance with light? | LDR | thermistor ~ diode ~ capacitor | Light-dependent resistor.
+Q A buzzer is an example of an… | output device | input device ~ power supply ~ conductor only | Buzzers give an output.
+Q Which component would you use to sense temperature? | thermistor | LDR ~ LED ~ buzzer | Thermistors respond to heat.
+Q Which component gives out light? | LED | resistor ~ capacitor ~ thermistor | LEDs emit light.
+Q A resistor is often placed in series with an LED to… | protect it from too much current | make it brighter forever ~ store energy ~ make noise | The resistor limits current.
+# series-and-parallel-circuits
+P In a parallel circuit, the voltage across each branch is… | the same | different ~ zero ~ doubled | Branches. | Each branch gets full voltage.
+P In a series circuit, the current is… | the same everywhere | different in each part ~ zero ~ highest at the end | One path. | Same current throughout.
+P Ohm’s law is… | V = IR | P = IV only ~ I = VR ~ R = VI | Formula. | Voltage = current × resistance.
+P I = 2 A and R = 6 Ω. V = | 12 V | 3 V ~ 8 V ~ 4 V | V = IR. | 2 × 6 = 12 V.
+P Resistors of 4 Ω and 6 Ω in series total… | 10 Ω | 2.4 Ω ~ 24 Ω ~ 2 Ω | Add. | 4 + 6 = 10 Ω.
+P Two 6 Ω resistors in parallel give… | 3 Ω | 12 Ω ~ 6 Ω ~ 36 Ω | Equal resistors halve. | 6 ÷ 2 = 3 Ω.
+P Adding more bulbs in series makes each bulb… | dimmer | brighter ~ the same ~ explode | Shared voltage. | They get dimmer.
+P Adding more bulbs in parallel… | keeps each bulb equally bright | makes them all dimmer ~ switches them off ~ breaks the battery | Full voltage. | Brightness stays the same.
+P V = 12 V and I = 3 A. R = | 4 Ω | 36 Ω ~ 9 Ω ~ 15 Ω | R = V ÷ I. | 12 ÷ 3 = 4 Ω.
+P Christmas lights where one broken bulb stops all are wired in… | series | parallel ~ neither ~ both | One path. | Series.
+Q Houses are wired in parallel so that… | each appliance can be switched on independently | all lights go off together ~ current is lower ~ fuses are not needed | Parallel branches work independently.
+Q In a series circuit with two bulbs, if one bulb blows… | the other goes off | the other gets brighter ~ nothing changes ~ the battery charges | Series has one path.
+Q V = 12 V and R = 4 Ω. I = | 3 A | 48 A ~ 8 A ~ 16 A | 12 ÷ 4.
+Q Resistors of 3 Ω and 9 Ω in series total… | 12 Ω | 27 Ω ~ 6 Ω ~ 2.25 Ω | 3 + 9 = 12 Ω.
+Q I = 4 A and R = 5 Ω. V = | 20 V | 9 V ~ 1.25 V ~ 1 V | V = IR = 4 × 5 = 20 V.
+Q V = 10 V and I = 5 A. R = | 2 Ω | 50 Ω ~ 15 Ω ~ 5 Ω | 10 ÷ 5.
+Q Two 10 Ω resistors in parallel give… | 5 Ω | 20 Ω ~ 10 Ω ~ 100 Ω | Equal parallel resistors halve: 5 Ω.
+Q Ammeter readings in different places of a series circuit are… | the same | all different ~ always zero ~ doubled each time | Series current is the same everywhere.
+# household-electrical-wiring-and-safety
+P The neutral wire is coloured… | blue | brown ~ green and yellow ~ red | Colour code. | Neutral = blue.
+P The earth wire protects users by… | carrying fault current safely to the ground | making appliances work ~ storing charge ~ increasing voltage | Safety. | It carries fault current away.
+P A fuse is connected in the… | live wire | neutral wire ~ earth wire ~ outside the plug | Live side. | Fuses go in the live wire.
+P A circuit breaker… | switches off automatically when there is a fault | stores electricity ~ increases current ~ makes light | Automatic. | It trips on faults.
+P Mains voltage in Nigeria is about… | 230 V | 12 V ~ 1,000 V ~ 9 V | Supply. | About 230 V.
+P If someone is being electrocuted, you should first… | switch off the power supply | grab them with bare hands ~ pour water on them ~ shout only | Safety first. | Cut the power first.
+P A 13 A fuse should be used for… | high-power appliances such as heaters | a small lamp ~ a phone charger only ~ nothing | Rating. | High-power needs higher fuse rating.
+P Damaged cables should be… | replaced, not taped up | used carefully ~ hidden ~ wet | Safety. | Replace damaged cables.
+P The meter that records electricity used in a home is the… | energy meter (kWh meter) | voltmeter ~ thermometer ~ odometer | Billing. | It records kWh.
+P Electrical energy used is measured in… | kilowatt-hours | volts ~ amps ~ ohms | Units of billing. | kWh.
+Q Why do metal-cased appliances have an earth wire? | to prevent electric shock if a fault occurs | to make them heavier ~ to use less power ~ to save money | Earth carries fault current away.
+Q A fuse protects a circuit by… | melting when too much current flows | increasing the current ~ storing charge ~ cooling the wire | The fuse wire melts and breaks the circuit.
+Q Overloading a socket with many plugs can cause… | a fire | lower bills ~ brighter lights ~ nothing | Too much current overheats wires.
+Q A plug should be removed from a socket by… | holding the plug itself | pulling the cable ~ using wet hands ~ kicking it | Safe handling.
+Q Which wire carries the current to the appliance? | live | earth ~ neutral only ~ none | The live wire brings the current in.
+Q The wire that completes the circuit back to the supply is the… | neutral | earth ~ fuse ~ live only | Neutral returns current.
+Q Which device trips automatically when current is too high? | circuit breaker | ammeter ~ switch only ~ bulb | Circuit breakers trip on overload.
+Q Electricity bills are based on energy used in… | kilowatt-hours (kWh) | volts ~ ohms ~ newtons | Energy is billed in kWh.
+# energy-sources-and-technology
+P Hydroelectric power uses… | flowing water | burning coal ~ sunlight only ~ wind only | Dams. | Water turns turbines.
+P Wind turbines change wind energy into… | electrical energy | chemical energy ~ nuclear energy ~ sound only | Output. | Wind → electricity.
+P Coal, oil and gas are called… | fossil fuels | renewable fuels ~ biofuels only ~ nuclear fuels | Ancient remains. | Fossil fuels.
+P A disadvantage of solar power is that it… | does not work well at night | causes air pollution ~ runs out ~ is very noisy | Sunlight. | No sun at night.
+P Biogas is mostly… | methane | oxygen ~ nitrogen ~ helium | Gas. | Biogas is mainly methane.
+P Shiroro Dam is in… | Niger State | Lagos State ~ Kano State ~ Rivers State | Hydro. | Shiroro is in Niger State.
+P Nigeria’s crude oil is mainly found in the… | Niger Delta | Sahel ~ Jos Plateau ~ Sokoto Basin only | Oil region. | The Niger Delta.
+P Energy efficiency means… | getting the same job done with less energy | wasting energy ~ using more fuel ~ switching everything on | Saving. | Less energy for the same task.
+P An inverter stores energy in… | batteries | the wall ~ the air ~ water | Backup. | Inverters charge batteries.
+P Fossil fuels are non-renewable because they… | take millions of years to form | grow every year ~ come from the Sun daily ~ never run out | Formation. | They form very slowly.
+Q A solar water heater changes sunlight into… | heat | sound ~ chemical energy ~ motion only | It heats water directly.
+Q Kainji, Jebba and ___ are hydroelectric dams in Nigeria. | Shiroro | Ajaokuta ~ Onitsha ~ Badagry | Niger River dams.
+Q Which of these is non-renewable? | crude oil | wind ~ sunlight ~ flowing water | Oil takes millions of years to form.
+Q Biogas can be made from… | animal dung and food waste | sand ~ stones ~ glass | Rotting organic waste makes biogas.
+Q Which energy source comes from heat inside the Earth? | geothermal | solar ~ wind ~ tidal | Geothermal uses the Earth's heat.
+Q Which energy source causes the least air pollution? | solar | coal ~ diesel ~ kerosene | Solar panels burn nothing.
+Q Coal in Nigeria is mainly mined in… | Enugu | Lagos ~ Kano ~ Sokoto | Enugu is the Coal City.
+Q Why is energy saving important? | it reduces cost and pollution | it wastes money ~ it causes blackouts ~ it increases pollution | Saving energy saves money and the environment.
+# building-construction-basics
+P Cement mixed with sand and water makes… | mortar | glass ~ steel ~ timber | Joining blocks. | Mortar.
+P Cement, sand, gravel and water make… | concrete | mortar only ~ plaster only ~ paint | With aggregate. | Concrete.
+P The horizontal beam over a door or window is a… | lintel | foundation ~ rafter ~ slab | Above openings. | A lintel.
+P The sloping timbers that support a roof are… | rafters | lintels ~ foundations ~ joists only | Roof frame. | Rafters.
+P A damp-proof course (DPC) stops… | moisture rising up walls | sunlight ~ wind ~ noise | Damp. | It blocks rising damp.
+P Checking that a wall is vertical uses a… | plumb line (or spirit level) | tape only ~ hacksaw ~ mallet | Vertical. | A plumb line.
+P Sandcrete blocks are made from… | cement, sand and water | clay and straw ~ wood ~ glass | Local blocks. | Cement, sand and water.
+P The first stage of building a house is… | site clearing and setting out | roofing ~ painting ~ tiling | Order. | Clear and set out first.
+P A plan drawn by an architect shows… | the layout of rooms | the price of cement ~ the weather ~ the owner’s family | Design. | It shows the layout.
+P Concrete hardens through a process called… | curing (setting) | melting ~ evaporating ~ rusting | Hydration. | It cures.
+Q Clay soil needs deeper foundations because it… | swells and shrinks with water | is too hard ~ is magnetic ~ is waterproof | Ground movement.
+Q Concrete is strong in… | compression | tension only ~ bending only ~ nothing | Concrete resists squashing.
+Q Which material is used for roofing sheets? | aluminium or corrugated iron | glass only ~ paper ~ clay bricks | Metal sheets make roofs.
+Q Sand in concrete and mortar is called… | fine aggregate | coarse aggregate ~ binder ~ reinforcement | Sand is fine aggregate.
+Q Which tool spreads mortar when laying blocks? | trowel | hacksaw ~ scriber ~ chisel | Masons use a trowel.
+Q Which tool checks that a wall is truly vertical? | plumb bob | hacksaw ~ scriber ~ chisel | A plumb bob hangs straight down.
+Q Laying blocks in an overlapping pattern is called… | bonding | plastering ~ curing ~ rendering | Stronger walls.
+Q The damp-proof course in a wall prevents… | rising damp | wind ~ heat ~ termites only | It blocks moisture rising from the ground.
+# design-process
+P The first stage of the design process is… | identifying a need or problem | painting ~ selling ~ testing | Start. | Identify the need.
+P Research in the design process means… | finding information about the problem and users | guessing ~ skipping steps ~ copying a product exactly | Investigation. | Gather information.
+P The person a product is designed for is the… | user (client) | designer ~ manufacturer ~ competitor | End user. | The user.
+P A model or first working version is a… | prototype | specification ~ brief ~ sketch | Test version. | Prototype.
+P Choosing the best idea from several sketches is… | selecting (developing) a solution | ignoring ideas ~ selling ~ guessing | Choice. | Select the best.
+P Testing a product checks whether it… | meets the specification | looks expensive ~ is heavy ~ is new | Evaluation. | Does it meet requirements?
+P Ergonomics is about designing products to… | suit the human body | look shiny ~ cost more ~ use more material | Comfort. | Fit people.
+P Anthropometric data gives… | measurements of the human body | weather data ~ prices ~ material costs | Body sizes. | Human measurements.
+P A working drawing shows… | full details and dimensions for making | quick rough ideas ~ only colours ~ advertising | Manufacture. | Full details for making.
+P Modifying a design after testing is… | improving the design | ignoring results ~ starting a new problem ~ selling | Iteration. | Improve after testing.
+Q Who is the main person to consider when designing a product? | the user | the competitor ~ the shop ~ the cleaner only | Products are designed for users.
+Q Looking at existing products to get ideas is… | product analysis | evaluation only ~ manufacturing ~ marketing | Analysing products informs design.
+Q Why do designers make prototypes? | to test ideas before final production | to sell straight away ~ to waste material ~ to avoid testing | Prototypes reveal problems early.
+Q Checking a finished product against the specification is… | evaluation | research ~ sketching ~ brief writing | Evaluation compares with the specification.
+Q Producing several possible solutions is called… | generating ideas | evaluating ~ selling ~ packaging | Designers generate many ideas.
+Q A product made cheaply in very large numbers uses… | mass production | one-off production ~ hand carving only ~ no production | Volume.
+Q Designing a chair to fit the body comfortably is about… | ergonomics | aesthetics only ~ cost ~ marketing | Ergonomics fits products to people.
+Q What a product is meant to do is its… | function | aesthetics ~ colour ~ price | Function is its purpose.
+# finishing-and-surface-treatment
+P Sandpaper is graded by… | grit size | colour ~ weight ~ length | Coarse to fine. | Grit numbers.
+P Paint protects wood from… | moisture and decay | light only ~ sound ~ magnets | Barrier. | It keeps out moisture.
+P French polish is a finish made from… | shellac | cement ~ engine oil ~ water | Traditional. | Shellac.
+P Wood stain is used to… | change the colour of wood | glue joints ~ cut wood ~ season timber | Colour. | Stains colour wood.
+P Before varnishing, wood should be… | sanded smooth and dust-free | wet ~ oily ~ painted black | Preparation. | Smooth, clean surfaces.
+P Galvanising coats steel with… | zinc | chrome ~ gold ~ paint only | Rust protection. | Zinc.
+P A primer is applied to… | prepare a surface for paint | remove paint ~ cut metal ~ season wood | First coat. | Primer helps paint stick.
+P Polishing metal makes it… | shiny and smooth | rough ~ rusty ~ dull | Finish. | Shiny.
+P Emery cloth is used to… | smooth metal | smooth glass only ~ paint wood ~ glue | Abrasive. | It smooths metal.
+P Wax polish on wood gives… | a soft shine | rust ~ a rough surface ~ a sticky finish | Finish. | A gentle shine.
+Q Smoothing wood before finishing uses… | sandpaper | a hacksaw ~ a scriber ~ a vice | Sandpaper smooths wood.
+Q Which finish adds colour while letting the grain show? | wood stain | primer ~ emery ~ grease | Stain colours but shows grain.
+Q Why is paint applied to iron gates? | to stop rust | to make them heavier ~ to blunt them ~ to make them magnetic | Paint keeps out air and water.
+Q Timber preservatives protect wood against… | rot and insects | sunlight only ~ magnets ~ heat only | Preservatives stop decay and termites.
+Q Paint is applied in thin coats so that it… | dries evenly without runs | stays wet ~ peels quickly ~ wastes paint | Even finish.
+Q Which finish protects steel by covering it with zinc? | galvanising | varnishing ~ waxing ~ French polishing | Galvanising adds zinc.
+Q Why is a primer applied before paint? | to help paint stick | to remove paint ~ to cut metal ~ to season wood | Primer improves adhesion.
+Q Which abrasive is used on metal? | emery cloth | varnish ~ wax ~ wood stain | Emery cloth smooths metal.
+# technology-and-society
+P Local blacksmithing is an example of… | indigenous technology | imported technology only ~ space technology ~ nuclear technology | Local skill. | Traditional technology.
+P A disadvantage of technology can be… | job losses through automation | better communication ~ faster travel ~ improved health care | Negative effect. | Machines can replace jobs.
+P E-waste can harm the environment because it contains… | toxic metals like lead | only paper ~ only water ~ sugar | Hazardous. | Lead and mercury are toxic.
+P Mobile money is an example of technology in… | banking | farming only ~ fishing only ~ weaving | Finance. | It changes banking.
+P Gas flaring wastes gas and causes… | air pollution | clean air ~ more rain ~ less heat | Burning. | It pollutes air.
+P Technology transfer means… | moving technology and skills from one place to another | banning technology ~ destroying machines ~ selling land | Sharing. | Spreading know-how.
+P Which is a benefit of technology in health? | better diagnosis and treatment | more disease ~ fewer doctors ~ dirtier hospitals | Medicine. | Better care.
+P Recycling e-waste helps to… | recover materials and reduce pollution | increase pollution ~ waste metals ~ make phones heavier | Circular economy. | Recover and protect.
+P Local soap making from palm oil is… | indigenous technology | imported technology ~ space technology ~ robotics | Local. | Traditional craft.
+P Too much screen time can affect… | health and sleep | nothing ~ only weather ~ only plants | Wellbeing. | It can harm health.
+Q Mobile phones have made communication… | faster | slower ~ impossible ~ only by letter | Speed.
+Q Solar street lights improve… | lighting and safety at night | fishing ~ soil fertility ~ cooking | Public lighting.
+Q Which shows technology improving farming? | tractors and irrigation pumps | hoes only ~ hand weeding only ~ no tools | Machines increase farm output.
+Q Computers in banks have made transactions… | faster and more accurate | slower ~ impossible ~ illegal | Efficiency.
+Q A negative effect of technology on the environment is… | pollution | better medicine ~ faster travel ~ easier learning | Factories and vehicles pollute.
+Q Which helps reduce e-waste? | repairing and recycling devices | throwing phones in rivers ~ burning cables ~ buying new phones every month | Repair and recycle.
+Q Using phones to pay for goods is an example of… | mobile money | barter ~ weaving ~ smithing | Mobile money uses phones to pay.
+Q Developing local technology helps Nigeria to… | depend less on imports | import more ~ lose skills ~ close factories | Local technology builds self-reliance.

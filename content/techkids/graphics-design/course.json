@@ -1,0 +1,482 @@
+{
+  "slug": "graphics-design",
+  "title": "Graphics Design",
+  "status": "full",
+  "coming_later": [
+    "Interactive labs in the browser with automatic checks",
+    "Projects with rubric review and portfolio",
+    "Verifiable course certificate"
+  ],
+  "modules": [
+    {
+      "code": "design-principles",
+      "title": "Design principles",
+      "summary": "Balance, contrast, alignment, repetition and white space.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Five principles",
+          "body": [
+            "Balance: spread visual weight so a design does not feel lopsided (symmetrical or asymmetrical). Contrast: make important things stand out with size, colour or weight.",
+            "Alignment: line elements up along shared edges. Repetition: reuse colours, fonts and shapes so a design feels unified. White space: empty space around elements gives them room to breathe."
+          ]
+        },
+        {
+          "heading": "Hierarchy",
+          "body": [
+            "Decide what the viewer should see first, second and third. Make the first thing biggest or boldest.",
+            "Squint at your design: whatever you still see clearly is what stands out most."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Fix a cluttered flyer",
+        "steps": [
+          "Take a busy flyer (from the lesson or your own).",
+          "Choose the single most important message and make it the largest element.",
+          "Align all text to one edge and remove anything that does not help.",
+          "Add white space around the main message and compare before and after."
+        ],
+        "check": "The new flyer has one clear main message, aligned text, more white space and fewer elements than the original."
+      },
+      "quiz": [
+        {
+          "q": "Which principle makes important elements stand out?",
+          "options": [
+            "Repetition",
+            "Contrast",
+            "Alignment",
+            "Balance"
+          ],
+          "answer": 1,
+          "explain": "Contrast in size or colour draws the eye."
+        },
+        {
+          "q": "Empty space around elements is called…",
+          "options": [
+            "Black space",
+            "White space",
+            "Margin of error",
+            "Gradient"
+          ],
+          "answer": 1,
+          "explain": "White space (negative space) gives elements room."
+        },
+        {
+          "q": "Using the same fonts and colours throughout a design is…",
+          "options": [
+            "Repetition",
+            "Contrast",
+            "Hierarchy",
+            "Cropping"
+          ],
+          "answer": 0,
+          "explain": "Repetition creates unity."
+        }
+      ]
+    },
+    {
+      "code": "colour-theory",
+      "title": "Colour theory",
+      "summary": "The colour wheel, palettes and colour meaning.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "The colour wheel",
+          "body": [
+            "Primary colours (red, yellow, blue) mix into secondary colours (orange, green, purple). On screens, colours are made from red, green and blue light (RGB) and written as hex codes like #1E88E5.",
+            "Complementary colours sit opposite on the wheel (blue and orange) and create strong contrast. Analogous colours sit side by side (blue, teal, green) and feel calm."
+          ]
+        },
+        {
+          "heading": "Palettes and meaning",
+          "body": [
+            "A simple palette has one main colour, one or two supporting colours and a neutral (white, grey or black).",
+            "Colours carry feelings: blue for trust, green for nature and growth, red for energy or warning. Always check text contrast so everyone can read it, including people with low vision."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Build a three-colour palette",
+        "steps": [
+          "Choose a main colour for a school club and note its hex code.",
+          "Pick a complementary or analogous accent colour.",
+          "Add one neutral for text and backgrounds.",
+          "Test dark text on your light colours with a contrast checker and adjust until it passes."
+        ],
+        "check": "You have three named hex codes, a reason for each choice, and text that passes a contrast check."
+      },
+      "quiz": [
+        {
+          "q": "Which colours are complementary?",
+          "options": [
+            "Blue and orange",
+            "Blue and teal",
+            "Red and pink",
+            "Green and lime"
+          ],
+          "answer": 0,
+          "explain": "Complementary colours sit opposite on the wheel."
+        },
+        {
+          "q": "Screen colours are mixed from…",
+          "options": [
+            "Red, yellow, blue paint",
+            "Red, green and blue light",
+            "Black and white only",
+            "Cyan only"
+          ],
+          "answer": 1,
+          "explain": "Screens use RGB light."
+        },
+        {
+          "q": "Why check text contrast?",
+          "options": [
+            "To use more ink",
+            "So everyone, including people with low vision, can read it",
+            "To make files smaller",
+            "To add animation"
+          ],
+          "answer": 1,
+          "explain": "Good contrast makes text readable for all."
+        }
+      ]
+    },
+    {
+      "code": "typography",
+      "title": "Typography",
+      "summary": "Choosing and pairing fonts for readable designs.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Kinds of type",
+          "body": [
+            "Serif fonts have small feet on letters (Georgia, Times); they feel traditional. Sans-serif fonts have none (Arial, Inter); they look clean on screens.",
+            "Display and script fonts are decorative; use them only for short headings."
+          ]
+        },
+        {
+          "heading": "Readable text",
+          "body": [
+            "Use no more than two font families: one for headings, one for body text. Make hierarchy with size and weight.",
+            "Body text on screens should be about 16 px or larger, with line spacing of about 1.4–1.6 and lines of 45–75 characters."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Typeset an event poster",
+        "steps": [
+          "Choose one font for the headline and one for details.",
+          "Set the headline at least three times the size of the body text.",
+          "Use bold for the date and time.",
+          "Check the poster is readable from three steps away."
+        ],
+        "check": "Two font families at most, a clear size difference between headline and details, and readable from a distance."
+      },
+      "quiz": [
+        {
+          "q": "A font with small strokes (\"feet\") at the ends of letters is…",
+          "options": [
+            "Sans-serif",
+            "Serif",
+            "Monospace",
+            "Script"
+          ],
+          "answer": 1,
+          "explain": "Those strokes are serifs."
+        },
+        {
+          "q": "How many font families should most designs use at most?",
+          "options": [
+            "One or two",
+            "Five",
+            "Ten",
+            "As many as possible"
+          ],
+          "answer": 0,
+          "explain": "Two families keep a design consistent."
+        },
+        {
+          "q": "Decorative script fonts are best for…",
+          "options": [
+            "Long paragraphs",
+            "Short headings",
+            "Tables of numbers",
+            "Legal text"
+          ],
+          "answer": 1,
+          "explain": "They are hard to read at length."
+        }
+      ]
+    },
+    {
+      "code": "shapes-and-vector-drawing",
+      "title": "Shapes and vector drawing",
+      "summary": "Drawing with shapes, paths and vectors.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Vectors and pixels",
+          "body": [
+            "Raster images (photos) are made of pixels and blur when enlarged. Vector graphics are made of paths defined by maths, so they stay sharp at any size.",
+            "Logos and icons are usually vectors. Free tools include Inkscape and Figma; files are often saved as SVG."
+          ]
+        },
+        {
+          "heading": "Building with shapes",
+          "body": [
+            "Start from basic shapes: rectangle, ellipse, polygon. Combine them with union, subtract and intersect to make new shapes.",
+            "The pen tool draws paths with anchor points; drag handles to make smooth curves."
+          ],
+          "code": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\">\n  <circle cx=\"50\" cy=\"50\" r=\"40\" fill=\"#FFB300\"/>\n  <rect x=\"35\" y=\"35\" width=\"30\" height=\"30\" fill=\"#1E88E5\"/>\n</svg>"
+        }
+      ],
+      "challenge": {
+        "title": "Draw an icon from shapes",
+        "steps": [
+          "In Inkscape or Figma, draw a house icon using only rectangles and a triangle.",
+          "Use subtract to cut a door out of the house.",
+          "Give it two colours from your palette.",
+          "Export it as SVG and enlarge it to check it stays sharp."
+        ],
+        "check": "The icon is built from shapes, has a cut-out door, uses two colours and stays sharp when enlarged."
+      },
+      "quiz": [
+        {
+          "q": "Which stays sharp at any size?",
+          "options": [
+            "A JPEG photo",
+            "A vector graphic",
+            "A screenshot",
+            "A scanned page"
+          ],
+          "answer": 1,
+          "explain": "Vectors are defined by maths, not pixels."
+        },
+        {
+          "q": "A common file format for vector graphics on the web is…",
+          "options": [
+            "SVG",
+            "MP3",
+            "TXT",
+            "DOCX"
+          ],
+          "answer": 0,
+          "explain": "SVG means Scalable Vector Graphics."
+        },
+        {
+          "q": "Which tool draws custom curved paths?",
+          "options": [
+            "Eraser",
+            "Pen tool",
+            "Zoom",
+            "Eyedropper"
+          ],
+          "answer": 1,
+          "explain": "The pen tool places anchor points and curves."
+        }
+      ]
+    },
+    {
+      "code": "images-and-photo-editing",
+      "title": "Images and photo editing",
+      "summary": "Cropping, adjusting and retouching photos responsibly.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Basic edits",
+          "body": [
+            "Crop to remove distractions and improve composition; the rule of thirds places the subject on grid lines.",
+            "Adjust brightness, contrast and colour balance gently. Free tools include GIMP, Photopea and phone editors."
+          ]
+        },
+        {
+          "heading": "Editing responsibly",
+          "body": [
+            "Never edit photos to mislead people or to mock someone. Ask permission before editing or sharing pictures of other people, and never share photos of children without their parent’s consent.",
+            "Use your own photos or images with a licence that allows reuse (such as Creative Commons), and credit the creator."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Improve a photo",
+        "steps": [
+          "Take or choose a photo you own of an object or a place (no people).",
+          "Crop it using the rule of thirds.",
+          "Adjust brightness and contrast so details are clear.",
+          "Save a copy and write two sentences on what you changed and why."
+        ],
+        "check": "The edited copy is cropped on the thirds grid, clearer than the original, saved separately and explained."
+      },
+      "quiz": [
+        {
+          "q": "The rule of thirds helps with…",
+          "options": [
+            "File size",
+            "Composition",
+            "Printing speed",
+            "Font choice"
+          ],
+          "answer": 1,
+          "explain": "It guides where to place the subject."
+        },
+        {
+          "q": "Before sharing an edited photo of a classmate you should…",
+          "options": [
+            "Post it straight away",
+            "Get their permission (and their parent’s if they are a child)",
+            "Add a funny caption",
+            "Make them look different"
+          ],
+          "answer": 1,
+          "explain": "Always ask permission first."
+        },
+        {
+          "q": "Which licence often allows you to reuse an image with credit?",
+          "options": [
+            "Creative Commons",
+            "All rights reserved",
+            "Top secret",
+            "No licence at all"
+          ],
+          "answer": 0,
+          "explain": "Creative Commons licences permit reuse on stated terms."
+        }
+      ]
+    },
+    {
+      "code": "branding-and-logos",
+      "title": "Branding and logos",
+      "summary": "Designing a logo and simple brand guide.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "What a brand is",
+          "body": [
+            "A brand is how people recognise and feel about an organisation: its name, logo, colours, fonts and voice.",
+            "A brand guide keeps everything consistent: logo versions, colour hex codes, fonts and examples of correct and incorrect use."
+          ]
+        },
+        {
+          "heading": "Designing a logo",
+          "body": [
+            "Good logos are simple, memorable, work in one colour and still read when tiny. Sketch many ideas on paper before using software.",
+            "Types: wordmark (the name in a special font), symbol (an icon) and combination (both)."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Brand a school club",
+        "steps": [
+          "Sketch at least six logo ideas for a club on paper.",
+          "Choose one and build it as a vector.",
+          "Check it works in black only and at 32 px wide.",
+          "Make a one-page brand guide with the logo, three colours and two fonts."
+        ],
+        "check": "Six sketches, one vector logo that works in black and when small, and a one-page guide with colours and fonts."
+      },
+      "quiz": [
+        {
+          "q": "A logo that is just the organisation’s name in a special font is a…",
+          "options": [
+            "Symbol",
+            "Wordmark",
+            "Mascot",
+            "Pattern"
+          ],
+          "answer": 1,
+          "explain": "A wordmark is a text-only logo."
+        },
+        {
+          "q": "Why test a logo in one colour?",
+          "options": [
+            "It must work on faxes and stamps and in black-and-white print",
+            "To make it brighter",
+            "To add more detail",
+            "It is not needed"
+          ],
+          "answer": 0,
+          "explain": "A strong logo works without colour."
+        },
+        {
+          "q": "A brand guide helps by…",
+          "options": [
+            "Keeping designs consistent",
+            "Replacing the logo",
+            "Hiding colours",
+            "Making files bigger"
+          ],
+          "answer": 0,
+          "explain": "It records the rules so everyone uses the brand the same way."
+        }
+      ]
+    },
+    {
+      "code": "posters-and-social-media-graphics",
+      "title": "Posters and social media graphics",
+      "summary": "Posters, flyers and social graphics for a real cause.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Formats and sizes",
+          "body": [
+            "Posters are often A3 or A4 (print at 300 dpi). Social posts are often square (1080 × 1080 px) or portrait (1080 × 1350 px); stories are 1080 × 1920 px.",
+            "Design for the format: keep key text away from edges that might be cropped."
+          ]
+        },
+        {
+          "heading": "Messages that work",
+          "body": [
+            "Lead with one clear message, add the key details (what, when, where) and a call to action (Join us! Donate! Register!).",
+            "For a real cause, check facts, use respectful images and add alt text when posting so screen-reader users get the message too."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Campaign for a good cause",
+        "steps": [
+          "Pick a real cause in your school or community (for example, a clean-up day).",
+          "Design an A4 poster and a 1080 × 1080 social graphic that match.",
+          "Include what, when, where and a call to action.",
+          "Write alt text for the social graphic."
+        ],
+        "check": "A matching poster and square graphic with one main message, all key details, a call to action and alt text."
+      },
+      "quiz": [
+        {
+          "q": "A common size for a square social media post is…",
+          "options": [
+            "1080 × 1080 px",
+            "100 × 100 px",
+            "1920 × 200 px",
+            "50 × 50 px"
+          ],
+          "answer": 0,
+          "explain": "1080 × 1080 px is the usual square size."
+        },
+        {
+          "q": "\"Register today!\" on a poster is a…",
+          "options": [
+            "Headline font",
+            "Call to action",
+            "Watermark",
+            "Margin"
+          ],
+          "answer": 1,
+          "explain": "It tells the viewer what to do next."
+        },
+        {
+          "q": "Why add alt text to social graphics?",
+          "options": [
+            "To make them load slower",
+            "So people using screen readers get the message",
+            "To hide the image",
+            "To add colour"
+          ],
+          "answer": 1,
+          "explain": "Alt text describes images for screen-reader users."
+        }
+      ]
+    }
+  ]
+}

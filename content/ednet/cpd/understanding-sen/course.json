@@ -1,0 +1,196 @@
+{
+ "slug": "understanding-sen",
+ "title": "Understanding Special Educational Needs (SEN)",
+ "audience": "special_needs",
+ "category": "special-needs",
+ "hours": 3,
+ "summary": "For teachers, parents and carers: recognise common learning needs and disabilities and respond with practical support.",
+ "status": "published",
+ "outcomes": [
+  "Describe common special educational needs",
+  "Spot early signs and seek assessment",
+  "Use practical support strategies at school and home"
+ ],
+ "modules": [
+  {
+   "title": "What SEN means",
+   "minutes": 12,
+   "summary": "A child has special educational needs when they need support different from or extra to what most children their age receive.",
+   "key_points": [
+    "Areas of need: communication and interaction; learning and thinking; social, emotional and mental health; sensory and physical.",
+    "Every child with SEN has strengths and can make progress.",
+    "Inclusion is a right: Nigeria's Discrimination Against Persons with Disabilities (Prohibition) Act 2018 protects access to education.",
+    "Use respectful, person-first language (\"a child with autism\") unless the person prefers otherwise."
+   ],
+   "activity": "List the four broad areas of need and one example of each.",
+   "reflection": "What words do people around you use about children with disabilities?",
+   "quiz": [
+    {
+     "q": "SEN means…",
+     "options": [
+      "A child needs support different from or extra to most peers",
+      "A child cannot learn",
+      "A child is badly behaved"
+     ],
+     "answer": 0,
+     "why": "It is about support needs."
+    },
+    {
+     "q": "Children with SEN…",
+     "options": [
+      "Have strengths and can make progress",
+      "Should be kept at home",
+      "Cannot attend school"
+     ],
+     "answer": 0,
+     "why": "Every child can progress."
+    },
+    {
+     "q": "Nigeria's 2018 disability Act…",
+     "options": [
+      "Protects access to education",
+      "Does not exist",
+      "Only covers adults"
+     ],
+     "answer": 0,
+     "why": "Inclusion is protected by law."
+    }
+   ]
+  },
+  {
+   "title": "Common needs and early signs",
+   "minutes": 12,
+   "summary": "Early identification leads to earlier support. Teachers and parents notice first.",
+   "key_points": [
+    "Dyslexia: persistent difficulty with reading and spelling despite good teaching.",
+    "Speech and language needs: difficulty understanding or using words.",
+    "Autism and ADHD: differences in social communication, attention and activity.",
+    "Sensory needs: hearing or vision problems — check eyes and ears first."
+   ],
+   "activity": "Choose one learner you are concerned about and note specific examples over two weeks.",
+   "reflection": "Have hearing and vision been checked for the learners you worry about?",
+   "quiz": [
+    {
+     "q": "Before assuming a learning difficulty, check…",
+     "options": [
+      "Hearing and vision",
+      "Shoe size",
+      "Nothing"
+     ],
+     "answer": 0,
+     "why": "Sensory problems are common and fixable."
+    },
+    {
+     "q": "Dyslexia mainly affects…",
+     "options": [
+      "Reading and spelling",
+      "Running speed",
+      "Height"
+     ],
+     "answer": 0,
+     "why": "It is a specific learning difficulty."
+    },
+    {
+     "q": "Good notes for referral include…",
+     "options": [
+      "Specific examples over time",
+      "Opinions about the family",
+      "Nothing"
+     ],
+     "answer": 0,
+     "why": "Evidence supports assessment."
+    }
+   ]
+  },
+  {
+   "title": "Assessment and plans",
+   "minutes": 12,
+   "summary": "Assessment by qualified professionals guides support. A simple individual plan keeps everyone working together.",
+   "key_points": [
+    "Refer to health services, educational psychologists or specialist centres where available.",
+    "Write an individual support plan: strengths, needs, targets, strategies, review date.",
+    "Involve the child and parents in the plan.",
+    "Review progress every term and adjust."
+   ],
+   "activity": "Draft a one-page support plan for one learner with three targets.",
+   "reflection": "Who are the specialists you can refer to in your area?",
+   "quiz": [
+    {
+     "q": "An individual support plan includes…",
+     "options": [
+      "Strengths, needs, targets and strategies",
+      "Only a diagnosis",
+      "Punishments"
+     ],
+     "answer": 0,
+     "why": "Plans guide daily support."
+    },
+    {
+     "q": "The plan should involve…",
+     "options": [
+      "The child and parents",
+      "Only the head teacher",
+      "Nobody"
+     ],
+     "answer": 0,
+     "why": "Shared plans work better."
+    },
+    {
+     "q": "Plans should be reviewed…",
+     "options": [
+      "Every term",
+      "Never",
+      "Every five years"
+     ],
+     "answer": 0,
+     "why": "Needs change."
+    }
+   ]
+  },
+  {
+   "title": "Practical strategies",
+   "minutes": 12,
+   "summary": "Many strategies help children with SEN — and help all children.",
+   "key_points": [
+    "Give instructions in small steps, with visuals and demonstrations.",
+    "Allow extra time and alternative ways to show learning (oral, drawing).",
+    "Seat learners thoughtfully (near the front for hearing or vision, away from distractions).",
+    "Celebrate progress against the child's own targets."
+   ],
+   "activity": "Add one visual support (picture timetable or step card) to your classroom or home this week.",
+   "reflection": "Which strategy could help several children at once?",
+   "quiz": [
+    {
+     "q": "Breaking instructions into small steps helps…",
+     "options": [
+      "Children with SEN and everyone else",
+      "Nobody",
+      "Only adults"
+     ],
+     "answer": 0,
+     "why": "Clarity helps all learners."
+    },
+    {
+     "q": "Alternative ways to show learning include…",
+     "options": [
+      "Oral answers or drawings",
+      "Only written exams",
+      "Silence"
+     ],
+     "answer": 0,
+     "why": "Flexibility reveals understanding."
+    },
+    {
+     "q": "Progress should be measured against…",
+     "options": [
+      "The child's own targets",
+      "The top learner",
+      "Nothing"
+     ],
+     "answer": 0,
+     "why": "Personal progress matters."
+    }
+   ]
+  }
+ ]
+}

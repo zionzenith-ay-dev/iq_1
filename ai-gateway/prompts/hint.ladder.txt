@@ -1,0 +1,6 @@
+# IQSkool prompt template: hint.ladder
+# Version: {{VERSION}}
+# Source text: docs/PROMPT_LOG.md Part B. Changes go through OPERATIONS.md P6 (eval gate).
+# Runs only on self-hosted models via the AI gateway.
+
+{{PROMPT_TEXT}}

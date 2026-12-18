@@ -1,0 +1,196 @@
+{
+ "slug": "inclusive-classroom-strategies",
+ "title": "Inclusive Classroom Strategies",
+ "audience": "special_needs",
+ "category": "special-needs",
+ "hours": 3,
+ "summary": "Teach mixed-ability and diverse classes so every learner — including those with SEN and disabilities — takes part and progresses.",
+ "status": "published",
+ "outcomes": [
+  "Plan lessons using universal design for learning",
+  "Adapt materials and assessment fairly",
+  "Build a classroom culture of belonging"
+ ],
+ "modules": [
+  {
+   "title": "Universal design for learning",
+   "minutes": 12,
+   "summary": "Plan for diversity from the start instead of fixing barriers later.",
+   "key_points": [
+    "Offer more than one way to access information: say it, show it, let learners do it.",
+    "Offer more than one way to respond: write, speak, draw, build.",
+    "Offer choice to keep learners engaged.",
+    "Remove barriers that are not the point of the task (e.g. heavy reading in a maths problem)."
+   ],
+   "activity": "Take one lesson and add a visual and a hands-on way to access the main idea.",
+   "reflection": "Which barriers in your lessons are not the point of the learning?",
+   "quiz": [
+    {
+     "q": "Universal design for learning means…",
+     "options": [
+      "Planning for diverse learners from the start",
+      "One method for all",
+      "Separate classes"
+     ],
+     "answer": 0,
+     "why": "Design for everyone up front."
+    },
+    {
+     "q": "Offering multiple ways to respond…",
+     "options": [
+      "Shows what learners really know",
+      "Is unfair",
+      "Wastes time"
+     ],
+     "answer": 0,
+     "why": "It removes unnecessary barriers."
+    },
+    {
+     "q": "A barrier that isn't the point of the task should be…",
+     "options": [
+      "Removed or reduced",
+      "Kept to make it harder",
+      "Ignored"
+     ],
+     "answer": 0,
+     "why": "Focus on the real learning goal."
+    }
+   ]
+  },
+  {
+   "title": "Adapting materials and tasks",
+   "minutes": 12,
+   "summary": "Small changes to materials make lessons accessible.",
+   "key_points": [
+    "Use clear fonts, larger print and plenty of space; avoid clutter.",
+    "Pre-teach key vocabulary with pictures.",
+    "Provide partially completed notes or word banks.",
+    "Use concrete materials (counters, objects) before abstract work."
+   ],
+   "activity": "Create a word bank with pictures for your next topic.",
+   "reflection": "Which of your materials would be hard for a learner with low vision or reading difficulties?",
+   "quiz": [
+    {
+     "q": "Pre-teaching vocabulary helps…",
+     "options": [
+      "Learners understand the lesson",
+      "Nobody",
+      "Only fast learners"
+     ],
+     "answer": 0,
+     "why": "Key words unlock content."
+    },
+    {
+     "q": "Concrete materials are useful…",
+     "options": [
+      "Before abstract work",
+      "Only for young children",
+      "Never"
+     ],
+     "answer": 0,
+     "why": "Concrete to abstract builds understanding."
+    },
+    {
+     "q": "Accessible worksheets have…",
+     "options": [
+      "Clear fonts and space",
+      "Tiny dense text",
+      "No instructions"
+     ],
+     "answer": 0,
+     "why": "Layout affects access."
+    }
+   ]
+  },
+  {
+   "title": "Fair assessment and access arrangements",
+   "minutes": 12,
+   "summary": "Fair assessment measures the skill, not the disability.",
+   "key_points": [
+    "Allow extra time, rest breaks, a reader or scribe where needed and permitted.",
+    "Check exam boards' access arrangements (WAEC, NECO, JAMB and others have processes).",
+    "Use the same arrangements in class tests that the learner will use in exams.",
+    "Record arrangements in the learner's support plan."
+   ],
+   "activity": "Find out the access-arrangement process for one exam your learners take.",
+   "reflection": "Which learners might need access arrangements this year?",
+   "quiz": [
+    {
+     "q": "Access arrangements aim to…",
+     "options": [
+      "Measure the skill, not the disability",
+      "Give an unfair advantage",
+      "Lower standards"
+     ],
+     "answer": 0,
+     "why": "They level the playing field."
+    },
+    {
+     "q": "Exam boards in Nigeria…",
+     "options": [
+      "Have processes for access arrangements",
+      "Never allow them",
+      "Only for adults"
+     ],
+     "answer": 0,
+     "why": "Check each board's process."
+    },
+    {
+     "q": "Arrangements should be practised…",
+     "options": [
+      "In class tests too",
+      "Only on exam day",
+      "Never"
+     ],
+     "answer": 0,
+     "why": "Familiarity matters."
+    }
+   ]
+  },
+  {
+   "title": "Belonging and peer support",
+   "minutes": 12,
+   "summary": "Inclusion is about belonging, not just being in the room.",
+   "key_points": [
+    "Talk openly and respectfully about differences; challenge teasing at once.",
+    "Use structured pair and group work with clear roles.",
+    "Give every learner responsibilities and chances to lead.",
+    "Work with parents and specialists as partners."
+   ],
+   "activity": "Plan one group activity with defined roles so every learner contributes.",
+   "reflection": "Does every learner in your class have a friend?",
+   "quiz": [
+    {
+     "q": "Teasing about disability should be…",
+     "options": [
+      "Challenged immediately",
+      "Ignored",
+      "Allowed as a joke"
+     ],
+     "answer": 0,
+     "why": "Respect must be protected."
+    },
+    {
+     "q": "Group work is more inclusive when…",
+     "options": [
+      "Roles are clear",
+      "Groups are random with no structure",
+      "Only top learners speak"
+     ],
+     "answer": 0,
+     "why": "Structure gives everyone a part."
+    },
+    {
+     "q": "Belonging means…",
+     "options": [
+      "Being valued and involved",
+      "Just being present",
+      "Working alone"
+     ],
+     "answer": 0,
+     "why": "Inclusion is about participation."
+    }
+   ]
+  }
+ ]
+}

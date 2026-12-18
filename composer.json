@@ -1,0 +1,103 @@
+{
+    "name": "iqskool/iqskool",
+    "description": "IQSkool — EdTech SaaS for learners aged 5–18 and their educators. Plain PHP 8.3 + MariaDB, no framework.",
+    "type": "project",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.2",
+        "ext-pdo_mysql": "*",
+        "ext-sodium": "*",
+        "ext-mbstring": "*",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.5"
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "IQSkool\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "process-timeout": 600
+    },
+    "scripts": {
+        "setup": [
+            "@php scripts/dev/setup-env.php",
+            "@migrate",
+            "@seed-demo"
+        ],
+        "serve": [
+            "Composer\\Config::disableProcessTimeout",
+            "@php -S localhost:8080 -t public scripts/dev-router.php"
+        ],
+        "migrate": "@php scripts/db-migrate.php",
+        "migrate:status": "@php scripts/db-migrate.php --status",
+        "db:reset": "@php scripts/db-reset.php",
+        "seed": "@php scripts/db-seed.php",
+        "seed-demo": "@php scripts/db-seed.php --demo",
+        "smoke": "@php scripts/smoke-test.php",
+        "smoke:auth": "@php scripts/auth-smoke.php",
+        "links": "@php scripts/link-check.php",
+        "test": "phpunit",
+        "lint": "find public includes templates scripts config lang tests -name '*.php' -print0 | xargs -0 -n1 -P4 php -l > /dev/null",
+        "check": [
+            "@lint",
+            "@arch",
+            "python3 scaffold.py --check",
+            "@test"
+        ],
+        "totp": "@php scripts/dev/totp.php",
+        "mail:last": "@php scripts/dev/mail-last.php",
+        "user:create": "@php scripts/create-user.php",
+        "env": "@php scripts/dev/setup-env.php",
+        "arch": "@php scripts/check-architecture.php",
+        "sms:last": "@php scripts/dev/sms-last.php",
+        "summary": "@php scripts/functionality-summary.php",
+        "content": "@php scripts/content-tracker.php",
+        "files": "@php scripts/ideal-file-set.php",
+        "pages": "@php scripts/docs-pages.php",
+        "analyse": "phpstan analyse --memory-limit=1G",
+        "cs": "php-cs-fixer fix --dry-run --diff",
+        "docs:check": "@php scripts/docs-drift.php --with-db",
+        "docs:generated": [
+            "@php scripts/db-docs.php",
+            "@php scripts/functionality-summary.php",
+            "@php scripts/content-tracker.php",
+            "@php scripts/ideal-file-set.php",
+            "@php scripts/docs-pages.php",
+            "@php scripts/docs-workflow.php"
+        ]
+    },
+    "scripts-descriptions": {
+        "setup": "First run: create .env with a random APP_KEY, migrate, load reference + demo data",
+        "serve": "Run the site at http://localhost:8080 with PHP's built-in server",
+        "migrate": "Apply database migrations",
+        "migrate:status": "List applied and pending migrations",
+        "db:reset": "LOCAL ONLY: drop the database and create it empty, e.g. after a 'Tablespace is missing' error (composer db:reset -- --yes)",
+        "seed": "Load reference data",
+        "seed-demo": "Load reference + demo data (demo accounts for every role)",
+        "smoke": "Check every public URL and that dashboards require sign-in (site must be running)",
+        "smoke:auth": "End-to-end sign-up, email verification, consent, 2FA, reset and role checks (site must be running)",
+        "links": "Crawl the public site and check every link, image, stylesheet, script and #anchor works (site must be running)",
+        "test": "Run PHPUnit",
+        "lint": "php -l every PHP file",
+        "check": "Lint, architecture check, scaffold check and tests (what CI runs before the database jobs)",
+        "totp": "LOCAL ONLY: print the 2FA code for a demo staff account, e.g. composer totp -- admin@demo.iqskool.com",
+        "mail:last": "LOCAL ONLY: show the newest email from storage/mail (MAIL_DRIVER=log)",
+        "user:create": "Create an invited account, e.g. composer user:create -- --email=a@b.com --name=\"Ada\" --role=staff --staff=admin",
+        "env": "Create .env from .env.example with a random APP_KEY (no database needed)",
+        "arch": "Module rules: SQL only in includes/, table prefixes, ? placeholders, WHERE on UPDATE/DELETE (add -- --base=origin/main to check migrations)",
+        "sms:last": "LOCAL ONLY: show the newest SMS from storage/sms (SMS_DRIVER=log), e.g. a phone sign-in code",
+        "files": "Regenerate docs/ideal-file-set.md (every planned file, its status, and what is still needed) — run after python3 scaffold.py",
+        "analyse": "Static analysis with PHPStan (phpstan.neon; install phpstan first)",
+        "cs": "Check code style with PHP-CS-Fixer (.php-cs-fixer.dist.php; install php-cs-fixer first)",
+        "pages": "Regenerate docs/page-features.md from the page files (what each page does, who opens it, its building blocks)",
+        "docs:check": "Check every generated doc is up to date (needs a freshly migrated and seeded database)",
+        "content": "Regenerate docs/content-tracker.md (every module's titles and how complete each is) — run after adding content",
+        "summary": "Regenerate docs/functionality-summary.md (content, catalogue and page status counts) — run after adding content or pages",
+        "docs:generated": "Regenerate the data dictionary and functionality summary from a freshly migrated and seeded database"
+    }
+}

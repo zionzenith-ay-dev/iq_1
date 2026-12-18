@@ -1,0 +1,196 @@
+{
+ "slug": "effective-school-leadership",
+ "title": "Effective School Leadership",
+ "audience": "school_leaders",
+ "category": "school-leadership",
+ "hours": 4,
+ "summary": "Set direction, lead teaching quality, and build a school culture where staff and learners thrive.",
+ "status": "published",
+ "outcomes": [
+  "Set a clear vision and priorities",
+  "Lead improvements in teaching and learning",
+  "Build a positive, accountable culture"
+ ],
+ "modules": [
+  {
+   "title": "Vision and priorities",
+   "minutes": 15,
+   "summary": "Effective leaders choose a few priorities and pursue them relentlessly.",
+   "key_points": [
+    "Write a short vision everyone can remember.",
+    "Choose two or three priorities a year based on evidence (results, observations, surveys).",
+    "Turn each priority into actions, owners, dates and success measures.",
+    "Review progress every half term with your team."
+   ],
+   "activity": "Write your school's top three priorities with one success measure each.",
+   "reflection": "What would staff say your school's priorities are?",
+   "quiz": [
+    {
+     "q": "How many priorities should a school focus on each year?",
+     "options": [
+      "Two or three",
+      "Twenty",
+      "None"
+     ],
+     "answer": 0,
+     "why": "Focus drives improvement."
+    },
+    {
+     "q": "Priorities should be based on…",
+     "options": [
+      "Evidence",
+      "The leader's mood",
+      "Other schools' lists"
+     ],
+     "answer": 0,
+     "why": "Evidence shows what matters."
+    },
+    {
+     "q": "Each priority needs…",
+     "options": [
+      "Owners, dates and success measures",
+      "Only a slogan",
+      "A budget only"
+     ],
+     "answer": 0,
+     "why": "Accountability makes plans happen."
+    }
+   ]
+  },
+  {
+   "title": "Leading teaching and learning",
+   "minutes": 15,
+   "summary": "The quality of teaching is the biggest factor leaders can influence.",
+   "key_points": [
+    "Visit classrooms often and briefly, focusing on learning, not paperwork.",
+    "Give teachers specific, supportive feedback with one next step.",
+    "Use appraisal and CPD to grow every teacher (see EdNet appraisal).",
+    "Protect teaching time from interruptions."
+   ],
+   "activity": "Plan ten-minute drop-in visits to five classrooms this week with one feedback point each.",
+   "reflection": "How often do you see teaching in your school?",
+   "quiz": [
+    {
+     "q": "Short, frequent classroom visits help leaders…",
+     "options": [
+      "Understand and support teaching",
+      "Catch teachers out",
+      "Fill time"
+     ],
+     "answer": 0,
+     "why": "Regular visits build a true picture."
+    },
+    {
+     "q": "Good feedback to teachers is…",
+     "options": [
+      "Specific with one next step",
+      "A long list of faults",
+      "A grade only"
+     ],
+     "answer": 0,
+     "why": "Focused feedback leads to change."
+    },
+    {
+     "q": "Protecting teaching time means…",
+     "options": [
+      "Reducing interruptions to lessons",
+      "Longer assemblies",
+      "More meetings"
+     ],
+     "answer": 0,
+     "why": "Learning time is precious."
+    }
+   ]
+  },
+  {
+   "title": "Culture, behaviour and safeguarding",
+   "minutes": 15,
+   "summary": "Culture is what people do when no one is watching. Leaders shape it through systems and example.",
+   "key_points": [
+    "Set consistent behaviour systems that every staff member uses.",
+    "Make safeguarding everyone's responsibility with a trained DSL.",
+    "Celebrate staff and learner successes publicly.",
+    "Model the behaviour you expect: punctuality, respect, calm."
+   ],
+   "activity": "Walk the school at break and note three things that show your culture.",
+   "reflection": "Which value do you most want people to see in your school?",
+   "quiz": [
+    {
+     "q": "Culture is shaped mostly by…",
+     "options": [
+      "What leaders and staff consistently do",
+      "Posters on walls",
+      "Uniform colour"
+     ],
+     "answer": 0,
+     "why": "Actions shape culture."
+    },
+    {
+     "q": "Behaviour systems work when…",
+     "options": [
+      "All staff use them consistently",
+      "Only some teachers use them",
+      "They are secret"
+     ],
+     "answer": 0,
+     "why": "Consistency builds trust."
+    },
+    {
+     "q": "Who is responsible for safeguarding?",
+     "options": [
+      "Everyone, coordinated by the DSL",
+      "Only the DSL",
+      "Only parents"
+     ],
+     "answer": 0,
+     "why": "Shared responsibility protects children."
+    }
+   ]
+  },
+  {
+   "title": "Working with parents and community",
+   "minutes": 15,
+   "summary": "Strong partnerships with families and the community raise attendance and achievement.",
+   "key_points": [
+    "Communicate regularly and simply: termly reports, SMS/WhatsApp updates.",
+    "Hold welcoming parent meetings at times parents can attend.",
+    "Handle complaints quickly, fairly and in writing.",
+    "Build partnerships with local organisations for resources and mentoring."
+   ],
+   "activity": "Plan one improvement to how your school communicates with parents.",
+   "reflection": "Which families are hardest to reach, and why?",
+   "quiz": [
+    {
+     "q": "Regular simple communication with parents…",
+     "options": [
+      "Builds trust and support",
+      "Wastes time",
+      "Is not needed"
+     ],
+     "answer": 0,
+     "why": "Informed parents help more."
+    },
+    {
+     "q": "Complaints should be handled…",
+     "options": [
+      "Quickly, fairly and in writing",
+      "Ignored",
+      "Publicly"
+     ],
+     "answer": 0,
+     "why": "Fair processes protect everyone."
+    },
+    {
+     "q": "Community partnerships can provide…",
+     "options": [
+      "Resources and mentoring",
+      "Nothing useful",
+      "Only problems"
+     ],
+     "answer": 0,
+     "why": "Communities add value."
+    }
+   ]
+  }
+ ]
+}

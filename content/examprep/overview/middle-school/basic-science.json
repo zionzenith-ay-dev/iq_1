@@ -1,0 +1,19 @@
+{
+  "level": "middle-school",
+  "subject": "basic-science",
+  "formulas": [
+    {"group": "Measurement", "name": "Density", "formula": "Density = mass ÷ volume"},
+    {"group": "Motion", "name": "Speed", "formula": "Speed = distance ÷ time"},
+    {"group": "Energy", "name": "Work", "formula": "Work = force × distance"},
+    {"group": "Energy", "name": "Power", "formula": "Power = work ÷ time"},
+    {"group": "Living things", "name": "Photosynthesis", "formula": "Carbon dioxide + water → glucose + oxygen (in light, with chlorophyll)"}
+  ],
+  "practicals": [
+    {"title": "Separating a mixture", "aim": "Separate sand, salt and water.", "apparatus": "Beaker, filter paper, funnel, evaporating dish, heat source", "steps": ["Stir the mixture to dissolve the salt.", "Filter: the sand stays on the paper.", "Evaporate the filtrate to get the salt.", "Name each method used."], "record": "Steps, what was left at each stage, and the method names."},
+    {"title": "Testing for starch in a leaf", "aim": "Show that a leaf makes starch in light.", "apparatus": "Leaf, boiling water, ethanol, iodine solution, white tile", "steps": ["Boil the leaf in water to kill it.", "Warm it in ethanol (in a water bath, no flame) to remove chlorophyll.", "Rinse and spread it on a tile.", "Add iodine: blue-black shows starch."], "record": "Observations and conclusion; safety note about ethanol."}
+  ],
+  "tips": [
+    "Learn the safety rules: they are often asked.",
+    "When describing an experiment, write the steps in order."
+  ]
+}

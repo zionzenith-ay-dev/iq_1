@@ -1,0 +1,494 @@
+{
+  "slug": "business-development",
+  "title": "Business Development and Entrepreneurship",
+  "status": "full",
+  "coming_later": [
+    "Interactive labs in the browser with automatic checks",
+    "Projects with rubric review and portfolio",
+    "Verifiable course certificate"
+  ],
+  "modules": [
+    {
+      "code": "entrepreneurial-mindset",
+      "title": "Entrepreneurial mindset",
+      "summary": "Thinking like an entrepreneur: opportunity, resilience and learning from failure.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Thinking like an entrepreneur",
+          "body": [
+            "Entrepreneurs notice problems, try small experiments and learn from what does not work. Failure is information, not the end.",
+            "Habits: curiosity, persistence, saving money, asking for feedback and keeping promises."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "My entrepreneur journal",
+        "steps": [
+          "Write down three problems you noticed this week.",
+          "For one, list two small experiments you could try for under ₦1,000.",
+          "Ask one adult for feedback on your idea and note what they said."
+        ],
+        "check": "Three problems, two cheap experiments and written feedback from one adult."
+      },
+      "quiz": [
+        {
+          "q": "An entrepreneur treats a failed experiment as…",
+          "options": [
+            "A reason to quit",
+            "Bad luck only",
+            "Someone else’s fault",
+            "Information to learn from"
+          ],
+          "answer": 3,
+          "explain": "Learning mindset."
+        },
+        {
+          "q": "A good first experiment is…",
+          "options": [
+            "Copying a rival exactly",
+            "Small and cheap",
+            "Expensive and risky",
+            "Secret from everyone"
+          ],
+          "answer": 1,
+          "explain": "Test before investing."
+        },
+        {
+          "q": "Which habit helps a young entrepreneur most?",
+          "options": [
+            "Ignoring customers",
+            "Spending all savings",
+            "Breaking promises",
+            "Asking for feedback"
+          ],
+          "answer": 3,
+          "explain": "Feedback improves ideas."
+        }
+      ]
+    },
+    {
+      "code": "finding-problems-worth-solving",
+      "title": "Finding problems worth solving",
+      "summary": "Spotting real problems in your school or community and checking they matter.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Real problems",
+          "body": [
+            "A problem worth solving is one many people have, feel often and would pay or work to fix. Watch and ask; do not guess.",
+            "Use “The 5 whys”: ask why repeatedly to find the root cause."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Problem interviews",
+        "steps": [
+          "Pick a problem at school (long canteen queues, lost items).",
+          "Ask five students three open questions about it.",
+          "Rate how often and how strongly they feel it.",
+          "Decide whether it is worth solving and why."
+        ],
+        "check": "Five interview notes, a frequency and strength rating, and a reasoned decision."
+      },
+      "quiz": [
+        {
+          "q": "A problem worth solving is one that…",
+          "options": [
+            "No one cares about",
+            "Is already fully solved",
+            "Many people feel often",
+            "Only you notice once"
+          ],
+          "answer": 2,
+          "explain": "Real, frequent pain."
+        },
+        {
+          "q": "“The 5 whys” helps you find…",
+          "options": [
+            "The root cause",
+            "A logo",
+            "A price",
+            "A slogan"
+          ],
+          "answer": 0,
+          "explain": "Dig deeper."
+        },
+        {
+          "q": "The best way to understand a problem is to…",
+          "options": [
+            "Search for a name",
+            "Start selling immediately",
+            "Watch and ask the people who have it",
+            "Guess"
+          ],
+          "answer": 2,
+          "explain": "Evidence beats guesses."
+        }
+      ]
+    },
+    {
+      "code": "customers-and-value",
+      "title": "Customers and value",
+      "summary": "Who the customer is, what they value and how to talk to them.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Customers and value",
+          "body": [
+            "The customer is who pays; the user may differ (a parent pays for a child’s snack). Value is the benefit they get compared with the price.",
+            "A value proposition says: for [customer] who [need], our [product] [benefit]."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Write a value proposition",
+        "steps": [
+          "Choose a customer group for your idea.",
+          "List their top three needs.",
+          "Write one value-proposition sentence.",
+          "Test it on two people and improve it."
+        ],
+        "check": "A one-sentence value proposition that two people understood and found useful."
+      },
+      "quiz": [
+        {
+          "q": "A value proposition explains…",
+          "options": [
+            "Your company’s address",
+            "Your tax number",
+            "Your logo colour",
+            "Why a customer should choose your product"
+          ],
+          "answer": 3,
+          "explain": "Benefit to the customer."
+        },
+        {
+          "q": "When a parent buys a snack for a child, the parent is the…",
+          "options": [
+            "Competitor",
+            "Customer",
+            "User",
+            "Supplier"
+          ],
+          "answer": 1,
+          "explain": "The one who pays."
+        },
+        {
+          "q": "Customers judge value by…",
+          "options": [
+            "Price alone",
+            "Logo alone",
+            "Packaging only",
+            "Benefit compared with price"
+          ],
+          "answer": 3,
+          "explain": "Benefit vs cost."
+        }
+      ]
+    },
+    {
+      "code": "business-model-canvas",
+      "title": "Business model canvas",
+      "summary": "Mapping a business idea on one page with the business model canvas.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "One-page plan",
+          "body": [
+            "The business model canvas has nine boxes: customer segments, value propositions, channels, customer relationships, revenue streams, key resources, key activities, key partners and cost structure.",
+            "Fill it in with sticky notes so it is easy to change."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Complete a canvas",
+        "steps": [
+          "Draw the nine boxes on one page.",
+          "Fill every box for your idea with short notes.",
+          "Circle the two riskiest assumptions."
+        ],
+        "check": "A complete nine-box canvas with the two riskiest assumptions marked."
+      },
+      "quiz": [
+        {
+          "q": "How many boxes are in the business model canvas?",
+          "options": [
+            "6",
+            "9",
+            "4",
+            "12"
+          ],
+          "answer": 1,
+          "explain": "Nine building blocks."
+        },
+        {
+          "q": "The box for how money comes in is…",
+          "options": [
+            "Key partners",
+            "Channels",
+            "Cost structure",
+            "Revenue streams"
+          ],
+          "answer": 3,
+          "explain": "Income."
+        },
+        {
+          "q": "Why use sticky notes on the canvas?",
+          "options": [
+            "To hide information",
+            "Ideas are easy to change",
+            "They look nice",
+            "They are required by law"
+          ],
+          "answer": 1,
+          "explain": "Flexibility."
+        }
+      ]
+    },
+    {
+      "code": "pricing-and-simple-finance-naira",
+      "title": "Pricing and simple finance (₦)",
+      "summary": "Costs, prices, profit and a simple cash plan in naira.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Costs, price and profit",
+          "body": [
+            "Cost per item = materials + packaging + a share of other costs. Price must cover cost and leave a profit. Profit = revenue − costs.",
+            "Break-even: the number of sales where revenue equals total costs = fixed costs ÷ (price − cost per item)."
+          ]
+        },
+        {
+          "heading": "A simple cash plan",
+          "body": [
+            "List money in and money out each week. Keep business money separate from personal money."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Price your product",
+        "steps": [
+          "List the cost of making one item in naira.",
+          "Set a price and work out profit per item.",
+          "Calculate break-even with your fixed costs.",
+          "Make a four-week cash plan."
+        ],
+        "check": "A cost breakdown, a price with profit per item, a break-even number and a four-week cash plan."
+      },
+      "quiz": [
+        {
+          "q": "Fixed costs ₦6,000; price ₦500; cost per item ₦200. Break-even sales?",
+          "options": [
+            "20",
+            "12",
+            "30",
+            "6"
+          ],
+          "answer": 0,
+          "explain": "6,000 ÷ (500 − 200) = 20."
+        },
+        {
+          "q": "Profit equals…",
+          "options": [
+            "Price times cost",
+            "Costs minus revenue",
+            "Revenue minus costs",
+            "Revenue plus costs"
+          ],
+          "answer": 2,
+          "explain": "Basic profit."
+        },
+        {
+          "q": "Why keep business money separate?",
+          "options": [
+            "To know if the business really makes money",
+            "To hide it",
+            "It is fashionable",
+            "To pay less for items"
+          ],
+          "answer": 0,
+          "explain": "Clear records."
+        }
+      ]
+    },
+    {
+      "code": "sales-and-partnerships",
+      "title": "Sales and partnerships",
+      "summary": "Finding first customers, selling honestly and working with partners.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Selling honestly",
+          "body": [
+            "Start with people who already have the problem. Listen first, explain the benefit, state the real price and never pressure anyone.",
+            "Partners (a school shop, a printer) can help you reach customers or lower costs; agree terms in writing."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "First five customers",
+        "steps": [
+          "Write a short honest sales script.",
+          "Role-play it with a classmate.",
+          "Plan how you would reach five first customers.",
+          "Name one possible partner and what you could offer them."
+        ],
+        "check": "An honest script, a plan to reach five customers, and one partner idea with a fair offer."
+      },
+      "quiz": [
+        {
+          "q": "Good selling starts with…",
+          "options": [
+            "Hiding the price",
+            "Pressure",
+            "Listening to the customer",
+            "Talking non-stop"
+          ],
+          "answer": 2,
+          "explain": "Understand needs first."
+        },
+        {
+          "q": "Agreements with partners should be…",
+          "options": [
+            "Written down",
+            "Secret",
+            "Verbal only",
+            "Avoided"
+          ],
+          "answer": 0,
+          "explain": "Clarity protects both."
+        },
+        {
+          "q": "Which is dishonest selling?",
+          "options": [
+            "Explaining benefits",
+            "Offering a refund policy",
+            "Hiding extra charges",
+            "Stating the real price"
+          ],
+          "answer": 2,
+          "explain": "Hidden costs break trust."
+        }
+      ]
+    },
+    {
+      "code": "pitching",
+      "title": "Pitching",
+      "summary": "Telling the story of your idea in a short, clear pitch.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "A short, clear pitch",
+          "body": [
+            "Problem, solution, customer, how you make money, what you need. Keep it under 3 minutes with one memorable number.",
+            "Practise, time yourself and prepare for questions about cost and competition."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Pitch day",
+        "steps": [
+          "Prepare a 2-minute pitch for your business idea.",
+          "Include one number that shows demand.",
+          "Present to your group and answer two questions."
+        ],
+        "check": "A 2-minute pitch with a demand number and two answered questions."
+      },
+      "quiz": [
+        {
+          "q": "A pitch should include…",
+          "options": [
+            "The problem and your solution",
+            "Only your logo",
+            "Your full life story",
+            "Competitors’ secrets"
+          ],
+          "answer": 0,
+          "explain": "Problem and solution."
+        },
+        {
+          "q": "A good pitch length is…",
+          "options": [
+            "5 seconds",
+            "1 hour",
+            "2–3 minutes",
+            "30 minutes"
+          ],
+          "answer": 2,
+          "explain": "Short and clear."
+        },
+        {
+          "q": "One memorable number helps because…",
+          "options": [
+            "It makes demand concrete",
+            "It confuses listeners",
+            "Numbers are banned",
+            "It replaces the idea"
+          ],
+          "answer": 0,
+          "explain": "Evidence sticks."
+        }
+      ]
+    },
+    {
+      "code": "ethics-and-the-law",
+      "title": "Ethics and the law",
+      "summary": "Honest business, contracts, consumer rights and registering a business in Nigeria.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Honest business in Nigeria",
+          "body": [
+            "Treat customers fairly, keep promises, respect consumer rights and never sell fake or unsafe products.",
+            "Businesses register with the Corporate Affairs Commission (CAC); food and drugs need NAFDAC approval; young people need an adult to sign contracts."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Ethics check",
+        "steps": [
+          "List three ways your business could cause harm and how to avoid them.",
+          "Find which registrations your idea would need.",
+          "Write a short customer promise."
+        ],
+        "check": "Three harms with fixes, the registrations needed, and a customer promise."
+      },
+      "quiz": [
+        {
+          "q": "Businesses in Nigeria register with the…",
+          "options": [
+            "WAEC",
+            "NYSC",
+            "Corporate Affairs Commission (CAC)",
+            "INEC"
+          ],
+          "answer": 2,
+          "explain": "Company registration."
+        },
+        {
+          "q": "Selling food products may need approval from…",
+          "options": [
+            "NAFDAC",
+            "FRSC",
+            "NDLEA",
+            "NPC"
+          ],
+          "answer": 0,
+          "explain": "Food and drugs."
+        },
+        {
+          "q": "Under-18s usually need an adult to…",
+          "options": [
+            "Ask questions",
+            "Make sketches",
+            "Sign contracts",
+            "Have ideas"
+          ],
+          "answer": 2,
+          "explain": "Legal capacity."
+        }
+      ]
+    }
+  ]
+}

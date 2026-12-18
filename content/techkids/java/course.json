@@ -1,0 +1,492 @@
+{
+  "slug": "java",
+  "title": "Java Programming",
+  "status": "full",
+  "coming_later": [
+    "Interactive labs in the browser with automatic checks",
+    "Projects with rubric review and portfolio",
+    "Verifiable course certificate"
+  ],
+  "modules": [
+    {
+      "code": "java-setup-and-syntax",
+      "title": "Java setup and syntax",
+      "summary": "Installing tools, the structure of a Java program and printing output.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Your first Java program",
+          "body": [
+            "Install a JDK (Java Development Kit) and an editor such as VS Code or IntelliJ. Java code lives in classes; the program starts in the main method.",
+            "Save the file with the same name as the public class (Hello.java), compile with javac Hello.java and run with java Hello. Statements end with a semicolon."
+          ],
+          "code": "public class Hello {\n    public static void main(String[] args) {\n        System.out.println(\"Hello, IQSkool!\");\n    }\n}"
+        }
+      ],
+      "challenge": {
+        "title": "Print a name card",
+        "steps": [
+          "Create NameCard.java with a main method.",
+          "Print your first name, your favourite subject and a fun fact on three lines.",
+          "Compile and run it."
+        ],
+        "check": "The program compiles and prints three lines."
+      },
+      "quiz": [
+        {
+          "q": "Where does a Java program start running?",
+          "options": [
+            "Any method",
+            "The main method",
+            "The first comment",
+            "The last class"
+          ],
+          "answer": 1,
+          "explain": "public static void main(String[] args)."
+        },
+        {
+          "q": "Which command compiles Hello.java?",
+          "options": [
+            "java Hello.java",
+            "run Hello",
+            "compile Hello",
+            "javac Hello.java"
+          ],
+          "answer": 3,
+          "explain": "javac is the compiler."
+        },
+        {
+          "q": "Java statements end with a…",
+          "options": [
+            "Comma",
+            "Semicolon",
+            "Full stop",
+            "Colon"
+          ],
+          "answer": 1,
+          "explain": "The ; marks the end."
+        }
+      ]
+    },
+    {
+      "code": "variables-types-and-control-flow",
+      "title": "Variables, types and control flow",
+      "summary": "Types, variables, operators, if statements and loops.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Types and decisions",
+          "body": [
+            "Primitive types: int (whole numbers), double (decimals), boolean (true/false), char (one character). String holds text.",
+            "if/else chooses; for and while loops repeat. Comparison: ==, !=, <, >; combine with && (and), || (or)."
+          ],
+          "code": "int score = 72;\nif (score >= 50) {\n    System.out.println(\"Pass\");\n} else {\n    System.out.println(\"Try again\");\n}\nfor (int i = 1; i <= 5; i++) {\n    System.out.println(i * 7);\n}"
+        }
+      ],
+      "challenge": {
+        "title": "Grade calculator",
+        "steps": [
+          "Store a score in an int.",
+          "Print A for 70+, B for 60–69, C for 50–59 and F below 50.",
+          "Use a for loop to print the 7 times table up to 12."
+        ],
+        "check": "Correct grades for 75, 65, 55 and 40, and a correct times table."
+      },
+      "quiz": [
+        {
+          "q": "Which type stores true or false?",
+          "options": [
+            "boolean",
+            "int",
+            "String",
+            "double"
+          ],
+          "answer": 0,
+          "explain": "Two values."
+        },
+        {
+          "q": "How many times does for (int i = 0; i < 4; i++) run?",
+          "options": [
+            "5",
+            "0",
+            "4",
+            "3"
+          ],
+          "answer": 2,
+          "explain": "i = 0, 1, 2, 3."
+        },
+        {
+          "q": "&& means…",
+          "options": [
+            "and",
+            "or",
+            "not",
+            "equals"
+          ],
+          "answer": 0,
+          "explain": "Both conditions must be true."
+        }
+      ]
+    },
+    {
+      "code": "methods",
+      "title": "Methods",
+      "summary": "Writing and calling methods with parameters and return values.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Reusable methods",
+          "body": [
+            "A method groups code under a name. It can take parameters and return a value; void methods return nothing.",
+            "Methods keep programs short and readable: write once, call many times."
+          ],
+          "code": "static int area(int w, int h) {\n    return w * h;\n}\n\npublic static void main(String[] args) {\n    System.out.println(area(4, 5)); // 20\n}"
+        }
+      ],
+      "challenge": {
+        "title": "Maths helper",
+        "steps": [
+          "Write a method square(int n) that returns n * n.",
+          "Write isEven(int n) that returns a boolean.",
+          "Call both from main for three numbers."
+        ],
+        "check": "Both methods return correct values for three test numbers."
+      },
+      "quiz": [
+        {
+          "q": "A method that returns nothing is declared…",
+          "options": [
+            "int",
+            "null",
+            "empty",
+            "void"
+          ],
+          "answer": 3,
+          "explain": "void = no return value."
+        },
+        {
+          "q": "Values passed into a method are…",
+          "options": [
+            "Packages",
+            "Arguments (for its parameters)",
+            "Classes",
+            "Loops"
+          ],
+          "answer": 1,
+          "explain": "Inputs."
+        },
+        {
+          "q": "area(3, 4) with return w * h gives…",
+          "options": [
+            "7",
+            "34",
+            "1",
+            "12"
+          ],
+          "answer": 3,
+          "explain": "3 × 4."
+        }
+      ]
+    },
+    {
+      "code": "classes-and-objects",
+      "title": "Classes and objects",
+      "summary": "Designing classes, creating objects and encapsulation.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Blueprints and objects",
+          "body": [
+            "A class is a blueprint; an object is one instance made with new. Fields store data; methods give behaviour; a constructor sets up a new object.",
+            "Encapsulation: make fields private and give public getters and setters so data stays valid."
+          ],
+          "code": "class Student {\n    private String name;\n    private int xp;\n    Student(String name) { this.name = name; }\n    void earn(int points) { if (points > 0) xp += points; }\n    int getXp() { return xp; }\n}\n\nStudent s = new Student(\"Ada\");\ns.earn(10);"
+        }
+      ],
+      "challenge": {
+        "title": "Bank account class",
+        "steps": [
+          "Create an Account class with a private balance.",
+          "Add deposit and withdraw methods that refuse negative amounts or overdrafts.",
+          "Create two accounts and test them."
+        ],
+        "check": "Deposits and withdrawals work; invalid ones are refused."
+      },
+      "quiz": [
+        {
+          "q": "An object is created with the keyword…",
+          "options": [
+            "class",
+            "make",
+            "object",
+            "new"
+          ],
+          "answer": 3,
+          "explain": "new Student(\"Ada\")."
+        },
+        {
+          "q": "Making fields private and using methods to change them is…",
+          "options": [
+            "Iteration",
+            "Encapsulation",
+            "Inheritance",
+            "Compilation"
+          ],
+          "answer": 1,
+          "explain": "Protect data."
+        },
+        {
+          "q": "A constructor runs when…",
+          "options": [
+            "The program ends",
+            "A loop repeats",
+            "A file is saved",
+            "An object is created"
+          ],
+          "answer": 3,
+          "explain": "Sets up new objects."
+        }
+      ]
+    },
+    {
+      "code": "inheritance-and-interfaces",
+      "title": "Inheritance and interfaces",
+      "summary": "Reusing code with inheritance, polymorphism and interfaces.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Reusing and sharing behaviour",
+          "body": [
+            "A subclass extends a superclass and inherits its fields and methods; it can override methods with @Override.",
+            "An interface lists methods a class promises to provide. A class can implement many interfaces. Polymorphism: a Shape variable can hold a Circle or a Square."
+          ],
+          "code": "interface Shape { double area(); }\nclass Circle implements Shape {\n    double r;\n    Circle(double r) { this.r = r; }\n    public double area() { return Math.PI * r * r; }\n}\nclass Square implements Shape {\n    double s;\n    Square(double s) { this.s = s; }\n    public double area() { return s * s; }\n}"
+        }
+      ],
+      "challenge": {
+        "title": "Animal sounds",
+        "steps": [
+          "Create an Animal class with a speak() method.",
+          "Make Dog and Cat subclasses that override speak().",
+          "Store them in an Animal array and call speak() on each."
+        ],
+        "check": "Each animal prints its own sound from one loop."
+      },
+      "quiz": [
+        {
+          "q": "A subclass is declared with…",
+          "options": [
+            "inherits",
+            "super",
+            "extends",
+            "implements only"
+          ],
+          "answer": 2,
+          "explain": "class Dog extends Animal."
+        },
+        {
+          "q": "A class promises an interface’s methods with…",
+          "options": [
+            "implements",
+            "extends",
+            "imports",
+            "overrides"
+          ],
+          "answer": 0,
+          "explain": "class Circle implements Shape."
+        },
+        {
+          "q": "One variable type holding different object types is…",
+          "options": [
+            "Recursion",
+            "Casting only",
+            "Polymorphism",
+            "Encapsulation"
+          ],
+          "answer": 2,
+          "explain": "Many forms."
+        }
+      ]
+    },
+    {
+      "code": "collections",
+      "title": "Collections",
+      "summary": "Lists, maps and sets from the collections framework.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Lists and maps",
+          "body": [
+            "ArrayList<T> grows as you add items: add, get, size, remove. HashMap<K,V> stores key–value pairs: put, get, containsKey.",
+            "The enhanced for loop visits each item: for (String n : names)."
+          ],
+          "code": "import java.util.*;\n\nList<String> names = new ArrayList<>();\nnames.add(\"Tolu\");\nnames.add(\"Musa\");\nMap<String, Integer> scores = new HashMap<>();\nscores.put(\"Tolu\", 88);\nfor (String n : names) {\n    System.out.println(n + \": \" + scores.getOrDefault(n, 0));\n}"
+        }
+      ],
+      "challenge": {
+        "title": "Class register",
+        "steps": [
+          "Store five names in an ArrayList.",
+          "Store each pupil’s score in a HashMap.",
+          "Print the average and the top scorer."
+        ],
+        "check": "Correct average and top scorer for the sample data."
+      },
+      "quiz": [
+        {
+          "q": "Which collection stores key–value pairs?",
+          "options": [
+            "ArrayList",
+            "Array",
+            "String",
+            "HashMap"
+          ],
+          "answer": 3,
+          "explain": "Keys map to values."
+        },
+        {
+          "q": "names.size() returns…",
+          "options": [
+            "The memory used",
+            "The number of items",
+            "The first item",
+            "The longest name"
+          ],
+          "answer": 1,
+          "explain": "Count."
+        },
+        {
+          "q": "An ArrayList differs from an array because it…",
+          "options": [
+            "Holds only ints",
+            "Is always sorted",
+            "Cannot be looped",
+            "Can grow and shrink"
+          ],
+          "answer": 3,
+          "explain": "Dynamic size."
+        }
+      ]
+    },
+    {
+      "code": "exceptions-and-testing",
+      "title": "Exceptions and testing",
+      "summary": "Handling errors with exceptions and testing with JUnit.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Handling errors",
+          "body": [
+            "Exceptions signal problems at run time (e.g. NumberFormatException, ArrayIndexOutOfBoundsException). Use try/catch to handle them gracefully.",
+            "Testing: write small checks for each method (JUnit uses assertEquals). Test normal, boundary and invalid inputs."
+          ],
+          "code": "try {\n    int age = Integer.parseInt(\"twelve\");\n} catch (NumberFormatException e) {\n    System.out.println(\"Please type a number.\");\n}"
+        }
+      ],
+      "challenge": {
+        "title": "Safe input",
+        "steps": [
+          "Read a number typed as text.",
+          "Catch the exception when it is not a number and ask again.",
+          "Write three tests for a method that checks if an age is between 5 and 18."
+        ],
+        "check": "Bad input is handled without crashing; tests cover normal, boundary and invalid cases."
+      },
+      "quiz": [
+        {
+          "q": "Code that might fail goes inside…",
+          "options": [
+            "finally only",
+            "main only",
+            "try",
+            "catch"
+          ],
+          "answer": 2,
+          "explain": "try { … }."
+        },
+        {
+          "q": "Integer.parseInt(\"abc\") throws a…",
+          "options": [
+            "NumberFormatException",
+            "NullPointerException",
+            "ArithmeticException",
+            "No exception"
+          ],
+          "answer": 0,
+          "explain": "Not a number."
+        },
+        {
+          "q": "Testing ages 5 and 18 exactly checks the…",
+          "options": [
+            "Speed",
+            "Comments",
+            "Boundaries",
+            "Colours"
+          ],
+          "answer": 2,
+          "explain": "Edge values."
+        }
+      ]
+    },
+    {
+      "code": "mini-project",
+      "title": "Mini project",
+      "summary": "A small console or desktop application built end to end.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Plan, build, improve",
+          "body": [
+            "Choose a small console app: a quiz game, a library tracker or a budget planner.",
+            "Plan the classes first, build one feature at a time, test as you go, and write a short README explaining how to run it."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Quiz master",
+        "steps": [
+          "Create a Question class (text, options, answer).",
+          "Store 10 questions in a List.",
+          "Ask each, keep score and print the result.",
+          "Handle invalid input and add tests."
+        ],
+        "check": "A working quiz app with classes, a collection, error handling, tests and a README."
+      },
+      "quiz": [
+        {
+          "q": "Before coding a project you should first…",
+          "options": [
+            "Plan the classes and features",
+            "Write the README only",
+            "Choose colours",
+            "Skip testing"
+          ],
+          "answer": 0,
+          "explain": "Design first."
+        },
+        {
+          "q": "Building one feature at a time helps you…",
+          "options": [
+            "Avoid testing",
+            "Skip planning",
+            "Find bugs early",
+            "Write more code at once"
+          ],
+          "answer": 2,
+          "explain": "Small steps."
+        },
+        {
+          "q": "A README explains…",
+          "options": [
+            "How to run and use the project",
+            "Your password",
+            "Exam answers",
+            "Nothing useful"
+          ],
+          "answer": 0,
+          "explain": "Documentation."
+        }
+      ]
+    }
+  ]
+}

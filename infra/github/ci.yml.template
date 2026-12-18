@@ -1,0 +1,2 @@
+# IQSkool — the CI workflow now lives in .github/workflows/ci.yml (step 0.2, written 2026-11-19).
+# This file is kept only because the scaffold file plan lists it; edit .github/workflows/ci.yml instead.

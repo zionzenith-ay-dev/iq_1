@@ -1,0 +1,425 @@
+{
+  "slug": "media-production",
+  "title": "Media Production (video, audio, animation)",
+  "status": "full",
+  "coming_later": [
+    "Interactive labs in the browser with automatic checks",
+    "Projects with rubric review and portfolio",
+    "Verifiable course certificate"
+  ],
+  "modules": [
+    {
+      "code": "storytelling-and-scripts",
+      "title": "Storytelling and scripts",
+      "summary": "Finding a story, writing a script and planning shots.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Story and script",
+          "body": [
+            "A short video needs a hook (first 5 seconds), a clear middle and an ending with a message or call to action.",
+            "A two-column script lists what we see and what we hear; a shot list plans each camera shot."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Script a 60-second story",
+        "steps": [
+          "Write a hook, middle and ending for a school story.",
+          "Turn it into a two-column script.",
+          "Make a shot list of at least six shots."
+        ],
+        "check": "A 60-second two-column script and a six-shot list."
+      },
+      "quiz": [
+        {
+          "q": "The hook should grab attention within…",
+          "options": [
+            "The first few seconds",
+            "The last minute",
+            "The credits",
+            "The middle"
+          ],
+          "answer": 0,
+          "explain": "Viewers decide fast."
+        },
+        {
+          "q": "A two-column script lists…",
+          "options": [
+            "Names and ages",
+            "Questions and answers",
+            "What we see and what we hear",
+            "Costs and income"
+          ],
+          "answer": 2,
+          "explain": "Video and audio."
+        },
+        {
+          "q": "A shot list helps you…",
+          "options": [
+            "Plan each camera shot",
+            "Edit faster only",
+            "Choose music only",
+            "Write the title"
+          ],
+          "answer": 0,
+          "explain": "Planning."
+        }
+      ]
+    },
+    {
+      "code": "phone-filming-basics",
+      "title": "Phone filming basics",
+      "summary": "Framing, light and steady filming with a phone.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Better phone video",
+          "body": [
+            "Film landscape for screens (portrait for stories), use the rule of thirds, face the light source, keep the phone steady with two hands or a support.",
+            "Shot sizes: wide (where), medium (who), close-up (emotion). Get permission before filming anyone."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Film your shot list",
+        "steps": [
+          "Film the six shots from your plan.",
+          "Include a wide, a medium and a close-up.",
+          "Check every shot is steady and well lit."
+        ],
+        "check": "Six steady, well-lit shots including wide, medium and close-up, filmed with permission."
+      },
+      "quiz": [
+        {
+          "q": "To light a face well, the subject should face…",
+          "options": [
+            "The light source",
+            "Away from the light",
+            "A dark wall",
+            "The sky directly behind"
+          ],
+          "answer": 0,
+          "explain": "Light on the face."
+        },
+        {
+          "q": "A close-up shot best shows…",
+          "options": [
+            "A crowd",
+            "The weather",
+            "Emotion",
+            "The whole location"
+          ],
+          "answer": 2,
+          "explain": "Faces and detail."
+        },
+        {
+          "q": "Before filming people you must…",
+          "options": [
+            "Get their permission",
+            "Hide the camera",
+            "Film from far away",
+            "Post first"
+          ],
+          "answer": 0,
+          "explain": "Consent."
+        }
+      ]
+    },
+    {
+      "code": "editing-video",
+      "title": "Editing video",
+      "summary": "Cutting, transitions, titles and pacing in a video editor.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Editing",
+          "body": [
+            "Free editors: CapCut, Shotcut, DaVinci Resolve. Cut out mistakes, keep shots short, use simple transitions (cuts and fades), add titles and captions.",
+            "Pacing: change shots every few seconds; end on your message."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Edit your film",
+        "steps": [
+          "Import your shots and order them by the script.",
+          "Trim each shot and add a title and captions.",
+          "Export a 60-second video."
+        ],
+        "check": "A 60-second edited video with title, captions and clean cuts."
+      },
+      "quiz": [
+        {
+          "q": "Captions help because…",
+          "options": [
+            "They add music",
+            "Many people watch without sound",
+            "They hide mistakes",
+            "They are required to export"
+          ],
+          "answer": 1,
+          "explain": "Accessibility and silent viewing."
+        },
+        {
+          "q": "The simplest transition is a…",
+          "options": [
+            "Spin",
+            "Page curl",
+            "Explosion",
+            "Cut"
+          ],
+          "answer": 3,
+          "explain": "Direct change."
+        },
+        {
+          "q": "Good pacing means…",
+          "options": [
+            "No ending",
+            "Changing shots often enough to keep attention",
+            "One long shot",
+            "Random order"
+          ],
+          "answer": 1,
+          "explain": "Keep it moving."
+        }
+      ]
+    },
+    {
+      "code": "audio-recording-and-podcasts",
+      "title": "Audio recording and podcasts",
+      "summary": "Recording clean audio and producing a short podcast.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Clean audio",
+          "body": [
+            "Record in a quiet room with soft furnishings, keep the microphone close (a hand’s width), and do a test recording.",
+            "A podcast episode: intro, segments, outro. Free tools: Audacity. Remove noise and keep levels even."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Record a 3-minute podcast",
+        "steps": [
+          "Plan an intro, two segments and an outro.",
+          "Record in a quiet space.",
+          "Edit out long pauses and normalise the volume."
+        ],
+        "check": "A clear 3-minute episode with intro, two segments and outro."
+      },
+      "quiz": [
+        {
+          "q": "A good place to record is…",
+          "options": [
+            "A quiet room with soft furnishings",
+            "A busy road",
+            "A tiled bathroom",
+            "Near a generator"
+          ],
+          "answer": 0,
+          "explain": "Less echo and noise."
+        },
+        {
+          "q": "A free audio editor is…",
+          "options": [
+            "Paint",
+            "Calculator",
+            "Audacity",
+            "Excel"
+          ],
+          "answer": 2,
+          "explain": "Popular open-source tool."
+        },
+        {
+          "q": "Keeping the microphone close helps…",
+          "options": [
+            "Capture clear voice over background noise",
+            "Make it louder only",
+            "Save battery",
+            "Add echo"
+          ],
+          "answer": 0,
+          "explain": "Better signal."
+        }
+      ]
+    },
+    {
+      "code": "animation-basics",
+      "title": "Animation basics",
+      "summary": "Stop-motion and simple 2D animation.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Making things move",
+          "body": [
+            "Animation is a series of still frames shown quickly (often 12 frames per second). Stop-motion moves objects a little between photos.",
+            "Simple 2D animation tools: Scratch, Pencil2D, FlipaClip."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Make a 5-second stop-motion",
+        "steps": [
+          "Choose a small object and a fixed phone position.",
+          "Take 60 photos, moving the object slightly each time.",
+          "Play them at 12 frames per second."
+        ],
+        "check": "A smooth 5-second stop-motion clip at 12 frames per second."
+      },
+      "quiz": [
+        {
+          "q": "At 12 frames per second, 5 seconds needs…",
+          "options": [
+            "60 frames",
+            "12 frames",
+            "17 frames",
+            "120 frames"
+          ],
+          "answer": 0,
+          "explain": "12 × 5."
+        },
+        {
+          "q": "Stop-motion works by…",
+          "options": [
+            "Drawing one picture",
+            "Recording sound",
+            "Photographing small movements frame by frame",
+            "Filming continuously"
+          ],
+          "answer": 2,
+          "explain": "Frame by frame."
+        },
+        {
+          "q": "Why keep the phone in a fixed position?",
+          "options": [
+            "So the background does not jump",
+            "To save battery",
+            "To make it louder",
+            "It is not needed"
+          ],
+          "answer": 0,
+          "explain": "Stable frames."
+        }
+      ]
+    },
+    {
+      "code": "explainer-videos",
+      "title": "Explainer videos",
+      "summary": "Making a clear explainer video on a school topic.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Explain clearly",
+          "body": [
+            "One idea per video, simple words, visuals that show (diagrams, objects), and a summary at the end.",
+            "Check facts with a teacher or reliable source before publishing."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Explain a school topic",
+        "steps": [
+          "Pick a topic from StudyMate.",
+          "Script a 90-second explainer with three visuals.",
+          "Record, edit and check the facts."
+        ],
+        "check": "A 90-second fact-checked explainer with three visuals and a summary."
+      },
+      "quiz": [
+        {
+          "q": "An explainer video should focus on…",
+          "options": [
+            "One clear idea",
+            "Every topic at once",
+            "Only music",
+            "Advertising"
+          ],
+          "answer": 0,
+          "explain": "Focus."
+        },
+        {
+          "q": "Before publishing you should…",
+          "options": [
+            "Skip the ending",
+            "Remove captions",
+            "Check the facts",
+            "Add more effects"
+          ],
+          "answer": 2,
+          "explain": "Accuracy."
+        },
+        {
+          "q": "Visuals should…",
+          "options": [
+            "Show the idea, not just decorate",
+            "Distract viewers",
+            "Be random",
+            "Replace the script entirely"
+          ],
+          "answer": 0,
+          "explain": "Support understanding."
+        }
+      ]
+    },
+    {
+      "code": "online-safety-and-copyright",
+      "title": "Online safety and copyright",
+      "summary": "Consent, privacy, copyright and safe sharing of media.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Safe and legal sharing",
+          "body": [
+            "Never share faces, names, uniforms or locations of children without consent from them and their parents. Share learner work privately unless an adult approves.",
+            "Use your own media or licensed/Creative Commons media with credit; using copyrighted music without permission can get videos removed."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Safety and rights check",
+        "steps": [
+          "Review your video for faces, names, uniforms and locations.",
+          "List every piece of music and image and its licence.",
+          "Replace anything you cannot use."
+        ],
+        "check": "A checklist showing consent for every person and a licence for every media item."
+      },
+      "quiz": [
+        {
+          "q": "Before sharing a video of classmates you need…",
+          "options": [
+            "Only your own decision",
+            "Nothing",
+            "A filter",
+            "Their and their parents’ consent"
+          ],
+          "answer": 3,
+          "explain": "Consent protects children."
+        },
+        {
+          "q": "Copyrighted music without permission may…",
+          "options": [
+            "Be free always",
+            "Get your video removed",
+            "Make it better",
+            "Be required"
+          ],
+          "answer": 1,
+          "explain": "Copyright claims."
+        },
+        {
+          "q": "Creative Commons media can often be used if you…",
+          "options": [
+            "Remove the creator’s name",
+            "Sell it as yours",
+            "Change it secretly",
+            "Give credit as the licence requires"
+          ],
+          "answer": 3,
+          "explain": "Attribution."
+        }
+      ]
+    }
+  ]
+}

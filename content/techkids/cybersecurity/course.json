@@ -1,0 +1,487 @@
+{
+  "slug": "cybersecurity",
+  "title": "Cybersecurity",
+  "status": "full",
+  "coming_later": [
+    "Interactive labs in the browser with automatic checks",
+    "Projects with rubric review and portfolio",
+    "Verifiable course certificate"
+  ],
+  "modules": [
+    {
+      "code": "cyber-safety-basics",
+      "title": "Cyber safety basics",
+      "summary": "Common online threats, scams and how to stay safe.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Staying safe online",
+          "body": [
+            "The CIA triad: confidentiality (only the right people see data), integrity (data is not changed wrongly) and availability (it works when needed).",
+            "Common threats: phishing (fake messages that trick you), malware, scams and oversharing. Stop, think, check before you click; tell a trusted adult if something feels wrong."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Spot the phish",
+        "steps": [
+          "Study five sample messages provided in the lab.",
+          "Mark each as safe or phishing.",
+          "Write the clue that gave each one away (urgent tone, odd link, spelling)."
+        ],
+        "check": "Five messages classified with one clear clue each."
+      },
+      "quiz": [
+        {
+          "q": "The C in the CIA triad stands for…",
+          "options": [
+            "Computer",
+            "Cloud",
+            "Code",
+            "Confidentiality"
+          ],
+          "answer": 3,
+          "explain": "Only authorised access."
+        },
+        {
+          "q": "A message urging you to “log in now or lose your account” with a strange link is likely…",
+          "options": [
+            "A backup",
+            "Phishing",
+            "Safe",
+            "A software update"
+          ],
+          "answer": 1,
+          "explain": "Urgency plus odd link."
+        },
+        {
+          "q": "If something online makes you uncomfortable, you should…",
+          "options": [
+            "Keep it secret",
+            "Reply angrily",
+            "Share it widely",
+            "Tell a trusted adult"
+          ],
+          "answer": 3,
+          "explain": "Get help."
+        }
+      ]
+    },
+    {
+      "code": "passwords-and-authentication",
+      "title": "Passwords and authentication",
+      "summary": "Strong passwords, password managers and two-step verification.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Proving who you are",
+          "body": [
+            "Authentication factors: something you know (password), have (phone, key) or are (fingerprint). Multi-factor authentication (MFA) combines two or more.",
+            "Strong passwords are long passphrases, unique per site, stored in a password manager. Systems store passwords hashed with a slow algorithm such as bcrypt or Argon2, never in plain text."
+          ],
+          "code": "# Python: hash and check a password with bcrypt\nimport bcrypt\nh = bcrypt.hashpw(b\"correct horse battery staple\", bcrypt.gensalt())\nprint(bcrypt.checkpw(b\"correct horse battery staple\", h))  # True"
+        }
+      ],
+      "challenge": {
+        "title": "Passphrase lab",
+        "steps": [
+          "Create three passphrases of four random words.",
+          "Compare their length with an 8-character password.",
+          "Turn on MFA for one school or family account with an adult."
+        ],
+        "check": "Three long passphrases and MFA enabled on one account."
+      },
+      "quiz": [
+        {
+          "q": "Which is the strongest password?",
+          "options": [
+            "river-mango-lantern-cloud",
+            "password1",
+            "123456",
+            "myname2010"
+          ],
+          "answer": 0,
+          "explain": "Long and random."
+        },
+        {
+          "q": "MFA means using…",
+          "options": [
+            "No password",
+            "A longer username",
+            "Two or more kinds of proof",
+            "One password twice"
+          ],
+          "answer": 2,
+          "explain": "Multiple factors."
+        },
+        {
+          "q": "Websites should store passwords…",
+          "options": [
+            "Hashed with a slow algorithm",
+            "In plain text",
+            "In a spreadsheet",
+            "In emails"
+          ],
+          "answer": 0,
+          "explain": "bcrypt or Argon2."
+        }
+      ]
+    },
+    {
+      "code": "networks",
+      "title": "Networks",
+      "summary": "How networks work and where attackers look for weaknesses.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "How attacks travel",
+          "body": [
+            "Data moves in packets between IP addresses and ports. Firewalls allow or block traffic by rules.",
+            "Public Wi-Fi can be watched by others: use HTTPS sites and avoid logging in to sensitive accounts on open networks."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Firewall rules",
+        "steps": [
+          "Given a small school network diagram, list which ports must stay open (e.g. 443 for HTTPS).",
+          "Write three allow rules and one default-deny rule.",
+          "Explain why default-deny is safer."
+        ],
+        "check": "Correct allow rules plus a default-deny rule with a clear reason."
+      },
+      "quiz": [
+        {
+          "q": "A firewall…",
+          "options": [
+            "Allows or blocks traffic by rules",
+            "Speeds up the CPU",
+            "Stores passwords",
+            "Prints documents"
+          ],
+          "answer": 0,
+          "explain": "Traffic filter."
+        },
+        {
+          "q": "HTTPS normally uses port…",
+          "options": [
+            "21",
+            "25",
+            "443",
+            "80"
+          ],
+          "answer": 2,
+          "explain": "Secure web."
+        },
+        {
+          "q": "A safe default firewall policy is…",
+          "options": [
+            "Deny unless allowed",
+            "Allow everything",
+            "Allow only at night",
+            "No rules"
+          ],
+          "answer": 0,
+          "explain": "Least privilege."
+        }
+      ]
+    },
+    {
+      "code": "web-security",
+      "title": "Web security",
+      "summary": "How websites are attacked (phishing, injection, XSS) and defended.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Common web flaws",
+          "body": [
+            "SQL injection: untrusted input changes a database query. Fix with prepared statements. Cross-site scripting (XSS): untrusted input runs as script. Fix by escaping output and a Content Security Policy.",
+            "Always validate input on the server, use HTTPS and keep software updated."
+          ],
+          "code": "# Unsafe: query = \"SELECT * FROM users WHERE name = '\" + name + \"'\"\n# Safe (prepared statement):\ncur.execute(\"SELECT * FROM users WHERE name = %s\", (name,))"
+        }
+      ],
+      "challenge": {
+        "title": "Fix the form",
+        "steps": [
+          "In the practice app, find the query built by joining strings.",
+          "Rewrite it as a prepared statement.",
+          "Escape the name when it is shown on the page."
+        ],
+        "check": "The query uses parameters and output is escaped; the test payloads no longer work."
+      },
+      "quiz": [
+        {
+          "q": "The fix for SQL injection is…",
+          "options": [
+            "Prepared statements",
+            "Longer passwords",
+            "Bigger servers",
+            "Hiding the page"
+          ],
+          "answer": 0,
+          "explain": "Parameters keep data separate."
+        },
+        {
+          "q": "XSS happens when…",
+          "options": [
+            "A password is long",
+            "An image is large",
+            "Untrusted input runs as script in a page",
+            "A server is slow"
+          ],
+          "answer": 2,
+          "explain": "Script injection."
+        },
+        {
+          "q": "Input should be validated…",
+          "options": [
+            "On the server",
+            "Only in the browser",
+            "Never",
+            "Only by users"
+          ],
+          "answer": 0,
+          "explain": "Browsers can be bypassed."
+        }
+      ]
+    },
+    {
+      "code": "cryptography-basics",
+      "title": "Cryptography basics",
+      "summary": "Hashing, encryption and keys explained with simple ciphers.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Secrets in code",
+          "body": [
+            "Encryption turns plaintext into ciphertext with a key. Symmetric encryption (AES) uses one shared key; asymmetric (public-key) encryption uses a public and a private key.",
+            "Hashing (SHA-256) is one-way and checks integrity. A Caesar cipher shifts letters and is easy to break, which shows why modern algorithms are needed."
+          ],
+          "code": "def caesar(text, k):\n    return \"\".join(chr((ord(c) - 65 + k) % 26 + 65) if c.isupper() else c for c in text)\nprint(caesar(\"HELLO\", 3))  # KHOOR"
+        }
+      ],
+      "challenge": {
+        "title": "Break the Caesar cipher",
+        "steps": [
+          "Encrypt a sentence with a shift of your choice.",
+          "Swap with a partner and try all 26 shifts to break theirs.",
+          "Explain why this is weak."
+        ],
+        "check": "The partner’s message decrypted and a clear explanation of the weakness."
+      },
+      "quiz": [
+        {
+          "q": "AES is an example of…",
+          "options": [
+            "Hashing",
+            "A firewall",
+            "A virus",
+            "Symmetric encryption"
+          ],
+          "answer": 3,
+          "explain": "One shared key."
+        },
+        {
+          "q": "A hash function is…",
+          "options": [
+            "A network",
+            "One-way",
+            "Easily reversed",
+            "A type of password"
+          ],
+          "answer": 1,
+          "explain": "Cannot be undone."
+        },
+        {
+          "q": "HELLO with a Caesar shift of 1 becomes…",
+          "options": [
+            "GDKKN",
+            "HELLO",
+            "JGNNQ",
+            "IFMMP"
+          ],
+          "answer": 3,
+          "explain": "Each letter +1."
+        }
+      ]
+    },
+    {
+      "code": "ethical-hacking-and-the-law",
+      "title": "Ethical hacking and the law",
+      "summary": "Ethical hacking, permission and Nigerian cybercrime law.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Rules of engagement",
+          "body": [
+            "Ethical hackers test only systems they own or have written permission to test, stay within the agreed scope and report findings responsibly.",
+            "In Nigeria, the Cybercrimes (Prohibition, Prevention, etc.) Act 2015 makes unauthorised access an offence. Practise only in labs and capture-the-flag (CTF) environments."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Write a scope agreement",
+        "steps": [
+          "Draft a one-page permission form for testing a practice website.",
+          "List what is in scope and out of scope.",
+          "Add how findings will be reported."
+        ],
+        "check": "A scope agreement with in-scope and out-of-scope items and a reporting plan."
+      },
+      "quiz": [
+        {
+          "q": "Before testing any system you need…",
+          "options": [
+            "A fast laptop",
+            "A nickname",
+            "Nothing",
+            "Written permission"
+          ],
+          "answer": 3,
+          "explain": "Authorisation."
+        },
+        {
+          "q": "The Nigerian law on computer crime is the…",
+          "options": [
+            "Partnership Act",
+            "Cybercrimes Act 2015",
+            "Companies Act",
+            "Electoral Act"
+          ],
+          "answer": 1,
+          "explain": "Cybercrimes Act."
+        },
+        {
+          "q": "Where should beginners practise hacking skills?",
+          "options": [
+            "On school servers",
+            "On banks’ websites",
+            "On friends’ phones",
+            "In labs and CTF challenges"
+          ],
+          "answer": 3,
+          "explain": "Safe and legal."
+        }
+      ]
+    },
+    {
+      "code": "incident-response",
+      "title": "Incident response",
+      "summary": "What to do when something goes wrong: detect, contain, recover, report.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "When something goes wrong",
+          "body": [
+            "Steps: prepare, detect and analyse, contain, eradicate, recover, and learn lessons.",
+            "Keep logs, back up data (3-2-1: three copies, two media, one off-site) and report incidents quickly to the right person."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Tabletop exercise",
+        "steps": [
+          "Read a scenario: a classmate’s account posts spam.",
+          "Write what you do at each response step.",
+          "List two lessons to prevent it next time."
+        ],
+        "check": "Actions for each step and two prevention lessons."
+      },
+      "quiz": [
+        {
+          "q": "The first step after detecting a malware infection is usually to…",
+          "options": [
+            "Post about it",
+            "Contain it",
+            "Celebrate",
+            "Ignore it"
+          ],
+          "answer": 1,
+          "explain": "Stop the spread."
+        },
+        {
+          "q": "The 3-2-1 backup rule keeps one copy…",
+          "options": [
+            "On the desktop",
+            "In email",
+            "Nowhere",
+            "Off-site"
+          ],
+          "answer": 3,
+          "explain": "Survives disasters."
+        },
+        {
+          "q": "The final step of incident response is…",
+          "options": [
+            "Containment",
+            "Lessons learned",
+            "Detection",
+            "Preparation"
+          ],
+          "answer": 1,
+          "explain": "Improve."
+        }
+      ]
+    },
+    {
+      "code": "ctf-challenge",
+      "title": "CTF challenge",
+      "summary": "A capture-the-flag challenge in a safe practice environment.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Capture the flag",
+          "body": [
+            "A CTF is a legal security competition: solve puzzles in cryptography, web, forensics and logic to find hidden “flags”.",
+            "Work in a team, take notes on every attempt and write up how you solved each challenge."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "IQSkool mini-CTF",
+        "steps": [
+          "Solve the five practice challenges in the lab (cipher, hidden text, web form, file metadata, logic).",
+          "Submit each flag.",
+          "Write a short write-up for two challenges."
+        ],
+        "check": "At least three flags captured and two clear write-ups."
+      },
+      "quiz": [
+        {
+          "q": "A CTF is…",
+          "options": [
+            "A password manager",
+            "A legal security competition",
+            "A computer virus",
+            "A type of firewall"
+          ],
+          "answer": 1,
+          "explain": "Capture the flag."
+        },
+        {
+          "q": "A write-up explains…",
+          "options": [
+            "Your password",
+            "Other teams’ flags",
+            "Nothing",
+            "How you solved a challenge"
+          ],
+          "answer": 3,
+          "explain": "Share learning."
+        },
+        {
+          "q": "Why take notes during a CTF?",
+          "options": [
+            "It is not useful",
+            "To track what you tried",
+            "To slow down",
+            "To hide answers"
+          ],
+          "answer": 1,
+          "explain": "Avoid repeating work."
+        }
+      ]
+    }
+  ]
+}

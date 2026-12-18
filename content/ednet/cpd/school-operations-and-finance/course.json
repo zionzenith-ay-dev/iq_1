@@ -1,0 +1,196 @@
+{
+ "slug": "school-operations-and-finance",
+ "title": "School Operations and Finance Basics",
+ "audience": "school_leaders",
+ "category": "school-leadership",
+ "hours": 3,
+ "summary": "Run a financially healthy school: budgets, fees, cash flow, records and compliance.",
+ "status": "published",
+ "outcomes": [
+  "Build and monitor a simple annual budget",
+  "Manage fee collection and cash flow",
+  "Keep records and policies in order"
+ ],
+ "modules": [
+  {
+   "title": "Budgeting",
+   "minutes": 12,
+   "summary": "A budget turns your priorities into numbers and helps you avoid surprises.",
+   "key_points": [
+    "List all income: fees, grants, other.",
+    "List costs: salaries (often the biggest), rent, utilities, materials, maintenance.",
+    "Keep a reserve for emergencies (aim for at least one month of costs).",
+    "Compare actual spending with the budget every month."
+   ],
+   "activity": "Draft a one-page annual budget with income, costs and a reserve line.",
+   "reflection": "What was your biggest unplanned cost last year?",
+   "quiz": [
+    {
+     "q": "The biggest cost in most schools is…",
+     "options": [
+      "Salaries",
+      "Chalk",
+      "Uniforms"
+     ],
+     "answer": 0,
+     "why": "Staff costs dominate budgets."
+    },
+    {
+     "q": "A reserve fund is for…",
+     "options": [
+      "Emergencies and unexpected costs",
+      "Bonuses only",
+      "Nothing"
+     ],
+     "answer": 0,
+     "why": "Reserves prevent crises."
+    },
+    {
+     "q": "Budgets should be reviewed…",
+     "options": [
+      "Monthly against actual spending",
+      "Once every five years",
+      "Never"
+     ],
+     "answer": 0,
+     "why": "Regular review catches problems early."
+    }
+   ]
+  },
+  {
+   "title": "Fees and cash flow",
+   "minutes": 12,
+   "summary": "Profitable schools can still fail if cash runs out. Plan when money comes in and goes out.",
+   "key_points": [
+    "Publish fees clearly with due dates and payment options (bank transfer, instalments).",
+    "Track who has paid with a simple register or software, not memory.",
+    "Follow up late payments politely and early.",
+    "Plan cash flow month by month, especially around term starts."
+   ],
+   "activity": "Create a month-by-month cash-flow table for next term.",
+   "reflection": "Which months are tightest for cash at your school?",
+   "quiz": [
+    {
+     "q": "Cash flow planning shows…",
+     "options": [
+      "When money comes in and goes out",
+      "Exam results",
+      "Staff attendance"
+     ],
+     "answer": 0,
+     "why": "Timing matters as much as totals."
+    },
+    {
+     "q": "Late fees should be followed up…",
+     "options": [
+      "Early and politely",
+      "Never",
+      "By sending children home in public"
+     ],
+     "answer": 0,
+     "why": "Respectful early follow-up works best."
+    },
+    {
+     "q": "Payment records should be kept…",
+     "options": [
+      "In a register or software",
+      "In memory",
+      "Nowhere"
+     ],
+     "answer": 0,
+     "why": "Records prevent disputes."
+    }
+   ]
+  },
+  {
+   "title": "Records, compliance and data",
+   "minutes": 12,
+   "summary": "Good records protect the school and its learners.",
+   "key_points": [
+    "Keep registration, staff, safety and financial records up to date.",
+    "Know your state's registration and inspection requirements.",
+    "Protect learner data: only collect what you need, store it safely, limit access (NDPA 2023 in Nigeria).",
+    "Keep policies current: safeguarding, behaviour, health and safety, complaints."
+   ],
+   "activity": "List your school's key policies and the date each was last reviewed.",
+   "reflection": "Who can access learner records in your school today?",
+   "quiz": [
+    {
+     "q": "Learner data should be…",
+     "options": [
+      "Collected only as needed and stored securely",
+      "Shared freely",
+      "Posted online"
+     ],
+     "answer": 0,
+     "why": "Data protection law requires care."
+    },
+    {
+     "q": "Policies should be…",
+     "options": [
+      "Reviewed regularly",
+      "Written once and forgotten",
+      "Kept secret from staff"
+     ],
+     "answer": 0,
+     "why": "Current policies guide practice."
+    },
+    {
+     "q": "Nigeria's data protection law is…",
+     "options": [
+      "The NDPA 2023",
+      "The Traffic Act",
+      "There is none"
+     ],
+     "answer": 0,
+     "why": "The Nigeria Data Protection Act 2023 applies."
+    }
+   ]
+  },
+  {
+   "title": "Staffing and procurement",
+   "minutes": 12,
+   "summary": "Recruit carefully and spend wisely.",
+   "key_points": [
+    "Check references and identity before hiring anyone who will work with children.",
+    "Write clear job descriptions and contracts.",
+    "Get at least three quotes for major purchases.",
+    "Keep receipts and approve spending in pairs above a set amount."
+   ],
+   "activity": "Review your hiring checklist: does it include references and safeguarding checks?",
+   "reflection": "Where could you save money without hurting learning?",
+   "quiz": [
+    {
+     "q": "Before hiring someone to work with children you must…",
+     "options": [
+      "Check references and identity",
+      "Only interview",
+      "Hire relatives first"
+     ],
+     "answer": 0,
+     "why": "Safer recruitment protects children."
+    },
+    {
+     "q": "For major purchases you should…",
+     "options": [
+      "Get several quotes",
+      "Buy from the first seller",
+      "Pay cash without receipts"
+     ],
+     "answer": 0,
+     "why": "Quotes ensure value."
+    },
+    {
+     "q": "Approving large spending in pairs helps…",
+     "options": [
+      "Prevent errors and fraud",
+      "Slow everything for no reason",
+      "Nothing"
+     ],
+     "answer": 0,
+     "why": "Two-person approval is a key control."
+    }
+   ]
+  }
+ ]
+}

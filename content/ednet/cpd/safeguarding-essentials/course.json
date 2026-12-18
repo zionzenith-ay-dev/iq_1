@@ -1,0 +1,196 @@
+{
+ "slug": "safeguarding-essentials",
+ "title": "Safeguarding Essentials for Educators and Carers",
+ "audience": "educators",
+ "category": "ed-management",
+ "hours": 3,
+ "summary": "Recognise signs of abuse and neglect, respond safely to disclosures, and report concerns the right way.",
+ "status": "published",
+ "outcomes": [
+  "Recognise the main types and signs of abuse",
+  "Respond safely when a child tells you something",
+  "Record and report concerns to the designated lead"
+ ],
+ "modules": [
+  {
+   "title": "What safeguarding means",
+   "minutes": 12,
+   "summary": "Safeguarding is everyone's job: protecting children from harm and helping them be safe and healthy. Nigeria's Child Rights Act 2003 and state laws set out children's rights to protection.",
+   "key_points": [
+    "The main types of abuse are physical, emotional, sexual and neglect; online abuse and exploitation also occur.",
+    "Every school, club and children's home should have a designated safeguarding lead (DSL).",
+    "Know your organisation's policy and who to contact, including out of hours.",
+    "If a child is in immediate danger, contact emergency services and the DSL at once."
+   ],
+   "activity": "Find your organisation's safeguarding policy and write down the DSL's name and phone number.",
+   "reflection": "Who would you contact today if you were worried about a child?",
+   "quiz": [
+    {
+     "q": "Whose responsibility is safeguarding?",
+     "options": [
+      "Only the head teacher",
+      "Everyone who works with children",
+      "Only parents"
+     ],
+     "answer": 1,
+     "why": "Every adult has a role."
+    },
+    {
+     "q": "What does DSL stand for?",
+     "options": [
+      "Designated safeguarding lead",
+      "Daily school log",
+      "District school leader"
+     ],
+     "answer": 0,
+     "why": "The DSL coordinates concerns."
+    },
+    {
+     "q": "If a child is in immediate danger you should…",
+     "options": [
+      "Wait until the next day",
+      "Contact emergency services and the DSL at once",
+      "Ask the child to stay quiet"
+     ],
+     "answer": 1,
+     "why": "Immediate danger needs immediate action."
+    }
+   ]
+  },
+  {
+   "title": "Recognising signs",
+   "minutes": 12,
+   "summary": "Signs can be physical, behavioural or emotional. One sign alone may not mean abuse, but patterns and changes matter.",
+   "key_points": [
+    "Unexplained injuries, especially in unusual places, or inconsistent explanations.",
+    "Sudden changes in behaviour, withdrawal, fear of going home, or regression.",
+    "Signs of neglect: hunger, poor hygiene, untreated illness, frequent absence.",
+    "Online signs: secrecy about devices, gifts from unknown adults, distress after being online."
+   ],
+   "activity": "List three changes in a learner's behaviour that would make you look more closely.",
+   "reflection": "Why is it important not to investigate on your own?",
+   "quiz": [
+    {
+     "q": "Which is a possible sign of neglect?",
+     "options": [
+      "Frequent hunger and poor hygiene",
+      "Good attendance",
+      "Neat homework"
+     ],
+     "answer": 0,
+     "why": "Basic needs not being met can indicate neglect."
+    },
+    {
+     "q": "A single sign means…",
+     "options": [
+      "Abuse is certain",
+      "Stay alert and record; patterns matter",
+      "Ignore it"
+     ],
+     "answer": 1,
+     "why": "Record and share concerns; don't jump to conclusions."
+    },
+    {
+     "q": "Secrecy about devices and gifts from unknown adults may suggest…",
+     "options": [
+      "Online grooming",
+      "Good behaviour",
+      "Nothing"
+     ],
+     "answer": 0,
+     "why": "These are common grooming signs."
+    }
+   ]
+  },
+  {
+   "title": "When a child tells you",
+   "minutes": 12,
+   "summary": "A disclosure takes courage. Your calm response helps the child and protects any later action.",
+   "key_points": [
+    "Listen, stay calm, and believe the child enough to act.",
+    "Do not promise to keep it secret — explain you must tell someone who can help.",
+    "Use open questions only (\"Tell me more\"); do not lead or interrogate.",
+    "Write down what was said in the child's words, with date and time, as soon as possible."
+   ],
+   "activity": "Practise the words you would use to explain that you cannot keep a secret but will get help.",
+   "reflection": "How would you feel hearing a disclosure, and how will you stay calm?",
+   "quiz": [
+    {
+     "q": "If a child asks you to keep a secret about harm, you should…",
+     "options": [
+      "Promise to keep it",
+      "Explain you must tell someone who can help",
+      "Refuse to listen"
+     ],
+     "answer": 1,
+     "why": "Never promise secrecy you cannot keep."
+    },
+    {
+     "q": "Which question is appropriate?",
+     "options": [
+      "Did your uncle hit you?",
+      "Tell me more about that",
+      "Why didn't you tell someone earlier?"
+     ],
+     "answer": 1,
+     "why": "Open questions avoid leading the child."
+    },
+    {
+     "q": "Your notes should include…",
+     "options": [
+      "The child's own words, date and time",
+      "Your guesses about who did it",
+      "Nothing — just remember"
+     ],
+     "answer": 0,
+     "why": "Accurate records support action."
+    }
+   ]
+  },
+  {
+   "title": "Reporting and safer practice",
+   "minutes": 12,
+   "summary": "Pass concerns to the DSL the same day, follow up, and protect children through safer working practices.",
+   "key_points": [
+    "Report to the DSL the same day; if the concern is about the DSL or head, go to the next level or the authorities.",
+    "Never confront the alleged abuser yourself.",
+    "Safer practice: avoid being alone with a child out of sight, use school channels for messages, no private social media contact.",
+    "On IQSkool, use the 'report a concern' tools; chat with children is off by default."
+   ],
+   "activity": "Check how concerns are recorded in your organisation and where the forms are kept.",
+   "reflection": "What safer-practice habit will you start this week?",
+   "quiz": [
+    {
+     "q": "Concerns should be passed to the DSL…",
+     "options": [
+      "The same day",
+      "At the end of term",
+      "Only if certain"
+     ],
+     "answer": 0,
+     "why": "Delays can put children at risk."
+    },
+    {
+     "q": "If the concern is about the DSL, you should…",
+     "options": [
+      "Do nothing",
+      "Go to the next level or the authorities",
+      "Tell the DSL"
+     ],
+     "answer": 1,
+     "why": "Escalate around the person involved."
+    },
+    {
+     "q": "Which is safer practice?",
+     "options": [
+      "Private social media chats with learners",
+      "Using official school channels to communicate",
+      "Giving learners lifts alone"
+     ],
+     "answer": 1,
+     "why": "Official channels protect children and staff."
+    }
+   ]
+  }
+ ]
+}

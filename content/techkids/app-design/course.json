@@ -1,0 +1,457 @@
+{
+  "slug": "app-design",
+  "title": "App Design (UI/UX and prototyping)",
+  "status": "full",
+  "coming_later": [
+    "Interactive labs in the browser with automatic checks",
+    "Projects with rubric review and portfolio",
+    "Verifiable course certificate"
+  ],
+  "modules": [
+    {
+      "code": "design-thinking",
+      "title": "Design thinking",
+      "summary": "Empathise, define, ideate, prototype and test: the design-thinking cycle.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "The five stages",
+          "body": [
+            "Empathise (understand people), define (state the problem), ideate (many ideas), prototype (quick versions) and test (learn from users). You often loop back.",
+            "Write the problem as a “How might we …?” question, e.g. “How might we help students find their next class quickly?”"
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Redesign a school notice board",
+        "steps": [
+          "Ask three classmates what is hard about finding information on the board.",
+          "Write one “How might we …?” question.",
+          "Sketch three different ideas in 10 minutes.",
+          "Show them to a classmate and note what they liked."
+        ],
+        "check": "A problem statement, three distinct sketches and written feedback from one user."
+      },
+      "quiz": [
+        {
+          "q": "Which stage comes first in design thinking?",
+          "options": [
+            "Prototype",
+            "Test",
+            "Ideate",
+            "Empathise"
+          ],
+          "answer": 3,
+          "explain": "Understanding users comes first."
+        },
+        {
+          "q": "“How might we …?” questions help you…",
+          "options": [
+            "Measure sales",
+            "Frame the problem as an opportunity",
+            "Write code",
+            "Choose colours"
+          ],
+          "answer": 1,
+          "explain": "They turn problems into design challenges."
+        },
+        {
+          "q": "Why make quick prototypes?",
+          "options": [
+            "To finish faster without users",
+            "To impress teachers",
+            "Because they are final",
+            "To test ideas cheaply before building"
+          ],
+          "answer": 3,
+          "explain": "Cheap tests save time and money."
+        }
+      ]
+    },
+    {
+      "code": "user-research-and-personas",
+      "title": "User research and personas",
+      "summary": "Interviewing users safely and turning findings into personas and needs.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Talking to users safely",
+          "body": [
+            "Interview classmates or family, not strangers online. Ask open questions (“Tell me about the last time…”) and listen more than you talk.",
+            "Never collect personal details you don’t need; ask permission before writing notes."
+          ]
+        },
+        {
+          "heading": "Personas",
+          "body": [
+            "A persona is a made-up person who represents a group of real users: name, age group, goals, frustrations and a quote.",
+            "Personas keep the team designing for real needs, not their own guesses."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Create a persona",
+        "steps": [
+          "Interview two people about how they revise for exams.",
+          "Group their answers into goals and frustrations.",
+          "Write a persona with a name, goals, frustrations and a quote."
+        ],
+        "check": "A one-page persona based on real interview notes, with no real names or personal details."
+      },
+      "quiz": [
+        {
+          "q": "A good interview question is…",
+          "options": [
+            "“Yes or no: is it good?”",
+            "“What is your home address?”",
+            "“Tell me about the last time you revised.”",
+            "“You like our app, don’t you?”"
+          ],
+          "answer": 2,
+          "explain": "Open questions get real stories."
+        },
+        {
+          "q": "A persona is…",
+          "options": [
+            "A made-up person representing real users",
+            "A real customer’s profile",
+            "The designer’s own view",
+            "A logo"
+          ],
+          "answer": 0,
+          "explain": "It summarises a user group."
+        },
+        {
+          "q": "Which detail should you NOT collect in user research?",
+          "options": [
+            "Frustrations",
+            "How they use the product",
+            "Unneeded personal details like addresses",
+            "Goals"
+          ],
+          "answer": 2,
+          "explain": "Collect only what you need."
+        }
+      ]
+    },
+    {
+      "code": "sketching-and-wireframes",
+      "title": "Sketching and wireframes",
+      "summary": "From paper sketches to low-fidelity wireframes for each screen.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Sketch first",
+          "body": [
+            "Paper sketches are fast: draw boxes for content, lines for text and circles for images. Make many versions.",
+            "Crazy 8s: fold paper into 8 panels and sketch 8 ideas in 8 minutes."
+          ]
+        },
+        {
+          "heading": "Wireframes",
+          "body": [
+            "A low-fidelity wireframe shows layout and content without colours or real images. Label each part (header, menu, button).",
+            "Draw one wireframe per screen and number them in the order users see them."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Wireframe a homework app",
+        "steps": [
+          "Do Crazy 8s for the home screen.",
+          "Pick the best idea and draw it as a labelled wireframe.",
+          "Add wireframes for “add homework” and “homework list”.",
+          "Number the screens in order."
+        ],
+        "check": "Eight quick sketches and three labelled, numbered wireframes."
+      },
+      "quiz": [
+        {
+          "q": "A low-fidelity wireframe shows…",
+          "options": [
+            "Layout and content placement",
+            "Final colours and photos",
+            "Working code",
+            "Prices"
+          ],
+          "answer": 0,
+          "explain": "It is about structure."
+        },
+        {
+          "q": "Crazy 8s means…",
+          "options": [
+            "8 users tested",
+            "8 colours",
+            "8 sketches in 8 minutes",
+            "8 screens in a final app"
+          ],
+          "answer": 2,
+          "explain": "Fast idea generation."
+        },
+        {
+          "q": "Why sketch on paper first?",
+          "options": [
+            "It is fast and cheap to change",
+            "It looks professional",
+            "It is required by law",
+            "It saves battery"
+          ],
+          "answer": 0,
+          "explain": "Speed encourages many ideas."
+        }
+      ]
+    },
+    {
+      "code": "ui-basics-colour-type-icons",
+      "title": "UI basics: colour, type, icons",
+      "summary": "Colour, typography, icons and spacing that make screens clear.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Visual basics",
+          "body": [
+            "Use a small colour palette with one accent for actions. Keep text contrast high. Use one or two fonts, with clear sizes for headings and body.",
+            "Icons need labels unless they are universal (search, home). Use consistent spacing (e.g. multiples of 8 px)."
+          ]
+        },
+        {
+          "heading": "Touch and clarity",
+          "body": [
+            "Buttons should look tappable and be at least 44 × 44 px. Put the main action where thumbs reach easily."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Style your wireframes",
+        "steps": [
+          "Choose a primary, accent and neutral colour.",
+          "Pick heading and body fonts and sizes.",
+          "Turn one wireframe into a styled screen with labelled icons.",
+          "Check text contrast passes a checker."
+        ],
+        "check": "One styled screen with a three-colour palette, two type sizes, labelled icons and passing contrast."
+      },
+      "quiz": [
+        {
+          "q": "The minimum comfortable touch target is about…",
+          "options": [
+            "10 × 10 px",
+            "100 × 10 px",
+            "5 × 5 px",
+            "44 × 44 px"
+          ],
+          "answer": 3,
+          "explain": "Fingers need space."
+        },
+        {
+          "q": "Why label icons?",
+          "options": [
+            "To use more colours",
+            "Many icons are unclear on their own",
+            "Labels look busy",
+            "Icons are always obvious"
+          ],
+          "answer": 1,
+          "explain": "Labels avoid guessing."
+        },
+        {
+          "q": "Using spacing in multiples of 8 px gives…",
+          "options": [
+            "Random layouts",
+            "Bigger files",
+            "Fewer colours",
+            "A consistent rhythm"
+          ],
+          "answer": 3,
+          "explain": "Consistency looks tidy."
+        }
+      ]
+    },
+    {
+      "code": "prototyping-flows",
+      "title": "Prototyping flows",
+      "summary": "Linking screens into clickable prototypes of real user journeys.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Clickable prototypes",
+          "body": [
+            "Link screens so tapping a button opens the next screen. Free tools: Figma, Penpot, or paper prototypes.",
+            "A user flow is the path through screens to finish a task, e.g. open app → add homework → save → see list."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Build a clickable flow",
+        "steps": [
+          "Choose one task, e.g. “add homework”.",
+          "Link your styled screens in the order of the flow.",
+          "Add a back button on every screen.",
+          "Ask a classmate to complete the task without help."
+        ],
+        "check": "A clickable prototype where a classmate completes the task without being told where to tap."
+      },
+      "quiz": [
+        {
+          "q": "A user flow is…",
+          "options": [
+            "A font",
+            "The path of screens to complete a task",
+            "A colour palette",
+            "A database"
+          ],
+          "answer": 1,
+          "explain": "Steps through the app."
+        },
+        {
+          "q": "Why add a back button?",
+          "options": [
+            "To fill space",
+            "It is decoration",
+            "To slow users down",
+            "So users can recover from mistakes"
+          ],
+          "answer": 3,
+          "explain": "Users must be able to go back."
+        },
+        {
+          "q": "A prototype is tested by…",
+          "options": [
+            "Printing it",
+            "Watching real users try a task",
+            "Reading the code",
+            "Counting colours"
+          ],
+          "answer": 1,
+          "explain": "Observation reveals problems."
+        }
+      ]
+    },
+    {
+      "code": "usability-testing",
+      "title": "Usability testing",
+      "summary": "Running a usability test, observing problems and improving the design.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Running a test",
+          "body": [
+            "Give the user a task, not instructions (“Add Friday’s maths homework”). Ask them to think aloud. Do not help; note where they hesitate.",
+            "Five users usually reveal most of the big problems."
+          ]
+        },
+        {
+          "heading": "Improving",
+          "body": [
+            "List problems by how often and how badly they block users. Fix the worst first, then test again."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Test and improve",
+        "steps": [
+          "Test your prototype with three users using the same task.",
+          "Write down every problem you saw.",
+          "Rank problems by severity.",
+          "Fix the top two and retest with one user."
+        ],
+        "check": "Notes from three tests, a ranked problem list, and evidence the top two problems were fixed."
+      },
+      "quiz": [
+        {
+          "q": "During a usability test you should…",
+          "options": [
+            "Skip the task",
+            "Watch quietly and take notes",
+            "Tell the user where to tap",
+            "Defend your design"
+          ],
+          "answer": 1,
+          "explain": "Helping hides problems."
+        },
+        {
+          "q": "“Think aloud” means the user…",
+          "options": [
+            "Stays silent",
+            "Writes an essay",
+            "Reads the code",
+            "Says what they are thinking as they go"
+          ],
+          "answer": 3,
+          "explain": "You hear their reasoning."
+        },
+        {
+          "q": "Which problems should you fix first?",
+          "options": [
+            "None",
+            "Those that stop users completing tasks",
+            "Colour preferences",
+            "The smallest ones"
+          ],
+          "answer": 1,
+          "explain": "Severity matters most."
+        }
+      ]
+    },
+    {
+      "code": "accessibility-in-design",
+      "title": "Accessibility in design",
+      "summary": "Contrast, text size, touch targets and designing for every user.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Designing for everyone",
+          "body": [
+            "Contrast: normal text needs a ratio of at least 4.5:1. Never use colour alone to show meaning (add an icon or text).",
+            "Support large text, screen readers (meaningful labels, alt text) and simple, clear language."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Accessibility audit",
+        "steps": [
+          "Check every text colour pair with a contrast checker.",
+          "Find any place where colour alone shows meaning and fix it.",
+          "Write alt text for every image.",
+          "Test one screen with the phone’s large-text setting."
+        ],
+        "check": "All text passes 4.5:1 contrast, colour is never the only signal, every image has alt text, and the screen works with large text."
+      },
+      "quiz": [
+        {
+          "q": "Minimum contrast for normal text is…",
+          "options": [
+            "1:1",
+            "2:1",
+            "10:1 only",
+            "4.5:1"
+          ],
+          "answer": 3,
+          "explain": "WCAG AA level."
+        },
+        {
+          "q": "Why not use colour alone to show an error?",
+          "options": [
+            "It loads slowly",
+            "Colour-blind users may not see it",
+            "Colours are expensive",
+            "Red is banned"
+          ],
+          "answer": 1,
+          "explain": "Add text or an icon too."
+        },
+        {
+          "q": "Alt text helps…",
+          "options": [
+            "Images load faster",
+            "Designers pick colours",
+            "Search ads",
+            "Screen-reader users understand images"
+          ],
+          "answer": 3,
+          "explain": "It describes images."
+        }
+      ]
+    }
+  ]
+}

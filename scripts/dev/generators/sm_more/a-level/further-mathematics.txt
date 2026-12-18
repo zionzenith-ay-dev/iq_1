@@ -1,0 +1,456 @@
+# complex-numbers
+P (2 + 3i) + (1 − i) = | 3 + 2i | 1 + 4i ~ 3 + 4i ~ 2 − 3i | Addition. | Add real and imaginary parts.
+P (1 + i)(1 − i) = | 2 | 0 ~ 1 − i² only ~ 2i | Multiplication. | 1 − i² = 2.
+P i² = | −1 | 1 ~ i ~ −i | Powers of i. | Definition.
+P i⁴ = | 1 | −1 ~ i ~ −i | Powers of i. | (i²)².
+P The complex conjugate of 4 − 5i is… | 4 + 5i | −4 + 5i ~ −4 − 5i ~ 5 − 4i | Conjugates. | Change the sign of i.
+P |5 + 12i| = | 13 | 17 ~ 7 ~ 169 | Modulus. | √(25 + 144).
+P z × z* equals… | |z|² | 2 Re(z) ~ 0 ~ 2i Im(z) | Conjugates. | Real result.
+P The polar form of a complex number is… | r(cos θ + i sin θ) | r + iθ ~ θ(cos r + i sin r) ~ r cos θ only | Forms. | Modulus–argument.
+P arg(−1) = | π | 0 ~ π/2 ~ −π/2 | Argument. | Negative real axis.
+P (3 + 2i)/(1 + i) is simplified by multiplying by… | (1 − i)/(1 − i) | (1 + i)/(1 + i) ~ i/i ~ 2 | Division. | Realise the denominator.
+Q The roots of z² + 4 = 0 are… | ±2i | ±2 ~ ±4i ~ 2 ± i | z² = −4.
+Q The roots of z² + 2z + 5 = 0 are… | −1 ± 2i | 1 ± 2i ~ −2 ± i ~ −1 ± 4i | Quadratic formula.
+Q Re(7 − 3i) = | 7 | −3 ~ 3 ~ −7 | Real part.
+Q Im(7 − 3i) = | −3 | 7 ~ 3 ~ −3i | Imaginary part (a real number).
+Q When multiplying complex numbers in polar form, the arguments are… | added | multiplied ~ subtracted ~ unchanged | Polar multiplication.
+Q When dividing complex numbers in polar form, the moduli are… | divided | added ~ multiplied ~ unchanged | Polar division.
+Q (1 + i)² = | 2i | 2 ~ 0 ~ 1 + i² only | 1 + 2i + i².
+Q e^(iθ) = | cos θ + i sin θ | cos θ − i sin θ ~ sin θ + i cos θ ~ 1 + iθ | Euler's formula.
+# matrices
+P A 2 × 3 matrix has… | 2 rows and 3 columns | 3 rows and 2 columns ~ 6 rows ~ 5 entries | Order. | Rows × columns.
+P Matrix multiplication AB is possible when… | columns of A equal rows of B | rows of A equal rows of B ~ both are square only ~ A and B are equal | Multiplication. | Conformable.
+P Matrix multiplication is generally… | not commutative | always commutative ~ impossible ~ only for vectors | Properties. | AB ≠ BA.
+P The identity matrix I satisfies… | AI = IA = A | AI = 0 ~ AI = 2A ~ A + I = A | Identity. | Leaves A unchanged.
+P For A = [a b; c d], A⁻¹ = | (1/(ad − bc)) [d −b; −c a] | (1/(ad + bc)) [a b; c d] ~ [d b; c a] ~ (ad − bc)[a −b; −c d] | Inverse. | 2 × 2 formula.
+P det [2 5; 1 3] = | 1 | 11 ~ −1 ~ 6 | Determinant. | 6 − 5.
+P The determinant gives the area scale factor of… | a transformation | a vector only ~ a matrix sum ~ a reflection only | Meaning. | Area.
+P A stretch parallel to the x-axis, factor 3, has matrix… | [3 0; 0 1] | [1 0; 0 3] ~ [3 0; 0 3] ~ [0 3; 1 0] | Transformations. | Scales x.
+P (A⁻¹)⁻¹ = | A | A⁻¹ ~ I ~ 0 | Inverse. | Undo twice.
+P The transpose of a matrix swaps… | rows and columns | signs ~ diagonals only ~ nothing | Transpose. | Aᵀ.
+Q det [4 2; 6 3] = | 0 | 24 ~ 12 ~ −6 | 12 − 12.
+Q [1 2; 3 4] + [0 1; 1 0] = | [1 3; 4 4] | [1 2; 3 4] ~ [0 2; 3 0] ~ [1 1; 2 4] | Add entries.
+Q 2[3 −1; 0 4] = | [6 −2; 0 8] | [5 1; 2 6] ~ [3 −1; 0 4] ~ [6 −1; 0 4] | Scalar multiplication.
+Q The zero matrix added to A gives… | A | 0 ~ I ~ 2A | Additive identity.
+Q (AB)ᵀ = | BᵀAᵀ | AᵀBᵀ ~ AB ~ (BA)⁻¹ | Reverse order.
+Q A matrix with det = 1 preserves… | area | shape always ~ angles always ~ orientation reversed | Area scale factor 1.
+Q The product of a 3 × 2 and a 2 × 4 matrix has order… | 3 × 4 | 2 × 2 ~ 4 × 3 ~ 3 × 2 | Outer dimensions.
+Q [1 0; 0 1] is the… | identity matrix | zero matrix ~ reflection in y = x ~ rotation of 90° | I₂.
+# further-calculus
+P d/dx (arctan x) = | 1/(1 + x²) | 1/√(1 − x²) ~ −1/(1 + x²) ~ sec²x | Inverse trig. | Standard result.
+P d/dx (arcsin x) = | 1/√(1 − x²) | 1/(1 + x²) ~ −1/√(1 − x²) ~ cos x | Inverse trig. | Standard result.
+P The Maclaurin series for eˣ begins… | 1 + x + x²/2! + … | x − x³/3! + … ~ 1 − x²/2! + … ~ x + x²/2 + … | Series. | All terms positive.
+P sinh x = | (eˣ − e⁻ˣ)/2 | (eˣ + e⁻ˣ)/2 ~ eˣ − e⁻ˣ ~ (e⁻ˣ − eˣ)/2 | Hyperbolic. | Definition.
+P cosh x = | (eˣ + e⁻ˣ)/2 | (eˣ − e⁻ˣ)/2 ~ eˣ + e⁻ˣ ~ 2eˣ | Hyperbolic. | Definition.
+P The mean value of f on [a, b] is… | (1/(b − a)) ∫ₐᵇ f(x) dx | ∫ₐᵇ f(x) dx ~ (f(a) + f(b))/2 always ~ (b − a) ∫ f | Mean value. | Average height.
+P Volume of revolution about the x-axis is… | π ∫ y² dx | ∫ y dx ~ 2π ∫ y dx ~ π ∫ y dx | Volumes. | Discs.
+P x = r cos θ and y = … | r sin θ | r tan θ ~ θ sin r ~ r/θ | Polar. | Conversion.
+P ∫ 1/√(1 − x²) dx = | arcsin x + c | arctan x + c ~ ln x + c ~ arccos x only | Integration. | Standard.
+P A reduction formula expresses Iₙ in terms of… | Iₙ₋₁ or Iₙ₋₂ | Iₙ₊₁ only ~ n only ~ x only | Integration. | Recursive.
+Q d/dx (sinh x) = | cosh x | sinh x ~ −cosh x ~ tanh x | Derivative.
+Q The Maclaurin series for sin x begins… | x − x³/3! + x⁵/5! − … | 1 − x²/2! + … ~ 1 + x + x²/2! + … ~ x + x³/3 + … | Odd powers.
+Q tanh x = | sinh x / cosh x | cosh x / sinh x ~ 1/cosh x ~ sinh x × cosh x | Definition.
+Q r² = x² + … | y² | 2xy ~ θ² ~ 1 | Polar conversion.
+Q ∫ 1/(4 + x²) dx = | (1/2) arctan(x/2) + c | arctan(x/2) + c ~ 2 arctan(2x) + c ~ (1/4) arctan x + c | (1/a) arctan(x/a).
+Q d/dx (arccos x) = | −1/√(1 − x²) | 1/√(1 − x²) ~ 1/(1 + x²) ~ −sin x | Standard.
+Q The mean value of x² on [0, 3] is… | 3 | 9 ~ 1 ~ 4.5 | (1/3) × 9.
+Q The arc length formula is… | ∫ √(1 + (dy/dx)²) dx | ∫ y² dx ~ ∫ (dy/dx) dx ~ π ∫ y dx | Curve length.
+# differential-equations
+P A first-order linear DE has the form… | dy/dx + P(x)y = Q(x) | d²y/dx² + y = 0 ~ y = mx + c ~ dy/dx = y² | Forms. | Linear.
+P The integrating factor for dy/dx + P(x)y = Q(x) is… | e^(∫P dx) | e^(∫Q dx) ~ ∫P dx ~ P(x) | Method. | IF.
+P Separating variables means writing… | g(y) dy = f(x) dx | y = f(x) ~ dy/dx = 0 ~ y² = x² | Method. | Separate.
+P dy/dx = 3y has general solution… | y = Ae^(3x) | y = 3x + c ~ y = e^x + 3 ~ y = 3e^x | Exponential. | Growth.
+P The auxiliary equation for y″ + 3y′ + 2y = 0 is… | m² + 3m + 2 = 0 | m² + 2m + 3 = 0 ~ m + 3 = 0 ~ 3m² + 2 = 0 | Second order. | Characteristic.
+P Distinct real roots m₁, m₂ give… | y = Ae^(m₁x) + Be^(m₂x) | y = (A + Bx)e^(mx) ~ y = A cos x ~ y = Ax + B | Second order. | Two exponentials.
+P Roots ±ki give… | y = A cos kx + B sin kx | y = Ae^(kx) ~ y = (A + Bx)e^(kx) ~ y = kx | Second order. | Oscillation.
+P A particular integral is found to match… | the right-hand side f(x) | zero ~ the auxiliary equation ~ the boundary only | Method. | PI.
+P Boundary or initial conditions are used to find… | the arbitrary constants | the auxiliary equation ~ the order ~ the integrating factor | Method. | Particular solution.
+P Newton's law of cooling gives dT/dt = | −k(T − T₀) | kT² ~ T + T₀ ~ −kt | Modelling. | Proportional to difference.
+Q The integrating factor for dy/dx + y/x = x is… | x | e^x ~ 1/x ~ ln x | e^(ln x).
+Q y″ − 4y = 0 has general solution… | y = Ae^(2x) + Be^(−2x) | y = A cos 2x + B sin 2x ~ y = (A + Bx)e^(2x) ~ y = 4x | m = ±2.
+Q The order of a differential equation is… | the highest derivative present | the number of terms ~ the degree of x ~ the number of constants always 1 | Highest derivative.
+Q dy/dx = x has general solution… | y = x²/2 + c | y = x + c ~ y = 2x ~ y = e^x | Integrate.
+Q A first-order DE's general solution has… | one arbitrary constant | two constants ~ none ~ three constants | One constant.
+Q For y″ + y = 3, a particular integral is… | y = 3 | y = 3x ~ y = 3e^x ~ y = 0 | Constant trial.
+Q Population growth with a limit is modelled by the… | logistic equation | linear equation ~ SHM equation ~ heat equation | Carrying capacity.
+Q Auxiliary roots −2 ± 3i give… | y = e^(−2x)(A cos 3x + B sin 3x) | y = Ae^(3x) + Be^(−2x) ~ y = (A + Bx)e^(−2x) ~ y = A cos 2x | Damped oscillation.
+# further-statistics-and-mechanics
+P For X ~ Po(λ), E(X) = | λ | λ² ~ √λ ~ 1/λ | Poisson. | Mean.
+P The geometric distribution models… | trials until the first success | successes in n trials ~ time between events only ~ continuous data | Distributions. | First success.
+P For a geometric distribution with p, E(X) = | 1/p | p ~ 1 − p ~ p² | Geometric. | Mean.
+P Momentum = | mass × velocity | mass × acceleration ~ force × time only ~ ½mv² | Mechanics. | p = mv.
+P Impulse = | force × time | mass × acceleration ~ ½mv² ~ distance × time | Mechanics. | Ft.
+P Centripetal acceleration = | v²/r | vr ~ v/r ~ r²/v | Circular motion. | Towards centre.
+P For circular motion, v = | rω | r/ω ~ ω/r ~ r²ω | Circular motion. | Linear speed.
+P The coefficient of restitution e = | speed of separation ÷ speed of approach | approach ÷ separation ~ mass × speed ~ 1 always | Collisions. | Newton's law.
+P A Type I error is… | rejecting H₀ when it is true | accepting H₀ when false ~ a calculation slip ~ no error | Hypothesis tests. | False positive.
+P For a continuous random variable, total probability equals… | the area under the pdf = 1 | the height of the pdf ~ 0 ~ the mean | Continuous. | Area.
+Q For X ~ Po(5), P(X = 0) = | e⁻⁵ | 5e⁻⁵ ~ 0 ~ 1 − e⁻⁵ | λ⁰e^(−λ)/0!.
+Q A 2 kg ball moving at 3 m s⁻¹ has momentum… | 6 N s | 1.5 N s ~ 9 N s ~ 5 N s | 2 × 3.
+Q A Type II error is… | accepting H₀ when it is false | rejecting H₀ when true ~ a sampling bias ~ choosing α | False negative.
+Q Angular speed of 2 rad s⁻¹ at radius 3 m gives speed… | 6 m s⁻¹ | 1.5 m s⁻¹ ~ 5 m s⁻¹ ~ 12 m s⁻¹ | v = rω.
+Q For a geometric distribution with p = 0.2, E(X) = | 5 | 0.2 ~ 4 ~ 0.8 | 1/0.2.
+Q For a continuous random variable, P(X = a) = | 0 | 1 ~ f(a) ~ the mean | Single points.
+Q The centripetal force on mass m is… | mv²/r | mv/r ~ mr/v² ~ m²v/r | F = ma.
+Q E(aX + b) = | aE(X) + b | a²E(X) + b ~ aE(X) ~ E(X) + b only | Linear rule.
+# proof-by-induction
+P The base case usually checks n = | 1 | 0 always ~ k ~ ∞ | Steps. | First value.
+P The inductive hypothesis assumes the statement is true for… | n = k | n = 1 only ~ all n ~ n = k + 2 | Steps. | Assume.
+P The conclusion of an induction proof states the result is true for… | all positive integers n | n = 1 only ~ n = k only ~ no values | Steps. | Conclusion.
+P To prove 3ⁿ − 1 is divisible by 2, write f(k + 1) in terms of… | f(k) | f(1) only ~ k² ~ 2ⁿ | Divisibility. | Link terms.
+P Σ r from 1 to n for n = 4 equals… | 10 | 16 ~ 8 ~ 20 | Check. | 1 + 2 + 3 + 4.
+P Σ r³ from 1 to n equals… | n²(n + 1)²/4 | n(n + 1)/2 ~ n(n + 1)(2n + 1)/6 ~ n³ | Standard results. | Square of Σ r.
+P Induction can prove matrix results such as… | [1 1; 0 1]ⁿ = [1 n; 0 1] | AB = BA always ~ det A = 0 ~ A + B = I | Matrices. | Powers.
+P In the inductive step you assume P(k) and show… | P(k + 1) | P(k − 1) ~ P(1) ~ P(2k) | Steps. | Next case.
+P For a sequence uₙ₊₁ = 2uₙ + 1 with u₁ = 1, u₃ = | 7 | 5 ~ 3 ~ 15 | Sequences. | 1, 3, 7.
+P Induction works like… | a chain of dominoes | a single calculation ~ a counter-example ~ a graph | Idea. | Each implies the next.
+Q Σ r from 1 to 10 equals… | 55 | 100 ~ 45 ~ 50 | 10 × 11 ÷ 2.
+Q Σ r² from 1 to 3 equals… | 14 | 9 ~ 6 ~ 36 | 1 + 4 + 9.
+Q A single counter-example can… | disprove a general statement | prove a statement ~ replace induction ~ prove the base case | Disproof.
+Q Proving f(n) = 6ⁿ − 1 is divisible by 5 works because f(k + 1) = | 6f(k) + 5 | f(k) + 6 ~ 5f(k) ~ f(k) − 1 | 6^(k+1) − 1 = 6(6ᵏ − 1) + 5.
+Q Σ (2r − 1) from 1 to n equals… | n² | 2n ~ n(n + 1) ~ n²/2 | Sum of odd numbers.
+Q Without the base case, an induction proof is… | incomplete | still valid ~ stronger ~ a direct proof | Needs a start.
+Q For uₙ₊₁ = uₙ + 3 with u₁ = 2, uₙ = | 3n − 1 | 2n + 1 ~ 3n + 2 ~ n + 3 | Arithmetic sequence.
+Q Strong induction assumes the result for… | all values up to k | only n = k ~ only n = 1 ~ no values | Stronger hypothesis.
+# roots-of-polynomials
+P For ax² + bx + c = 0, αβ = | c/a | −b/a ~ b/a ~ −c/a | Quadratics. | Product.
+P For ax³ + bx² + cx + d = 0, α + β + γ = | −b/a | b/a ~ c/a ~ −d/a | Cubics. | Sum.
+P For ax³ + bx² + cx + d = 0, αβ + βγ + γα = | c/a | −c/a ~ b/a ~ d/a | Cubics. | Pair sums.
+P α² + β² = | (α + β)² − 2αβ | (α + β)² + 2αβ ~ αβ² ~ (α − β)² | Identities. | Rearrange.
+P For x² − 5x + 6 = 0, α + β = | 5 | −5 ~ 6 ~ −6 | Quadratics. | −b/a.
+P For x² − 5x + 6 = 0, αβ = | 6 | −6 ~ 5 ~ 1 | Quadratics. | c/a.
+P For a quartic, the sum of roots is… | −b/a | b/a ~ c/a ~ e/a | Quartics. | Pattern continues.
+P Complex roots of real polynomials occur in… | conjugate pairs | triples ~ single roots only ~ real pairs only | Roots. | Conjugates.
+P To find an equation with roots α + 2, substitute… | x − 2 for x | x + 2 for x ~ 2x for x ~ x/2 for x | Transformations. | Shift.
+P A cubic with real coefficients always has at least… | one real root | three real roots ~ no real roots ~ two complex roots only | Cubics. | Odd degree.
+Q For x² + 3x − 10 = 0, α² + β² = | 29 | 9 ~ −11 ~ 19 | 9 − 2(−10).
+Q For x³ − 6x² + 11x − 6 = 0, α + β + γ = | 6 | −6 ~ 11 ~ 1 | −(−6)/1.
+Q For x³ − 6x² + 11x − 6 = 0, αβγ = | 6 | −6 ~ 11 ~ 1 | −d/a = 6.
+Q For roots 2α and 2β of x² + px + q = 0, substitute… | x/2 for x | 2x for x ~ x − 2 for x ~ x + 2 for x | Scale roots.
+Q (α − β)² = | (α + β)² − 4αβ | (α + β)² − 2αβ ~ α² − β² ~ 4αβ | Identity.
+Q A quadratic with roots 3 and −4 is… | x² + x − 12 = 0 | x² − x − 12 = 0 ~ x² + 7x + 12 = 0 ~ x² − 12 = 0 | Sum −1, product −12.
+Q For x² − 4x + 1 = 0, 1/α + 1/β = | 4 | 1/4 ~ −4 ~ 1 | (α + β)/αβ = 4/1.
+Q A quartic with real coefficients and roots 1 + i and 2 − i also has roots… | 1 − i and 2 + i | −1 − i and −2 + i ~ 1 + i twice ~ no others | Conjugate pairs.
+# argand-diagrams-and-loci
+P On an Argand diagram, the horizontal axis is the… | real axis | imaginary axis ~ modulus axis ~ argument axis | Diagram. | Re.
+P The point 3 − 2i is plotted at… | (3, −2) | (−2, 3) ~ (3, 2) ~ (−3, 2) | Plotting. | Coordinates.
+P |z − a| = r represents a… | circle centre a radius r | straight line ~ half-line ~ parabola | Loci. | Circle.
+P arg(z − a) = θ represents a… | half-line from a | full circle ~ straight line through the origin always ~ point | Loci. | Ray.
+P |z − a| = |z − b| represents the… | perpendicular bisector of a and b | circle through a ~ line through a and b ~ ellipse | Loci. | Equidistant.
+P The modulus is the… | distance from the origin | angle from the axis ~ real part ~ imaginary part | Diagram. | Length.
+P The argument is the… | angle from the positive real axis | distance ~ real part ~ conjugate | Diagram. | Angle.
+P |z| < 2 represents… | the inside of a circle of radius 2 | the outside of the circle ~ a line ~ the circle only | Regions. | Interior.
+P The conjugate z* is the reflection of z in the… | real axis | imaginary axis ~ line y = x ~ origin | Diagram. | Reflection.
+P Adding complex numbers corresponds to… | vector addition | rotation ~ reflection ~ enlargement | Geometry. | Vectors.
+Q |z − 3i| = 2 is a circle with centre… | 3i | −3i ~ 3 ~ 2 | Centre (0, 3).
+Q arg z = π/4 is a half-line making 45° with… | the positive real axis | the imaginary axis ~ the negative real axis ~ the line y = −x | First quadrant.
+Q |1 + i| = | √2 | 2 ~ 1 ~ 0 | √(1 + 1).
+Q Multiplying z by 2 on an Argand diagram… | enlarges it by factor 2 from the origin | rotates it by 2 rad ~ reflects it ~ moves it 2 right | Scaling.
+Q −z is the image of z after… | a rotation of 180° about the origin | a reflection in the real axis ~ a translation ~ an enlargement factor 2 | Half-turn.
+Q |z + 2| = 5 is a circle with centre… | −2 | 2 ~ 5 ~ −5 | z − (−2).
+Q The region |z| > 3 is… | outside a circle of radius 3 | inside the circle ~ a half-plane ~ a line | Exterior.
+Q arg(2 + 2i) = | π/4 | π/2 ~ π/3 ~ 0 | Equal parts.
+# de-moivres-theorem
+P De Moivre's theorem states (cos θ + i sin θ)ⁿ = | cos nθ + i sin nθ | cos θⁿ + i sin θⁿ ~ n cos θ + i n sin θ ~ cos nθ − i sin nθ | Theorem. | Powers.
+P The cube roots of unity are 1, ω and… | ω² | −ω ~ 1/ω² only ~ i | Roots of unity. | ω³ = 1.
+P ω³ = | 1 | 0 ~ ω ~ −1 | Roots of unity. | ω is a cube root of 1.
+P The nth roots of unity are… | e^(2πik/n) for k = 0, …, n − 1 | e^(πik) ~ n e^(ik) ~ k/n | Roots of unity. | Formula.
+P The nth roots of unity form a regular… | n-sided polygon | circle only ~ triangle always ~ line | Geometry. | Polygon.
+P z = e^(iθ) gives z + 1/z = | 2 cos θ | 2i sin θ ~ cos θ ~ 2 sin θ | Identities. | Useful result.
+P z = e^(iθ) gives z − 1/z = | 2i sin θ | 2 cos θ ~ i sin θ ~ 2 sin θ | Identities. | Useful result.
+P De Moivre's theorem can express cos 3θ in terms of… | powers of cos θ | sin 3θ only ~ tan θ only ~ e only | Applications. | Multiple angles.
+P The 4th roots of unity are… | 1, i, −1, −i | 1, 2, 3, 4 ~ ±1 only ~ ±i only | Roots of unity. | Square.
+P z^n = 1 has how many complex roots? | n | 1 ~ 2 ~ n − 1 | Roots. | Fundamental theorem.
+Q cos 2θ in terms of cos θ is… | 2cos²θ − 1 | 1 − 2cos²θ ~ cos²θ ~ 2cos θ | Double angle.
+Q (cos θ + i sin θ)⁻¹ = | cos θ − i sin θ | cos θ + i sin θ ~ −cos θ − i sin θ ~ sin θ + i cos θ | Negative power.
+Q The square roots of i are… | ±(1 + i)/√2 | ±i ~ ±1 ~ ±(1 − i) | e^(iπ/4).
+Q Each cube root of unity has modulus… | 1 | 3 ~ 1/3 ~ 0 | Unit circle.
+Q ω = e^(2πi/3) has argument… | 2π/3 | π/3 ~ π ~ 3π/2 | 120°.
+Q (2(cos π/6 + i sin π/6))³ = | 8i | 8 ~ 2i ~ 6i | 8(cos π/2 + i sin π/2).
+Q The roots of z³ = 8 have modulus… | 2 | 8 ~ 3 ~ 1 | Cube root of 8.
+Q ω² written in terms of ω̄ (the conjugate of ω) is… | ω̄ | −ω ~ 1 ~ ω | ω² = 1/ω = ω̄ on the unit circle.
+# matrix-transformations
+P Rotation by θ anticlockwise about the origin has matrix… | [cos θ −sin θ; sin θ cos θ] | [cos θ sin θ; −sin θ cos θ] ~ [sin θ cos θ; cos θ sin θ] ~ [1 θ; 0 1] | Rotations. | Standard.
+P Reflection in y = x has matrix… | [0 1; 1 0] | [1 0; 0 −1] ~ [−1 0; 0 1] ~ [0 −1; −1 0] | Reflections. | Swap coordinates.
+P Reflection in the y-axis has matrix… | [−1 0; 0 1] | [1 0; 0 −1] ~ [0 1; 1 0] ~ [−1 0; 0 −1] | Reflections. | Negate x.
+P An enlargement of scale factor k centre the origin has matrix… | [k 0; 0 k] | [k 0; 0 1] ~ [1 k; 0 1] ~ [0 k; k 0] | Enlargements. | kI.
+P A shear with x-axis invariant has matrix… | [1 k; 0 1] | [k 0; 0 1] ~ [1 0; k 1] ~ [0 1; 1 0] | Shears. | Invariant line.
+P The image of a unit square under M has area… | |det M| | det M² ~ trace M ~ 1 always | Area. | Determinant.
+P A line of invariant points… | has every point mapped to itself | maps to another line ~ moves ~ is always the y-axis | Invariance. | Fixed points.
+P An invariant line maps… | onto itself, not necessarily pointwise | to a different line ~ to the origin ~ to a point | Invariance. | Same line.
+P Rotation by 180° about the origin has matrix… | [−1 0; 0 −1] | [1 0; 0 1] ~ [0 −1; 1 0] ~ [0 1; −1 0] | Rotations. | −I.
+P The columns of a transformation matrix are the images of… | the unit vectors i and j | the origin ~ the point (1, 1) only ~ random points | Construction. | Basis.
+Q The single transformation equivalent to two reflections in the same line is… | the identity | a rotation of 180° ~ an enlargement ~ a shear | Self-inverse.
+Q A rotation matrix has determinant… | 1 | −1 ~ 0 ~ 2 | Preserves area and orientation.
+Q A reflection matrix has determinant… | −1 | 1 ~ 0 ~ 2 | Reverses orientation.
+Q A shear matrix has determinant… | 1 | 0 ~ k ~ −1 | Area preserved.
+Q In 3D, rotation about the z-axis leaves… | z-coordinates unchanged | x-coordinates unchanged ~ nothing unchanged ~ all coordinates doubled | Axis fixed.
+Q The image of (1, 0) under rotation of 90° anticlockwise is… | (0, 1) | (0, −1) ~ (−1, 0) ~ (1, 1) | Quarter turn.
+Q A transformation with determinant 0 maps the plane onto… | a line or a point | the whole plane ~ a circle ~ a larger plane | Area collapses.
+Q A 3D enlargement of scale factor 2 multiplies volume by… | 8 | 2 ~ 4 ~ 6 | 2³.
+# determinants-inverses-and-linear-systems
+P det [1 0 0; 0 2 0; 0 0 3] = | 6 | 0 ~ 1 ~ 3 | Diagonal. | Product of diagonal.
+P The inverse of a 3 × 3 matrix uses… | the adjugate (transpose of cofactors) divided by det | only the transpose ~ the trace ~ the identity | Method. | Adjugate.
+P A matrix is non-singular when… | det ≠ 0 | det = 0 ~ it is square only ~ trace = 0 | Invertibility. | Has inverse.
+P The cofactor of an element includes the sign pattern… | + − + / − + − / + − + | all positive ~ all negative ~ alternating rows only | Cofactors. | Checkerboard.
+P If det M ≠ 0, the system Mx = b has… | a unique solution | no solution ~ infinitely many ~ two solutions | Systems. | Unique.
+P If det M = 0, the system has… | either no solution or infinitely many | a unique solution ~ exactly two solutions ~ always one solution | Systems. | Singular.
+P Three planes forming a sheaf share… | a common line | a single point ~ nothing ~ a parallel direction only | Geometry. | Line.
+P Three planes forming a prism have… | no common point | one point ~ a common line ~ infinitely many points | Geometry. | Inconsistent.
+P det(AB) = | det A × det B | det A + det B ~ det A − det B ~ det A ÷ det B | Properties. | Multiplicative.
+P det(kA) for a 3 × 3 matrix A is… | k³ det A | k det A ~ k² det A ~ det A | Properties. | Scale each row.
+Q det [2 1 0; 0 1 0; 0 0 4] = | 8 | 6 ~ 2 ~ 0 | Upper triangular: 2 × 1 × 4.
+Q det(A⁻¹) = | 1/det A | det A ~ −det A ~ (det A)² | Inverse property.
+Q det(Aᵀ) = | det A | −det A ~ 1/det A ~ 0 | Transpose property.
+Q Swapping two rows of a matrix changes the determinant's… | sign | value to zero ~ magnitude only ~ nothing | Row swap.
+Q The minor of an element is the determinant of the matrix after… | deleting its row and column | doubling it ~ transposing ~ adding a row | Minor.
+Q A system with infinitely many solutions is… | consistent | inconsistent ~ impossible ~ unique | Has solutions.
+Q The inverse of [1 2; 0 1] is… | [1 −2; 0 1] | [1 2; 0 1] ~ [−1 2; 0 −1] ~ [1 0; −2 1] | Undo the shear.
+Q If a row of a matrix is all zeros, its determinant is… | 0 | 1 ~ undefined ~ the trace | Zero row.
+# series-and-the-method-of-differences
+P Σ r² from 1 to n equals… | n(n + 1)(2n + 1)/6 | n(n + 1)/2 ~ n²(n + 1)²/4 ~ n³/3 | Standard results. | Squares.
+P Σ 1 from 1 to n equals… | n | 1 ~ n² ~ 0 | Standard results. | Count.
+P Σ (r + 1) from 1 to n = | n(n + 1)/2 + n | n(n + 1)/2 ~ n + 1 ~ n² | Linearity. | Split sums.
+P Σ r from n + 1 to 2n = | Σ₁²ⁿ r − Σ₁ⁿ r | Σ₁ⁿ r ~ 2Σ₁ⁿ r ~ Σ₁²ⁿ r + Σ₁ⁿ r | Partial sums. | Subtract.
+P The method of differences uses f(r) − f(r + 1) so that… | terms cancel (telescope) | terms double ~ nothing cancels ~ only odd terms remain | Method. | Telescoping.
+P Σ from r = 1 to n of [f(r) − f(r + 1)] = | f(1) − f(n + 1) | f(n) − f(1) ~ f(1) + f(n) ~ 0 | Method. | First minus last.
+P Partial fractions help to… | split terms for the method of differences | expand brackets ~ find roots ~ integrate only | Method. | Split.
+P Σ r from 1 to 20 equals… | 210 | 200 ~ 420 ~ 190 | Standard result. | 20 × 21 ÷ 2.
+P Σ r² from 1 to 4 equals… | 30 | 16 ~ 10 ~ 100 | Check. | 1 + 4 + 9 + 16.
+P A convergent infinite series has… | a finite sum | an infinite sum ~ no terms ~ alternating terms only | Series. | Limit.
+Q Σ₁^∞ 1/(r(r + 1)) = | 1 | ∞ ~ 0 ~ 1/2 | Telescopes to 1 − 1/(n + 1).
+Q Σ r³ from 1 to 4 equals… | 100 | 64 ~ 30 ~ 10 | (4 × 5 ÷ 2)².
+Q Σ (2r) from 1 to n = | n(n + 1) | n² ~ 2n ~ n(n + 1)/2 | 2 × Σ r.
+Q 1/(r(r + 2)) in partial fractions is… | (1/2)(1/r − 1/(r + 2)) | 1/r − 1/(r + 2) ~ 1/r + 1/(r + 2) ~ 2(1/r − 1/(r + 2)) | Factor 1/2.
+Q Σ r² from 1 to 10 equals… | 385 | 55 ~ 100 ~ 3,025 | 10 × 11 × 21 ÷ 6.
+Q Σ 3 from 1 to 10 = | 30 | 3 ~ 10 ~ 13 | 3 × 10.
+Q Σ₁ⁿ (r² − r) = | (n − 1)n(n + 1)/3 | n²(n + 1)/2 ~ n(n − 1)/2 ~ n³ | Simplify standard results.
+Q In Σ [f(r) − f(r + 2)], how many terms typically remain at each end? | two | one ~ none ~ three | Gap of two.
+# maclaurin-series
+P The Maclaurin series of f(x) is… | f(0) + f′(0)x + f″(0)x²/2! + … | f(1) + f′(1)x + … ~ f(x) + x ~ x f′(x) only | Definition. | About x = 0.
+P The series for (1 + x)ⁿ is the… | binomial expansion | Fourier series ~ geometric series only ~ Taylor series at 1 | Standard. | Binomial.
+P ln(1 + x) = | x − x²/2 + x³/3 − … | 1 + x + x²/2 + … ~ x + x²/2 + x³/3 + … ~ 1 − x + x² | Standard. | Alternating.
+P eˣ series is valid for… | all real x | |x| < 1 only ~ x > 0 only ~ x = 0 only | Validity. | All x.
+P The x² coefficient in cos x is… | −1/2 | 1/2 ~ 1 ~ 0 | Standard. | −x²/2!.
+P sin x ≈ x for… | small x | large x ~ x = π only ~ negative x only | Approximations. | Small angles.
+P The series of e^(2x) begins… | 1 + 2x + 2x² + … | 1 + 2x + x² + … ~ 2 + 2x + … ~ 1 + x + 2x² + … | Substitution. | Replace x by 2x.
+P The series for 1/(1 − x) is… | 1 + x + x² + x³ + … | 1 − x + x² − … ~ x + x² + … ~ 1 + 2x + 3x² | Geometric. | |x| < 1.
+P Products of series are found by… | multiplying and collecting terms | adding series ~ differentiating only ~ ignoring terms | Method. | Combine.
+P Using series to find limits works by… | replacing functions with their expansions | guessing ~ substituting x = 0 directly always ~ graphing | Applications. | Limits.
+Q The x⁴ term of cos x is… | x⁴/24 | −x⁴/24 ~ x⁴/4 ~ −x⁴/12 | x⁴/4!.
+Q The coefficient of x³ in eˣ is… | 1/6 | 1/3 ~ 1/2 ~ 1 | 1/3!.
+Q ln(1 + x) ≈ x − x²/2 is accurate for… | small x | large x ~ x = 10 ~ negative large x | Truncation.
+Q lim (1 − cos x)/x² as x → 0 is… | 1/2 | 0 ~ 1 ~ ∞ | (x²/2)/x².
+Q The series for e^(−x) begins… | 1 − x + x²/2 − … | 1 + x + x²/2 + … ~ −1 + x − … ~ x − x²/2 + … | Replace x by −x.
+Q Maclaurin series of arctan x begins… | x − x³/3 + x⁵/5 − … | 1 − x²/2 + … ~ x + x³/3 + … ~ 1 + x + x² | Odd powers.
+Q The series of sinh x contains… | only odd powers with positive signs | only even powers ~ alternating signs ~ constant term 1 | x + x³/3! + ….
+Q The series of cosh x begins… | 1 + x²/2! + x⁴/4! + … | x + x³/3! ~ 1 − x²/2! ~ 1 + x | Even powers.
+# volumes-of-revolution-and-mean-values
+P Rotating y = √x from x = 0 to 4 about the x-axis gives volume… | 8π | 4π ~ 16π ~ 2π | Volumes. | π ∫₀⁴ x dx.
+P Volume about the y-axis is… | π ∫ x² dy | π ∫ y² dx ~ ∫ x dy ~ 2π ∫ y dy | Volumes. | Swap roles.
+P Rotating y = x² from x = 0 to 1 about the x-axis gives… | π/5 | π/3 ~ π/2 ~ π | Volumes. | π ∫ x⁴ dx.
+P The volume between two curves rotated about the x-axis is… | π ∫ (y₁² − y₂²) dx | π ∫ (y₁ − y₂)² dx ~ ∫ (y₁ − y₂) dx ~ 2π ∫ y dx | Volumes. | Washer.
+P For parametric curves, volume = | π ∫ y² (dx/dt) dt | π ∫ x² dt ~ ∫ y dt ~ π ∫ y dx/dt only | Parametric. | Chain rule.
+P The mean value of sin x on [0, π] is… | 2/π | 0 ~ 1 ~ π/2 | Mean value. | (1/π) × 2.
+P The mean value of a constant c is… | c | 0 ~ c/2 ~ 2c | Mean value. | Constant.
+P A sphere of radius r is formed by rotating… | y = √(r² − x²) about the x-axis | y = r ~ y = x ~ y = x² | Shapes. | Semicircle.
+P The volume of a cone of radius r and height h is… | (1/3)πr²h | πr²h ~ (4/3)πr³ ~ 2πrh | Shapes. | Check by integration.
+P Mean value × (b − a) equals… | the integral of f over [a, b] | f(b) ~ f(a) ~ the derivative | Mean value. | Rearrange.
+Q Rotating y = 2 from x = 0 to 3 about the x-axis gives volume… | 12π | 6π ~ 4π ~ 18π | π × 4 × 3.
+Q The mean value of x on [0, 6] is… | 3 | 6 ~ 18 ~ 2 | (1/6) × 18.
+Q Rotating y = x from x = 0 to 3 about the x-axis gives… | 9π | 27π ~ 3π ~ 18π | π ∫ x² dx = 9π.
+Q The mean value of eˣ on [0, 1] is… | e − 1 | e ~ 1 ~ (e − 1)/2 | ∫₀¹ eˣ dx.
+Q The volume of a sphere of radius r is… | (4/3)πr³ | πr² ~ 4πr² ~ (1/3)πr³ | Standard.
+Q The volume of a cylinder by integration is… | πr²h | 2πrh ~ (1/3)πr²h ~ πrh | Constant y.
+Q The mean value of cos x on [0, π/2] is… | 2/π | 1 ~ 0 ~ π/2 | (2/π) × 1.
+Q Rotating a region about the y-axis requires expressing… | x in terms of y | y in terms of x ~ t in terms of x ~ nothing | Integrate in y.
+# polar-coordinates
+P The Cartesian point (0, 3) in polar form is… | (3, π/2) | (3, 0) ~ (0, 3) ~ (3, π) | Conversion. | On the y-axis.
+P tan θ = | y/x | x/y ~ r/x ~ y/r | Conversion. | Angle.
+P r = 2 sin θ is a… | circle | spiral ~ line ~ cardioid | Curves. | x² + (y − 1)² = 1.
+P r = a sec θ is the line… | x = a | y = a ~ y = x ~ r = a | Curves. | r cos θ = a.
+P The polar area formula is… | (1/2) ∫ r² dθ | ∫ r dθ ~ π ∫ r² dθ ~ 2 ∫ r dθ | Area. | Sectors.
+P The area of the circle r = 3 is… | 9π | 3π ~ 6π ~ 18π | Area. | (1/2)∫₀^(2π) 9 dθ.
+P In polar coordinates θ is measured from the… | initial line | y-axis ~ origin ~ pole only | Basics. | Positive x-axis.
+P A tangent at the pole occurs where… | r = 0 | θ = 0 always ~ r is maximum ~ θ = π | Tangents. | Through the pole.
+P Tangents parallel to the initial line occur where… | d(r sin θ)/dθ = 0 | dr/dθ = 0 ~ r = 0 ~ θ = π/2 | Tangents. | dy/dθ = 0.
+P Tangents perpendicular to the initial line occur where… | d(r cos θ)/dθ = 0 | dr/dθ = 0 ~ r = 0 ~ θ = 0 | Tangents. | dx/dθ = 0.
+Q The point (r, θ) = (4, 0) in Cartesian is… | (4, 0) | (0, 4) ~ (4, 4) ~ (−4, 0) | On the initial line.
+Q The Cartesian equation of r = 4 is… | x² + y² = 16 | x² + y² = 4 ~ x = 4 ~ y = 4 | Circle.
+Q θ = π/3 represents a… | half-line from the pole | circle ~ spiral ~ cardioid | Constant angle.
+Q The point (2, π) in Cartesian is… | (−2, 0) | (2, 0) ~ (0, 2) ~ (0, −2) | Opposite the initial line.
+Q r = 2a cos θ is a circle of radius… | a | 2a ~ a/2 ~ 4a | Centre (a, 0).
+Q Area of r = 2 for 0 ≤ θ ≤ π/2 is… | π | 2π ~ π/2 ~ 4π | (1/2) × 4 × π/2.
+Q r = a(1 + cos θ) has maximum r of… | 2a | a ~ 0 ~ a/2 | At θ = 0.
+Q Polar curves are often symmetric about the initial line if r depends on… | cos θ only | sin θ only ~ θ only ~ tan θ only | Even function.
+# hyperbolic-functions
+P tanh 0 = | 0 | 1 ~ −1 ~ ∞ | Values. | sinh 0/cosh 0.
+P d/dx (sinh x) = | cosh x | −cosh x ~ sinh x ~ sech x | Derivatives. | Standard.
+P d/dx (tanh x) = | sech²x | cosech²x ~ −sech²x ~ cosh²x | Derivatives. | Standard.
+P arsinh x = | ln(x + √(x² + 1)) | ln(x + √(x² − 1)) ~ (1/2) ln((1 + x)/(1 − x)) ~ eˣ − e⁻ˣ | Inverses. | Log form.
+P arcosh x = | ln(x + √(x² − 1)) for x ≥ 1 | ln(x + √(x² + 1)) ~ (1/2) ln((1 + x)/(1 − x)) ~ ln x | Inverses. | Log form.
+P artanh x = | (1/2) ln((1 + x)/(1 − x)) | ln(x + √(x² + 1)) ~ ln(1 + x) ~ 2 ln x | Inverses. | |x| < 1.
+P Osborn's rule replaces sin²x with… | −sinh²x | sinh²x ~ cosh²x ~ −cosh²x | Identities. | Sign change for products of sines.
+P cosh x is… | always at least 1 | sometimes negative ~ always zero ~ odd | Graphs. | Minimum 1.
+P sinh x is an… | odd function | even function ~ periodic function ~ constant | Graphs. | sinh(−x) = −sinh x.
+P cosh x is an… | even function | odd function ~ periodic function ~ linear function | Graphs. | Symmetric.
+Q ∫ cosh x dx = | sinh x + c | cosh x + c ~ −sinh x + c ~ tanh x + c | Reverse.
+Q ∫ sinh x dx = | cosh x + c | sinh x + c ~ −cosh x + c ~ sech x + c | Reverse.
+Q cosh 2x = | cosh²x + sinh²x | cosh²x − sinh²x ~ 2 sinh x cosh x ~ 1 − 2sinh²x | Double angle.
+Q sinh 2x = | 2 sinh x cosh x | sinh²x + cosh²x ~ 2 sinh x ~ cosh²x − 1 | Double angle.
+Q d/dx (arsinh x) = | 1/√(x² + 1) | 1/√(x² − 1) ~ 1/(1 − x²) ~ 1/(1 + x²) | Derivative.
+Q d/dx (arcosh x) = | 1/√(x² − 1) | 1/√(x² + 1) ~ 1/(1 − x²) ~ −1/√(x² − 1) | Derivative.
+Q 1 − tanh²x = | sech²x | cosech²x ~ coth²x ~ 1 | Identity.
+Q tanh x has horizontal asymptotes at… | y = ±1 | y = 0 only ~ y = ±∞ ~ x = ±1 | Bounded.
+# improper-integrals
+P An integral is improper if… | a limit is infinite or the integrand is undefined in the interval | it has no constant ~ it is a definite integral ~ the answer is negative | Definition. | Two types.
+P ∫₁^∞ 1/x³ dx = | 1/2 | 1 ~ 1/3 ~ ∞ | Evaluation. | [−1/(2x²)].
+P ∫₀^∞ e⁻ˣ dx = | 1 | 0 ~ ∞ ~ e | Evaluation. | [−e⁻ˣ].
+P ∫₁^∞ 1/xᵖ dx converges when… | p > 1 | p < 1 ~ p = 1 ~ p = 0 | Convergence. | p-test.
+P An improper integral is evaluated as a… | limit | sum of rectangles only ~ derivative ~ guess | Method. | Limit process.
+P ∫₀¹ 1/x dx… | diverges | equals 1 ~ equals 0 ~ equals ln 2 | Convergence. | ln x → −∞.
+P ∫₀¹ 1/x² dx… | diverges | equals 1 ~ equals −1 ~ equals 2 | Convergence. | Blows up at 0.
+P As x → ∞, xe⁻ˣ → | 0 | ∞ ~ 1 ~ e | Limits. | Exponential dominates.
+P As x → 0⁺, x ln x → | 0 | −∞ ~ 1 ~ ∞ | Limits. | x wins.
+P ∫₀^∞ e^(−2x) dx = | 1/2 | 2 ~ 1 ~ ∞ | Evaluation. | [−e^(−2x)/2].
+Q ∫₁^∞ 1/√x dx… | diverges | equals 2 ~ equals 1 ~ equals 1/2 | p = 1/2 < 1.
+Q ∫₀⁴ 1/√x dx = | 4 | 2 ~ 8 ~ diverges | [2√x]₀⁴.
+Q ∫₂^∞ 1/x² dx = | 1/2 | 2 ~ 1/4 ~ ∞ | [−1/x]₂^∞.
+Q A convergent improper integral has… | a finite value | an infinite value ~ no value ~ a negative value always | Limit exists.
+Q ∫₀^∞ xe^(−x) dx = | 1 | 0 ~ ∞ ~ 2 | Integration by parts.
+Q As x → ∞, ln x / x → | 0 | 1 ~ ∞ ~ e | Polynomial beats log.
+Q ∫₀¹ ln x dx = | −1 | 0 ~ 1 ~ −∞ | [x ln x − x]₀¹.
+Q ∫₀^∞ 1/(1 + x²) dx = | π/2 | π ~ 1 ~ ∞ | [arctan x] from 0 to ∞.
+# second-order-differential-equations
+P The complementary function solves… | the homogeneous equation (RHS = 0) | the full equation only ~ the auxiliary equation ~ the boundary conditions | Method. | CF.
+P For f(x) = constant, try a PI of… | a constant λ | λx² ~ λeˣ ~ λ sin x | Trial functions. | Constant.
+P For f(x) = ax + b, try a PI of… | λx + μ | λ ~ λeˣ ~ λx² only | Trial functions. | Linear.
+P For f(x) = sin 2x (not in CF), try… | λ sin 2x + μ cos 2x | λ sin 2x only ~ λx sin 2x ~ λe^(2x) | Trial functions. | Both trig terms.
+P If the trial PI appears in the CF, multiply it by… | x | 2 ~ e^x ~ a constant | Trial functions. | Resonance case.
+P y″ + 4y = 0 has general solution… | y = A cos 2x + B sin 2x | y = Ae^(2x) + Be^(−2x) ~ y = (A + Bx)e^(2x) ~ y = A cos 4x | Solutions. | m = ±2i.
+P y″ − 2y′ + y = 0 has general solution… | y = (A + Bx)eˣ | y = Aeˣ + Be⁻ˣ ~ y = A cos x + B sin x ~ y = Ae^(2x) | Solutions. | Repeated root 1.
+P The auxiliary equation of y″ + 2y′ + 5y = 0 has roots… | −1 ± 2i | 1 ± 2i ~ −2 ± i ~ ±√5 | Solutions. | Complex.
+P Two initial conditions are needed for a second-order DE because… | there are two arbitrary constants | there are two variables ~ it has two terms ~ it has two roots always | Method. | Constants.
+P Substitution can reduce some DEs to… | a standard linear form | a single number ~ an integral only ~ a polynomial equation | Method. | Transform.
+Q y″ − y′ − 6y = 0 has auxiliary roots… | 3 and −2 | −3 and 2 ~ 6 and −1 ~ 1 and −6 | m² − m − 6 = 0.
+Q For f(x) = 5x², try a PI of… | λx² + μx + ν | λx² ~ λx ~ λe^(x²) | Full quadratic.
+Q For y″ + y = 2x, the PI is… | y = 2x | y = x ~ y = 2 ~ y = x² | λx + μ gives λ = 2, μ = 0.
+Q Auxiliary roots 4 and 4 give… | y = (A + Bx)e^(4x) | y = Ae^(4x) + Be^(4x) ~ y = A cos 4x ~ y = 4Ax | Repeated root.
+Q Purely imaginary roots indicate… | undamped oscillation | exponential growth ~ damping ~ no motion | SHM.
+Q For f(x) = e^(3x) (not in CF), try… | λe^(3x) | λxe^(3x) ~ λe^x ~ λx³ | Exponential trial.
+Q The PI is found by substituting the trial function into… | the full differential equation | the auxiliary equation ~ the CF only ~ the boundary conditions | Compare coefficients.
+Q For y″ − 3y′ + 2y = 4, the PI is… | y = 2 | y = 4 ~ y = 1 ~ y = −2 | 2λ = 4.
+# modelling-oscillations-and-damping
+P SHM satisfies… | x″ = −ω²x | x″ = ω²x ~ x′ = −ωx ~ x″ = 0 | SHM. | Restoring.
+P The period of SHM is… | 2π/ω | ω/2π ~ 2πω ~ π/ω | SHM. | T.
+P Heavy damping occurs when the auxiliary equation has… | two distinct real roots | complex roots ~ a repeated root ~ no roots | Damping. | Overdamped.
+P Light damping produces oscillations with… | decreasing amplitude | increasing amplitude ~ constant amplitude ~ no oscillation | Damping. | Decay.
+P Forced oscillations include… | a driving force term f(t) | no external force ~ only damping ~ only SHM | Forcing. | Driving.
+P Resonance occurs when… | the driving frequency matches the natural frequency | damping is very heavy ~ the force is zero ~ the amplitude is zero | Forcing. | Large amplitude.
+P In x = A cos ωt, A is the… | amplitude | period ~ frequency ~ phase | SHM. | Maximum displacement.
+P Maximum speed in SHM is… | Aω | A/ω ~ Aω² ~ ω/A | SHM. | At centre.
+P A coupled system of first-order DEs can be reduced to… | a second-order DE | a single number ~ an algebraic equation ~ a series | Systems. | Eliminate.
+P Hooke's law tension is T = | λx/l | λl/x ~ kx² ~ λ/x | Springs. | Modulus.
+Q SHM with period 2π has ω = | 1 | 2π ~ π ~ 2 | T = 2π/ω.
+Q In x″ + 2kx′ + ω²x = 0, light damping needs… | k < ω | k > ω ~ k = ω ~ k = 0 only | Complex roots.
+Q In SHM, v² = | ω²(A² − x²) | ω²x² ~ A² − x² ~ ω(A − x) | Speed–displacement.
+Q The acceleration in SHM is greatest at… | maximum displacement | the centre ~ halfway ~ zero displacement | x″ = −ω²x.
+Q Steady-state behaviour of a forced damped system follows… | the particular integral | the complementary function ~ the initial conditions only ~ zero | Transient decays.
+Q Critical damping returns to equilibrium… | as quickly as possible without oscillating | after many oscillations ~ never ~ by oscillating forever | Repeated root.
+Q x″ = −9x has period… | 2π/3 | 2π/9 ~ 3π ~ 6π | ω = 3.
+Q Car suspension is designed to be close to… | critically damped | undamped ~ resonant ~ forced only | Comfort.
+# vectors-lines-and-planes
+P The vector equation of a line is… | r = a + λb | r = λa ~ r · n = d always ~ a × b = 0 | Lines. | Point plus direction.
+P The equation r · n = d describes a… | plane | line ~ point ~ sphere | Planes. | Normal form.
+P a · b = | |a||b| cos θ | |a||b| sin θ ~ a + b ~ |a| + |b| | Scalar product. | Angle.
+P The vector product a × b is… | perpendicular to both a and b | parallel to a ~ a scalar ~ zero always | Vector product. | Normal.
+P |a × b| equals… | |a||b| sin θ | |a||b| cos θ ~ a · b ~ |a| + |b| | Vector product. | Area.
+P Two lines intersect if… | their equations are satisfied by the same λ and μ | their directions are parallel ~ they are skew ~ they have equal lengths | Lines. | Solve.
+P The angle between a line and a plane uses… | the normal to the plane | only the plane's constant ~ the origin ~ the line's length | Angles. | 90° minus angle with normal.
+P The distance from point (x₀, y₀, z₀) to ax + by + cz = d is… | |ax₀ + by₀ + cz₀ − d|/√(a² + b² + c²) | ax₀ + by₀ + cz₀ ~ d/(a + b + c) ~ √(x₀² + y₀² + z₀²) | Distances. | Formula.
+P (1, 2, 3) · (4, 0, −1) = | 1 | 4 ~ 7 ~ −3 | Scalar product. | 4 + 0 − 3.
+P The Cartesian equation of a plane with normal (2, −1, 3) through the origin is… | 2x − y + 3z = 0 | 2x + y + 3z = 1 ~ x − y + z = 0 ~ 2x − y + 3z = 1 | Planes. | n · r = 0.
+Q j × k = | i | −i ~ j ~ 0 | Cyclic order.
+Q a × a = | 0 | a² ~ 1 ~ 2a | Parallel vectors.
+Q |(2, 3, 6)| = | 7 | 11 ~ √11 ~ 49 | √(4 + 9 + 36).
+Q The line r = (1, 0, 2) + λ(3, 1, −1) has direction… | (3, 1, −1) | (1, 0, 2) ~ (4, 1, 1) ~ (−3, −1, 1) only | Coefficient of λ.
+Q Two planes are parallel if their normals are… | parallel | perpendicular ~ equal in length only ~ zero | Same direction.
+Q The angle between (1, 0, 0) and (0, 1, 0) is… | 90° | 0° ~ 45° ~ 180° | Dot product 0.
+Q The area of a triangle with sides a and b from one vertex is… | (1/2)|a × b| | |a × b| ~ a · b ~ (1/2)(a · b) | Half the parallelogram.
+Q The scalar triple product a · (b × c) gives… | the volume of a parallelepiped | an area ~ a length ~ an angle | Volume.
+# discrete-random-variables-and-the-poisson-distribution
+P E(X) = | Σ x P(X = x) | Σ P(X = x) ~ Σ x² ~ max x | Expectation. | Weighted mean.
+P Var(X) = | E(X²) − [E(X)]² | E(X)² ~ E(X²) ~ [E(X)]² − E(X²) | Variance. | Formula.
+P P(X = r) for Po(λ) is… | e^(−λ) λʳ / r! | λʳ / r ~ e^(λ) λ ~ r! / λʳ | Poisson. | Formula.
+P Poisson events must occur… | singly, independently and at a constant rate | in pairs ~ dependently ~ at increasing rates | Conditions. | Assumptions.
+P Var(aX + b) = | a² Var(X) | a Var(X) + b ~ a Var(X) ~ Var(X) + b | Variance. | Coding.
+P The Poisson approximates B(n, p) when… | n is large and p is small | n is small ~ p = 0.5 ~ n = 1 | Approximation. | λ = np.
+P For Po(λ), mean and variance are… | equal | different ~ both zero ~ reciprocal | Poisson. | Both λ.
+P The sum of probabilities in a distribution is… | 1 | 0 ~ the mean ~ the variance | Basics. | Total.
+P E(X + Y) = | E(X) + E(Y) | E(X)E(Y) always ~ E(X) − E(Y) ~ Var(X + Y) | Expectation. | Always adds.
+P For independent X and Y, Var(X + Y) = | Var(X) + Var(Y) | Var(X) − Var(Y) ~ Var(X)Var(Y) ~ 2Var(X) | Variance. | Independent.
+Q For X ~ Po(2), P(X = 1) = | 2e⁻² | e⁻² ~ 2 ~ e⁻¹ | λe^(−λ).
+Q For X ~ B(100, 0.02), the Poisson approximation uses λ = | 2 | 0.02 ~ 100 ~ 50 | np.
+Q For independent X and Y, Var(X − Y) = | Var(X) + Var(Y) | Var(X) − Var(Y) ~ 0 ~ Var(X)Var(Y) | Variances still add.
+Q If E(X) = 3, E(2X + 1) = | 7 | 6 ~ 4 ~ 3 | 2 × 3 + 1.
+Q If Var(X) = 4, Var(3X) = | 36 | 12 ~ 7 ~ 4 | 9 × 4.
+Q A Poisson rate of 3 per hour gives a rate for 2 hours of… | 6 | 3 ~ 1.5 ~ 9 | Scale λ.
+Q The standard deviation of Po(9) is… | 3 | 9 ~ 81 ~ 4.5 | √9.
+Q E(X²) when E(X) = 2 and Var(X) = 5 is… | 9 | 7 ~ 3 ~ 4 | 5 + 4.
+# chi-squared-tests
+P The χ² statistic is… | Σ (O − E)²/E | Σ (O − E)/E ~ Σ (O + E)²/E ~ Σ O/E | Formula. | Test statistic.
+P A goodness-of-fit test checks whether data… | follow a stated distribution | are independent ~ have equal means ~ are normal only | Types. | Fit.
+P A contingency table test checks… | independence of two variables | goodness of fit only ~ equal variances ~ the mean | Types. | Association.
+P Degrees of freedom for an r × c table are… | (r − 1)(c − 1) | rc ~ r + c ~ rc − 1 | Degrees of freedom. | Formula.
+P If expected frequencies are below 5, you should… | combine classes | ignore them ~ double them ~ stop the test | Conditions. | Pool.
+P Reject H₀ if the χ² value is… | greater than the critical value | less than the critical value ~ equal to zero ~ negative | Decision. | Significant.
+P For a goodness-of-fit test with k classes and no estimated parameters, ν = | k − 1 | k ~ k + 1 ~ k − 2 | Degrees of freedom. | Constraint.
+P Each estimated parameter reduces degrees of freedom by… | 1 | 2 ~ 0 ~ k | Degrees of freedom. | Extra constraint.
+P A small χ² value suggests… | observed data fit expected values well | a poor fit ~ an error ~ dependence | Interpretation. | Good fit.
+P χ² values are always… | non-negative | negative ~ between −1 and 1 ~ integers | Properties. | Squares.
+Q Degrees of freedom for a 3 × 4 table is… | 6 | 12 ~ 7 ~ 11 | 2 × 3.
+Q O = 30 and E = 25 contribute to χ²… | 1 | 5 ~ 25 ~ 0.2 | 25/25.
+Q Yates' correction is used for… | 2 × 2 tables | large tables only ~ goodness of fit always ~ Poisson data | Continuity correction.
+Q H₁ in a test of independence states… | the variables are associated | the variables are independent ~ the data are normal ~ means are equal | Alternative.
+Q The χ² distribution is skewed to the… | right | left ~ neither ~ centre | Positive skew.
+Q A goodness-of-fit test with 5 classes and one estimated parameter has ν = | 3 | 4 ~ 5 ~ 2 | 5 − 1 − 1.
+Q A goodness-of-fit test for a fair die (6 faces) has ν = | 5 | 6 ~ 4 ~ 1 | 6 − 1.
+Q The expected frequency for a fair coin tossed 50 times is… | 25 heads | 50 heads ~ 0 heads ~ 10 heads | np.
+# momentum-impulse-and-collisions
+P Conservation of momentum states total momentum… | before equals total momentum after | always increases ~ is always zero ~ halves | Principle. | Closed system.
+P Newton's experimental law: speed of separation = | e × speed of approach | speed of approach ÷ e ~ e² × approach ~ approach − e | Restitution. | e.
+P For an inelastic collision, e is… | less than 1 | equal to 1 ~ greater than 1 ~ negative | Restitution. | Energy lost.
+P Kinetic energy is… | conserved only in perfectly elastic collisions | always conserved ~ never lost ~ doubled | Energy. | e = 1.
+P Impulse on a body = | mv − mu | mu − mv always ~ m(u + v) ~ ½m(v² − u²) | Impulse. | Change in momentum.
+P A 3 kg mass at 4 m s⁻¹ hits a stationary 1 kg mass and they coalesce. Their speed is… | 3 m s⁻¹ | 4 m s⁻¹ ~ 12 m s⁻¹ ~ 1 m s⁻¹ | Coalescence. | 12 ÷ 4.
+P An oblique collision with a smooth wall changes only the velocity component… | perpendicular to the wall | parallel to the wall ~ both components equally ~ neither | Oblique. | Normal component.
+P Momentum is a… | vector | scalar ~ constant always ~ dimensionless | Properties. | Direction matters.
+P Kinetic energy lost in a collision is… | KE before − KE after | KE after − KE before ~ momentum lost ~ zero always | Energy. | Loss.
+P A force of 6 N for 2 s gives an impulse of… | 12 N s | 3 N s ~ 8 N s ~ 4 N s | Impulse. | Ft.
+Q A 0.5 kg ball changes velocity from 4 to −2 m s⁻¹. The impulse magnitude is… | 3 N s | 1 N s ~ 2 N s ~ 6 N s | 0.5 × 6.
+Q A ball dropped onto a floor with e = 0.8 at 5 m s⁻¹ rebounds at… | 4 m s⁻¹ | 5 m s⁻¹ ~ 0.8 m s⁻¹ ~ 6.25 m s⁻¹ | 0.8 × 5.
+Q Two equal masses collide elastically head-on, one at rest. After impact they… | exchange velocities | both stop ~ coalesce ~ double speed | e = 1, equal mass.
+Q The units of momentum are… | kg m s⁻¹ | N ~ J ~ kg m s⁻² | Mass × velocity.
+Q Impulse is the area under a… | force–time graph | velocity–time graph ~ displacement–time graph ~ energy graph | ∫F dt.
+Q e = 0 means the bodies… | coalesce | rebound perfectly ~ pass through ~ explode | Perfectly inelastic.
+Q A gun recoils because… | momentum is conserved | energy is created ~ friction acts ~ gravity acts | Equal and opposite momentum.
+Q After an oblique impact with a smooth wall, the parallel velocity component is… | unchanged | reversed ~ multiplied by e ~ zero | No friction.
+# work-energy-and-power-in-mechanics
+P Work done by a constant force = | force × distance in the direction of the force | force ÷ distance ~ mass × velocity ~ ½mv | Work. | Fd.
+P Kinetic energy = | ½mv² | mv ~ mgh ~ mv² | Energy. | Motion.
+P Gravitational potential energy = | mgh | ½mv² ~ mg ~ mh | Energy. | Height.
+P Power = | work done ÷ time | work × time ~ force ÷ velocity ~ energy × time | Power. | Rate.
+P Power also equals… | force × velocity | force ÷ velocity ~ mass × velocity ~ ½mv² | Power. | P = Fv.
+P The work–energy principle says work done equals… | change in kinetic energy | potential energy only ~ zero ~ force × time | Principle. | ΔKE.
+P Elastic potential energy = | λx²/(2l) | λx/l ~ ½kx ~ λl/x | Energy. | Strings and springs.
+P Conservative forces include… | gravity | friction ~ air resistance ~ drag | Forces. | Path-independent.
+P The joule is equivalent to… | 1 N m | 1 N s ~ 1 kg m s⁻¹ ~ 1 W s⁻¹ | Units. | Work.
+P A car's maximum speed on a hill is reached when… | driving force equals resistance plus weight component | acceleration is maximum ~ power is zero ~ resistance is zero | Power. | Equilibrium.
+Q A 2 kg mass at 3 m s⁻¹ has KE… | 9 J | 6 J ~ 18 J ~ 3 J | ½ × 2 × 9.
+Q Lifting 5 kg by 2 m (g = 9.8) gains GPE… | 98 J | 10 J ~ 49 J ~ 196 J | 5 × 9.8 × 2.
+Q An engine of power 30 kW at 15 m s⁻¹ gives driving force… | 2,000 N | 450,000 N ~ 500 N ~ 45 N | 30,000 ÷ 15.
+Q Work done by a force perpendicular to motion is… | 0 | maximum ~ negative always ~ infinite | cos 90° = 0.
+Q The watt is… | 1 J s⁻¹ | 1 N m ~ 1 kg m s⁻¹ ~ 1 J s | Rate of energy.
+Q A string with λ = 20 N and natural length 2 m stretched 0.5 m stores EPE… | 1.25 J | 5 J ~ 2.5 J ~ 10 J | 20 × 0.25 ÷ 4.
+Q Mechanical energy is conserved when… | only conservative forces do work | friction acts ~ air resistance is large ~ an engine works | No losses.
+Q Work done = 500 J in 10 s gives power… | 50 W | 5,000 W ~ 5 W ~ 510 W | 500 ÷ 10.

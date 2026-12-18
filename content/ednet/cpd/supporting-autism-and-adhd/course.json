@@ -1,0 +1,196 @@
+{
+ "slug": "supporting-autism-and-adhd",
+ "title": "Supporting Children with Autism and ADHD",
+ "audience": "special_needs",
+ "category": "special-needs",
+ "hours": 3,
+ "summary": "Practical, respectful strategies for parents, teachers and carers supporting autistic children and children with ADHD.",
+ "status": "published",
+ "outcomes": [
+  "Understand autism and ADHD as differences in how the brain works",
+  "Use structure, visuals and movement to support learning",
+  "Respond to overwhelm and build independence"
+ ],
+ "modules": [
+  {
+   "title": "Understanding autism and ADHD",
+   "minutes": 12,
+   "summary": "Autism and ADHD are lifelong neurodevelopmental differences, not the result of bad parenting.",
+   "key_points": [
+    "Autism affects social communication and may include focused interests and sensory differences.",
+    "ADHD affects attention, impulse control and activity levels.",
+    "Many children have strengths: memory, creativity, energy, deep knowledge.",
+    "Diagnosis is by qualified professionals; support can start before diagnosis."
+   ],
+   "activity": "Write down three strengths of a child you support.",
+   "reflection": "What myths about autism or ADHD have you heard?",
+   "quiz": [
+    {
+     "q": "Autism and ADHD are caused by…",
+     "options": [
+      "Differences in brain development",
+      "Bad parenting",
+      "Spiritual attack"
+     ],
+     "answer": 0,
+     "why": "They are neurodevelopmental."
+    },
+    {
+     "q": "Support should start…",
+     "options": [
+      "As soon as needs are seen, even before diagnosis",
+      "Only after diagnosis",
+      "Never"
+     ],
+     "answer": 0,
+     "why": "Early support helps."
+    },
+    {
+     "q": "Children with autism or ADHD…",
+     "options": [
+      "Have strengths to build on",
+      "Cannot learn",
+      "Should be kept apart"
+     ],
+     "answer": 0,
+     "why": "Strengths-based support works."
+    }
+   ]
+  },
+  {
+   "title": "Structure and visuals",
+   "minutes": 12,
+   "summary": "Predictability and clear visuals reduce anxiety and help focus.",
+   "key_points": [
+    "Use a visual timetable: pictures or words for each part of the day.",
+    "Give warnings before transitions (\"5 minutes, then we tidy up\").",
+    "Break tasks into small steps with a checklist.",
+    "Keep instructions short and concrete; check understanding."
+   ],
+   "activity": "Make a visual timetable for one day.",
+   "reflection": "Which transitions are hardest for the child you support?",
+   "quiz": [
+    {
+     "q": "A visual timetable helps by…",
+     "options": [
+      "Making the day predictable",
+      "Replacing teaching",
+      "Punishing"
+     ],
+     "answer": 0,
+     "why": "Predictability reduces anxiety."
+    },
+    {
+     "q": "Before a transition, give…",
+     "options": [
+      "A warning",
+      "No notice",
+      "A punishment"
+     ],
+     "answer": 0,
+     "why": "Warnings ease change."
+    },
+    {
+     "q": "Instructions should be…",
+     "options": [
+      "Short and concrete",
+      "Long and abstract",
+      "Shouted"
+     ],
+     "answer": 0,
+     "why": "Clarity helps processing."
+    }
+   ]
+  },
+  {
+   "title": "Attention, movement and sensory needs",
+   "minutes": 12,
+   "summary": "Movement and sensory adjustments help many children focus.",
+   "key_points": [
+    "Plan movement breaks every 15–20 minutes.",
+    "Allow fidget tools or standing work if it helps focus.",
+    "Reduce sensory overload: noise, bright light, crowded spaces.",
+    "Seat the child away from distractions and near a supportive adult or peer."
+   ],
+   "activity": "Try two short movement breaks in a lesson or homework session and note the effect.",
+   "reflection": "What sensory things seem to upset or calm the child?",
+   "quiz": [
+    {
+     "q": "Movement breaks can…",
+     "options": [
+      "Improve focus",
+      "Only cause chaos",
+      "Never help"
+     ],
+     "answer": 0,
+     "why": "Movement supports attention."
+    },
+    {
+     "q": "Sensory overload can be reduced by…",
+     "options": [
+      "Lowering noise and crowding",
+      "More noise",
+      "Bright flashing lights"
+     ],
+     "answer": 0,
+     "why": "Calm environments help."
+    },
+    {
+     "q": "Fidget tools…",
+     "options": [
+      "Can help some children focus",
+      "Are always forbidden",
+      "Are toys only"
+     ],
+     "answer": 0,
+     "why": "Used well, they support focus."
+    }
+   ]
+  },
+  {
+   "title": "Overwhelm, behaviour and independence",
+   "minutes": 12,
+   "summary": "Meltdowns are not tantrums; they are overwhelm. Calm support and skill-building help.",
+   "key_points": [
+    "A meltdown is a loss of control from overwhelm — keep the child safe, reduce demands, stay calm.",
+    "Spot early signs and offer a break before overwhelm.",
+    "Teach skills step by step: asking for help, waiting, organising.",
+    "Praise effort and progress; build independence gradually."
+   ],
+   "activity": "Agree a simple 'break' signal the child can use when overwhelmed.",
+   "reflection": "What early signs come before the child becomes overwhelmed?",
+   "quiz": [
+    {
+     "q": "During a meltdown you should…",
+     "options": [
+      "Keep the child safe and reduce demands",
+      "Punish immediately",
+      "Argue"
+     ],
+     "answer": 0,
+     "why": "Safety and calm come first."
+    },
+    {
+     "q": "A break signal helps the child…",
+     "options": [
+      "Ask for help before overwhelm",
+      "Avoid all work",
+      "Nothing"
+     ],
+     "answer": 0,
+     "why": "It prevents escalation."
+    },
+    {
+     "q": "Independence grows by…",
+     "options": [
+      "Teaching skills step by step",
+      "Doing everything for the child",
+      "Expecting it at once"
+     ],
+     "answer": 0,
+     "why": "Gradual skill-building works."
+    }
+   ]
+  }
+ ]
+}

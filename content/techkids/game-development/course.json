@@ -1,0 +1,429 @@
+{
+  "slug": "game-development",
+  "title": "Game Development",
+  "status": "full",
+  "coming_later": [
+    "Interactive labs in the browser with automatic checks",
+    "Projects with rubric review and portfolio",
+    "Verifiable course certificate"
+  ],
+  "modules": [
+    {
+      "code": "game-design-basics",
+      "title": "Game design basics",
+      "summary": "Goals, rules, challenge and fun: designing a game on paper first.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "What makes a game",
+          "body": [
+            "Every game has a goal, rules, challenge and feedback. The core loop is what the player does again and again (jump, collect, avoid).",
+            "Write a one-page design: the player’s goal, controls, how you win and lose, and why it is fun."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "One-page game design",
+        "steps": [
+          "Pick a theme (a market run, a space rescue).",
+          "Write the goal, three rules, controls and win/lose conditions.",
+          "Describe the core loop in one sentence.",
+          "Play a paper version with a friend."
+        ],
+        "check": "A one-page design with goal, rules, controls, win/lose and core loop, tested on paper."
+      },
+      "quiz": [
+        {
+          "q": "The action a player repeats most is the…",
+          "options": [
+            "Menu",
+            "Soundtrack",
+            "Core loop",
+            "Credits"
+          ],
+          "answer": 2,
+          "explain": "Repeated action."
+        },
+        {
+          "q": "Which is part of every game?",
+          "options": [
+            "A goal",
+            "A cutscene",
+            "Online chat",
+            "In-app purchases"
+          ],
+          "answer": 0,
+          "explain": "Players need something to achieve."
+        },
+        {
+          "q": "Why test a design on paper first?",
+          "options": [
+            "Code is not needed ever",
+            "To skip design",
+            "It is quick and cheap to change",
+            "Paper games sell better"
+          ],
+          "answer": 2,
+          "explain": "Fast iteration."
+        }
+      ]
+    },
+    {
+      "code": "sprites-and-movement",
+      "title": "Sprites and movement",
+      "summary": "Drawing sprites and moving them with the keyboard.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Moving characters",
+          "body": [
+            "A sprite is a picture with a position (x, y). Each frame the game loop reads input, updates positions and draws everything.",
+            "Speed is how far a sprite moves each frame; multiply by the time between frames so movement is smooth on any device."
+          ],
+          "code": "function update(dt) {\n  if (keys.ArrowRight) player.x += player.speed * dt;\n  if (keys.ArrowLeft)  player.x -= player.speed * dt;\n}\nfunction loop(t) {\n  const dt = (t - last) / 1000; last = t;\n  update(dt); draw();\n  requestAnimationFrame(loop);\n}"
+        }
+      ],
+      "challenge": {
+        "title": "Move the hero",
+        "steps": [
+          "Draw a sprite on a canvas.",
+          "Move it left and right with the arrow keys.",
+          "Stop it leaving the edges of the screen."
+        ],
+        "check": "The sprite moves smoothly and stays on screen."
+      },
+      "quiz": [
+        {
+          "q": "The game loop repeats input, update and…",
+          "options": [
+            "Draw",
+            "Delete",
+            "Download",
+            "Pause forever"
+          ],
+          "answer": 0,
+          "explain": "Render each frame."
+        },
+        {
+          "q": "Multiplying speed by frame time (dt) makes movement…",
+          "options": [
+            "Random",
+            "Stop",
+            "Smooth on every device",
+            "Faster on fast phones only"
+          ],
+          "answer": 2,
+          "explain": "Frame-rate independent."
+        },
+        {
+          "q": "A sprite’s position is usually stored as…",
+          "options": [
+            "x and y",
+            "Its colour",
+            "Its file name",
+            "The score"
+          ],
+          "answer": 0,
+          "explain": "Coordinates."
+        }
+      ]
+    },
+    {
+      "code": "collisions-and-physics",
+      "title": "Collisions and physics",
+      "summary": "Detecting collisions, gravity and simple physics.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Hitting things",
+          "body": [
+            "Axis-aligned bounding boxes (AABB): two rectangles overlap when each one starts before the other ends on both axes.",
+            "Simple physics: gravity adds to vertical speed each frame; jumping sets an upward speed; the ground stops the fall."
+          ],
+          "code": "function hit(a, b) {\n  return a.x < b.x + b.w && a.x + a.w > b.x &&\n         a.y < b.y + b.h && a.y + a.h > b.y;\n}\nplayer.vy += GRAVITY * dt;\nplayer.y += player.vy * dt;"
+        }
+      ],
+      "challenge": {
+        "title": "Jump and land",
+        "steps": [
+          "Add gravity to your hero.",
+          "Press space to jump only when on the ground.",
+          "Add a coin and detect when the hero touches it."
+        ],
+        "check": "The hero jumps, lands and collects the coin."
+      },
+      "quiz": [
+        {
+          "q": "Two boxes overlap when they overlap on…",
+          "options": [
+            "Only y",
+            "Neither axis",
+            "Both the x and y axes",
+            "Only x"
+          ],
+          "answer": 2,
+          "explain": "AABB test."
+        },
+        {
+          "q": "Gravity in a game usually changes the sprite’s…",
+          "options": [
+            "Vertical speed",
+            "Colour",
+            "Name",
+            "Score"
+          ],
+          "answer": 0,
+          "explain": "Accelerates downward."
+        },
+        {
+          "q": "Why allow jumping only when on the ground?",
+          "options": [
+            "To change colour",
+            "It is required by law",
+            "To stop infinite mid-air jumps",
+            "To save memory"
+          ],
+          "answer": 2,
+          "explain": "Fair rules."
+        }
+      ]
+    },
+    {
+      "code": "scoring-and-levels",
+      "title": "Scoring and levels",
+      "summary": "Scores, lives, levels and difficulty that grows.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Progress and challenge",
+          "body": [
+            "Score rewards the player; levels raise the challenge step by step. Store level data (platforms, enemies) as arrays so new levels are easy.",
+            "Balance difficulty: each level adds one new idea. Save the high score so players come back."
+          ],
+          "code": "const levels = [\n  { coins: 5, enemies: 1, speed: 100 },\n  { coins: 8, enemies: 2, speed: 130 },\n];\nif (coinsLeft === 0) loadLevel(++current);"
+        }
+      ],
+      "challenge": {
+        "title": "Three levels",
+        "steps": [
+          "Store three levels in an array.",
+          "Load the next level when all coins are collected.",
+          "Show the score and save the best score."
+        ],
+        "check": "Three playable levels, a visible score and a saved high score."
+      },
+      "quiz": [
+        {
+          "q": "Storing levels as data makes it easier to…",
+          "options": [
+            "Skip testing",
+            "Draw sprites",
+            "Add new levels",
+            "Remove the score"
+          ],
+          "answer": 2,
+          "explain": "Data-driven design."
+        },
+        {
+          "q": "Good difficulty usually…",
+          "options": [
+            "Rises gradually",
+            "Starts at maximum",
+            "Never changes",
+            "Is random"
+          ],
+          "answer": 0,
+          "explain": "Step by step."
+        },
+        {
+          "q": "A saved high score encourages players to…",
+          "options": [
+            "Stop",
+            "Cheat",
+            "Play again",
+            "Uninstall"
+          ],
+          "answer": 2,
+          "explain": "Replay value."
+        }
+      ]
+    },
+    {
+      "code": "sound-and-art",
+      "title": "Sound and art",
+      "summary": "Adding sound effects, music and original art.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Look and feel",
+          "body": [
+            "Use a consistent art style and palette. Make your own art or use assets with a clear licence (e.g. CC0) and credit creators.",
+            "Sound effects give feedback (jump, coin, hit). Keep volume controls and a mute button; never require sound to play."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Polish pass",
+        "steps": [
+          "Pick a 4–6 colour palette and redraw your sprites.",
+          "Add three sound effects with CC0 licences.",
+          "Add a mute button and a credits screen."
+        ],
+        "check": "Consistent art, three credited sound effects and a working mute button."
+      },
+      "quiz": [
+        {
+          "q": "An asset licensed CC0 can be…",
+          "options": [
+            "Used only offline",
+            "Used freely, credit appreciated",
+            "Never used",
+            "Used only after payment"
+          ],
+          "answer": 1,
+          "explain": "Public domain dedication."
+        },
+        {
+          "q": "Sound effects mainly give the player…",
+          "options": [
+            "Homework",
+            "Ads",
+            "Errors",
+            "Feedback"
+          ],
+          "answer": 3,
+          "explain": "Confirm actions."
+        },
+        {
+          "q": "Why include a mute button?",
+          "options": [
+            "To make levels harder",
+            "Some players need or prefer silence",
+            "To save colours",
+            "It is decoration"
+          ],
+          "answer": 1,
+          "explain": "Accessibility and choice."
+        }
+      ]
+    },
+    {
+      "code": "playtesting",
+      "title": "Playtesting",
+      "summary": "Testing with players and improving from their feedback.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Learning from players",
+          "body": [
+            "Watch others play without helping. Note where they get stuck, bored or confused.",
+            "Ask: what was fun, what was hard, what would you change? Fix the biggest problem first, then test again."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Run a playtest",
+        "steps": [
+          "Have three classmates play for five minutes each.",
+          "Write down every moment of confusion.",
+          "Make two changes and test again."
+        ],
+        "check": "Notes from three testers and two improvements with before-and-after results."
+      },
+      "quiz": [
+        {
+          "q": "During a playtest you should…",
+          "options": [
+            "Explain every rule first",
+            "Play for them",
+            "Argue with feedback",
+            "Watch quietly and take notes"
+          ],
+          "answer": 3,
+          "explain": "Observe real behaviour."
+        },
+        {
+          "q": "Which problem should you fix first?",
+          "options": [
+            "The last one reported",
+            "The one that hurts the most players",
+            "The easiest cosmetic one",
+            "None"
+          ],
+          "answer": 1,
+          "explain": "Biggest impact."
+        },
+        {
+          "q": "After changes you should…",
+          "options": [
+            "Stop testing",
+            "Delete notes",
+            "Publish without checking",
+            "Test again"
+          ],
+          "answer": 3,
+          "explain": "Iterate."
+        }
+      ]
+    },
+    {
+      "code": "publishing-to-the-portfolio",
+      "title": "Publishing to the portfolio",
+      "summary": "Packaging the finished game for your private portfolio.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Share your game",
+          "body": [
+            "Write a title, a two-line description, controls and credits. Take a screenshot.",
+            "Publish to your IQSkool portfolio; share only inside IQSkool or with a parent’s permission, and never include personal details."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Ship it",
+        "steps": [
+          "Add a start screen with controls.",
+          "Write the description and credits.",
+          "Upload to your portfolio with a screenshot."
+        ],
+        "check": "A playable game in the portfolio with description, controls, credits and screenshot."
+      },
+      "quiz": [
+        {
+          "q": "A good game page includes…",
+          "options": [
+            "Your home address",
+            "Your password",
+            "Nothing",
+            "Controls and credits"
+          ],
+          "answer": 3,
+          "explain": "Help players."
+        },
+        {
+          "q": "Before sharing outside IQSkool you need…",
+          "options": [
+            "A stranger’s approval",
+            "A parent’s permission",
+            "Nothing",
+            "A paid licence"
+          ],
+          "answer": 1,
+          "explain": "Safety first."
+        },
+        {
+          "q": "A screenshot helps players…",
+          "options": [
+            "Download faster",
+            "Cheat",
+            "Change controls",
+            "See what the game looks like"
+          ],
+          "answer": 3,
+          "explain": "Preview."
+        }
+      ]
+    }
+  ]
+}

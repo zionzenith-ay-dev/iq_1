@@ -1,0 +1,236 @@
+openapi: 3.1.0
+info:
+  title: IQSkool API
+  version: 1.0.0-draft
+  summary: JSON API for IQSkool (PHP 8.3 + MariaDB, plain PHP endpoints under /api/v1).
+  description: |
+    Contract for the IQSkool App API (web session or app token) and Partner API.
+    Full design: docs/API.md. Endpoints are added here as each step in docs/a0_dev.md is built;
+    CI lints this file and feature tests validate responses against it.
+servers:
+  - url: https://iqskool.com/api
+    description: Production
+  - url: https://staging.iqskool.com/api
+    description: Staging
+  - url: http://localhost:8080/api
+    description: Local
+tags:
+  - { name: auth }
+  - { name: me }
+  - { name: catalog }
+  - { name: billing }
+  - { name: studymate }
+  - { name: examprep }
+  - { name: partner }
+security:
+  - session: []
+  - appToken: []
+paths:
+  /v1/auth/login:
+    post:
+      tags: [auth]
+      summary: Sign in with email or phone and password (adults and learners 13+)
+      security: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [identifier, password]
+              properties:
+                identifier: { type: string, description: Email or E.164 phone }
+                password: { type: string, format: password, minLength: 10 }
+      responses:
+        '200': { description: Signed in; session cookie set, content: { application/json: { schema: { $ref: '#/components/schemas/MeResponse' } } } }
+        '401': { $ref: '#/components/responses/Problem' }
+        '429': { $ref: '#/components/responses/Problem' }
+  /v1/me:
+    get:
+      tags: [me]
+      summary: Current principal, organisations, band and feature switches
+      responses:
+        '200': { description: OK, content: { application/json: { schema: { $ref: '#/components/schemas/MeResponse' } } } }
+        '401': { $ref: '#/components/responses/Problem' }
+  /v1/catalog/plans:
+    get:
+      tags: [catalog]
+      summary: Plans with regional prices and tenures
+      security: []
+      parameters:
+        - { name: region, in: query, required: false, schema: { type: string, default: NG } }
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data: { type: array, items: { $ref: '#/components/schemas/Plan' } }
+  /v1/billing/checkout-sessions:
+    post:
+      tags: [billing]
+      summary: Create a checkout session from the price book
+      parameters:
+        - $ref: '#/components/parameters/IdempotencyKey'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [priceId]
+              properties:
+                priceId: { type: string, example: pri_pro_NG_month_6 }
+                learnerIds: { type: array, items: { type: string } }
+                method: { type: string, enum: [card, bank_transfer, ussd, mobile_money] }
+      responses:
+        '201':
+          description: Created
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data:
+                    type: object
+                    properties:
+                      id: { type: string }
+                      provider: { type: string, enum: [paystack, flutterwave, stripe] }
+                      redirectUrl: { type: string, format: uri }
+                      amount: { $ref: '#/components/schemas/Money' }
+                      expiresAt: { type: string, format: date-time }
+        '402': { $ref: '#/components/responses/Problem' }
+        '422': { $ref: '#/components/responses/Problem' }
+  /v1/studymate/practice-sessions/{sessionId}/answers:
+    post:
+      tags: [studymate]
+      summary: Submit an answer; returns feedback, mastery change and next item
+      parameters:
+        - { name: sessionId, in: path, required: true, schema: { type: string } }
+        - $ref: '#/components/parameters/IdempotencyKey'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [itemId, itemVersion, response]
+              properties:
+                itemId: { type: string }
+                itemVersion: { type: integer }
+                response: { type: object }
+                durationMs: { type: integer }
+                hintsUsed: { type: integer, minimum: 0 }
+                clientTs: { type: string, format: date-time }
+      responses:
+        '200': { description: OK }
+        '403': { $ref: '#/components/responses/Problem' }
+  /v1/examprep/cbt-sessions/{sessionId}/responses/{itemId}:
+    put:
+      tags: [examprep]
+      summary: Save or change an answer in a CBT session (autosave, idempotent)
+      parameters:
+        - { name: sessionId, in: path, required: true, schema: { type: string } }
+        - { name: itemId, in: path, required: true, schema: { type: string } }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                response: { type: object }
+                flagged: { type: boolean }
+      responses:
+        '204': { description: Saved }
+        '409': { $ref: '#/components/responses/Problem' }
+  /partner/v1/oauth-token:
+    post:
+      tags: [partner]
+      summary: OAuth2 client credentials token for partners
+      security: []
+      requestBody:
+        required: true
+        content:
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              required: [grant_type, client_id, client_secret]
+              properties:
+                grant_type: { type: string, enum: [client_credentials] }
+                client_id: { type: string }
+                client_secret: { type: string }
+      responses:
+        '200': { description: Token issued }
+        '401': { $ref: '#/components/responses/Problem' }
+components:
+  securitySchemes:
+    session:
+      type: apiKey
+      in: cookie
+      name: __Host-iqs
+      description: Web session cookie; writes also need the X-CSRF-Token header.
+    appToken:
+      type: http
+      scheme: bearer
+      description: Opaque app token (adults only) or partner token.
+  parameters:
+    IdempotencyKey:
+      name: Idempotency-Key
+      in: header
+      required: true
+      schema: { type: string, format: uuid }
+  responses:
+    Problem:
+      description: Error (RFC 9457 problem+json)
+      content:
+        application/problem+json:
+          schema: { $ref: '#/components/schemas/Problem' }
+  schemas:
+    Problem:
+      type: object
+      required: [type, title, status, code]
+      properties:
+        type: { type: string, format: uri }
+        title: { type: string }
+        status: { type: integer }
+        code: { type: string, example: billing.entitlement_required }
+        detail: { type: string }
+        instance: { type: string }
+        requestId: { type: string }
+    Money:
+      type: object
+      required: [amountMinor, currency]
+      properties:
+        amountMinor: { type: integer, example: 450000 }
+        currency: { type: string, example: NGN }
+        formatted: { type: string, example: '₦4,500' }
+    Plan:
+      type: object
+      properties:
+        code: { type: string, example: plan.pro }
+        name: { type: string, example: Pro }
+        unit: { type: string, enum: [learner, account, educator] }
+        prices:
+          type: array
+          items:
+            type: object
+            properties:
+              priceId: { type: string }
+              interval: { type: string, enum: [month, term, year] }
+              intervalCount: { type: integer, enum: [1, 6, 12] }
+              amount: { $ref: '#/components/schemas/Money' }
+    MeResponse:
+      type: object
+      properties:
+        data:
+          type: object
+          properties:
+            id: { type: string }
+            type: { type: string, enum: [user, learner] }
+            roles: { type: array, items: { type: string } }
+            orgIds: { type: array, items: { type: string } }
+            band: { type: [string, 'null'], enum: [little, junior, teen, senior, null] }
+            features: { type: object, additionalProperties: { type: boolean } }

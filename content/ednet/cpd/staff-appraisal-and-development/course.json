@@ -1,0 +1,196 @@
+{
+ "slug": "staff-appraisal-and-development",
+ "title": "Staff Appraisal and Development",
+ "audience": "school_leaders",
+ "category": "school-leadership",
+ "hours": 3,
+ "summary": "Run fair, developmental appraisals that help every teacher improve — using EdNet's appraisal tools.",
+ "status": "published",
+ "outcomes": [
+  "Run a fair appraisal cycle",
+  "Conduct useful lesson observations",
+  "Turn appraisal into development goals and CPD"
+ ],
+ "modules": [
+  {
+   "title": "Purpose of appraisal",
+   "minutes": 12,
+   "summary": "Appraisal exists to help teachers improve and to recognise good work — not to catch people out.",
+   "key_points": [
+    "Use a clear framework that everyone knows in advance (e.g. IQSkool Educator Standards).",
+    "Combine self-review, observation, evidence and conversation.",
+    "Keep it fair: same process, trained appraisers, written records.",
+    "Ratings are human judgements — never automated."
+   ],
+   "activity": "Share your appraisal framework with staff and explain how it will be used.",
+   "reflection": "Do your teachers see appraisal as support or as threat?",
+   "quiz": [
+    {
+     "q": "The main purpose of appraisal is…",
+     "options": [
+      "To help teachers improve and recognise good work",
+      "To find reasons to dismiss",
+      "Paperwork"
+     ],
+     "answer": 0,
+     "why": "Development is the goal."
+    },
+    {
+     "q": "A fair appraisal uses…",
+     "options": [
+      "A known framework and several sources of evidence",
+      "One surprise visit",
+      "Rumours"
+     ],
+     "answer": 0,
+     "why": "Multiple sources improve fairness."
+    },
+    {
+     "q": "Who should give ratings?",
+     "options": [
+      "Trained people",
+      "Software automatically",
+      "Learners only"
+     ],
+     "answer": 0,
+     "why": "Judgement must be human."
+    }
+   ]
+  },
+  {
+   "title": "Lesson observation",
+   "minutes": 12,
+   "summary": "Observations show what learning looks like. Focus on learners, not just the teacher.",
+   "key_points": [
+    "Agree the focus and time in advance for formal observations.",
+    "Look at learner work and responses, not only teacher talk.",
+    "Rate only what you saw; note evidence.",
+    "Give feedback within 48 hours: strengths, one next step."
+   ],
+   "activity": "Do a 20-minute observation using EdNet's observation form and give feedback within two days.",
+   "reflection": "What evidence of learning do you look for in a lesson?",
+   "quiz": [
+    {
+     "q": "During an observation, focus on…",
+     "options": [
+      "Learners' learning and responses",
+      "The teacher's clothes",
+      "Classroom decoration"
+     ],
+     "answer": 0,
+     "why": "Learning is the outcome that matters."
+    },
+    {
+     "q": "Feedback should be given…",
+     "options": [
+      "Within about 48 hours",
+      "Next term",
+      "Never"
+     ],
+     "answer": 0,
+     "why": "Timely feedback is useful."
+    },
+    {
+     "q": "You should rate…",
+     "options": [
+      "Only what you observed",
+      "Everything in the framework",
+      "Based on reputation"
+     ],
+     "answer": 0,
+     "why": "Evidence-based ratings are fair."
+    }
+   ]
+  },
+  {
+   "title": "The appraisal conversation",
+   "minutes": 12,
+   "summary": "A good conversation is two-way, evidence-based and ends with agreed actions.",
+   "key_points": [
+    "Start with the teacher's self-review and listen first.",
+    "Discuss evidence: observations, learner progress, CPD.",
+    "Agree two or three development goals with success measures.",
+    "Record the summary; the teacher adds comments and acknowledges."
+   ],
+   "activity": "Prepare three open questions to start your next appraisal conversation.",
+   "reflection": "How do you handle disagreement about a rating?",
+   "quiz": [
+    {
+     "q": "An appraisal conversation should start with…",
+     "options": [
+      "The teacher's self-review",
+      "The final rating",
+      "Criticism"
+     ],
+     "answer": 0,
+     "why": "Starting with self-review builds ownership."
+    },
+    {
+     "q": "Development goals should be…",
+     "options": [
+      "Few and measurable",
+      "Many and vague",
+      "Secret"
+     ],
+     "answer": 0,
+     "why": "Specific goals lead to progress."
+    },
+    {
+     "q": "After the review, the teacher…",
+     "options": [
+      "Adds comments and acknowledges",
+      "Has no say",
+      "Must agree with everything"
+     ],
+     "answer": 0,
+     "why": "Educators have a voice in the record."
+    }
+   ]
+  },
+  {
+   "title": "From appraisal to CPD",
+   "minutes": 12,
+   "summary": "Appraisal only matters if it leads to development.",
+   "key_points": [
+    "Link each goal to support: a course, coaching, peer observation.",
+    "Use EdNet short courses and record CPD hours.",
+    "Check goals at mid-year, not only at the end.",
+    "Use school-wide patterns to plan whole-staff training."
+   ],
+   "activity": "Match each of your team's goals to one EdNet course or coaching activity.",
+   "reflection": "Which development need appears across many of your teachers?",
+   "quiz": [
+    {
+     "q": "Each development goal should be linked to…",
+     "options": [
+      "Support such as a course or coaching",
+      "A penalty",
+      "Nothing"
+     ],
+     "answer": 0,
+     "why": "Goals need support."
+    },
+    {
+     "q": "Goals should be checked…",
+     "options": [
+      "At mid-year as well as the end",
+      "Only at the end",
+      "Never"
+     ],
+     "answer": 0,
+     "why": "Mid-year checks keep progress on track."
+    },
+    {
+     "q": "Patterns across staff appraisals can inform…",
+     "options": [
+      "Whole-staff training",
+      "Salary cuts",
+      "Nothing"
+     ],
+     "answer": 0,
+     "why": "Shared needs suggest shared training."
+    }
+   ]
+  }
+ ]
+}

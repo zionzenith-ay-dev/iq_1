@@ -1,0 +1,456 @@
+# mechanics
+P A scalar quantity has… | magnitude only | magnitude and direction ~ direction only ~ neither | Quantities. | e.g. speed.
+P A vector quantity has… | magnitude and direction | magnitude only ~ direction only ~ no units | Quantities. | e.g. velocity.
+P The resultant of 6 N east and 8 N north has magnitude… | 10 N | 14 N ~ 2 N ~ 48 N | Vectors. | √(36 + 64).
+P A 1,200 kg car accelerates at 2 m s⁻². The resultant force is… | 2,400 N | 600 N ~ 1,202 N ~ 24,000 N | Newton's second law. | F = ma.
+P Kinetic energy of a 4 kg mass at 5 m s⁻¹ is… | 50 J | 20 J ~ 100 J ~ 10 J | Energy. | ½ × 4 × 25.
+P Efficiency = | useful output ÷ total input × 100% | input ÷ output ~ output − input ~ input × output | Energy. | Percentage.
+P The moment of a force is… | force × perpendicular distance from the pivot | force ÷ distance ~ mass × distance ~ force × time | Moments. | Turning effect.
+P In a closed system total momentum is… | conserved | always zero ~ always increasing ~ lost as heat | Momentum. | Conservation.
+P The centre of mass is the point where… | the weight appears to act | the object is densest ~ the object is hottest ~ friction acts | Forces. | Balance point.
+P Work done = | force × displacement in the direction of the force | force ÷ distance ~ mass × velocity ~ power × force | Energy. | Fd cos θ.
+Q A 70 kg person standing on Earth (g = 9.81) has weight about… | 687 N | 70 N ~ 7.1 N ~ 6,867 N | mg.
+Q Gravitational potential energy gained lifting 3 kg by 10 m (g = 9.8) is… | 294 J | 30 J ~ 98 J ~ 2,940 J | mgh.
+Q A force of 50 N applied for 0.2 s gives an impulse of… | 10 N s | 250 N s ~ 50.2 N s ~ 0.004 N s | Ft.
+Q Power = | work done ÷ time | work × time ~ force × time ~ energy × distance | Rate of energy transfer.
+Q Newton's first law describes… | inertia | action–reaction ~ F = ma ~ gravitation | Constant velocity unless acted on.
+Q For an object on a slope of angle θ, the normal reaction is… | mg cos θ | mg sin θ ~ mg ~ mg tan θ | Perpendicular component.
+Q A couple consists of… | two equal and opposite parallel forces | one large force ~ two forces in the same direction ~ a single moment arm | Pure turning.
+Q Displacement from a velocity–time graph is the… | area under the graph | gradient ~ y-intercept ~ maximum value | Area.
+# materials
+P Hooke's law states F = | kx | k/x ~ x/k ~ ½kx² | Springs. | Proportional.
+P Stress = | force ÷ cross-sectional area | area ÷ force ~ extension ÷ length ~ force × area | Definitions. | Pa.
+P Strain = | extension ÷ original length | length ÷ extension ~ force ÷ area ~ stress × strain | Definitions. | Ratio.
+P The Young modulus = | stress ÷ strain | strain ÷ stress ~ force × extension ~ stress × strain | Definitions. | E.
+P The unit of stress is… | Pa | N ~ J ~ m | Units. | N m⁻².
+P The elastic limit is the point beyond which… | the material will not return to its original shape | it breaks ~ it obeys Hooke's law ~ it gets stiffer | Behaviour. | Permanent deformation.
+P A ductile material… | can be drawn into wires | shatters easily ~ cannot deform ~ is always brittle | Properties. | e.g. copper.
+P Elastic strain energy = | ½Fx | Fx ~ kx ~ 2Fx | Energy. | Area under F–x graph.
+P Ultimate tensile strength is the… | maximum stress before breaking | stress at the elastic limit ~ strain at breaking ~ Young modulus | Properties. | UTS.
+P Two springs of stiffness k in series have combined stiffness… | k/2 | 2k ~ k ~ k² | Springs. | Softer.
+Q Density = | mass ÷ volume | volume ÷ mass ~ mass × volume ~ weight ÷ area | ρ.
+Q A spring with k = 400 N m⁻¹ is stretched by 0.02 m. The force is… | 8 N | 20,000 N ~ 0.08 N ~ 80 N | kx.
+Q A wire under 100 N with cross-section 2 × 10⁻⁶ m² has stress… | 5 × 10⁷ Pa | 2 × 10⁻⁴ Pa ~ 5 × 10⁵ Pa ~ 200 Pa | F ÷ A.
+Q Plastic deformation is… | permanent | temporary ~ elastic ~ reversible always | Doesn't recover.
+Q A stiff material has a… | high Young modulus | low Young modulus ~ zero strain energy ~ low density always | Resists stretching.
+Q The gradient of a stress–strain graph in the elastic region is the… | Young modulus | spring constant ~ strain ~ density | E.
+Q Loading and unloading curves of rubber enclose an area representing… | energy dissipated as heat | stored energy ~ work done by gravity ~ zero | Hysteresis.
+Q A wire 2 m long extends by 1 mm. The strain is… | 5 × 10⁻⁴ | 2 × 10⁻³ ~ 0.5 ~ 2,000 | 0.001 ÷ 2.
+# waves
+P Wave speed = | frequency × wavelength | frequency ÷ wavelength ~ wavelength ÷ frequency ~ amplitude × frequency | Equation. | v = fλ.
+P In a transverse wave, oscillations are… | perpendicular to the direction of energy transfer | parallel to it ~ circular only ~ absent | Types. | e.g. light.
+P In a longitudinal wave, oscillations are… | parallel to the direction of energy transfer | perpendicular to it ~ random ~ absent | Types. | e.g. sound.
+P Constructive interference occurs when waves meet… | in phase | in antiphase ~ at right angles ~ at different frequencies always | Interference. | Path difference nλ.
+P Coherent sources have… | a constant phase difference and same frequency | random phase ~ different frequencies ~ no amplitude | Interference. | Stable pattern.
+P Diffraction is most noticeable when the gap is… | similar to the wavelength | much larger than the wavelength ~ zero ~ infinite | Diffraction. | Spreading.
+P Refractive index n = | c ÷ v | v ÷ c ~ c × v ~ sin r ÷ sin i always | Refraction. | Speed ratio.
+P Total internal reflection requires the angle of incidence to exceed… | the critical angle | 90° ~ 0° ~ the angle of refraction always | TIR. | Denser to less dense.
+P The diffraction grating equation is… | d sin θ = nλ | λ = ax/D ~ n = c/v ~ v = fλ | Gratings. | Maxima.
+P Antinodes on a stationary wave are points of… | maximum amplitude | zero amplitude ~ zero energy always ~ maximum wavelength | Stationary waves. | Large oscillation.
+Q Nodes on a stationary wave are points of… | zero amplitude | maximum amplitude ~ maximum speed ~ highest frequency | No movement.
+Q Young's fringe spacing is w = | λD/s | sD/λ ~ λs/D ~ D/(λs) | Double slit.
+Q The period of a wave of frequency 25 Hz is… | 0.04 s | 25 s ~ 0.25 s ~ 4 s | T = 1/f.
+Q Snell's law is… | n₁ sin θ₁ = n₂ sin θ₂ | n₁ θ₁ = n₂ θ₂ ~ n₁/n₂ = θ₁ θ₂ ~ sin θ = n | Refraction.
+Q Two waves in antiphase have a phase difference of… | π radians | 2π radians ~ 0 ~ π/2 radians | 180°.
+Q The fundamental frequency of a string fixed at both ends has wavelength… | 2L | L ~ L/2 ~ 4L | One loop.
+Q Optical fibres use… | total internal reflection | diffraction ~ polarisation only ~ dispersion | Light guiding.
+Q Sound cannot travel through… | a vacuum | water ~ steel ~ air | Needs a medium.
+# electricity
+P Current = | charge ÷ time | time ÷ charge ~ charge × time ~ voltage × time | Definitions. | I = Q/t.
+P Potential difference = | energy ÷ charge | charge ÷ energy ~ current × time ~ power × charge | Definitions. | V = W/Q.
+P Ohm's law states that, at constant temperature, V is proportional to… | I | R ~ 1/I ~ P | Ohm's law. | Ohmic conductor.
+P Resistivity ρ = | RA/L | RL/A ~ L/(RA) ~ A/(RL) | Resistivity. | Material property.
+P Resistors in series combine as… | R₁ + R₂ + … | 1/R₁ + 1/R₂ ~ R₁R₂ ~ R₁ − R₂ | Combinations. | Add.
+P e.m.f. = | I(R + r) | IR only ~ I/R ~ R + r | Internal resistance. | Terminal p.d. plus lost volts.
+P Kirchhoff's first law is based on conservation of… | charge | energy ~ momentum ~ mass | Kirchhoff. | Junctions.
+P Kirchhoff's second law is based on conservation of… | energy | charge ~ momentum ~ mass | Kirchhoff. | Loops.
+P Power = | VI | V/I ~ I/V ~ V + I | Power. | Also I²R.
+P An LDR's resistance in bright light is… | low | high ~ infinite ~ unchanged | Sensors. | Light-dependent.
+Q 4 Ω and 4 Ω in parallel give… | 2 Ω | 8 Ω ~ 4 Ω ~ 16 Ω | Equal resistors halve.
+Q A 2 A current through 6 Ω has a p.d. of… | 12 V | 3 V ~ 8 V ~ 0.33 V | V = IR.
+Q A battery of e.m.f. 9 V and internal resistance 1 Ω drives 2 A. The terminal p.d. is… | 7 V | 9 V ~ 11 V ~ 2 V | 9 − 2 × 1.
+Q A 60 W lamp on 240 V draws current… | 0.25 A | 4 A ~ 300 A ~ 180 A | P ÷ V.
+Q The unit of resistivity is… | Ω m | Ω ~ Ω m⁻¹ ~ S | RA/L.
+Q Superconductors have resistance of… | zero below the critical temperature | infinite ~ very high always ~ negative | Critical temperature.
+Q A diode allows current… | in one direction only | in both directions equally ~ never ~ only in AC | One-way.
+Q 1 kWh equals… | 3.6 × 10⁶ J | 1,000 J ~ 3,600 J ~ 6 × 10⁴ J | 1,000 W × 3,600 s.
+# fields
+P Newton's law of gravitation is F = | Gm₁m₂/r² | Gm₁m₂/r ~ Gm₁m₂r² ~ m₁m₂/G | Gravitation. | Inverse square.
+P Gravitational field strength g = | F ÷ m | m ÷ F ~ F × m ~ Gm | Fields. | Force per kg.
+P Coulomb's law is F = | kQ₁Q₂/r² | kQ₁Q₂/r ~ Q₁Q₂r² ~ kQ/r | Electric. | Inverse square.
+P Electric field strength between parallel plates is… | V/d | Vd ~ d/V ~ V²/d | Uniform field. | Constant.
+P The force on a current-carrying wire is F = | BIL | BI/L ~ B/IL ~ IL/B | Magnetic. | Motor effect.
+P The force on a moving charge in a magnetic field is F = | BQv | BQ/v ~ Qv/B ~ BQ | Magnetic. | Perpendicular.
+P Faraday's law says induced e.m.f. equals… | rate of change of flux linkage | total flux ~ current × time ~ resistance × flux | Induction. | dΦ/dt.
+P Magnetic flux Φ = | BA | B/A ~ BA² ~ A/B | Flux. | Perpendicular area.
+P Field lines closer together show a… | stronger field | weaker field ~ zero field ~ reversed field | Diagrams. | Density.
+P Like charges… | repel | attract ~ have no effect ~ cancel out | Electric. | Same sign.
+Q The transformer equation is Vₛ/Vₚ = | Nₛ/Nₚ | Nₚ/Nₛ ~ Iₛ/Iₚ ~ Nₛ × Nₚ | Turns ratio.
+Q The unit of capacitance is the… | farad | henry ~ tesla ~ weber | F.
+Q Energy stored in a capacitor is… | ½CV² | CV ~ C/V ~ 2CV² | ½QV.
+Q g at Earth's surface is about… | 9.81 N kg⁻¹ | 1 N kg⁻¹ ~ 98 N kg⁻¹ ~ 0.98 N kg⁻¹ | Standard value.
+Q Fleming's right-hand rule is used for… | generators | motors ~ transformers ~ capacitors | Induced current direction.
+Q Gravitational fields are always… | attractive | repulsive ~ both ~ zero | Masses attract.
+Q The tesla is the unit of… | magnetic flux density | flux ~ capacitance ~ inductance | B.
+Q If two charges are doubled and their distance stays the same, the force becomes… | four times larger | twice as large ~ halved ~ unchanged | Q₁Q₂ both double.
+# nuclear-and-particle-physics
+P A neutron's quark content is… | udd | uud ~ uuu ~ ddd | Quarks. | Charge 0.
+P Alpha particles are… | helium nuclei | electrons ~ photons ~ neutrons | Radiation. | ⁴₂He.
+P Beta-minus particles are… | fast electrons | helium nuclei ~ photons ~ protons | Radiation. | e⁻.
+P Gamma rays are… | high-energy electromagnetic waves | particles with charge ~ helium nuclei ~ neutrons | Radiation. | Photons.
+P Half-life is the time for… | half the nuclei to decay | all nuclei to decay ~ activity to double ~ one nucleus to decay | Decay. | Halving.
+P Leptons include… | electrons and neutrinos | protons and neutrons ~ pions ~ quarks | Particles. | Fundamental.
+P Baryons are made of… | three quarks | two quarks ~ one quark ~ no quarks | Particles. | qqq.
+P Mesons are made of… | a quark and an antiquark | three quarks ~ two antiquarks only ~ leptons | Particles. | q q̄.
+P The strong nuclear force… | holds nucleons together | repels protons only ~ acts at large distances ~ acts only on electrons | Forces. | Short range.
+P Antiparticles have the same mass but… | opposite charge | double mass ~ no mass ~ same charge | Antimatter. | Opposite.
+Q Baryon number is conserved in… | all particle interactions | only strong interactions ~ no interactions ~ only decays | Conservation.
+Q The weak interaction is responsible for… | beta decay | holding nuclei together ~ gravity ~ magnetism | Weak force.
+Q The exchange particle of the electromagnetic force is the… | photon | gluon ~ W boson ~ graviton | Virtual photon.
+Q The W boson mediates the… | weak interaction | strong interaction ~ electromagnetic interaction ~ gravity | Weak force.
+Q A positron is the antiparticle of the… | electron | proton ~ neutron ~ neutrino | e⁺.
+Q Strangeness is conserved in… | strong interactions | weak interactions ~ all decays ~ no interactions | Kaons.
+Q Pair production converts… | a photon into a particle and antiparticle | matter into nothing ~ a proton into a neutron ~ heat into mass | E = mc².
+Q The background radiation includes… | radon gas and cosmic rays | only X-rays ~ only microwaves ~ nothing natural | Natural sources.
+# practical-skills
+P A micrometer screw gauge measures to about… | 0.01 mm | 1 mm ~ 0.1 mm ~ 1 cm | Instruments. | High resolution.
+P Vernier calipers measure to about… | 0.1 mm | 0.001 mm ~ 1 mm ~ 1 cm | Instruments. | Resolution.
+P Random errors cause readings to… | scatter around the true value | shift in one direction ~ be exactly right ~ always be zero | Errors. | Spread.
+P Systematic errors cause readings to… | shift consistently in one direction | scatter randomly ~ be precise always ~ disappear when repeated | Errors. | Bias.
+P Percentage uncertainties are added when quantities are… | multiplied or divided | added only ~ subtracted only ~ never | Uncertainties. | Combine.
+P Absolute uncertainties are added when quantities are… | added or subtracted | multiplied ~ divided ~ squared | Uncertainties. | Combine.
+P A precise set of results… | are close to each other | are close to the true value ~ have systematic error ~ are random | Terms. | Low spread.
+P An accurate result is… | close to the true value | close to other results ~ very precise only ~ repeated | Terms. | Correct.
+P To reduce the uncertainty in a pendulum period, time… | many oscillations and divide | one oscillation only ~ half an oscillation ~ with a ruler | Methods. | Reduce percentage error.
+P A graph of ln y against x is straight if… | y = Aeᵏˣ | y = axⁿ ~ y = mx + c only ~ y = 1/x | Graphs. | Exponential.
+Q The uncertainty in a ruler reading (±0.5 mm each end) for one length is… | ±1 mm | ±0.5 mm ~ ±0.25 mm ~ ±2 mm | Two readings.
+Q The percentage uncertainty of 20.0 ± 0.5 cm is… | 2.5% | 5% ~ 0.5% ~ 25% | 0.5 ÷ 20 × 100.
+Q Parallax error is avoided by… | reading scales at eye level | reading from above ~ using a longer ruler ~ guessing | Line of sight.
+Q If x has 3% uncertainty, x² has… | 6% | 3% ~ 9% ~ 1.5% | Double.
+Q The gradient of a straight line is found from… | a large triangle on the line of best fit | two data points close together ~ the y-intercept ~ one point | Accuracy.
+Q A graph of log y against log x for y = axⁿ has gradient… | n | a ~ log a ~ 1/n | Power law.
+Q An anomalous result should be… | identified and, if justified, excluded | always included ~ always deleted without thought ~ doubled | Outliers.
+Q A data logger is useful for… | taking frequent readings automatically | measuring mass only ~ reducing safety ~ drawing graphs by hand | Automation.
+# projectile-motion
+P The horizontal and vertical motions of a projectile are… | independent | linked by friction ~ identical ~ always equal | Principle. | Separate components.
+P The horizontal velocity of a projectile without air resistance is… | constant | increasing ~ decreasing ~ zero | Horizontal. | No horizontal force.
+P The time to reach maximum height for u_y = 19.6 m s⁻¹ (g = 9.8) is… | 2 s | 19.6 s ~ 1 s ~ 4 s | Vertical. | u_y ÷ g.
+P A projectile launched at u and angle θ has horizontal component… | u cos θ | u sin θ ~ u tan θ ~ u | Components. | Adjacent.
+P The path of a projectile without air resistance is a… | parabola | circle ~ straight line ~ spiral | Trajectory. | Parabolic.
+P Air resistance reduces a projectile's… | range and maximum height | mass ~ time of flight always to zero ~ initial speed | Real motion. | Drag.
+P The maximum height for vertical launch speed u_y is… | u_y²/(2g) | u_y/g ~ 2u_y²/g ~ u_y g | Vertical. | v² = u² − 2gh.
+P A ball thrown horizontally at 10 m s⁻¹ from 20 m (g = 10) lands after… | 2 s | 1 s ~ 4 s ~ 10 s | Vertical drop. | h = ½gt².
+P The range of a projectile on level ground is… | horizontal velocity × time of flight | vertical velocity × time ~ height × time ~ speed ÷ time | Range. | Horizontal distance.
+P Complementary launch angles (e.g. 30° and 60°) give… | the same range | different ranges ~ zero range ~ maximum height equal | Range. | Symmetric.
+Q The vertical acceleration of a projectile is… | g downwards | zero ~ g upwards ~ increasing | Gravity only.
+Q A ball thrown horizontally at 10 m s⁻¹ for 2 s travels horizontally… | 20 m | 10 m ~ 5 m ~ 40 m | 10 × 2.
+Q The total time of flight on level ground is… | twice the time to maximum height | equal to the time to maximum height ~ half that time ~ unrelated | Symmetric path.
+Q u = 20 m s⁻¹ at 60°. The horizontal component is… | 10 m s⁻¹ | 17.3 m s⁻¹ ~ 20 m s⁻¹ ~ 0 | 20 cos 60°.
+Q At the top of a projectile's path, its speed equals… | its horizontal velocity | zero ~ its initial speed ~ g | Vertical part is zero.
+Q The vertical velocity of a falling projectile after 3 s from rest vertically (g = 9.8) is… | 29.4 m s⁻¹ | 9.8 m s⁻¹ ~ 3 m s⁻¹ ~ 44.1 m s⁻¹ | gt.
+Q A heavier ball and a lighter ball fired horizontally at the same speed (no air resistance) land… | at the same time and distance | the heavy one first ~ the light one first ~ in random order | Mass doesn't matter.
+Q The velocity of a projectile at any point is found by… | combining horizontal and vertical components | using only the horizontal part ~ using only the vertical part ~ halving the speed | Pythagoras.
+# circular-motion
+P Angular speed ω = | 2π/T | T/2π ~ 2πT ~ π/T | Definitions. | rad s⁻¹.
+P Linear speed in circular motion is v = | ωr | ω/r ~ r/ω ~ ωr² | Definitions. | Relation.
+P Centripetal acceleration a = | v²/r | vr ~ v/r² ~ r/v² | Acceleration. | Towards the centre.
+P Centripetal force F = | mv²/r | mv/r ~ mr/v ~ m²v/r | Force. | Resultant towards centre.
+P An object moving in a circle at constant speed is… | accelerating | in equilibrium ~ at constant velocity ~ not moving | Motion. | Direction changes.
+P If the string breaks, an object in circular motion moves… | along a tangent | towards the centre ~ outwards along the radius ~ in a spiral | Motion. | Inertia.
+P Centripetal acceleration can also be written as… | ω²r | ω/r ~ ωr² ~ r/ω² | Acceleration. | Angular form.
+P The frequency of rotation f = | 1/T | T ~ 2πT ~ ω × T | Definitions. | Revolutions per second.
+P On a banked track, the centripetal force is partly provided by… | the horizontal component of the normal reaction | weight alone ~ air resistance ~ engine thrust | Applications. | Banking.
+P At the top of a vertical loop, the minimum speed satisfies… | mg = mv²/r | mg = 0 ~ v = 0 ~ mv = r | Loops. | Tension zero.
+Q A body completes 5 revolutions per second. Its angular speed is… | 10π rad s⁻¹ | 5 rad s⁻¹ ~ 2π rad s⁻¹ ~ 5π rad s⁻¹ | 2π × 5.
+Q ω = 4 rad s⁻¹ at r = 0.5 m gives v = | 2 m s⁻¹ | 8 m s⁻¹ ~ 0.125 m s⁻¹ ~ 4.5 m s⁻¹ | ωr.
+Q A 2 kg mass at 3 m s⁻¹ in a circle of radius 1.5 m needs centripetal force… | 12 N | 4 N ~ 9 N ~ 6 N | 2 × 9 ÷ 1.5.
+Q Doubling the radius at the same speed makes centripetal force… | halve | double ~ quadruple ~ stay the same | F ∝ 1/r.
+Q The work done by centripetal force is… | zero | mv² ~ maximum ~ negative | Perpendicular to motion.
+Q For a car on a flat bend, centripetal force comes from… | friction between tyres and road | engine force ~ weight ~ air resistance | Grip.
+Q Period of 2 s gives angular speed… | π rad s⁻¹ | 2π rad s⁻¹ ~ 0.5 rad s⁻¹ ~ 4π rad s⁻¹ | 2π ÷ 2.
+Q 180° in radians is… | π | 2π ~ π/2 ~ 1 | Half-turn.
+# simple-harmonic-motion
+P SHM is defined by… | a ∝ −x | a ∝ x ~ v ∝ x ~ a = constant | Definition. | Restoring.
+P The period of a simple pendulum is T = | 2π√(l/g) | 2π√(g/l) ~ 2πlg ~ √(l/g) | Pendulums. | Length.
+P The period of a mass–spring system is T = | 2π√(m/k) | 2π√(k/m) ~ 2πmk ~ √(m/k) | Springs. | Mass.
+P In SHM, the maximum acceleration is… | ω²A | ωA ~ A/ω ~ ω/A | Equations. | At extremes.
+P In SHM, maximum speed is… | ωA | ω²A ~ A/ω ~ 2πA | Equations. | At equilibrium.
+P Displacement from equilibrium in SHM starting at maximum is… | x = A cos ωt | x = A sin ωt ~ x = Aωt ~ x = A | Equations. | Cosine.
+P In SHM, total energy is… | constant (without damping) | zero ~ increasing ~ only kinetic | Energy. | Interchange.
+P At maximum displacement, kinetic energy is… | zero | maximum ~ equal to PE always ~ negative | Energy. | At rest.
+P Light damping… | gradually reduces amplitude | stops oscillation immediately ~ increases amplitude ~ changes period greatly | Damping. | Slow decay.
+P Free oscillations occur at the… | natural frequency | driving frequency ~ zero frequency ~ maximum frequency | Oscillations. | No driving force.
+Q Doubling the mass on a spring makes the period… | √2 times longer | twice as long ~ half as long ~ unchanged | T ∝ √m.
+Q The period of a pendulum on the Moon (lower g) is… | longer | shorter ~ the same ~ zero | T ∝ 1/√g.
+Q Amplitude 0.1 m and ω = 5 rad s⁻¹ give maximum speed… | 0.5 m s⁻¹ | 2.5 m s⁻¹ ~ 0.02 m s⁻¹ ~ 50 m s⁻¹ | ωA.
+Q In SHM the phase difference between displacement and velocity is… | π/2 | π ~ 0 ~ 2π | Quarter cycle.
+Q Heavy damping causes… | slow return without oscillation | rapid oscillation ~ resonance ~ increasing amplitude | Overdamped.
+Q Resonance is reduced by… | damping | removing friction ~ increasing driving force ~ matching frequencies | Energy loss.
+Q Forced oscillations occur at the… | driving frequency | natural frequency always ~ zero frequency ~ half the natural frequency | Driven.
+Q A 1 m pendulum (g = 9.81) has period about… | 2.0 s | 1.0 s ~ 3.1 s ~ 6.3 s | 2π√(1/9.81).
+# thermal-physics
+P Specific heat capacity is the energy needed to raise 1 kg by… | 1 K | 10 K ~ 100 K ~ its boiling point | Definitions. | c.
+P Q = mcΔθ is used for… | temperature changes | changes of state ~ pressure changes ~ electrical energy only | Equations. | Heating.
+P Specific latent heat is the energy needed to… | change the state of 1 kg without temperature change | raise 1 kg by 1 K ~ melt any amount ~ boil 1 g | Definitions. | L.
+P Q = mL is used for… | changes of state | temperature rises ~ heat loss to air only ~ radiation | Equations. | Melting and boiling.
+P Absolute zero is… | 0 K (−273 °C) | 0 °C ~ −100 °C ~ 273 K | Temperature. | Lowest possible.
+P 373 K in Celsius is… | 100 °C | 0 °C ~ 273 °C ~ 646 °C | Temperature. | Subtract 273.
+P Thermal equilibrium means… | no net energy transfer between bodies | both bodies are cold ~ temperatures differ ~ energy flows one way | Concepts. | Same temperature.
+P Heating 2 kg of water by 5 K (c = 4,200) needs… | 42,000 J | 21,000 J ~ 8,400 J ~ 4,200 J | Calculation. | 2 × 4,200 × 5.
+P Evaporation cools a liquid because… | the fastest molecules escape | molecules gain mass ~ heat is created ~ pressure rises | Cooling. | Average KE falls.
+P The first law of thermodynamics is ΔU = | Q + W (heat supplied plus work done on the system) | Q − Q ~ W only ~ mcΔθ only | Energy. | Conservation.
+Q Melting 0.2 kg of ice (L = 3.34 × 10⁵ J kg⁻¹) needs… | 6.68 × 10⁴ J | 3.34 × 10⁵ J ~ 1.67 × 10⁶ J ~ 6.68 × 10³ J | 0.2 × 3.34 × 10⁵.
+Q During boiling, the energy supplied increases… | potential energy of molecules | kinetic energy of molecules ~ temperature ~ mass | Breaking bonds.
+Q The unit of specific heat capacity is… | J kg⁻¹ K⁻¹ | J kg⁻¹ ~ J K⁻¹ ~ W m⁻¹ | Per kg per K.
+Q Latent heat of vaporisation is usually larger than of fusion because… | molecules must be fully separated | it happens at lower temperature ~ ice is denser ~ gases are lighter | More bonds broken.
+Q 0 °C in kelvin is… | 273 K | 0 K ~ 100 K ~ −273 K | Add 273.
+Q Internal energy increases when… | temperature rises | mass decreases only ~ temperature falls ~ pressure is zero | More KE.
+Q An electric heater of 2 kW for 60 s supplies… | 1.2 × 10⁵ J | 2,000 J ~ 120 J ~ 1.2 × 10⁶ J | P × t.
+Q A cooling curve is flat during… | a change of state | heating ~ any temperature change ~ evaporation only at room temperature | Latent heat released.
+# ideal-gases-and-kinetic-theory
+P Boyle's law: at constant temperature, pV is… | constant | zero ~ increasing ~ decreasing | Gas laws. | p ∝ 1/V.
+P Charles's law: at constant pressure, V is proportional to… | absolute temperature | 1/T ~ pressure ~ mass | Gas laws. | V ∝ T.
+P The pressure law: at constant volume, p is proportional to… | absolute temperature | 1/T ~ volume ~ density only | Gas laws. | p ∝ T.
+P The ideal gas equation is… | pV = nRT | pV = RT/n ~ p = nV/RT ~ V = nRp | Equation. | Moles.
+P R, the molar gas constant, is about… | 8.31 J mol⁻¹ K⁻¹ | 6.02 × 10²³ ~ 1.38 × 10⁻²³ J K⁻¹ ~ 9.81 | Constants. | R.
+P pV = NkT uses N as… | the number of molecules | the number of moles ~ Newtons ~ the gas constant | Equation. | Molecules.
+P Gas pressure is caused by… | molecules colliding with container walls | molecules attracting each other ~ heat only ~ gravity only | Kinetic theory. | Momentum change.
+P Average kinetic energy of a gas molecule is… | (3/2)kT | (1/2)kT ~ kT² ~ 3kT | Kinetic theory. | Temperature.
+P Brownian motion provides evidence for… | moving molecules | stationary atoms ~ light waves ~ magnetism | Evidence. | Random motion.
+P An ideal gas has molecules with… | negligible volume and no intermolecular forces | large volume ~ strong attractions ~ fixed positions | Assumptions. | Model.
+Q Doubling absolute temperature at constant volume makes pressure… | double | halve ~ quadruple ~ unchanged | p ∝ T.
+Q The Avogadro constant is about… | 6.02 × 10²³ mol⁻¹ | 8.31 mol⁻¹ ~ 1.38 × 10⁻²³ ~ 3 × 10⁸ | N_A.
+Q Gases deviate from ideal behaviour at… | high pressure and low temperature | low pressure ~ high temperature only ~ room conditions always | Molecules interact.
+Q pV has the same units as… | energy | force ~ pressure ~ momentum | Pa × m³ = J.
+Q Root-mean-square speed increases with… | temperature | mass of molecules ~ pressure only ~ volume only | Faster molecules.
+Q 2 mol of gas at 300 K in 0.05 m³ has pressure about… | 1.0 × 10⁵ Pa | 1.2 × 10⁴ Pa ~ 1.0 × 10³ Pa ~ 5.0 × 10⁵ Pa | nRT/V = 2 × 8.31 × 300 ÷ 0.05.
+Q Temperature in gas laws must be in… | kelvin | Celsius ~ Fahrenheit ~ joules | Absolute scale.
+Q The internal energy of an ideal gas is entirely… | kinetic | potential ~ chemical ~ nuclear | No intermolecular forces.
+# gravitational-fields-and-orbits
+P Gravitational field strength at distance r from mass M is g = | GM/r² | GM/r ~ GMr ~ M/(Gr²) | Field strength. | Radial field.
+P Gravitational potential V = | −GM/r | GM/r² ~ −GM/r² ~ GMr | Potential. | Negative.
+P G is about… | 6.67 × 10⁻¹¹ N m² kg⁻² | 9.81 N kg⁻¹ ~ 8.31 J mol⁻¹ K⁻¹ ~ 3.0 × 10⁸ m s⁻¹ | Constants. | Universal.
+P Escape velocity is the minimum speed to… | leave a planet's gravitational field | orbit at low height ~ land safely ~ reach the Moon only | Escape. | v = √(2GM/r).
+P A geostationary satellite orbits… | above the equator | over the poles ~ at any latitude ~ around the Moon | Orbits. | Equatorial.
+P For a satellite in orbit, gravitational force provides… | centripetal force | thrust ~ friction ~ lift | Orbits. | GMm/r² = mv²/r.
+P Equipotentials are lines of… | equal potential | equal force ~ equal mass ~ zero field always | Fields. | No work along them.
+P Work done moving mass m between potentials ΔV is… | mΔV | ΔV/m ~ m/ΔV ~ m²ΔV | Potential. | Energy change.
+P The gravitational field inside a uniform field region near Earth's surface is… | approximately uniform | radial and strong ~ zero ~ repulsive | Fields. | Near surface.
+P Orbital speed decreases as orbital radius… | increases | decreases ~ stays the same ~ becomes zero | Orbits. | v = √(GM/r).
+Q If r doubles, g becomes… | a quarter | half ~ double ~ unchanged | Inverse square.
+Q Polar-orbit satellites are useful for… | mapping the whole Earth | staying over one point ~ communications only ~ GPS only | Pass over poles.
+Q Escape velocity from Earth is about… | 11 km s⁻¹ | 3 km s⁻¹ ~ 300 km s⁻¹ ~ 1 km s⁻¹ | 11.2 km s⁻¹.
+Q The gradient of a potential–distance graph gives… | −g (field strength) | mass ~ G ~ zero | g = −dV/dr.
+Q Gravitational potential at infinity is… | zero | infinite ~ negative infinity ~ 9.81 | Reference.
+Q Gravitational potential energy of mass m at distance r is… | −GMm/r | GMm/r² ~ mgh always ~ GMm r | Radial field.
+Q A satellite in a higher orbit has a… | longer period | shorter period ~ same period ~ zero period | Kepler.
+Q Weightlessness in orbit happens because astronauts are… | in free fall with their craft | outside gravity ~ too far away ~ heavier | Falling together.
+# electric-fields
+P Electric field strength E = | F ÷ Q | Q ÷ F ~ FQ ~ Q/r | Definition. | Force per charge.
+P The field around a point charge is… | radial | uniform ~ circular ~ absent | Field shapes. | Spreads out.
+P Electric potential at distance r from charge Q is V = | kQ/r | kQ/r² ~ kQr ~ Q/kr | Potential. | 1/r.
+P k = 1/(4πε₀) is about… | 9.0 × 10⁹ N m² C⁻² | 6.67 × 10⁻¹¹ ~ 1.6 × 10⁻¹⁹ ~ 8.85 × 10⁻¹² | Constants. | Coulomb constant.
+P The work done moving charge Q through p.d. V is… | QV | Q/V ~ V/Q ~ QV² | Energy. | W = QV.
+P An electron in a uniform electric field follows a… | parabolic path when entering at right angles | circular path ~ straight line only ~ spiral | Motion. | Like a projectile.
+P The charge on an electron is… | −1.6 × 10⁻¹⁹ C | +1.6 × 10⁻¹⁹ C ~ −9.1 × 10⁻³¹ C ~ 1 C | Constants. | e.
+P Field lines meet conducting surfaces at… | right angles | 45° ~ parallel ~ random angles | Field lines. | Perpendicular.
+P Equipotentials around a point charge are… | concentric spheres | parallel lines ~ radial lines ~ spirals | Equipotentials. | Circles in 2D.
+P Potential gradient is related to field strength by… | E = −dV/dr | E = dV × dr ~ E = V × r ~ E = V/r² | Relations. | Gradient.
+Q The force between charges of 2 μC and 3 μC 1 m apart is about… | 0.054 N | 54 N ~ 6 N ~ 0.006 N | 9 × 10⁹ × 6 × 10⁻¹² ÷ 1.
+Q Plates 0.02 m apart with 100 V across give E = | 5,000 V m⁻¹ | 2 V m⁻¹ ~ 200 V m⁻¹ ~ 50 V m⁻¹ | V ÷ d.
+Q An electron gains 1 eV when accelerated through… | 1 V | 1 kV ~ 1.6 V ~ 1 mV | Definition of eV.
+Q Positive charges in an electric field accelerate… | along the field direction | against the field ~ perpendicular to the field ~ not at all | Force direction.
+Q Electric field strength is a… | vector | scalar ~ constant always ~ unitless quantity | Has direction.
+Q Electric potential is a… | scalar | vector ~ force ~ always negative | No direction.
+Q Millikan's oil-drop experiment showed that charge is… | quantised | continuous ~ always positive ~ zero | Multiples of e.
+Q The force on an electron in a field of 2,000 N C⁻¹ is… | 3.2 × 10⁻¹⁶ N | 2,000 N ~ 1.6 × 10⁻¹⁹ N ~ 8 × 10⁻²³ N | eE.
+# capacitors
+P Capacitance C = | Q ÷ V | V ÷ Q ~ QV ~ Q²/V | Definition. | Charge per volt.
+P Capacitors in parallel combine as… | C₁ + C₂ + … | 1/C₁ + 1/C₂ ~ C₁C₂ ~ C₁ − C₂ | Combinations. | Add.
+P Capacitors in series combine as… | 1/C = 1/C₁ + 1/C₂ + … | C = C₁ + C₂ ~ C = C₁C₂ ~ C = C₁ − C₂ | Combinations. | Reciprocals.
+P The time constant of an RC circuit is… | RC | R/C ~ C/R ~ R + C | Time constant. | τ.
+P During discharge, Q = | Q₀e^(−t/RC) | Q₀(1 − e^(−t/RC)) ~ Q₀ RC ~ Q₀t | Discharge. | Exponential decay.
+P During charging, V across the capacitor = | V₀(1 − e^(−t/RC)) | V₀e^(−t/RC) ~ V₀ RC ~ V₀/t | Charging. | Rises to V₀.
+P The area under a Q–V graph gives… | energy stored | capacitance ~ charge ~ current | Energy. | ½QV.
+P A capacitor with a dielectric has… | increased capacitance | decreased capacitance ~ no capacitance ~ infinite charge | Dielectrics. | ε_r.
+P Parallel-plate capacitance C = | ε₀ε_r A/d | ε₀ d/A ~ A/(ε₀d) ~ ε₀Ad | Formula. | Geometry.
+P The current in a discharging capacitor… | decreases exponentially | increases ~ stays constant ~ oscillates always | Discharge. | Decay.
+Q A 100 μF capacitor charged to 12 V holds charge… | 1.2 × 10⁻³ C | 1.2 C ~ 8.3 × 10⁻⁶ C ~ 12 C | Q = CV.
+Q Energy stored in a 100 μF capacitor at 12 V is… | 7.2 × 10⁻³ J | 1.2 × 10⁻³ J ~ 0.72 J ~ 14.4 J | ½CV².
+Q After 5 time constants a capacitor is… | almost fully discharged (or charged) | half charged ~ exactly empty at 1RC ~ unchanged | e⁻⁵ ≈ 0.7%.
+Q Increasing R in an RC circuit makes discharge… | slower | faster ~ instant ~ unchanged | Larger τ.
+Q The time to halve the charge is… | 0.69RC | RC ~ 2RC ~ 0.37RC | ln 2 × RC.
+Q Capacitors are used in camera flashes to… | release stored energy quickly | store data ~ amplify sound ~ change frequency | Fast discharge.
+Q A graph of ln V against t for discharge has gradient… | −1/RC | RC ~ −RC ~ 1/RC | Linearised decay.
+Q 1 μF equals… | 1 × 10⁻⁶ F | 1 × 10⁻³ F ~ 1 × 10⁻⁹ F ~ 1 × 10⁶ F | Micro.
+# magnetic-fields-and-forces
+P The force on a wire at angle θ to the field is F = | BIL sin θ | BIL cos θ ~ BIL tan θ ~ BIL/θ | Motor effect. | Angle.
+P A charge moving parallel to a magnetic field experiences… | no force | maximum force ~ a force along the field ~ a circular force always | Moving charges. | sin 0 = 0.
+P A charged particle in a uniform magnetic field moving perpendicular to it follows a… | circular path | straight line ~ parabola ~ spiral always | Motion. | Centripetal.
+P The radius of a charged particle's circular path is r = | mv/(BQ) | BQ/(mv) ~ mvBQ ~ v/(BQm) | Motion. | Balance forces.
+P A cyclotron uses… | magnetic and electric fields to accelerate particles | gravity ~ light ~ sound waves | Applications. | Particle accelerator.
+P The magnetic field around a straight wire forms… | concentric circles | straight lines ~ parallel lines ~ no pattern | Field shapes. | Right-hand grip.
+P Inside a long solenoid the field is… | uniform | zero ~ radial ~ circular | Field shapes. | Parallel lines.
+P Increasing current through a solenoid makes its field… | stronger | weaker ~ unchanged ~ reversed | Solenoids. | B ∝ I.
+P Fleming's left-hand rule: the first finger shows… | field direction | current ~ force ~ motion | Rules. | Field.
+P A soft iron core in an electromagnet… | increases field strength | removes the field ~ stops current ~ cools the coil | Electromagnets. | Magnetised.
+Q A wire 0.5 m long carrying 2 A at right angles to a 0.3 T field feels force… | 0.3 N | 3 N ~ 0.03 N ~ 1.2 N | BIL.
+Q A proton at 10⁶ m s⁻¹ in 0.5 T experiences force… | 8 × 10⁻¹⁴ N | 1.6 × 10⁻¹⁹ N ~ 5 × 10⁵ N ~ 3.2 × 10⁻¹³ N | BQv.
+Q In Fleming's left-hand rule, the thumb shows… | force (motion) | current ~ field ~ voltage | Thrust.
+Q In Fleming's left-hand rule, the second finger shows… | current | field ~ force ~ motion | Current.
+Q Increasing B for a particle at the same speed makes its circular path… | smaller | larger ~ unchanged ~ straight | r ∝ 1/B.
+Q Two parallel wires carrying current in the same direction… | attract | repel ~ have no effect ~ twist | Field interaction.
+Q A mass spectrometer separates ions by… | mass-to-charge ratio | colour ~ temperature ~ density | Different radii.
+Q A velocity selector uses… | crossed electric and magnetic fields | only gravity ~ only electric fields ~ light filters | EQ = BQv.
+# electromagnetic-induction
+P Magnetic flux linkage = | NΦ | Φ/N ~ N/Φ ~ N + Φ | Definitions. | Turns × flux.
+P The weber is the unit of… | magnetic flux | flux density ~ e.m.f. ~ current | Units. | Wb = T m².
+P Moving a magnet faster into a coil… | increases the induced e.m.f. | decreases it ~ has no effect ~ reverses gravity | Faraday. | Faster change.
+P A step-down transformer has… | fewer secondary turns than primary | more secondary turns ~ equal turns ~ no secondary coil | Transformers. | Lower voltage out.
+P An ideal transformer has… | 100% efficiency | 50% efficiency ~ no output ~ DC output | Transformers. | VₚIₚ = VₛIₛ.
+P Eddy currents are… | induced currents in conducting cores | currents in the primary only ~ static charges ~ magnetic poles | Losses. | Heating.
+P An AC generator produces e.m.f. ε = | BANω sin ωt | BAN ~ BANω ~ BAω/N | Generators. | Sinusoidal.
+P Transformers only work with… | alternating current | direct current ~ static charge ~ batteries only | Transformers. | Changing flux.
+P Back e.m.f. in a motor… | opposes the supply voltage | adds to the supply ~ is zero ~ reverses current always | Motors. | Lenz.
+P Power loss in transmission cables is… | I²R | IR ~ V/I ~ V²I | Transmission. | Heating.
+Q A coil of 200 turns with flux change of 0.01 Wb in 0.1 s has e.m.f.… | 20 V | 2 V ~ 0.2 V ~ 200 V | N ΔΦ/Δt.
+Q A transformer steps 240 V down to 12 V with 2,000 primary turns. Secondary turns are… | 100 | 40,000 ~ 200 ~ 10 | 2,000 × 12 ÷ 240.
+Q Faraday's law relates e.m.f. to… | rate of change of flux linkage | total charge ~ current squared ~ resistance | ε = −dΦ/dt.
+Q Rotating a coil faster in a generator… | increases e.m.f. and frequency | decreases e.m.f. ~ stops output ~ changes nothing | ω increases.
+Q A metal sheet falling through a magnetic field slows because of… | eddy currents opposing motion | gravity ~ air only ~ static charge | Magnetic braking.
+Q A transformer with 100 turns primary and 500 secondary is… | step-up | step-down ~ ideal only ~ a rectifier | More secondary turns.
+Q Induction cookers heat pans using… | eddy currents | infrared only ~ friction ~ gas | Electromagnetic induction.
+Q The induced e.m.f. in a straight conductor moving through a field is… | BLv | BIL ~ B/Lv ~ Lv/B | Flux cutting.
+# alternating-current
+P An r.m.s. voltage equals… | peak voltage ÷ √2 | peak × √2 ~ peak ÷ 2 ~ peak² | r.m.s. | Sine wave.
+P Peak current from r.m.s. current is… | I_rms × √2 | I_rms ÷ √2 ~ I_rms × 2 ~ I_rms² | r.m.s. | Inverse.
+P An oscilloscope's time-base sets… | time per horizontal division | volts per division ~ brightness ~ frequency directly | Oscilloscope. | x-axis.
+P The Y-gain of an oscilloscope sets… | volts per vertical division | time per division ~ frequency ~ brightness | Oscilloscope. | y-axis.
+P Frequency f = | 1/T | T ~ 2πT ~ T/2 | Waves. | Period.
+P Full-wave rectification uses… | a bridge of four diodes | one diode ~ a capacitor only ~ a transformer only | Rectification. | Both halves.
+P Smoothing a rectified output uses a… | capacitor | resistor ~ fuse ~ switch | Rectification. | Stores charge.
+P Mean power in a resistor with AC is… | I_rms² R | I_peak² R ~ I_rms R ~ V_peak I_peak | Power. | r.m.s. values.
+P Nigerian mains has a nominal r.m.s. voltage of about… | 230 V | 110 V ~ 12 V ~ 415 V single-phase | Mains. | Supply.
+P A sinusoidal AC current changes direction… | twice per cycle | once per cycle ~ never ~ four times per cycle | Waves. | Each half-cycle.
+Q 230 V r.m.s. has peak voltage about… | 325 V | 230 V ~ 163 V ~ 460 V | 230 × √2.
+Q A trace with period 4 ms has frequency… | 250 Hz | 4 Hz ~ 25 Hz ~ 2,500 Hz | 1 ÷ 0.004.
+Q A wave 3 divisions high at 2 V/div has peak voltage… | 6 V | 3 V ~ 1.5 V ~ 12 V | 3 × 2.
+Q Half-wave rectification uses… | one diode | four diodes ~ a capacitor only ~ an inductor | Removes one half.
+Q Peak-to-peak voltage of 20 V means peak voltage of… | 10 V | 20 V ~ 40 V ~ 14.1 V | Half.
+Q A 10 V r.m.s. supply across 5 Ω gives mean power… | 20 W | 50 W ~ 2 W ~ 10 W | V²/R.
+Q AC is used for mains because it can be… | easily transformed to different voltages | stored in batteries ~ used without wires ~ made without generators | Transformers.
+Q The r.m.s. value of a 1 A peak sinusoidal current is about… | 0.71 A | 1.41 A ~ 0.5 A ~ 1 A | 1 ÷ √2.
+# the-photoelectric-effect-and-photons
+P Photon energy E = | hf | h/f ~ hλ ~ f/h | Photons. | Planck.
+P The Planck constant is about… | 6.63 × 10⁻³⁴ J s | 1.6 × 10⁻¹⁹ J ~ 3.0 × 10⁸ m s⁻¹ ~ 9.11 × 10⁻³¹ kg | Constants. | h.
+P Photon energy can also be written as… | hc/λ | hλ/c ~ λ/hc ~ hcλ | Photons. | Wavelength form.
+P The photoelectric equation is… | hf = φ + KE_max | hf = φ − KE ~ φ = hf + KE ~ KE = hf × φ | Equation. | Einstein.
+P The threshold frequency f₀ = | φ/h | hφ ~ h/φ ~ φ × c | Threshold. | Minimum frequency.
+P Photoelectrons are emitted… | instantly above the threshold frequency | after a delay always ~ only in darkness ~ only below threshold | Observations. | No time lag.
+P Stopping potential measures… | maximum kinetic energy of photoelectrons | the work function only ~ light intensity ~ the number of electrons | Measurement. | eV_s = KE_max.
+P Wave theory failed to explain… | the threshold frequency | interference ~ diffraction ~ refraction | Evidence. | Particle nature.
+P A photon of UV has more energy than one of visible light because UV has… | higher frequency | longer wavelength ~ lower speed ~ more mass | Photons. | E ∝ f.
+P Converting 3.2 × 10⁻¹⁹ J to eV gives… | 2 eV | 3.2 eV ~ 0.5 eV ~ 5.1 eV | Units. | ÷ 1.6 × 10⁻¹⁹.
+Q A photon of frequency 5 × 10¹⁴ Hz has energy about… | 3.3 × 10⁻¹⁹ J | 3.3 × 10⁻²⁰ J ~ 1.3 × 10⁻⁴⁸ J ~ 5 × 10¹⁴ J | 6.63 × 10⁻³⁴ × 5 × 10¹⁴.
+Q Increasing light frequency above threshold increases… | maximum kinetic energy of electrons | number of electrons only ~ the work function ~ the threshold | KE_max rises.
+Q The work function is measured in… | joules or electronvolts | volts ~ hertz ~ metres | Energy.
+Q A metal with work function 2 eV illuminated by 5 eV photons emits electrons with KE_max… | 3 eV | 7 eV ~ 2 eV ~ 5 eV | 5 − 2.
+Q Light below the threshold frequency, however bright, causes… | no photoemission | strong photoemission ~ delayed emission ~ heating only to emission | Frequency matters.
+Q A photocell current increases with… | light intensity above threshold | frequency below threshold ~ darkness ~ the work function | More photons.
+Q The photoelectric effect is used in… | solar cells and light sensors | loudspeakers ~ transformers ~ fuses | Applications.
+Q A graph of KE_max against frequency has gradient… | h | φ ~ e ~ f₀ | Planck constant.
+# energy-levels-and-wave-particle-duality
+P Electrons in atoms occupy… | discrete energy levels | any energy ~ only the nucleus ~ continuous bands always | Atoms. | Quantised.
+P When an electron drops to a lower level it… | emits a photon | absorbs a photon ~ gains mass ~ leaves the atom | Emission. | Energy released.
+P Photon energy for a transition equals… | the difference between energy levels | the sum of levels ~ the lowest level only ~ zero | Transitions. | ΔE = hf.
+P An emission spectrum consists of… | bright lines on a dark background | dark lines on a bright background ~ a continuous rainbow only ~ no lines | Spectra. | Emission.
+P The ground state is the… | lowest energy level | highest level ~ ionised state ~ excited state | Atoms. | Most stable.
+P Ionisation energy is the energy needed to… | remove an electron completely from an atom | excite an electron slightly ~ add an electron ~ split the nucleus | Atoms. | Remove electron.
+P The de Broglie wavelength λ = | h/p | p/h ~ hp ~ h/m only | Wave–particle duality. | Momentum.
+P Fluorescent tubes work by… | mercury atoms emitting UV that excites a phosphor | burning gas ~ heating a filament ~ reflecting sunlight | Applications. | Phosphor coating.
+P Excitation occurs when an electron… | moves to a higher energy level | leaves the atom ~ joins the nucleus ~ loses energy | Atoms. | Absorbs energy.
+P The electronvolt is the energy gained by an electron accelerated through… | 1 V | 1 kV ~ 1 J ~ 100 V | Units. | 1.6 × 10⁻¹⁹ J.
+Q A transition from −1.5 eV to −3.4 eV emits a photon of… | 1.9 eV | 4.9 eV ~ 3.4 eV ~ 1.5 eV | Difference.
+Q Electron diffraction shows electrons behave as… | waves | only particles ~ photons ~ nuclei | Wave behaviour.
+Q An electron with momentum 6.63 × 10⁻²⁴ kg m s⁻¹ has de Broglie wavelength… | 1 × 10⁻¹⁰ m | 1 × 10⁻²⁴ m ~ 6.63 × 10⁻¹⁰ m ~ 1 × 10¹⁰ m | h ÷ p.
+Q Energy levels are given negative values because… | zero is defined as the ionised state | electrons have negative mass ~ energy is lost ~ atoms are unstable | Reference.
+Q The number of possible photons from transitions among 3 levels is… | 3 | 2 ~ 6 ~ 1 | 3→2, 3→1, 2→1.
+Q The photoelectric effect shows light behaves as… | particles | only waves ~ sound ~ heat | Photons.
+Q Line spectra are evidence for… | discrete energy levels | continuous energies ~ nuclear fission ~ gravity | Quantisation.
+Q Increasing an electron's speed makes its de Broglie wavelength… | shorter | longer ~ unchanged ~ zero | λ ∝ 1/p.
+# radioactive-decay
+P Activity A = | λN | N/λ ~ λ/N ~ N² | Activity. | Decay rate.
+P The decay constant λ relates to half-life by… | λ = ln 2 / T½ | λ = T½ ln 2 ~ λ = 2T½ ~ λ = 1/T½ | Half-life. | 0.693/T½.
+P N = | N₀e^(−λt) | N₀e^(λt) ~ N₀λt ~ N₀/λt | Decay law. | Exponential.
+P Radioactive decay is… | random and spontaneous | predictable for each nucleus ~ affected by temperature ~ caused by light | Nature. | Random.
+P Beta radiation is stopped by… | a few millimetres of aluminium | paper ~ thick lead only ~ air only | Penetration. | Medium.
+P Gamma radiation is reduced by… | thick lead or concrete | paper ~ skin ~ thin aluminium | Penetration. | Most penetrating.
+P In alpha decay, the mass number falls by… | 4 | 2 ~ 1 ~ 0 | Decay equations. | Helium nucleus.
+P In alpha decay, the atomic number falls by… | 2 | 4 ~ 1 ~ 0 | Decay equations. | Two protons.
+P In beta-minus decay, the atomic number… | increases by 1 | decreases by 1 ~ stays the same ~ increases by 2 | Decay equations. | n → p.
+P Carbon dating uses the isotope… | carbon-14 | carbon-12 ~ uranium-238 ~ iodine-131 | Applications. | Dating.
+Q After 3 half-lives the fraction remaining is… | 1/8 | 1/3 ~ 1/6 ~ 1/9 | (½)³.
+Q A half-life of 10 days means λ ≈ | 0.069 day⁻¹ | 10 day⁻¹ ~ 0.1 day⁻¹ ~ 6.9 day⁻¹ | 0.693 ÷ 10.
+Q Gamma emission changes the nucleus's… | energy only | mass number ~ atomic number ~ charge | No change in A or Z.
+Q The becquerel equals… | one decay per second | one decay per minute ~ one joule ~ one gray | Bq.
+Q 800 nuclei after 2 half-lives become… | 200 | 400 ~ 100 ~ 600 | 800 ÷ 4.
+Q Smoke detectors use… | alpha sources | gamma sources ~ beta sources ~ neutron sources | Ionise air.
+Q A graph of ln A against t has gradient… | −λ | λ ~ T½ ~ −1/λ | Linear decay.
+Q Iodine-131 is used medically for… | thyroid treatment and imaging | bone fractures ~ dating rocks ~ smoke detection | Thyroid absorbs iodine.
+# nuclear-energy-fission-and-fusion
+P E = mc² links… | mass and energy | force and mass ~ charge and energy ~ speed and time | Mass–energy. | Equivalence.
+P Mass defect is the difference between… | the mass of separate nucleons and the nucleus | protons and electrons ~ two isotopes ~ atoms and molecules | Mass defect. | Missing mass.
+P Binding energy is the energy needed to… | separate a nucleus into its nucleons | add an electron ~ ionise an atom ~ melt a solid | Binding energy. | Split fully.
+P Fission is… | splitting a heavy nucleus into smaller ones | joining light nuclei ~ emitting light ~ ionising atoms | Fission. | Heavy nuclei.
+P Fusion is… | joining light nuclei to form a heavier one | splitting heavy nuclei ~ emitting alpha particles ~ cooling plasma | Fusion. | Light nuclei.
+P A chain reaction occurs when… | neutrons from fission cause further fissions | electrons collide ~ gamma rays are absorbed ~ protons escape | Fission. | Self-sustaining.
+P Critical mass is the… | minimum mass needed for a sustained chain reaction | maximum mass of fuel ~ mass of one neutron ~ mass of a control rod | Fission. | Sustained.
+P Coolant in a reactor… | removes heat to generate electricity | absorbs neutrons ~ slows electrons ~ shields gamma | Reactors. | Heat transfer.
+P 1 u is equivalent to about… | 931.5 MeV | 1 MeV ~ 9.31 eV ~ 1 J | Units. | Atomic mass unit.
+P Nuclear waste is dangerous because… | it remains radioactive for a long time | it is cold ~ it is light ~ it is harmless after a day | Safety. | Long half-lives.
+Q Uranium-235 fission is usually triggered by… | slow (thermal) neutrons | fast electrons ~ gamma rays ~ protons | Moderated neutrons.
+Q Graphite or water in a reactor acts as… | a moderator | a control rod ~ fuel ~ shielding only | Slows neutrons.
+Q Boron or cadmium control rods… | absorb neutrons | release neutrons ~ speed up neutrons ~ generate heat | Control reaction rate.
+Q Iron-56 has… | one of the highest binding energies per nucleon | the lowest binding energy ~ no binding energy ~ unstable nuclei | Peak of the curve.
+Q Fusion in the Sun converts… | hydrogen into helium | helium into iron only ~ uranium into lead ~ carbon into oxygen | Proton–proton chain.
+Q A mass defect of 0.001 u corresponds to about… | 0.93 MeV | 931.5 MeV ~ 9.3 MeV ~ 0.0093 MeV | 0.001 × 931.5.
+Q Fusion is hard to achieve on Earth because it needs… | extremely high temperatures and pressures | low temperatures ~ heavy nuclei ~ no fuel | Overcome repulsion.
+Q The reactor's thick concrete shield protects against… | gamma rays and neutrons | heat only ~ sound ~ light | Radiation shielding.
+# astrophysics-and-cosmology
+P Hubble's law states v = | H₀d | d/H₀ ~ H₀/d ~ H₀d² | Hubble. | Recession speed.
+P Redshift z ≈ | v/c | c/v ~ vc ~ λ/v | Doppler. | Small speeds.
+P A star's life is mostly spent on the… | main sequence | white dwarf stage ~ red giant stage ~ black hole stage | Stellar evolution. | Hydrogen fusion.
+P Wien's law states λ_max T = | constant | zero ~ T² ~ λ only | Black bodies. | Peak wavelength.
+P The Stefan–Boltzmann law: luminosity L = | 4πr²σT⁴ | σT ~ 4πrσT² ~ σT⁴ only | Black bodies. | Power output.
+P A white dwarf forms from a star… | like the Sun after its red giant stage | much more massive ~ that never fused ~ that exploded as a supernova | Stellar evolution. | Low-mass end.
+P A supernova occurs when… | a massive star's core collapses | a small star cools ~ planets collide ~ comets explode | Stellar evolution. | Explosion.
+P A neutron star is… | extremely dense and made mostly of neutrons | a gas giant ~ a cold planet ~ a comet | Remnants. | Dense core.
+P The age of the universe is roughly… | 1/H₀ | H₀ ~ H₀² ~ c/H₀² | Cosmology. | Hubble time.
+P A parsec is about… | 3.26 light-years | 1 light-year ~ 1 AU ~ 100 light-years | Distances. | Parallax.
+Q The cosmic microwave background supports the… | Big Bang theory | steady state theory ~ geocentric model ~ flat Earth | Relic radiation.
+Q Blueshift indicates a source is… | moving towards us | moving away ~ stationary ~ getting colder | Shorter wavelength.
+Q A black hole is a region where… | escape velocity exceeds the speed of light | gravity is zero ~ light is fastest ~ stars are born | Event horizon.
+Q Absolute magnitude is the brightness at a distance of… | 10 parsecs | 1 parsec ~ 1 light-year ~ 100 AU | Standard distance.
+Q The Hertzsprung–Russell diagram plots luminosity against… | temperature | mass ~ distance ~ age | HR diagram.
+Q Stellar parallax measures… | distances to nearby stars | star temperatures ~ star masses ~ galaxy speeds | Apparent shift.
+Q An astronomical unit is the mean distance from… | the Earth to the Sun | the Earth to the Moon ~ the Sun to Pluto ~ the Sun to the nearest star | AU.
+Q Dark matter is inferred from… | galaxy rotation curves | visible starlight ~ solar wind ~ comet tails | Missing mass.
+# medical-physics
+P X-rays are produced when… | fast electrons hit a metal target | light passes through glass ~ sound waves reflect ~ magnets spin | X-ray tubes. | Bremsstrahlung.
+P The acoustic impedance Z = | ρc | ρ/c ~ c/ρ ~ ρc² | Ultrasound. | Density × speed.
+P A coupling gel is used in ultrasound to… | reduce reflection at the skin | increase reflection ~ cool the probe ~ stop X-rays | Ultrasound. | Matching impedance.
+P A CT scan builds… | 3D images from many X-ray slices | images using sound only ~ images from magnets only ~ no images | Imaging. | Computed tomography.
+P MRI uses… | strong magnetic fields and radio waves | X-rays ~ ultrasound ~ gamma rays | Imaging. | No ionising radiation.
+P A gamma camera detects… | gamma rays from a tracer in the body | X-rays from outside ~ ultrasound ~ visible light | Nuclear medicine. | Tracers.
+P Technetium-99m is useful as a tracer because it… | emits gamma rays and has a short half-life | emits alpha particles ~ has a long half-life ~ is not radioactive | Tracers. | 6 hours.
+P The intensity of X-rays through a material decreases… | exponentially with thickness | linearly to zero ~ not at all ~ increases | Attenuation. | I = I₀e^(−μx).
+P PET scanning detects… | gamma photons from positron annihilation | ultrasound echoes ~ magnetic fields only ~ X-ray shadows | Imaging. | Pairs of photons.
+P Radiotherapy uses radiation to… | destroy cancer cells | build bones ~ cool tissues ~ improve eyesight | Treatment. | Targeted.
+Q An A-scan in ultrasound gives… | distance information from echo timing | a 3D image ~ a colour photograph ~ an X-ray shadow | Amplitude scan.
+Q A contrast medium such as barium is used to… | make soft tissues visible on X-rays | stop X-rays entirely ~ cool patients ~ replace ultrasound | Absorbs X-rays.
+Q The piezoelectric effect is used in… | ultrasound transducers | X-ray tubes ~ MRI magnets ~ gamma cameras | Crystal vibration.
+Q The half-value thickness is the thickness that… | halves the X-ray intensity | stops all X-rays ~ doubles intensity ~ absorbs no X-rays | Attenuation.
+Q The sievert measures… | biological effect of radiation | activity ~ energy only ~ half-life | Dose equivalent.
+Q Endoscopes use… | optical fibres | ultrasound only ~ X-rays ~ magnets | Total internal reflection.
+Q Ultrasound reflects strongly at boundaries with… | a large difference in acoustic impedance | the same impedance ~ no density change ~ air only inside the probe | Mismatch.
+Q The effective half-life of a tracer combines… | physical and biological half-lives | only the physical half-life ~ only the biological half-life ~ the dose and activity | 1/T_eff = 1/T_p + 1/T_b.

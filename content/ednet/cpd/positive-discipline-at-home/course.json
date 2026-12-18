@@ -1,0 +1,196 @@
+{
+ "slug": "positive-discipline-at-home",
+ "title": "Positive Discipline at Home",
+ "audience": "parents",
+ "category": "parenting",
+ "hours": 2,
+ "summary": "Guide behaviour with warmth and firm boundaries — no smacking or shouting needed.",
+ "status": "published",
+ "outcomes": [
+  "Set clear, fair family rules",
+  "Use calm consequences that teach",
+  "Stay connected during conflict"
+ ],
+ "modules": [
+  {
+   "title": "Why positive discipline",
+   "minutes": 10,
+   "summary": "Discipline means teaching, not hurting. Research shows physical punishment harms children and does not improve behaviour long term.",
+   "key_points": [
+    "Physical punishment is linked to more aggression, anxiety and worse relationships.",
+    "Children behave better when they feel connected and know the rules.",
+    "Firm and kind together: clear limits delivered calmly.",
+    "Your calm is the most powerful tool you have."
+   ],
+   "activity": "Notice and write down three times this week you felt like shouting, and what triggered it.",
+   "reflection": "How were you disciplined as a child, and what do you want to keep or change?",
+   "quiz": [
+    {
+     "q": "Physical punishment tends to…",
+     "options": [
+      "Increase aggression and anxiety",
+      "Improve long-term behaviour",
+      "Have no effect"
+     ],
+     "answer": 0,
+     "why": "Evidence shows harm."
+    },
+    {
+     "q": "Positive discipline is…",
+     "options": [
+      "Firm and kind together",
+      "Letting children do anything",
+      "Shouting less often"
+     ],
+     "answer": 0,
+     "why": "Boundaries with warmth."
+    },
+    {
+     "q": "The most powerful tool is…",
+     "options": [
+      "Your own calm",
+      "A cane",
+      "Threats"
+     ],
+     "answer": 0,
+     "why": "Calm adults help children calm down."
+    }
+   ]
+  },
+  {
+   "title": "Clear family rules",
+   "minutes": 10,
+   "summary": "A few clear rules, agreed together and applied consistently, prevent many conflicts.",
+   "key_points": [
+    "Agree a few rules with your children and explain why each matters.",
+    "Phrase rules positively (\"We speak kindly\").",
+    "Make sure all carers apply the same rules.",
+    "Review the rules as children grow."
+   ],
+   "activity": "Hold a family meeting and agree three rules.",
+   "reflection": "Do all carers in your home apply the same rules?",
+   "quiz": [
+    {
+     "q": "Family rules work best when…",
+     "options": [
+      "Agreed and explained",
+      "Many and secret",
+      "Changed daily"
+     ],
+     "answer": 0,
+     "why": "Understanding builds cooperation."
+    },
+    {
+     "q": "Consistency means…",
+     "options": [
+      "All carers apply the same rules",
+      "Different rules each day",
+      "Only one parent enforces"
+     ],
+     "answer": 0,
+     "why": "Consistency prevents confusion."
+    },
+    {
+     "q": "Rules should be reviewed…",
+     "options": [
+      "As children grow",
+      "Never",
+      "Every hour"
+     ],
+     "answer": 0,
+     "why": "Older children need different limits."
+    }
+   ]
+  },
+  {
+   "title": "Consequences that teach",
+   "minutes": 10,
+   "summary": "Good consequences are related, respectful and reasonable — and given calmly.",
+   "key_points": [
+    "Related: the consequence connects to the behaviour (toy thrown → toy put away).",
+    "Respectful: no humiliation, insults or hitting.",
+    "Reasonable: short and proportionate.",
+    "Follow through calmly, then move on and reconnect."
+   ],
+   "activity": "For one common problem, plan a related, respectful, reasonable consequence.",
+   "reflection": "Which consequences in your home are not related to the behaviour?",
+   "quiz": [
+    {
+     "q": "A related consequence for drawing on a wall is…",
+     "options": [
+      "Helping to clean it",
+      "No food",
+      "Smacking"
+     ],
+     "answer": 0,
+     "why": "It connects to the behaviour."
+    },
+    {
+     "q": "Consequences should be…",
+     "options": [
+      "Short and proportionate",
+      "Long and harsh",
+      "Random"
+     ],
+     "answer": 0,
+     "why": "Proportion keeps them fair."
+    },
+    {
+     "q": "After a consequence, you should…",
+     "options": [
+      "Reconnect and move on",
+      "Keep reminding them for days",
+      "Ignore the child"
+     ],
+     "answer": 0,
+     "why": "Reconnection repairs the relationship."
+    }
+   ]
+  },
+  {
+   "title": "Staying connected during conflict",
+   "minutes": 10,
+   "summary": "Big feelings need calm adults. Help children name feelings and solve problems.",
+   "key_points": [
+    "Take a breath before responding; step away briefly if needed.",
+    "Name the feeling: \"You're angry because the game ended.\"",
+    "When calm, solve the problem together.",
+    "Spend a little one-to-one time with each child every day."
+   ],
+   "activity": "Spend ten minutes of one-to-one time with each child this week, letting them choose the activity.",
+   "reflection": "What helps you calm down when you are angry?",
+   "quiz": [
+    {
+     "q": "Naming a child's feeling helps because…",
+     "options": [
+      "It helps them understand and calm down",
+      "It gives in",
+      "It is silly"
+     ],
+     "answer": 0,
+     "why": "Naming emotions supports regulation."
+    },
+    {
+     "q": "Problem-solving works best…",
+     "options": [
+      "When everyone is calm",
+      "In the middle of a tantrum",
+      "Never"
+     ],
+     "answer": 0,
+     "why": "Calm brains solve problems."
+    },
+    {
+     "q": "Daily one-to-one time…",
+     "options": [
+      "Builds connection and better behaviour",
+      "Spoils children",
+      "Wastes time"
+     ],
+     "answer": 0,
+     "why": "Connection prevents problems."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,456 @@
+# counting-and-numbers-to-100
+P What number comes just before 40? | 39 | 41 ~ 30 ~ 49 | Count back by one. | One less than 40 is 39.
+P How many ones are in 58? | 8 | 5 ~ 58 ~ 13 | The ones digit is on the right. | 58 is 5 tens and 8 ones.
+P Which number is 6 tens and 2 ones? | 62 | 26 ~ 8 ~ 602 | Tens first, then ones. | 6 tens = 60, plus 2 ones = 62.
+P Count in tens: 40, 50, 60, __ | 70 | 61 ~ 80 ~ 65 | Add ten each time. | 60 + 10 = 70.
+P What is one more than 89? | 90 | 88 ~ 99 ~ 80 | Count on by one. | 89 + 1 = 90.
+P Which number is the smallest? | 19 | 91 ~ 29 ~ 39 | Compare the tens first. | 19 has only 1 ten, the fewest.
+P How do you write “forty-seven” in figures? | 47 | 74 ~ 407 ~ 4 | Forty is 4 tens. | Forty = 40 and seven = 7, so 47.
+P Ada counts 10 oranges in each bag. She has 3 bags. How many oranges? | 30 | 13 ~ 10 ~ 33 | Count in tens: 10, 20, … | 10, 20, 30: there are 30 oranges.
+P Which number is between 72 and 74? | 73 | 71 ~ 75 ~ 70 | It comes after 72. | 72, 73, 74: 73 is in the middle.
+P Count back in ones: 25, 24, 23, __ | 22 | 21 ~ 26 ~ 20 | Take one away each time. | 23 − 1 = 22.
+Q What number comes after 59? | 60 | 50 ~ 58 ~ 69 | 59 + 1 = 60.
+Q How many tens are in 90? | 9 | 90 ~ 0 ~ 19 | 90 is 9 tens and 0 ones.
+Q Which number is 3 tens and 8 ones? | 38 | 83 ~ 11 ~ 308 | 3 tens = 30, plus 8 = 38.
+Q What is one less than 70? | 69 | 71 ~ 60 ~ 79 | 70 − 1 = 69.
+Q Which number is the greatest: 59, 89, 90 or 95? | 95 | 59 ~ 89 ~ 90 | 95 has 9 tens and 5 ones, more than 90.
+Q Count in tens: 70, 80, 90, __ | 100 | 91 ~ 99 ~ 110 | 90 + 10 = 100.
+Q How do you write “sixty” in figures? | 60 | 16 ~ 6 ~ 600 | Sixty is 6 tens: 60.
+Q Which number is between 49 and 51? | 50 | 48 ~ 52 ~ 41 | 49, 50, 51: 50 is in the middle.
+# adding-and-subtracting-within-20
+P 6 + 7 = | 13 | 12 ~ 14 ~ 1 | Make 10 first: 6 + 4 = 10, then add 3. | 6 + 7 = 13.
+P 15 − 6 = | 9 | 11 ~ 8 ~ 21 | Count back 6 from 15. | 15 − 5 = 10, then 1 more back is 9.
+P 8 + 8 = | 16 | 14 ~ 18 ~ 88 | Double 8. | 8 + 8 = 16.
+P 4 + __ = 11 | 7 | 6 ~ 15 ~ 8 | Count on from 4 to 11. | 4 + 7 = 11.
+P 20 − 3 = | 17 | 23 ~ 16 ~ 7 | Count back 3. | 20 − 3 = 17.
+P Tobi has 9 marbles and gets 5 more. How many now? | 14 | 13 ~ 4 ~ 15 | Gets more means add. | 9 + 5 = 14.
+P There are 16 apples. 8 are eaten. How many are left? | 8 | 24 ~ 6 ~ 9 | Eaten means take away. | 16 − 8 = 8.
+P 11 + 5 = | 16 | 15 ~ 6 ~ 17 | Count on from 11. | 11 + 5 = 16.
+P 18 − __ = 10 | 8 | 10 ~ 28 ~ 9 | What takes 18 down to 10? | 18 − 8 = 10.
+P Which sum makes 12? | 7 + 5 | 6 + 5 ~ 8 + 5 ~ 9 + 4 | Work out each one. | 7 + 5 = 12; the others make 11, 13 and 13.
+Q 9 + 4 = | 13 | 12 ~ 5 ~ 14 | 9 + 1 = 10, then 3 more makes 13.
+Q 14 − 7 = | 7 | 6 ~ 8 ~ 21 | Double 7 is 14, so 14 − 7 = 7.
+Q 3 + __ = 12 | 9 | 8 ~ 15 ~ 10 | 3 + 9 = 12.
+Q 17 − 9 = | 8 | 9 ~ 7 ~ 26 | 17 − 7 = 10, then 2 more back is 8.
+Q A tray has 6 eggs and another has 6. How many eggs in all? | 12 | 11 ~ 6 ~ 66 | 6 + 6 = 12.
+Q 19 children are in class. 4 go home. How many stay? | 15 | 23 ~ 14 ~ 16 | 19 − 4 = 15.
+Q 5 + 9 = | 14 | 13 ~ 4 ~ 15 | Count on 5 from 9: 14.
+Q 13 + 6 = | 19 | 18 ~ 7 ~ 20 | 13 + 6 = 19.
+# shapes-and-measures-around-us
+P How many sides does a square have? | 4 | 3 ~ 5 ~ 6 | Count the straight edges. | A square has 4 equal sides.
+P A tin of milk is shaped like a… | cylinder | cube ~ cone ~ sphere | It has flat round ends. | A tin has two flat circles and a curved side: a cylinder.
+P Which is longer, a pencil or a ruler? | A ruler | A pencil ~ They are always the same | Think of a school ruler. | A school ruler (30 cm) is longer than most pencils.
+P A circle has how many corners? | 0 | 1 ~ 2 ~ 4 | It is round all the way. | A circle has no corners.
+P Which shape has 3 sides? | Triangle | Square ~ Circle ~ Rectangle | Tri means three. | A triangle has 3 sides.
+P A dice is shaped like a… | cube | cylinder ~ sphere ~ cone | All its faces are squares. | A dice is a cube with 6 square faces.
+P Which is lighter, a feather or a stone? | A feather | A stone ~ They weigh the same | Which is easier to lift? | A feather is much lighter than a stone.
+P To compare lengths fairly, the things must start… | at the same line | anywhere ~ on top of each other ~ far apart | Line them up. | Start at the same line, then see which goes further.
+P A party hat is shaped like a… | cone | cube ~ cylinder ~ cuboid | It has a point at the top. | A party hat is a cone.
+P Which holds less water, a spoon or a bucket? | A spoon | A bucket ~ They hold the same | Think of their size. | A spoon holds much less than a bucket.
+Q How many sides does a rectangle have? | 4 | 3 ~ 5 ~ 2 | A rectangle has 4 sides.
+Q An orange is shaped like a… | sphere | cube ~ cone ~ cylinder | An orange is round like a ball: a sphere.
+Q Which shape has 4 equal sides? | Square | Triangle ~ Circle ~ Rectangle | A square has 4 equal sides.
+Q Which is heavier, a bag of rice or a pencil? | A bag of rice | A pencil ~ They weigh the same | A bag of rice is much heavier.
+Q A shoe box is shaped like a… | cuboid | sphere ~ cone ~ cylinder | A box with rectangle faces is a cuboid.
+Q Which is taller, a door or a chair? | A door | A chair ~ They are the same height | A door is taller than a chair.
+Q How many corners does a triangle have? | 3 | 4 ~ 0 ~ 2 | A triangle has 3 corners.
+Q Which holds more, a jug or a cup? | A jug | A cup ~ They hold the same | A jug holds more than a cup.
+# number-bonds-to-10-and-20
+P 3 + __ = 10 | 7 | 6 ~ 13 ~ 8 | Count on from 3 to 10. | 3 + 7 = 10.
+P 9 + __ = 10 | 1 | 0 ~ 19 ~ 2 | 9 is just one less than 10. | 9 + 1 = 10.
+P 12 + __ = 20 | 8 | 7 ~ 32 ~ 18 | 2 + 8 = 10, so 12 + 8 = 20. | 12 + 8 = 20.
+P __ + 6 = 10 | 4 | 6 ~ 16 ~ 5 | Which number goes with 6 to make 10? | 4 + 6 = 10.
+P 10 − 2 = | 8 | 12 ~ 7 ~ 9 | Use the bond 2 + 8 = 10. | 10 − 2 = 8.
+P 15 + __ = 20 | 5 | 4 ~ 35 ~ 10 | 5 + 5 = 10. | 15 + 5 = 20.
+P Which pair makes 20? | 11 + 9 | 10 + 9 ~ 12 + 9 ~ 11 + 8 | Check each sum. | 11 + 9 = 20.
+P 20 − 6 = | 14 | 16 ~ 26 ~ 13 | 6 + 14 = 20. | 20 − 6 = 14.
+P If 7 + 3 = 10, then 3 + 7 = | 10 | 4 ~ 37 ~ 11 | Turning the pair round keeps the total. | 3 + 7 = 10 too.
+P 17 + 3 = | 20 | 10 ~ 21 ~ 19 | 7 + 3 = 10. | 17 + 3 = 20.
+Q 18 + __ = 20 | 2 | 3 ~ 1 ~ 38 | 18 and 2 make 20.
+Q 4 + __ = 10 | 6 | 5 ~ 7 ~ 14 | 4 and 6 make 10.
+Q 16 + __ = 20 | 4 | 6 ~ 36 ~ 3 | 6 + 4 = 10, so 16 + 4 = 20.
+Q 10 − 7 = | 3 | 4 ~ 17 ~ 2 | 7 + 3 = 10, so 10 − 7 = 3.
+Q Which pair of numbers adds up to 10? | 6 + 4 | 6 + 3 ~ 5 + 4 ~ 7 + 4 | 6 + 4 = 10.
+Q 20 − 13 = | 7 | 13 ~ 33 ~ 6 | 13 + 7 = 20.
+Q __ + 11 = 20 | 9 | 11 ~ 31 ~ 8 | 9 + 11 = 20.
+Q 8 + 2 + 10 = | 20 | 18 ~ 10 ~ 22 | 8 + 2 = 10, and 10 + 10 = 20.
+# odd-and-even-numbers
+P Which of 13, 14, 15 and 17 is even? | 14 | 13 ~ 15 ~ 17 | Even numbers end in 0, 2, 4, 6 or 8. | 14 ends in 4, so it is even.
+P Which of 4, 6, 9 and 10 is odd? | 9 | 6 ~ 10 ~ 4 | Odd numbers end in 1, 3, 5, 7 or 9. | 9 is odd.
+P What comes after the odd number 7? | 8 | 9 ~ 6 ~ 10 | Odd and even take turns. | After 7 comes 8, an even number.
+P 10 socks make how many pairs? | 5 | 10 ~ 20 ~ 2 | A pair is 2. | 10 ÷ 2 = 5 pairs.
+P Is 21 odd or even? | Odd | Even | Look at the last digit. | 21 ends in 1, so it is odd.
+P Which list has only odd numbers? | 1, 3, 5 | 2, 3, 5 ~ 1, 4, 5 ~ 2, 4, 6 | Check every number. | 1, 3 and 5 are all odd.
+P 7 sweets shared by 2 children leaves… | 1 left over | none left over ~ 2 left over ~ 3 left over | 7 is odd. | Each gets 3 and 1 sweet is left over.
+P The next even number after 16 is… | 18 | 17 ~ 20 ~ 15 | Skip the odd number. | 16, 17, 18: 18 is the next even number.
+P Which of 30, 31, 33 and 35 is even? | 30 | 31 ~ 33 ~ 35 | Look at the last digit. | 30 ends in 0, so it is even.
+P Odd numbers between 10 and 16 are… | 11, 13, 15 | 12, 14, 16 ~ 10, 12, 14 ~ 11, 12, 13 | Odd numbers end in 1, 3, 5, 7 or 9. | 11, 13 and 15 are odd.
+Q Which of 20, 22, 23 and 24 is odd? | 23 | 22 ~ 24 ~ 20 | 23 ends in 3, so it is odd.
+Q Which of 7, 8, 9 and 11 is even? | 8 | 7 ~ 9 ~ 11 | 8 ends in 8, so it is even.
+Q What comes after the even number 12? | 13 | 14 ~ 11 ~ 15 | After 12 comes 13, an odd number.
+Q Is 40 odd or even? | Even | Odd | 40 ends in 0, so it is even.
+Q 6 shoes make how many pairs? | 3 | 6 ~ 12 ~ 2 | 6 ÷ 2 = 3 pairs.
+Q Which of these lists is made only of even numbers? | 10, 12, 14 | 10, 11, 12 ~ 1, 2, 3 ~ 5, 10, 15 | 10, 12 and 14 are all even.
+Q The odd number before 20 is… | 19 | 18 ~ 21 ~ 17 | 19 comes just before 20 and is odd.
+Q 9 children make pairs. How many are left without a partner? | 1 | 0 ~ 2 ~ 3 | 9 is odd: 4 pairs and 1 left over.
+# halves-and-quarters
+P Half of 10 is… | 5 | 2 ~ 20 ~ 4 | Share into 2 equal groups. | 10 ÷ 2 = 5.
+P A quarter of 8 is… | 2 | 4 ~ 6 ~ 3 | Share into 4 equal groups. | 8 ÷ 4 = 2.
+P How many halves make a whole? | 2 | 4 ~ 1 ~ 3 | Half means 2 equal parts. | 2 halves make 1 whole.
+P How many quarters make a whole? | 4 | 2 ~ 3 ~ 8 | Quarter means 4 equal parts. | 4 quarters make 1 whole.
+P Half of 16 is… | 8 | 4 ~ 6 ~ 32 | Double 8 is 16. | 16 ÷ 2 = 8.
+P A cake is cut into 2 equal parts. Each part is… | a half | a quarter ~ a whole ~ a third | 2 equal parts are halves. | Each part is one half.
+P A quarter of 20 is… | 5 | 10 ~ 4 ~ 2 | Halve, then halve again. | Half of 20 is 10, half of 10 is 5.
+P Which shows halves? | 2 equal parts | 2 parts of different sizes ~ 3 equal parts ~ 4 equal parts | The parts must be equal. | Halves are 2 equal parts.
+P Half of ₦50 is… | ₦25 | ₦20 ~ ₦30 ~ ₦100 | Share ₦50 into two. | ₦50 ÷ 2 = ₦25.
+P Three quarters of 4 oranges is… | 3 oranges | 1 orange ~ 2 oranges ~ 4 oranges | A quarter of 4 is 1. | 3 quarters = 3 × 1 = 3 oranges.
+Q Half of 14 is… | 7 | 6 ~ 28 ~ 4 | 14 ÷ 2 = 7.
+Q A quarter of 16 is… | 4 | 8 ~ 2 ~ 12 | 16 ÷ 4 = 4.
+Q Half of 18 is… | 9 | 8 ~ 6 ~ 36 | 18 ÷ 2.
+Q Two halves make… | a whole | a quarter ~ a half ~ two wholes | 2 halves make 1 whole.
+Q Half of 30 is… | 15 | 10 ~ 60 ~ 13 | 30 ÷ 2 = 15.
+Q A quarter of 40 is… | 10 | 20 ~ 4 ~ 8 | Half of 40 is 20, half of 20 is 10.
+Q Which is bigger, a half or a quarter of the same cake? | A half | A quarter ~ They are the same | Cutting into fewer parts makes bigger parts.
+Q Half of 12 sweets is… | 6 sweets | 4 sweets ~ 3 sweets ~ 24 sweets | 12 ÷ 2 = 6.
+# ordinal-numbers-and-position
+P Which is the 2nd letter in A, B, C, D? | B | A ~ C ~ D | Count from the start. | 1st A, 2nd B.
+P “Fifth” is written as… | 5th | 5st ~ 5nd ~ 5rd | Most ordinals end in “th”. | Fifth = 5th.
+P Bola is first in a race and Tayo is just behind her. Tayo is… | second | first ~ third ~ last | Just behind first is second. | Tayo is second (2nd).
+P The cat is ___ the table (on the floor, with the table on top). | under | on ~ above ~ beside | The table is over the cat. | The cat is under the table.
+P In the line 3, 6, 9, 12, which number is fourth? | 12 | 9 ~ 3 ~ 6 | Count four places. | 1st 3, 2nd 6, 3rd 9, 4th 12.
+P Friday is which school day if Monday is the first? | Fifth | Fourth ~ Third ~ Sixth | Count Monday to Friday. | Mon 1st, Tue 2nd, Wed 3rd, Thu 4th, Fri 5th.
+P The 3rd month of the year is… | March | February ~ April ~ January | January is the 1st. | Jan, Feb, Mar: March is 3rd.
+P In the row ball, cup, pen, the cup is ___ the ball and the pen. | between | under ~ above ~ behind | It is in the middle. | The cup is between the ball and the pen.
+P “1st” is read as… | first | one ~ once ~ oneth | Ordinals tell position. | 1st = first.
+P In a queue of 10, who is last? | The 10th person | The 1st person ~ The 9th person ~ The 5th person | Last is the end of the line. | In a queue of 10, the 10th is last.
+Q Which is the 3rd letter in P, Q, R, S? | R | Q ~ S ~ P | 1st P, 2nd Q, 3rd R.
+Q “Ninth” is written as… | 9th | 9st ~ 9nd ~ 9rd | Ninth = 9th.
+Q The bird flies ___ the house. | above | under ~ inside ~ between | A bird in the sky is above the house.
+Q The 1st month of the year is… | January | December ~ March ~ February | January is the first month.
+Q In the line 2, 4, 6, 8, 10, which number is fifth? | 10 | 8 ~ 5 ~ 6 | Count five places: 2, 4, 6, 8, 10.
+Q Ade is 4th in a queue. How many people are in front of him? | 3 | 4 ~ 5 ~ 2 | 1st, 2nd and 3rd are in front: 3 people.
+Q “Second” is written as… | 2nd | 2st ~ 2th ~ 2rd | Second = 2nd.
+Q Which word tells position? | third | three ~ thirty ~ thirteen | Third tells a place in order.
+# skip-counting-in-2s-5s-and-10s
+P 10, 12, 14, __ | 16 | 15 ~ 18 ~ 24 | Add 2 each time. | 14 + 2 = 16.
+P 20, 25, 30, __ | 35 | 31 ~ 40 ~ 45 | Add 5 each time. | 30 + 5 = 35.
+P 60, 70, 80, __ | 90 | 81 ~ 100 ~ 85 | Add 10 each time. | 80 + 10 = 90.
+P Count back in 2s: 20, 18, 16, __ | 14 | 15 ~ 12 ~ 17 | Take 2 away each time. | 16 − 2 = 14.
+P How many fingers are on 4 hands? | 20 | 16 ~ 25 ~ 9 | Count in 5s. | 5, 10, 15, 20.
+P Count back in 5s: 50, 45, 40, __ | 35 | 30 ~ 39 ~ 45 | Take 5 away each time. | 40 − 5 = 35.
+P Which number is in the 10s count? | 70 | 75 ~ 17 ~ 71 | 10s end in 0. | 70 ends in 0.
+P How many eyes do 6 children have? | 12 | 6 ~ 10 ~ 14 | Count in 2s. | 2, 4, 6, 8, 10, 12.
+P 5 boxes have 10 pencils each. How many pencils? | 50 | 15 ~ 10 ~ 55 | Count in 10s five times. | 10, 20, 30, 40, 50.
+P Which number is in the 5s count? | 45 | 44 ~ 42 ~ 48 | 5s end in 5 or 0. | 45 ends in 5.
+Q 2, 4, 6, __, 10 | 8 | 7 ~ 9 ~ 12 | 6 + 2 = 8.
+Q 15, 20, 25, __ | 30 | 26 ~ 35 ~ 40 | 25 + 5 = 30.
+Q 40, 50, 60, __ | 70 | 61 ~ 80 ~ 65 | 60 + 10 = 70.
+Q Count back in 10s: 100, 90, 80, __ | 70 | 79 ~ 60 ~ 75 | 80 − 10 = 70.
+Q How many wheels do 4 bicycles have? | 8 | 4 ~ 6 ~ 10 | 2, 4, 6, 8.
+Q 3 hands have how many fingers? | 15 | 10 ~ 13 ~ 20 | 5, 10, 15.
+Q Which number is NOT in the 2s count? | 13 | 12 ~ 14 ~ 16 | 13 is odd, so it is not in the 2s count.
+Q 7 ₦10 coins make… | ₦70 | ₦17 ~ ₦7 ~ ₦77 | Count in 10s seven times: ₦70.
+# addition-and-subtraction
+P 356 + 128 = ? | 484 | 474 ~ 228 ~ 494 | Carry from the ones column. | 6 + 8 = 14: write 4, carry 1. 5 + 2 + 1 = 8, 3 + 1 = 4: 484.
+P 702 − 245 = ? | 457 | 543 ~ 467 ~ 947 | Borrow across the zero. | 702 − 245 = 457. Check: 457 + 245 = 702.
+P 1,345 + 2,655 = ? | 4,000 | 3,990 ~ 3,000 ~ 4,100 | Add column by column, carrying. | 5 + 5 = 10, carry; all columns carry to make 4,000.
+P Mrs Bello sold 238 loaves on Monday and 197 on Tuesday. How many in all? | 435 | 425 ~ 41 ~ 335 | In all means add. | 238 + 197 = 435.
+P 500 − 199 = ? | 301 | 399 ~ 311 ~ 299 | Take away 200, then add 1 back. | 500 − 200 = 300, + 1 = 301.
+P What must be added to 645 to make 1,000? | 355 | 455 ~ 365 ~ 345 | Count on from 645. | 645 + 355 = 1,000.
+P A school has 612 pupils. 287 are boys. How many are girls? | 325 | 335 ~ 899 ~ 425 | Take the boys from the total. | 612 − 287 = 325.
+P Which is the best estimate of 612 − 198? | 400 | 300 ~ 500 ~ 800 | Round to the nearest hundred. | 600 − 200 = 400.
+P 3,000 − 1 = ? | 2,999 | 2,000 ~ 3,001 ~ 2,990 | One less. | 3,000 − 1 = 2,999.
+P 476 + 99 = ? | 575 | 565 ~ 585 ~ 577 | Add 100, then take 1 away. | 476 + 100 = 576, − 1 = 575.
+Q 527 + 368 = ? | 895 | 885 ~ 159 ~ 995 | 7 + 8 = 15: write 5, carry 1. 2 + 6 + 1 = 9, 5 + 3 = 8: 895.
+Q 800 − 365 = ? | 435 | 565 ~ 445 ~ 535 | 800 − 365 = 435. Check: 435 + 365 = 800.
+Q Uche had ₦2,000 and spent ₦1,350. How much is left? | ₦650 | ₦750 ~ ₦3,350 ~ ₦550 | 2,000 − 1,350 = 650.
+Q What number added to 720 makes 1,000? | 280 | 380 ~ 290 ~ 180 | 720 + 280 = 1,000.
+Q Which is the best estimate of 297 + 402? | 700 | 600 ~ 800 ~ 500 | 300 + 400 = 700.
+Q 1,234 + 1,234 = ? | 2,468 | 2,458 ~ 1,468 ~ 2,568 | Double each digit: 2,468.
+Q 1,000 − 1 = ? | 999 | 900 ~ 990 ~ 1,001 | One less than 1,000 is 999.
+Q To check 653 − 278 = 375, you can work out… | 375 + 278 | 375 − 278 ~ 653 + 278 ~ 653 + 375 | Adding the answer and the number taken away gives back 653.
+# multiplication-and-division
+P 6 × 9 = ? | 54 | 56 ~ 45 ~ 63 | 6 × 10 = 60, take away one 6. | 60 − 6 = 54.
+P 56 ÷ 7 = ? | 8 | 7 ~ 9 ~ 6 | Which number times 7 is 56? | 7 × 8 = 56, so 56 ÷ 7 = 8.
+P 12 × 5 = ? | 60 | 55 ~ 17 ~ 65 | 10 × 5 + 2 × 5. | 50 + 10 = 60.
+P 23 × 4 = ? | 92 | 82 ~ 27 ~ 812 | 20 × 4 + 3 × 4. | 80 + 12 = 92.
+P 72 ÷ 8 = ? | 9 | 8 ~ 7 ~ 64 | 8 × 9 = 72. | 72 ÷ 8 = 9.
+P 30 pupils sit in groups of 6. How many groups? | 5 | 6 ~ 24 ~ 36 | Share 30 into sixes. | 30 ÷ 6 = 5 groups.
+P 50 mangoes are shared among 8 children. How many are left over? | 2 | 6 ~ 0 ~ 8 | 8 × 6 = 48. | 50 − 48 = 2 left over.
+P 15 × 12 = ? | 180 | 170 ~ 150 ~ 27 | 15 × 10 + 15 × 2. | 150 + 30 = 180.
+P 9 × 0 = ? | 0 | 9 ~ 1 ~ 90 | Nine lots of nothing. | Any number times 0 is 0.
+P A crate holds 24 bottles. How many bottles in 3 crates? | 72 | 27 ~ 64 ~ 48 | 24 × 3. | 20 × 3 + 4 × 3 = 60 + 12 = 72.
+Q 8 × 4 = ? | 32 | 36 ~ 12 ~ 28 | Four eights.
+Q 45 ÷ 5 = ? | 9 | 8 ~ 40 ~ 7 | 5 × 9 = 45.
+Q 14 × 6 = ? | 84 | 74 ~ 20 ~ 86 | 10 × 6 + 4 × 6 = 60 + 24 = 84.
+Q 81 ÷ 9 = ? | 9 | 8 ~ 72 ~ 7 | 9 × 9 = 81.
+Q 4 boxes have 25 pens each. How many pens? | 100 | 29 ~ 75 ~ 125 | 25 × 4 = 100.
+Q 38 chairs are put in rows of 5. How many full rows? | 7 | 8 ~ 6 ~ 33 | 5 × 7 = 35, and 3 chairs are left over: 7 full rows.
+Q 20 × 30 = ? | 600 | 60 ~ 50 ~ 6,000 | 2 × 3 = 6, then add two zeros: 600.
+Q Which is the same as 6 × 4? | 4 × 6 | 6 + 4 ~ 6 × 6 ~ 4 + 4 | You can multiply in any order: both are 24.
+# money-naira-and-measurement
+P How many kobo are in ₦3? | 300 kobo | 30 kobo ~ 3 kobo ~ 3,000 kobo | ₦1 = 100 kobo. | 3 × 100 = 300 kobo.
+P A pen costs ₦150. How much do 6 pens cost? | ₦900 | ₦156 ~ ₦600 ~ ₦850 | Multiply the price by 6. | 150 × 6 = 900.
+P You pay ₦500 for a snack of ₦285. What is your change? | ₦215 | ₦225 ~ ₦315 ~ ₦785 | Change = paid − cost. | 500 − 285 = 215.
+P How many millilitres are in 2 litres? | 2,000 ml | 200 ml ~ 20 ml ~ 20,000 ml | 1 litre = 1,000 ml. | 2 × 1,000 = 2,000 ml.
+P 4,000 g is how many kilograms? | 4 kg | 40 kg ~ 400 kg ~ 0.4 kg | 1,000 g = 1 kg. | 4,000 ÷ 1,000 = 4 kg.
+P Which unit is best for the length of a classroom? | metres | kilograms ~ millilitres ~ grams | Length is long, not heavy. | Rooms are measured in metres.
+P 150 cm is how many metres? | 1.5 m | 15 m ~ 150 m ~ 0.15 m | 100 cm = 1 m. | 150 ÷ 100 = 1.5 m.
+P Ngozi buys rice for ₦1,200 and beans for ₦850. What is the total? | ₦2,050 | ₦1,950 ~ ₦350 ~ ₦2,150 | Add the prices. | 1,200 + 850 = 2,050.
+P How many ₦50 notes make ₦500? | 10 | 5 ~ 50 ~ 25 | 500 ÷ 50. | 10 × 50 = 500.
+P Which is heavier: 1 kg of rice or 800 g of sugar? | 1 kg of rice | 800 g of sugar ~ They weigh the same | 1 kg = 1,000 g. | 1,000 g is more than 800 g.
+Q How many centimetres are in 5 metres? | 500 cm | 50 cm ~ 5,000 cm ~ 5 cm | 5 × 100 = 500 cm.
+Q A loaf costs ₦450. How much do 2 loaves cost? | ₦900 | ₦452 ~ ₦800 ~ ₦950 | 450 × 2 = 900.
+Q You pay ₦2,000 for shoes costing ₦1,650. What is your change? | ₦350 | ₦450 ~ ₦650 ~ ₦3,650 | 2,000 − 1,650 = 350.
+Q 3 kg is how many grams? | 3,000 g | 300 g ~ 30 g ~ 30,000 g | 3 × 1,000 = 3,000 g.
+Q How many kobo are in ₦1.50? | 150 kobo | 15 kobo ~ 105 kobo ~ 1,500 kobo | ₦1 = 100 kobo, plus 50 kobo: 150 kobo.
+Q Which unit is best for the weight of a bag of yam? | kilograms | centimetres ~ litres ~ metres | Heavy things are weighed in kilograms.
+Q 1,500 ml is how many litres? | 1.5 l | 15 l ~ 150 l ~ 0.15 l | 1,500 ÷ 1,000 = 1.5 l.
+Q How many ₦100 notes make ₦1,000? | 10 | 100 ~ 1 ~ 20 | 1,000 ÷ 100 = 10.
+# time
+P What is 3:00 p.m. in the 24-hour clock? | 15:00 | 03:00 ~ 13:00 ~ 12:03 | Add 12 to p.m. hours. | 3 + 12 = 15, so 15:00.
+P How many minutes are in 1½ hours? | 90 minutes | 60 minutes ~ 150 minutes ~ 30 minutes | 1 hour = 60 minutes. | 60 + 30 = 90 minutes.
+P A lesson starts at 9:15 and lasts 45 minutes. When does it end? | 10:00 | 9:45 ~ 9:60 ~ 10:15 | Count on 45 minutes. | 9:15 + 45 min = 10:00.
+P What is 20:30 in the 12-hour clock? | 8:30 p.m. | 2:30 p.m. ~ 8:30 a.m. ~ 10:30 p.m. | Take away 12 from the hour. | 20 − 12 = 8, so 8:30 p.m.
+P How many hours are in 2 days? | 48 hours | 24 hours ~ 36 hours ~ 12 hours | 1 day = 24 hours. | 2 × 24 = 48 hours.
+P Which time is “quarter past seven”? | 7:15 | 7:45 ~ 7:30 ~ 6:45 | Quarter past is 15 minutes past. | Quarter past seven = 7:15.
+P A bus leaves at 10:40 a.m. and arrives at 1:10 p.m. How long is the trip? | 2 hours 30 minutes | 3 hours 30 minutes ~ 2 hours ~ 1 hour 30 minutes | Count on to 12:40, then to 1:10. | 10:40 → 12:40 is 2 h, then 30 min more.
+P How many seconds are in 2 minutes? | 120 seconds | 60 seconds ~ 200 seconds ~ 100 seconds | 1 minute = 60 seconds. | 2 × 60 = 120.
+P Which month has 28 or 29 days? | February | January ~ April ~ December | It is the shortest month. | February has 28 days, or 29 in a leap year.
+P What time is 35 minutes before 2:20? | 1:45 | 1:55 ~ 2:55 ~ 1:35 | Go back 20 minutes to 2:00, then 15 more. | 2:20 − 20 = 2:00, − 15 = 1:45.
+Q What is 9:45 p.m. in the 24-hour clock? | 21:45 | 09:45 ~ 19:45 ~ 22:45 | 9 + 12 = 21, so 21:45.
+Q How many minutes are in 3 hours? | 180 minutes | 300 minutes ~ 120 minutes ~ 36 minutes | 3 × 60 = 180.
+Q A match starts at 4:30 and lasts 1 hour 15 minutes. When does it end? | 5:45 | 5:15 ~ 5:30 ~ 6:45 | 4:30 + 1 h = 5:30, + 15 min = 5:45.
+Q What is 14:00 in the 12-hour clock? | 2:00 p.m. | 4:00 p.m. ~ 2:00 a.m. ~ 12:00 p.m. | 14 − 12 = 2, so 2:00 p.m.
+Q “Half past eleven” is… | 11:30 | 11:15 ~ 12:30 ~ 10:30 | Half past is 30 minutes past: 11:30.
+Q How many days are in a week? | 7 | 5 ~ 10 ~ 12 | A week has 7 days.
+Q How many months are in 2 years? | 24 | 12 ~ 20 ~ 14 | 2 × 12 = 24 months.
+Q School ends at 1:50 p.m. It is 1:25 p.m. How long until school ends? | 25 minutes | 35 minutes ~ 15 minutes ~ 75 minutes | 1:25 to 1:50 is 25 minutes.
+# place-value-to-10-000
+P The value of 4 in 2 487 is… | 400 | 4 ~ 40 ~ 4 000 | 4 is in the hundreds place. | 4 hundreds = 400.
+P Which number is the largest? | 8 210 | 8 012 ~ 8 102 ~ 8 120 | All have 8 thousands, so compare the hundreds. | 8 210 has 2 hundreds, more than the others.
+P 5 thousands, 3 hundreds, 0 tens, 7 ones = | 5 307 | 5 370 ~ 537 ~ 53 007 | Write a zero for the empty tens. | 5 000 + 300 + 0 + 7 = 5 307.
+P One hundred less than 4 050 is… | 3 950 | 4 040 ~ 4 950 ~ 3 050 | Take 1 from the hundreds. | 4 050 − 100 = 3 950.
+P Six thousand and sixty written in figures: | 6 060 | 6 600 ~ 6 006 ~ 660 | Thousands, hundreds, tens, ones. | 6 thousands, 0 hundreds, 6 tens, 0 ones: 6 060.
+P In 9 315, which digit is in the tens place? | 1 | 3 ~ 5 ~ 9 | Ones are on the right, tens next. | 9 315: 5 ones, 1 ten.
+P Which sign makes 3 099 __ 3 909 true? | < | > ~ = | Compare the hundreds. | 0 hundreds is less than 9 hundreds, so 3 099 < 3 909.
+P Ten more than 2 995 is… | 3 005 | 2 905 ~ 3 095 ~ 2 996 | Adding 10 crosses into the next thousand. | 2 995 + 10 = 3 005.
+P Order from smallest: 1 200, 1 020, 2 100 | 1 020, 1 200, 2 100 | 2 100, 1 200, 1 020 ~ 1 200, 1 020, 2 100 ~ 1 020, 2 100, 1 200 | Compare thousands, then hundreds. | 1 020 < 1 200 < 2 100.
+P 7 000 + 40 + 2 = | 7 042 | 7 420 ~ 742 ~ 7 402 | No hundreds, so write 0 there. | 7 thousands, 0 hundreds, 4 tens, 2 ones.
+Q The value of 9 in 9 230 is… | 9 000 | 900 ~ 90 ~ 9 | 9 is in the thousands place.
+Q Which number is the smallest? | 4 089 | 4 098 ~ 4 809 ~ 4 890 | All have 4 thousands; 4 089 has 0 hundreds and 8 tens, the fewest.
+Q 3 thousands, 4 hundreds, 5 tens, 0 ones = | 3 450 | 3 405 ~ 345 ~ 3 045 | 3 000 + 400 + 50 + 0 = 3 450.
+Q One thousand less than 6 250 is… | 5 250 | 6 150 ~ 5 150 ~ 7 250 | 6 250 − 1 000 = 5 250.
+Q Two thousand and five in figures: | 2 005 | 2 050 ~ 2 500 ~ 25 | 2 thousands, 0 hundreds, 0 tens, 5 ones.
+Q In 1 874, which digit is in the hundreds place? | 8 | 1 ~ 7 ~ 4 | 1 874: 4 ones, 7 tens, 8 hundreds.
+Q 10 000 is the same as… | ten thousand | one thousand ~ one hundred thousand ~ one million | 10 000 is read “ten thousand”.
+Q Which is true? | 5 610 > 5 601 | 5 610 < 5 601 ~ 5 610 = 5 601 | Same thousands and hundreds; 1 ten is more than 0 tens.
+# rounding-and-estimating
+P Round 58 to the nearest 10. | 60 | 50 ~ 58 ~ 70 | 8 is 5 or more: round up. | 58 → 60.
+P Round 42 to the nearest 10. | 40 | 50 ~ 45 ~ 42 | 2 is 4 or less: round down. | 42 → 40.
+P Round 350 to the nearest 100. | 400 | 300 ~ 350 ~ 500 | Look at the tens digit. | The tens digit is 5, so round up to 400.
+P Round 1 249 to the nearest 100. | 1 200 | 1 300 ~ 1 250 ~ 1 000 | Look at the tens digit. | The tens digit is 4, so round down.
+P Estimate 61 + 29 by rounding to tens. | 90 | 80 ~ 100 ~ 70 | 61 → 60, 29 → 30. | 60 + 30 = 90.
+P Estimate 785 − 412 by rounding to hundreds. | 400 | 300 ~ 500 ~ 1 200 | 785 → 800, 412 → 400. | 800 − 400 = 400.
+P Which number rounds to 70 (nearest 10)? | 66 | 64 ~ 75 ~ 61 | Numbers from 65 to 74 round to 70. | 66 is 65 or more, so it rounds up to 70.
+P Round ₦2 960 to the nearest ₦100. | ₦3 000 | ₦2 900 ~ ₦2 000 ~ ₦2 950 | Look at the tens digit. | The tens digit is 6, so round up.
+P Tunde worked out 48 + 51 = 199. Is that sensible? | No, it should be about 100 | Yes, it is about 200 ~ Yes, it is exactly right | Estimate first: 50 + 50. | About 100, so 199 is wrong (the answer is 99).
+P Round 95 to the nearest 10. | 100 | 90 ~ 95 ~ 110 | 5 or more: round up. | 95 → 100.
+Q Round 37 to the nearest 10. | 40 | 30 ~ 35 ~ 37 | 7 is 5 or more: round up.
+Q Round 724 to the nearest 100. | 700 | 800 ~ 720 ~ 730 | Tens digit 2: round down.
+Q Round 65 to the nearest 10. | 70 | 60 ~ 65 ~ 50 | 5 or more: round up.
+Q Estimate 198 + 305 by rounding to hundreds. | 500 | 400 ~ 600 ~ 300 | 200 + 300 = 500.
+Q Round 4 450 to the nearest 1 000. | 4 000 | 5 000 ~ 4 500 ~ 4 400 | The hundreds digit is 4: round down.
+Q Which number rounds to 300 (nearest 100)? | 280 | 240 ~ 350 ~ 220 | 250 to 349 round to 300; 280 is in that range.
+Q A bag costs ₦3 049. Rounded to the nearest ₦100 it is about… | ₦3 000 | ₦3 100 ~ ₦3 050 ~ ₦4 000 | The tens digit is 4: round down.
+Q Estimate 9 × 21. | about 180 | about 90 ~ about 300 ~ about 30 | 9 × 20 = 180.
+# simple-fractions
+P In 3/8 the numerator is… | 3 | 8 ~ 11 ~ 5 | The numerator is on top. | 3 is on top.
+P 1/4 of 20 = | 5 | 4 ~ 10 ~ 80 | Divide by 4. | 20 ÷ 4 = 5.
+P Which is bigger, 1/3 or 1/5? | 1/3 | 1/5 ~ They are equal | Fewer equal parts means bigger parts. | Thirds are bigger than fifths.
+P 3/4 of 12 = | 9 | 3 ~ 4 ~ 16 | Divide by 4, then multiply by 3. | 12 ÷ 4 = 3, × 3 = 9.
+P A cake has 10 equal slices. 7 are eaten. What fraction is eaten? | 7/10 | 3/10 ~ 10/7 ~ 7/3 | Parts eaten over parts in all. | 7 out of 10: 7/10.
+P Which fraction is the same as 1/2? | 5/10 | 1/10 ~ 2/10 ~ 5/5 | Half of the parts. | 5 out of 10 is half.
+P 1/10 of 50 = | 5 | 10 ~ 40 ~ 500 | Divide by 10. | 50 ÷ 10 = 5.
+P Order from smallest: 1/2, 1/8, 1/4 | 1/8, 1/4, 1/2 | 1/2, 1/4, 1/8 ~ 1/4, 1/8, 1/2 ~ 1/8, 1/2, 1/4 | The bigger the denominator, the smaller the part. | Eighths < quarters < halves.
+P 2/5 + 1/5 = | 3/5 | 3/10 ~ 2/5 ~ 1/5 | Same denominator: add the tops. | 2 + 1 = 3 fifths.
+P What fraction of a week is 1 day? | 1/7 | 1/5 ~ 1/10 ~ 7/1 | A week has 7 days. | 1 day out of 7: 1/7.
+Q In 5/9 the denominator is… | 9 | 5 ~ 14 ~ 4 | The denominator is at the bottom: 9.
+Q 1/5 of 25 = | 5 | 20 ~ 125 ~ 4 | 25 ÷ 5 = 5.
+Q 2/3 of 15 = | 10 | 5 ~ 2 ~ 13 | 15 ÷ 3 = 5, × 2 = 10.
+Q Which is bigger, 1/4 or 1/10? | 1/4 | 1/10 ~ They are equal | Quarters are bigger than tenths.
+Q 6 of 9 squares are shaded. The fraction shaded is… | 6/9 | 3/9 ~ 9/6 ~ 6/15 | 6 out of 9 parts: 6/9.
+Q 3/7 + 2/7 = | 5/7 | 5/14 ~ 1/7 ~ 6/7 | Same denominator: 3 + 2 = 5 sevenths.
+Q Which fraction is the same as 2/4? | 1/2 | 1/4 ~ 2/8 ~ 4/2 | 2 out of 4 is half.
+Q 1/2 of ₦300 = | ₦150 | ₦100 ~ ₦600 ~ ₦200 | 300 ÷ 2 = 150.
+# perimeter-of-shapes
+P A square has sides of 9 cm. Its perimeter is… | 36 cm | 18 cm ~ 81 cm ~ 27 cm | 4 × side. | 4 × 9 = 36 cm.
+P A rectangle is 10 cm long and 4 cm wide. Its perimeter is… | 28 cm | 14 cm ~ 40 cm ~ 24 cm | 2 × length + 2 × width. | 20 + 8 = 28 cm.
+P A triangle has sides 3 cm, 4 cm and 5 cm. Its perimeter is… | 12 cm | 60 cm ~ 9 cm ~ 7 cm | Add the three sides. | 3 + 4 + 5 = 12 cm.
+P A square garden has perimeter 24 m. Each side is… | 6 m | 4 m ~ 12 m ~ 8 m | Divide by 4. | 24 ÷ 4 = 6 m.
+P A rectangle has perimeter 20 cm and length 6 cm. Its width is… | 4 cm | 14 cm ~ 8 cm ~ 2 cm | Half the perimeter is length + width. | 20 ÷ 2 = 10, 10 − 6 = 4 cm.
+P Which tool is best to measure the perimeter of a desk? | A tape measure | A weighing scale ~ A clock ~ A jug | Perimeter is a length. | Use a tape measure or ruler.
+P A regular hexagon has sides of 5 cm. Its perimeter is… | 30 cm | 25 cm ~ 20 cm ~ 35 cm | A hexagon has 6 equal sides. | 6 × 5 = 30 cm.
+P A football pitch is 100 m by 60 m. How far is one lap round the edge? | 320 m | 160 m ~ 6 000 m ~ 260 m | 2 × 100 + 2 × 60. | 200 + 120 = 320 m.
+P The perimeter of a shape is… | the distance around it | the space inside it ~ its weight ~ its height | Think of walking round the edge. | Perimeter is the total length of the edges.
+P A rectangle is 8 m by 2 m and a square has 5 m sides. Which has the bigger perimeter? | They are the same | The rectangle ~ The square | Work out both. | Rectangle: 8 + 8 + 2 + 2 = 20 m; square: 4 × 5 = 20 m. Both are 20 m.
+Q A square has sides of 11 cm. Its perimeter is… | 44 cm | 22 cm ~ 121 cm ~ 33 cm | 4 × 11 = 44 cm.
+Q A rectangle 9 cm by 5 cm has perimeter… | 28 cm | 14 cm ~ 45 cm ~ 19 cm | 2 × 9 + 2 × 5 = 18 + 10 = 28 cm.
+Q A triangle has sides 6 cm, 6 cm and 4 cm. Its perimeter is… | 16 cm | 12 cm ~ 10 cm ~ 144 cm | 6 + 6 + 4 = 16 cm.
+Q A square has perimeter 32 cm. Each side is… | 8 cm | 4 cm ~ 16 cm ~ 28 cm | 32 ÷ 4 = 8 cm.
+Q Perimeter is measured in units of… | length | weight ~ time ~ capacity | Perimeter is a distance, so it uses cm, m or km.
+Q A pentagon has 5 equal sides of 7 cm. Its perimeter is… | 35 cm | 12 cm ~ 28 cm ~ 42 cm | 5 × 7 = 35 cm.
+Q A rectangle has perimeter 30 m and width 5 m. Its length is… | 10 m | 25 m ~ 20 m ~ 15 m | 30 ÷ 2 = 15, 15 − 5 = 10 m.
+Q A fence goes round a field 50 m by 20 m. How long is the fence? | 140 m | 70 m ~ 1 000 m ~ 120 m | 2 × 50 + 2 × 20 = 100 + 40 = 140 m.
+# numbers-and-place-value
+P What is the value of 3 in 437,215? | 30,000 | 3,000 ~ 300,000 ~ 300 | Count places from the right: ones, tens, hundreds, thousands, ten-thousands. | 3 is in the ten-thousands place: 30,000.
+P Which number is the smallest? | 99,999 | 100,000 ~ 100,001 ~ 909,999 | Fewer digits means a smaller whole number. | 99,999 has only 5 digits.
+P Round 3,672 to the nearest hundred. | 3,700 | 3,600 ~ 3,670 ~ 4,000 | Look at the tens digit. | The tens digit is 7, so round up.
+P Write “two million, five hundred thousand” in figures. | 2,500,000 | 2,000,500 ~ 250,000 ~ 2,050,000 | Millions, then hundred-thousands. | 2,000,000 + 500,000 = 2,500,000.
+P Which digit is in the hundred-thousands place in 8,412,907? | 4 | 8 ~ 1 ~ 2 | Millions come first, then hundred-thousands. | 8 millions, 4 hundred-thousands.
+P 10,000 more than 45,600 is… | 55,600 | 46,600 ~ 45,700 ~ 145,600 | Add 1 to the ten-thousands digit. | 45,600 + 10,000 = 55,600.
+P Round 849,500 to the nearest thousand. | 850,000 | 849,000 ~ 800,000 ~ 849,500 | Look at the hundreds digit. | It is 5, so round up to 850,000.
+P Order from largest: 60,300, 63,000, 60,030 | 63,000, 60,300, 60,030 | 60,030, 60,300, 63,000 ~ 60,300, 63,000, 60,030 ~ 63,000, 60,030, 60,300 | Compare from the left. | 63,000 > 60,300 > 60,030.
+P 7,000,000 + 30,000 + 5 = | 7,030,005 | 7,300,005 ~ 7,030,050 ~ 730,005 | Put zeros in the empty places. | 7 millions, 0 hundred-thousands, 3 ten-thousands, 0, 0, 0, 5.
+P How many thousands make one million? | 1,000 | 100 ~ 10 ~ 10,000 | 1,000 × 1,000. | 1,000 thousands = 1,000,000.
+Q What is the value of 6 in 162,000? | 60,000 | 6,000 ~ 600,000 ~ 600 | 6 is in the ten-thousands place.
+Q Which of these numbers is the largest? | 1,010,000 | 1,001,000 ~ 1,000,100 ~ 999,999 | All but one have 1 million; compare the next places: 1,010,000 has 1 ten-thousand.
+Q Round 7,451 to the nearest thousand. | 7,000 | 8,000 ~ 7,500 ~ 7,400 | The hundreds digit is 4: round down.
+Q Write “forty thousand and forty” in figures. | 40,040 | 40,400 ~ 4,040 ~ 400,040 | 40,000 + 40 = 40,040.
+Q Which digit is in the millions place in 3,621,450? | 3 | 6 ~ 2 ~ 1 | The first digit of a 7-digit number is the millions digit.
+Q 1,000 less than 20,500 is… | 19,500 | 20,400 ~ 10,500 ~ 21,500 | 20,500 − 1,000 = 19,500.
+Q Round 2,349 to the nearest ten. | 2,350 | 2,340 ~ 2,300 ~ 2,400 | The ones digit is 9: round up.
+Q 500,000 + 500,000 = | 1,000,000 | 100,000 ~ 550,000 ~ 10,000,000 | Two half-millions make one million.
+# fractions-and-decimals
+P Which fraction is equal to 3/4? | 6/8 | 3/8 ~ 4/3 ~ 6/4 | Multiply top and bottom by the same number. | 3 × 2 = 6, 4 × 2 = 8.
+P 4/9 + 3/9 = ? | 7/9 | 7/18 ~ 1/9 ~ 12/9 | Same denominator: add the numerators. | 4 + 3 = 7 ninths.
+P Write 7/10 as a decimal. | 0.7 | 7.10 ~ 0.07 ~ 7.0 | Tenths come straight after the point. | 7 tenths = 0.7.
+P Which is smaller: 0.6 or 0.58? | 0.58 | 0.6 ~ They are equal | Write 0.6 as 0.60. | 0.58 < 0.60.
+P What is 2/5 of 30? | 12 | 6 ~ 15 ~ 75 | Divide by 5, then multiply by 2. | 30 ÷ 5 = 6, × 2 = 12.
+P Simplify 8/12. | 2/3 | 4/6 ~ 3/4 ~ 1/2 | Divide top and bottom by their biggest common factor. | 8 ÷ 4 = 2, 12 ÷ 4 = 3.
+P 0.4 + 0.35 = ? | 0.75 | 0.39 ~ 0.7 ~ 7.5 | Line up the decimal points. | 0.40 + 0.35 = 0.75.
+P Write 1/4 as a decimal. | 0.25 | 0.4 ~ 0.14 ~ 1.4 | 1/4 = 25/100. | 25 hundredths = 0.25.
+P 5/6 − 1/6 = ? | 4/6 | 4/0 ~ 6/6 ~ 5/36 | Same denominator: subtract the numerators. | 5 − 1 = 4 sixths (which is also 2/3).
+P Which fraction is biggest? | 5/6 | 1/6 ~ 3/6 ~ 4/6 | Same denominator: the bigger numerator wins. | 5 sixths is the most.
+Q Which fraction is equal to 2/3? | 4/6 | 2/6 ~ 3/2 ~ 4/3 | Multiply top and bottom by 2: 4/6.
+Q 1/8 + 5/8 = ? | 6/8 | 6/16 ~ 4/8 ~ 5/64 | 1 + 5 = 6 eighths.
+Q Write 0.9 as a fraction. | 9/10 | 9/100 ~ 1/9 ~ 90/10 | 0.9 is 9 tenths.
+Q Which is larger: 0.3 or 0.29? | 0.3 | 0.29 ~ They are equal | 0.3 = 0.30, which is more than 0.29.
+Q What is 3/4 of 40? | 30 | 10 ~ 120 ~ 34 | 40 ÷ 4 = 10, × 3 = 30.
+Q Simplify 6/10. | 3/5 | 2/3 ~ 6/5 ~ 1/2 | Divide top and bottom by 2.
+Q 1.5 + 2.3 = ? | 3.8 | 3.5 ~ 4.8 ~ 38 | Add the ones and the tenths: 3 and 8 tenths.
+Q Write 1/2 as a decimal. | 0.5 | 0.2 ~ 1.2 ~ 0.12 | 1/2 = 5/10 = 0.5.
+# shapes-and-geometry
+P How many sides does a pentagon have? | 5 | 6 ~ 4 ~ 8 | Penta means five. | A pentagon has 5 sides.
+P A right angle measures… | 90° | 45° ~ 180° ~ 360° | It is a square corner. | A right angle is 90°.
+P Area of a square with 5 cm sides? | 25 cm² | 20 cm² ~ 10 cm² ~ 25 cm | length × width. | 5 × 5 = 25 cm².
+P How many edges does a cube have? | 12 | 6 ~ 8 ~ 4 | Count the lines where faces meet. | A cube has 12 edges.
+P Which shape has all sides equal and all angles 90°? | Square | Rectangle ~ Rhombus ~ Triangle | A rectangle's sides are not all equal. | A square has 4 equal sides and 4 right angles.
+P An angle smaller than a right angle is called… | acute | obtuse ~ straight ~ reflex | Acute angles are “sharp”. | Acute angles are less than 90°.
+P Perimeter of a rectangle 9 cm by 4 cm? | 26 cm | 36 cm ~ 13 cm ~ 22 cm | Add all four sides. | 9 + 9 + 4 + 4 = 26 cm.
+P How many vertices (corners) does a triangular pyramid have? | 4 | 3 ~ 5 ~ 6 | 3 at the base and 1 at the top. | 3 + 1 = 4 vertices.
+P The angles in a straight line add up to… | 180° | 90° ~ 360° ~ 100° | A straight line is half a turn. | Half of 360° is 180°.
+P A rectangle has area 24 cm² and length 6 cm. Its width is… | 4 cm | 18 cm ~ 30 cm ~ 3 cm | Area ÷ length. | 24 ÷ 6 = 4 cm.
+Q How many sides does an octagon have? | 8 | 6 ~ 10 ~ 5 | Octo means eight.
+Q A full turn is… | 360° | 180° ~ 90° ~ 100° | One full turn is 360°.
+Q Area of a rectangle 8 cm by 3 cm? | 24 cm² | 22 cm² ~ 11 cm² ~ 24 cm | 8 × 3 = 24 cm².
+Q How many faces does a cuboid have? | 6 | 4 ~ 8 ~ 12 | A cuboid, like a box, has 6 faces.
+Q An angle between 90° and 180° is called… | obtuse | acute ~ right ~ reflex | Obtuse angles are wider than a right angle.
+Q A triangle with all sides equal is called… | equilateral | isosceles ~ scalene ~ right-angled | Equilateral means equal sides.
+Q The angles in a triangle add up to… | 180° | 360° ~ 90° ~ 270° | Every triangle's angles add up to 180°.
+Q Perimeter of a square with 12 cm sides? | 48 cm | 144 cm ~ 24 cm ~ 36 cm | 4 × 12 = 48 cm.
+# data-and-graphs
+P A pictogram key says one book picture = 5 books. How many books do 4 pictures show? | 20 | 9 ~ 4 ~ 45 | Multiply by the key. | 4 × 5 = 20.
+P What is the mean of 3, 5 and 7? | 5 | 15 ~ 3 ~ 7 | Add, then divide by how many. | 15 ÷ 3 = 5.
+P A tally has 3 gates and 2 single marks. What number is that? | 17 | 32 ~ 15 ~ 5 | Each gate is 5. | 3 × 5 + 2 = 17.
+P In a bar chart, Monday has 14 and Friday has 9. What is the difference? | 5 | 23 ~ 9 ~ 14 | Subtract. | 14 − 9 = 5.
+P Which graph is best to show how a plant's height changes each week? | A line graph | A pictogram ~ A tally chart ~ A list of names | Change over time joins points. | Line graphs show change over time.
+P Five pupils scored 6, 8, 7, 9 and 10. What is the total? | 40 | 35 ~ 8 ~ 45 | Add them all. | 6 + 8 + 7 + 9 + 10 = 40.
+P From those scores (6, 8, 7, 9, 10), what is the mean? | 8 | 7 ~ 10 ~ 40 | Total ÷ 5. | 40 ÷ 5 = 8.
+P A bar chart's scale goes up in 2s. A bar ends halfway between 10 and 12. What does it show? | 11 | 10 ~ 12 ~ 22 | Halfway between two marks. | Halfway between 10 and 12 is 11.
+P What should you read first on any chart? | The key or scale | The last bar ~ The colours only ~ The biggest number | It tells you what each mark means. | The key or scale tells you the value of each mark.
+P In a pictogram, one circle = 10 pupils. Half a circle shows… | 5 pupils | 10 pupils ~ 2 pupils ~ 15 pupils | Half of 10. | Half a circle = 5 pupils.
+Q A pictogram key says one smiley = 2 pupils. How many pupils do 6 smileys show? | 12 | 8 ~ 6 ~ 3 | 6 × 2 = 12.
+Q What is the mean of 4, 6, 8 and 10? | 7 | 28 ~ 6 ~ 8 | 28 ÷ 4 = 7.
+Q A tally shows 4 gates and 1 single mark. What number is that? | 21 | 41 ~ 20 ~ 5 | 4 × 5 + 1 = 21.
+Q Rice got 25 votes and beans got 17. How many votes in all? | 42 | 8 ~ 32 ~ 52 | 25 + 17 = 42.
+Q Which chart uses bars of different heights? | A bar chart | A pictogram ~ A tally chart ~ A table of names | Bar charts compare amounts using bars.
+Q The mean of 10, 10 and 16 is… | 12 | 10 ~ 36 ~ 16 | 36 ÷ 3 = 12.
+Q Tallies are grouped in… | fives | twos ~ tens ~ threes | Four marks and a line across make a group of five.
+Q In a bar chart, blue has 18 and red has 6. How many times bigger is blue? | 3 times | 2 times ~ 12 times ~ 6 times | 18 ÷ 6 = 3.
+# word-problems
+P A class has 32 pupils. 15 are girls. How many are boys? | 17 | 47 ~ 27 ~ 18 | Take the girls from the total. | 32 − 15 = 17.
+P A pack has 12 pencils. How many pencils in 7 packs? | 84 | 19 ~ 74 ~ 72 | Equal packs: multiply. | 12 × 7 = 84.
+P 96 chairs are put in 8 equal rows. How many in each row? | 12 | 88 ~ 104 ~ 11 | Equal sharing: divide. | 96 ÷ 8 = 12.
+P Musa has ₦850 and his sister gives him ₦475. How much does he have now? | ₦1,325 | ₦375 ~ ₦1,225 ~ ₦1,335 | Gives him means add. | 850 + 475 = 1,325.
+P A trader buys 5 bags of rice at ₦9,000 each. What is the total cost? | ₦45,000 | ₦9,005 ~ ₦14,000 ~ ₦40,500 | 5 equal prices: multiply. | 9,000 × 5 = 45,000.
+P A bus carries 48 people. How many buses are needed for 200 people? | 5 | 4 ~ 6 ~ 3 | 4 buses carry 192, which is not enough. | 4 × 48 = 192, so a 5th bus is needed.
+P Ade buys 3 books at ₦600 each and pays with ₦2,000. What is his change? | ₦200 | ₦1,400 ~ ₦1,800 ~ ₦600 | First find the cost, then the change. | 3 × 600 = 1,800; 2,000 − 1,800 = 200.
+P A farmer plants 6 rows of 25 maize plants. 18 die. How many are left? | 132 | 150 ~ 168 ~ 31 | Two steps: multiply, then subtract. | 6 × 25 = 150; 150 − 18 = 132.
+P Which word usually means “add”? | altogether | left ~ shared ~ each | Think about joining groups. | “Altogether” asks for a total.
+P A rope is 120 m long. It is cut into pieces of 15 m. How many pieces? | 8 | 105 ~ 135 ~ 6 | How many 15s in 120? | 120 ÷ 15 = 8.
+Q A shop had 250 eggs and sold 168. How many are left? | 82 | 418 ~ 92 ~ 182 | 250 − 168 = 82.
+Q Each box holds 24 tins. How many tins in 6 boxes? | 144 | 30 ~ 124 ~ 164 | 24 × 6 = 144.
+Q ₦3,600 is shared equally among 9 pupils. How much does each get? | ₦400 | ₦300 ~ ₦3,591 ~ ₦450 | 3,600 ÷ 9 = 400.
+Q Bisi saved ₦1,250 in May and ₦1,800 in June. How much in total? | ₦3,050 | ₦550 ~ ₦2,950 ~ ₦3,150 | 1,250 + 1,800 = 3,050.
+Q A minibus seats 14. How many minibuses are needed for 60 children? | 5 | 4 ~ 6 ~ 46 | 4 × 14 = 56, not enough, so 5 are needed.
+Q Tolu buys 2 drinks at ₦250 and a snack at ₦300. What does she spend? | ₦800 | ₦550 ~ ₦1,050 ~ ₦750 | 2 × 250 + 300 = 500 + 300 = 800.
+Q Which word usually means “divide”? | share equally | altogether ~ more than ~ in total | Sharing equally splits into equal groups.
+Q A school orders 15 boxes of 40 exercise books and gives out 520. How many are left? | 80 | 600 ~ 560 ~ 120 | 15 × 40 = 600; 600 − 520 = 80.
+# percentages
+P 25% of 80 = | 20 | 25 ~ 40 ~ 55 | 25% is a quarter. | 80 ÷ 4 = 20.
+P 10% of ₦900 = | ₦90 | ₦9 ~ ₦10 ~ ₦900 | Divide by 10. | 900 ÷ 10 = 90.
+P 1/2 as a percentage is… | 50% | 20% ~ 12% ~ 2% | Out of 100. | 1/2 = 50/100 = 50%.
+P Ola scored 15 out of 25. What percentage is that? | 60% | 15% ~ 40% ~ 75% | Make it out of 100. | 15/25 = 60/100 = 60%.
+P 30% of 200 = | 60 | 30 ~ 600 ~ 170 | 10% is 20. | 3 × 20 = 60.
+P A ₦2,000 shirt has 20% off. How much is the discount? | ₦400 | ₦200 ~ ₦1,600 ~ ₦20 | 10% is ₦200. | 2 × 200 = ₦400.
+P Using that discount, what is the new price of the ₦2,000 shirt? | ₦1,600 | ₦400 ~ ₦1,800 ~ ₦2,400 | Take the discount away. | 2,000 − 400 = 1,600.
+P Which is the largest? | 0.8 | 70% ~ 3/4 ~ 0.65 | Change them all to percentages. | 0.8 = 80%, 3/4 = 75%, 0.65 = 65%.
+P 100% of 45 = | 45 | 100 ~ 4.5 ~ 0 | 100% means all of it. | All of 45 is 45.
+P 5% of 60 = | 3 | 6 ~ 12 ~ 30 | 5% is half of 10%. | 10% = 6, so 5% = 3.
+Q 50% of 120 = | 60 | 50 ~ 240 ~ 70 | 50% is half: 120 ÷ 2 = 60.
+Q 10% of 350 = | 35 | 3.5 ~ 350 ~ 340 | 350 ÷ 10 = 35.
+Q 1/4 as a percentage is… | 25% | 4% ~ 40% ~ 14% | 1/4 = 25/100 = 25%.
+Q Kemi got 9 out of 10. Her percentage is… | 90% | 9% ~ 10% ~ 19% | 9/10 = 90/100 = 90%.
+Q 20% of 50 = | 10 | 20 ~ 5 ~ 30 | 10% = 5, so 20% = 10.
+Q A ₦500 toy is reduced by 10%. What is the new price? | ₦450 | ₦490 ~ ₦400 ~ ₦50 | 10% of 500 = 50; 500 − 50 = 450.
+Q 0.3 as a percentage is… | 30% | 3% ~ 0.3% ~ 300% | 0.3 = 30/100 = 30%.
+Q 75% of 40 = | 30 | 10 ~ 75 ~ 35 | 25% = 10, so 75% = 30.
+# area-and-volume
+P Area of a rectangle 9 m by 4 m: | 36 m² | 13 m² ~ 26 m² ~ 36 m | l × w. | 9 × 4 = 36 m².
+P Area of a triangle with base 8 cm and height 5 cm: | 20 cm² | 40 cm² ~ 13 cm² ~ 26 cm² | ½ × base × height. | ½ × 8 × 5 = 20 cm².
+P Volume of a cuboid 5 cm × 2 cm × 3 cm: | 30 cm³ | 10 cm³ ~ 15 cm³ ~ 30 cm² | l × w × h. | 5 × 2 × 3 = 30 cm³.
+P Volume is measured in… | cubic units, like cm³ | square units, like cm² ~ cm only ~ kg | Volume has three lengths. | Volume uses cubic units.
+P A square room has sides of 6 m. What is its floor area? | 36 m² | 24 m² ~ 12 m² ~ 36 m | side × side. | 6 × 6 = 36 m².
+P A cube has sides of 4 cm. Its volume is… | 64 cm³ | 16 cm³ ~ 12 cm³ ~ 48 cm³ | side × side × side. | 4 × 4 × 4 = 64 cm³.
+P A rectangle has area 45 cm² and width 5 cm. Its length is… | 9 cm | 40 cm ~ 50 cm ~ 225 cm | Area ÷ width. | 45 ÷ 5 = 9 cm.
+P How many 1 cm cubes fill a box 3 cm × 3 cm × 2 cm? | 18 | 8 ~ 12 ~ 9 | l × w × h. | 3 × 3 × 2 = 18.
+P A tank holds 1,000 cm³. How many litres is that? | 1 litre | 10 litres ~ 100 litres ~ 1,000 litres | 1,000 cm³ = 1 litre. | It holds exactly 1 litre.
+P Which has the bigger area: 5 cm × 5 cm or 6 cm × 4 cm? | 5 cm × 5 cm | 6 cm × 4 cm ~ They are the same | Work out both. | 25 cm² is more than 24 cm².
+Q Area of a rectangle 7 cm by 6 cm: | 42 cm² | 13 cm² ~ 26 cm² ~ 48 cm² | 7 × 6 = 42 cm².
+Q Area of a triangle with base 6 m and height 4 m: | 12 m² | 24 m² ~ 10 m² ~ 20 m² | ½ × 6 × 4 = 12 m².
+Q Volume of a cuboid 4 m × 3 m × 2 m: | 24 m³ | 9 m³ ~ 12 m³ ~ 24 m² | 4 × 3 × 2 = 24 m³.
+Q A cube has sides of 5 cm. Its volume is… | 125 cm³ | 25 cm³ ~ 15 cm³ ~ 100 cm³ | 5 × 5 × 5 = 125 cm³.
+Q A box 2 cm by 3 cm by 4 cm has volume… | 24 cm³ | 9 cm³ ~ 24 cm² ~ 12 cm³ | 2 × 3 × 4.
+Q A floor 10 m by 8 m is tiled. How many 1 m² tiles are needed? | 80 | 18 ~ 36 ~ 800 | Area = 10 × 8 = 80 m², so 80 tiles.
+Q A box has volume 60 cm³, length 5 cm and width 4 cm. Its height is… | 3 cm | 20 cm ~ 51 cm ~ 2 cm | 5 × 4 = 20; 60 ÷ 20 = 3 cm.
+Q A rectangle 12 cm by 3 cm and a square with 6 cm sides: which has the bigger area? | They are the same | The rectangle ~ The square | 12 × 3 = 36 cm² and 6 × 6 = 36 cm².
+# averages-and-probability
+P The mode of 2, 4, 4, 6, 8 is… | 4 | 2 ~ 6 ~ 8 | Mode is the most common. | 4 appears twice.
+P The median of 3, 8, 5 is… | 5 | 8 ~ 3 ~ 16 | Put them in order first. | 3, 5, 8: the middle is 5.
+P The mean of 6, 8 and 10 is… | 8 | 24 ~ 6 ~ 10 | Total ÷ 3. | 24 ÷ 3 = 8.
+P The range of 4, 9, 2, 7 is… | 7 | 9 ~ 5 ~ 22 | Largest − smallest. | 9 − 2 = 7.
+P A bag has 3 red and 1 blue ball. Picking blue is… | unlikely | certain ~ impossible ~ very likely | Only 1 of 4 balls is blue. | 1 out of 4 is unlikely.
+P The probability of rolling a 6 on a fair dice is… | 1/6 | 1/2 ~ 6/1 ~ 1/3 | A dice has 6 faces. | 1 face out of 6.
+P The sun rising tomorrow is… | certain | impossible ~ unlikely ~ even chance | It happens every day. | It is certain.
+P The median of 1, 3, 6, 8 is… | 4.5 | 3 ~ 6 ~ 4 | Even count: average the two middle numbers. | (3 + 6) ÷ 2 = 4.5.
+P A spinner has 4 equal parts: red, red, blue, green. The probability of red is… | 1/2 | 1/4 ~ 3/4 ~ 2/3 | 2 of the 4 parts are red. | 2/4 = 1/2.
+P Which is the mode of the shoe sizes 5, 6, 6, 6, 7, 7? | 6 | 7 ~ 5 ~ 6.5 | The size that appears most. | 6 appears three times.
+Q The mode of 1, 3, 3, 3, 5, 5 is… | 3 | 5 ~ 1 ~ 4 | 3 appears most often (three times).
+Q The median of 7, 2, 9, 4, 6 is… | 6 | 4 ~ 9 ~ 2 | In order: 2, 4, 6, 7, 9. The middle is 6.
+Q The mean of 5, 5, 8 and 10 is… | 7 | 28 ~ 5 ~ 8 | 28 ÷ 4 = 7.
+Q The range of 12, 3, 8, 15 is… | 12 | 15 ~ 3 ~ 9 | 15 − 3 = 12.
+Q Picking a red ball from a bag of only red balls is… | certain | impossible ~ unlikely ~ even chance | Every ball is red, so it is certain.
+Q The probability of an even number on a fair dice is… | 1/2 | 1/6 ~ 1/3 ~ 2/3 | 2, 4 and 6 are even: 3 out of 6 = 1/2.
+Q A month having 40 days is… | impossible | certain ~ likely ~ even chance | No month has more than 31 days.
+Q A bag has 5 green and 5 yellow sweets. The chance of green is… | even (1/2) | certain ~ impossible ~ 1/5 | 5 out of 10 = 1/2.

@@ -1,0 +1,456 @@
+# biological-molecules
+P Glucose is a… | monosaccharide | disaccharide ~ polysaccharide ~ lipid | Carbohydrates. | Single sugar.
+P Maltose is formed from two… | α-glucose molecules | fructose molecules ~ galactose molecules ~ amino acids | Disaccharides. | Glucose + glucose.
+P The bond joining monosaccharides is a… | glycosidic bond | peptide bond ~ ester bond ~ hydrogen bond only | Bonds. | Glycosidic.
+P A triglyceride is made of glycerol and… | three fatty acids | three amino acids ~ three glucose molecules ~ phosphate only | Lipids. | 3 fatty acids.
+P The bond in triglycerides is an… | ester bond | glycosidic bond ~ peptide bond ~ disulfide bond | Lipids. | Ester.
+P Benedict's reagent turns brick-red with… | reducing sugars | starch ~ protein ~ lipids | Tests. | Reducing sugar.
+P The emulsion test detects… | lipids | starch ~ protein ~ glucose | Tests. | Cloudy white.
+P Cellulose is made of… | β-glucose | α-glucose ~ fructose ~ amino acids | Polysaccharides. | β-glucose.
+P Water is a good solvent because it is… | polar | non-polar ~ a lipid ~ an enzyme | Water. | Polar.
+P Phospholipids form bilayers because they have… | hydrophilic heads and hydrophobic tails | only hydrophobic regions ~ only hydrophilic regions ~ no polarity | Lipids. | Amphipathic.
+Q Sucrose is formed from glucose and… | fructose | galactose ~ another glucose ~ ribose | Disaccharide.
+Q Glycogen is the storage polysaccharide in… | animals | plants ~ bacteria only ~ viruses | Animal starch.
+Q The bond formed between two amino acids releases… | water (condensation) | oxygen ~ carbon dioxide ~ glucose | Condensation reaction.
+Q Lactose is made of glucose and… | galactose | fructose ~ sucrose ~ maltose | Milk sugar.
+Q Starch is made of amylose and… | amylopectin | cellulose ~ glycogen ~ chitin | Two components.
+Q Saturated fatty acids have… | no C=C double bonds | many double bonds ~ one double bond ~ no carbon | Saturated with H.
+Q Water's high specific heat capacity helps organisms… | resist temperature changes | dissolve lipids ~ store glucose ~ produce ATP | Thermal stability.
+Q A non-reducing sugar is detected after… | boiling with acid then neutralising | adding iodine ~ adding biuret ~ shaking with ethanol | Hydrolyse first.
+# cells
+P Ribosomes are the site of… | protein synthesis | respiration ~ photosynthesis ~ lipid storage | Organelles. | Translation.
+P The nucleus contains… | DNA | chlorophyll ~ starch ~ cellulose only | Organelles. | Genetic material.
+P Prokaryotes lack… | a membrane-bound nucleus | ribosomes ~ a cell membrane ~ DNA | Cell types. | No nucleus.
+P Chloroplasts carry out… | photosynthesis | respiration ~ protein synthesis ~ digestion | Organelles. | Light energy.
+P The Golgi apparatus… | modifies and packages proteins | makes ATP ~ stores DNA ~ photosynthesises | Organelles. | Packaging.
+P Lysosomes contain… | digestive enzymes | chlorophyll ~ DNA ~ starch | Organelles. | Hydrolytic enzymes.
+P Diffusion moves molecules… | from high to low concentration | from low to high concentration ~ only with ATP ~ only in plants | Transport. | Down gradient.
+P An electron microscope has higher resolution because electrons have… | a shorter wavelength | a longer wavelength ~ more colour ~ less energy | Microscopy. | Short λ.
+P Bacterial cell walls are made of… | peptidoglycan (murein) | cellulose ~ chitin ~ lignin | Prokaryotes. | Murein.
+P Rough endoplasmic reticulum is covered with… | ribosomes | chloroplasts ~ lysosomes ~ vacuoles | Organelles. | Ribosomes.
+Q Smooth ER is involved in… | lipid synthesis | protein synthesis ~ photosynthesis ~ cell division only | No ribosomes.
+Q Magnification = | image size ÷ actual size | actual size ÷ image size ~ image × actual ~ resolution × size | Formula.
+Q Facilitated diffusion uses… | carrier or channel proteins | ATP ~ vesicles ~ only lipids | Passive, protein-assisted.
+Q Plasmids are found in… | bacteria | human red blood cells ~ plant xylem ~ viruses only | Small DNA loops.
+Q The cell wall of plants is made of… | cellulose | peptidoglycan ~ chitin ~ glycogen | Plant walls.
+Q Prokaryotic ribosomes are… | 70S | 80S ~ 90S ~ 60S | Smaller ribosomes.
+Q Endocytosis moves materials… | into the cell in vesicles | out of the cell only ~ through channels only ~ by diffusion | Bulk transport in.
+Q The cell cycle stage when the cell grows and replicates DNA is… | interphase | prophase ~ anaphase ~ cytokinesis | Before mitosis.
+# exchange-and-transport
+P Alveoli are efficient for gas exchange because they have… | a large surface area and thin walls | thick walls ~ few capillaries ~ a small surface area | Lungs. | Adaptations.
+P Xylem transports… | water and minerals | sugars only ~ hormones only ~ proteins | Plants. | Water.
+P The right ventricle pumps blood to the… | lungs | body ~ brain only ~ liver only | Heart. | Pulmonary.
+P Arteries have… | thick elastic walls | valves along their length ~ thin walls ~ no muscle | Vessels. | High pressure.
+P Capillaries are adapted for exchange by being… | one cell thick | thick-walled ~ wide ~ valved | Vessels. | Thin.
+P Haemoglobin carries… | oxygen | glucose ~ urea ~ antibodies | Blood. | O₂.
+P Transpiration is… | loss of water vapour from leaves | uptake of minerals ~ translocation of sugar ~ photosynthesis | Plants. | Evaporation.
+P The left ventricle has a thicker wall because it… | pumps blood around the whole body | pumps to the lungs ~ receives blood ~ stores blood | Heart. | High pressure.
+P Lipases digest… | lipids | proteins ~ starch ~ nucleic acids | Digestion. | Fats.
+P Villi increase the… | surface area for absorption | length of the stomach ~ acidity ~ number of teeth | Digestion. | Absorption.
+Q Phloem transports… | sugars (sucrose) | water only ~ minerals only ~ oxygen | Translocation.
+Q Amylase digests… | starch | protein ~ lipids ~ DNA | Carbohydrase.
+Q Veins carry blood… | towards the heart | away from the heart ~ only to the lungs ~ only to the brain | Return vessels.
+Q The pulmonary artery carries… | deoxygenated blood to the lungs | oxygenated blood to the body ~ blood to the brain ~ lymph | Exception to arteries.
+Q A smaller organism has a ___ surface area to volume ratio. | larger | smaller ~ equal ~ zero | SA:V falls with size.
+Q Root hair cells absorb water by… | osmosis | active transport only ~ diffusion of sugar ~ phagocytosis | Water potential gradient.
+Q Bile emulsifies… | fats | proteins ~ starch ~ vitamins only | Increases surface area.
+Q Stomata are opened and closed by… | guard cells | xylem vessels ~ phloem ~ root hairs | Turgor changes.
+# genetics-and-evolution
+P DNA is made of… | nucleotides | amino acids ~ fatty acids ~ monosaccharides only | Structure. | Monomers.
+P Translation occurs at the… | ribosome | nucleus ~ Golgi ~ mitochondrion | Protein synthesis. | Ribosome.
+P A codon is… | three bases on mRNA | one base ~ an amino acid ~ a gene | Code. | Triplet.
+P An allele is… | a version of a gene | a whole chromosome ~ a cell ~ a protein | Genetics. | Variant.
+P A test cross uses… | a homozygous recessive individual | a heterozygote ~ a dominant homozygote ~ any random organism | Crosses. | aa.
+P A cross Aa × aa gives offspring… | 1 dominant : 1 recessive | 3 : 1 ~ all dominant ~ all recessive | Crosses. | 1:1.
+P Natural selection acts on… | phenotypes | genotypes directly only ~ dead organisms ~ rocks | Evolution. | Traits.
+P Mutation is… | a change in the DNA base sequence | a change in diet ~ a type of cell ~ a hormone | Variation. | DNA change.
+P Darwin's theory is called… | natural selection | Lamarckism ~ spontaneous generation ~ creationism | Evolution. | Survival of the fittest.
+P Homozygous means… | two identical alleles | two different alleles ~ one allele ~ no alleles | Genetics. | Same.
+Q Heterozygous means… | two different alleles | two identical alleles ~ no alleles ~ three alleles | Aa.
+Q A cross Aa × Aa gives genotypes in the ratio… | 1 AA : 2 Aa : 1 aa | 3 AA : 1 aa ~ 1 : 1 ~ all Aa | Punnett square.
+Q The phenotype is… | the observable characteristics | the alleles present ~ the DNA sequence ~ the chromosome number | Appearance.
+Q Antibiotic resistance in bacteria spreads by… | natural selection | inheritance of acquired characteristics ~ vaccination ~ photosynthesis | Survivors reproduce.
+Q mRNA carries the genetic code from… | the nucleus to the ribosome | the ribosome to the nucleus ~ the cell membrane to the Golgi ~ blood to cells | Messenger.
+Q The start codon AUG codes for… | methionine | glycine ~ stop ~ alanine | Initiator.
+Q Speciation occurs when populations… | can no longer interbreed to produce fertile offspring | grow larger ~ move to the same area ~ eat the same food | Reproductive isolation.
+Q Artificial selection is carried out by… | humans | nature ~ predators ~ climate | Selective breeding.
+# energy-transfers
+P Photosynthesis takes place in the… | chloroplast | mitochondrion ~ nucleus ~ ribosome | Location. | Chloroplast.
+P The light-dependent reaction produces… | ATP and reduced NADP | glucose only ~ CO₂ ~ lactate | Photosynthesis. | Products.
+P The Calvin cycle uses ATP and reduced NADP to… | reduce GP to triose phosphate | split water ~ release O₂ ~ make ADP from ATP only | Photosynthesis. | Reduction.
+P Aerobic respiration produces… | CO₂, water and ATP | lactate only ~ ethanol and CO₂ ~ glucose | Respiration. | Products.
+P Anaerobic respiration in yeast produces… | ethanol and CO₂ | lactate ~ oxygen ~ glucose | Respiration. | Fermentation.
+P Gross primary production is… | total energy fixed by producers | energy lost as heat ~ energy in consumers ~ energy in dead matter | Ecology. | GPP.
+P Net primary production = | GPP − respiration | GPP + respiration ~ respiration − GPP ~ GPP × respiration | Ecology. | NPP.
+P Oxygen in photosynthesis comes from… | water | carbon dioxide ~ glucose ~ chlorophyll | Photosynthesis. | Photolysis.
+P ATP stands for… | adenosine triphosphate | adenine triphosphate acid ~ amino triphosphate ~ adenosine trioxide | Energy. | ATP.
+P Energy is lost between trophic levels mainly as… | heat from respiration | light ~ sound ~ chemical bonds only | Ecology. | Heat.
+Q The link reaction converts pyruvate to… | acetyl CoA | glucose ~ lactate ~ ethanol | Before Krebs.
+Q Chlorophyll absorbs mostly… | red and blue light | green light ~ infrared only ~ ultraviolet only | Reflects green.
+Q The thylakoid membranes are the site of… | the light-dependent reaction | the Calvin cycle ~ glycolysis ~ the Krebs cycle | Grana.
+Q The Krebs cycle produces… | CO₂, reduced NAD and FAD | glucose ~ oxygen ~ lactate | Decarboxylation.
+Q Respiration efficiency drops without oxygen because… | oxidative phosphorylation stops | glycolysis stops ~ ATP is not needed ~ enzymes are destroyed | No final electron acceptor.
+Q Decomposers release energy by… | respiring dead matter | photosynthesising ~ eating producers only ~ fixing nitrogen | Break down detritus.
+Q A pyramid of energy is never… | inverted | upright ~ drawn ~ measured | Energy always decreases.
+Q Ecological efficiency of 10% means… | 10% of energy passes to the next level | 90% is passed on ~ all energy is passed on ~ no energy is lost | Typical transfer.
+# ecology
+P A population is… | all individuals of one species in an area | all species in an area ~ a single organism ~ the abiotic factors | Terms. | One species.
+P A community is… | all populations in an area | one species ~ the climate ~ only plants | Terms. | All species.
+P An ecosystem includes… | the community and its abiotic environment | only animals ~ only plants ~ only weather | Terms. | Biotic + abiotic.
+P A niche is… | an organism's role in its ecosystem | its home only ~ its predator ~ its food only | Terms. | Role.
+P Abiotic factors include… | temperature and light | predators ~ disease ~ competition | Factors. | Non-living.
+P Mark–release–recapture estimates… | population size | species diversity ~ biomass ~ temperature | Methods. | Lincoln index.
+P The climax community is… | the final stable community in succession | the first colonisers ~ bare rock ~ a desert only | Succession. | Stable.
+P Nitrogen-fixing bacteria convert… | N₂ to ammonia | ammonia to N₂ ~ nitrates to N₂ ~ CO₂ to sugar | Nitrogen cycle. | Fixation.
+P Denitrifying bacteria convert… | nitrates to N₂ | N₂ to ammonia ~ ammonia to nitrites ~ nitrites to nitrates | Nitrogen cycle. | Back to air.
+P Quadrats are used to sample… | plants and slow-moving organisms | birds in flight ~ fish ~ bacteria | Methods. | Squares.
+Q Lincoln index: 40 marked, 50 caught, 10 marked recaptured. Population = | 200 | 100 ~ 90 ~ 2,000 | (40 × 50)/10.
+Q Intraspecific competition is between… | members of the same species | different species ~ predators and prey ~ plants and soil | Same species.
+Q Nitrifying bacteria convert… | ammonia to nitrates | N₂ to ammonia ~ nitrates to N₂ ~ CO₂ to sugar | Nitrification.
+Q Secondary succession starts on… | soil where a community was removed | bare rock ~ new volcanic islands ~ open ocean | Soil already present.
+Q Biotic factors include… | predation and disease | light ~ pH ~ temperature | Living factors.
+Q Deforestation increases atmospheric CO₂ by… | reducing photosynthesis and adding burning | increasing photosynthesis ~ cooling the air ~ adding oxygen | Carbon cycle.
+Q Eutrophication is caused by… | excess nutrients in water | lack of light only ~ low temperature ~ too many fish | Algal bloom.
+Q A predator–prey graph shows predator peaks… | lagging behind prey peaks | before prey peaks ~ at the same time always ~ never | Delayed response.
+# practical-skills
+P The dependent variable is the one… | measured | changed deliberately ~ kept constant ~ ignored | Variables. | Measured.
+P Control variables are kept… | constant | changing ~ measured ~ random | Variables. | Fair test.
+P A null hypothesis states… | there is no significant difference or association | there is a difference ~ the experiment failed ~ results are biased | Statistics. | No effect.
+P Repeating an experiment improves… | reliability | accuracy only ~ precision of instruments only ~ the hypothesis | Methods. | Repeatability.
+P A control experiment… | lacks the factor being tested | tests extra factors ~ uses no equipment ~ is not needed | Methods. | Comparison.
+P Chi-squared is used to test… | whether observed frequencies differ from expected | the means of two groups ~ correlation ~ standard deviation | Statistics. | Categories.
+P Spearman's rank tests for… | correlation | difference in means ~ expected ratios ~ variance only | Statistics. | Association.
+P A serial dilution makes… | a series of known concentrations | one random solution ~ pure water ~ a buffer only | Methods. | Concentrations.
+P The resolution of an instrument is… | the smallest change it can detect | its maximum reading ~ its cost ~ its size | Measurement. | Smallest division.
+P Random sampling avoids… | bias | accuracy ~ replication ~ controls | Sampling. | Bias.
+Q The independent variable is the one… | changed deliberately | measured ~ kept constant ~ ignored | Manipulated.
+Q If p < 0.05, you… | reject the null hypothesis | accept the null hypothesis ~ repeat forever ~ ignore results | Significant result.
+Q A t-test compares… | the means of two groups | observed and expected frequencies ~ ranks ~ proportions only | Two means.
+Q Precision means results are… | close to each other | close to the true value ~ always correct ~ unbiased | Low spread.
+Q Accuracy means results are… | close to the true value | close to each other ~ repeated ~ random | Correctness.
+Q A colorimeter measures… | absorbance or transmission of light | temperature ~ mass ~ pH directly | Concentration by colour.
+Q Error bars on a graph show… | variability in data | the line of best fit ~ the independent variable ~ the scale | Spread or SD.
+Q Degrees of freedom for χ² with 2 categories is… | 1 | 2 ~ 0 ~ 3 | n − 1.
+# proteins-and-enzymes
+P The primary structure of a protein is its… | sequence of amino acids | 3D shape ~ helices only ~ number of chains | Structure. | Sequence.
+P Secondary structure includes… | α-helices and β-pleated sheets | the amino acid sequence ~ multiple chains ~ disulfide bridges only | Structure. | Folding.
+P Tertiary structure is held by… | hydrogen, ionic and disulfide bonds | peptide bonds only ~ glycosidic bonds ~ ester bonds | Structure. | 3D shape.
+P Enzymes lower the… | activation energy | temperature ~ pH ~ product amount | Enzymes. | Ea.
+P The induced-fit model says the active site… | changes shape slightly to fit the substrate | is rigid ~ has no shape ~ binds any molecule | Models. | Flexible.
+P Above the optimum temperature, enzymes… | denature | work faster forever ~ multiply ~ freeze | Factors. | Lose shape.
+P An enzyme's active site is complementary to… | its substrate | all molecules ~ its product only ~ water | Specificity. | Lock and key.
+P Increasing substrate concentration beyond saturation… | does not increase the rate | doubles the rate ~ stops the reaction ~ denatures enzymes | Factors. | All sites full.
+P Cofactors are… | non-protein substances needed for enzyme activity | enzymes themselves ~ inhibitors ~ products | Enzymes. | Helpers.
+P Collagen is a… | fibrous protein | globular enzyme ~ lipid ~ carbohydrate | Proteins. | Structural.
+Q Quaternary structure involves… | more than one polypeptide chain | a single chain ~ only α-helices ~ only the sequence | Multiple subunits.
+Q A competitive inhibitor's effect can be reduced by… | increasing substrate concentration | increasing temperature greatly ~ adding more inhibitor ~ lowering pH drastically | Outcompete it.
+Q End-product inhibition is an example of… | negative feedback | positive feedback ~ denaturation ~ competition between species | Regulates pathways.
+Q The R group of an amino acid… | varies between amino acids | is the same for all ~ is always hydrogen ~ forms peptide bonds | Side chain.
+Q Globular proteins are usually… | soluble | insoluble fibres ~ lipids ~ rigid crystals | E.g. enzymes.
+Q Disulfide bridges form between… | cysteine residues | glycine residues ~ fatty acids ~ glucose molecules | S–S bonds.
+Q A coenzyme is… | an organic cofactor | an inorganic ion ~ an inhibitor ~ a substrate | E.g. NAD.
+Q Extreme pH denatures enzymes by… | disrupting ionic and hydrogen bonds | adding peptide bonds ~ increasing kinetic energy only ~ creating more active sites | Charge changes.
+# nucleic-acids-and-dna-replication
+P A nucleotide contains a sugar, a phosphate and… | a nitrogenous base | an amino acid ~ a fatty acid ~ glycerol | Structure. | Base.
+P In DNA, adenine pairs with… | thymine | cytosine ~ guanine ~ uracil | Base pairing. | A–T.
+P DNA polymerase… | joins nucleotides to form a new strand | unwinds DNA ~ cuts DNA ~ makes mRNA | Enzymes. | Synthesis.
+P Semi-conservative replication means each new DNA molecule has… | one old and one new strand | two new strands ~ two old strands ~ no old strands | Replication. | Half old.
+P The sugar in RNA is… | ribose | deoxyribose ~ glucose ~ fructose | Structure. | Ribose.
+P DNA strands are… | antiparallel | parallel ~ identical ~ single-stranded | Structure. | 5′–3′ opposite.
+P Purines include… | adenine and guanine | cytosine and thymine ~ uracil only ~ thymine and uracil | Bases. | Double-ring.
+P Pyrimidines include… | cytosine, thymine and uracil | adenine and guanine ~ only adenine ~ ribose | Bases. | Single-ring.
+P The backbone of DNA is made of… | sugar and phosphate | bases only ~ amino acids ~ lipids | Structure. | Sugar–phosphate.
+P ATP is a… | phosphorylated nucleotide | protein ~ lipid ~ polysaccharide | ATP. | Nucleotide.
+Q Helicase breaks the… | hydrogen bonds between bases | phosphodiester bonds ~ peptide bonds ~ glycosidic bonds in sugars | Unzips the double helix.
+Q The bond joining nucleotides in a strand is a… | phosphodiester bond | peptide bond ~ glycosidic bond only ~ hydrogen bond | Backbone bond.
+Q If DNA is 30% adenine, the percentage of guanine is… | 20% | 30% ~ 40% ~ 70% | A = T = 30%, so G + C = 40%.
+Q DNA ligase… | joins DNA fragments | unwinds DNA ~ reads mRNA ~ makes ATP | Seals the backbone.
+Q ATP is hydrolysed by… | ATP hydrolase (ATPase) | ATP synthase ~ DNA polymerase ~ amylase | Releases energy.
+Q ATP is made from ADP and Pi by… | ATP synthase | ATP hydrolase ~ helicase ~ ligase | Phosphorylation.
+Q Guanine forms how many hydrogen bonds with cytosine? | 3 | 2 ~ 1 ~ 4 | G≡C.
+Q Okazaki fragments form on the… | lagging strand | leading strand ~ mRNA ~ tRNA | Discontinuous synthesis.
+# cell-membranes-and-transport
+P The fluid mosaic model describes membranes as… | a phospholipid bilayer with scattered proteins | a rigid protein layer ~ a single lipid layer ~ cellulose sheets | Model. | Fluid mosaic.
+P Water potential is measured in… | kPa | joules ~ mol ~ °C | Units. | Pressure.
+P Water moves from… | higher (less negative) to lower water potential | lower to higher water potential ~ only with ATP ~ randomly | Osmosis. | Down gradient.
+P Adding solute to water makes its water potential… | more negative | more positive ~ zero ~ unchanged | Solute potential. | Lower.
+P A plant cell in a hypertonic solution becomes… | plasmolysed | turgid ~ burst ~ unchanged | Plant cells. | Shrinks.
+P An animal cell in pure water may… | burst (lyse) | plasmolyse ~ shrink ~ stay the same | Animal cells. | Haemolysis.
+P Channel proteins allow… | passive movement of specific ions or molecules | active transport only ~ bulk transport ~ no movement | Proteins. | Pores.
+P Exocytosis is used to… | secrete substances out of the cell | take in large particles ~ diffuse oxygen ~ pump ions | Bulk transport. | Out.
+P Temperature increases membrane permeability by… | increasing fluidity and kinetic energy | freezing lipids ~ adding proteins ~ removing water | Factors. | Fluidity.
+P Co-transport of glucose with sodium occurs in… | ileum epithelial cells | red blood cells only ~ xylem ~ neurones only | Absorption. | Na⁺ gradient.
+Q A plant cell in pure water becomes… | turgid | plasmolysed ~ flaccid ~ lysed | Cell wall resists bursting.
+Q The rate of diffusion increases with… | a larger surface area | thicker membranes ~ a smaller gradient ~ lower temperature | Fick's law.
+Q Phagocytosis is a type of… | endocytosis | exocytosis ~ osmosis ~ diffusion | Engulfing.
+Q Ethanol increases membrane permeability by… | dissolving lipids | adding proteins ~ cooling ~ thickening the bilayer | Disrupts the bilayer.
+Q Carrier proteins in active transport… | change shape using ATP | move molecules without energy ~ only move water ~ never bind substrates | Pumps.
+Q Glycolipids act as… | cell recognition markers | energy stores ~ enzymes only ~ carriers of oxygen | Cell surface markers.
+Q Two solutions with equal water potential are… | isotonic | hypertonic ~ hypotonic ~ plasmolysed | No net movement.
+Q Cell signalling often involves… | receptor proteins on the membrane | cellulose ~ DNA leaving the nucleus ~ ribosomes outside the cell | Ligand binding.
+# cell-division-mitosis-and-meiosis
+P Mitosis is used for… | growth and repair | making gametes ~ genetic variation only ~ fertilisation | Roles. | Identical cells.
+P Prophase involves… | chromosomes condensing | chromatids separating ~ cytoplasm dividing ~ DNA replicating | Stages. | Condensing.
+P In anaphase, chromatids… | are pulled to opposite poles | line up at the equator ~ condense ~ replicate | Stages. | Separation.
+P Telophase involves… | nuclear envelopes reforming | DNA replication ~ chromosomes aligning ~ crossing over | Stages. | New nuclei.
+P Meiosis produces cells that are… | haploid | diploid ~ triploid ~ identical to the parent | Meiosis. | n.
+P Independent assortment creates variation by… | random orientation of homologous pairs | DNA replication ~ cytokinesis ~ mitosis | Meiosis. | Random.
+P Homologous chromosomes separate in… | meiosis I | meiosis II ~ mitosis ~ interphase | Meiosis. | First division.
+P Sister chromatids separate in… | meiosis II (and mitosis anaphase) | meiosis I ~ prophase ~ interphase | Meiosis. | Second division.
+P Cancer results from… | uncontrolled cell division | too few mutations ~ meiosis ~ cell death | Cell cycle. | Unregulated.
+P The spindle is made of… | microtubules | DNA ~ cellulose ~ lipids | Mitosis. | Tubulin.
+Q The number of cells produced by meiosis from one cell is… | 4 | 2 ~ 1 ~ 8 | Two divisions.
+Q The number of cells produced by mitosis from one cell is… | 2 | 4 ~ 1 ~ 8 | One division.
+Q A human gamete has how many chromosomes? | 23 | 46 ~ 92 ~ 22 | Haploid.
+Q Chiasmata are points where… | crossing over occurs | spindles attach ~ DNA replicates ~ cytokinesis begins | Exchange points.
+Q Down's syndrome is caused by… | non-disjunction of chromosome 21 | crossing over ~ a point mutation in insulin ~ mitosis | Trisomy 21.
+Q Cytokinesis is… | division of the cytoplasm | division of the nucleus ~ DNA replication ~ chromosome condensing | Final step.
+Q Centromeres hold… | sister chromatids together | homologous pairs apart ~ ribosomes ~ the nuclear envelope | Joining point.
+Q The mitotic index is… | the proportion of cells undergoing mitosis | the number of chromosomes ~ the rate of meiosis ~ cell size | Cells dividing ÷ total.
+# the-immune-system
+P Phagocytes… | engulf and digest pathogens | make antibodies ~ carry oxygen ~ clot blood | Non-specific. | Engulf.
+P T helper cells… | activate B cells and other immune cells | make antibodies ~ engulf bacteria ~ carry CO₂ | Specific immunity. | Coordinators.
+P Cytotoxic T cells… | kill infected body cells | make antibodies ~ produce histamine ~ form clots | Specific immunity. | Killers.
+P Memory cells provide… | faster secondary responses | no protection ~ only non-specific defence ~ allergies | Immunity. | Memory.
+P Vaccines contain… | antigens from a pathogen | antibodies only ~ antibiotics ~ white blood cells | Vaccines. | Antigens.
+P Active immunity involves… | the body making its own antibodies | receiving antibodies ~ no antibodies ~ antibiotics | Types. | Self-made.
+P Passive immunity involves… | receiving ready-made antibodies | making antibodies ~ memory cells forming ~ lifelong protection | Types. | Given.
+P Antibodies are shaped like a… | Y | X ~ O ~ straight line | Structure. | Y-shaped.
+P Agglutination is when antibodies… | clump pathogens together | dissolve pathogens ~ make pathogens grow ~ ignore pathogens | Antibody action. | Clumping.
+P Skin and stomach acid are part of… | non-specific defences | the specific immune response ~ vaccines ~ memory cells | Defences. | First line.
+Q Plasma cells are derived from… | B cells | T cells ~ phagocytes ~ red blood cells | They secrete antibodies.
+Q The secondary immune response is… | faster and larger | slower and smaller ~ the same as the primary ~ absent | Memory cells.
+Q Monoclonal antibodies are… | identical antibodies from one B-cell clone | mixed antibodies ~ antigens ~ vaccines | Single clone.
+Q Antibiotics are ineffective against… | viruses | bacteria ~ fungi only ~ all pathogens | No bacterial targets.
+Q Inflammation increases… | blood flow to the infected area | antibody destruction ~ red cell production only ~ insulin release | Swelling and heat.
+Q Antigenic variation in influenza means… | new vaccines are needed often | one vaccine lasts forever ~ no immunity ever forms ~ antibiotics work | Changing antigens.
+Q Clonal selection is when… | a specific lymphocyte divides after binding its antigen | all cells divide ~ phagocytes clone ~ red cells multiply | Expansion of matching cells.
+Q The variable region of an antibody… | binds a specific antigen | is the same in all antibodies ~ attaches to phagocytes only ~ has no role | Antigen-binding site.
+# gas-exchange-systems
+P During expiration, the diaphragm… | relaxes and domes upward | contracts and flattens ~ stays still ~ moves sideways | Breathing. | Relaxes.
+P During inspiration, the external intercostal muscles… | contract | relax ~ do nothing ~ tear | Breathing. | Raise ribs.
+P Gas exchange in mammals occurs in the… | alveoli | trachea ~ bronchi only ~ larynx | Lungs. | Alveoli.
+P Tidal volume is… | the volume of air breathed in or out in a normal breath | total lung capacity ~ residual volume ~ vital capacity | Terms. | Normal breath.
+P Pulmonary ventilation rate = | tidal volume × breathing rate | tidal volume ÷ rate ~ vital capacity × rate ~ residual volume + rate | Formula. | PVR.
+P Fish gills have… | filaments and lamellae | alveoli ~ tracheae ~ stomata | Fish. | Lamellae.
+P Insect tracheoles deliver oxygen… | directly to tissues | through blood ~ through the skin only ~ through lungs | Insects. | Direct.
+P In plants, gas exchange occurs mainly through… | stomata | xylem ~ phloem ~ root hairs only | Plants. | Leaf pores.
+P Surfactant in alveoli… | reduces surface tension | increases mucus ~ blocks oxygen ~ digests bacteria | Lungs. | Prevents collapse.
+P Smoking damages… | cilia in the airways | the heart valves only ~ kidneys only ~ bones | Disease. | Cilia.
+Q A spirometer measures… | lung volumes | blood pressure ~ heart rate ~ glucose levels | Breathing volumes.
+Q Tidal volume 0.5 dm³ and 12 breaths per minute give PVR of… | 6 dm³/min | 0.04 dm³/min ~ 12.5 dm³/min ~ 24 dm³/min | 0.5 × 12.
+Q Fibrosis reduces gas exchange by… | thickening alveolar walls | widening alveoli ~ increasing surface area ~ improving elasticity | Scar tissue.
+Q Asthma narrows the… | bronchioles | alveoli ~ trachea only ~ capillaries | Airway constriction.
+Q Spiracles in insects can close to… | reduce water loss | increase oxygen uptake ~ release CO₂ only ~ digest food | Water conservation.
+Q Cartilage rings in the trachea… | keep the airway open | exchange gases ~ produce mucus ~ filter blood | Support.
+Q The concentration gradient in alveoli is maintained by… | ventilation and blood flow | thick walls ~ few capillaries ~ low oxygen intake | Keeps diffusion going.
+Q Vital capacity is the… | maximum volume of air that can be breathed out after a deep breath in | normal breath volume ~ air left in lungs ~ air in the trachea | Maximum exchange.
+# mammalian-circulation-and-the-heart
+P The cardiac cycle includes systole and… | diastole | ventilation ~ peristalsis ~ osmosis | Cycle. | Relaxation.
+P Atrioventricular valves prevent backflow from… | ventricles to atria | atria to veins ~ arteries to ventricles ~ capillaries to arteries | Valves. | AV valves.
+P Semilunar valves are found in the… | aorta and pulmonary artery | atria ~ veins only ~ capillaries | Valves. | Arteries.
+P Cardiac output = | stroke volume × heart rate | stroke volume ÷ heart rate ~ heart rate − stroke volume ~ blood pressure × rate | Formula. | CO.
+P The Bohr effect means haemoglobin releases more oxygen where… | CO₂ concentration is high | CO₂ is low ~ oxygen is high ~ temperature is very low | Oxygen dissociation. | Right shift.
+P The AVN delays the impulse to allow… | atria to empty before ventricles contract | ventricles to contract first ~ valves to open ~ blood to clot | Conduction. | Delay.
+P The bundle of His carries impulses to the… | ventricle apex via Purkyne fibres | atria ~ SAN ~ veins | Conduction. | Down the septum.
+P Tissue fluid returns to the blood mainly at the… | venous end of capillaries | arterial end ~ heart directly ~ lungs only | Tissue fluid. | Oncotic pressure.
+P Excess tissue fluid is drained by the… | lymphatic system | arteries ~ kidneys only ~ heart | Lymph. | Lymph vessels.
+P An ECG records… | electrical activity of the heart | blood glucose ~ lung volumes ~ brain waves | Heart. | Electrical.
+Q Stroke volume 70 cm³ and heart rate 72 bpm give cardiac output of… | 5,040 cm³/min | 142 cm³/min ~ 0.97 cm³/min ~ 504 cm³/min | 70 × 72.
+Q Blood pressure is highest in the… | aorta | veins ~ capillaries ~ vena cava | Close to the left ventricle.
+Q Haemoglobin with oxygen is called… | oxyhaemoglobin | carbaminohaemoglobin ~ myoglobin ~ methaemoglobin | HbO₂.
+Q The SAN is located in the… | right atrium | left ventricle ~ aorta ~ septum base | Pacemaker site.
+Q Myoglobin has a higher affinity for oxygen than haemoglobin, so it… | stores oxygen in muscles | releases oxygen easily in lungs ~ carries CO₂ ~ makes ATP | Oxygen reserve.
+Q Atherosclerosis is… | the build-up of fatty plaques in arteries | widening of veins ~ a valve infection ~ low blood pressure | Artery disease.
+Q Most CO₂ is carried in blood as… | hydrogencarbonate ions | carbaminohaemoglobin only ~ dissolved gas only ~ carbon monoxide | HCO₃⁻.
+Q Ventricular systole forces blood into the… | arteries | atria ~ veins ~ lymph vessels | Contraction.
+# transport-in-plants
+P Cohesion between water molecules is due to… | hydrogen bonds | ionic bonds ~ peptide bonds ~ covalent bonds between molecules | Water. | H-bonds.
+P Transpiration pull depends on… | evaporation from leaves | photosynthesis only ~ root pressure only ~ phloem pressure | Mechanism. | Tension.
+P The apoplast pathway moves water through… | cell walls | cytoplasm ~ vacuoles ~ plasmodesmata only | Pathways. | Walls.
+P The symplast pathway moves water through… | cytoplasm via plasmodesmata | cell walls only ~ xylem only ~ air spaces | Pathways. | Cytoplasm.
+P Translocation is… | movement of sucrose in phloem | water movement in xylem ~ gas exchange ~ transpiration | Phloem. | Sugar transport.
+P The mass flow hypothesis explains… | translocation | transpiration ~ photosynthesis ~ osmosis in roots only | Phloem. | Pressure flow.
+P A source in translocation is a… | region that produces sugars, e.g. leaves | region that uses sugars ~ root hair ~ xylem vessel | Translocation. | Leaves.
+P Factors increasing transpiration include… | high temperature and wind | high humidity ~ darkness ~ cold still air | Factors. | Evaporation.
+P Xylem vessels are strengthened by… | lignin | cellulose only ~ suberin only ~ chitin | Structure. | Lignin.
+P Companion cells… | support sieve tube elements with ATP | carry water ~ make lignin ~ form stomata | Phloem. | Metabolic support.
+Q Water travels up xylem as a continuous column due to… | cohesion and adhesion | active transport ~ gravity ~ phloem pressure | Cohesion–tension.
+Q Root pressure is caused by… | active transport of ions into xylem | evaporation from leaves ~ photosynthesis ~ transpiration | Osmotic push.
+Q Xerophytes are plants adapted to… | dry conditions | wet conditions ~ salty water only ~ cold only | Water conservation.
+Q The endodermis forces water into the… | symplast pathway | apoplast pathway ~ phloem ~ air spaces | Casparian strip effect.
+Q Sieve tube elements lack… | a nucleus | cytoplasm ~ cell walls ~ sieve plates | Hollow-ish tubes.
+Q High humidity reduces transpiration because… | the water potential gradient is smaller | stomata open wider ~ temperature rises ~ wind speed increases | Less diffusion.
+Q Ringing a tree (removing a ring of bark) blocks… | phloem | xylem ~ stomata ~ roots | Phloem lies in bark.
+Q Hydrophytes are adapted to… | living in water | dry deserts ~ salt marshes only ~ ice | Water plants.
+# photosynthesis
+P The light-dependent reaction occurs in the… | thylakoid membranes | stroma ~ cytoplasm ~ mitochondria | Location. | Thylakoids.
+P RuBP combines with CO₂ to form… | two molecules of GP | glucose directly ~ oxygen ~ ATP | Calvin cycle. | GP.
+P GP is reduced to… | triose phosphate (TP) | RuBP directly ~ glucose directly ~ CO₂ | Calvin cycle. | TP.
+P Cyclic photophosphorylation produces… | ATP only | ATP and NADPH ~ oxygen ~ glucose | Light reactions. | ATP only.
+P Photosystems contain… | chlorophyll and accessory pigments | ribosomes ~ DNA ~ glucose | Pigments. | Antenna complexes.
+P Electrons excited by light pass along… | an electron transport chain | the phloem ~ the xylem ~ ribosomes | Light reactions. | ETC.
+P ATP synthase in chloroplasts is driven by… | a proton gradient | glucose ~ oxygen ~ DNA | Chemiosmosis. | H⁺ flow.
+P Limiting factors of photosynthesis include… | light intensity, CO₂ and temperature | oxygen only ~ soil colour ~ wind direction only | Factors. | Three main.
+P Greenhouse growers add CO₂ to… | increase photosynthesis | reduce yield ~ cool plants ~ kill pests only | Applications. | Raise rate.
+P Chromatography of leaf pigments separates… | chlorophylls and carotenoids | proteins ~ DNA ~ starch | Practical. | Pigments.
+Q The Calvin cycle needs ATP and… | reduced NADP | oxygen ~ glucose ~ lactate | Light-independent stage.
+Q RuBP is regenerated using… | ATP | NADPH only ~ oxygen ~ water | Phosphorylation.
+Q In low light, the limiting factor is… | light intensity | CO₂ ~ temperature ~ water only | Not enough light.
+Q The stroma is the site of… | the Calvin cycle | the light-dependent reaction ~ glycolysis ~ photolysis | Fluid of the chloroplast.
+Q Photorespiration occurs when rubisco binds… | oxygen instead of CO₂ | glucose ~ water ~ nitrogen | Wasteful process.
+Q The Rf value in chromatography = | distance moved by pigment ÷ distance moved by solvent | solvent ÷ pigment ~ pigment × solvent ~ pigment − solvent | Ratio.
+Q Accessory pigments… | absorb wavelengths chlorophyll a cannot | block photosynthesis ~ store starch ~ make glucose | Broaden absorption.
+Q Water's role in non-cyclic photophosphorylation is to… | replace electrons lost by photosystem II | fix CO₂ ~ make RuBP ~ carry ATP | Photolysis supplies electrons.
+# respiration
+P Glycolysis converts glucose to… | two pyruvate | lactate directly ~ acetyl CoA ~ CO₂ only | Glycolysis. | Pyruvate.
+P The net ATP gain from glycolysis is… | 2 ATP | 38 ATP ~ 4 ATP ~ 0 ATP | Glycolysis. | Net 2.
+P Oxidative phosphorylation occurs on the… | inner mitochondrial membrane (cristae) | outer membrane ~ matrix ~ cytoplasm | Location. | Cristae.
+P The final electron acceptor in aerobic respiration is… | oxygen | NAD ~ carbon dioxide ~ glucose | ETC. | O₂.
+P Lactate fermentation regenerates… | NAD | ATP directly ~ glucose ~ oxygen | Anaerobic. | NAD.
+P The link reaction occurs in the… | mitochondrial matrix | cytoplasm ~ cristae ~ nucleus | Location. | Matrix.
+P RQ = | CO₂ produced ÷ O₂ consumed | O₂ ÷ CO₂ ~ CO₂ × O₂ ~ ATP ÷ O₂ | Formula. | RQ.
+P An RQ of 1.0 suggests the substrate is… | carbohydrate | lipid ~ protein ~ nucleic acid | RQ. | Glucose.
+P Respirometers measure… | oxygen uptake | sugar levels ~ light intensity ~ blood pressure | Practical. | O₂ use.
+P Decarboxylation releases… | CO₂ | O₂ ~ H₂O ~ glucose | Krebs. | CO₂.
+Q One turn of the Krebs cycle releases how many CO₂ molecules? | 2 | 1 ~ 3 ~ 6 | Two decarboxylations per acetyl group.
+Q Anaerobic respiration in yeast produces ethanol and… | CO₂ | lactate ~ oxygen ~ water | Alcoholic fermentation.
+Q Cyanide stops respiration by… | inhibiting the electron transport chain | speeding up glycolysis ~ adding oxygen ~ making ATP | Blocks cytochrome oxidase.
+Q An RQ of about 0.9 suggests the substrate is… | protein | carbohydrate ~ lipid ~ pure glucose | Typical protein value.
+Q Glycolysis does not require… | oxygen | ATP to start ~ enzymes ~ glucose | Anaerobic stage.
+Q Reduced NAD carries… | hydrogen (electrons) to the ETC | oxygen ~ CO₂ ~ glucose | Electron carrier.
+Q Oxygen debt is repaid by… | oxidising lactate after exercise | storing more lactate ~ stopping breathing ~ making glucose in muscles | Excess post-exercise O₂.
+Q The approximate theoretical ATP yield per glucose in aerobic respiration is… | about 32–38 ATP | 2 ATP ~ 4 ATP ~ 100 ATP | Mostly from oxidative phosphorylation.
+# nervous-coordination-and-muscles
+P A motor neurone carries impulses from the CNS to… | effectors | receptors ~ the brain only ~ sensory neurones | Neurones. | Muscles/glands.
+P Repolarisation is caused by… | K⁺ ions moving out | Na⁺ ions moving in ~ Ca²⁺ entering ~ Cl⁻ leaving | Action potential. | K⁺ out.
+P The refractory period ensures impulses… | travel in one direction | travel backwards ~ stop immediately ~ double in speed | Action potential. | One-way.
+P An action potential is… | all-or-nothing | graded ~ always weak ~ random size | Properties. | Threshold.
+P Myelin increases impulse speed by… | saltatory conduction | slowing ions ~ adding synapses ~ blocking nodes | Myelin. | Jumping.
+P At a synapse, neurotransmitters cross the… | synaptic cleft | axon ~ myelin sheath ~ dendrite core | Synapses. | Gap.
+P A sarcomere shortens when… | actin slides over myosin | myosin breaks down ~ actin lengthens ~ ATP is absent | Muscle. | Sliding filament.
+P ATP is needed in muscle contraction for… | detaching myosin heads from actin | making calcium ~ building bones ~ storing glycogen only | Muscle. | Cross-bridge cycling.
+P The neuromuscular junction is a synapse between… | a motor neurone and a muscle fibre | two sensory neurones ~ a receptor and the brain ~ two muscle fibres | Junctions. | Neurone–muscle.
+P The sodium–potassium pump moves… | 3 Na⁺ out and 2 K⁺ in | 2 Na⁺ out and 3 K⁺ in ~ Na⁺ in only ~ K⁺ out only | Resting potential. | 3:2.
+Q The threshold potential is about… | −55 mV | +40 mV ~ −90 mV ~ 0 mV | Point of firing.
+Q The peak of an action potential is about… | +40 mV | −70 mV ~ −55 mV ~ 0 mV | Depolarised.
+Q Calcium ions enter the presynaptic knob, causing… | vesicles to release neurotransmitter | myelin to form ~ impulses to stop ~ potassium to enter | Exocytosis trigger.
+Q Tropomyosin blocks… | myosin-binding sites on actin | ATP ~ sodium channels ~ calcium pumps | Regulates contraction.
+Q Wider axons conduct impulses… | faster | slower ~ at the same speed ~ only backwards | Less resistance.
+Q Summation at synapses can be… | spatial or temporal | only spatial ~ only random ~ impossible | Combining inputs.
+Q Inhibitory synapses cause… | hyperpolarisation | depolarisation ~ muscle contraction ~ more Na⁺ entry | Harder to fire.
+Q Slow-twitch muscle fibres are adapted for… | endurance | short bursts of power ~ no respiration ~ storing calcium only | Aerobic, many mitochondria.
+# homeostasis-and-hormones
+P Homeostasis is… | maintaining a constant internal environment | changing body temperature randomly ~ digestion ~ reproduction | Definition. | Stability.
+P Negative feedback… | reverses a change back towards normal | amplifies a change ~ has no effect ~ stops all hormones | Control. | Corrective.
+P Glucagon is released when blood glucose is… | low | high ~ normal ~ zero only | Glucose control. | Low.
+P Insulin causes… | glucose uptake by cells and glycogenesis | glycogen breakdown ~ higher blood glucose ~ fat breakdown only | Glucose control. | Lowers glucose.
+P ADH increases the permeability of the… | collecting ducts to water | glomerulus ~ Bowman's capsule ~ ureter | Kidneys. | Aquaporins.
+P Selective reabsorption of glucose occurs in the… | proximal convoluted tubule | loop of Henle only ~ collecting duct ~ bladder | Kidneys. | PCT.
+P Type 1 diabetes is caused by… | failure to produce insulin | too much insulin ~ resistance to glucagon ~ eating sugar only | Diabetes. | No insulin.
+P Vasodilation in skin helps to… | lose heat | gain heat ~ store water ~ make sweat stop | Thermoregulation. | Heat loss.
+P The loop of Henle creates… | a high solute concentration in the medulla | urine directly ~ glucose ~ red blood cells | Kidneys. | Concentration gradient.
+P Adrenaline is secreted by the… | adrenal glands | pancreas ~ pituitary ~ thyroid | Hormones. | Adrenals.
+Q Glycogenesis is the conversion of… | glucose to glycogen | glycogen to glucose ~ fats to glucose ~ protein to fat | Storage.
+Q Gluconeogenesis makes glucose from… | non-carbohydrate sources | glycogen ~ starch ~ cellulose | E.g. amino acids.
+Q Type 2 diabetes is often linked to… | insulin resistance | lack of glucagon ~ excess ADH ~ low adrenaline | Cells don't respond.
+Q Dehydration causes ADH release to… | increase | decrease ~ stop ~ stay the same | Conserve water.
+Q Shivering helps to… | generate heat | lose heat ~ reduce metabolism ~ sweat more | Muscle contraction.
+Q Insulin is produced by which cells of the islets of Langerhans? | β cells | α cells ~ δ cells only ~ liver cells | Pancreatic β cells.
+Q The glomerular filtrate does not normally contain… | blood cells and large proteins | glucose ~ water ~ urea | Too big to filter.
+Q Positive feedback is seen in… | oxytocin during childbirth | blood glucose control ~ temperature control ~ water balance | Amplifies change.
+# protein-synthesis-and-gene-expression
+P RNA polymerase… | makes mRNA from a DNA template | joins amino acids ~ unwinds proteins ~ cuts introns | Transcription. | Enzyme.
+P Translation occurs on… | ribosomes in the cytoplasm | the nucleus membrane only ~ mitochondria only ~ the Golgi | Location. | Ribosomes.
+P An anticodon is found on… | tRNA | mRNA ~ DNA ~ rRNA only | tRNA. | Complementary to codon.
+P Exons are… | coding regions of genes | removed during splicing ~ non-coding always ~ found only in bacteria | Genes. | Expressed.
+P A substitution mutation may be silent because… | the code is degenerate | all codons code for one amino acid ~ DNA has no code ~ proteins never change | Mutations. | Same amino acid.
+P Stop codons… | end translation | start transcription ~ code for methionine ~ bind ribosomes only | Code. | Terminate.
+P Transcription factors… | control whether genes are transcribed | translate mRNA ~ make ribosomes ~ digest proteins | Gene regulation. | Switch genes.
+P The lac operon in bacteria is switched on by… | lactose | glucose ~ ATP ~ oxygen | Gene regulation. | Inducer.
+P Epigenetic changes include… | DNA methylation | base substitution ~ chromosome deletion ~ new alleles | Regulation. | Methylation.
+P Peptide bonds in translation are formed by… | the ribosome | tRNA alone ~ DNA polymerase ~ RNA polymerase | Translation. | Peptidyl transferase.
+Q Introns are removed from… | pre-mRNA | DNA permanently ~ proteins ~ tRNA only | Splicing.
+Q The universal code means… | the same codons code for the same amino acids in almost all organisms | each species has a different code ~ codes change daily ~ only humans have DNA | Shared code.
+Q A frameshift mutation changes… | every codon after it | only one codon ~ no codons ~ the start codon only | Shifts the reading frame.
+Q Stem cells are… | undifferentiated cells that can divide | fully specialised cells ~ dead cells ~ red blood cells | Potential to differentiate.
+Q The non-overlapping code means… | each base is part of only one codon | bases are shared between codons ~ codons overlap by two ~ there is no code | Read in triplets.
+Q Increased methylation of a gene usually… | silences it | activates it ~ deletes it ~ duplicates it | Methylation blocks transcription.
+Q Oestrogen affects gene expression by… | binding a receptor that acts as a transcription factor | cutting DNA ~ making ribosomes ~ blocking mitosis | Steroid hormone action.
+Q Totipotent cells can become… | any cell including placental cells | only blood cells ~ only nerve cells ~ no cells | Early embryo cells.
+# inheritance-and-genetic-crosses
+P Codominance means… | both alleles are expressed in the heterozygote | one allele masks another ~ neither is expressed ~ alleles blend | Inheritance. | Both shown.
+P Sex-linked genes are usually carried on the… | X chromosome | Y chromosome only ~ autosomes ~ mitochondria | Sex linkage. | X.
+P A carrier female for haemophilia has genotype… | XᴴXʰ | XʰXʰ ~ XᴴY ~ XʰY | Sex linkage. | Heterozygous.
+P A cross AaBb × aabb gives the ratio… | 1 : 1 : 1 : 1 | 9 : 3 : 3 : 1 ~ 3 : 1 ~ all the same | Dihybrid. | Test cross.
+P Multiple alleles exist for… | ABO blood groups | sex determination ~ haemophilia only ~ eye number | Inheritance. | Three alleles.
+P Linked genes are… | on the same chromosome | on different chromosomes ~ in mitochondria ~ in plasmids only | Linkage. | Same chromosome.
+P Linkage reduces… | the number of recombinant offspring | dominance ~ mutation ~ the number of chromosomes | Linkage. | Fewer recombinants.
+P Epistasis is when… | one gene affects the expression of another | two alleles are codominant ~ genes are linked ~ a gene mutates | Interaction. | Masking.
+P Expected χ² frequencies come from… | the predicted ratio | the observed data only ~ random guesses ~ the mean | Statistics. | Theory.
+P A child with blood group O has parents who could be… | A and B (both heterozygous) | AB and AB ~ AB and O ~ AA and BB | ABO. | IᴬIᴼ × IᴮIᴼ.
+Q A cross between a carrier woman and a normal man for a sex-linked recessive gives affected… | half of the sons | all daughters ~ no children ~ all sons | XᴴXʰ × XᴴY.
+Q The genotype IᴬIᴮ gives blood group… | AB | A ~ B ~ O | Codominance.
+Q A man can pass an X-linked allele to… | his daughters only | his sons only ~ both sons and daughters ~ nobody | Sons get his Y.
+Q Recombinant offspring arise from… | crossing over | mitosis ~ independent assortment only ~ mutation only | Exchange between linked genes.
+Q The χ² formula is… | Σ(O − E)²/E | Σ(O − E)/E ~ Σ(O + E)²/O ~ (O − E)² | Chi-squared.
+Q Red × white snapdragons give pink offspring. This shows… | incomplete dominance (or codominance) | complete dominance ~ epistasis ~ sex linkage | Intermediate phenotype.
+Q Degrees of freedom for 3 phenotype classes is… | 2 | 3 ~ 1 ~ 4 | n − 1.
+Q Autosomal genes are found on… | non-sex chromosomes | the X chromosome ~ the Y chromosome ~ plasmids | Autosomes.
+# population-genetics-and-speciation
+P The Hardy–Weinberg equation is… | p² + 2pq + q² = 1 | p + q = 2 ~ p² + q² = 1 ~ 2p + 2q = 1 | Equation. | Genotypes.
+P p + q = | 1 | 2 ~ 0 ~ p² | Alleles. | Allele frequencies.
+P If q² = 0.09, q = | 0.3 | 0.09 ~ 0.81 ~ 0.03 | Square root. | √0.09.
+P Hardy–Weinberg assumes… | no mutation, migration or selection and random mating | strong selection ~ small populations ~ frequent migration | Assumptions. | Equilibrium.
+P Genetic drift has the greatest effect in… | small populations | large populations ~ all populations equally ~ no populations | Drift. | Small.
+P The founder effect occurs when… | a few individuals start a new population | a population grows large ~ mutations stop ~ species merge | Drift. | Founders.
+P Directional selection favours… | one extreme phenotype | the average ~ both extremes ~ no phenotype | Selection. | One extreme.
+P Disruptive selection favours… | both extremes | the average ~ one extreme ~ no phenotype | Selection. | Both ends.
+P Sympatric speciation occurs… | without geographical separation | only with mountains between ~ only on islands ~ never | Speciation. | Same area.
+P A gene pool is… | all the alleles in a population | one organism's genes ~ a single gene ~ a chromosome | Terms. | All alleles.
+Q If p = 0.6, q = | 0.4 | 0.6 ~ 0.36 ~ 1.6 | 1 − 0.6.
+Q If p = 0.7 and q = 0.3, the frequency of heterozygotes is… | 0.42 | 0.21 ~ 0.49 ~ 0.09 | 2 × 0.7 × 0.3.
+Q If q = 0.2, the frequency of homozygous recessive individuals is… | 0.04 | 0.2 ~ 0.4 ~ 0.64 | q².
+Q Stabilising selection reduces… | variation around the mean | the mean ~ population size only ~ mutation rate | Narrows the range.
+Q The bottleneck effect follows… | a sharp reduction in population size | rapid growth ~ migration in ~ random mating | Loss of diversity.
+Q Reproductive isolation through different mating seasons is… | temporal isolation | geographical isolation ~ mechanical isolation ~ behavioural isolation | Timing.
+Q Gene flow between populations… | reduces differences between them | increases speciation always ~ stops evolution ~ only affects plants | Mixing alleles.
+Q Allopatric speciation requires… | geographical separation | the same habitat ~ random mating ~ no mutation | Physical barrier.
+# gene-technology
+P PCR is used to… | amplify DNA | cut DNA ~ translate proteins ~ sequence amino acids | PCR. | Copies.
+P The PCR denaturation step is at about… | 95 °C | 55 °C ~ 72 °C ~ 37 °C | PCR. | Separate strands.
+P Primers in PCR… | bind to the start of the target sequence | cut DNA ~ join fragments ~ stain DNA | PCR. | Start points.
+P Sticky ends are produced by… | restriction enzymes | DNA ligase ~ PCR primers ~ RNA polymerase | Recombinant DNA. | Overhangs.
+P DNA ligase in genetic engineering… | joins the gene into the vector | cuts DNA ~ amplifies DNA ~ separates fragments | Recombinant DNA. | Joins.
+P A vector carries… | a gene into a host cell | proteins into cells ~ viruses out of cells ~ antibodies | Recombinant DNA. | Delivery.
+P Reverse transcriptase makes… | DNA from mRNA | mRNA from DNA ~ proteins from DNA ~ RNA from protein | Enzymes. | cDNA.
+P Genetic fingerprinting relies on… | variable number tandem repeats (VNTRs) | identical DNA in all people ~ protein shapes ~ blood groups only | Fingerprinting. | VNTRs.
+P DNA moves towards the… | positive electrode in electrophoresis | negative electrode ~ middle ~ top only | Electrophoresis. | Anode.
+P Gene therapy aims to… | treat genetic disorders by adding functional genes | clone animals ~ make vaccines only ~ remove all genes | Applications. | Treat disorders.
+Q The PCR annealing step is at about… | 55 °C | 95 °C ~ 72 °C ~ 100 °C | Primers bind.
+Q The PCR extension step is at about… | 72 °C | 55 °C ~ 95 °C ~ 37 °C | Taq builds strands.
+Q DNA is negatively charged because of its… | phosphate groups | bases ~ sugars ~ hydrogen bonds | Phosphates.
+Q Marker genes such as antibiotic resistance help to… | identify transformed cells | cut DNA ~ make primers ~ kill hosts | Selection.
+Q CRISPR-Cas9 uses guide RNA to… | target a specific DNA sequence | make proteins ~ copy DNA ~ break down lipids | Precise editing.
+Q Golden rice was engineered to produce… | beta-carotene | insulin ~ insecticide ~ antibodies | Vitamin A precursor.
+Q Recombinant human insulin is produced by… | genetically modified bacteria | pig pancreas only ~ plant leaves only ~ chemical synthesis only | GM bacteria.
+Q DNA sequencing determines… | the order of bases | the number of chromosomes ~ protein shape ~ cell size | Base sequence.
+# biodiversity-and-classification
+P The three domains are… | Bacteria, Archaea and Eukarya | Plants, Animals and Fungi ~ Prokaryotae and Protoctista only ~ Viruses, Bacteria and Fungi | Classification. | Domains.
+P Species richness is… | the number of different species | the number of individuals ~ the area of habitat ~ the mass of organisms | Biodiversity. | Count of species.
+P Species evenness describes… | how equal the population sizes are | the number of species ~ the habitat size ~ genetic variation only | Biodiversity. | Balance.
+P Genetic diversity is… | the variety of alleles within a species | the number of habitats ~ the number of species ~ the climate | Biodiversity. | Alleles.
+P In situ conservation protects species… | in their natural habitat | in zoos ~ in seed banks ~ in labs | Conservation. | On site.
+P Ex situ conservation includes… | zoos and botanic gardens | national parks ~ marine reserves ~ wildlife corridors | Conservation. | Off site.
+P The binomial name is written… | with genus capitalised and in italics | all in capitals ~ species first ~ without italics always | Naming. | Homo sapiens.
+P Phylogeny is the… | evolutionary history of organisms | classification by size ~ study of fossils only ~ naming of plants | Classification. | Relationships.
+P CITES regulates… | international trade in endangered species | fishing quotas only ~ oil drilling ~ forest fires | Agreements. | Trade.
+P A species is a group that can… | interbreed to produce fertile offspring | live in the same place ~ look similar only ~ eat the same food | Definition. | Fertile offspring.
+Q Which rank comes directly below phylum? | class | order ~ family ~ kingdom | Phylum, then class.
+Q Simpson's index of 0.9 indicates… | high diversity | low diversity ~ no species ~ one dominant species only | Close to 1.
+Q Sapiens in Homo sapiens is the… | species | genus ~ family ~ order | Second name.
+Q Old Oyo National Park is an example of… | in situ conservation | ex situ conservation ~ seed banking ~ captive breeding | Natural habitat.
+Q Deforestation reduces biodiversity by… | destroying habitats | creating habitats ~ increasing species ~ adding nutrients | Habitat loss.
+Q Comparing DNA sequences helps to… | determine evolutionary relationships | measure population size ~ count species ~ find rainfall | Molecular phylogeny.
+Q Captive breeding programmes aim to… | increase numbers of endangered species | reduce species ~ make new species ~ remove animals from the wild permanently | Boost populations.
+Q Hotspots of biodiversity have… | many endemic species under threat | few species ~ no plants ~ only deserts | High diversity, high threat.

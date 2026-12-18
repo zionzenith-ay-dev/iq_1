@@ -1,0 +1,12 @@
+# IQSkool — secret scanning (gitleaks, run in CI on every push: .github/workflows/ci.yml). Default rules plus a narrow
+# allowlist for values that only look like keys. Never allowlist a real secret: rotate it (docs/runbooks/rotate-secrets.md).
+# docs/security-qa-checklist.md SQ-C19, SQ-V04
+title = "IQSkool gitleaks config"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Migration checksums in the generated upgrade script (file names that contain token, key or credential)"
+regexTarget = "match"
+regexes = ['''sha256=[0-9a-f]{64}''']

@@ -1,0 +1,456 @@
+# sets-and-logic
+P n(A) = 15, n(B) = 10, n(A ∪ B) = 20. Find n(A ∩ B). | 5 | 25 ~ 10 ~ 45 | Use n(A ∪ B) = n(A) + n(B) − n(A ∩ B). | 15 + 10 − 20 = 5.
+P How many proper subsets has a set of 3 elements? | 7 | 8 ~ 6 ~ 3 | Proper excludes the set itself. | 2³ − 1 = 7.
+P The converse of p → q is… | q → p | ¬p → ¬q ~ ¬q → ¬p ~ p ∧ q | Swap. | Converse swaps.
+P The inverse of p → q is… | ¬p → ¬q | q → p ~ ¬q → ¬p ~ p ∨ q | Negate both. | Inverse negates.
+P p ∨ q is false only when… | both p and q are false | both are true ~ p is true ~ q is true | Disjunction. | Both false.
+P ¬(p ∧ q) is equivalent to… | ¬p ∨ ¬q | ¬p ∧ ¬q ~ p ∨ q ~ p → q | De Morgan. | Swap ∧ to ∨.
+P A' ∩ B' equals… | (A ∪ B)' | (A ∩ B)' ~ A ∪ B ~ A − B | De Morgan for sets. | Complement of union.
+P A truth table for 3 statements has how many rows? | 8 | 6 ~ 3 ~ 9 | 2ⁿ. | 2³ = 8.
+P If U = {1,…,10} and A = {even numbers}, n(A') = | 5 | 10 ~ 4 ~ 6 | Complement. | Odd numbers.
+P A statement that is always true is a… | tautology | contradiction ~ contingency ~ converse | Logic. | Always true.
+Q A statement that is always false is a… | contradiction | tautology ~ converse ~ biconditional | Never true.
+Q p ↔ q is true when… | p and q have the same truth value | only p is true ~ only q is true ~ never | Biconditional.
+Q In a class of 40, 25 take Physics, 20 take Chemistry and 8 take neither. How many take both? | 13 | 5 ~ 12 ~ 17 | 32 take at least one: 25 + 20 − 32 = 13.
+Q ¬(p ∨ q) is equivalent to… | ¬p ∧ ¬q | ¬p ∨ ¬q ~ p ∧ q ~ q → p | De Morgan.
+Q The number of subsets of the empty set is… | 1 | 0 ~ 2 ~ infinite | Only ∅ itself.
+Q If p is true and q is false, p → q is… | false | true ~ undefined ~ both | True implies false is false.
+Q (A ∩ B)' equals… | A' ∪ B' | A' ∩ B' ~ A ∪ B ~ A ∩ B | De Morgan.
+Q A set with 5 elements has how many subsets with exactly 2 elements? | 10 | 5 ~ 20 ~ 32 | ⁵C₂ = 10.
+# functions
+P If f(x) = 3x − 2, f(4) = | 10 | 12 ~ 14 ~ 6 | Substitute. | 12 − 2.
+P If f(x) = x² and g(x) = x + 3, fg(1) = | 16 | 4 ~ 10 ~ 7 | g first. | g(1) = 4; 4² = 16.
+P The inverse of f(x) = 3x + 1 is… | (x − 1)/3 | 3x − 1 ~ (x + 1)/3 ~ 1/(3x + 1) | Swap and solve. | y = 3x + 1.
+P f(x) = 1/(x − 2) is undefined at x = | 2 | 0 ~ −2 ~ 1 | Denominator zero. | x = 2.
+P The range of f(x) = x² for real x is… | y ≥ 0 | all real numbers ~ y > 0 ~ y ≤ 0 | Squares. | Non-negative.
+P A function is one-to-one if… | different inputs give different outputs | every output has two inputs ~ it is a parabola ~ it has no domain | Definition. | Injective.
+P If f(x) = 2x and g(x) = x − 5, gf(4) = | 3 | −2 ~ 8 ~ −6 | f first. | 8 − 5.
+P f⁻¹(f(x)) = | x | f(x) ~ 1 ~ 0 | Inverse undoes. | Identity.
+P If f(x) = (2x + 1)/(x − 3), the value excluded from the domain is… | 3 | −½ ~ 0 ~ 1 | Denominator. | x ≠ 3.
+P The graph of y = f⁻¹(x) is the reflection of y = f(x) in… | y = x | the x-axis ~ the y-axis ~ the origin | Graphs. | Mirror line.
+Q If f(x) = 5 − x, f(−2) = | 7 | 3 ~ −7 ~ −3 | 5 + 2.
+Q If f(x) = x + 2 and g(x) = x², gf(3) = | 25 | 11 ~ 9 ~ 13 | f(3) = 5; 5² = 25.
+Q The inverse of f(x) = 2x − 7 is… | (x + 7)/2 | (x − 7)/2 ~ 2x + 7 ~ 7 − 2x | Swap x and y.
+Q f(x) = √(x − 1) is defined for… | x ≥ 1 | x > 0 ~ all x ~ x ≤ 1 | Square root needs ≥ 0.
+Q The output set of a function is its… | range | domain ~ inverse ~ composite | Range.
+Q If f(x) = x³, f⁻¹(8) = | 2 | 512 ~ 4 ~ 24 | Cube root of 8.
+Q If f(x) = 4x and f(a) = 20, a = | 5 | 80 ~ 16 ~ 24 | 4a = 20.
+Q If f(x) = x² − 1, f(f(1)) = | −1 | 0 ~ 1 ~ 3 | f(1) = 0; f(0) = −1.
+# polynomials
+P The remainder when x³ − 2x + 4 is divided by (x − 1) is… | 3 | 5 ~ 1 ~ 7 | P(1). | 1 − 2 + 4.
+P If (x − 3) is a factor of x² − 5x + k, k = | 6 | 3 ~ −6 ~ 15 | P(3) = 0. | 9 − 15 + k = 0.
+P For 3x² + 9x − 2 = 0, the sum of the roots is… | −3 | 3 ~ −2/3 ~ 9 | −b/a. | −9/3.
+P For 4x² − 7x + 8 = 0, the product of the roots is… | 2 | −2 ~ 7/4 ~ 8 | c/a. | 8/4.
+P If the roots are 2 and 5, the quadratic is… | x² − 7x + 10 = 0 | x² + 7x + 10 = 0 ~ x² − 10x + 7 = 0 ~ x² − 3x − 10 = 0 | Sum and product. | Sum 7, product 10.
+P The discriminant of ax² + bx + c is… | b² − 4ac | b² + 4ac ~ 4ac − b² ~ −b/2a | Formula. | b² − 4ac.
+P If b² − 4ac = 0, the roots are… | real and equal | real and distinct ~ complex ~ zero always | Discriminant. | Equal.
+P The degree of 2x⁴ − x + 1 is… | 4 | 2 ~ 1 ~ 3 | Highest power. | 4.
+P If α and β are roots of x² − 3x + 1 = 0, α² + β² = | 7 | 9 ~ 11 ~ 1 | (α + β)² − 2αβ. | 9 − 2.
+P The remainder when P(x) is divided by (2x − 1) is… | P(½) | P(1) ~ P(2) ~ P(−½) | Root of divisor. | x = ½.
+Q The remainder when 2x² + x − 5 is divided by (x + 2) is… | 1 | −11 ~ 5 ~ −1 | P(−2) = 8 − 2 − 5.
+Q For x² + 4x − 12 = 0, the product of the roots is… | −12 | 12 ~ −4 ~ 4 | c/a.
+Q For 2x² − 8x + 1 = 0, the sum of the roots is… | 4 | −4 ~ 8 ~ ½ | −b/a = 8/2.
+Q If b² − 4ac > 0, the roots are… | real and distinct | equal ~ complex ~ none | Positive discriminant.
+Q The discriminant of x² − 6x + 9 is… | 0 | 36 ~ −36 ~ 72 | 36 − 36.
+Q The quadratic with roots −1 and 4 is… | x² − 3x − 4 = 0 | x² + 3x − 4 = 0 ~ x² − 4x − 1 = 0 ~ x² + 3x + 4 = 0 | Sum 3, product −4.
+Q If α + β = 5 and αβ = 3, then 1/α + 1/β = | 5/3 | 3/5 ~ 15 ~ 8 | (α + β)/αβ.
+Q If (x + 2) is a factor of x² + kx + 6, k = | 5 | −5 ~ 3 ~ 6 | 4 − 2k + 6 = 0.
+# matrices-and-determinants
+P det [3 1; 2 4] = | 10 | 14 ~ 12 ~ 2 | ad − bc. | 12 − 2.
+P [1 2; 3 4] + [2 0; 1 1] = | [3 2; 4 5] | [2 0; 3 4] ~ [3 2; 2 3] ~ [1 2; 4 5] | Add entries. | Element-wise.
+P 2 × [1 3; 0 2] = | [2 6; 0 4] | [3 5; 2 4] ~ [2 3; 0 2] ~ [1 6; 0 4] | Scalar. | Double each.
+P A 3×2 matrix times a 2×5 matrix has order… | 3×5 | 2×2 ~ 5×3 ~ 3×2 | Outer dimensions. | 3 × 5.
+P The identity matrix of order 2 is… | [1 0; 0 1] | [0 1; 1 0] ~ [1 1; 1 1] ~ [0 0; 0 0] | Identity. | Diagonal ones.
+P [k 2; 3 6] is singular when k = | 1 | 2 ~ 3 ~ 6 | det 0. | 6k − 6 = 0.
+P The inverse of [a b; c d] is… | (1/(ad − bc)) [d −b; −c a] | [d b; c a] ~ [a −b; −c d] ~ (ad − bc)[a b; c d] | Formula. | Swap, negate, divide.
+P The transpose of [1 2; 3 4] is… | [1 3; 2 4] | [4 3; 2 1] ~ [2 1; 4 3] ~ [1 2; 3 4] | Swap rows and columns. | Transpose.
+P [2 0; 0 3][1; 4] = | [2; 12] | [3; 7] ~ [8; 3] ~ [2; 3] | Row × column. | 2, 12.
+P det of the identity matrix is… | 1 | 0 ~ 2 ~ −1 | Determinant. | 1.
+Q det [5 2; 3 1] = | −1 | 11 ~ 1 ~ −11 | 5 − 6.
+Q [1 2; 0 1][3; 1] = | [5; 1] | [3; 1] ~ [4; 2] ~ [3; 2] | 3 + 2, 0 + 1.
+Q The inverse of [2 1; 1 1] is… | [1 −1; −1 2] | [1 1; 1 2] ~ [2 −1; −1 1] ~ [−1 1; 1 −2] | det = 1; swap and negate.
+Q [3 6; 1 x] is singular when x = | 2 | 3 ~ 6 ~ 1 | 3x − 6 = 0.
+Q To solve AX = B, X = | A⁻¹B | BA⁻¹ ~ AB ~ A − B | Premultiply by A⁻¹.
+Q A matrix with 4 rows and 2 columns has order… | 4 × 2 | 2 × 4 ~ 8 ~ 6 | Rows × columns.
+Q det [2 3; 4 6] = | 0 | 24 ~ 12 ~ −24 | 12 − 12.
+Q For square matrices, (AB)⁻¹ = | B⁻¹A⁻¹ | A⁻¹B⁻¹ ~ AB ~ BA | Reverse order.
+# vectors
+P |3i + 4j| = | 5 | 7 ~ 25 ~ 1 | Pythagoras. | √25.
+P If a = 2i + j and b = i − 3j, a + b = | 3i − 2j | i + 4j ~ 3i + 4j ~ 2i − 3j | Add components. | 3, −2.
+P (i + 2j) · (3i + j) = | 5 | 7 ~ 3 ~ 6 | Multiply and add. | 3 + 2.
+P The unit vector in the direction of 3i + 4j is… | (3i + 4j)/5 | 3i + 4j ~ (4i + 3j)/5 ~ (3i + 4j)/7 | Divide by magnitude. | Magnitude 5.
+P If OP = 4i + 2j and OQ = i + 6j, PQ = | −3i + 4j | 3i − 4j ~ 5i + 8j ~ −3i − 4j | OQ − OP. | −3, 4.
+P If a · b = 0 (both non-zero), a and b are… | perpendicular | parallel ~ equal ~ opposite | Dot product. | 90°.
+P 3(2i − j) = | 6i − 3j | 5i − j ~ 6i − j ~ 2i − 3j | Scalar multiple. | Multiply each.
+P a · b = |a||b| cos θ is used to find… | the angle between vectors | the area of a circle ~ the sum of vectors ~ a matrix inverse | Dot product. | Angle.
+P Vectors 2i + 4j and i + 2j are… | parallel | perpendicular ~ equal ~ unit vectors | One is a multiple of the other. | Parallel.
+P The position vector of the midpoint of A(2, 4) and B(6, 8) is… | 4i + 6j | 8i + 12j ~ 2i + 2j ~ 3i + 4j | Average. | (4, 6).
+Q |5i − 12j| = | 13 | 17 ~ 7 ~ 169 | √(25 + 144).
+Q (3i − 2j) · (2i + 5j) = | −4 | 16 ~ 4 ~ −16 | 6 − 10.
+Q If OA = 3i + j and OB = 7i + 4j, |AB| = | 5 | 7 ~ 25 ~ 11 | AB = 4i + 3j.
+Q ki + 2j is perpendicular to 4i − 2j when k = | 1 | −1 ~ 2 ~ 4 | 4k − 4 = 0.
+Q 2i + 6j is parallel to i + mj when m = | 3 | 6 ~ 2 ~ ½ | Ratio 2:6 = 1:3.
+Q The zero vector has magnitude… | 0 | 1 ~ undefined ~ infinity | No length.
+Q a − b where a = 5i + 2j and b = 2i − j is… | 3i + 3j | 3i + j ~ 7i + j ~ 3i − 3j | Subtract components.
+Q The angle between i and j is… | 90° | 0° ~ 45° ~ 180° | Perpendicular unit vectors.
+# calculus
+P If y = 5x², dy/dx = | 10x | 5x ~ 10x² ~ 2x | Power rule. | 2 × 5x.
+P If y = 7, dy/dx = | 0 | 7 ~ 1 ~ 7x | Constant. | Zero.
+P The gradient of y = x³ at x = 1 is… | 3 | 1 ~ 6 ~ 9 | 3x². | 3(1).
+P ∫ 4x dx = | 2x² + C | 4x² + C ~ x² + C ~ 4 + C | Power rule. | 4x²/2.
+P ∫₁² 2x dx = | 3 | 4 ~ 2 ~ 1 | [x²]. | 4 − 1.
+P y = x² − 4x has a stationary point at x = | 2 | 4 ~ −2 ~ 0 | 2x − 4 = 0. | x = 2.
+P If d²y/dx² > 0 at a stationary point, it is a… | minimum | maximum ~ point of inflexion always ~ discontinuity | Second derivative. | Minimum.
+P The area under y = 2x from x = 0 to x = 3 is… | 9 | 6 ~ 18 ~ 3 | ∫. | [x²] = 9.
+P If s = 3t², velocity at t = 2 is… | 12 | 6 ~ 24 ~ 3 | ds/dt = 6t. | 12.
+P ∫ dx = | x + C | 1 + C ~ 0 ~ C | Integrate 1. | x.
+Q If y = 2x³ − x, dy/dx = | 6x² − 1 | 6x² ~ 2x² − 1 ~ 6x − 1 | Differentiate each term.
+Q ∫ 3x² dx = | x³ + C | 3x³ + C ~ 6x + C ~ x² + C | 3x³/3.
+Q ∫₀³ 2 dx = | 6 | 2 ~ 3 ~ 0 | [2x] from 0 to 3.
+Q The gradient of y = 4x − x² at x = 1 is… | 2 | 3 ~ 4 ~ −2 | 4 − 2x.
+Q If y = x² + 2x, the stationary value of y is… | −1 | 0 ~ 1 ~ −2 | x = −1, y = 1 − 2.
+Q A maximum point has d²y/dx²… | < 0 | > 0 ~ = 0 always ~ undefined | Concave down.
+Q If v = 4t + 1, acceleration is… | 4 | 1 ~ 4t ~ 5 | dv/dt.
+Q The derivative of x⁻¹ is… | −x⁻² | x⁻² ~ −x⁰ ~ ln x | −1 · x⁻².
+# statics-and-dynamics
+P A 5 kg mass has weight (g = 10 m/s²)… | 50 N | 5 N ~ 0.5 N ~ 15 N | W = mg. | 50 N.
+P A 30 N force acts 2 m from a pivot. Its moment is… | 60 N m | 15 N m ~ 32 N m ~ 28 N m | F × d. | 60.
+P A car moves from rest with acceleration 2 m/s². Its speed after 5 s is… | 10 m/s | 7 m/s ~ 2.5 m/s ~ 25 m/s | v = u + at. | 10.
+P A force of 12 N gives a 3 kg body acceleration… | 4 m/s² | 36 m/s² ~ 9 m/s² ~ 15 m/s² | a = F/m. | 4.
+P Newton's third law states… | every action has an equal and opposite reaction | F = ma ~ a body stays at rest forever ~ momentum is lost | Laws. | Action-reaction.
+P A body moving at 10 m/s decelerates at 2 m/s². It stops after… | 5 s | 20 s ~ 2 s ~ 12 s | 0 = 10 − 2t. | 5 s.
+P Two forces 3 N and 4 N at right angles have resultant… | 5 N | 7 N ~ 1 N ~ 12 N | Pythagoras. | 5.
+P Friction always acts… | opposite to the direction of motion (or tendency) | in the direction of motion ~ upwards ~ downwards | Friction. | Opposes.
+P Impulse equals… | change in momentum | mass × speed only ~ force × distance ~ energy | Impulse. | Δp.
+P A uniform beam's weight acts at its… | midpoint | end ~ pivot always ~ quarter point | Statics. | Centre.
+Q A 10 kg body accelerates at 2 m/s². The resultant force is… | 20 N | 5 N ~ 12 N ~ 8 N | F = ma.
+Q A body starts from rest with a = 2 m/s². The distance in 4 s is… | 16 m | 8 m ~ 32 m ~ 4 m | s = ½ × 2 × 16.
+Q A 3 kg ball moving at 4 m/s has momentum… | 12 kg m/s | 7 kg m/s ~ 1.33 kg m/s ~ 24 kg m/s | p = mv.
+Q A 40 N weight sits 1 m left of a pivot. What force 2 m right balances it? | 20 N | 40 N ~ 80 N ~ 10 N | 40 × 1 = F × 2.
+Q From u = 0, a = 3 m/s², s = 6 m. v² = | 36 | 18 ~ 9 ~ 12 | v² = 2as.
+Q The coefficient of friction μ = | F/R | R/F ~ F × R ~ F + R | Limiting friction over normal reaction.
+Q Newton's first law describes… | inertia | action-reaction ~ F = ma ~ gravity only | Bodies keep their state of motion.
+Q A ball thrown up at 20 m/s (g = 10) reaches max height after… | 2 s | 20 s ~ 10 s ~ 4 s | 0 = 20 − 10t.
+# probability-distributions
+P ⁶C₂ = | 15 | 30 ~ 12 ~ 36 | ⁿCᵣ. | 6×5/2.
+P ⁵P₂ = | 20 | 10 ~ 25 ~ 60 | Permutations. | 5 × 4.
+P The number of ways to arrange 4 different books on a shelf is… | 24 | 16 ~ 4 ~ 12 | 4!. | 24.
+P A binomial with n = 10, p = 0.4 has mean… | 4 | 6 ~ 2.4 ~ 0.4 | np. | 4.
+P A binomial with n = 10, p = 0.4 has variance… | 2.4 | 4 ~ 6 ~ 1.6 | np(1 − p). | 10 × 0.4 × 0.6.
+P For a fair coin tossed 3 times, P(exactly 2 heads) = | 3/8 | 1/8 ~ 1/2 ~ 2/3 | ³C₂(½)³. | 3/8.
+P The total probability of a distribution sums to… | 1 | 0 ~ 100 ~ n | Rule. | 1.
+P Mean 40, σ = 4. The z-score of 48 is… | 2 | 8 ~ 4 ~ 1 | (x − μ)/σ. | 8/4.
+P In a normal distribution, the mean, median and mode are… | equal | all different ~ zero ~ undefined | Symmetry. | Equal.
+P The number of ways to choose 3 from 7 is… | 35 | 21 ~ 210 ~ 7 | ⁷C₃. | 35.
+Q ⁴C₄ = | 1 | 4 ~ 0 ~ 24 | Choosing all.
+Q How many arrangements of the letters of BOOK? | 12 | 24 ~ 6 ~ 4 | 4!/2!.
+Q A binomial with n = 8, p = 0.25 has mean… | 2 | 4 ~ 6 ~ 0.25 | 8 × 0.25.
+Q Mean 100, σ = 15. A z-score of −1 corresponds to… | 85 | 115 ~ 100 ~ 70 | 100 − 15.
+Q For a die thrown twice, P(two sixes) = | 1/36 | 1/6 ~ 1/12 ~ 2/36 | (1/6)².
+Q ⁷P₃ = | 210 | 35 ~ 21 ~ 343 | 7 × 6 × 5.
+Q The normal curve is… | bell-shaped and symmetrical | skewed right ~ U-shaped ~ a straight line | Bell curve.
+Q A binomial experiment needs… | a fixed number of independent trials with two outcomes | unlimited trials ~ three outcomes per trial ~ dependent trials | Conditions.
+# binary-operations
+P a * b = a + 2b. Find 5 * 1. | 7 | 11 ~ 6 ~ 12 | Substitute. | 5 + 2.
+P a * b = a² − b. Find 3 * 4. | 5 | 13 ~ 2 ~ −1 | Substitute. | 9 − 4.
+P a ∘ b = ab + a. Find 2 ∘ 3. | 8 | 6 ~ 5 ~ 9 | Substitute. | 6 + 2.
+P An operation is commutative if… | a * b = b * a | a * (b * c) = (a * b) * c ~ a * e = a ~ a * a = a | Definition. | Order doesn't matter.
+P Ordinary subtraction on integers is… | not commutative | commutative ~ associative ~ has identity 1 | Test. | 5 − 3 ≠ 3 − 5.
+P The identity element for multiplication of real numbers is… | 1 | 0 ~ −1 ~ none | Identity. | a × 1 = a.
+P The identity element for addition of real numbers is… | 0 | 1 ~ −1 ~ none | Identity. | a + 0 = a.
+P a * b = a + b + 4. The identity element is… | −4 | 4 ~ 0 ~ 1 | a + e + 4 = a. | e = −4.
+P A set is closed under an operation if… | the result is always in the set | the result is always zero ~ it has no identity ~ it is infinite | Closure. | Stays in set.
+P a * b = a + b + 4 with identity −4. The inverse of 2 is… | −10 | −6 ~ 2 ~ −2 | 2 + b + 4 = −4. | b = −10.
+Q a * b = 3a − b. Find 2 * 5. | 1 | 11 ~ −1 ~ 13 | 6 − 5.
+Q a * b = a + b − ab. Is it commutative? | Yes | No ~ Only for positive numbers ~ Only for a = b | Swapping gives the same.
+Q a * b = a + b + 1. Identity element: | −1 | 1 ~ 0 ~ 2 | a + e + 1 = a.
+Q a * b = a + b + 1 with identity −1. The inverse of 3 is… | −5 | −3 ~ −4 ~ 5 | 3 + b + 1 = −1.
+Q The odd integers are closed under… | multiplication | addition ~ subtraction ~ division | Odd × odd is odd.
+Q a * b = 2ab. Find (1 * 2) * 3. | 24 | 12 ~ 8 ~ 6 | 1 * 2 = 4; 4 * 3 = 24.
+Q Division on non-zero reals is… | not associative | associative ~ commutative ~ closed with identity 0 | (8 ÷ 4) ÷ 2 ≠ 8 ÷ (4 ÷ 2).
+Q a * b = ab. In the reals, the inverse of 4 is… | ¼ | −4 ~ 4 ~ 0 | Identity 1; 4 × ¼ = 1.
+# indices-logarithms-and-surds-advanced
+P Solve 3ˣ = 81. | 4 | 3 ~ 27 ~ 9 | Powers of 3. | 3⁴.
+P Solve 2^(2x) = 32. | 5/2 | 5 ~ 4 ~ 2 | 2x = 5. | x = 2.5.
+P log₂ 32 = | 5 | 16 ~ 4 ~ 6 | Powers of 2. | 2⁵.
+P log a + log b = | log ab | log (a + b) ~ log a × log b ~ log (a/b) | Laws. | Product.
+P log aⁿ = | n log a | log na ~ (log a)ⁿ ~ log a + n | Laws. | Power.
+P Rationalise 1/√5. | √5/5 | 5/√5 ~ √5 ~ 1/5 | Multiply by √5. | √5/5.
+P Simplify √50. | 5√2 | 25√2 ~ 2√5 ~ 10√5 | √25 × √2. | 5√2.
+P (√3 + 1)(√3 − 1) = | 2 | 4 ~ 3 ~ 1 | Difference of squares. | 3 − 1.
+P If log₄ x = 2, x = | 16 | 8 ~ 2 ~ 4 | 4². | 16.
+P Solve 4ˣ = 8. | 3/2 | 2 ~ 2/3 ~ 3 | 2^(2x) = 2³. | x = 1.5.
+Q Solve 5^(x−1) = 125. | 4 | 3 ~ 2 ~ 5 | x − 1 = 3.
+Q log₅ 125 = | 3 | 25 ~ 5 ~ 2 | 5³.
+Q Rationalise 3/(√5 − √2). | √5 + √2 | √5 − √2 ~ 3(√5 + √2) ~ (√5 + √2)/3 | Denominator becomes 3.
+Q log 8 − log 2 = | log 4 | log 6 ~ log 16 ~ 3 | log (8/2).
+Q If logₓ 27 = 3, x = | 3 | 9 ~ 27 ~ 81 | x³ = 27.
+Q Simplify √12 + √27. | 5√3 | √39 ~ 13√3 ~ 6√3 | 2√3 + 3√3.
+Q log₂ x + log₂ 4 = 5. x = | 8 | 1 ~ 16 ~ 4 | log₂ 4x = 5, 4x = 32.
+Q 8^(2/3) = | 4 | 2 ~ 16 ~ 64 | (∛8)².
+# remainder-and-factor-theorems
+P Remainder when x³ + 2 is divided by x − 2: | 10 | 6 ~ 8 ~ −6 | f(2). | 8 + 2.
+P Is (x − 1) a factor of x³ − 1? | Yes | No ~ Only if x = 0 ~ Cannot tell | f(1) = 0. | Factor.
+P If (x + 3) is a factor of x² + 2x + k, k = | −3 | 3 ~ −15 ~ 15 | f(−3) = 0. | 9 − 6 + k = 0.
+P Remainder when 3x² − 2x + 1 is divided by x + 1: | 6 | 2 ~ 0 ~ 4 | f(−1). | 3 + 2 + 1.
+P A factor of x³ − 6x² + 11x − 6 is… | x − 1 | x + 1 ~ x + 2 ~ x + 3 | Test x = 1. | 1 − 6 + 11 − 6 = 0.
+P Fully factorise x³ − x. | x(x − 1)(x + 1) | x(x² + 1) ~ (x − 1)³ ~ x²(x − 1) | Common factor then difference of squares. | x(x² − 1).
+P When f(x) is divided by (x − a) and f(a) = 0, the remainder is… | 0 | a ~ f(0) ~ 1 | Factor theorem. | Zero.
+P To find possible rational roots of x³ + 2x² − x − 2, test the factors of… | −2 | 2x² ~ x³ ~ −x | Constant term. | ±1, ±2.
+P Remainder when x⁴ − 3 is divided by x + 1: | −2 | −4 ~ 4 ~ 2 | f(−1). | 1 − 3.
+P If x² + ax − 8 has factor (x − 2), a = | 2 | −2 ~ 4 ~ 6 | 4 + 2a − 8 = 0. | a = 2.
+Q Remainder when x³ − 4x + 2 is divided by x − 3: | 17 | 13 ~ 23 ~ 11 | 27 − 12 + 2.
+Q Is (x + 2) a factor of x³ + 8? | Yes | No ~ Only when x = 2 ~ Cannot tell | f(−2) = −8 + 8 = 0.
+Q If (x − 1) is a factor of 2x³ + kx − 5, k = | 3 | −3 ~ 5 ~ 7 | 2 + k − 5 = 0.
+Q A factor of x³ − 2x² − 5x + 6 is… | x − 3 | x + 3 ~ x − 2 ~ x + 1 | 27 − 18 − 15 + 6 = 0.
+Q Remainder when 4x² + 3 is divided by 2x − 1: | 4 | 3 ~ 7 ~ 5 | f(½) = 1 + 3.
+Q The roots of (x − 2)(x + 5)(x − 1) = 0 are… | 2, −5 and 1 | −2, 5 and −1 ~ 2, 5 and 1 ~ only 2 | Set each factor to zero.
+Q Fully factorise x³ − 4x² + 4x. | x(x − 2)² | x(x − 4)(x + 1) ~ (x − 2)³ ~ x²(x − 4) | x(x² − 4x + 4).
+Q If f(x) leaves remainder 5 when divided by (x − 1), f(1) = | 5 | 0 ~ 1 ~ −5 | Remainder theorem.
+# partial-fractions
+P 3/[(x − 1)(x + 2)] = A/(x − 1) + B/(x + 2). A = | 1 | −1 ~ 3 ~ 2 | Put x = 1. | 3/3.
+P In 3/[(x − 1)(x + 2)], B = | −1 | 1 ~ 3 ~ −3 | Put x = −2. | 3/(−3).
+P 1/[x(x − 1)] = A/x + B/(x − 1). A = | −1 | 1 ~ 0 ~ 2 | Put x = 0. | 1/(−1).
+P The partial-fraction form for 1/[(x + 1)(x² + 4)] includes… | A/(x + 1) + (Bx + C)/(x² + 4) | A/(x + 1) + B/(x² + 4) ~ A/x + B ~ (Ax + B)/(x + 1) | Quadratic factor. | Linear numerator.
+P For a repeated factor (x − 3)², include… | A/(x − 3) + B/(x − 3)² | A/(x − 3) only ~ (Ax + B)/(x − 3) ~ A/(x + 3)² | Repeated. | Both powers.
+P (x² + 1)/(x² − 1) is… | improper | proper ~ a polynomial ~ zero | Degrees. | Equal degrees.
+P 5/[(x + 1)(x + 6)] = A/(x + 1) + B/(x + 6). A = | 1 | −1 ~ 5 ~ 6 | x = −1. | 5/5.
+P Partial fractions help mainly with… | integrating rational functions | solving quadratics only ~ finding matrix inverses ~ differentiating constants | Use. | Integration.
+P (2x + 3)/[(x)(x + 1)] = A/x + B/(x + 1). A = | 3 | 1 ~ −1 ~ 2 | x = 0. | 3/1.
+P In (2x + 3)/[x(x + 1)], B = | −1 | 1 ~ 3 ~ 2 | x = −1. | 1/(−1).
+Q 4/[(x − 1)(x + 1)] = A/(x − 1) + B/(x + 1). A = | 2 | −2 ~ 4 ~ 1 | x = 1: 4/2.
+Q In 4/[(x − 1)(x + 1)], B = | −2 | 2 ~ −4 ~ 1 | x = −1: 4/(−2).
+Q The form for (x + 5)/[(x − 1)(x + 2)²] has how many unknown constants? | 3 | 2 ~ 4 ~ 1 | A/(x − 1) + B/(x + 2) + C/(x + 2)².
+Q 6/[x(x − 3)] = A/x + B/(x − 3). B = | 2 | −2 ~ 3 ~ 6 | x = 3: 6/3.
+Q A proper rational function has a numerator degree… | less than the denominator's | equal to the denominator's ~ greater ~ zero always | Proper fraction.
+Q (x + 7)/[(x + 1)(x − 2)] = A/(x + 1) + B/(x − 2). B = | 3 | −2 ~ 2 ~ 9 | x = 2: 9/3.
+Q In (x + 7)/[(x + 1)(x − 2)], A = | −2 | 2 ~ 3 ~ 6 | x = −1: 6/(−3).
+Q For x³/(x² + 1), the first step is to… | divide the polynomials | substitute x = 0 ~ differentiate ~ factorise x² + 1 over the reals | Improper fractions need division.
+# binomial-expansion
+P The coefficients of (a + b)⁴ are… | 1, 4, 6, 4, 1 | 1, 3, 3, 1 ~ 1, 4, 4, 1 ~ 1, 5, 10, 10, 5, 1 | Pascal. | Row 4.
+P The number of terms in (x + y)⁹ is… | 10 | 9 ~ 8 ~ 18 | n + 1. | 10.
+P Coefficient of x² in (1 + x)⁵: | 10 | 5 ~ 20 ~ 15 | ⁵C₂. | 10.
+P (1 + x)³ = | 1 + 3x + 3x² + x³ | 1 + x³ ~ 1 + 3x + x³ ~ 3 + 3x + x² | Expand. | Pascal row 3.
+P Coefficient of x in (1 + 2x)⁵: | 10 | 5 ~ 2 ~ 32 | ⁵C₁ × 2. | 10.
+P (1 + x)ⁿ ≈ 1 + nx when… | x is small | x is large ~ n = 0 ~ x = 1 | Approximation. | Small x.
+P The 3rd term of (a + b)⁵ is… | 10a³b² | 5a⁴b ~ 10a²b³ ~ a⁵ | ⁵C₂ a³b². | r = 2.
+P Constant term of (x + 2/x)²: | 4 | 2 ~ 1 ~ 0 | Middle term. | 2 × x × 2/x.
+P The sum of coefficients of (1 + x)⁶ is… | 64 | 6 ~ 36 ~ 32 | Put x = 1. | 2⁶.
+P (1 − x)⁴ = | 1 − 4x + 6x² − 4x³ + x⁴ | 1 + 4x + 6x² + 4x³ + x⁴ ~ 1 − x⁴ ~ 1 − 4x + x² | Alternating signs. | Expand.
+Q Coefficient of x² in (1 + 2x)⁴: | 24 | 6 ~ 12 ~ 16 | ⁴C₂ × 4.
+Q The number of terms in (2 + x)⁷ is… | 8 | 7 ~ 14 ~ 9 | n + 1.
+Q (1 + x)⁻² ≈ for small x: | 1 − 2x | 1 + 2x ~ 1 − x ~ 1 + x² | 1 + (−2)x.
+Q Use (1 + x)⁵ to approximate 1.01⁵ to 2 d.p. | 1.05 | 1.01 ~ 1.10 ~ 1.50 | 1 + 5(0.01).
+Q Coefficient of x³ in (1 + x)⁶: | 20 | 15 ~ 6 ~ 30 | ⁶C₃.
+Q The middle term of (a + b)⁴ is… | 6a²b² | 4a³b ~ 4ab³ ~ a²b² | ⁴C₂.
+Q The sum of the coefficients of (2 + x)³ is… | 27 | 8 ~ 9 ~ 3 | Put x = 1: 3³.
+Q ⁿC₀ = | 1 | 0 ~ n ~ n! | Choosing none.
+# sequences-and-series-advanced
+P S∞ of 4 + 2 + 1 + … | 8 | 7 ~ 16 ~ 4 | a/(1 − r). | 4/(½).
+P Sum of the first 20 natural numbers: | 210 | 200 ~ 190 ~ 420 | n(n + 1)/2. | 20 × 21/2.
+P The nth term of an AP is… | a + (n − 1)d | arⁿ⁻¹ ~ a + nd ~ n(a + l)/2 | Formula. | AP.
+P The 6th term of the GP 2, 6, 18, … | 486 | 162 ~ 1458 ~ 54 | arⁿ⁻¹. | 2 × 3⁵.
+P 0.333… as a fraction is… | ⅓ | 3/10 ~ 33/100 ~ 3/100 | GP. | 0.3/(1 − 0.1).
+P The arithmetic mean of 6 and 14 is… | 10 | 8 ~ 20 ~ 84 | (a + b)/2. | 10.
+P A GP has S∞ only when… | |r| < 1 | r > 1 ~ r = 1 ~ r < −1 | Convergence. | |r| < 1.
+P The sum of the first 5 terms of 1, 3, 9, … | 121 | 81 ~ 243 ~ 120 | a(rⁿ − 1)/(r − 1). | (243 − 1)/2.
+P The common difference of 7, 4, 1, … is… | −3 | 3 ~ −4 ~ 4 | Subtract. | 4 − 7.
+P The 12th term of 5, 9, 13, … | 49 | 53 ~ 45 ~ 48 | a + 11d. | 5 + 44.
+Q S∞ of 9 + 3 + 1 + … | 13.5 | 13 ~ 27 ~ 12 | 9/(1 − ⅓).
+Q Sum of the first 15 terms of 1, 3, 5, … | 225 | 15 ~ 29 ~ 30 | n² for odd numbers.
+Q The 4th term of the GP 5, 10, 20, … | 40 | 30 ~ 80 ~ 35 | 5 × 2³.
+Q 0.444… as a fraction is… | 4/9 | 4/10 ~ 44/100 ~ 2/5 | 0.4/(0.9).
+Q The geometric mean of 2 and 18 is… | 6 | 10 ~ 9 ~ 36 | √36.
+Q How many terms of 3, 7, 11, … make 99 the last term? | 25 | 24 ~ 26 ~ 33 | 3 + 4(n − 1) = 99.
+Q The common ratio of 16, −8, 4, … is… | −½ | ½ ~ −2 ~ 2 | −8/16.
+Q In an AP, a = 2 and S₁₀ = 155. d = | 3 | 2 ~ 5 ~ 15 | 5(4 + 9d) = 155.
+# differentiation-techniques
+P d/dx(x⁵) = | 5x⁴ | x⁴ ~ 5x⁵ ~ 4x⁵ | Power rule. | 5x⁴.
+P d/dx(cos 3x) = | −3 sin 3x | 3 sin 3x ~ −sin 3x ~ 3 cos 3x | Chain rule. | −3 sin 3x.
+P d/dx(e⁵ˣ) = | 5e⁵ˣ | e⁵ˣ ~ 5xe⁵ˣ ~ e⁵ | Chain rule. | 5e⁵ˣ.
+P d/dx(x² eˣ) = | eˣ(x² + 2x) | 2x eˣ ~ x² eˣ ~ 2x + eˣ | Product rule. | uv' + vu'.
+P d/dx(ln 4x) = | 1/x | 4/x ~ 1/(4x) ~ ln 4 | Chain rule. | 4/(4x).
+P d/dx[(2x + 1)³] = | 6(2x + 1)² | 3(2x + 1)² ~ 2(2x + 1)³ ~ 6(2x + 1) | Chain rule. | 3 × 2.
+P d/dx(tan x) = | sec²x | cot x ~ −sec²x ~ sin x | Standard. | sec²x.
+P The quotient rule for u/v is… | (vu' − uv')/v² | (uv' − vu')/v² ~ u'/v' ~ (u'v')/v | Formula. | vu' − uv'.
+P d/dx(√x) = | 1/(2√x) | 2√x ~ 1/√x ~ √x/2 | x^½. | ½x^(−½).
+P If x² + y² = 25, dy/dx = | −x/y | x/y ~ −y/x ~ 2x | Implicit. | 2x + 2y y' = 0.
+Q d/dx(x⁴) = | 4x³ | x³ ~ 4x⁴ ~ 3x⁴ | Power rule.
+Q d/dx(sin 5x) = | 5 cos 5x | cos 5x ~ −5 cos 5x ~ 5 sin 5x | Chain rule.
+Q d/dx(e^(−x)) = | −e^(−x) | e^(−x) ~ −xe^(−x) ~ e^x | Chain rule.
+Q d/dx(x cos x) = | cos x − x sin x | −sin x ~ cos x + x sin x ~ −x sin x | Product rule.
+Q d/dx(ln (x² + 1)) = | 2x/(x² + 1) | 1/(x² + 1) ~ 2x ~ ln 2x | f'/f.
+Q d/dx(sin² x) = | 2 sin x cos x | 2 sin x ~ cos² x ~ −2 sin x cos x | Chain rule.
+Q d/dx(1/x²) = | −2/x³ | 2/x³ ~ −1/x ~ −2/x | x⁻².
+Q d/dx[(x² − 3)⁴] = | 8x(x² − 3)³ | 4(x² − 3)³ ~ 8x(x² − 3)⁴ ~ 2x(x² − 3)³ | 4 × 2x.
+# applications-of-differentiation
+P Gradient of y = x³ at x = 2: | 12 | 8 ~ 6 ~ 3 | 3x². | 12.
+P The tangent to y = x² at (1, 1) has equation… | y = 2x − 1 | y = x ~ y = 2x + 1 ~ y = x² − 1 | Gradient 2. | y − 1 = 2(x − 1).
+P The normal gradient where the tangent gradient is −3 is… | ⅓ | −⅓ ~ 3 ~ −3 | Negative reciprocal. | 1/3.
+P Stationary point of y = x² − 6x + 1 at x = | 3 | −3 ~ 6 ~ 1 | 2x − 6 = 0. | 3.
+P s = t² + 2t. Velocity at t = 3: | 8 | 15 ~ 6 ~ 9 | 2t + 2. | 8.
+P y = −x² + 4x has a… | maximum at x = 2 | minimum at x = 2 ~ maximum at x = 4 ~ minimum at x = 0 | d²y/dx² = −2. | Maximum.
+P If r increases at 2 cm/s, the area of a circle increases at… when r = 3 | 12π cm²/s | 6π ~ 9π ~ 4π | dA/dt = 2πr dr/dt. | 2π(3)(2).
+P A rectangle has perimeter 20. The area is greatest when it is a… | square of side 5 | 2 × 8 rectangle ~ 1 × 9 rectangle ~ 4 × 6 rectangle | Optimisation. | Square.
+P Acceleration is the derivative of… | velocity | displacement ~ area ~ speed squared | Kinematics. | dv/dt.
+P At a stationary point, the tangent is… | horizontal | vertical ~ undefined ~ at 45° | Gradient 0. | Horizontal.
+Q Gradient of y = 2x² − x at x = 1: | 3 | 1 ~ 4 ~ 2 | 4x − 1.
+Q The normal gradient where the tangent gradient is ½ is… | −2 | 2 ~ −½ ~ ½ | Negative reciprocal.
+Q Stationary point of y = x³ − 3x occurs at x = | ±1 | 0 only ~ ±3 ~ ±√3 | 3x² − 3 = 0.
+Q y = x³ − 3x has a maximum at x = | −1 | 1 ~ 0 ~ 3 | y'' = 6x < 0 at x = −1.
+Q s = 2t³. Acceleration at t = 1: | 12 | 6 ~ 2 ~ 18 | s'' = 12t.
+Q The tangent to y = x² + 1 at x = 2 has gradient… | 4 | 5 ~ 2 ~ 1 | 2x.
+Q A side of a cube grows at 1 cm/s. The volume grows at ___ when the side is 2 cm. | 12 cm³/s | 8 cm³/s ~ 4 cm³/s ~ 6 cm³/s | 3x² dx/dt.
+Q Two positive numbers sum to 10. Their product is greatest when they are… | 5 and 5 | 1 and 9 ~ 2 and 8 ~ 4 and 6 | Product x(10 − x) peaks at x = 5.
+# integration-techniques
+P ∫x³ dx = | x⁴/4 + c | 3x² + c ~ x⁴ + c ~ x³/3 + c | Power rule. | x⁴/4.
+P ∫sin x dx = | −cos x + c | cos x + c ~ −sin x + c ~ sin x + c | Standard. | −cos x.
+P ∫e³ˣ dx = | e³ˣ/3 + c | 3e³ˣ + c ~ e³ˣ + c ~ e³ˣ/x + c | Reverse chain. | ÷ 3.
+P ∫2/x dx = | 2 ln|x| + c | 2x + c ~ ln 2x only ~ −2/x² + c | Log. | 2 ln x.
+P ∫(3x² + 2) dx = | x³ + 2x + c | 6x + c ~ x³ + c ~ 3x³ + 2x + c | Term by term. | x³ + 2x.
+P ∫(2x + 1)⁴ dx = | (2x + 1)⁵/10 + c | (2x + 1)⁵/5 + c ~ 4(2x + 1)³ + c ~ (2x + 1)⁵ + c | Substitution. | ÷ (5 × 2).
+P ∫cos 2x dx = | ½ sin 2x + c | 2 sin 2x + c ~ −½ sin 2x + c ~ sin 2x + c | Reverse chain. | ½.
+P Integration by parts: ∫u dv = | uv − ∫v du | uv + ∫v du ~ u'v' ~ ∫u du × ∫v dv | Formula. | uv − ∫v du.
+P ∫x⁻² dx = | −1/x + c | 1/x + c ~ −2x⁻³ + c ~ ln x² + c | Power rule. | x⁻¹/(−1).
+P ∫2x/(x² + 1) dx = | ln(x² + 1) + c | 2 ln x + c ~ 1/(x² + 1) + c ~ x² + c | f'/f. | Log.
+Q ∫x⁴ dx = | x⁵/5 + c | 4x³ + c ~ x⁵ + c ~ x⁴/4 + c | Power rule.
+Q ∫sec²x dx = | tan x + c | sec x + c ~ cot x + c ~ −tan x + c | Standard.
+Q ∫e^(−2x) dx = | −½ e^(−2x) + c | ½ e^(−2x) + c ~ −2e^(−2x) + c ~ e^(−2x) + c | ÷ (−2).
+Q ∫(4x³ − 1) dx = | x⁴ − x + c | 12x² + c ~ x⁴ + c ~ 4x⁴ − x + c | Term by term.
+Q ∫x eˣ dx = | eˣ(x − 1) + c | x eˣ + c ~ eˣ(x + 1) + c ~ x²eˣ/2 + c | By parts.
+Q ∫sin 3x dx = | −⅓ cos 3x + c | ⅓ cos 3x + c ~ −3 cos 3x + c ~ 3 cos 3x + c | Reverse chain.
+Q ∫1/(x + 2) dx = | ln|x + 2| + c | 1/(x + 2)² + c ~ ln 2 + c ~ x + 2 + c | Log.
+Q ∫√x dx = | ⅔ x^(3/2) + c | ½ x^(−½) + c ~ x^(3/2) + c ~ 2√x + c | x^½.
+# definite-integrals-areas-and-volumes
+P ∫₀² x dx = | 2 | 4 ~ 1 ~ 0 | [x²/2]. | 2.
+P ∫₁² 3x² dx = | 7 | 8 ~ 9 ~ 3 | [x³]. | 8 − 1.
+P Area under y = x² from 0 to 3: | 9 | 27 ~ 3 ~ 6 | [x³/3]. | 27/3.
+P ∫₀^π sin x dx = | 2 | 0 ~ 1 ~ π | [−cos x]. | 1 + 1.
+P A definite integral below the x-axis gives a… | negative value | positive value always ~ zero ~ complex value | Signs. | Negative.
+P Area between y = 4 and y = x² from x = 0 to 2: | 16/3 | 8/3 ~ 8 ~ 4 | ∫(4 − x²). | 8 − 8/3.
+P Volume when y = x from 0 to 3 is rotated about the x-axis: | 9π | 27π ~ 3π ~ 18π | π∫x² dx. | π × 9.
+P ∫ₐᵃ f(x) dx = | 0 | 2a ~ f(a) ~ a | Same limits. | Zero.
+P ∫₁ᵉ (1/x) dx = | 1 | e ~ 0 ~ e − 1 | [ln x]. | 1 − 0.
+P ∫₀¹ eˣ dx = | e − 1 | e ~ 1 ~ 0 | [eˣ]. | e − 1.
+Q ∫₁⁴ (2x − 1) dx = | 12 | 15 ~ 9 ~ 16 | [x² − x] = 12 − 0.
+Q ∫₂⁴ 2 dx = | 4 | 8 ~ 2 ~ 6 | 2 × (4 − 2).
+Q ∫₋₁¹ x dx = | 0 | 1 ~ 2 ~ −1 | Odd function.
+Q Area under y = 3x² from 0 to 2: | 8 | 12 ~ 6 ~ 4 | [x³].
+Q Volume when y = 1 from x = 0 to 4 is rotated about the x-axis: | 4π | π ~ 16π ~ 8π | A cylinder of radius 1, length 4.
+Q ∫₀^(π/2) cos x dx = | 1 | 0 ~ π/2 ~ −1 | [sin x].
+Q Area between y = 2x and y = x² from 0 to 2: | 4/3 | 4 ~ 8/3 ~ 2 | ∫(2x − x²) = 4 − 8/3.
+Q ∫ₐᵇ f(x) dx = −∫… | from b to a of f(x) dx | from a to b of −x dx ~ from 0 to a ~ from b to b | Swapping limits changes the sign.
+# trigonometric-identities-and-equations
+P sin²45° + cos²45° = | 1 | ½ ~ 2 ~ √2 | Identity. | 1.
+P cos 2A = | cos²A − sin²A | 2 sin A cos A ~ 2 cos A ~ sin²A − cos²A | Double angle. | cos² − sin².
+P sin(A + B) = | sin A cos B + cos A sin B | sin A + sin B ~ cos A cos B − sin A sin B ~ sin A sin B | Compound. | Formula.
+P Solve sin θ = ½ for 0° ≤ θ < 360°. | 30°, 150° | 30°, 210° ~ 60°, 120° ~ 30° only | CAST. | Quadrants 1 and 2.
+P tan θ = | sin θ / cos θ | cos θ / sin θ ~ 1/sin θ ~ sin θ cos θ | Identity. | Ratio.
+P 1 + cot²θ = | cosec²θ | sec²θ ~ tan²θ ~ 1 | Identity. | Divide by sin².
+P sin 60° = | √3/2 | ½ ~ 1/√2 ~ √3 | Special angles. | √3/2.
+P Solve tan θ = 1 for 0° ≤ θ < 360°. | 45°, 225° | 45°, 135° ~ 45° only ~ 135°, 315° | Period 180°. | 45 + 180.
+P cos(90° − θ) = | sin θ | cos θ ~ −sin θ ~ tan θ | Complementary. | sin θ.
+P tan 2A = | 2 tan A/(1 − tan²A) | 2 tan A ~ tan²A ~ (1 − tan²A)/2 tan A | Double angle. | Formula.
+Q cos 60° = | ½ | √3/2 ~ 1 ~ 0 | Special angle.
+Q sin(A − B) = | sin A cos B − cos A sin B | sin A − sin B ~ cos A cos B + sin A sin B ~ sin A cos B + cos A sin B | Compound angle.
+Q Solve cos θ = −½ for 0° ≤ θ < 360°. | 120°, 240° | 60°, 300° ~ 120° only ~ 150°, 210° | Quadrants 2 and 3.
+Q cos 2A in terms of sin A is… | 1 − 2 sin²A | 2 sin²A − 1 ~ 1 − sin²A ~ 2 sin A | Using cos² = 1 − sin².
+Q sin 30° cos 60° + cos 30° sin 60° = | 1 | ½ ~ 0 ~ √3/2 | sin 90°.
+Q Solve 2 sin θ = 1 for 0° ≤ θ ≤ 90°. | 30° | 60° ~ 45° ~ 90° | sin θ = ½.
+Q sec θ = | 1/cos θ | 1/sin θ ~ cos θ ~ 1/tan θ | Reciprocal.
+Q The period of sin x is… | 360° | 180° ~ 90° ~ 720° | Repeats every 360°.
+# coordinate-geometry-of-circles-and-conics
+P Centre of (x + 3)² + (y − 4)² = 16: | (−3, 4) | (3, −4) ~ (−3, −4) ~ (4, −3) | Signs flip. | (−3, 4).
+P Radius of (x − 2)² + y² = 49: | 7 | 49 ~ 2 ~ 14 | √49. | 7.
+P Equation of the circle centre (0, 0), radius 4: | x² + y² = 16 | x² + y² = 4 ~ x² + y² = 8 ~ (x − 4)² + y² = 0 | Standard. | r².
+P Centre of x² + y² + 4x − 2y − 4 = 0: | (−2, 1) | (2, −1) ~ (4, −2) ~ (−4, 2) | (−g, −f). | g = 2, f = −1.
+P Radius of x² + y² + 4x − 2y − 4 = 0: | 3 | 9 ~ 4 ~ √5 | √(4 + 1 + 4). | 3.
+P The tangent to a circle is ___ to the radius at the point of contact. | perpendicular | parallel ~ equal ~ unrelated | Property. | 90°.
+P y² = 4ax is a… | parabola | circle ~ ellipse ~ hyperbola | Conics. | Parabola.
+P x²/a² − y²/b² = 1 is a… | hyperbola | ellipse ~ parabola ~ circle | Conics. | Minus sign.
+P The focus of y² = 12x is… | (3, 0) | (12, 0) ~ (0, 3) ~ (4, 0) | 4a = 12. | a = 3.
+P Is (3, 4) on x² + y² = 25? | Yes | No ~ It is the centre ~ Cannot tell | 9 + 16 = 25. | On circle.
+Q Centre of (x − 5)² + (y + 1)² = 4: | (5, −1) | (−5, 1) ~ (5, 1) ~ (1, −5) | Signs flip.
+Q Radius of x² + y² = 36: | 6 | 36 ~ 18 ~ 12 | √36.
+Q Radius of x² + y² − 2x − 4y − 4 = 0: | 3 | 9 ~ 2 ~ √5 | √(1 + 4 + 4).
+Q The circle through (0, 0) with centre (3, 4) has equation… | (x − 3)² + (y − 4)² = 25 | (x + 3)² + (y + 4)² = 25 ~ (x − 3)² + (y − 4)² = 5 ~ x² + y² = 25 | r = √(9 + 16) = 5.
+Q The focus of y² = 20x is… | (5, 0) | (20, 0) ~ (0, 5) ~ (10, 0) | 4a = 20.
+Q The circle centre (1, 2) through the origin has radius… | √5 | 5 ~ 3 ~ √3 | √(1 + 4).
+Q The point (1, 1) relative to x² + y² = 9 lies… | inside the circle | on the circle ~ outside ~ at the centre | 1 + 1 < 9.
+Q x² + y² + 6x = 0 has centre… | (−3, 0) | (3, 0) ~ (0, −3) ~ (6, 0) | g = 3.
+# matrices-transformations-and-systems
+P det [[3, 2], [1, 4]] = | 10 | 14 ~ 12 ~ 2 | ad − bc. | 12 − 2.
+P The matrix for reflection in the y-axis is… | [[−1, 0], [0, 1]] | [[1, 0], [0, −1]] ~ [[0, 1], [1, 0]] ~ [[−1, 0], [0, −1]] | Transformations. | x → −x.
+P The matrix for rotation by 90° anticlockwise about O is… | [[0, −1], [1, 0]] | [[0, 1], [−1, 0]] ~ [[1, 0], [0, 1]] ~ [[−1, 0], [0, −1]] | Transformations. | (x, y) → (−y, x).
+P The matrix for enlargement scale 2 about O is… | [[2, 0], [0, 2]] | [[2, 0], [0, 1]] ~ [[1, 0], [0, 2]] ~ [[0, 2], [2, 0]] | Transformations. | 2I.
+P A transformation with det = 5 multiplies areas by… | 5 | 25 ~ 1/5 ~ 10 | Area scale. | |det|.
+P The matrix for reflection in y = x is… | [[0, 1], [1, 0]] | [[1, 0], [0, 1]] ~ [[0, −1], [−1, 0]] ~ [[−1, 0], [0, 1]] | Transformations. | Swap x and y.
+P Solve x + y = 5, x − y = 1 using matrices. x = | 3 | 2 ~ 4 ~ 1 | Inverse method. | Add equations.
+P Rotation by 180° about O has matrix… | [[−1, 0], [0, −1]] | [[1, 0], [0, 1]] ~ [[0, 1], [1, 0]] ~ [[0, −1], [1, 0]] | Transformations. | −I.
+P A reflection matrix has determinant… | −1 | 1 ~ 0 ~ 2 | Orientation reversed. | −1.
+P Under [[2, 0], [0, 3]], the point (1, 1) maps to… | (2, 3) | (3, 2) ~ (1, 1) ~ (2, 2) | Multiply. | (2, 3).
+Q det [[4, −1], [2, 3]] = | 14 | 10 ~ 12 ~ −14 | 12 + 2.
+Q Reflection in the x-axis maps (3, 2) to… | (3, −2) | (−3, 2) ~ (2, 3) ~ (−3, −2) | y changes sign.
+Q Rotation by 90° anticlockwise maps (1, 0) to… | (0, 1) | (0, −1) ~ (−1, 0) ~ (1, 1) | (x, y) → (−y, x).
+Q A shape of area 6 under [[3, 0], [0, 2]] has image area… | 36 | 12 ~ 18 ~ 6 | det 6 × area 6.
+Q The inverse of [[1, 2], [0, 1]] is… | [[1, −2], [0, 1]] | [[1, 2], [0, 1]] ~ [[−1, 2], [0, −1]] ~ [[1, 0], [2, 1]] | det = 1.
+Q Solve 2x + y = 7, x + y = 4. x = | 3 | 1 ~ 4 ~ 2 | Subtract equations.
+Q A rotation matrix has determinant… | 1 | −1 ~ 0 ~ 2 | Area and orientation preserved.
+Q The identity transformation leaves points… | unchanged | reflected ~ rotated 90° ~ doubled | I maps P to P.
+# statistics-correlation-and-regression
+P rₛ = 0.95 indicates… | strong positive correlation | strong negative correlation ~ no correlation ~ weak negative correlation | Interpretation. | Near +1.
+P Spearman's formula is rₛ = | 1 − 6Σd²/[n(n² − 1)] | 1 + 6Σd²/n ~ Σd²/n ~ 6Σd/(n² − 1) | Formula. | Standard.
+P n = 5, Σd² = 4. rₛ = | 0.8 | 0.2 ~ 0.6 ~ 0.4 | 1 − 24/120. | 0.8.
+P The regression line of y on x is used to estimate… | y from x | x from y ~ the mean of x only ~ the mode | Use. | Predict y.
+P A scatter diagram shows… | the relationship between two variables | a frequency distribution ~ a single average ~ a pie chart | Graphs. | Two variables.
+P rₛ = −1 means… | perfect negative rank correlation | no correlation ~ perfect positive ~ weak correlation | Interpretation. | Perfect negative.
+P If y = 2 + 3x is the regression line, estimate y at x = 4. | 14 | 12 ~ 11 ~ 20 | Substitute. | 2 + 12.
+P Ranking tied values uses… | the average of the ranks they share | the highest rank ~ the lowest rank ~ random ranks | Ties. | Mean rank.
+P Correlation does not imply… | causation | relationship ~ pattern ~ trend | Caution. | Cause.
+P The least squares line minimises… | the sum of squared residuals | the slope ~ the intercept ~ the number of points | Method. | Residuals.
+Q rₛ = 0.1 indicates… | very weak or no correlation | strong positive ~ strong negative ~ perfect correlation | Near zero.
+Q n = 6, Σd² = 14. rₛ = | 0.6 | 0.4 ~ 0.8 ~ 0.2 | 1 − 84/210.
+Q The slope b in y = a + bx gives… | the change in y per unit change in x | the value of y at x = 0 ~ the mean of y ~ the correlation coefficient | Gradient.
+Q The intercept a in y = a + bx is… | the value of y when x = 0 | the slope ~ the mean of x ~ rₛ | y-intercept.
+Q For a regression line with b = 2 through (3, 10), a = | 4 | 6 ~ 10 ~ 2 | 10 = a + 6.
+Q Points lying close to a rising straight line suggest… | strong positive correlation | negative correlation ~ zero correlation ~ a circle | Positive trend.
+Q Two items tied for 2nd and 3rd place each get rank… | 2.5 | 2 ~ 3 ~ 5 | Average of 2 and 3.
+Q Predicting within the range of the data is called… | interpolation | extrapolation ~ regression to the mean ~ correlation | Inside the range.
+# probability-distributions-binomial-and-normal
+P Mean of B(12, 0.5): | 6 | 3 ~ 12 ~ 0.5 | np. | 6.
+P Variance of B(12, 0.5): | 3 | 6 ~ 1.5 ~ 0.25 | npq. | 12 × 0.25.
+P X ~ N(70, 16). Z for X = 78: | 2 | 0.5 ~ 8 ~ 4 | σ = 4. | 8/4.
+P About what % of a normal distribution lies within 2σ of the mean? | 95% | 68% ~ 99.7% ~ 50% | Empirical rule. | 95%.
+P P(X = 3) for B(3, ½): | 1/8 | 3/8 ~ 1/2 ~ 1/4 | (½)³. | 1/8.
+P In N(μ, σ²), σ² is the… | variance | mean ~ median ~ range | Notation. | Variance.
+P P(Z < 0) for the standard normal is… | 0.5 | 0 ~ 1 ~ 0.25 | Symmetry. | Half.
+P P(X = 1) for B(2, 0.3): | 0.42 | 0.3 ~ 0.09 ~ 0.49 | 2 × 0.3 × 0.7. | 0.42.
+P The standard normal has mean 0 and standard deviation… | 1 | 0 ~ 10 ~ 100 | Z ~ N(0, 1). | 1.
+P In B(n, p), q = | 1 − p | p ~ n − p ~ np | Notation. | Failure probability.
+Q Mean of B(30, 0.2): | 6 | 4.8 ~ 30 ~ 0.2 | np.
+Q Variance of B(30, 0.2): | 4.8 | 6 ~ 0.16 ~ 24 | 30 × 0.2 × 0.8.
+Q X ~ N(20, 9). Z for X = 14: | −2 | 2 ~ −6 ~ −0.67 | σ = 3; −6/3.
+Q About what % lies within 3σ of the mean? | 99.7% | 95% ~ 68% ~ 100% | Empirical rule.
+Q P(X = 2) for B(2, 0.4): | 0.16 | 0.4 ~ 0.48 ~ 0.36 | 0.4².
+Q If P(Z < 1) = 0.841, P(Z > 1) = | 0.159 | 0.841 ~ 0.5 ~ 0.682 | 1 − 0.841.
+Q The normal distribution is used for… | continuous data | only counts of successes ~ categories with no order ~ yes/no only | Continuous variable.
+Q P(X = 0) for B(4, 0.5): | 1/16 | 1/4 ~ 1/8 ~ 0 | (½)⁴.
+# kinematics-with-calculus
+P s = 5t² − 2t. v at t = 1: | 8 | 3 ~ 10 ~ 5 | 10t − 2. | 8.
+P v = 3t² + 1. a at t = 2: | 12 | 13 ~ 6 ~ 3 | 6t. | 12.
+P a = 4 m/s², v = 2 at t = 0. v at t = 3: | 14 | 12 ~ 10 ~ 6 | v = 2 + 4t. | 14.
+P Displacement is the integral of… | velocity | acceleration ~ force ~ mass | Calculus. | ∫v dt.
+P v = 2t, s = 0 at t = 0. s at t = 3: | 9 | 6 ~ 3 ~ 18 | s = t². | 9.
+P s = t³ − 6t². The particle is at rest when t = | 0 or 4 | 2 only ~ 6 only ~ 0 or 6 | v = 3t² − 12t = 0. | t(3t − 12).
+P Distance travelled differs from displacement when… | the particle changes direction | it starts at the origin ~ a is constant ~ v is positive throughout | Concept. | Direction change.
+P v = 6 − 2t. The particle comes to rest at t = | 3 | 6 ~ 2 ~ 12 | 6 − 2t = 0. | 3.
+P s = 2t² + t + 3. Initial displacement: | 3 | 0 ~ 6 ~ 1 | t = 0. | 3.
+P a = 6t, v = 0 at t = 0. v = | 3t² | 6t² ~ 6 ~ 3t | Integrate. | 3t².
+Q s = t³ + t. v at t = 2: | 13 | 10 ~ 12 ~ 7 | 3t² + 1.
+Q v = t² − 4t. a at t = 1: | −2 | 2 ~ −3 ~ 0 | 2t − 4.
+Q a = 3, v = 1 at t = 0. v at t = 4: | 13 | 12 ~ 7 ~ 16 | 1 + 12.
+Q v = 4t, s = 2 at t = 0. s at t = 1: | 4 | 2 ~ 6 ~ 8 | s = 2t² + 2.
+Q Velocity is the derivative of… | displacement | acceleration ~ mass ~ time only | ds/dt.
+Q v = 8 − 4t. a = | −4 | 4 ~ 8 ~ −4t | dv/dt.
+Q s = 4t − t². The maximum displacement is… | 4 | 2 ~ 8 ~ 16 | v = 0 at t = 2; s = 8 − 4.
+Q v = 3t² − 3. The particle is at rest when t = | 1 | 3 ~ 0 ~ √3 | t² = 1, t ≥ 0.

@@ -1,0 +1,39 @@
+{
+  "level": "high-school",
+  "subject": "mathematics",
+  "formulas": [
+    {"group": "Algebra", "name": "Quadratic formula", "formula": "x = (−b ± √(b² − 4ac)) ÷ 2a", "note": "For ax² + bx + c = 0. b² − 4ac > 0: two roots; = 0: one; < 0: no real roots."},
+    {"group": "Algebra", "name": "Sum and product of roots", "formula": "α + β = −b/a,  αβ = c/a", "note": "For ax² + bx + c = 0."},
+    {"group": "Algebra", "name": "Difference of two squares", "formula": "a² − b² = (a − b)(a + b)"},
+    {"group": "Indices and logarithms", "name": "Laws of indices", "formula": "aᵐ × aⁿ = aᵐ⁺ⁿ,  aᵐ ÷ aⁿ = aᵐ⁻ⁿ,  (aᵐ)ⁿ = aᵐⁿ,  a⁰ = 1,  a⁻ⁿ = 1/aⁿ"},
+    {"group": "Indices and logarithms", "name": "Laws of logarithms", "formula": "log(xy) = log x + log y,  log(x/y) = log x − log y,  log xⁿ = n log x"},
+    {"group": "Sequences", "name": "Arithmetic progression", "formula": "Tₙ = a + (n − 1)d,  Sₙ = n/2 [2a + (n − 1)d]"},
+    {"group": "Sequences", "name": "Geometric progression", "formula": "Tₙ = arⁿ⁻¹,  Sₙ = a(rⁿ − 1)/(r − 1),  S∞ = a/(1 − r) for |r| < 1"},
+    {"group": "Money", "name": "Simple interest", "formula": "I = PRT/100"},
+    {"group": "Money", "name": "Compound amount", "formula": "A = P(1 + r/100)ⁿ"},
+    {"group": "Coordinate geometry", "name": "Gradient", "formula": "m = (y₂ − y₁)/(x₂ − x₁)"},
+    {"group": "Coordinate geometry", "name": "Distance between two points", "formula": "d = √((x₂ − x₁)² + (y₂ − y₁)²)"},
+    {"group": "Coordinate geometry", "name": "Midpoint", "formula": "((x₁ + x₂)/2, (y₁ + y₂)/2)"},
+    {"group": "Trigonometry", "name": "Right-angled triangle", "formula": "sin θ = opp/hyp,  cos θ = adj/hyp,  tan θ = opp/adj"},
+    {"group": "Trigonometry", "name": "Pythagoras", "formula": "a² + b² = c²", "note": "c is the hypotenuse."},
+    {"group": "Trigonometry", "name": "Sine rule", "formula": "a/sin A = b/sin B = c/sin C"},
+    {"group": "Trigonometry", "name": "Cosine rule", "formula": "a² = b² + c² − 2bc cos A"},
+    {"group": "Trigonometry", "name": "Area of a triangle", "formula": "Area = ½ab sin C"},
+    {"group": "Mensuration", "name": "Circle", "formula": "Circumference = 2πr,  Area = πr²"},
+    {"group": "Mensuration", "name": "Arc and sector", "formula": "Arc length = (θ/360) × 2πr,  Sector area = (θ/360) × πr²"},
+    {"group": "Mensuration", "name": "Cylinder", "formula": "Volume = πr²h,  Curved surface area = 2πrh"},
+    {"group": "Mensuration", "name": "Cone", "formula": "Volume = ⅓πr²h,  Curved surface area = πrl"},
+    {"group": "Mensuration", "name": "Sphere", "formula": "Volume = ⁴⁄₃πr³,  Surface area = 4πr²"},
+    {"group": "Statistics", "name": "Mean", "formula": "x̄ = Σfx / Σf"},
+    {"group": "Statistics", "name": "Standard deviation", "formula": "σ = √(Σf(x − x̄)² / Σf)"},
+    {"group": "Probability", "name": "Probability of an event", "formula": "P(E) = number of favourable outcomes / total outcomes,  P(not E) = 1 − P(E)"},
+    {"group": "Calculus", "name": "Differentiation", "formula": "d/dx(xⁿ) = nxⁿ⁻¹"}
+  ],
+  "practicals": [],
+  "tips": [
+    "Show every step of working: method marks are given even when the final answer is wrong.",
+    "Write the formula first, then substitute, then calculate.",
+    "Give answers to the accuracy asked (decimal places or significant figures) and include units.",
+    "Use the reading time to choose the theory questions you can answer best."
+  ]
+}

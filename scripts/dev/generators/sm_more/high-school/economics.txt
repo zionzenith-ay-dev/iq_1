@@ -1,0 +1,475 @@
+# basic-concepts
+P Economics is the study of how people… | use scarce resources to satisfy wants | print money ~ avoid work ~ build churches | Meaning. | Scarcity.
+P Human wants are… | unlimited | limited ~ fixed ~ always satisfied | Concepts. | Unlimited.
+P Resources are… | scarce | unlimited ~ free always ~ useless | Concepts. | Scarce.
+P Choosing a school bag instead of shoes, the shoes are the… | opportunity cost | real cost of the bag in naira ~ scale of preference ~ free good | Opportunity cost. | Forgone.
+P A free good is one that is… | not scarce and has no price | very expensive ~ made in factories ~ always taxed | Goods. | Free.
+P An economic good is one that… | is scarce and has a price | is free ~ is unlimited ~ has no use | Goods. | Scarce.
+P Positive economics deals with… | facts that can be tested | opinions on what should be ~ religion ~ politics only | Branches. | Facts.
+P Normative economics deals with… | value judgements | testable facts ~ statistics only ~ graphs only | Branches. | Opinions.
+P Microeconomics studies… | individual units like households and firms | the whole economy ~ only government ~ only trade | Branches. | Individual units.
+P Macroeconomics studies… | the economy as a whole | one firm ~ one household ~ one product | Branches. | Aggregates.
+Q The production possibility curve shows… | combinations of goods an economy can produce | prices of goods ~ the number of firms ~ only exports | It shows trade-offs.
+Q A point inside the PPC shows… | unemployed resources | full employment ~ impossible output ~ economic growth | Resources are idle.
+Q Air is an example of a… | free good | economic good ~ capital good ~ consumer durable | It is not scarce.
+Q Studying inflation and unemployment is part of… | macroeconomics | microeconomics ~ accounting ~ marketing | Economy-wide issues.
+Q Arranging wants in order of importance helps a consumer to… | make rational choices | buy everything ~ avoid choice ~ increase wants | Scale of preference guides choice.
+Q An outward shift of the PPC shows… | economic growth | unemployment ~ inflation only ~ scarcity eliminated | More can be produced.
+Q "Government should reduce fuel prices" is a… | normative statement | positive statement ~ fact ~ law | It is an opinion.
+Q The three basic questions of any economy are what, how and… | for whom to produce | where to vote ~ when to pray ~ who to elect | What, how, for whom.
+# demand-and-supply
+P Demand is the quantity buyers are… | willing and able to buy at each price | forced to buy ~ unable to buy ~ selling | Definition. | Willing and able.
+P An increase in income for a normal good shifts demand… | to the right | to the left ~ nowhere ~ downwards along the curve | Shifts. | Right.
+P Bread and butter are… | complements | substitutes ~ inferior goods ~ free goods | Relations. | Complements.
+P Tea and coffee are… | substitutes | complements ~ joint supply ~ inferior | Relations. | Substitutes.
+P If price rises, quantity supplied usually… | rises | falls ~ stays the same ~ becomes zero | Supply. | Law of supply.
+P Equilibrium price is where… | quantity demanded equals quantity supplied | demand is zero ~ supply is zero ~ price is highest | Equilibrium. | D = S.
+P A good harvest shifts the supply of maize… | to the right | to the left ~ nowhere ~ upwards along the curve | Shifts. | More supply.
+P Excess supply leads to… | a fall in price | a rise in price ~ no change ~ shortages | Market. | Surplus.
+P Excess demand leads to… | a rise in price | a fall in price ~ no change ~ surplus | Market. | Shortage.
+P Beef and hides are in… | joint supply | competitive supply ~ composite demand ~ derived demand | Relations. | Joint supply.
+Q A change in price causes a… | movement along the demand curve | shift of the demand curve ~ new supply curve ~ no change | Price moves along.
+Q A rise in the price of a substitute shifts demand for the other good… | to the right | to the left ~ nowhere ~ to zero | Buyers switch.
+Q Demand for labour, derived from demand for goods, is… | derived demand | joint demand ~ composite demand ~ competitive demand | It comes from product demand.
+Q Goods whose demand falls as income rises are… | inferior goods | normal goods ~ luxuries ~ Giffen goods only | Inferior goods.
+Q If both demand and supply rise by the same amount, equilibrium price… | stays about the same while quantity rises | must fall sharply ~ must rise sharply ~ becomes zero | Shifts offset on price.
+Q A price floor above equilibrium causes… | surplus | shortage ~ equilibrium ~ black market only | Supply exceeds demand.
+Q An improvement in technology shifts supply… | to the right | to the left ~ nowhere ~ to zero | Costs fall.
+Q The demand curve slopes downward because of… | income and substitution effects | rising costs ~ taxes ~ supply shocks | Lower price, more bought.
+# production-and-costs
+P Production is the… | creation of goods and services | consumption of goods ~ destruction of goods ~ saving | Definition. | Creation.
+P The reward for labour is… | wages | rent ~ interest ~ profit | Rewards. | Wages.
+P The reward for the entrepreneur is… | profit | rent ~ wages ~ interest | Rewards. | Profit.
+P Raw materials are a… | variable cost | fixed cost ~ revenue ~ profit | Costs. | Variable.
+P TC = ₦20,000, FC = ₦8,000. VC = | ₦12,000 | ₦28,000 ~ ₦8,000 ~ ₦20,000 | TC − FC. | 12,000.
+P Marginal cost is the… | extra cost of producing one more unit | total cost ~ average fixed cost ~ fixed cost | Costs. | Extra cost.
+P Division of labour increases… | efficiency | waste ~ boredom only ~ costs always | Production. | Specialisation.
+P Economies of scale mean… | lower average costs as output rises | higher average costs ~ no cost change ~ losses always | Scale. | Lower AC.
+P Average revenue equals… | price | profit ~ total cost ~ fixed cost | Revenue. | AR = P.
+P TR = price × … | quantity sold | cost ~ profit ~ wages | Revenue. | Q.
+Q Interest is the reward for… | capital | land ~ labour ~ entrepreneurship | Capital earns interest.
+Q TC = ₦30,000 for 600 units. Average cost = | ₦50 | ₦500 ~ ₦5 ~ ₦18,000 | 30,000 ÷ 600.
+Q TR = ₦80,000, TC = ₦95,000. The firm makes a… | loss of ₦15,000 | profit of ₦15,000 ~ profit of ₦175,000 ~ break-even | TR < TC.
+Q Diseconomies of scale cause average costs to… | rise | fall ~ stay constant ~ disappear | Too large becomes inefficient.
+Q Salaries of permanent managers are usually a… | fixed cost | variable cost ~ marginal cost ~ revenue | They don't vary with output.
+Q Primary production includes… | farming and mining | banking ~ manufacturing ~ teaching | Extraction from nature.
+Q TC rises from ₦10,000 to ₦10,600 when output rises by 1. MC = | ₦600 | ₦10,600 ~ ₦10,000 ~ ₦60 | Change in TC.
+Q Bulk buying of raw materials is an example of… | internal economies of scale | external diseconomies ~ fixed costs ~ marginal revenue | Large firms get discounts.
+# market-structures
+P A monopolist is a… | price maker | price taker ~ consumer ~ regulator | Monopoly. | Price maker.
+P In perfect competition, products are… | homogeneous (identical) | differentiated ~ unique ~ patented | Perfect competition. | Identical.
+P Monopolistic competition has… | many firms with differentiated products | one firm ~ two firms ~ identical products | Structures. | Differentiation.
+P A market with two sellers is a… | duopoly | monopoly ~ oligopoly of many ~ perfect market | Structures. | Two.
+P Patents can create… | monopoly power | perfect competition ~ more sellers ~ free entry | Barriers. | Legal monopoly.
+P In perfect competition, there is… | free entry and exit | no entry ever ~ one seller ~ government control | Features. | Free entry.
+P A cartel is… | firms colluding to fix prices or output | a government ministry ~ a single small shop ~ a consumer group | Oligopoly. | Collusion.
+P Price discrimination means… | charging different prices to different buyers for the same good | selling at cost ~ giving free goods ~ fixing one price | Monopoly. | Different prices.
+P Advertising is common in… | monopolistic competition and oligopoly | perfect competition ~ pure barter ~ subsistence | Features. | Branding.
+P A natural monopoly arises when… | one firm can supply the market at lowest cost | many firms compete ~ there are no customers ~ prices are fixed by law | Monopoly. | Scale.
+Q In perfect competition, each firm is a… | price taker | price maker ~ monopolist ~ regulator | It accepts the market price.
+Q Which is an example of oligopoly in Nigeria? | telecom networks (MTN, Airtel, Glo) | roadside tomato sellers ~ market women selling pepper ~ a single village well | A few big firms.
+Q Price discrimination is possible when markets can be… | separated | merged ~ ignored ~ destroyed | Buyers cannot resell.
+Q Abnormal profit in perfect competition attracts… | new firms in the long run | no new firms ~ government closure ~ higher prices forever | Free entry removes it.
+Q OPEC is an example of a… | cartel | monopolistic competition ~ perfect market ~ consumer union | Members coordinate output.
+Q A monopolist maximises profit where… | MC = MR | AC = AR ~ TC = 0 ~ price is lowest | Profit-maximising rule.
+Q Brand loyalty is a feature of… | monopolistic competition | perfect competition ~ pure barter ~ public goods | Products are differentiated.
+Q The kinked demand curve explains price stability in… | oligopoly | perfect competition ~ monopoly ~ barter | Rivals react to price cuts.
+# money-and-banking
+P Money used to compare values is a… | measure of value (unit of account) | store of value ~ medium of exchange ~ standard of deferred payment | Functions. | Unit of account.
+P Money used to settle future debts is a… | standard of deferred payment | measure of value ~ medium of exchange ~ barter | Functions. | Deferred payment.
+P A commercial bank… | accepts deposits and gives loans | issues currency ~ controls monetary policy ~ prints stamps | Banks. | Deposits.
+P A current account allows… | withdrawals by cheque on demand | only long-term savings ~ no withdrawals ~ only loans | Accounts. | Cheques.
+P A savings account earns… | interest | no interest ever ~ only charges ~ shares | Accounts. | Interest.
+P Monetary policy is carried out by the… | Central Bank | Ministry of Education ~ INEC ~ FIRS | Policy. | CBN.
+P Open market operations involve… | buying and selling government securities | printing passports ~ collecting taxes ~ setting wages | Tools. | Securities.
+P Demand-pull inflation is caused by… | excess demand | rising costs ~ falling demand ~ recession | Inflation. | Demand.
+P Inflation reduces the… | purchasing power of money | number of banks ~ population ~ exports always | Effect. | Value of money.
+P Credit creation by banks depends on the… | cash reserve ratio | number of cashiers ~ bank colour ~ weather | Banking. | Reserves.
+Q A quality of good money is… | durability | perishability ~ heaviness ~ easy forgery | It must last.
+Q Barter requires a… | double coincidence of wants | central bank ~ cheque book ~ credit card | Both must want each other's goods.
+Q The CBN raising the monetary policy rate tends to… | reduce borrowing and inflation | increase inflation ~ increase borrowing ~ print more money | Higher rates cool demand.
+Q A fixed deposit account… | keeps money for an agreed period at higher interest | allows daily withdrawal ~ pays no interest ~ is for cheques | Time deposits earn more.
+Q Hyperinflation is… | extremely rapid price increases | falling prices ~ stable prices ~ mild inflation | Prices soar.
+Q The CBN acts as banker to the… | government and commercial banks | individuals only ~ foreign countries only ~ schools | It is the government's bank.
+Q Cash reserve ratio 10% and deposit ₦1,000 allows maximum new deposits of… | ₦10,000 | ₦1,000 ~ ₦100 ~ ₦9,000 | Multiplier 1 ÷ 0.1.
+Q Deflation is a… | persistent fall in the general price level | rise in prices ~ rise in wages ~ fall in output only | Prices fall.
+# national-income
+P National income is the… | total value of goods and services produced in a year | money in banks ~ government budget ~ total exports | Definition. | Total output.
+P The income method adds up… | wages, rent, interest and profit | only exports ~ only taxes ~ only imports | Methods. | Factor incomes.
+P The output method adds up… | value added in each sector | only consumption ~ only wages ~ only imports | Methods. | Value added.
+P Real GDP is adjusted for… | inflation | population ~ exports ~ taxes only | Real vs nominal. | Prices.
+P Double counting is avoided by counting… | final goods or value added only | all intermediate goods ~ raw materials twice ~ only imports | Problem. | Final goods.
+P National income per head shows… | average income per person | total exports ~ inflation ~ unemployment | Per capita. | Average.
+P Transfer payments such as pensions are… | excluded from national income | included as output ~ counted twice ~ part of exports | Measurement. | Excluded.
+P Depreciation is deducted from GNP to get… | NNP | GDP ~ GNI ~ per capita | Measures. | Net.
+P The informal sector makes national income figures… | understated | overstated ~ exact ~ irrelevant | Limitation. | Unrecorded.
+P National income data help government to… | plan and compare living standards | print money ~ fix every price ~ ban imports | Uses. | Planning.
+Q The expenditure method adds C + I + G + … | (X − M) | wages ~ rent ~ depreciation | Net exports.
+Q GDP ₦600 bn, population 20 m. Per capita income = | ₦30,000 | ₦3,000 ~ ₦300,000 ~ ₦12,000 | 600 bn ÷ 20 m.
+Q Net factor income from abroad is added to GDP to get… | GNP | NNP ~ per capita income ~ real GDP | GNP includes foreign income.
+Q Nominal GDP is measured at… | current prices | constant prices ~ base prices only ~ world prices | Not adjusted for inflation.
+Q Housewives’ services are often excluded from national income because they are… | not paid for in the market | illegal ~ too valuable ~ exported | Non-market activity.
+Q In Nigeria, national income statistics are produced by the… | National Bureau of Statistics | INEC ~ NAFDAC ~ NPC only | NBS publishes GDP.
+Q Rising per capita income usually indicates… | improving average living standards | falling output ~ more inflation always ~ fewer people | More income per person.
+Q Counting the value of wheat and then the full value of bread causes… | double counting | undercounting ~ deflation ~ depreciation | Wheat is counted twice.
+# public-finance
+P Public finance studies… | government revenue and expenditure | household budgets only ~ banking only ~ farm records | Meaning. | Government finance.
+P Personal income tax is a… | direct tax | indirect tax ~ customs duty ~ excise | Types. | Direct.
+P Excise duty is a tax on… | locally produced goods | imports only ~ incomes ~ land | Types. | Local goods.
+P Import duty is a tax on… | goods brought into the country | exports ~ salaries ~ property | Types. | Imports.
+P A proportional tax charges… | the same percentage on all incomes | more on the rich ~ more on the poor ~ nothing | Types. | Flat rate.
+P A regressive tax takes a… | higher proportion from low incomes | higher proportion from high incomes ~ fixed proportion ~ nothing | Types. | Burdens the poor.
+P Capital expenditure includes… | building roads and hospitals | salaries ~ pensions ~ stationery | Spending. | Assets.
+P Recurrent expenditure includes… | salaries and running costs | building dams ~ new airports ~ new bridges | Spending. | Running costs.
+P The incidence of tax refers to… | who finally bears the tax burden | the rate of tax ~ the tax office ~ the date paid | Concepts. | Burden.
+P Internal debt is money borrowed from… | lenders within the country | foreign governments ~ the IMF only ~ the World Bank only | Debt. | Domestic.
+Q A budget deficit occurs when… | expenditure exceeds revenue | revenue exceeds expenditure ~ both are equal ~ taxes are zero | Spending > income.
+Q A balanced budget means… | revenue equals expenditure | a large deficit ~ a large surplus ~ no taxes | They match.
+Q A canon of taxation stating that taxes should be cheap to collect is… | economy | certainty ~ convenience ~ equity | Collection costs should be low.
+Q Taxes that are hard to evade and fair follow the canon of… | equity | inconvenience ~ secrecy ~ waste | Fairness in taxation.
+Q Fiscal policy uses… | government spending and taxation | interest rates only ~ exchange rates only ~ money printing only | Budget tools.
+Q The main source of federal revenue in Nigeria has been… | oil revenue | tourism ~ cocoa only ~ fishing | Petroleum dominates.
+Q Revenue allocation shares federal revenue among… | federal, state and local governments | banks ~ foreign countries ~ companies | The Federation Account is shared.
+Q Deficit financing means… | borrowing to cover a budget gap | cutting all spending ~ raising a surplus ~ printing passports | Government borrows.
+# international-trade
+P Absolute advantage means a country… | produces a good more efficiently than another | has no trade ~ imports everything ~ has no resources | Theory. | Efficiency.
+P Visible trade involves… | goods | services only ~ tourism ~ banking | Types. | Goods.
+P Invisible trade involves… | services | goods only ~ crude oil ~ cocoa | Types. | Services.
+P Exports earn… | foreign exchange | debt ~ tariffs ~ inflation | Benefit. | Forex.
+P A quota is a… | limit on the quantity of imports | tax on income ~ subsidy ~ type of money | Protection. | Limit.
+P A tariff is a… | tax on imported goods | subsidy for exports ~ ban on all trade ~ free trade area | Protection. | Tax.
+P Protectionism aims to… | protect local industries | encourage all imports ~ remove borders ~ end exports | Policy. | Protect.
+P The terms of trade compare… | export prices with import prices | exports with population ~ wages with prices ~ GDP with debt | Measure. | Price ratio.
+P Dumping means… | selling goods abroad below cost | selling at fair prices ~ banning imports ~ exporting rubbish only | Practice. | Below cost.
+P An embargo is a… | complete ban on trade with a country or in a good | small tax ~ quota ~ subsidy | Protection. | Ban.
+Q Exports ₦500 bn, imports ₦650 bn (goods). The balance of trade is… | a deficit of ₦150 bn | a surplus of ₦150 bn ~ balanced ~ ₦1,150 bn | Imports exceed exports.
+Q Comparative advantage suggests countries should specialise in goods with… | lower opportunity cost | higher opportunity cost ~ no demand ~ the highest price | Lower forgone output.
+Q Nigeria’s main export is… | crude oil | wheat ~ cars ~ electronics | Oil dominates exports.
+Q Free trade means… | no barriers to trade | high tariffs ~ quotas ~ bans | Goods move freely.
+Q Infant industry argument supports… | protection of new local industries | free trade always ~ dumping ~ no industry | New firms need time to grow.
+Q Improving terms of trade means… | export prices rise relative to import prices | imports become dearer ~ exports fall ~ no trade | Each export buys more imports.
+Q Devaluation tends to make imports… | more expensive | cheaper ~ free ~ unaffected | The local currency buys less.
+Q The WTO promotes… | free and fair international trade | high tariffs ~ trade wars ~ embargoes | It sets trade rules.
+# economic-systems
+P In a capitalist economy, resources are mainly owned by… | private individuals | the state only ~ no one ~ foreigners only | Capitalism. | Private.
+P A traditional economy relies on… | customs and tradition | central plans ~ the stock market ~ the internet | Types. | Custom.
+P A command economy is also called a… | planned economy | free market ~ traditional economy ~ barter economy | Types. | Planned.
+P Profit motive is a feature of… | capitalism | socialism only ~ traditional economies only ~ feudalism | Capitalism. | Profit.
+P Consumer sovereignty means… | consumers decide what is produced through spending | government decides all ~ producers ignore buyers ~ no choice | Capitalism. | Consumer power.
+P A disadvantage of a command economy is… | shortages and lack of choice | too much competition ~ too many brands ~ too much choice | Socialism. | Inefficiency.
+P Inequality of income is a disadvantage of… | capitalism | socialism mainly ~ traditional economies only ~ no system | Capitalism. | Inequality.
+P In a mixed economy, public enterprises exist alongside… | private businesses | only foreign firms ~ only cooperatives ~ no businesses | Mixed. | Both sectors.
+P Price mechanism means prices are determined by… | demand and supply | government decree only ~ religious leaders ~ tradition | Markets. | D and S.
+P Social welfare is emphasised in… | socialism | pure capitalism ~ barter ~ feudalism | Socialism. | Welfare.
+Q In a socialist economy, decisions are mainly made by… | the state | individual firms ~ consumers alone ~ foreign banks | Central planning.
+Q A feature of a mixed economy is… | both government and private sector own resources | only private ownership ~ only state ownership ~ no ownership | It mixes systems.
+Q Competition in a market economy encourages… | efficiency and innovation | waste ~ shortages ~ monopoly always | Firms try to win customers.
+Q Traditional economies are common in… | rural subsistence communities | stock exchanges ~ big cities only ~ banks | Custom guides production.
+Q Cuba and North Korea are examples of… | command economies | free market economies ~ mixed economies ~ traditional economies | State plans production.
+Q Public goods like street lights are often under-provided by… | the free market | government ~ mixed economies ~ communities | Free-riding prevents profit.
+Q "For whom to produce" is about… | distribution of goods | choice of technology ~ choice of goods ~ quantity of labour | Who gets output.
+Q Choosing between labour-intensive and capital-intensive methods answers… | how to produce | what to produce ~ for whom to produce ~ when to produce | Choice of technique.
+# elasticity-of-demand-and-supply
+P PED = % change in quantity demanded ÷ … | % change in price | % change in income ~ change in supply ~ price | Formula. | % ΔP.
+P If |PED| = 0.5, demand is… | inelastic | elastic ~ perfectly elastic ~ unitary | Values. | Inelastic.
+P If |PED| = 1, demand is… | unitary elastic | elastic ~ inelastic ~ zero | Values. | Unitary.
+P Luxuries usually have ___ demand. | elastic | inelastic ~ zero ~ perfectly inelastic | Factors. | Elastic.
+P Goods with many substitutes have ___ demand. | elastic | inelastic ~ zero ~ fixed | Factors. | Elastic.
+P Income elasticity for normal goods is… | positive | negative ~ zero always ~ undefined | YED. | Positive.
+P Complements have cross elasticity that is… | negative | positive ~ zero ~ infinite | XED. | Negative.
+P Supply of agricultural goods in the short run is often… | inelastic | perfectly elastic ~ infinite ~ elastic always | PES. | Inelastic.
+P If demand is elastic, a price cut ___ total revenue. | increases | decreases ~ does not change ~ halves | Revenue. | Increases.
+P Perfectly inelastic demand has PED of… | 0 | 1 ~ infinity ~ −1 only | Values. | 0.
+Q Price rises 10%, quantity demanded falls 30%. |PED| = | 3 (elastic) | 0.33 ~ 1 ~ 30 | 30 ÷ 10.
+Q Price falls 20%, quantity demanded rises 5%. |PED| = | 0.25 (inelastic) | 4 ~ 1 ~ 25 | 5 ÷ 20.
+Q Income rises 10%, demand for a good falls 5%. The good is… | inferior | normal ~ luxury ~ complement | Negative YED.
+Q If demand is inelastic, a tax is mostly borne by… | consumers | producers ~ government ~ foreigners | Buyers cannot easily switch.
+Q Petrol in Nigeria tends to have ___ demand in the short run. | inelastic | perfectly elastic ~ elastic ~ zero | Few substitutes.
+Q A horizontal demand curve shows… | perfectly elastic demand | perfectly inelastic demand ~ unitary elasticity ~ inferior goods | Any price rise loses all buyers.
+Q Price of tea rises 10%; demand for coffee rises 15%. XED = | +1.5 | −1.5 ~ 0.67 ~ 25 | 15 ÷ 10, substitutes.
+Q Elasticity of supply is higher in the… | long run | short run ~ market period only ~ never | Firms adjust over time.
+# price-control-and-government-intervention
+P A maximum price is a… | price ceiling | price floor ~ subsidy ~ tax | Terms. | Ceiling.
+P A minimum price is a… | price floor | price ceiling ~ subsidy ~ quota | Terms. | Floor.
+P A price floor set above equilibrium causes… | surplus | shortage ~ equilibrium ~ inflation only | Effect. | Excess supply.
+P Rationing is often used with… | price ceilings | price floors ~ free markets ~ subsidies only | Policy. | Allocate shortages.
+P Government buys surplus produce under… | guaranteed minimum price schemes | price ceilings ~ black markets ~ quotas on imports | Policy. | Support prices.
+P A subsidy on fuel… | lowers the price consumers pay | raises the price ~ has no effect ~ bans fuel | Subsidy. | Lower price.
+P An indirect tax on goods shifts supply… | left | right ~ nowhere ~ to zero | Tax. | Left.
+P Black markets arise when… | price ceilings cause shortages | prices are free ~ supply is plentiful ~ demand is low | Effect. | Shortages.
+P Hoarding means… | keeping goods off the market to raise prices | selling all stock ~ giving goods away ~ importing more | Problem. | Withholding.
+P Government intervenes in markets to… | correct market failures | create shortages deliberately ~ end all trade ~ raise prices only | Purpose. | Market failure.
+Q A price ceiling set above equilibrium… | has no effect | causes shortages ~ causes surpluses ~ creates black markets | It does not bind.
+Q A minimum wage above equilibrium may cause… | unemployment | labour shortage ~ lower wages ~ no effect | Excess labour supply.
+Q Fuel subsidy removal in Nigeria leads to… | higher pump prices | lower pump prices ~ free fuel ~ no change | Consumers pay full cost.
+Q Rent control is an example of a… | price ceiling | price floor ~ subsidy ~ quota | Maximum rent.
+Q A specific tax is charged… | per unit of a good | as a percentage of value ~ on income ~ on land only | Fixed amount per unit.
+Q An ad valorem tax is charged… | as a percentage of value | per unit ~ on profits only ~ on wages | Value-based.
+Q Buffer stock schemes stabilise… | prices of farm produce | exchange rates ~ wages ~ interest rates | Buying and selling stocks.
+Q A disadvantage of price control is… | shortages and black markets | lower prices for all ~ more choice ~ more efficiency | Controls distort markets.
+# theory-of-consumer-behaviour
+P Total utility is the… | total satisfaction from all units consumed | extra satisfaction from one unit ~ price ~ cost | Terms. | Total.
+P The law of diminishing marginal utility says… | extra satisfaction falls as more is consumed | satisfaction always rises ~ prices fall ~ costs rise | Law. | MU falls.
+P If total utility rises from 20 to 26, MU of the last unit is… | 6 | 26 ~ 20 ~ 46 | MU. | 26 − 20.
+P When MU is negative, total utility… | falls | rises ~ is maximum ~ is zero | Relationship. | Falls.
+P A rational consumer aims to… | maximise satisfaction | maximise spending ~ minimise satisfaction ~ save everything | Assumption. | Maximise.
+P Consumer surplus is… | the difference between what a buyer will pay and what they pay | the price of goods ~ profit of firms ~ tax | Concept. | Extra benefit.
+P Utility is measured in… | utils (imaginary units) | naira only ~ kilograms ~ metres | Measurement. | Utils.
+P An indifference curve shows combinations giving… | equal satisfaction | equal cost ~ equal profit ~ equal tax | Analysis. | Same utility.
+P A budget line shows… | combinations affordable with income | satisfaction levels ~ profit ~ supply | Analysis. | Affordable.
+P The paradox of value is explained by… | marginal utility | total cost ~ supply only ~ taxes | Concept. | MU.
+Q The first plate of rice gives the highest satisfaction because of… | diminishing marginal utility | rising costs ~ inflation ~ taxes | Later plates add less.
+Q Willing to pay ₦500 but pays ₦300. Consumer surplus = | ₦200 | ₦800 ~ ₦300 ~ ₦500 | 500 − 300.
+Q Total utility is at its maximum when… | marginal utility is zero | marginal utility is highest ~ price is zero ~ income is zero | No extra satisfaction.
+Q TU for 1, 2, 3 units is 10, 18, 24. MU of the 3rd unit is… | 6 | 24 ~ 8 ~ 10 | 24 − 18.
+Q A consumer is in equilibrium where the budget line… | touches the highest indifference curve | crosses all curves ~ is vertical ~ is ignored | Tangency point.
+Q Diminishing marginal utility helps explain why demand curves… | slope downward | slope upward ~ are vertical ~ are horizontal | Lower price needed to buy more.
+Q An increase in income shifts the budget line… | outwards | inwards ~ nowhere ~ to vertical | More can be afforded.
+Q Utility refers to… | the satisfaction derived from consuming a good | the price of a good ~ the cost of production ~ the usefulness of money only | Satisfaction.
+# labour-market-and-wages
+P The supply of labour depends on… | population size and willingness to work | the weather only ~ interest rates only ~ taxes only | Supply. | Population.
+P Wages are higher where labour is… | skilled and scarce | unskilled and plentiful ~ unwanted ~ idle | Wage determination. | Scarcity.
+P A strike is a form of… | industrial action | collective bargaining success ~ recruitment ~ promotion | Unions. | Strike.
+P Geographical mobility of labour means… | moving from one place to another for work | changing occupation ~ retiring ~ striking | Mobility. | Place.
+P Occupational mobility is… | moving from one job to another | moving house ~ going on holiday ~ striking | Mobility. | Job change.
+P The minimum wage is set by… | government | individual workers ~ banks ~ shops | Policy. | Government.
+P Training and education increase… | labour productivity | unemployment ~ strikes ~ wages fall | Efficiency. | Productivity.
+P Nominal wage is… | wage in money terms | wage adjusted for inflation ~ salary in goods ~ tax rate | Terms. | Money wage.
+P Real wage is… | what the wage can buy | the money amount ~ overtime only ~ bonus only | Terms. | Purchasing power.
+P Time rate pays workers by… | hours worked | units produced ~ profit ~ sales | Payment. | Time.
+Q Piece rate pays workers according to… | output produced | hours worked ~ years served ~ age | Pay per unit.
+Q The efficiency of labour is improved by… | good health and training | poor tools ~ hunger ~ long idle periods | Skills and health raise output.
+Q Inflation reduces… | real wages | nominal wages ~ union membership ~ working hours | Money buys less.
+Q The Trade Union Congress (TUC) represents mainly… | senior staff unions | farmers ~ students ~ employers | TUC covers senior staff.
+Q A barrier to labour mobility is… | lack of housing in other areas | good transport ~ job information ~ skills | Costs of moving.
+Q Demand for labour rises when… | demand for the product rises | wages rise sharply ~ technology replaces workers ~ product demand falls | Derived demand.
+Q Collective bargaining involves… | unions negotiating with employers | individuals fighting ~ government closing firms ~ banks lending | Joint negotiation.
+Q Doctors earn more than cleaners mainly because of… | longer training and scarcity of skills | luck only ~ shorter hours ~ government decree only | Scarce skills earn more.
+# business-organisations
+P A sole proprietor… | owns and controls the business alone | shares ownership with 20 people ~ sells shares publicly ~ is a public corporation | Types. | One owner.
+P A partnership usually has between… | 2 and 20 partners | 1 and 2 ~ 50 and 100 ~ unlimited | Types. | 2–20.
+P A limited liability company protects owners’… | personal assets | debts ~ employees ~ customers | Feature. | Limited liability.
+P A private limited company (Ltd) cannot… | sell shares to the public | have shareholders ~ make profit ~ employ staff | Ltd. | Private.
+P A cooperative society is owned by… | its members | the government ~ foreign investors ~ one person | Types. | Members.
+P Public corporations are owned by… | government | private individuals ~ cooperatives ~ partners | Types. | State.
+P A disadvantage of sole proprietorship is… | limited capital | shared profits ~ public accounts required ~ many owners | Problem. | Capital.
+P An advantage of a partnership over sole trading is… | more capital and skills | unlimited liability for all ~ no profit sharing ~ public shares | Benefit. | More resources.
+P Debentures are… | loans to a company | shares ~ profits ~ dividends | Finance. | Loans.
+P Companies in Nigeria are registered with the… | Corporate Affairs Commission | INEC ~ NAFDAC ~ FRSC | Registration. | CAC.
+Q Shares of a public limited company can be bought on the… | stock exchange | local market ~ church bazaar ~ motor park | Plcs trade publicly.
+Q Nationalisation means government… | takes over private firms | sells its firms ~ closes all firms ~ reduces taxes | State takes ownership.
+Q A dormant partner… | contributes capital but takes no part in management | manages daily ~ has no capital ~ is an employee | Sleeping partner.
+Q The Nigerian Exchange Group is located in… | Lagos | Abuja ~ Kano ~ Port Harcourt | It is based in Lagos.
+Q A cooperative distributes surplus to members according to… | their patronage | their age ~ their height ~ the government | Rewards based on use.
+Q Privatisation is expected to improve… | efficiency | waste ~ losses ~ red tape | Profit motive drives efficiency.
+Q The document that sets out the internal rules of a company is the… | articles of association | memorandum of association ~ prospectus ~ partnership deed | Internal regulations.
+Q A franchise allows a business to… | use another firm’s brand and system | avoid taxes ~ print money ~ become a government | E.g. fast-food chains.
+# location-and-localisation-of-industries
+P Industries using bulky raw materials locate near… | the source of raw materials | the coast always ~ the market always ~ the capital city | Factor. | Raw materials.
+P Industries producing perishable goods locate near… | the market | the source only ~ deserts ~ mountains | Factor. | Market.
+P Availability of power influences… | industrial location | the national anthem ~ rainfall ~ language | Factor. | Power.
+P Ajaokuta steel complex is in… | Kogi State | Lagos State ~ Kano State ~ Rivers State | Location. | Kogi.
+P Government incentives like tax holidays attract industries to… | less developed areas | already crowded areas ~ foreign countries ~ nowhere | Policy. | Incentives.
+P Localisation of industry brings… | external economies of scale | internal diseconomies only ~ less infrastructure ~ fewer workers | Benefit. | External economies.
+P Kano is known for… | textiles and leather | crude oil ~ steel ~ shipbuilding | Location. | Leather.
+P Heavy traffic and high rents in an industrial cluster are… | diseconomies of localisation | economies of scale ~ incentives ~ raw materials | Problem. | Congestion.
+P Footloose industries… | can locate almost anywhere | must be near raw materials ~ must be near the coast ~ cannot move | Type. | Flexible.
+P The Onitsha main market is a centre of… | trade and commerce | oil drilling ~ steel making ~ fishing only | Location. | Trade.
+Q Breweries often locate near markets because beer is… | bulky and costly to transport | weightless ~ a raw material ~ perishable in seconds | Finished product is heavy.
+Q Industries locating near seaports benefit from… | easy import and export | high transport costs ~ no labour ~ desert conditions | Ports cut shipping costs.
+Q Ancillary industries are those that… | supply services to the main industry | compete with it ~ close it down ~ own it | Supporting firms.
+Q The refinery at Kaduna is an example of… | government influence on location | raw material location ~ market location only ~ accident | Government chose the site.
+Q Labour supply influences location because some industries need… | skilled or cheap labour | no workers ~ only machines ~ only managers | Labour availability.
+Q The cement factory at Ewekoro is near… | limestone deposits | the sea ~ oil wells ~ tin mines | Raw material location.
+Q Dispersal of industries helps to… | spread development to more regions | increase congestion ~ concentrate pollution ~ reduce jobs | Balanced development.
+Q Export processing zones encourage… | export-oriented industries | imports only ~ unemployment ~ closures | Incentives for exporters.
+# agriculture-in-the-nigerian-economy
+P Agriculture is the largest employer of… | labour in Nigeria | foreign workers only ~ civil servants ~ bankers | Role. | Employment.
+P Agriculture provides… | food for the population | crude oil ~ steel ~ electricity | Role. | Food.
+P The Green Revolution programme began in… | 1980 | 1960 ~ 1999 ~ 2015 | Policy. | 1980.
+P A problem of Nigerian agriculture is… | over-dependence on rainfall | too much irrigation ~ too many tractors ~ excess credit | Problem. | Rain-fed.
+P Commodity boards were set up to… | market export crops | collect personal taxes ~ run schools ~ build roads | History. | Marketing.
+P Cocoa is mainly produced in… | the South-West | the far North ~ Lake Chad ~ the Sahel | Region. | South-West.
+P Groundnut pyramids were famous in… | Kano | Lagos ~ Enugu ~ Calabar | History. | Kano.
+P Agricultural exports earn… | foreign exchange | debts ~ inflation ~ unemployment | Role. | Forex.
+P The decline of agriculture after the oil boom is called… | Dutch disease | Green Revolution ~ boom ~ cartel | Effect. | Dutch disease.
+P Land tenure problems discourage… | large-scale farming | small gardens ~ hunting ~ fishing only | Problem. | Investment.
+Q The Agricultural Transformation Agenda was launched in… | 2011 | 1976 ~ 1980 ~ 1999 | Under the Jonathan administration.
+Q River Basin Development Authorities were created to… | provide irrigation and water | build airports ~ run banks ~ collect taxes | They manage water for farming.
+Q Rural–urban migration affects agriculture by… | reducing farm labour | adding farm labour ~ increasing yields ~ cutting costs | Youths leave farms.
+Q Agriculture contributes to industry by supplying… | raw materials | electricity ~ machines ~ banking services | Cotton, cocoa, rubber.
+Q Poor storage leads to… | post-harvest losses | higher yields ~ lower prices always ~ more exports | Crops spoil.
+Q The Anchor Borrowers’ Programme is run by the… | Central Bank of Nigeria | FIRS ~ INEC ~ NNPC | It lends to smallholders.
+Q Before oil, Nigeria’s main export earnings came from… | agriculture | manufacturing ~ tourism ~ banking | Cocoa, groundnuts, palm oil.
+Q Mechanisation is limited by… | high cost of machines and small farms | too much land ~ cheap tractors ~ excess capital | Costs and fragmentation.
+# industrialisation-and-the-petroleum-sector
+P Industrialisation means… | developing manufacturing industries | returning to subsistence farming ~ closing factories ~ ending trade | Meaning. | Manufacturing.
+P Import substitution means… | producing locally what was imported | importing more ~ exporting raw materials only ~ banning production | Strategy. | Local production.
+P Export promotion strategy… | encourages industries to produce for export | bans exports ~ imports raw materials only ~ ends trade | Strategy. | Exports.
+P Oil was first discovered in commercial quantities in Nigeria in… | 1956 | 1914 ~ 1960 ~ 1973 | History. | 1956.
+P NNPC was established in… | 1977 | 1960 ~ 1999 ~ 1956 | History. | 1977.
+P Petroleum products include… | petrol, kerosene and diesel | cocoa ~ cotton ~ yam | Products. | Fuels.
+P Over-dependence on oil makes the economy vulnerable to… | oil price falls | rainfall ~ population growth only ~ elections | Risk. | Price shocks.
+P Gas flaring wastes… | natural gas | crude oil only ~ water ~ coal | Problem. | Gas.
+P Indigenisation decrees aimed to… | increase Nigerian ownership of businesses | sell firms to foreigners ~ close firms ~ end trade | Policy. | Local ownership.
+P Industrial development requires… | stable power and good infrastructure | no roads ~ no electricity ~ no skills | Requirement. | Infrastructure.
+Q The Niger Delta Development Commission (NDDC) was set up to… | develop oil-producing areas | refine all crude ~ fix oil prices ~ export cocoa | It addresses Niger Delta development.
+Q The Petroleum Industry Act was signed in… | 2021 | 1977 ~ 1999 ~ 2011 | It reformed the oil sector.
+Q A benefit of the oil sector is… | government revenue and foreign exchange | lower pollution ~ more farming ~ fewer imports always | Oil funds the budget.
+Q Oil theft and pipeline vandalism lead to… | revenue losses | higher exports ~ cleaner rivers ~ more jobs | Lost oil means lost income.
+Q Local content policy in the oil industry aims to… | increase Nigerian participation | hire only foreigners ~ export jobs ~ close refineries | More local firms and workers.
+Q A constraint on industrialisation is… | inadequate capital | excess electricity ~ too much infrastructure ~ surplus skilled labour | Capital is scarce.
+Q The Dangote refinery is located in… | Lagos (Lekki) | Kano ~ Port Harcourt ~ Warri | Lekki Free Zone.
+Q Dependence on imported refined petrol despite crude production shows… | weak local refining capacity | strong refining ~ no oil ~ excess refineries | Refineries underperformed.
+# population-and-the-economy
+P Population census is conducted by the… | National Population Commission | INEC ~ NBS only ~ CBN | Body. | NPC.
+P Birth rate minus death rate gives the… | natural growth rate | migration rate ~ dependency ratio ~ census | Measures. | Natural increase.
+P Dependency ratio compares… | dependants to the working population | men to women ~ urban to rural ~ exports to imports | Measures. | Dependants.
+P Underpopulation means… | too few people to use resources fully | too many people ~ ideal population ~ no people | Concepts. | Too few.
+P Overpopulation means… | too many people for available resources | too few people ~ optimum ~ no migration | Concepts. | Too many.
+P Malthus said food supply grows… | arithmetically | geometrically ~ not at all ~ faster than population | Theory. | Arithmetic.
+P A population pyramid with a wide base shows… | a high birth rate | an ageing population ~ low birth rate ~ no children | Structure. | Young.
+P Rural–urban migration causes… | urban congestion | rural overcrowding ~ less traffic ~ empty cities | Effect. | Congestion.
+P A large population provides a big… | market and labour force | debt only ~ export surplus always ~ desert | Benefit. | Market.
+P Family planning helps to… | control population growth | increase birth rates ~ end migration ~ raise death rates | Policy. | Control.
+Q Malthus suggested population could be checked by… | famine, disease and war (positive checks) | more food always ~ industrialisation only ~ immigration | Positive and preventive checks.
+Q Birth rate 40 per 1,000, death rate 15 per 1,000. Natural growth = | 25 per 1,000 (2.5%) | 55 per 1,000 ~ 15 per 1,000 ~ 40 per 1,000 | 40 − 15.
+Q The working population is usually aged… | 15–64 | 0–14 ~ 65 and above ~ 5–10 | Economically active ages.
+Q An ageing population raises spending on… | pensions and health care | primary schools ~ maternity only ~ youth sports | More elderly dependants.
+Q Brain drain reduces… | skilled labour at home | population abroad ~ unemployment always ~ imports | Skilled workers emigrate.
+Q Nigeria is the most populous country in… | Africa | the world ~ Europe ~ Asia | Over 200 million people.
+Q The last national census in Nigeria was held in… | 2006 | 1991 ~ 2016 ~ 2023 | The 2006 census.
+Q A youthful population can drive growth if… | it is educated and employed | it is idle ~ it emigrates ~ it is unskilled | Human capital matters.
+# inflation-and-deflation
+P Cost-push inflation results from… | rising production costs | excess demand ~ falling costs ~ lower wages | Types. | Costs.
+P Imported inflation comes from… | rising prices of imported goods | local farming ~ falling oil prices ~ lower taxes | Types. | Imports.
+P Inflation hurts people on… | fixed incomes | rising incomes ~ indexed pensions only ~ profits | Effect. | Fixed income.
+P During inflation, lenders lose because… | loans are repaid with money worth less | interest rises forever ~ prices fall ~ debts disappear | Effect. | Real value falls.
+P Reducing government spending helps to… | control inflation | increase inflation ~ raise demand ~ print money | Control. | Fiscal policy.
+P Stagflation is… | high inflation with high unemployment | low inflation with growth ~ deflation only ~ boom | Concept. | Stagnation + inflation.
+P A price index measures… | changes in the general price level | population ~ national income only ~ wages only | Measure. | Prices.
+P Creeping inflation is… | mild, slow inflation | very rapid inflation ~ deflation ~ zero inflation | Types. | Mild.
+P Deflation may lead to… | reduced spending and unemployment | higher prices ~ more investment always ~ boom | Effect. | Slowdown.
+P Increasing output of goods helps to reduce… | demand-pull inflation | supply ~ wages ~ exports | Control. | Supply.
+Q Excess money supply causes… | demand-pull inflation | deflation ~ cost-push only ~ falling prices | More money, more demand.
+Q A rise in wages without productivity gains can cause… | cost-push inflation | deflation ~ unemployment only ~ lower prices | Higher costs, higher prices.
+Q CPI rose from 200 to 220. Inflation rate = | 10% | 20% ~ 2% ~ 220% | 20 ÷ 200.
+Q Inflation erodes… | the value of savings | debts ~ prices ~ imports | Savings buy less.
+Q Raising interest rates controls inflation by… | reducing borrowing and spending | increasing spending ~ printing money ~ cutting taxes | Monetary tightening.
+Q Wage–price spiral means… | wages and prices push each other up | prices fall ~ wages fall ~ nothing changes | A cycle of rises.
+Q Price controls are a ___ method of fighting inflation. | direct | indirect ~ monetary ~ fiscal | Direct intervention.
+Q Galloping inflation means prices rise… | very rapidly | slowly ~ not at all ~ fall | Fast double-digit rises.
+# unemployment
+P Unemployment is when people who are willing and able to work… | cannot find jobs | refuse jobs ~ retire ~ are students | Meaning. | No jobs.
+P Frictional unemployment occurs when people are… | between jobs | permanently unemployable ~ retired ~ in school | Types. | Between jobs.
+P Seasonal unemployment affects… | farm workers in the dry season | bankers ~ teachers always ~ doctors | Types. | Seasonal.
+P Technological unemployment is caused by… | machines replacing workers | more jobs ~ strikes ~ holidays | Types. | Machines.
+P Unemployment rate = unemployed ÷ … | labour force × 100 | population × 100 ~ employed only ~ GDP | Measure. | Labour force.
+P An effect of unemployment is… | increased crime and poverty | higher tax revenue ~ more savings ~ less poverty | Effect. | Crime.
+P Underemployment means… | working below one’s skills or hours desired | being fully employed ~ being retired ~ being a student | Concept. | Under-used.
+P Investment in industries helps reduce… | unemployment | employment ~ output ~ income | Solution. | Jobs.
+P Skills acquisition programmes reduce… | structural unemployment | employment ~ wages ~ productivity | Solution. | Skills.
+P Expanding agriculture can create… | many rural jobs | fewer jobs ~ only urban jobs ~ no jobs | Solution. | Jobs.
+Q Unemployed 3 million, labour force 30 million. Unemployment rate = | 10% | 3% ~ 30% ~ 90% | 3 ÷ 30.
+Q Unemployment caused by a fall in total demand is… | cyclical | frictional ~ seasonal ~ voluntary | Demand-deficient.
+Q A graduate working as a bus conductor is an example of… | underemployment | full employment ~ frictional unemployment only ~ retirement | Skills are under-used.
+Q Workers who refuse available jobs at going wages are… | voluntarily unemployed | involuntarily unemployed ~ underemployed ~ retired | They choose not to work.
+Q Government can reduce unemployment through… | increased public spending on projects | cutting all spending ~ closing schools ~ banning businesses | Spending creates jobs.
+Q Job centres and information services reduce… | frictional unemployment | structural unemployment only ~ seasonal unemployment ~ inflation | They match workers to jobs.
+Q A cause of unemployment in Nigeria is… | rapid population growth | shortage of workers ~ excess factories ~ high savings | Labour force grows faster than jobs.
+Q Unemployment reduces government revenue because… | fewer people pay income tax | prices fall ~ exports rise ~ banks close | Lower incomes, lower taxes.
+# economic-development-and-planning
+P Economic development includes… | improvements in living standards, health and education | only GDP growth ~ only population growth ~ only inflation | Meaning. | Broad.
+P A development plan sets… | goals and strategies for a period | daily weather forecasts ~ football fixtures ~ exam timetables | Planning. | Targets.
+P Infrastructure includes… | roads, power and water supply | clothes ~ jewellery ~ toys | Requirement. | Infrastructure.
+P Human capital is improved through… | education and health | more weapons ~ more imports ~ more debt | Factor. | Skills.
+P A problem of development planning is… | inadequate data | too much data ~ perfect implementation ~ excess funds | Problem. | Data.
+P Corruption hinders development by… | diverting public funds | building roads ~ improving schools ~ creating jobs | Obstacle. | Waste.
+P Vision 20:2020 aimed to make Nigeria one of the… | top 20 economies by 2020 | top 5 by 2010 ~ poorest by 2020 ~ smallest by 2020 | Plan. | Top 20.
+P Sustainable development meets present needs without… | harming future generations | using resources ~ growth ~ planning | Concept. | Future.
+P Foreign aid can help development by… | providing capital and skills | causing inflation only ~ ending trade ~ closing firms | Finance. | Support.
+P Rolling plans are… | revised regularly | fixed forever ~ never written ~ only for one day | Types. | Updated.
+Q HDI combines life expectancy, education and… | income per head | military strength ~ land area ~ rainfall | Three dimensions.
+Q Economic growth without development may leave… | poverty and inequality unchanged | everyone rich ~ no poverty ~ perfect services | Growth may not be shared.
+Q The Economic Recovery and Growth Plan (ERGP) covered… | 2017–2020 | 1962–1968 ~ 1999–2003 ~ 2025–2030 | ERGP was 2017–2020.
+Q The Second National Development Plan (1970–1974) focused on… | post-war reconstruction | colonial rule ~ oil discovery ~ independence | It followed the civil war.
+Q The National Planning Commission (now Ministry of Budget and Planning) is responsible for… | national development planning | elections ~ policing ~ printing money | It prepares plans.
+Q A characteristic of developing countries is… | low per capita income | very high savings ~ advanced industry ~ low birth rates | Incomes are low.
+Q Investment in power supply promotes… | industrial growth | unemployment ~ inflation only ~ pollution only | Firms need electricity.
+Q The Sustainable Development Goals (SDGs) number… | 17 | 8 ~ 10 ~ 25 | 17 goals for 2030.
+# balance-of-payments-and-exchange-rates
+P The balance of payments records… | all transactions between a country and the rest of the world | only government spending ~ only domestic trade ~ only wages | Meaning. | All transactions.
+P The current account includes… | trade in goods, services and transfers | only loans ~ only investment ~ only gold | Accounts. | Current.
+P The capital account records… | flows of investment and loans | only goods ~ only tourism ~ only salaries | Accounts. | Capital flows.
+P A floating exchange rate is set by… | market demand and supply | government only ~ the IMF only ~ the WTO | Systems. | Market.
+P A fixed exchange rate is set by… | the government or central bank | the market alone ~ traders ~ tourists | Systems. | Official.
+P A balance of payments deficit can be corrected by… | devaluation and reducing imports | increasing imports ~ banning exports ~ printing money | Correction. | Policies.
+P Appreciation of the naira makes imports… | cheaper | dearer ~ banned ~ unchanged | Effect. | Cheaper.
+P External reserves are held by the… | Central Bank | FIRS ~ INEC ~ commercial schools | Reserves. | CBN.
+P Foreign direct investment is recorded in the… | capital/financial account | current account only ~ trade account only ~ no account | Accounts. | Financial.
+P Invisible exports include… | shipping and insurance services | crude oil ~ cocoa ~ rubber | Types. | Services.
+Q A current account deficit means a country… | spends more on imports than it earns from exports and transfers | has a surplus ~ has no trade ~ exports more | Outflows exceed inflows.
+Q Exchange control means… | government restricts access to foreign currency | free trade ~ no currency ~ open borders | Rationing forex.
+Q If ₦1,500 = $1 changes to ₦1,600 = $1, the naira has… | depreciated | appreciated ~ stayed fixed ~ become dollarised | More naira per dollar.
+Q Payments by foreign tourists in Nigeria are… | invisible exports | visible imports ~ visible exports ~ capital outflows | Services sold to foreigners.
+Q A managed float means… | the market sets rates but the central bank intervenes | the rate never changes ~ there is no currency ~ only barter | Market with intervention.
+Q Diaspora remittances help Nigeria’s… | current account | trade deficit worsen always ~ inflation only ~ population | Transfers are inflows.
+Q Import substitution helps the balance of payments by… | reducing imports | increasing imports ~ reducing exports ~ removing reserves | Fewer foreign goods bought.
+Q Interest paid on foreign loans is recorded as… | an outflow in the current account (income) | an export ~ a visible import ~ a reserve | Income payments abroad.
+# financial-institutions-and-the-capital-market
+P The money market deals in… | short-term funds | long-term shares only ~ land ~ property | Markets. | Short term.
+P The capital market deals in… | long-term funds | short-term loans only ~ cash only ~ barter | Markets. | Long term.
+P The primary market deals in… | new securities | second-hand shares only ~ used cars ~ farm produce | Markets. | New issues.
+P The secondary market deals in… | existing securities | new issues only ~ farm produce ~ cash loans only | Markets. | Resale.
+P Insurance companies help by… | pooling risks | creating risks ~ printing money ~ setting exchange rates | Institutions. | Risk pooling.
+P Mortgage banks provide… | loans for housing | loans for cars only ~ crop insurance ~ currency | Specialised banks. | Housing.
+P A stockbroker… | buys and sells shares for clients | prints money ~ issues passports ~ insures cars | Market players. | Broker.
+P Treasury bills are issued by the… | government (through the CBN) | private firms ~ schools ~ churches | Instruments. | Government.
+P Microfinance banks serve… | small businesses and low-income people | only large companies ~ only governments ~ only foreigners | Banks. | Small clients.
+P Pension funds are regulated by… | PenCom | SEC ~ NAICOM ~ NDIC | Regulators. | PenCom.
+Q The Bank of Industry provides… | long-term finance to industries | short-term loans to students only ~ insurance ~ currency | It funds manufacturing.
+Q NDIC protects… | bank depositors | shareholders only ~ the CBN ~ importers | Deposit insurance.
+Q Commercial papers are traded in the… | money market | capital market only ~ commodity market ~ labour market | Short-term debt.
+Q Shares represent… | ownership in a company | loans to a company ~ a bank deposit ~ tax payments | Shareholders are owners.
+Q NAICOM regulates… | insurance companies | banks ~ pension funds ~ stockbrokers | National Insurance Commission.
+Q A bull market is one where share prices are… | rising | falling ~ fixed ~ zero | Bulls charge up.
+Q The capital market helps the economy by… | mobilising long-term funds for investment | printing money ~ fixing prices ~ collecting taxes | It channels savings.
+Q The Development Bank of Nigeria mainly supports… | MSMEs through partner banks | foreign governments ~ the military ~ students only | Finance for small businesses.
+# economic-integration-ecowas-and-international-bodies
+P Economic integration means… | countries combining their economies to some degree | closing borders ~ ending trade ~ printing one currency always | Meaning. | Cooperation.
+P A customs union has free trade among members and a… | common external tariff | single currency ~ single army ~ no tariffs abroad | Stages. | CET.
+P A common market allows free movement of goods and… | factors of production | only tourists ~ only cars ~ only money printing | Stages. | Labour and capital.
+P The IMF mainly helps countries with… | balance of payments problems | building schools ~ farming only ~ elections | Body. | BOP support.
+P ECOWAS headquarters is in… | Abuja | Accra ~ Lagos ~ Dakar | Body. | Abuja.
+P The African Development Bank finances… | development projects in Africa | European roads ~ Asian railways ~ US elections | Body. | AfDB.
+P A benefit of integration is… | a larger market | fewer customers ~ higher tariffs ~ less trade | Benefit. | Market size.
+P A problem of ECOWAS is… | political instability in member states | too much trade ~ excess infrastructure ~ one language | Problem. | Instability.
+P The eco is the proposed… | ECOWAS single currency | Nigerian state ~ trade tax ~ bank | Policy. | Currency.
+P The WTO replaced the… | GATT | IMF ~ OPEC ~ ECOWAS | History. | GATT.
+Q ECOWAS was formed by the Treaty of… | Lagos | Rome ~ Paris ~ Accra | Signed in Lagos in 1975.
+Q An economic union includes a common market plus… | harmonised economic policies | no trade ~ separate currencies always ~ tariffs between members | Deepest stage short of full union.
+Q Trade creation occurs when integration… | shifts production to more efficient member producers | raises costs ~ stops trade ~ increases tariffs | Cheaper sources within the bloc.
+Q The World Bank is also known as the… | IBRD | IMF ~ WTO ~ AU | International Bank for Reconstruction and Development.
+Q AfCFTA came into effect for trading in… | 2021 | 1975 ~ 2002 ~ 2015 | Trading began 1 January 2021.
+Q The ECOWAS Protocol on Free Movement allows citizens to… | travel without visas within member states | vote in all states ~ avoid taxes ~ own all land | Visa-free travel.
+Q OPEC’s headquarters is in… | Vienna | Abuja ~ Riyadh ~ Geneva | OPEC is based in Austria.
+Q A disadvantage of integration is… | loss of some policy independence | larger markets ~ more trade ~ cheaper goods | Members share decisions.
+# tools-of-economic-analysis
+P A bar chart represents data using… | rectangular bars | circles ~ lines only ~ pictures only | Charts. | Bars.
+P A line graph is best for showing… | changes over time | parts of a whole ~ locations ~ categories only | Charts. | Trends.
+P The mode is the… | most frequent value | middle value ~ average ~ range | Averages. | Most common.
+P The range is… | highest minus lowest value | the average ~ the middle value ~ the most frequent | Dispersion. | Spread.
+P Mean of 10, 20, 30, 40: | 25 | 20 ~ 30 ~ 100 | Average. | 100 ÷ 4.
+P Median of 3, 9, 5, 7, 1: | 5 | 7 ~ 9 ~ 3 | Median. | Ordered: 1,3,5,7,9.
+P A pie chart shows… | parts of a whole | changes over time ~ exact numbers only ~ locations | Charts. | Shares.
+P A pictogram uses… | pictures to represent data | equations ~ maps ~ only words | Charts. | Pictures.
+P Price now ₦450, base ₦300. Index = | 150 | 300 ~ 450 ~ 75 | (450 ÷ 300) × 100. | 150.
+P Standard deviation measures… | spread around the mean | the mode ~ the median ~ the total | Dispersion. | Spread.
+Q Mean of 5, 7, 9, 11: | 8 | 7 ~ 9 ~ 32 | 32 ÷ 4.
+Q Mode of 2, 4, 4, 6, 7: | 4 | 2 ~ 6 ~ 7 | 4 appears twice.
+Q Range of 12, 5, 20, 8: | 15 | 20 ~ 12 ~ 8 | 20 − 5.
+Q Median of 2, 4, 6, 8: | 5 | 4 ~ 6 ~ 20 | Average of 4 and 6.
+Q In a pie chart, a sector of 90° represents… | 25% of the total | 90% ~ 50% ~ 9% | 90 ÷ 360.
+Q Price index 120 means prices are ___ than in the base year. | 20% higher | 20% lower ~ 120% lower ~ the same | 120 − 100.
+Q A histogram is used for… | grouped frequency data | parts of a whole ~ maps ~ ranking | Continuous classes.
+Q Economists use graphs to… | show relationships between variables | hide data ~ replace thinking ~ print money | Graphs simplify analysis.

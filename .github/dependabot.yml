@@ -1,0 +1,28 @@
+# IQSkool — Dependabot version and security updates (docs/security-qa-checklist.md SQ-V05). Weekly, grouped so each
+# ecosystem opens at most one pull request a week; security updates open at once. CI must pass before merging.
+version: 2
+updates:
+  - package-ecosystem: composer
+    directory: /
+    schedule: { interval: weekly, day: monday, time: "06:00", timezone: Africa/Lagos }
+    open-pull-requests-limit: 5
+    groups:
+      composer-minor:
+        update-types: [minor, patch]
+    labels: [dependencies]
+  - package-ecosystem: npm
+    directory: /
+    schedule: { interval: weekly, day: monday, time: "06:00", timezone: Africa/Lagos }
+    open-pull-requests-limit: 5
+    groups:
+      npm-minor:
+        update-types: [minor, patch]
+    labels: [dependencies]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: { interval: weekly, day: monday, time: "06:00", timezone: Africa/Lagos }
+    labels: [dependencies]
+  - package-ecosystem: docker
+    directory: /infra/docker/php
+    schedule: { interval: weekly, day: monday, time: "06:00", timezone: Africa/Lagos }
+    labels: [dependencies]

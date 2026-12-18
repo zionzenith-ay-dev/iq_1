@@ -1,0 +1,15 @@
+# IQSkool robots.txt
+User-agent: *
+Disallow: /handlers/
+Disallow: /dev
+Disallow: /api/
+Disallow: /admin/
+Disallow: /learn/
+Disallow: /play/
+Disallow: /parent/
+Disallow: /teach/
+Disallow: /school/
+Disallow: /account/
+Disallow: /library/
+Disallow: /search
+Sitemap: https://iqskool.com/sitemap.xml

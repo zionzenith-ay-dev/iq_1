@@ -1,0 +1,456 @@
+# map-reading
+P On a 1:50,000 map, 2 cm represents… | 1 km | 2 km ~ 500 m ~ 10 km | 1 cm = 50,000 cm = 0.5 km. | 2 × 0.5 km.
+P The bearing of due south is… | 180° | 090° ~ 270° ~ 360° | Bearings. | South.
+P The bearing of north-east is… | 045° | 135° ~ 225° ~ 315° | Bearings. | Halfway N–E.
+P A six-figure grid reference locates a point to within… | 100 m on a 1:50,000 map | 1 km ~ 10 km ~ 1 m | Grid refs. | Tenths of a square.
+P A scale written as "1 cm to 1 km" is a… | statement scale | representative fraction ~ linear scale only ~ contour interval | Scale types. | Words.
+P The vertical distance between two neighbouring contours is the… | contour interval | scale ~ gradient ~ grid line | Contours. | Interval.
+P Contours widely spaced show a… | gentle slope | steep slope ~ cliff ~ waterfall | Contours. | Gentle.
+P A conventional sign is… | a symbol representing a feature on a map | a road sign ~ a contour ~ a compass | Map symbols. | Symbol.
+P Vertical lines on a grid are called… | eastings | northings ~ contours ~ isobars | Grid. | Eastings.
+P To measure a winding road on a map you can use… | a piece of string or the edge of paper | a compass only ~ a protractor only ~ a thermometer | Distance. | Follow curves.
+Q On a 1:20,000 map, 3 cm represents… | 600 m | 6 km ~ 60 m ~ 300 m | 3 × 20,000 cm = 60,000 cm.
+Q The bearing of south-west is… | 225° | 135° ~ 315° ~ 045° | Halfway S–W.
+Q Horizontal grid lines are called… | northings | eastings ~ contours ~ meridians | They count northwards.
+Q Contours forming closed rings with heights increasing inwards show a… | hill | valley ~ lake ~ plain | Hilltop.
+Q The ratio 1:100,000 is called a… | representative fraction | statement scale ~ linear scale ~ grid reference | RF.
+Q The magnetic north and true north differ by the… | magnetic declination (variation) | contour interval ~ scale ~ easting | Compass correction.
+Q A spot height shows… | the exact height of a point | a rainfall total ~ a road junction ~ a church | Height label.
+Q Reducing a map to half its length scale makes the area… | one quarter | half ~ the same ~ double | Area scale is the square.
+# physical-geography
+P Basalt is an example of… | igneous rock (extrusive) | sedimentary rock ~ metamorphic rock ~ organic rock | Rocks. | Cooled lava.
+P Sandstone is an example of… | sedimentary rock | igneous rock ~ metamorphic rock ~ volcanic glass | Rocks. | Cemented sand.
+P The movement of eroded material by a river is… | transportation | weathering ~ deposition ~ folding | Processes. | Carrying.
+P An ox-bow lake forms when… | a meander is cut off | a glacier melts ~ a volcano erupts ~ the sea floods | Rivers. | Cut-off.
+P The source of a river is… | where it begins | where it ends ~ its widest point ~ its delta | Rivers. | Start.
+P Wind erosion is most effective in… | deserts | rainforests ~ mangroves ~ polar ice caps only | Agents. | Dry areas.
+P A cliff is formed mainly by… | wave erosion | wind deposition ~ river deposition ~ ice melting | Coasts. | Waves.
+P The layer of Earth we live on is the… | crust | mantle ~ outer core ~ inner core | Structure. | Crust.
+P Deposition happens when an agent… | loses energy | gains speed ~ freezes ~ evaporates | Processes. | Drops load.
+P Fold mountains form from… | compression of rock layers | erosion of plains ~ river deposition ~ meteor impacts | Earth movements. | Folding.
+Q Quartzite is metamorphosed… | sandstone | clay ~ limestone ~ granite | Heat and pressure on sandstone.
+Q The point where a river enters the sea is its… | mouth | source ~ tributary ~ watershed | End of the river.
+Q A smaller river joining a main river is a… | tributary | distributary ~ estuary ~ delta | It feeds the main river.
+Q Volcanic eruptions bring up… | magma as lava | sediment ~ marble ~ coal | Molten rock.
+Q A waterfall forms where… | hard rock overlies soft rock | the river reaches the sea ~ the land is flat ~ wind blows sand | Differential erosion.
+Q Sand dunes are formed by… | wind deposition | wave erosion ~ glacial erosion ~ river erosion | Wind drops sand.
+Q The boundary between two drainage basins is the… | watershed | confluence ~ delta ~ meander | High ground between basins.
+Q Coal is a… | sedimentary rock of organic origin | igneous rock ~ metamorphic rock ~ volcanic rock | From plant remains.
+# climate-and-vegetation
+P Weather is the… | day-to-day state of the atmosphere | average over 30 years ~ type of soil ~ height of land | Definitions. | Short term.
+P Rainfall is measured with a… | rain gauge | barometer ~ hygrometer ~ anemometer | Instruments. | Gauge.
+P Air pressure is measured with a… | barometer | thermometer ~ rain gauge ~ wind vane | Instruments. | Pressure.
+P Wind direction is shown by a… | wind vane | anemometer ~ barometer ~ hygrometer | Instruments. | Direction.
+P The tropical rainforest has… | heavy rainfall all year and tall evergreen trees | little rain and cacti ~ grass only ~ conifers | Belts. | Wet, dense.
+P Savanna vegetation is mainly… | grassland with scattered trees | dense forest ~ desert ~ swamp | Belts. | Grass and trees.
+P Temperature falls with height by about… | 6.5 °C per 1,000 m | 1 °C per 1,000 m ~ 20 °C per 100 m ~ 0 °C | Lapse rate. | 6.5.
+P The Jos Plateau is cooler than Lagos because of… | its higher altitude | being nearer the sea ~ more rainfall only ~ longer days | Factors. | Altitude.
+P The south-west monsoon brings to Nigeria… | rain | dust ~ snow ~ dry air | Winds. | Moist air.
+P Vegetation that loses leaves in the dry season is… | deciduous | evergreen ~ coniferous ~ epiphytic | Plants. | Deciduous.
+Q Humidity is measured with a… | hygrometer | barometer ~ anemometer ~ rain gauge | Moisture in air.
+Q Wind speed is measured with an… | anemometer | barometer ~ hygrometer ~ wind vane | Spinning cups.
+Q The Sahel lies between… | the Sahara and the savanna | the rainforest and the sea ~ two oceans ~ the Alps and the Rhine | Semi-arid belt.
+Q Coastal areas have a smaller temperature range because… | the sea warms and cools slowly | they are higher ~ they have no wind ~ they are deserts | Maritime influence.
+Q Montane vegetation is found on… | high plateaus and mountains | coastal swamps ~ desert sand seas ~ river deltas only | Highland vegetation.
+Q The Guinea savanna lies… | south of the Sudan savanna | north of the Sahel ~ in the Niger Delta ~ along the coast | Wetter savanna.
+Q Relief rainfall occurs when moist air… | rises over high land | sinks over a plain ~ meets a desert ~ stays still | Orographic rain.
+Q The rainy season in southern Nigeria usually lasts about… | 8–9 months | 1 month ~ 12 months always ~ 3 months | Long wet season in the south.
+# population
+P Life expectancy is… | the average number of years a person is expected to live | the birth rate ~ the number of children per woman ~ total population | Terms. | Years.
+P A population pyramid with a narrow base shows… | a low birth rate | a high birth rate ~ many young people ~ rapid growth | Pyramids. | Few births.
+P Births 30 and deaths 10 per 1,000 give a growth rate of… | 2% | 20% ~ 3% ~ 0.2% | (B − D)/10. | 20 per 1,000.
+P A pull factor of a city is… | better job opportunities | crime ~ congestion ~ pollution | Migration. | Attracts.
+P A push factor from rural areas is… | lack of amenities | good schools ~ plenty of jobs ~ reliable power | Migration. | Drives away.
+P Dependants in a population are mainly… | children and the elderly | working adults ~ farmers ~ students over 30 | Dependency. | Non-working.
+P A census is… | an official count of the population | a map ~ a tax ~ a migration | Data. | Count.
+P Overpopulation means… | too many people for the available resources | too few people ~ equal men and women ~ zero growth | Terms. | Pressure.
+P Population distribution describes… | how people are spread over an area | the birth rate ~ the death rate ~ income level | Terms. | Spread.
+P The movement of people into a country is… | immigration | emigration ~ urbanisation ~ rural depopulation | Migration. | In.
+Q The movement of people out of a country is… | emigration | immigration ~ in-migration ~ census | Out.
+Q A town of 200,000 people over 50 km² has density… | 4,000 per km² | 400 per km² ~ 10,000 per km² ~ 250 per km² | 200,000 ÷ 50.
+Q A densely populated part of Nigeria is… | the South-East | the Sahel fringe of Borno ~ Gashaka-Gumti park ~ the Mambilla highlands | High density in the south-east.
+Q A high dependency ratio means… | many dependants per worker | few children ~ few old people ~ many workers per dependant | Burden on workers.
+Q Nigeria's population is best described as… | youthful | ageing ~ declining ~ static | Broad-based pyramid.
+Q Seasonal movement of herders with their animals is… | transhumance | emigration ~ urbanisation ~ commuting | Seasonal grazing migration.
+Q Underpopulation means… | too few people to use resources fully | too many people ~ high crime ~ many immigrants only | Resources underused.
+Q Improved healthcare usually causes the death rate to… | fall | rise ~ stay the same ~ double | Better health, fewer deaths.
+# economic-geography
+P Farming is in the… | primary sector | secondary sector ~ tertiary sector ~ quaternary sector | Sectors. | Primary.
+P Car assembly is in the… | secondary sector | primary sector ~ tertiary sector ~ quaternary sector | Sectors. | Manufacturing.
+P Research and development is in the… | quaternary sector | primary sector ~ secondary sector ~ extractive sector | Sectors. | Knowledge.
+P Air transport is best for… | fast movement of light, valuable goods | heavy bulky goods ~ cheap cargo ~ crude oil | Transport. | Speed.
+P An industry located near its raw materials is… | raw-material oriented | market oriented ~ footloose ~ labour oriented | Location. | Near inputs.
+P A footloose industry is… | free to locate in many places | tied to raw materials ~ always on the coast ~ only near forests | Location. | Flexible.
+P Shifting cultivation involves… | moving to new land when soil is exhausted | farming the same land forever ~ irrigation only ~ greenhouse farming | Agriculture. | Rotate land.
+P Plantation agriculture usually grows… | one cash crop on a large scale | many food crops on small plots ~ only vegetables ~ only animals | Agriculture. | Monoculture.
+P Exports are goods… | sold to other countries | bought from other countries ~ kept at home ~ destroyed | Trade. | Out.
+P Railways are suitable for… | heavy goods over land at moderate cost | very fast passenger travel only ~ crossing oceans ~ door-to-door delivery | Transport. | Bulk overland.
+Q Fishing is in the… | primary sector | secondary sector ~ tertiary sector ~ quaternary sector | Extracting resources.
+Q Transport and retail are in the… | tertiary sector | primary sector ~ secondary sector ~ extractive sector | Services.
+Q A market-oriented industry locates… | near its customers | near raw materials ~ in the desert ~ at sea | Bread and soft drinks, for example.
+Q Pastoral farming means… | rearing animals | growing crops only ~ fishing ~ forestry | Livestock.
+Q Imports are goods… | bought from other countries | sold abroad ~ made locally ~ exported | In.
+Q Road transport's main advantage is… | door-to-door delivery | lowest cost for bulk ~ highest speed ~ no traffic | Flexibility.
+Q Mixed farming combines… | crops and livestock | fishing and mining ~ forestry and banking ~ two cash crops | Both together.
+Q A balance of trade is the difference between… | visible exports and imports | taxes and spending ~ births and deaths ~ rainfall and evaporation | Goods trade.
+# geography-of-nigeria-and-africa
+P The capital of Nigeria is… | Abuja | Lagos ~ Kano ~ Ibadan | Capitals. | Abuja.
+P Nigeria shares its western border with… | Benin | Cameroon ~ Chad ~ Niger only | Borders. | Benin.
+P Nigeria shares its eastern border with… | Cameroon | Benin ~ Ghana ~ Togo | Borders. | Cameroon.
+P The highest point in Nigeria is… | Chappal Waddi | Jos Plateau ~ Olumo Rock ~ Zuma Rock | Relief. | ~2,419 m.
+P Lake Chad is in the… | north-east of Nigeria | south-west ~ Niger Delta ~ centre | Drainage. | North-east.
+P The largest country in Africa by area is… | Algeria | Nigeria ~ Egypt ~ Sudan | Africa. | Algeria.
+P The Suez Canal links the Mediterranean and the… | Red Sea | Atlantic Ocean ~ Indian Ocean directly ~ Caspian Sea | Africa. | Red Sea.
+P The Benue rises in… | Cameroon | Guinea ~ Chad ~ Benin | Rivers. | Cameroon.
+P The River Niger rises in… | Guinea (Fouta Djallon) | Cameroon ~ Chad ~ Nigeria | Rivers. | Guinea.
+P AfCFTA aims to create… | a single African market | a single African army ~ a common language ~ one currency now | Integration. | Free trade.
+Q The Niger flows into the… | Atlantic Ocean (Gulf of Guinea) | Mediterranean ~ Lake Chad ~ Indian Ocean | Via the Niger Delta.
+Q The most populous country in Africa is… | Nigeria | Egypt ~ Ethiopia ~ South Africa | Over 200 million people.
+Q Mount Kilimanjaro is in… | Tanzania | Kenya ~ Uganda ~ Ethiopia | Highest in Africa.
+Q The Great Rift Valley runs through… | East Africa | West Africa ~ North Africa ~ Southern Nigeria | From Ethiopia southwards.
+Q Nigeria's northern neighbour is… | Niger | Chad ~ Benin ~ Cameroon | Niger Republic.
+Q The Kalahari Desert is in… | southern Africa | West Africa ~ North Africa ~ East Africa | Botswana area.
+Q The largest lake in Africa is… | Lake Victoria | Lake Chad ~ Lake Tanganyika ~ Lake Kainji | Shared by three countries.
+Q The Congo River is notable for… | the largest discharge in Africa | being the longest river in the world ~ flowing into the Mediterranean ~ drying up yearly | Huge volume.
+# the-earth-and-the-solar-system
+P The planet nearest the Sun is… | Mercury | Venus ~ Earth ~ Mars | Planets. | Mercury.
+P Earth revolves around the Sun in about… | 365¼ days | 24 hours ~ 30 days ~ 10 years | Revolution. | One year.
+P Earth rotates from… | west to east | east to west ~ north to south ~ south to north | Rotation. | Eastward.
+P The Equator is at latitude… | 0° | 90° ~ 23½° ~ 180° | Latitude. | 0°.
+P Longitude 0° is the… | Prime (Greenwich) Meridian | Equator ~ Tropic of Cancer ~ International Date Line | Longitude. | Greenwich.
+P A place 45° west of Greenwich is behind by… | 3 hours | 4 hours ~ 2 hours ~ 45 minutes | 15° per hour. | 45/15.
+P The Tropic of Cancer is at… | 23½° N | 23½° S ~ 66½° N ~ 0° | Latitude. | 23½ N.
+P An eclipse of the Sun occurs when… | the Moon passes between the Sun and Earth | Earth passes between the Sun and Moon ~ the Sun sets ~ clouds cover the Sun | Eclipses. | Moon in front.
+P The Earth's axis is tilted at about… | 23½° | 45° ~ 0° ~ 90° | Tilt. | 23½.
+P The red planet is… | Mars | Jupiter ~ Venus ~ Saturn | Planets. | Mars.
+Q The planet with prominent rings is… | Saturn | Mercury ~ Mars ~ Venus | Ring system.
+Q The longest day in the northern hemisphere is around… | 21 June | 21 December ~ 21 March ~ 1 January | Summer solstice.
+Q A place at 60° E is ahead of GMT by… | 4 hours | 6 hours ~ 3 hours ~ 2 hours | 60 ÷ 15.
+Q Lines of latitude are also called… | parallels | meridians ~ contours ~ isobars | They run parallel to the Equator.
+Q The International Date Line roughly follows… | 180° longitude | 0° longitude ~ the Equator ~ 90° E | Opposite Greenwich.
+Q An eclipse of the Moon occurs when… | Earth is between the Sun and Moon | the Moon is between the Sun and Earth ~ the Sun is between Earth and Moon ~ the Moon is full of clouds | Earth's shadow.
+Q Earth's natural satellite is… | the Moon | Mars ~ the Sun ~ Venus | One moon.
+Q The midnight sun is seen… | within the Arctic and Antarctic circles in summer | at the Equator ~ in the tropics ~ nowhere | Polar summer.
+# structure-of-the-earth-and-rocks
+P The thin outer layer of Earth is the… | crust | mantle ~ core ~ asthenosphere only | Layers. | Crust.
+P The inner core is… | solid iron and nickel | liquid rock ~ gas ~ sedimentary rock | Layers. | Solid.
+P The layer between crust and core is the… | mantle | lithosphere only ~ hydrosphere ~ atmosphere | Layers. | Mantle.
+P Igneous rocks form from… | cooled magma or lava | compressed sediments ~ shells only ~ heated sediments only | Rock types. | Cooling.
+P Limestone is a… | sedimentary rock | igneous rock ~ metamorphic rock ~ volcanic rock | Rock types. | From shells.
+P Gneiss forms from… | granite by metamorphism | sandstone by cementation ~ lava cooling ~ shells | Metamorphic. | Granite.
+P Continental crust is mainly… | granitic (sial) | basaltic (sima) ~ iron ~ water | Crust. | Sial.
+P Oceanic crust is mainly… | basaltic (sima) | granitic ~ limestone ~ sandstone | Crust. | Sima.
+P Fossils are most often found in… | sedimentary rocks | igneous rocks ~ magma ~ the core | Rocks. | Layers.
+P The rock cycle shows that rocks… | change from one type to another | never change ~ only melt ~ only erode | Cycle. | Change.
+Q The Mohorovičić discontinuity separates the… | crust and mantle | mantle and core ~ inner and outer core ~ atmosphere and crust | The Moho.
+Q Intrusive igneous rocks cool… | slowly underground, forming large crystals | quickly at the surface ~ in water ~ in the air | Plutonic rocks.
+Q Shale is a… | sedimentary rock | igneous rock ~ metamorphic rock ~ mineral ore | Compressed clay.
+Q Schist is a… | metamorphic rock | sedimentary rock ~ igneous rock ~ soil | Foliated rock.
+Q Pumice is a light igneous rock that… | can float on water | is heavy as iron ~ contains fossils ~ forms in rivers | Full of gas holes.
+Q The hottest layer of the Earth is the… | inner core | crust ~ mantle top ~ lithosphere | Thousands of °C.
+Q Sedimentary rocks form by… | deposition and compaction of sediments | cooling of magma ~ heat and pressure on rock ~ volcanic eruptions | Layered build-up.
+Q The lithosphere is made of… | the crust and upper mantle | the core only ~ the atmosphere ~ oceans | Rigid outer shell.
+# earth-movements-folding-faulting-and-vulcanicity
+P The Atlas Mountains are… | fold mountains | volcanic mountains ~ block mountains ~ residual mountains | Folding. | Fold.
+P A sunken block between faults is a… | rift valley (graben) | horst ~ anticline ~ syncline | Faulting. | Graben.
+P An upfold is an… | anticline | syncline ~ graben ~ horst | Folding. | Up.
+P A downfold is a… | syncline | anticline ~ horst ~ dyke | Folding. | Down.
+P A horizontal igneous intrusion is a… | sill | dyke ~ batholith ~ crater | Intrusions. | Horizontal.
+P A volcano that has not erupted for a long time but may erupt is… | dormant | active ~ extinct ~ composite only | Volcano types. | Sleeping.
+P Mount Cameroon is… | an active volcano | an extinct volcano ~ a fold mountain ~ a block mountain | West Africa. | Active.
+P The point on the surface above an earthquake's focus is the… | epicentre | crater ~ vent ~ magma chamber | Earthquakes. | Epicentre.
+P A large dome-shaped intrusion deep underground is a… | batholith | dyke ~ sill ~ laccolith only | Intrusions. | Batholith.
+P A tsunami is often caused by… | an undersea earthquake | a hurricane only ~ heavy rain ~ tides | Hazards. | Seismic wave.
+Q The Andes are… | young fold mountains | rift valleys ~ volcanic plugs only ~ residual hills | Fold mountains of South America.
+Q The opening at the top of a volcano is the… | crater | vent only ~ dyke ~ sill | Crater.
+Q A volcano not expected to erupt again is… | extinct | dormant ~ active ~ composite | Dead volcano.
+Q Plates moving apart create a… | divergent (constructive) boundary | convergent boundary ~ transform boundary ~ subduction zone | They separate.
+Q The Great Rift Valley was formed mainly by… | faulting | folding ~ wind erosion ~ deposition | Tensional faults.
+Q A geyser is a… | hot spring that erupts water and steam | type of fold ~ sand dune ~ river mouth | Volcanic feature.
+Q The Mid-Atlantic Ridge is an example of a… | constructive plate boundary | destructive boundary ~ fold mountain range ~ rift lake | Plates move apart.
+Q Earthquake waves are recorded by a… | seismograph | barometer ~ anemometer ~ hygrometer | Seismic instrument.
+# weathering-and-mass-wasting
+P Frost shattering occurs when… | water freezes in cracks and expands | rocks are dissolved by acid ~ plants grow ~ sand blows | Mechanical. | Freeze–thaw.
+P Oxidation is a type of… | chemical weathering | mechanical weathering ~ mass wasting ~ deposition | Chemical. | Oxygen reaction.
+P Burrowing animals cause… | biological weathering | chemical weathering only ~ deposition ~ folding | Biological. | Animals.
+P Carbonation affects mainly… | limestone | granite ~ basalt ~ quartzite | Chemical. | Carbonic acid.
+P A landslide is a… | rapid mass movement of rock and soil | slow creep ~ type of erosion by wind ~ river deposit | Mass wasting. | Fast.
+P Soil creep is… | very slow downslope movement | a sudden rockfall ~ a mudflow ~ an earthquake | Mass wasting. | Slow.
+P Exfoliation is common in… | hot deserts | polar areas ~ rainforests only ~ under the sea | Mechanical. | Day–night heating.
+P Mass wasting is caused mainly by… | gravity | wind ~ waves ~ ice only | Mass movement. | Gravity.
+P Hydrolysis breaks down… | feldspar into clay | limestone into sand ~ water into oxygen ~ coal into gas | Chemical. | Feldspar.
+P A mudflow is most likely after… | heavy rain on steep slopes | a long drought ~ snow on flat land ~ a calm day | Mass wasting. | Saturated soil.
+Q Weathering differs from erosion because weathering… | breaks rock without moving it | always moves rock away ~ only happens in rivers ~ needs wind | In-place breakdown.
+Q Chemical weathering is fastest in… | hot, wet climates | cold, dry climates ~ deserts ~ polar areas | Heat and water speed reactions.
+Q Salt crystal growth in cracks is… | mechanical weathering | chemical weathering ~ biological weathering ~ deposition | Physical pressure.
+Q A sudden fall of rock from a cliff is a… | rockfall | soil creep ~ solifluction ~ mudflow | Free fall.
+Q Planting trees on slopes helps to… | reduce landslides | cause rockfalls ~ increase creep ~ speed erosion | Roots bind soil.
+Q Lichens on rocks cause… | biological (and chemical) weathering | folding ~ faulting ~ deposition | Organisms release acids.
+Q Tilted fence posts on a slope suggest… | soil creep | earthquakes ~ floods ~ volcanoes | Slow movement shifts posts.
+Q Caves and stalactites form in… | limestone areas | granite areas ~ sand dunes ~ deltas | Solution of limestone.
+# rivers-and-their-landforms
+P Waterfalls and gorges are found mainly in the… | upper course | lower course ~ delta ~ estuary | Courses. | Youthful stage.
+P Meanders are typical of the… | middle and lower course | source ~ upper course only ~ watershed | Courses. | Mature.
+P Dissolving of rocks by river water is… | solution (corrosion) | abrasion ~ attrition ~ hydraulic action | Erosion. | Dissolving.
+P Rocks knocking against each other and becoming smaller is… | attrition | abrasion ~ solution ~ traction | Erosion. | Collisions.
+P The force of water alone breaking rock is… | hydraulic action | attrition ~ solution ~ saltation | Erosion. | Water force.
+P A flat area beside a river that floods is the… | floodplain | watershed ~ gorge ~ waterfall | Landforms. | Flood land.
+P Rolling of large stones along the riverbed is… | traction | suspension ~ solution ~ saltation | Transport. | Rolling.
+P A funnel-shaped river mouth is an… | estuary | delta ~ meander ~ levee | Mouths. | Estuary.
+P A drainage pattern where streams flow out from a central high point is… | radial | dendritic ~ trellis ~ rectangular | Patterns. | Radial.
+P Kainji Dam is on the… | River Niger | River Benue ~ River Kaduna ~ River Ogun | Nigeria. | Niger.
+Q River-carried pebbles scraping the bed is called… | abrasion (corrasion) | attrition ~ solution ~ deposition | Grinding the bed.
+Q Fine particles carried within the water are moved by… | suspension | traction ~ saltation ~ solution only | Floating load.
+Q Bouncing of small stones along the bed is… | saltation | suspension ~ traction ~ solution | Hopping.
+Q The point where two rivers meet is a… | confluence | source ~ mouth ~ watershed | Meeting point.
+Q An interlocking spur is found in the… | upper course | lower course ~ delta ~ estuary | Winding V-valley.
+Q A trellis drainage pattern develops on… | alternating hard and soft rock bands | uniform rock ~ volcanoes ~ flat deltas | Right-angled tributaries.
+Q Distributaries are found in… | deltas | gorges ~ waterfalls ~ the source | Channels branching seaward.
+Q The outer bank of a meander experiences mainly… | erosion | deposition ~ freezing ~ no change | Faster water cuts the outer bank.
+# arid-landforms-and-coastal-landforms
+P A star-shaped dune is a… | star dune | barchan ~ seif ~ yardang | Dunes. | Star.
+P A long ridge-shaped dune parallel to the wind is a… | seif | barchan ~ star dune ~ zeugen | Dunes. | Longitudinal.
+P An isolated steep-sided hill in a desert is an… | inselberg | wadi ~ oasis ~ spit | Arid. | Island mountain.
+P A fertile spot in a desert with water is an… | oasis | wadi ~ playa ~ erg | Arid. | Water.
+P A stretch of sand or shingle extending from the coast into the sea is a… | spit | stack ~ arch ~ cave | Coasts. | Spit.
+P Movement of sediment along a beach by waves is… | longshore drift | attrition ~ saltation ~ traction | Coasts. | Along the shore.
+P A wave-cut platform forms at the… | base of a retreating cliff | top of a dune ~ river source ~ desert oasis | Coasts. | Platform.
+P Wind lifting and removing loose sand is… | deflation | abrasion ~ attrition ~ hydraulic action | Arid. | Blowing away.
+P A natural arch forms when… | waves erode through a headland | wind piles sand ~ a river floods ~ a glacier melts | Coasts. | Through a headland.
+P Bar Beach in Lagos has suffered from… | coastal erosion | desertification ~ volcanic eruptions ~ glaciation | Nigeria. | Erosion.
+Q A temporary lake in a desert basin is a… | playa | wadi ~ oasis ~ inselberg | Salt flat when dry.
+Q A sandy desert is called an… | erg | reg ~ hamada ~ wadi | Sand sea.
+Q A stony desert surface is a… | reg | erg ~ playa ~ yardang | Gravel plain.
+Q A headland is… | land jutting out into the sea | a bay ~ a lagoon ~ a beach | Projecting land.
+Q A bay is formed by… | erosion of softer rock between headlands | wind deposition ~ volcanic action ~ glaciers | Softer rock retreats.
+Q Groynes are built on beaches to… | reduce longshore drift | increase erosion ~ attract tourists only ~ dry the sand | Trap sediment.
+Q A ridge of sediment that joins an island to the mainland is a… | tombolo | stack ~ wadi ~ dune | Connecting bar.
+Q Wind abrasion polishes rocks with… | blown sand | ice ~ river water ~ salt crystals | Sandblasting.
+# weather-and-climate-elements
+P A Stevenson screen is painted… | white | black ~ red ~ green | Instruments. | Reflect sunlight.
+P Maximum and minimum temperatures are recorded by a… | Six's thermometer | barometer ~ hygrometer ~ rain gauge | Instruments. | Max–min.
+P Rainfall from warm air meeting cold air is… | frontal (cyclonic) rainfall | relief rainfall ~ convectional rainfall ~ drizzle only | Types. | Fronts.
+P The dry north-east trade wind in Nigeria is the… | harmattan | south-west monsoon ~ sea breeze ~ land breeze only | Winds. | Harmattan.
+P Lines on a map joining places of equal temperature are… | isotherms | isobars ~ isohyets ~ contours | Isolines. | Temperature.
+P Daytime wind blowing from sea to land is a… | sea breeze | land breeze ~ harmattan ~ monsoon only | Local winds. | Sea to land.
+P Relative humidity is expressed as a… | percentage | temperature ~ pressure ~ length | Humidity. | %.
+P The mean daily temperature is… | (max + min) ÷ 2 | max − min ~ max × min ~ max only | Calculation. | Average.
+P The diurnal range of temperature is… | max − min for a day | (max + min) ÷ 2 ~ yearly average ~ max only | Calculation. | Difference.
+P Clouds form when air rises and… | cools to its dew point | warms up ~ sinks ~ stays still | Condensation. | Dew point.
+Q Max 32 °C and min 22 °C give a mean of… | 27 °C | 10 °C ~ 54 °C ~ 32 °C | (32 + 22) ÷ 2.
+Q Max 32 °C and min 22 °C give a diurnal range of… | 10 °C | 27 °C ~ 54 °C ~ 22 °C | 32 − 22.
+Q Night-time wind blowing from land to sea is a… | land breeze | sea breeze ~ harmattan ~ monsoon | Land cools faster.
+Q Southern Nigeria receives much convectional and… | relief rainfall (and frontal rainfall along the ITD) | snow ~ hail every day ~ no rain | Plus orographic effects.
+Q When the ITD moves north, Nigeria gets… | the rainy season | the harmattan ~ snow ~ drought everywhere | Moist air spreads north.
+Q Instruments in a Stevenson screen include… | wet- and dry-bulb thermometers | a rain gauge ~ a wind vane ~ a sunshine recorder | Shaded thermometers.
+Q Air pressure decreases with… | increasing altitude | increasing depth below sea level ~ falling temperature only ~ more humidity | Less air above.
+Q Cumulonimbus clouds are associated with… | thunderstorms | fine weather ~ fog only ~ drizzle only | Towering storm clouds.
+# climate-types-and-climate-change
+P The equatorial climate has… | high temperatures and rain all year | a long dry season ~ cold winters ~ little rain | Types. | Hot and wet.
+P The tropical continental climate has… | a wet and a dry season | rain every month ~ snow ~ no seasons | Types. | Two seasons.
+P The Mediterranean climate has… | hot dry summers and mild wet winters | rain all year ~ cold summers ~ no rain at all | Types. | Mediterranean.
+P The greenhouse effect is caused by gases that… | trap heat in the atmosphere | block all sunlight ~ cool the Earth ~ remove oxygen | Climate change. | Trap heat.
+P Methane is released mainly from… | livestock, rice fields and landfills | solar panels ~ wind turbines ~ trees | Greenhouse gases. | Methane.
+P Adapting to climate change includes… | planting drought-resistant crops | burning more coal ~ cutting forests ~ ignoring floods | Responses. | Adaptation.
+P Rising sea levels threaten… | low-lying coastal cities like Lagos | high plateaus ~ desert interiors ~ mountain tops | Effects. | Coasts.
+P The Paris Agreement aims to… | limit global warming | increase oil production ~ ban all travel ~ build more dams only | Agreements. | Limit warming.
+P Desert climate has… | very low rainfall and a large daily temperature range | heavy rain ~ cool nights only ~ high humidity | Types. | Arid.
+P Planting trees helps fight climate change by… | absorbing carbon dioxide | releasing methane ~ warming the air ~ blocking rain | Mitigation. | Carbon sinks.
+Q The hot desert climate is found in the… | Sahara | Congo Basin ~ Niger Delta ~ Amazon | Arid climate.
+Q A cool temperate maritime climate is found in… | Britain | Nigeria ~ Egypt ~ Saudi Arabia | Mild, wet all year.
+Q Burning fossil fuels releases… | carbon dioxide | oxygen ~ nitrogen only ~ water only | Main greenhouse gas.
+Q Switching to solar and wind power is an example of… | mitigation | adaptation ~ desertification ~ deforestation | Cutting emissions.
+Q A sign of climate change in northern Nigeria is… | spreading desertification | more glaciers ~ colder winters ~ snowfall | Sahara advancing.
+Q Melting polar ice contributes to… | rising sea levels | falling temperatures ~ more deserts only ~ fewer floods | More water in oceans.
+Q Building sea walls is an example of… | adaptation | mitigation ~ deforestation ~ emission | Living with the change.
+Q The climate of Lagos is mainly… | tropical wet (equatorial-monsoon) | desert ~ Mediterranean ~ polar | Hot and wet.
+# vegetation-and-soils-of-the-world
+P Plants adapted to salty, waterlogged coasts are… | mangroves | conifers ~ cacti ~ mosses only | Vegetation. | Mangrove.
+P The taiga is… | coniferous forest | tropical rainforest ~ desert scrub ~ savanna | Vegetation. | Boreal forest.
+P The subsoil is the… | B horizon | A horizon ~ C horizon ~ O horizon | Soil profile. | B.
+P The weathered parent material layer is the… | C horizon | A horizon ~ B horizon ~ O horizon | Soil profile. | C.
+P Humus is… | decomposed organic matter | sand ~ rock ~ salt | Soil. | Organic.
+P Laterite soils are typical of… | hot wet tropical areas | polar regions ~ cool temperate forests ~ ice sheets | Soils. | Tropical.
+P The tundra has… | mosses, lichens and short plants | tall evergreen trees ~ mangroves ~ baobabs | Vegetation. | Cold desert.
+P The baobab tree is typical of the… | savanna | rainforest ~ tundra ~ taiga | Vegetation. | Savanna.
+P Soil texture refers to… | the size of soil particles | soil colour only ~ soil age ~ soil depth | Soils. | Particle size.
+P Steppe and prairie are… | temperate grasslands | tropical forests ~ deserts ~ swamps | Vegetation. | Grassland.
+Q Desert plants that store water are… | succulents (xerophytes) | hydrophytes ~ epiphytes ~ conifers | Cacti, for example.
+Q The pampas of Argentina are… | temperate grasslands | tropical rainforest ~ coniferous forest ~ tundra | Grassland.
+Q Leaching removes nutrients by… | downward movement of water | wind blowing ~ animals digging ~ freezing | Water washes nutrients down.
+Q Loam soil is a mixture of… | sand, silt and clay | rocks only ~ salt and sand ~ ice and clay | Balanced texture.
+Q The A horizon is the… | topsoil | subsoil ~ bedrock ~ parent material | Top layer.
+Q The rainforest has a layered structure called… | canopy, understorey and forest floor | horizons A, B, C ~ isobars ~ strata of rock | Vegetation layers.
+Q Clay soils are… | sticky and hold water | loose and drain fast ~ always infertile ~ made of gravel | Fine particles.
+Q The savanna in Nigeria is often burnt during the… | dry season | rainy season ~ harmattan only after rain ~ never | Bush burning.
+# settlement-and-urbanisation
+P Houses grouped closely around a centre form a… | nucleated settlement | linear settlement ~ dispersed settlement ~ isolated farmstead | Patterns. | Clustered.
+P Scattered houses over a wide area form a… | dispersed settlement | nucleated settlement ~ linear settlement ~ conurbation | Patterns. | Scattered.
+P Several cities that grow into one another form a… | conurbation | hamlet ~ village ~ farmstead | Urban. | Merged.
+P The site of a settlement is… | the actual land it is built on | its population ~ its age ~ its name | Site. | Land.
+P Urbanisation is… | the growth in the proportion of people living in towns | the movement to villages ~ farming ~ forest growth | Urban. | Town growth.
+P Lagos grew mainly because of its… | port and coastal location | high altitude ~ cold climate ~ desert location | Growth. | Port.
+P Traffic congestion is an example of… | an urban problem | a rural benefit ~ a climate type ~ a landform | Problems. | Urban.
+P A hamlet is… | a very small settlement | a large city ~ a capital ~ a conurbation | Hierarchy. | Small.
+P Satellite towns are built to… | reduce pressure on big cities | replace farms ~ increase traffic ~ attract floods | Planning. | Decongest.
+P Rural–urban migration in Nigeria is driven partly by… | jobs and services in cities | better farmland in cities ~ cooler weather in cities ~ cheaper rent in cities | Migration. | Pull.
+Q Port Harcourt developed largely due to… | the oil industry and its port | tin mining ~ cocoa farming only ~ tourism only | Oil city.
+Q The situation of a settlement is its… | position relative to its surroundings | building materials ~ population ~ street names | Location in context.
+Q A settlement's function is… | its main activity, e.g. port, market or administration | its shape ~ its age ~ its site | Purpose.
+Q The outer edge of a growing city is the… | urban fringe (suburbs) | CBD ~ inner city only ~ slum core | Edge of the city.
+Q Urban sprawl is… | the uncontrolled spread of a city | a planned new town ~ rural growth ~ a type of road | Unplanned expansion.
+Q A problem caused by rural–urban migration in villages is… | ageing and declining rural populations | traffic jams in villages ~ more factories ~ too many schools | Young people leave.
+Q A rural settlement's main activity is usually… | farming | banking ~ manufacturing ~ shipping | Primary activities.
+Q Kano grew historically as a… | trans-Saharan trade centre | seaport ~ oil city ~ tin town | Trade routes.
+# transport-and-trade-in-nigeria
+P The longest railway lines in Nigeria run… | north–south from the coast inland | east–west along the coast only ~ around Lagos only ~ across the Sahara | Railways. | North–south.
+P Inland waterways in Nigeria use the… | Niger and Benue | Nile and Congo ~ Volta and Senegal ~ Thames | Waterways. | Niger and Benue.
+P The main international airport in Lagos is… | Murtala Muhammed International Airport | Nnamdi Azikiwe Airport ~ Mallam Aminu Kano Airport ~ Port Harcourt Airport | Airports. | MMIA.
+P Trade between states within Nigeria is… | internal (domestic) trade | foreign trade ~ entrepôt trade ~ re-export trade | Trade. | Internal.
+P Pipelines carry… | crude oil, gas and refined products | passengers ~ cattle ~ textiles | Transport. | Liquids and gas.
+P A major northern product sent south is… | grains and livestock | crude oil ~ cocoa ~ palm oil only | Internal trade. | North to south.
+P A major southern product sent north is… | kola nuts and palm products | groundnuts ~ cattle ~ hides | Internal trade. | South to north.
+P Nigeria imports large amounts of… | machinery and manufactured goods | crude oil ~ cocoa ~ groundnuts | Trade. | Manufactures.
+P The Lagos–Ibadan expressway is part of the… | road network | railway network ~ pipeline network ~ air network | Roads. | Road.
+P Onne Port is near… | Port Harcourt | Lagos ~ Calabar ~ Warri | Seaports. | Rivers State.
+Q Most of Nigeria's export earnings come from… | crude oil and gas | cocoa ~ groundnuts ~ tin | Petroleum dominates.
+Q A problem of rail transport in Nigeria has been… | old tracks and poor maintenance | too many trains ~ very cheap fares only ~ no passengers ever | Decline over decades.
+Q Air transport in Nigeria is limited by… | high cost | slow speed ~ inability to carry passengers ~ lack of demand only | Expensive.
+Q ECOWAS promotes… | trade among West African states | trade only with Europe ~ war ~ a single global currency | Regional trade.
+Q A seaport in eastern Nigeria is… | Calabar | Kano ~ Jos ~ Kaduna | Cross River.
+Q Bad roads increase… | transport costs and accidents | speed ~ fuel savings ~ exports | Wear and delays.
+Q Nigeria's balance of trade is strongly influenced by… | oil prices | cocoa prices only ~ rainfall ~ tourism only | Oil dominates exports.
+Q The Abuja–Kaduna rail line mainly carries… | passengers | crude oil ~ cattle only ~ timber only | Passenger service.
+# manufacturing-and-power-in-nigeria
+P Shiroro Dam is on the River… | Kaduna | Niger ~ Benue ~ Ogun | Power. | Kaduna River.
+P Gas-fired power stations use… | natural gas | coal only ~ uranium ~ wind | Power. | Gas.
+P Cement factories are located near… | limestone deposits | sand dunes ~ swamps ~ forests | Industry. | Raw material.
+P Textile industries are found in… | Kaduna and Kano | Bonny ~ Onne ~ Warri only | Industry. | North.
+P Oil refineries in Nigeria include… | Port Harcourt, Warri and Kaduna | Jos and Bauchi ~ Lagos Island only ~ Sokoto | Industry. | Three cities.
+P Hydro-electric power uses… | the energy of falling water | burning coal ~ solar panels ~ wind | Power. | Water.
+P A major problem of Nigerian industry is… | unstable power supply | too much electricity ~ lack of markets everywhere ~ too many roads | Problems. | Power.
+P The Dangote refinery is located in… | Lekki, Lagos | Kano ~ Abuja ~ Jos | Industry. | Lekki.
+P Sugar is processed at… | Bacita and Numan | Ajaokuta ~ Egbin ~ Onne | Industry. | Sugar estates.
+P Solar power is renewable because… | sunlight is not used up | it burns fuel ~ it uses coal ~ it needs oil | Power. | Renewable.
+Q Jebba Dam is on the River… | Niger | Kaduna ~ Benue ~ Ogun | Downstream of Kainji.
+Q Oil refining is an example of… | secondary (manufacturing) industry | primary industry ~ tertiary industry ~ quaternary industry | Processing.
+Q A gas-fired power station in Delta State is… | Sapele | Kainji ~ Shiroro ~ Jebba | Thermal station.
+Q Import substitution means… | making goods locally that were imported | importing more ~ exporting raw materials only ~ closing factories | Local production.
+Q Breweries are often market-oriented because… | the product is bulky to transport | the raw materials are rare ~ they need no water ~ they use oil | Near consumers.
+Q Industrial pollution includes… | smoke and waste water | rainfall ~ sunshine ~ wind | Harmful outputs.
+Q A renewable energy source is… | wind | coal ~ crude oil ~ natural gas | Not used up.
+Q Mambilla is a planned… | hydro-electric project | oil refinery ~ steel mill ~ seaport | On the Mambilla Plateau.
+# mining-and-minerals-in-nigeria
+P Tin was historically mined on the… | Jos Plateau | Niger Delta ~ Sokoto plains ~ Lagos coast | Minerals. | Jos.
+P Limestone is quarried at… | Ewekoro and Sokoto | Jos ~ Enugu ~ Bonny | Minerals. | Cement.
+P Crude oil is mainly produced in the… | Niger Delta | Sahel ~ Jos Plateau ~ Chad Basin only | Minerals. | Delta.
+P Underground mining with tunnels is… | shaft mining | open-cast mining ~ dredging ~ panning | Methods. | Shafts.
+P Mining minerals from riverbeds using machines is… | dredging | shaft mining ~ quarrying ~ drilling | Methods. | Riverbed.
+P Gold is found in parts of… | Zamfara, Osun and Niger states | Lagos only ~ Bayelsa only ~ Rivers only | Minerals. | Gold.
+P A benefit of mining is… | revenue and jobs | land degradation ~ pollution ~ loss of farmland | Effects. | Income.
+P Abandoned mine pits can cause… | flooding and accidents | more rainfall ~ fertile soil ~ cooler weather | Effects. | Hazards.
+P Gas flaring pollutes the… | air | soil only ~ sea only ~ rocks | Effects. | Air.
+P Columbite is associated with… | tin mining on the Jos Plateau | the Niger Delta ~ Enugu coal ~ Lagos lagoon | Minerals. | Jos.
+Q Coal in Nigeria is found mainly around… | Enugu | Jos ~ Kano ~ Lagos | Coal city.
+Q Mining from large open pits is… | open-cast mining | shaft mining ~ dredging ~ drilling | Surface excavation.
+Q Crude oil is extracted by… | drilling | panning ~ quarrying ~ dredging | Wells.
+Q Bitumen in Nigeria is found mainly in… | Ondo State | Kano ~ Plateau ~ Borno | South-west belt.
+Q Oil spills mostly harm… | farmland, rivers and fishing | the desert ~ snowfields ~ the upper atmosphere only | Delta ecosystems.
+Q Illegal artisanal mining causes… | land degradation and health risks | more forests ~ cleaner rivers ~ higher taxes | Uncontrolled digging.
+Q Natural gas in Nigeria is used for… | power generation and export (LNG) | making cocoa ~ building roads only ~ fishing | Gas uses.
+Q Kaolin is used in making… | ceramics and paper | steel ~ petrol ~ fertiliser only | China clay.
+# regional-geography-of-africa
+P The Sahara covers much of… | North Africa | Southern Africa ~ Central Africa ~ East Africa coast | Deserts. | North.
+P The Namib Desert is on the coast of… | Namibia | Egypt ~ Nigeria ~ Kenya | Deserts. | Namibia.
+P The Congo Basin is covered mainly by… | tropical rainforest | desert ~ temperate grassland ~ tundra | Vegetation. | Forest.
+P South Africa is a major producer of… | gold and diamonds | cocoa ~ tea only ~ tin only | Resources. | Gold.
+P Ghana and Côte d'Ivoire are leading producers of… | cocoa | copper ~ tea ~ rubber only | Resources. | Cocoa.
+P Kenya is known for exporting… | tea and flowers | cocoa ~ copper ~ crude oil mainly | Resources. | Tea.
+P The Aswan High Dam is on the… | Nile | Niger ~ Congo ~ Zambezi | Rivers. | Nile.
+P Victoria Falls is on the… | Zambezi | Nile ~ Niger ~ Limpopo | Rivers. | Zambezi.
+P The Atlas Mountains are in… | North-West Africa | East Africa ~ South Africa ~ Central Africa | Relief. | Morocco.
+P Most African economies depend on… | exports of primary products | high-tech manufacturing ~ space industry ~ banking only | Economies. | Raw materials.
+Q The Drakensberg Mountains are in… | South Africa | Kenya ~ Morocco ~ Nigeria | Southern Africa.
+Q Ethiopia's capital is… | Addis Ababa | Nairobi ~ Cairo ~ Accra | Seat of the AU.
+Q The Ethiopian Highlands are the source of the… | Blue Nile | White Nile ~ Niger ~ Congo | Lake Tana.
+Q Zambia's economy relies heavily on… | copper | cocoa ~ oil ~ coffee only | Copperbelt.
+Q Kariba Dam is on the… | Zambezi | Nile ~ Niger ~ Volta | Zambia–Zimbabwe border.
+Q Akosombo Dam is on the… | Volta | Niger ~ Nile ~ Zambezi | Ghana.
+Q The Horn of Africa includes… | Somalia and Ethiopia | Nigeria and Ghana ~ Egypt and Libya ~ Angola and Namibia | East Africa.
+Q Mediterranean climate in Africa is found near… | Cape Town and the north coast | the Congo Basin ~ the Sahel ~ Lagos | Two extremes of the continent.
+# environmental-hazards-and-resources-management
+P Flooding in Nigeria is often worsened by… | blocked drains and building on floodplains | more trees ~ good drainage ~ less rain | Hazards. | Human causes.
+P Desertification is… | the spread of desert-like conditions | the growth of forests ~ heavy rainfall ~ coastal erosion only | Hazards. | Spreading desert.
+P The Great Green Wall aims to… | plant trees across the Sahel | build a wall against the sea ~ dam the Niger ~ mine gold | Responses. | Tree belt.
+P Gully erosion is a major problem in… | south-eastern Nigeria | the Sahara ~ the Jos Plateau only ~ Lake Chad | Hazards. | Anambra, Imo.
+P Yankari is a… | game reserve | port ~ dam ~ refinery | Conservation. | Bauchi.
+P Bush burning destroys… | vegetation and soil nutrients | only rocks ~ only water ~ nothing | Hazards. | Fire.
+P Recycling helps to… | conserve resources and reduce waste | increase pollution ~ waste energy ~ raise flooding | Management. | Conserve.
+P Overgrazing leads to… | soil erosion and desertification | more grass ~ more rain ~ fertile soil | Hazards. | Bare soil.
+P Afforestation means… | planting trees where there were none | cutting all trees ~ burning bushes ~ mining forests | Management. | New forest.
+P The Ministry of Environment and NESREA help to… | enforce environmental standards | build roads ~ sell oil ~ train soldiers | Agencies. | Regulation.
+Q Deforestation leads to… | soil erosion and loss of biodiversity | more rainfall ~ cleaner air ~ more wildlife | Loss of cover.
+Q Coastal erosion affects… | Lagos and the Niger Delta coast | Sokoto ~ Jos ~ Kano | Coastal areas.
+Q Contour ploughing helps to… | reduce soil erosion on slopes | increase floods ~ dry up rivers ~ remove topsoil | Slows runoff.
+Q Old Oyo National Park is an example of… | conservation of wildlife and habitats | mining ~ oil drilling ~ urban planning | Protected area.
+Q Drought is… | a long period with little or no rain | a flood ~ an earthquake ~ a storm | Water shortage.
+Q Using renewable energy reduces… | pollution and resource depletion | sunlight ~ wind ~ rainfall | Clean power.
+Q Sustainable fishing means… | catching fish at a rate they can replace | catching as many as possible ~ using dynamite ~ fishing all year without limits | Stock lasts.
+Q Waste dumping in drains causes… | urban flooding | more rainfall ~ cleaner rivers ~ better roads | Blocked flow.
+# map-reading-relief-and-gradient
+P Contours close together show a… | steep slope | gentle slope ~ plain ~ plateau | Relief. | Steep.
+P VI 100 m, HE 2,000 m. Gradient = | 1 in 20 | 1 in 200 ~ 20 in 1 ~ 1 in 2 | VI ÷ HE. | 100/2,000.
+P Contour Vs pointing downhill indicate a… | spur | valley ~ col ~ cliff | Relief. | Spur.
+P A flat-topped highland with steep sides is a… | plateau | valley ~ plain ~ spur | Relief. | Plateau.
+P A cross-section shows… | the profile of the land along a line | rainfall totals ~ population ~ the scale | Sections. | Profile.
+P Intervisibility asks whether… | one point can be seen from another | two towns trade ~ the map is accurate ~ rivers meet | Relief. | Line of sight.
+P A concave slope is… | steeper at the top and gentle at the bottom | gentle at top, steep at bottom ~ uniform ~ flat | Slopes. | Concave.
+P A convex slope is… | gentle at the top and steep at the bottom | steep at top, gentle at bottom ~ uniform ~ flat | Slopes. | Convex.
+P A trigonometric station shows… | a surveyed height point | a railway ~ a river mouth ~ a school | Map symbols. | Triangle.
+P Vertical exaggeration in a cross-section makes slopes look… | steeper | gentler ~ unchanged ~ flatter | Sections. | Steeper.
+Q VI 30 m, HE 1,500 m. Gradient = | 1 in 50 | 1 in 30 ~ 50 in 1 ~ 1 in 15 | 30/1,500.
+Q Contours evenly spaced show a… | uniform slope | cliff ~ concave slope ~ convex slope | Constant spacing.
+Q Contours merging into one line show a… | cliff | plain ~ gentle slope ~ valley | Vertical drop.
+Q A long narrow highland is a… | ridge | col ~ plain ~ basin | Elongated high ground.
+Q A rise of 50 m over 2.5 km gives a gradient of… | 1 in 50 | 1 in 25 ~ 1 in 500 ~ 1 in 5 | 50/2,500.
+Q An area of low land surrounded by higher land is a… | basin (depression) | spur ~ ridge ~ plateau | Bowl-shaped.
+Q A river flowing in a valley on a map is shown by contours that… | point upstream (uphill) | point downhill ~ form circles ~ never bend | V points upstream.
+Q The horizontal scale of a cross-section usually matches… | the map scale | the contour interval ~ rainfall ~ the grid | Same as the map.
+# geographic-information-systems-and-remote-sensing
+P GIS stands for… | Geographic Information System | Global Imaging Service ~ General Internet Site ~ Geological Index System | Terms. | GIS.
+P Aerial photographs are taken from… | aircraft or drones | the ground only ~ ships ~ underground | Remote sensing. | Air.
+P A raster layer is made of… | grid cells (pixels) | points only ~ lines only ~ text | GIS data. | Pixels.
+P A vector layer represents features as… | points, lines and polygons | pixels only ~ sounds ~ colours only | GIS data. | Shapes.
+P GPS works using signals from… | satellites | radio towers only ~ undersea cables ~ cars | GPS. | Satellites.
+P Remote sensing helps monitor… | deforestation and floods | handwriting ~ school grades ~ music | Uses. | Land change.
+P Overlaying layers in GIS allows… | combining different data for analysis | deleting maps ~ printing photos only ~ measuring rainfall directly | GIS. | Overlay.
+P Latitude and longitude form a… | coordinate system | contour pattern ~ scale bar ~ legend | Location. | Coordinates.
+P A satellite image's resolution refers to… | the smallest detail it can show | its colour only ~ its price ~ the satellite's age | Remote sensing. | Detail.
+P The agency running Nigeria's satellites is… | NASRDA | NEMA ~ NIMET ~ NNPC | Nigeria. | Space agency.
+Q GIS can help plan… | where to build new schools | what students eat ~ exam questions ~ music lessons | Spatial planning.
+Q A map layer showing roads as lines is… | vector data | raster data ~ satellite noise ~ a contour interval | Lines are vectors.
+Q Infrared satellite images are useful for… | monitoring vegetation health | measuring sound ~ reading text ~ counting votes | Plants reflect infrared.
+Q A disadvantage of remote sensing is… | cloud cover can block images | it never needs computers ~ it is always free ~ it shows no detail | Clouds hide the ground.
+Q A smartphone map uses GPS to… | show your location | measure rainfall ~ dig wells ~ predict exams | Positioning.
+Q Ground truthing means… | checking satellite data against field observations | flying a drone ~ drawing contours ~ printing maps | Field verification.
+Q NIMET uses satellite data mainly for… | weather forecasting | mining ~ census taking ~ elections | Meteorology.
+Q A digital elevation model shows… | land height | population ~ rainfall ~ soil colour | Terrain heights.
+# field-work-and-statistical-maps
+P Lines joining places of equal temperature on a map are… | isotherms | isohyets ~ isobars ~ contours | Isolines. | Temperature.
+P A map using dots to show distribution is a… | dot map | choropleth map ~ flow map ~ isoline map | Maps. | Dots.
+P A choropleth map uses… | shading by area values | arrows ~ dots only ~ contour lines | Maps. | Shading.
+P A flow map uses… | arrows or lines of varying width | dots ~ shading ~ isolines | Maps. | Flows.
+P Questionnaires collect… | primary data | secondary data only ~ census data only ~ satellite data | Data. | Field.
+P Data from books or the internet is… | secondary data | primary data ~ raw data only ~ field data | Data. | Existing.
+P A hypothesis in field work is… | a statement to be tested | a final conclusion ~ a map ~ a graph | Method. | Testable idea.
+P A pie chart is best for showing… | proportions of a whole | change over time ~ location ~ height | Diagrams. | Parts.
+P A line graph is best for showing… | change over time | proportions ~ locations ~ categories only | Diagrams. | Trends.
+P A climograph combines… | temperature and rainfall | population and area ~ height and slope ~ trade and transport | Diagrams. | Climate data.
+Q Lines joining places with equal hours of sunshine are… | isohels | isobars ~ isohyets ~ isotherms | Iso + helios (sun).
+Q Counting cars passing a point is a… | traffic survey | questionnaire ~ census ~ remote-sensing study | Field count.
+Q A proportional circle map shows… | values by circle size | heights ~ rainfall lines ~ boundaries only | Bigger circle, bigger value.
+Q A bar graph is suitable for… | comparing quantities across categories | showing location ~ drawing contours ~ showing flows | Categories.
+Q A sample in field work is… | a part chosen to represent the whole | the whole population ~ a map key ~ a conclusion | Representative subset.
+Q Safety in field work requires… | supervision and suitable clothing | working alone at night ~ no planning ~ ignoring weather | Plan for risk.
+Q A dot map's main weakness is… | dots can be hard to count accurately | it cannot show distribution ~ it shows only rivers ~ it uses colour only | Crowded dots.
+Q The final stage of field work is… | presenting and analysing results | choosing a topic ~ visiting the site ~ forming a hypothesis | Report findings.

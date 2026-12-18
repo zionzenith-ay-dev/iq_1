@@ -1,0 +1,2963 @@
+{
+ "_comment": "IQSkool dashboards: roles -> sidebar groups -> pages. Read by includes/dashboard_functions.php and scaffold.py. An item marked hidden is a detail page (not in the sidebar); adult = adults only. Spec: docs/roles.md, docs/a0_dev.md §0.8",
+ "roles": {
+  "learner": {
+   "label": "Learner",
+   "home": "/learn",
+   "accent": "pink",
+   "groups": [
+    {
+     "label": "Overview",
+     "items": [
+      {
+       "path": "/learn",
+       "label": "Home",
+       "icon": "home",
+       "step": "0.8",
+       "summary": "Today's plan, continue where you left off, streak and goals",
+       "features": [
+        "Today's plan from every module",
+        "Continue learning card",
+        "Streak, XP and weekly goal",
+        "Announcements from teachers"
+       ]
+      },
+      {
+       "path": "/learn/progress",
+       "label": "My progress",
+       "icon": "chart",
+       "step": "1.4",
+       "summary": "Assignments, rewards, growth plan and reports in one place (PL-084)",
+       "features": [
+        "Open assignments",
+        "Level and XP",
+        "Growth plan",
+        "Reports"
+       ]
+      },
+      {
+       "path": "/learn/assignments",
+       "label": "Assignments",
+       "icon": "clipboard",
+       "step": "1.4",
+       "summary": "Work set by your teachers across all modules",
+       "features": [
+        "Due soon and overdue",
+        "Open, submit and see feedback",
+        "Filter by subject or class"
+       ],
+       "parent": "/learn/progress"
+      },
+      {
+       "path": "/learn/rewards",
+       "label": "Rewards",
+       "icon": "gift",
+       "step": "1.4",
+       "summary": "XP, coins, badges and leagues",
+       "features": [
+        "Badge cabinet",
+        "Coin wallet (no real money)",
+        "League position"
+       ],
+       "parent": "/learn/progress"
+      },
+      {
+       "path": "/learn/growth",
+       "label": "My growth plan",
+       "icon": "target",
+       "step": "4.x",
+       "summary": "What you are good at, what you are aiming for and the next steps, kept by your mentor",
+       "features": [
+        "My strengths",
+        "My goals",
+        "Next steps"
+       ],
+       "parent": "/learn/progress"
+      },
+      {
+       "path": "/learn/reports",
+       "label": "My reports",
+       "icon": "chart",
+       "step": "1.5",
+       "summary": "My study, MindGames and Olympiad reports",
+       "features": [
+        "Study report",
+        "MindGames report",
+        "Olympiad report"
+       ],
+       "parent": "/learn/progress"
+      }
+     ]
+    },
+    {
+     "label": "Learn",
+     "items": [
+      {
+       "path": "/learn/studymate",
+       "label": "StudyMate",
+       "icon": "book",
+       "step": "1.2",
+       "summary": "My subjects by level and progress",
+       "features": [
+        "Subjects for my level",
+        "Mastery per topic",
+        "Next best step"
+       ]
+      },
+      {
+       "path": "/learn/studymate/subject",
+       "label": "Subject",
+       "icon": "book",
+       "step": "1.2",
+       "summary": "Subject page: topics, mastery, next step",
+       "features": [
+        "Topic list with mastery",
+        "Start lesson or practice"
+       ],
+       "hidden": true
+      },
+      {
+       "path": "/learn/studymate/diagnostic",
+       "label": "Placement test",
+       "icon": "target",
+       "step": "1.2",
+       "summary": "Adaptive placement test",
+       "features": [
+        "Adaptive questions",
+        "Starting level per subject"
+       ],
+       "hidden": true
+      },
+      {
+       "path": "/learn/studybox",
+       "label": "My Studybox",
+       "icon": "kanban",
+       "step": "1.2",
+       "summary": "Planner, diary, capacity builder and study forum",
+       "features": [
+        "Planner with reminders and a tracker",
+        "My Diary",
+        "Capacity Builder",
+        "Study Forum",
+        "Roadmap"
+       ],
+       "requires": "pro",
+       "parent": "/learn/studymate"
+      },
+      {
+       "path": "/learn/studymate/roadmap",
+       "label": "My roadmap",
+       "icon": "map",
+       "step": "1.2",
+       "summary": "Personal learning roadmap",
+       "features": [
+        "Weekly plan",
+        "Gaps from mocks added automatically"
+       ],
+       "requires": "pro",
+       "hidden": true,
+       "parent": "/learn/studybox"
+      },
+      {
+       "path": "/learn/studymate/lesson",
+       "label": "Lesson",
+       "icon": "play",
+       "step": "1.2",
+       "summary": "Lesson player with 240p option and read-aloud",
+       "features": [
+        "Video or text lesson",
+        "Low-data mode",
+        "Read aloud"
+       ],
+       "hidden": true
+      },
+      {
+       "path": "/learn/studymate/practice",
+       "label": "Practice",
+       "icon": "edit",
+       "step": "1.2",
+       "summary": "Adaptive practice with hint ladder",
+       "features": [
+        "Adaptive item selection",
+        "Hint ladder",
+        "Worked solutions"
+       ]
+      },
+      {
+       "path": "/learn/studymate/final-round",
+       "label": "Final Round",
+       "icon": "trophy",
+       "step": "1.2",
+       "summary": "End-of-term Final Round: every topic of a term, no hints, 2 attempts, 70% to pass",
+       "features": [
+        "Two questions per topic",
+        "Two attempts with different questions",
+        "Opens when the term's lessons are read"
+       ],
+       "parent": "/learn/studymate/practice",
+       "hidden": true
+      },
+      {
+       "path": "/learn/studymate/quiz",
+       "label": "Topic quiz",
+       "icon": "check",
+       "step": "1.2",
+       "summary": "End-of-topic quiz: new questions, no hints, 80% to pass",
+       "features": [
+        "8–10 questions per topic",
+        "Marked with explanations",
+        "Best score kept"
+       ],
+       "hidden": true
+      },
+      {
+       "path": "/learn/studymate/review",
+       "label": "Review",
+       "icon": "repeat",
+       "step": "1.2",
+       "summary": "Spaced-repetition review",
+       "features": [
+        "Due cards today",
+        "Confidence rating"
+       ],
+       "requires": "pro"
+      },
+      {
+       "path": "/learn/studymate/labs",
+       "label": "Labs",
+       "icon": "flask",
+       "step": "1.2",
+       "summary": "Interactive labs and simulations",
+       "features": [
+        "Science and maths simulations",
+        "Offline-capable labs"
+       ],
+       "requires": "pro"
+      },
+      {
+       "path": "/learn/studymate/helper",
+       "label": "AI study helper",
+       "icon": "sparkle",
+       "step": "2.3",
+       "summary": "Self-hosted Socratic AI tutor (13+, guardian-enabled)",
+       "features": [
+        "Socratic hints, never answers",
+        "Safety filter and logging",
+        "Guardian can switch off"
+       ],
+       "requires": "pro"
+      },
+      {
+       "path": "/learn/techkids",
+       "label": "TechKids",
+       "icon": "code",
+       "step": "1.3",
+       "summary": "TechKids courses: module 1 free, full courses in the plan tier",
+       "features": [
+        "My courses and progress",
+        "Courses for my age",
+        "Plan tier and free first module"
+       ]
+      },
+      {
+       "path": "/learn/techkids/course",
+       "label": "Course",
+       "icon": "code",
+       "step": "1.3",
+       "summary": "Course modules: lessons, challenge and quiz",
+       "features": [
+        "Modules with lessons and code",
+        "Challenge and quiz",
+        "Progress and completion"
+       ],
+       "hidden": true
+      },
+      {
+       "path": "/learn/techkids/lab",
+       "label": "Code lab",
+       "icon": "terminal",
+       "step": "1.3",
+       "summary": "Blockly, Scratch, Python (Pyodide) and HTML/JS sandbox",
+       "features": [
+        "Runs in the browser",
+        "Autosave",
+        "Share to portfolio"
+       ],
+       "hidden": true,
+       "requires": "pro"
+      },
+      {
+       "path": "/learn/techkids/project",
+       "label": "Project board",
+       "icon": "kanban",
+       "step": "1.3",
+       "summary": "Project Kanban board",
+       "features": [
+        "To do / doing / done",
+        "Mentor feedback"
+       ],
+       "hidden": true,
+       "requires": "pro"
+      },
+      {
+       "path": "/learn/techkids/portfolio",
+       "label": "Portfolio",
+       "icon": "folder",
+       "step": "1.3",
+       "summary": "My portfolio of projects",
+       "features": [
+        "Guardian-approved sharing",
+        "Certificates"
+       ],
+       "requires": "pro"
+      },
+      {
+       "path": "/learn/techkids/activity",
+       "label": "Activity",
+       "icon": "activity",
+       "step": "1.3",
+       "summary": "My TechKids activity timeline",
+       "features": [
+        "Modules, projects and pages by day",
+        "Links back to each item"
+       ]
+      },
+      {
+       "path": "/learn/examprep",
+       "label": "ExamPrep",
+       "icon": "exam",
+       "step": "2.1",
+       "summary": "My exams and readiness",
+       "features": [
+        "Target exams and dates",
+        "Readiness score"
+       ]
+      },
+      {
+       "path": "/learn/examprep/overview",
+       "label": "Overview",
+       "icon": "book",
+       "step": "2.1",
+       "summary": "Exam overview: key concepts, formulas, subtopics, practicals, key points and sample questions for each subject",
+       "features": [
+        "Everything for one exam and subject",
+        "Sample questions with answers",
+        "My, IQSkool and real-exam results"
+       ]
+      },
+      {
+       "path": "/learn/examprep/mocks",
+       "label": "Mocks",
+       "icon": "clock",
+       "step": "2.1",
+       "summary": "Mock blueprints by exam",
+       "features": [
+        "Full and sectional mocks",
+        "Past attempts"
+       ],
+       "requires": "pro"
+      },
+      {
+       "path": "/learn/examprep/cbt",
+       "label": "CBT simulator",
+       "icon": "monitor",
+       "step": "2.1",
+       "summary": "CBT simulator with server timer and autosave",
+       "features": [
+        "Question navigator",
+        "Server-side timer",
+        "Autosave and resume"
+       ],
+       "hidden": true,
+       "requires": "pro"
+      },
+      {
+       "path": "/learn/examprep/report",
+       "label": "Mock report",
+       "icon": "chart",
+       "step": "2.1",
+       "summary": "Mock report: sections, gaps, add to roadmap",
+       "features": [
+        "Score by section",
+        "Gaps to roadmap"
+       ],
+       "hidden": true,
+       "requires": "pro"
+      },
+      {
+       "path": "/learn/etutoring",
+       "label": "eTutoring",
+       "icon": "video",
+       "step": "2.4",
+       "summary": "My eTutors: live classes, this month's lessons, join a live lesson, homework",
+       "features": [
+        "Educators I joined",
+        "Join a live lesson",
+        "Lessons this month",
+        "Enter a link code"
+       ]
+      },
+      {
+       "path": "/learn/studymate/tutor-subjects",
+       "label": "Tutor subjects",
+       "icon": "star",
+       "step": "4.x",
+       "summary": "StudyMate subjects created by IQSkool's top-appraised tutors",
+       "features": [
+        "Reviewed before publishing",
+        "Track your units"
+       ],
+       "requires": "elite",
+       "parent": "/learn/etutoring"
+      }
+     ]
+    },
+    {
+     "label": "MindGames",
+     "items": [
+      {
+       "path": "/play",
+       "label": "MindGames",
+       "icon": "puzzle",
+       "step": "2.2",
+       "summary": "MindGames hub",
+       "features": [
+        "Chess, Sqrabble and the IQ Ninja games",
+        "Daily puzzle"
+       ]
+      },
+      {
+       "path": "/play/lab",
+       "label": "MindGames Lab",
+       "icon": "flask",
+       "step": "2.2",
+       "summary": "MindGames Lab (Elite and Genius): follow the Chess, word-board and IQ Ninja curricula level by level, with the practice for each level",
+       "features": [
+        "Curriculum levels",
+        "Practice for each level"
+       ]
+      },
+      {
+       "path": "/play/chess",
+       "label": "Chess",
+       "icon": "chess",
+       "step": "2.2",
+       "summary": "Chess lobby: vs AI, casual, rated",
+       "features": [
+        "Play the self-hosted engine",
+        "Rated games with friends"
+       ],
+       "nav_top": true
+      },
+      {
+       "path": "/play/chess/game",
+       "label": "Chess game",
+       "icon": "chess",
+       "step": "2.2",
+       "summary": "Live chess game over WebSocket",
+       "features": [
+        "Clock",
+        "Move list",
+        "Report a player"
+       ],
+       "hidden": true
+      },
+      {
+       "path": "/play/chess/puzzles",
+       "label": "Chess puzzles",
+       "icon": "chess",
+       "step": "2.2",
+       "summary": "Daily and themed puzzles",
+       "features": [
+        "Puzzle rating",
+        "Themes"
+       ],
+       "hidden": true
+      },
+      {
+       "path": "/play/wordduel",
+       "label": "Sqrabble",
+       "icon": "grid",
+       "step": "2.2",
+       "summary": "Sqrabble: IQSkool's own two-player word board game against the computer — take turns building words, bonus squares, three levels",
+       "features": [
+        "11 × 11 board with bonus squares",
+        "Computer opponent at three levels",
+        "Every word checked on the server",
+        "Win, loss and draw record"
+       ],
+       "nav_top": true
+      },
+      {
+       "path": "/play/ninja",
+       "label": "IQ Ninja",
+       "icon": "zap",
+       "step": "2.2",
+       "summary": "IQ Ninja: the quick skill games (Q-Maths Quest, Q-Code Quest, word tiles, Word Grid) in one place",
+       "features": [
+        "One card per game, with your stars or best score",
+        "Games your plan does not include are marked"
+       ],
+       "nav_top": true
+      },
+      {
+       "path": "/play/qmaths",
+       "label": "Q-Maths Quest",
+       "icon": "calc",
+       "step": "2.2",
+       "summary": "Q-Maths Quest arcade and duels",
+       "features": [
+        "Arcade levels",
+        "Duels"
+       ],
+       "parent": "/play/ninja"
+      },
+      {
+       "path": "/play/qcode",
+       "label": "Q-Code Quest",
+       "icon": "code",
+       "step": "3.3",
+       "summary": "Q-Code Quest worlds and levels",
+       "features": [
+        "Worlds and levels",
+        "Hints"
+       ],
+       "parent": "/play/ninja"
+      },
+      {
+       "path": "/play/words",
+       "label": "Word tiles",
+       "icon": "type",
+       "step": "3.3",
+       "summary": "Original IQSkool word-tile game",
+       "features": [
+        "Daily board",
+        "Play a friend"
+       ],
+       "parent": "/play/ninja"
+      },
+      {
+       "path": "/play/wordgrid",
+       "label": "Word Grid",
+       "icon": "grid",
+       "step": "2.2",
+       "summary": "Word Grid: IQSkool's own word board game — build words across and down from seven tiles; practice games and the weekly Cup board",
+       "features": [
+        "11 × 11 board",
+        "Every word checked on the server",
+        "Practice games",
+        "Weekly Cup board"
+       ],
+       "parent": "/play/ninja"
+      },
+      {
+       "path": "/learn/olympiad",
+       "label": "Olympiad",
+       "icon": "medal",
+       "step": "3.1",
+       "summary": "The weekly league and the annual IQSkool Olympiad",
+       "features": [
+        "Daily challenge",
+        "Registered contests",
+        "Certificates"
+       ]
+      },
+      {
+       "path": "/learn/olympiad/contest",
+       "label": "Contest",
+       "icon": "medal",
+       "step": "3.1",
+       "summary": "Live contest in secure mode",
+       "features": [
+        "Secure mode",
+        "Timer"
+       ],
+       "hidden": true,
+       "requires": "pro"
+      },
+      {
+       "path": "/play/leagues",
+       "label": "Weekly league",
+       "icon": "trophy",
+       "step": "2.2",
+       "summary": "Weekly leagues",
+       "features": [
+        "League table",
+        "Promotion and relegation"
+       ],
+       "parent": "/learn/olympiad"
+      },
+      {
+       "path": "/play/tournaments",
+       "label": "Weekly Cup",
+       "icon": "trophy",
+       "step": "2.2",
+       "summary": "The Weekly Cup: MindGames' weekly tournament for my age group — Q-Maths sprint, Word Grid cup board and chess puzzles, with standings and gold, silver and bronze",
+       "features": [
+        "Three events a week",
+        "Combined standings (first names only)",
+        "Gold, silver and bronze with bonus XP",
+        "My past Cup results"
+       ],
+       "parent": "/learn/olympiad"
+      },
+      {
+       "path": "/play/qlang",
+       "label": "Q-Lang",
+       "icon": "globe",
+       "step": "3.3",
+       "summary": "Q-Lang (taken out of IQ Ninja and the sidebar in PL-076; the page still works from saved links)",
+       "features": [
+        "Language tracks",
+        "Speaking practice"
+       ],
+       "requires": "pro",
+       "hidden": true
+      }
+     ]
+    },
+    {
+     "label": "Library",
+     "items": [
+      {
+       "path": "/library",
+       "label": "My library",
+       "icon": "library",
+       "step": "2.7",
+       "summary": "eBooks, workbooks, software and tools I can use",
+       "features": [
+        "Granted items",
+        "Offline downloads"
+       ]
+      },
+      {
+       "path": "/library/read",
+       "label": "Reader",
+       "icon": "book",
+       "step": "2.7",
+       "summary": "eBook reader with read-aloud and offline",
+       "features": [
+        "Read aloud",
+        "Progress"
+       ],
+       "hidden": true
+      },
+      {
+       "path": "/library/tool",
+       "label": "Tool launcher",
+       "icon": "tool",
+       "step": "2.7",
+       "summary": "Launch a software or ed-tool item with its licence",
+       "features": [
+        "Licence check"
+       ],
+       "hidden": true
+      }
+     ]
+    }
+   ]
+  },
+  "parent": {
+   "label": "Parent",
+   "home": "/parent",
+   "accent": "violet",
+   "groups": [
+    {
+     "label": "Overview",
+     "items": [
+      {
+       "path": "/parent",
+       "label": "Home",
+       "icon": "home",
+       "step": "0.8",
+       "summary": "Family overview: each child's week at a glance",
+       "features": [
+        "Per-child cards",
+        "Alerts that need you",
+        "Plan and renewal"
+       ]
+      },
+      {
+       "path": "/parent/children",
+       "label": "Children",
+       "icon": "users",
+       "step": "0.7",
+       "summary": "Your children: add a child, change PIN or pictures, open reports",
+       "features": [
+        "Add child (under-13 profiles)",
+        "Child login settings"
+       ]
+      },
+      {
+       "path": "/children/add",
+       "label": "Add a child",
+       "icon": "user",
+       "step": "0.7",
+       "summary": "Add a child with a PIN or picture sign-in, or change a child's sign-in",
+       "features": [
+        "Child profile (first name only)",
+        "PIN or picture password",
+        "Records guardian consent"
+       ],
+       "hidden": true
+      },
+      {
+       "path": "/parent/child",
+       "label": "Child progress",
+       "icon": "chart",
+       "step": "1.5",
+       "summary": "One child's progress per module",
+       "features": [
+        "Module progress",
+        "Time spent",
+        "Strengths and gaps"
+       ],
+       "hidden": true
+      },
+      {
+       "path": "/parent/reports",
+       "label": "Reports",
+       "icon": "file",
+       "step": "1.5",
+       "summary": "Study, MindGames and Olympiad reports for each child, with print and share links",
+       "features": [
+        "Study report",
+        "MindGames report",
+        "Olympiad report",
+        "Read-only share links that expire"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Safety and control",
+     "items": [
+      {
+       "path": "/parent/consent",
+       "label": "Consents",
+       "icon": "shield",
+       "step": "1.5",
+       "summary": "Consents per child",
+       "features": [
+        "Grant or revoke",
+        "History"
+       ]
+      },
+      {
+       "path": "/parent/approvals",
+       "label": "Approvals",
+       "icon": "check",
+       "step": "1.5",
+       "summary": "Portfolio, friends and events to approve",
+       "features": [
+        "Approve or decline",
+        "Auto-approve rules"
+       ]
+      },
+      {
+       "path": "/parent/wellbeing",
+       "label": "Wellbeing",
+       "icon": "heart",
+       "step": "1.5",
+       "summary": "Screen time, bedtime and chat settings",
+       "features": [
+        "Daily limits",
+        "Bedtime",
+        "Chat off by default"
+       ]
+      },
+      {
+       "path": "/parent/ai",
+       "label": "AI helper",
+       "icon": "sparkle",
+       "step": "2.3",
+       "summary": "Turn the AI study helper on or off, see usage",
+       "features": [
+        "Per-child switch",
+        "Usage summary"
+       ]
+      },
+      {
+       "path": "/parent/devices",
+       "label": "Devices",
+       "icon": "device",
+       "step": "0.7",
+       "summary": "Trusted devices where your children can sign in",
+       "features": [
+        "Child devices",
+        "Sign out a device"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Learning extras",
+     "items": [
+      {
+       "path": "/library",
+       "label": "Library",
+       "icon": "library",
+       "step": "2.7",
+       "summary": "Family library: buy and grant Resource Hub items to each child",
+       "features": [
+        "Grant to a child",
+        "Purchases"
+       ]
+      },
+      {
+       "path": "/parent/tutors",
+       "label": "Find a tutor",
+       "icon": "search",
+       "step": "4.x",
+       "summary": "Match your child with a top-appraised tutor for any exam, for 3 or 6 months",
+       "features": [
+        "Verified tutors",
+        "Book and pay"
+       ]
+      },
+      {
+       "path": "/parent/etutoring",
+       "label": "eTutoring",
+       "icon": "video",
+       "step": "2.4",
+       "summary": "eTutoring for each child: educators joined through a link, live classes to pay for, lessons per month and homework; last section: specialists — the compulsory special-kid onboarding, then specialist programmes billed per hour",
+       "features": [
+        "Pay for a class place",
+        "Lessons delivered this month",
+        "Join a live lesson",
+        "Leave an educator",
+        "Special-kid onboarding (compulsory first step)",
+        "Specialist programmes"
+       ]
+      },
+      {
+       "path": "/parent/growth-plan",
+       "label": "Growth plan",
+       "icon": "target",
+       "step": "4.x",
+       "summary": "Read the growth plan the mentor keeps for your child: strengths, focus areas, goals, training, opportunities and milestones",
+       "features": [
+        "Strengths",
+        "Goals and training",
+        "Opportunities and milestones"
+       ],
+       "hidden": true
+      },
+      {
+       "path": "/parent/escrow",
+       "label": "Payments held",
+       "icon": "shield",
+       "step": "4.x",
+       "summary": "Tutoring, eTutoring and mentoring payments held in escrow and released one delivered class at a time; raise a problem before a class is released",
+       "features": [
+        "What is held and released",
+        "Raise a problem",
+        "Money back for classes not delivered"
+       ]
+      },
+      {
+       "path": "/parent/billing",
+       "label": "Family plan",
+       "icon": "wallet",
+       "step": "0.9",
+       "summary": "Plans for each child: Pro, Elite, Genius, Family bundles — 3, 6 or 12 months",
+       "features": [
+        "Change plan",
+        "Invoices",
+        "Add a child seat"
+       ]
+      },
+      {
+       "path": "/courses",
+       "label": "Courses",
+       "icon": "award",
+       "step": "2.4",
+       "summary": "Short courses with certificates: ed-management, productivity, parenting, leadership, children's homes, special needs, management",
+       "features": [
+        "Course catalogue by audience",
+        "Lessons with quick checks",
+        "Signed certificates and CPD hours"
+       ]
+      },
+      {
+       "path": "/courses/course",
+       "label": "Course",
+       "icon": "award",
+       "step": "2.4",
+       "summary": "Course overview, lessons and progress",
+       "features": [
+        "Outcomes",
+        "Lessons",
+        "Enrol"
+       ],
+       "hidden": true
+      },
+      {
+       "path": "/courses/lesson",
+       "label": "Lesson",
+       "icon": "book",
+       "step": "2.4",
+       "summary": "Course lesson with a three-question check",
+       "features": [
+        "Key points",
+        "Activity and reflection",
+        "Quick check"
+       ],
+       "hidden": true
+      }
+     ]
+    }
+   ]
+  },
+  "teacher": {
+   "label": "Teacher",
+   "home": "/teach",
+   "accent": "teal",
+   "groups": [
+    {
+     "label": "Overview",
+     "items": [
+      {
+       "path": "/teach",
+       "label": "Home",
+       "icon": "home",
+       "step": "0.8",
+       "summary": "Teacher / EdNet home: classes, tasks, growth",
+       "features": [
+        "Today's classes",
+        "Marking queue",
+        "CPD progress"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Classroom",
+     "items": [
+      {
+       "path": "/teach/classes",
+       "label": "Classes",
+       "icon": "users",
+       "step": "1.7",
+       "summary": "My classes",
+       "features": [
+        "Create class",
+        "Join codes"
+       ]
+      },
+      {
+       "path": "/teach/class",
+       "label": "Class",
+       "icon": "users",
+       "step": "1.7",
+       "summary": "Class roster, join code and progress",
+       "features": [
+        "Roster",
+        "Progress heatmap"
+       ],
+       "hidden": true
+      },
+      {
+       "path": "/teach/assignments",
+       "label": "Assignments",
+       "icon": "clipboard",
+       "step": "1.7",
+       "summary": "Cross-module assignments",
+       "features": [
+        "Assign from any module",
+        "Due dates",
+        "Auto-marking"
+       ]
+      },
+      {
+       "path": "/teach/mocks",
+       "label": "Class mocks",
+       "icon": "clock",
+       "step": "2.1",
+       "summary": "Schedule class mocks",
+       "features": [
+        "Pick blueprint",
+        "Schedule window",
+        "Results"
+       ]
+      },
+      {
+       "path": "/teach/gradebook",
+       "label": "Gradebook",
+       "icon": "grid",
+       "step": "2.4",
+       "summary": "Gradebook",
+       "features": [
+        "Scores by assignment",
+        "Export"
+       ]
+      },
+      {
+       "path": "/teach/report-comments",
+       "label": "Report comments",
+       "icon": "message",
+       "step": "2.4",
+       "summary": "Report-card comment drafts",
+       "features": [
+        "AI drafts you approve",
+        "Bulk edit"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "eTutor",
+     "items": [
+      {
+       "path": "/teach/etutor",
+       "label": "eTutor",
+       "icon": "link",
+       "step": "2.4",
+       "summary": "eTutor: registration links that onboard your students onto any plan, the students who joined, your direct eTutoring classes and earnings",
+       "features": [
+        "Shareable sign-up links (plan or class)",
+        "Students who joined and their progress",
+        "Direct eTutoring classes: price per month for a set number of live lessons",
+        "Referral and class earnings"
+       ]
+      },
+      {
+       "path": "/teach/etutor/classroom",
+       "label": "Live classroom",
+       "icon": "video",
+       "step": "2.4",
+       "summary": "Live classroom: each class's lessons per month — promised, scheduled and delivered — and scheduling",
+       "features": [
+        "Month view per class",
+        "Schedule up to the lessons each class promises",
+        "Open, start and complete lessons"
+       ]
+      },
+      {
+       "path": "/teach/etutor/lesson",
+       "label": "Live lesson",
+       "icon": "video",
+       "step": "2.4",
+       "summary": "A live eTutoring lesson: start, room link, attendance, notes and homework",
+       "features": [
+        "Start lesson",
+        "Attendance",
+        "Notes and homework",
+        "Cancel with a reason"
+       ],
+       "hidden": true
+      }
+     ]
+    },
+    {
+     "label": "Plan and resources",
+     "items": [
+      {
+       "path": "/teach/planner",
+       "label": "Planner",
+       "icon": "calendar",
+       "step": "2.4",
+       "summary": "Planner and timetable",
+       "features": [
+        "Week view",
+        "Link lessons"
+       ]
+      },
+      {
+       "path": "/teach/lesson-plans",
+       "label": "Lesson plans",
+       "icon": "edit",
+       "step": "2.4",
+       "summary": "Lesson plans with self-hosted AI draft",
+       "features": [
+        "Templates",
+        "AI first draft"
+       ]
+      },
+      {
+       "path": "/teach/ai/worksheet",
+       "label": "AI worksheet",
+       "icon": "sparkle",
+       "step": "2.4",
+       "summary": "AI worksheet and quiz draft",
+       "features": [
+        "Draft from topic",
+        "Edit before use"
+       ]
+      },
+      {
+       "path": "/teach/resources",
+       "label": "Resources",
+       "icon": "folder",
+       "step": "2.4",
+       "summary": "Resource library",
+       "features": [
+        "Search and filter",
+        "Assign to class"
+       ]
+      },
+      {
+       "path": "/teach/resource",
+       "label": "Resource",
+       "icon": "file",
+       "step": "2.4",
+       "summary": "Resource detail, download and assign",
+       "features": [
+        "Preview",
+        "Assign"
+       ],
+       "hidden": true
+      },
+      {
+       "path": "/teach/collections",
+       "label": "Collections",
+       "icon": "layers",
+       "step": "2.4",
+       "summary": "My collections",
+       "features": [
+        "Group resources",
+        "Share with colleagues"
+       ]
+      },
+      {
+       "path": "/library",
+       "label": "Library",
+       "icon": "library",
+       "step": "2.7",
+       "summary": "My Resource Hub library",
+       "features": [
+        "Licensed items",
+        "Assign to class"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Growth (EdNet)",
+     "items": [
+      {
+       "path": "/teach/growth",
+       "label": "Growth",
+       "icon": "trend",
+       "step": "2.4",
+       "summary": "Growth dashboard",
+       "features": [
+        "CPD hours",
+        "Credentials",
+        "Goals"
+       ]
+      },
+      {
+       "path": "/teach/certificates",
+       "label": "Certificates",
+       "icon": "medal",
+       "step": "2.4",
+       "summary": "My certificates and CPD hours",
+       "features": [
+        "Verifiable links"
+       ]
+      },
+      {
+       "path": "/teach/appraisal",
+       "label": "Appraisal",
+       "icon": "target",
+       "step": "3.4",
+       "summary": "My appraisal: self-review against standards, evidence, goals, sign-off — or a private self-appraisal",
+       "features": [
+        "Self-review",
+        "Evidence",
+        "Sign-off"
+       ]
+      },
+      {
+       "path": "/teach/profile",
+       "label": "Educator profile",
+       "icon": "badge",
+       "step": "3.4",
+       "summary": "Verified educator profile",
+       "features": [
+        "Public profile",
+        "Verification"
+       ]
+      },
+      {
+       "path": "/courses",
+       "label": "Courses",
+       "icon": "award",
+       "step": "2.4",
+       "summary": "Short courses with certificates: ed-management, productivity, parenting, leadership, children's homes, special needs, management",
+       "features": [
+        "Course catalogue by audience",
+        "Lessons with quick checks",
+        "Signed certificates and CPD hours"
+       ]
+      },
+      {
+       "path": "/courses/course",
+       "label": "Course",
+       "icon": "award",
+       "step": "2.4",
+       "summary": "Course overview, lessons and progress",
+       "features": [
+        "Outcomes",
+        "Lessons",
+        "Enrol"
+       ],
+       "hidden": true
+      },
+      {
+       "path": "/courses/lesson",
+       "label": "Lesson",
+       "icon": "book",
+       "step": "2.4",
+       "summary": "Course lesson with a three-question check",
+       "features": [
+        "Key points",
+        "Activity and reflection",
+        "Quick check"
+       ],
+       "hidden": true
+      }
+     ]
+    },
+    {
+     "label": "Ed-Connect",
+     "items": [
+      {
+       "path": "/teach/connect",
+       "label": "Communities",
+       "icon": "message",
+       "step": "3.4",
+       "summary": "Communities",
+       "features": [
+        "Subject groups",
+        "Moderated posts"
+       ]
+      },
+      {
+       "path": "/teach/mentoring",
+       "label": "Mentoring",
+       "icon": "users",
+       "step": "3.4",
+       "summary": "Mentoring",
+       "features": [
+        "Find a mentor",
+        "Sessions"
+       ]
+      },
+      {
+       "path": "/teach/events",
+       "label": "Events",
+       "icon": "calendar",
+       "step": "3.4",
+       "summary": "Webinars and events",
+       "features": [
+        "Register",
+        "Recordings"
+       ]
+      },
+      {
+       "path": "/teach/jobs",
+       "label": "Jobs",
+       "icon": "briefcase",
+       "step": "3.4",
+       "summary": "Job board",
+       "features": [
+        "Apply",
+        "Saved jobs"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "tutor": {
+   "label": "Tutor",
+   "home": "/tutor",
+   "accent": "teal",
+   "groups": [
+    {
+     "label": "Overview",
+     "items": [
+      {
+       "path": "/tutor",
+       "label": "Home",
+       "icon": "home",
+       "step": "4.x",
+       "summary": "Tutor home: marketplace eligibility, learners, earnings",
+       "features": [
+        "Upcoming sessions",
+        "Earnings this month",
+        "Reviews"
+       ]
+      },
+      {
+       "path": "/tutor/students",
+       "label": "Students",
+       "icon": "users",
+       "step": "4.x",
+       "summary": "Learners I teach (guardian-approved)",
+       "features": [
+        "Progress per learner",
+        "Notes"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Marketplace",
+     "items": [
+      {
+       "path": "/tutor/listing",
+       "label": "My listing",
+       "icon": "badge",
+       "step": "4.x",
+       "summary": "Live tutoring listing: exams, subjects, monthly rate, capacity",
+       "features": [
+        "Subjects and rates",
+        "Verification status"
+       ]
+      },
+      {
+       "path": "/tutor/subjects",
+       "label": "My StudyMate subjects",
+       "icon": "book",
+       "step": "4.x",
+       "summary": "Create StudyMate subjects and earn royalties (top-appraised tutors)",
+       "features": [
+        "Draft, submit for review",
+        "Royalties by usage"
+       ]
+      },
+      {
+       "path": "/tutor/schedule",
+       "label": "Schedule",
+       "icon": "calendar",
+       "step": "4.x",
+       "summary": "Availability and schedule",
+       "features": [
+        "Weekly availability",
+        "Time off"
+       ]
+      },
+      {
+       "path": "/tutor/sessions",
+       "label": "Sessions",
+       "icon": "video",
+       "step": "4.x",
+       "summary": "Sessions",
+       "features": [
+        "Join session",
+        "Session notes",
+        "Safeguarding rules"
+       ]
+      },
+      {
+       "path": "/tutor/reviews",
+       "label": "Reviews",
+       "icon": "star",
+       "step": "4.x",
+       "summary": "Ratings and reviews from parents",
+       "features": [
+        "Reply to reviews"
+       ]
+      },
+      {
+       "path": "/tutor/mentoring",
+       "label": "Mentoring",
+       "icon": "heart",
+       "step": "4.x",
+       "summary": "Premium per-hour mentoring: apply (platinum and gold tutors, admin-approved), programmes by development area, mentees with growth plans, sessions paid from escrow",
+       "features": [
+        "Apply to mentor",
+        "Programmes and hourly rate",
+        "Schedule and complete sessions"
+       ]
+      },
+      {
+       "path": "/tutor/growth-plan",
+       "label": "Growth plan",
+       "icon": "target",
+       "step": "4.x",
+       "summary": "A mentee's growth plan: strength discovery, interests and hopes, focus areas, goals, training, opportunities and milestones",
+       "features": [
+        "Strength discovery",
+        "Training plan and opportunities",
+        "Milestones with due dates"
+       ],
+       "hidden": true
+      },
+      {
+       "path": "/tutor/payouts",
+       "label": "Payouts",
+       "icon": "wallet",
+       "step": "4.x",
+       "summary": "Earnings: escrow held and released per delivered class, payouts, subject royalties, bank account",
+       "features": [
+        "Escrow balance",
+        "Bank details",
+        "Payout history"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "eTutor",
+     "items": [
+      {
+       "path": "/teach/etutor",
+       "label": "eTutor",
+       "icon": "link",
+       "step": "2.4",
+       "summary": "eTutor: registration links that onboard your students onto any plan, the students who joined, your direct eTutoring classes and earnings",
+       "features": [
+        "Shareable sign-up links (plan or class)",
+        "Students who joined and their progress",
+        "Direct eTutoring classes: price per month for a set number of live lessons",
+        "Referral and class earnings"
+       ]
+      },
+      {
+       "path": "/teach/etutor/classroom",
+       "label": "Live classroom",
+       "icon": "video",
+       "step": "2.4",
+       "summary": "Live classroom: each class's lessons per month — promised, scheduled and delivered — and scheduling",
+       "features": [
+        "Month view per class",
+        "Schedule up to the lessons each class promises",
+        "Open, start and complete lessons"
+       ]
+      },
+      {
+       "path": "/teach/etutor/lesson",
+       "label": "Live lesson",
+       "icon": "video",
+       "step": "2.4",
+       "summary": "A live eTutoring lesson: start, room link, attendance, notes and homework",
+       "features": [
+        "Start lesson",
+        "Attendance",
+        "Notes and homework",
+        "Cancel with a reason"
+       ],
+       "hidden": true
+      }
+     ]
+    },
+    {
+     "label": "Teaching tools",
+     "items": [
+      {
+       "path": "/teach/resources",
+       "label": "Resources",
+       "icon": "folder",
+       "step": "2.4",
+       "summary": "EdNet resource library",
+       "features": [
+        "Search and filter"
+       ]
+      },
+      {
+       "path": "/teach/lesson-plans",
+       "label": "Lesson plans",
+       "icon": "edit",
+       "step": "2.4",
+       "summary": "Lesson plans",
+       "features": [
+        "AI first draft"
+       ]
+      },
+      {
+       "path": "/courses",
+       "label": "Courses",
+       "icon": "award",
+       "step": "2.4",
+       "summary": "Short courses with certificates: ed-management, productivity, parenting, leadership, children's homes, special needs, management",
+       "features": [
+        "Course catalogue by audience",
+        "Lessons with quick checks",
+        "Signed certificates and CPD hours"
+       ]
+      },
+      {
+       "path": "/courses/course",
+       "label": "Course",
+       "icon": "award",
+       "step": "2.4",
+       "summary": "Course overview, lessons and progress",
+       "features": [
+        "Outcomes",
+        "Lessons",
+        "Enrol"
+       ],
+       "hidden": true
+      },
+      {
+       "path": "/courses/lesson",
+       "label": "Lesson",
+       "icon": "book",
+       "step": "2.4",
+       "summary": "Course lesson with a three-question check",
+       "features": [
+        "Key points",
+        "Activity and reflection",
+        "Quick check"
+       ],
+       "hidden": true
+      },
+      {
+       "path": "/teach/appraisal",
+       "label": "Self-appraisal",
+       "icon": "target",
+       "step": "3.4",
+       "summary": "Private self-appraisal against the IQSkool Educator Standards, with evidence and goals",
+       "features": [
+        "Self-review",
+        "Evidence",
+        "Development goals"
+       ]
+      },
+      {
+       "path": "/teach/certificates",
+       "label": "Certificates",
+       "icon": "medal",
+       "step": "2.4",
+       "summary": "My certificates and CPD hours",
+       "features": [
+        "Verifiable links"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "specialist": {
+   "label": "Specialist",
+   "home": "/specialist",
+   "accent": "pink",
+   "groups": [
+    {
+     "label": "Specialist desk",
+     "items": [
+      {
+       "path": "/specialist",
+       "label": "Home",
+       "icon": "home",
+       "step": "4.x",
+       "summary": "Specialist home: onboarding sessions to run, mentees, programmes and this week’s sessions",
+       "features": [
+        "Onboarding waiting",
+        "Upcoming sessions",
+        "Mentees"
+       ]
+      },
+      {
+       "path": "/specialist/onboarding",
+       "label": "Onboarding",
+       "icon": "clipboard",
+       "step": "4.x",
+       "summary": "Special-kid onboarding: take a family’s request, book the session with parent and child, record the evaluation and the weekly schedule map, recommend subject-specific or general learning",
+       "features": [
+        "Take a request",
+        "Book the session",
+        "Evaluation and schedule map"
+       ]
+      },
+      {
+       "path": "/specialist/mentees",
+       "label": "Mentees",
+       "icon": "users",
+       "step": "4.x",
+       "summary": "Children in my programmes, with their onboarding needs, schedule map, hours used and growth plans",
+       "features": [
+        "Needs and schedule map",
+        "Hours used",
+        "Growth plan"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "school": {
+   "label": "School or club",
+   "home": "/school",
+   "accent": "blue",
+   "groups": [
+    {
+     "label": "Overview",
+     "items": [
+      {
+       "path": "/school",
+       "label": "Home",
+       "icon": "home",
+       "step": "0.8",
+       "summary": "School or club home: seats, usage, alerts",
+       "features": [
+        "Seats used",
+        "Active learners",
+        "Teacher activity"
+       ]
+      },
+      {
+       "path": "/school/reports",
+       "label": "Reports",
+       "icon": "chart",
+       "step": "2.5",
+       "summary": "Reports by class and subject",
+       "features": [
+        "Attainment",
+        "Usage",
+        "Export"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "People",
+     "items": [
+      {
+       "path": "/school/classes",
+       "label": "Classes",
+       "icon": "users",
+       "step": "1.7",
+       "summary": "Classes",
+       "features": [
+        "Create classes",
+        "Assign teachers"
+       ]
+      },
+      {
+       "path": "/school/teachers",
+       "label": "Teachers",
+       "icon": "user",
+       "step": "1.7",
+       "summary": "Teachers",
+       "features": [
+        "Invite",
+        "Roles"
+       ]
+      },
+      {
+       "path": "/school/roster-import",
+       "label": "Roster import",
+       "icon": "upload",
+       "step": "1.7",
+       "summary": "CSV roster import",
+       "features": [
+        "Template",
+        "Validation report"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Programmes",
+     "items": [
+      {
+       "path": "/school/olympiad",
+       "label": "Olympiad",
+       "icon": "medal",
+       "step": "3.1",
+       "summary": "Olympiad teams and entries",
+       "features": [
+        "Register teams",
+        "Results"
+       ]
+      },
+      {
+       "path": "/school/appraisal/frameworks",
+       "label": "Appraisal frameworks",
+       "icon": "target",
+       "step": "3.4",
+       "summary": "Appraisal frameworks",
+       "features": [
+        "Standards",
+        "Rubrics"
+       ]
+      },
+      {
+       "path": "/school/appraisal/cycles",
+       "label": "Appraisal cycles",
+       "icon": "repeat",
+       "step": "3.4",
+       "summary": "Appraisal cycles",
+       "features": [
+        "Open a cycle",
+        "Track sign-off"
+       ]
+      },
+      {
+       "path": "/school/appraisal/observe",
+       "label": "Observations",
+       "icon": "eye",
+       "step": "3.4",
+       "summary": "Lesson observation form (offline-capable)",
+       "features": [
+        "Offline form",
+        "Evidence upload"
+       ]
+      },
+      {
+       "path": "/school/staff-cpd",
+       "label": "Staff CPD",
+       "icon": "award",
+       "step": "3.4",
+       "summary": "Staff course progress, completions and CPD hours",
+       "features": [
+        "Assign courses",
+        "Completion"
+       ]
+      },
+      {
+       "path": "/courses",
+       "label": "Courses",
+       "icon": "award",
+       "step": "2.4",
+       "summary": "Short courses with certificates: ed-management, productivity, parenting, leadership, children's homes, special needs, management",
+       "features": [
+        "Course catalogue by audience",
+        "Lessons with quick checks",
+        "Signed certificates and CPD hours"
+       ]
+      },
+      {
+       "path": "/courses/course",
+       "label": "Course",
+       "icon": "award",
+       "step": "2.4",
+       "summary": "Course overview, lessons and progress",
+       "features": [
+        "Outcomes",
+        "Lessons",
+        "Enrol"
+       ],
+       "hidden": true
+      },
+      {
+       "path": "/courses/lesson",
+       "label": "Lesson",
+       "icon": "book",
+       "step": "2.4",
+       "summary": "Course lesson with a three-question check",
+       "features": [
+        "Key points",
+        "Activity and reflection",
+        "Quick check"
+       ],
+       "hidden": true
+      },
+      {
+       "path": "/school/appraisal/review",
+       "label": "Appraisal review",
+       "icon": "target",
+       "step": "3.4",
+       "summary": "Appraiser review: ratings, observations, evidence, summary and sign-off",
+       "features": [
+        "Self vs appraiser",
+        "Sign the review"
+       ],
+       "hidden": true
+      }
+     ]
+    },
+    {
+     "label": "Billing and data",
+     "items": [
+      {
+       "path": "/school/seats",
+       "label": "Seats",
+       "icon": "ticket",
+       "step": "2.5",
+       "summary": "Seats at the school price per learner per year",
+       "features": [
+        "Buy seats",
+        "Assign seats"
+       ]
+      },
+      {
+       "path": "/school/billing",
+       "label": "Billing",
+       "icon": "wallet",
+       "step": "2.5",
+       "summary": "Invoices, purchase orders, per-term billing",
+       "features": [
+        "Invoices",
+        "Purchase orders"
+       ]
+      },
+      {
+       "path": "/school/data",
+       "label": "Data",
+       "icon": "database",
+       "step": "2.5",
+       "summary": "Exports and data-processing agreement",
+       "features": [
+        "DPA",
+        "Exports"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "judge": {
+   "label": "Judge",
+   "home": "/judge",
+   "accent": "amber",
+   "groups": [
+    {
+     "label": "Olympiad judging",
+     "items": [
+      {
+       "path": "/judge",
+       "label": "Home",
+       "icon": "home",
+       "step": "3.1",
+       "summary": "Judge home: assigned contests and deadlines",
+       "features": [
+        "Assigned contests",
+        "Deadlines"
+       ]
+      },
+      {
+       "path": "/judge/papers",
+       "label": "Papers",
+       "icon": "file",
+       "step": "3.1",
+       "summary": "Assigned papers (anonymised)",
+       "features": [
+        "Blind marking"
+       ]
+      },
+      {
+       "path": "/judge/marking",
+       "label": "Marking",
+       "icon": "check",
+       "step": "3.1",
+       "summary": "Marking with rubric",
+       "features": [
+        "Rubric",
+        "Second marking"
+       ]
+      },
+      {
+       "path": "/judge/appeals",
+       "label": "Appeals",
+       "icon": "flag",
+       "step": "3.1",
+       "summary": "Appeals",
+       "features": [
+        "Review",
+        "Decision log"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "sponsor": {
+   "label": "Sponsor",
+   "home": "/sponsor",
+   "accent": "amber",
+   "groups": [
+    {
+     "label": "Sponsorship",
+     "items": [
+      {
+       "path": "/sponsor",
+       "label": "Home",
+       "icon": "home",
+       "step": "3.1",
+       "summary": "Funded seats, prizes and impact",
+       "features": [
+        "Seats funded",
+        "Impact summary"
+       ]
+      },
+      {
+       "path": "/sponsor/seats",
+       "label": "Funded seats",
+       "icon": "ticket",
+       "step": "3.1",
+       "summary": "Seats you fund and where they go",
+       "features": [
+        "Allocate to schools"
+       ]
+      },
+      {
+       "path": "/sponsor/prizes",
+       "label": "Prizes",
+       "icon": "gift",
+       "step": "3.1",
+       "summary": "Olympiad prizes",
+       "features": [
+        "Prize pool",
+        "Winners"
+       ]
+      },
+      {
+       "path": "/sponsor/impact",
+       "label": "Impact report",
+       "icon": "chart",
+       "step": "3.1",
+       "summary": "Impact report (aggregated, no child data)",
+       "features": [
+        "Download report"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "author": {
+   "label": "Author",
+   "home": "/author",
+   "accent": "violet",
+   "groups": [
+    {
+     "label": "Overview",
+     "items": [
+      {
+       "path": "/author",
+       "label": "Home",
+       "icon": "home",
+       "step": "1.1",
+       "summary": "Author home: drafts, reviews, publishing",
+       "features": [
+        "My drafts",
+        "Review feedback",
+        "Sales (Resource Hub)"
+       ]
+      },
+      {
+       "path": "/author/review",
+       "label": "Review queue",
+       "icon": "check",
+       "step": "1.1",
+       "summary": "Review queue: tutor StudyMate subjects and content waiting for approval",
+       "features": [
+        "Approve or request changes",
+        "Safety checklist"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Curriculum",
+     "items": [
+      {
+       "path": "/author/skills",
+       "label": "Skill graph",
+       "icon": "graph",
+       "step": "1.1",
+       "summary": "Skill graph",
+       "features": [
+        "Skills and prerequisites"
+       ]
+      },
+      {
+       "path": "/author/levels",
+       "label": "StudyMate levels",
+       "icon": "layers",
+       "step": "1.1",
+       "summary": "StudyMate levels and subjects",
+       "features": [
+        "Levels",
+        "Subjects and topics"
+       ]
+      },
+      {
+       "path": "/author/lessons",
+       "label": "Lessons",
+       "icon": "play",
+       "step": "1.1",
+       "summary": "Lessons",
+       "features": [
+        "Editor",
+        "Media",
+        "Low-data version"
+       ]
+      },
+      {
+       "path": "/author/items",
+       "label": "Questions",
+       "icon": "help",
+       "step": "1.1",
+       "summary": "Items (questions)",
+       "features": [
+        "Item editor",
+        "Distractor drafts",
+        "Tags"
+       ]
+      },
+      {
+       "path": "/author/labs",
+       "label": "Labs",
+       "icon": "flask",
+       "step": "1.1",
+       "summary": "Labs",
+       "features": [
+        "Lab config",
+        "Test runs"
+       ]
+      },
+      {
+       "path": "/author/courses",
+       "label": "TechKids courses",
+       "icon": "code",
+       "step": "1.1",
+       "summary": "TechKids courses",
+       "features": [
+        "Modules",
+        "Projects"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Publishing",
+     "items": [
+      {
+       "path": "/author/ebooks",
+       "label": "eBooks",
+       "icon": "book",
+       "step": "2.7",
+       "summary": "eBooks and workbooks for the Resource Hub",
+       "features": [
+        "Upload",
+        "Preview",
+        "Price"
+       ]
+      },
+      {
+       "path": "/author/ednet",
+       "label": "EdNet content",
+       "icon": "award",
+       "step": "2.4",
+       "summary": "CPD courses and teacher resources",
+       "features": [
+        "Course builder"
+       ]
+      },
+      {
+       "path": "/author/earnings",
+       "label": "Earnings",
+       "icon": "wallet",
+       "step": "4.x",
+       "summary": "Royalties and sales",
+       "features": [
+        "Sales",
+        "Payouts"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "game-manager": {
+   "label": "Game manager",
+   "home": "/game-manager",
+   "accent": "pink",
+   "groups": [
+    {
+     "label": "Overview",
+     "items": [
+      {
+       "path": "/game-manager",
+       "label": "Home",
+       "icon": "home",
+       "step": "2.2",
+       "summary": "Games and competitions overview",
+       "features": [
+        "Live games",
+        "Reports to review",
+        "Upcoming events"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "MindGames",
+     "items": [
+      {
+       "path": "/game-manager/puzzles",
+       "label": "Puzzles",
+       "icon": "puzzle",
+       "step": "2.2",
+       "summary": "Chess puzzles and daily puzzles",
+       "features": [
+        "Puzzle sets",
+        "Schedule"
+       ]
+      },
+      {
+       "path": "/game-manager/quests",
+       "label": "Quest levels",
+       "icon": "map",
+       "step": "3.3",
+       "summary": "Q-Maths, Q-Code and Q-Lang level editor",
+       "features": [
+        "Level editor",
+        "Difficulty curve"
+       ]
+      },
+      {
+       "path": "/game-manager/words",
+       "label": "Word lists",
+       "icon": "type",
+       "step": "3.3",
+       "summary": "Word-tile dictionaries per band",
+       "features": [
+        "Child-safe word lists"
+       ]
+      },
+      {
+       "path": "/game-manager/leagues",
+       "label": "Leagues",
+       "icon": "trophy",
+       "step": "2.2",
+       "summary": "Weekly leagues",
+       "features": [
+        "Tiers",
+        "Rewards"
+       ]
+      },
+      {
+       "path": "/game-manager/tournaments",
+       "label": "Tournaments",
+       "icon": "flag",
+       "step": "2.2",
+       "summary": "Tournaments",
+       "features": [
+        "Create",
+        "Pairings",
+        "Results"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Olympiad",
+     "items": [
+      {
+       "path": "/game-manager/seasons",
+       "label": "Seasons",
+       "icon": "calendar",
+       "step": "3.1",
+       "summary": "Olympiad seasons",
+       "features": [
+        "Season calendar",
+        "Stages"
+       ]
+      },
+      {
+       "path": "/game-manager/contests",
+       "label": "Contests",
+       "icon": "medal",
+       "step": "3.1",
+       "summary": "Contests",
+       "features": [
+        "Create",
+        "Papers",
+        "Judges"
+       ]
+      },
+      {
+       "path": "/game-manager/integrity",
+       "label": "Integrity",
+       "icon": "shield",
+       "step": "3.1",
+       "summary": "Fair-play and integrity review",
+       "features": [
+        "Flags",
+        "Decisions"
+       ]
+      },
+      {
+       "path": "/game-manager/ratings",
+       "label": "Ratings",
+       "icon": "chart",
+       "step": "3.1",
+       "summary": "Ratings and leaderboards",
+       "features": [
+        "Recalculate",
+        "Public boards"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "exam-manager": {
+   "label": "Exam manager",
+   "home": "/exam-manager",
+   "accent": "blue",
+   "groups": [
+    {
+     "label": "Overview",
+     "items": [
+      {
+       "path": "/exam-manager",
+       "label": "Home",
+       "icon": "home",
+       "step": "2.1",
+       "summary": "ExamPrep overview: exams, item bank health, results",
+       "features": [
+        "Exams live",
+        "Item bank coverage",
+        "Upcoming exam dates"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "ExamPrep",
+     "items": [
+      {
+       "path": "/exam-manager/exams",
+       "label": "Exams",
+       "icon": "exam",
+       "step": "2.1",
+       "summary": "Exams (WAEC, NECO, JAMB, BECE, IGCSE…)",
+       "features": [
+        "Exam calendar",
+        "Syllabus links"
+       ]
+      },
+      {
+       "path": "/exam-manager/blueprints",
+       "label": "Blueprints",
+       "icon": "layers",
+       "step": "2.1",
+       "summary": "Mock blueprints",
+       "features": [
+        "Sections",
+        "Timing",
+        "Marking"
+       ]
+      },
+      {
+       "path": "/exam-manager/item-bank",
+       "label": "Item bank",
+       "icon": "database",
+       "step": "2.1",
+       "summary": "Exam item bank",
+       "features": [
+        "Coverage by syllabus",
+        "Item statistics"
+       ]
+      },
+      {
+       "path": "/exam-manager/mocks",
+       "label": "Mocks",
+       "icon": "clock",
+       "step": "2.1",
+       "summary": "Scheduled national mocks",
+       "features": [
+        "Windows",
+        "Capacity"
+       ]
+      },
+      {
+       "path": "/exam-manager/results",
+       "label": "Results",
+       "icon": "chart",
+       "step": "2.1",
+       "summary": "Results and item analysis",
+       "features": [
+        "Score distribution",
+        "Bad-item flags"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "safeguarding": {
+   "label": "Safeguarding",
+   "home": "/safeguarding",
+   "accent": "red",
+   "groups": [
+    {
+     "label": "Safeguarding",
+     "items": [
+      {
+       "path": "/safeguarding",
+       "label": "Queue",
+       "icon": "shield",
+       "step": "0.10",
+       "summary": "Safeguarding queue (SLA timers)",
+       "features": [
+        "Priority queue",
+        "SLA timers"
+       ]
+      },
+      {
+       "path": "/safeguarding/reports",
+       "label": "Reports",
+       "icon": "flag",
+       "step": "0.10",
+       "summary": "Safety reports from users",
+       "features": [
+        "Triage",
+        "Escalate"
+       ]
+      },
+      {
+       "path": "/safeguarding/moderation",
+       "label": "Moderation",
+       "icon": "eye",
+       "step": "3.4",
+       "summary": "Ed-Connect and chat moderation",
+       "features": [
+        "Flagged posts",
+        "Actions"
+       ]
+      },
+      {
+       "path": "/safeguarding/ai-review",
+       "label": "AI safety review",
+       "icon": "sparkle",
+       "step": "2.3",
+       "summary": "AI tutor safety flags",
+       "features": [
+        "Flagged conversations",
+        "Model feedback"
+       ]
+      },
+      {
+       "path": "/safeguarding/consents",
+       "label": "Consents",
+       "icon": "check",
+       "step": "0.10",
+       "summary": "Consent records and disputes",
+       "features": [
+        "Lookup",
+        "Revoke"
+       ]
+      },
+      {
+       "path": "/safeguarding/incidents",
+       "label": "Incidents",
+       "icon": "alert",
+       "step": "0.10",
+       "summary": "Incident log and referrals",
+       "features": [
+        "Case notes",
+        "Referrals"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "support": {
+   "label": "Support",
+   "home": "/support",
+   "accent": "teal",
+   "groups": [
+    {
+     "label": "Support desk",
+     "items": [
+      {
+       "path": "/support",
+       "label": "Tickets",
+       "icon": "inbox",
+       "step": "0.10",
+       "summary": "Support desk",
+       "features": [
+        "Queue",
+        "Macros",
+        "SLA"
+       ]
+      },
+      {
+       "path": "/support/users",
+       "label": "User lookup",
+       "icon": "search",
+       "step": "0.10",
+       "summary": "Find an account (read-only, audited)",
+       "features": [
+        "Lookup",
+        "Resend verification"
+       ]
+      },
+      {
+       "path": "/support/schools",
+       "label": "Schools",
+       "icon": "building",
+       "step": "0.10",
+       "summary": "School onboarding and verification help",
+       "features": [
+        "Demo requests",
+        "Quotes"
+       ]
+      },
+      {
+       "path": "/support/help-articles",
+       "label": "Help articles",
+       "icon": "help",
+       "step": "0.10",
+       "summary": "Help centre articles",
+       "features": [
+        "Edit",
+        "Publish"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "finance": {
+   "label": "Finance",
+   "home": "/finance",
+   "accent": "amber",
+   "groups": [
+    {
+     "label": "Finance",
+     "items": [
+      {
+       "path": "/finance",
+       "label": "Overview",
+       "icon": "chart",
+       "step": "0.10",
+       "summary": "Revenue, MRR, failed payments",
+       "features": [
+        "MRR",
+        "Churn",
+        "Failed payments"
+       ]
+      },
+      {
+       "path": "/finance/orders",
+       "label": "Orders",
+       "icon": "cart",
+       "step": "0.10",
+       "summary": "Orders",
+       "features": [
+        "Search",
+        "Receipts"
+       ]
+      },
+      {
+       "path": "/finance/invoices",
+       "label": "Invoices",
+       "icon": "file",
+       "step": "2.5",
+       "summary": "School invoices and purchase orders",
+       "features": [
+        "Issue",
+        "Mark paid"
+       ]
+      },
+      {
+       "path": "/finance/transfer-accounts",
+       "parent": "/finance/invoices",
+       "label": "Transfer accounts",
+       "icon": "dollar",
+       "step": "0.9",
+       "summary": "USD (Grey, Cleva) and bank accounts payers transfer to",
+       "features": [
+        "Add account",
+        "Switch on or off"
+       ]
+      },
+      {
+       "path": "/finance/refunds",
+       "label": "Refunds",
+       "icon": "repeat",
+       "step": "0.10",
+       "summary": "Refunds",
+       "features": [
+        "Approve",
+        "History"
+       ]
+      },
+      {
+       "path": "/finance/payouts",
+       "label": "Payouts",
+       "icon": "wallet",
+       "step": "4.x",
+       "summary": "Tutor payouts: royalties and eTutor runs, approve, then send by Paystack Transfers, Kuda or bank file",
+       "features": [
+        "Approve",
+        "Send transfers",
+        "Bank file"
+       ]
+      },
+      {
+       "path": "/finance/escrow",
+       "label": "Escrow",
+       "icon": "lock",
+       "step": "4.x",
+       "summary": "Tutoring escrow: money held for classes not yet delivered, releases waiting for the dispute window, problems to resolve, freeze a hold",
+       "features": [
+        "Held and releasing",
+        "Resolve problems",
+        "Run release and close"
+       ]
+      },
+      {
+       "path": "/finance/kyc",
+       "label": "Identity checks",
+       "icon": "shield",
+       "step": "4.x",
+       "summary": "Tutor identity checks (KYC) before payouts: verify or reject with the ID document, bank account name match, educators who cannot be paid yet",
+       "features": [
+        "Verify or reject",
+        "Name match",
+        "Blocked payouts"
+       ]
+      },
+      {
+       "path": "/finance/affiliates",
+       "label": "Affiliates",
+       "icon": "link",
+       "step": "2.7",
+       "summary": "Affiliate partners, clicks, conversions, commission",
+       "features": [
+        "Partners",
+        "Reconcile"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "admin": {
+   "label": "Admin",
+   "home": "/admin",
+   "accent": "pink",
+   "groups": [
+    {
+     "label": "Overview",
+     "items": [
+      {
+       "path": "/admin",
+       "label": "Overview",
+       "icon": "home",
+       "step": "0.10",
+       "summary": "Platform overview: health, sign-ups, queues",
+       "features": [
+        "Health",
+        "Sign-ups",
+        "Queues by team"
+       ]
+      },
+      {
+       "path": "/admin/demo-pipeline",
+       "label": "Demo pipeline",
+       "icon": "activity",
+       "step": "L.1",
+       "summary": "End-to-end demo pipeline",
+       "features": [
+        "Run the journey",
+        "Check results"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "People",
+     "items": [
+      {
+       "path": "/admin/users",
+       "label": "Users and roles",
+       "icon": "users",
+       "step": "0.10",
+       "summary": "Users, staff roles and invitations",
+       "features": [
+        "Search",
+        "Grant staff roles",
+        "Lock / unlock"
+       ]
+      },
+      {
+       "path": "/admin/orgs",
+       "label": "Organisations",
+       "icon": "building",
+       "step": "0.10",
+       "summary": "Organisations and school verification",
+       "features": [
+        "Verify schools",
+        "Merge duplicates"
+       ]
+      },
+      {
+       "path": "/admin/preview",
+       "label": "Preview a role",
+       "icon": "eye",
+       "step": "0.10",
+       "summary": "Preview any role's dashboard with demo data",
+       "features": [
+        "Read-only preview"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Catalogue",
+     "items": [
+      {
+       "path": "/admin/catalog",
+       "label": "Price book",
+       "icon": "tag",
+       "step": "0.10",
+       "summary": "Products and price book",
+       "features": [
+        "Plans",
+        "Discounts",
+        "Regions"
+       ]
+      },
+      {
+       "path": "/admin/curriculum",
+       "label": "Curriculum",
+       "icon": "book",
+       "step": "1.1",
+       "summary": "Every subject's topics by class and term: move or hide topics, switch subjects on or off; MindGames level paths",
+       "features": [
+        "Topics per subject and class",
+        "Term placement and hidden topics",
+        "Subjects on or off",
+        "MindGames curricula"
+       ]
+      },
+      {
+       "path": "/admin/resource-hub",
+       "label": "Resource Hub",
+       "icon": "library",
+       "step": "2.7",
+       "summary": "Catalogue, safety review and licences",
+       "features": [
+        "Items",
+        "Review",
+        "Licences"
+       ]
+      },
+      {
+       "path": "/admin/ednet",
+       "label": "EdNet",
+       "icon": "award",
+       "step": "2.4",
+       "summary": "CPD courses, credentials, resource review",
+       "features": [
+        "Courses",
+        "Credentials"
+       ]
+      },
+      {
+       "path": "/admin/mentors",
+       "label": "Mentors",
+       "icon": "heart",
+       "step": "4.x",
+       "summary": "Approve platinum and gold tutors to offer premium mentoring for special students",
+       "features": [
+        "Applications",
+        "Approve, reject or suspend"
+       ]
+      },
+      {
+       "path": "/admin/etutor-pricing",
+       "label": "eTutor pricing",
+       "icon": "tag",
+       "step": "4.x",
+       "summary": "eTutoring add-on prices by level band, private and special-needs classes, and educator shares by tier",
+       "features": [
+        "Prices",
+        "Shares by tier",
+        "Bonus rule"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Money",
+     "items": [
+      {
+       "path": "/finance/refunds",
+       "label": "Refunds to approve",
+       "icon": "repeat",
+       "step": "0.10",
+       "summary": "Approve refunds that finance requested (two-person rule)",
+       "features": [
+        "Approve",
+        "History"
+       ]
+      },
+      {
+       "path": "/finance/escrow",
+       "label": "Escrow",
+       "icon": "lock",
+       "step": "4.x",
+       "summary": "Tutoring escrow: money held for classes not yet delivered, releases waiting for the dispute window, problems to resolve, freeze a hold",
+       "features": [
+        "Held and releasing",
+        "Resolve problems",
+        "Run release and close"
+       ]
+      },
+      {
+       "path": "/finance/payouts",
+       "label": "Payouts to send",
+       "icon": "wallet",
+       "step": "4.x",
+       "summary": "Send payouts that finance approved (two-person rule): one transfer per educator by Paystack Transfers, Kuda or bank file",
+       "features": [
+        "Send",
+        "In flight"
+       ]
+      },
+      {
+       "path": "/finance/kyc",
+       "label": "Identity checks",
+       "icon": "shield",
+       "step": "4.x",
+       "summary": "Tutor identity checks (KYC) before payouts: verify or reject with the ID document, bank account name match, educators who cannot be paid yet",
+       "features": [
+        "Verify or reject",
+        "Name match",
+        "Blocked payouts"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Platform",
+     "items": [
+      {
+       "path": "/admin/features",
+       "label": "Feature switches",
+       "icon": "toggle",
+       "step": "0.10",
+       "summary": "Feature switches and early access",
+       "features": [
+        "Global",
+        "Per organisation"
+       ]
+      },
+      {
+       "path": "/admin/announcements",
+       "label": "Announcement bar",
+       "icon": "megaphone",
+       "step": "0.6",
+       "summary": "Announcement bar on public pages",
+       "features": [
+        "Several at once",
+        "Start and end dates",
+        "Expired kept on record"
+       ]
+      },
+      {
+       "path": "/admin/testimonials",
+       "label": "Testimonials",
+       "icon": "message",
+       "step": "0.6",
+       "summary": "Parent and student testimonials on public pages",
+       "features": [
+        "Samples labelled",
+        "Consent for real ones",
+        "Archive and restore"
+       ]
+      },
+      {
+       "path": "/admin/broadcasts",
+       "label": "Broadcasts",
+       "icon": "megaphone",
+       "step": "L.1",
+       "summary": "Broadcasts",
+       "features": [
+        "Audience",
+        "Schedule"
+       ]
+      },
+      {
+       "path": "/admin/ai",
+       "label": "AI models",
+       "icon": "sparkle",
+       "step": "2.3",
+       "summary": "Self-hosted model deployments, prompts, evals",
+       "features": [
+        "Deployments",
+        "Prompt versions",
+        "Eval gate"
+       ]
+      },
+      {
+       "path": "/admin/data-requests",
+       "label": "Data requests",
+       "icon": "database",
+       "step": "L.1",
+       "summary": "Export and deletion requests",
+       "features": [
+        "Queue",
+        "Deadlines"
+       ]
+      },
+      {
+       "path": "/admin/audit",
+       "label": "Audit log",
+       "icon": "list",
+       "step": "0.10",
+       "summary": "Audit log",
+       "features": [
+        "Search",
+        "Export"
+       ]
+      },
+      {
+       "path": "/admin/ui",
+       "label": "Design system",
+       "icon": "palette",
+       "step": "0.5",
+       "summary": "Design-system gallery",
+       "features": [
+        "Components",
+        "Tokens"
+       ]
+      },
+      {
+       "path": "/admin/layout",
+       "parent": "/admin/ui",
+       "label": "Layout manager",
+       "icon": "layers",
+       "step": "0.5",
+       "summary": "Switch the dashboards' right sidebar on or off",
+       "features": [
+        "Right sidebar per dashboard"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "account": {
+  "label": "Account",
+  "groups": [
+   {
+    "label": "Account",
+    "items": [
+     {
+      "path": "/notifications",
+      "label": "Notifications",
+      "icon": "bell",
+      "step": "1.4",
+      "summary": "In-app notifications",
+      "features": [
+       "Unread",
+       "Mark all read"
+      ]
+     },
+     {
+      "path": "/account/profile",
+      "label": "Profile",
+      "icon": "user",
+      "step": "0.8",
+      "summary": "Profile",
+      "features": [
+       "Name",
+       "Avatar",
+       "Language"
+      ]
+     },
+     {
+      "path": "/account/security",
+      "label": "Security",
+      "icon": "lock",
+      "step": "0.8",
+      "summary": "Password, two-factor and sessions",
+      "features": [
+       "Change password",
+       "Two-factor",
+       "Sessions"
+      ]
+     },
+     {
+      "path": "/account/devices",
+      "label": "Devices",
+      "icon": "device",
+      "step": "0.8",
+      "summary": "Trusted devices",
+      "features": [
+       "Trusted devices",
+       "Sign out"
+      ]
+     },
+     {
+      "path": "/account/notifications",
+      "label": "Notification settings",
+      "icon": "bell",
+      "step": "0.8",
+      "summary": "Notification preferences",
+      "features": [
+       "Email",
+       "Push",
+       "WhatsApp"
+      ]
+     },
+     {
+      "path": "/account/billing",
+      "label": "Billing",
+      "icon": "wallet",
+      "step": "0.8",
+      "summary": "Plan, invoices, change or cancel",
+      "features": [
+       "Plan",
+       "Invoices"
+      ],
+      "adult": true
+     },
+     {
+      "path": "/account/invite",
+      "label": "Invite someone",
+      "icon": "gift",
+      "step": "0.8",
+      "summary": "Make an invite link with the products to show first",
+      "features": [
+       "Priority products",
+       "Share or copy the link"
+      ],
+      "adult": true
+     },
+     {
+      "path": "/account/privacy",
+      "label": "Privacy",
+      "icon": "shield",
+      "step": "0.8",
+      "summary": "Export, delete, consents",
+      "features": [
+       "Download my data",
+       "Delete account"
+      ]
+     },
+     {
+      "path": "/account/achievements",
+      "label": "Achievements",
+      "icon": "medal",
+      "step": "0.8",
+      "summary": "Badges and certificates",
+      "features": [
+       "Badges",
+       "Certificates"
+      ]
+     },
+     {
+      "path": "/account/api-tokens",
+      "label": "App tokens",
+      "icon": "key",
+      "step": "2.6",
+      "summary": "App tokens (adults only)",
+      "features": [
+       "Create",
+       "Revoke"
+      ],
+      "adult": true
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+# Igbo (beta pack). ị, ọ, ụ and ṅ are tiles of their own; ch, gb, gh, gw, kp, kw, nw, ny and sh are spelled with two tiles.
+# One lower-case word per line group (3–7 tiles). Starter list for native-speaker review before launch (docs/content-guide.md).
+afọ aha ahụ aka ala anọ anụ atọ azụ ede ego ehi eke ewu eze ihe imi iri ise isi ite izu mma ndụ nna nne nnu nri ntị nwa obi oji ose otu taa ubi udo ugo uwe ọka ọkụ ọma ọnụ ọrụ ọṅụ ụlọ ụmụ ụzọ
+abụọ agwọ ahịa akpụ akwa anya asaa echi egwu enwe enyi isii oche ugwu uhie ọcha ọchị ọdụm ọnwa ụgbọ ụkwụ
+abalị akụkọ asatọ atụrụ bọọlụ efere ifuru ikuku mmadụ mmanụ mmiri ngaji nkume nkịta nnụnụ ntutu nwata nwoke obodo oroma osisi unere ọbara ọkụkọ ụtụtụ
+nwamba nwanne ụbọchị
+akwụkwọ anyanwụ nwaanyị ịnyịnya
+# PL-086 additions: body, family, animals, food, numbers, places, objects, nature, time, actions, school and values.
+ire olu ubu ikpere ọkpụkpụ ihu agba
+nwunye ezinụlọ ikwu ọbịa agadi okenye ụmụaka
+oke ezi mbe ejula awọ ngwere anwụ anwụnta ijiji aṅụ egbe agụ
+ofe akara agwa ube ugu aki ọkpa achịcha osikapa
+itoolu narị
+ugbo ụka osimiri ọhịa ama mba
+tebụl okpu akpa iko elekere igwe onyinye ịgba enyo oriọna okwute eriri agịga ute karama ekwentị
+eluigwe aja ahịhịa oyi ụnyaahụ ehihie anyasị oge
+ịṅụ ije ide ịgụ ikwu ịnụ ịhụ ịma ịmụ ịrụ isa ịzụ inye iweta ịmalite ịgwụ icheta ichefu imeghe imechi ịbata ịpụ ịlọta ịbịa ịga ịkpọ ajụjụ azịza iche
+ọjọọ ukwu nta ogologo ọhụrụ ochie ọtụtụ ntakịrị niile eziokwu ụgha ndidi ike ahụike amamihe nkuzi mmụta
+dọkịta onyeisi ndị
+okwu nọmba ule

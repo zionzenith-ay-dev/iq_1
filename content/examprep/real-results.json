@@ -1,0 +1,9 @@
+{
+  "_note": "Official results of the real exams, shown on ExamPrep with their source. Add a row only from the exam body or a named news report of its announcement; never estimate. PL-086.",
+  "waec-wassce": [
+    {"year": 2025, "sitting": "May/June, school candidates", "metric": "Credits in 5+ subjects including English and Mathematics", "pct": 62.96, "candidates": 1969313, "source": "WAEC (corrected release, August 2025), reported by ThisDay", "url": "https://www.thisdaylive.com/2025/08/09/waec-releases-corrected-results-with-62-96-in-english-maths/"}
+  ],
+  "neco-ssce": [
+    {"year": 2025, "sitting": "June/July, internal", "metric": "Credits in 5+ subjects including English and Mathematics", "pct": 60.26, "candidates": 1358339, "source": "NECO (September 2025), reported by Nairametrics", "url": "https://nairametrics.com/2025/09/17/neco-releases-2025-ssce-results-records-60-pass-rate/"}
+  ]
+}

@@ -1,0 +1,286 @@
+{
+ "slug": "teaching-coding",
+ "title": "Teaching Coding with Confidence",
+ "audience": "educators",
+ "category": "ed-productivity",
+ "hours": 6,
+ "summary": "Teach Scratch and Python to beginners, even if you are new to coding.",
+ "status": "published",
+ "outcomes": [
+  "Teach the core ideas of coding with Scratch and Python, even as a beginner",
+  "Run unplugged, block-based and text-based coding lessons in any classroom",
+  "Assess coding projects fairly and keep every learner safe online"
+ ],
+ "modules": [
+  {
+   "title": "Why coding, and what coding really is",
+   "minutes": 15,
+   "summary": "Coding is giving precise instructions to a computer. It teaches logical thinking and problem solving that help in every subject.",
+   "key_points": [
+    "An algorithm is a precise, ordered set of steps; a program is an algorithm written in a language a computer understands.",
+    "Five ideas cover most beginner coding: sequence, repetition (loops), selection (if), variables and events.",
+    "You do not need to be an expert: learn one step ahead of your class and model how to fix mistakes.",
+    "The Nigerian Basic Education curriculum includes Computer Studies and digital literacy; coding supports both."
+   ],
+   "activity": "Write the algorithm for making a cup of tea as numbered steps, then find the steps a robot would get wrong.",
+   "reflection": "Which of the five core ideas do you already use in daily life without calling it coding?",
+   "quiz": [
+    {
+     "q": "An algorithm is…",
+     "options": [
+      "A precise, ordered set of steps",
+      "A type of computer",
+      "A programming language"
+     ],
+     "answer": 0,
+     "why": "Algorithms come before code."
+    },
+    {
+     "q": "Repeating steps in a program uses…",
+     "options": [
+      "A loop",
+      "A variable",
+      "A printer"
+     ],
+     "answer": 0,
+     "why": "Loops repeat instructions."
+    },
+    {
+     "q": "A teacher new to coding should…",
+     "options": [
+      "Learn one step ahead and model fixing mistakes",
+      "Wait until they are an expert",
+      "Avoid teaching it"
+     ],
+     "answer": 0,
+     "why": "Modelling debugging is powerful teaching."
+    }
+   ]
+  },
+  {
+   "title": "Unplugged coding: no computers needed",
+   "minutes": 15,
+   "summary": "Unplugged activities teach coding ideas with paper, cards and movement, so every school can start today, even without power or devices.",
+   "key_points": [
+    "Robot games: one learner gives precise directions, another follows them exactly.",
+    "Grid paths on the floor or chalkboard teach sequence and loops (\"repeat 3: forward\").",
+    "Sorting games with cards teach algorithms such as finding the largest number.",
+    "Debugging: plant a mistake in the instructions and ask learners to find and fix it."
+   ],
+   "activity": "Run a 15-minute robot game: pairs write directions to move a classmate from the door to a desk.",
+   "reflection": "Which of your current lessons could include a short unplugged activity?",
+   "quiz": [
+    {
+     "q": "Unplugged coding needs…",
+     "options": [
+      "No computers",
+      "One computer per learner",
+      "Internet access"
+     ],
+     "answer": 0,
+     "why": "Paper, cards and movement are enough."
+    },
+    {
+     "q": "Finding and fixing a mistake in instructions is…",
+     "options": [
+      "Debugging",
+      "Downloading",
+      "Typing"
+     ],
+     "answer": 0,
+     "why": "Debugging is a core coding skill."
+    },
+    {
+     "q": "\"Repeat 3: step forward\" teaches…",
+     "options": [
+      "Loops",
+      "Variables",
+      "Passwords"
+     ],
+     "answer": 0,
+     "why": "It repeats a step."
+    }
+   ]
+  },
+  {
+   "title": "Teaching with Scratch",
+   "minutes": 15,
+   "summary": "Scratch lets young learners (about 7 to 12) snap blocks together to make animations, stories and games, so they focus on ideas, not typing.",
+   "key_points": [
+    "Start with events and sequence: \"when green flag clicked\", move, say, wait.",
+    "Add loops (forever, repeat) and selection (if touching edge, bounce).",
+    "Use variables for scores and timers in simple games.",
+    "Use the TechKids Scratch course: each module has a lesson, a challenge and a quiz you can follow with your class."
+   ],
+   "activity": "Make a sprite that walks across the stage and says hello, then teach it to your class step by step.",
+   "reflection": "How will you manage a class where only some learners can use a device at a time?",
+   "quiz": [
+    {
+     "q": "Scratch is best suited to…",
+     "options": [
+      "Beginners aged about 7–12",
+      "Professional app developers only",
+      "Printing documents"
+     ],
+     "answer": 0,
+     "why": "Blocks remove typing errors."
+    },
+    {
+     "q": "A score in a game is stored in a…",
+     "options": [
+      "Variable",
+      "Sprite costume",
+      "Backdrop"
+     ],
+     "answer": 0,
+     "why": "Variables hold changing values."
+    },
+    {
+     "q": "\"If touching edge, bounce\" is an example of…",
+     "options": [
+      "Selection",
+      "Sequence only",
+      "Debugging"
+     ],
+     "answer": 0,
+     "why": "It makes a decision."
+    }
+   ]
+  },
+  {
+   "title": "Teaching with Python",
+   "minutes": 15,
+   "summary": "Python is a real text-based language that reads almost like English. It is the natural next step after Scratch for learners aged about 11 and older.",
+   "key_points": [
+    "Begin with print(), input() and variables, then if/else, then for and while loops.",
+    "Show how each Scratch idea looks in Python, so learners transfer what they know.",
+    "Teach learners to read error messages: the line number and error type point to the fix.",
+    "Use pair programming: a driver types, a navigator checks, and they swap every 10 minutes."
+   ],
+   "activity": "Write a Python program that asks for a name and age, then says how old the person will be in 2030. Debug one deliberate error with your class.",
+   "reflection": "How will you support learners who type slowly or fear making errors?",
+   "quiz": [
+    {
+     "q": "print(\"Hello\") in Python…",
+     "options": [
+      "Shows Hello on the screen",
+      "Asks the user a question",
+      "Deletes Hello"
+     ],
+     "answer": 0,
+     "why": "print outputs text."
+    },
+    {
+     "q": "In pair programming the two roles are…",
+     "options": [
+      "Driver and navigator",
+      "Teacher and parent",
+      "Reader and painter"
+     ],
+     "answer": 0,
+     "why": "Roles swap regularly."
+    },
+    {
+     "q": "An error message tells you…",
+     "options": [
+      "Where and what went wrong",
+      "That the computer is broken",
+      "To restart the lesson"
+     ],
+     "answer": 0,
+     "why": "Read it before guessing."
+    }
+   ]
+  },
+  {
+   "title": "Projects, assessment and differentiation",
+   "minutes": 15,
+   "summary": "Projects let learners apply coding to real problems. Fair assessment looks at thinking and process, not only the final product.",
+   "key_points": [
+    "Use short projects with a clear brief: a quiz game, a story, a calculator, a school timetable helper.",
+    "Assess with a simple rubric: does it work, is it well structured, was it tested, can the learner explain it?",
+    "Differentiate with extension challenges (add a timer, add levels) and support cards with hints.",
+    "Celebrate with a showcase where learners present their projects to classmates or parents."
+   ],
+   "activity": "Write a four-row rubric for a Scratch quiz game project and share it with your learners before they start.",
+   "reflection": "How will you know a learner wrote and understands their own code?",
+   "quiz": [
+    {
+     "q": "A fair coding rubric checks…",
+     "options": [
+      "That it works and the learner can explain it",
+      "Only the colours used",
+      "How fast it was typed"
+     ],
+     "answer": 0,
+     "why": "Understanding matters."
+    },
+    {
+     "q": "An extension challenge is for…",
+     "options": [
+      "Learners who finish early",
+      "Only the weakest learners",
+      "Nobody"
+     ],
+     "answer": 0,
+     "why": "It stretches confident learners."
+    },
+    {
+     "q": "Asking learners to explain their code helps you…",
+     "options": [
+      "Check understanding and originality",
+      "Waste time",
+      "Grade handwriting"
+     ],
+     "answer": 0,
+     "why": "Explanation shows learning."
+    }
+   ]
+  },
+  {
+   "title": "Online safety and responsible computing",
+   "minutes": 15,
+   "summary": "Coding classes are online spaces, so teach safety and digital citizenship alongside skills.",
+   "key_points": [
+    "Learners never share passwords, addresses, phone numbers or school names online.",
+    "Only use approved platforms; IQSkool labs run in the browser without public sharing for under-18s.",
+    "Teach respect: give credit when remixing others' work and never copy without permission.",
+    "Report concerns through your school's safeguarding lead."
+   ],
+   "activity": "Create a five-rule \"Coding Safely\" poster with your class and display it next to the computers.",
+   "reflection": "What would you do if a learner showed you an unkind message they received online?",
+   "quiz": [
+    {
+     "q": "Learners should never share online…",
+     "options": [
+      "Passwords and personal details",
+      "Their favourite colour in class",
+      "Their finished project with the teacher"
+     ],
+     "answer": 0,
+     "why": "Personal data must stay private."
+    },
+    {
+     "q": "When remixing someone's project, learners should…",
+     "options": [
+      "Give credit",
+      "Claim it as their own",
+      "Delete the original"
+     ],
+     "answer": 0,
+     "why": "Credit is respectful and honest."
+    },
+    {
+     "q": "A safeguarding concern should go to…",
+     "options": [
+      "The school's safeguarding lead",
+      "The whole class",
+      "Social media"
+     ],
+     "answer": 0,
+     "why": "Follow the procedure."
+    }
+   ]
+  }
+ ]
+}

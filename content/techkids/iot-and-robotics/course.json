@@ -1,0 +1,547 @@
+{
+  "slug": "iot-and-robotics",
+  "title": "IoT and Robotics (virtual and kits)",
+  "status": "full",
+  "coming_later": [
+    "Interactive labs in the browser with automatic checks",
+    "Projects with rubric review and portfolio",
+    "Verifiable course certificate"
+  ],
+  "modules": [
+    {
+      "code": "what-is-a-robot-what-is-iot",
+      "title": "What is a robot; what is IoT",
+      "summary": "What robots and connected devices are and how they sense, decide and act.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Robots and connected things",
+          "body": [
+            "A robot senses the world, decides what to do and acts: sense → think → act. Examples: robot vacuum cleaners, factory arms, delivery robots.",
+            "The Internet of Things (IoT) connects everyday objects (sensors, lights, pumps) to the internet so they can send data and be controlled from far away."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Robot spotting",
+        "steps": [
+          "Find three robots or IoT devices at home, school or in videos.",
+          "For each, write what it senses, decides and does.",
+          "Draw one as a sense–think–act diagram."
+        ],
+        "check": "Three devices described and one clear sense–think–act diagram."
+      },
+      "quiz": [
+        {
+          "q": "Every robot follows the loop…",
+          "options": [
+            "Eat, sleep, play",
+            "Read, write, print",
+            "Buy, sell, save",
+            "Sense, think, act"
+          ],
+          "answer": 3,
+          "explain": "Robot loop."
+        },
+        {
+          "q": "A soil-moisture sensor that sends readings to a phone is an example of…",
+          "options": [
+            "A game console",
+            "IoT",
+            "A printer",
+            "A spreadsheet"
+          ],
+          "answer": 1,
+          "explain": "Connected device."
+        },
+        {
+          "q": "A robot vacuum’s bump sensor helps it to…",
+          "options": [
+            "Charge faster",
+            "Play music",
+            "Send emails",
+            "Sense obstacles"
+          ],
+          "answer": 3,
+          "explain": "Sensing."
+        }
+      ]
+    },
+    {
+      "code": "microcontrollers-and-circuits-simulated-first",
+      "title": "Microcontrollers and circuits (simulated first)",
+      "summary": "Microcontrollers, LEDs, resistors and circuits, built in a simulator first.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "A tiny computer and a circuit",
+          "body": [
+            "A microcontroller (such as an Arduino or micro:bit) is a small computer that reads inputs and controls outputs through its pins.",
+            "A circuit needs a power source, a complete path and a load (an LED). An LED needs a resistor (e.g. 220 Ω) to limit current. Start in a simulator before using real parts, and always use low-voltage batteries or USB."
+          ],
+          "code": "void setup() {\n  pinMode(13, OUTPUT);\n}\nvoid loop() {\n  digitalWrite(13, HIGH);  // LED on\n  delay(500);\n  digitalWrite(13, LOW);   // LED off\n  delay(500);\n}"
+        }
+      ],
+      "challenge": {
+        "title": "Blink in the simulator",
+        "steps": [
+          "Build an LED and resistor circuit in the online simulator.",
+          "Upload the blink code.",
+          "Change the delay to make it blink faster, then make two LEDs take turns."
+        ],
+        "check": "A blinking LED in the simulator and a two-LED alternating pattern."
+      },
+      "quiz": [
+        {
+          "q": "Why put a resistor with an LED?",
+          "options": [
+            "It is decoration",
+            "To limit the current",
+            "To make it brighter forever",
+            "To store data"
+          ],
+          "answer": 1,
+          "explain": "Protect the LED."
+        },
+        {
+          "q": "A circuit only works if the path is…",
+          "options": [
+            "Broken",
+            "Wet",
+            "Painted",
+            "Complete"
+          ],
+          "answer": 3,
+          "explain": "Closed loop."
+        },
+        {
+          "q": "Why practise in a simulator first?",
+          "options": [
+            "No reason",
+            "It is safe and nothing gets damaged",
+            "It is always faster than real life",
+            "Real parts are illegal"
+          ],
+          "answer": 1,
+          "explain": "Safe learning."
+        }
+      ]
+    },
+    {
+      "code": "motors-and-movement",
+      "title": "Motors and movement",
+      "summary": "Controlling DC and servo motors to make things move.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Making things move",
+          "body": [
+            "DC motors spin wheels; servo motors turn to a set angle (0–180°); stepper motors move in exact steps.",
+            "Motors need more current than a pin can give, so use a motor driver board. Two wheels turning at different speeds make a robot turn (differential drive)."
+          ],
+          "code": "#include <Servo.h>\nServo arm;\nvoid setup() { arm.attach(9); }\nvoid loop() {\n  arm.write(0);   delay(1000);\n  arm.write(90);  delay(1000);\n}"
+        }
+      ],
+      "challenge": {
+        "title": "Wave and drive",
+        "steps": [
+          "Make a servo wave between 0° and 90°.",
+          "In the simulator, drive a two-wheel robot forward, then turn left.",
+          "Explain how it turns."
+        ],
+        "check": "A waving servo, a robot that drives and turns, and a correct explanation."
+      },
+      "quiz": [
+        {
+          "q": "A motor that turns to an exact angle is a…",
+          "options": [
+            "DC motor",
+            "Speaker",
+            "Battery",
+            "Servo motor"
+          ],
+          "answer": 3,
+          "explain": "Angle control."
+        },
+        {
+          "q": "Why use a motor driver board?",
+          "options": [
+            "To store code",
+            "Motors need more current than a pin gives",
+            "To add colour",
+            "To connect Wi-Fi"
+          ],
+          "answer": 1,
+          "explain": "Protects the board."
+        },
+        {
+          "q": "A two-wheeled robot turns left when…",
+          "options": [
+            "Both wheels stop",
+            "Both go at the same speed",
+            "The battery is removed",
+            "The right wheel goes faster than the left"
+          ],
+          "answer": 3,
+          "explain": "Differential drive."
+        }
+      ]
+    },
+    {
+      "code": "sensors-and-data",
+      "title": "Sensors and data",
+      "summary": "Reading light, distance and temperature sensors and logging the data.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Robots that sense",
+          "body": [
+            "Sensors turn the world into numbers: light (LDR), temperature, distance (ultrasonic), soil moisture, buttons.",
+            "Analog sensors give a range of values (0–1023 on an Arduino); digital sensors give on/off. Print readings to the serial monitor to see them."
+          ],
+          "code": "void setup() { Serial.begin(9600); }\nvoid loop() {\n  int light = analogRead(A0);\n  Serial.println(light);\n  delay(500);\n}"
+        }
+      ],
+      "challenge": {
+        "title": "Night light",
+        "steps": [
+          "Read a light sensor and print the values.",
+          "Find the value when it is dark.",
+          "Turn on an LED automatically when it gets dark."
+        ],
+        "check": "Printed readings, a chosen threshold and an LED that turns on in the dark."
+      },
+      "quiz": [
+        {
+          "q": "An ultrasonic sensor measures…",
+          "options": [
+            "Distance",
+            "Temperature",
+            "Colour",
+            "Weight"
+          ],
+          "answer": 0,
+          "explain": "Echo timing."
+        },
+        {
+          "q": "An Arduino analog input gives values from…",
+          "options": [
+            "1 to 10",
+            "−5 to 5",
+            "0 to 1023",
+            "0 to 1"
+          ],
+          "answer": 2,
+          "explain": "10-bit reading."
+        },
+        {
+          "q": "To see sensor readings while testing, print them to the…",
+          "options": [
+            "Serial monitor",
+            "Printer",
+            "Screen saver",
+            "Speaker"
+          ],
+          "answer": 0,
+          "explain": "Debugging."
+        }
+      ]
+    },
+    {
+      "code": "algorithms-line-following-obstacle-avoidance",
+      "title": "Algorithms: line following, obstacle avoidance",
+      "summary": "Programming line following and obstacle avoidance.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Smart behaviour",
+          "body": [
+            "Line following: two light sensors watch a dark line; if the left sensor sees the line, turn left; if the right one does, turn right; otherwise go straight.",
+            "Obstacle avoidance: if the distance is less than 20 cm, stop, back up and turn; else move forward. Write the plan as a flowchart before coding."
+          ],
+          "code": "if (distance < 20) {\n  stopMotors();\n  reverse(300);\n  turnRight(400);\n} else {\n  forward();\n}"
+        }
+      ],
+      "challenge": {
+        "title": "Maze runner",
+        "steps": [
+          "Draw a flowchart for obstacle avoidance.",
+          "Code it in the simulator.",
+          "Run the robot through the practice maze and improve it."
+        ],
+        "check": "A flowchart and a robot that completes the practice maze."
+      },
+      "quiz": [
+        {
+          "q": "If the left sensor sees the line, a line-follower should…",
+          "options": [
+            "Turn left",
+            "Turn right",
+            "Stop forever",
+            "Speed up straight"
+          ],
+          "answer": 0,
+          "explain": "Steer towards the line."
+        },
+        {
+          "q": "Before coding a robot behaviour, it helps to draw a…",
+          "options": [
+            "Map of Africa",
+            "Logo",
+            "Flowchart",
+            "Portrait"
+          ],
+          "answer": 2,
+          "explain": "Plan the logic."
+        },
+        {
+          "q": "An obstacle-avoiding robot checks…",
+          "options": [
+            "Distance",
+            "Time of day",
+            "Battery colour",
+            "Music"
+          ],
+          "answer": 0,
+          "explain": "Ultrasonic reading."
+        }
+      ]
+    },
+    {
+      "code": "connecting-devices-wi-fi-mqtt-basics",
+      "title": "Connecting devices: Wi-Fi, MQTT basics",
+      "summary": "Sending sensor readings over Wi-Fi with MQTT.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Devices that talk",
+          "body": [
+            "Wi-Fi boards (such as the ESP32) connect devices to a network. MQTT is a light messaging system: devices publish messages to topics (school/garden/moisture) and others subscribe to them through a broker.",
+            "Use a practice broker on the school network or IQSkool lab, never share passwords in code you publish."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Garden messenger",
+        "steps": [
+          "In the lab, publish soil-moisture readings to a topic every 10 seconds.",
+          "Subscribe from a second device and print the readings.",
+          "Publish a “water on” message when the soil is dry."
+        ],
+        "check": "Readings published and received, and a watering message triggered by dry soil."
+      },
+      "quiz": [
+        {
+          "q": "In MQTT, devices send messages by…",
+          "options": [
+            "Publishing to a topic",
+            "Printing them",
+            "Emailing them",
+            "Saving to USB"
+          ],
+          "answer": 0,
+          "explain": "Publish/subscribe."
+        },
+        {
+          "q": "The server that passes MQTT messages is the…",
+          "options": [
+            "Sensor",
+            "Motor",
+            "Broker",
+            "Robot"
+          ],
+          "answer": 2,
+          "explain": "Middleman."
+        },
+        {
+          "q": "Passwords in code you share should be…",
+          "options": [
+            "Removed",
+            "Printed on the board",
+            "Posted online",
+            "Shared with everyone"
+          ],
+          "answer": 0,
+          "explain": "Keep secrets out."
+        }
+      ]
+    },
+    {
+      "code": "dashboards-for-sensor-data",
+      "title": "Dashboards for sensor data",
+      "summary": "Showing live sensor data on a simple dashboard.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Seeing the data",
+          "body": [
+            "A dashboard shows live readings as gauges and charts over time, with alerts when values cross limits (too hot, too dry).",
+            "Store readings with a time stamp so you can see trends, such as soil drying out each afternoon."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Classroom climate dashboard",
+        "steps": [
+          "Send temperature readings to the lab dashboard.",
+          "Show a gauge and a chart for the day.",
+          "Add an alert above 32 °C."
+        ],
+        "check": "A live gauge, a daily chart and a working temperature alert."
+      },
+      "quiz": [
+        {
+          "q": "Readings stored with times let you see…",
+          "options": [
+            "Fonts",
+            "Nothing",
+            "Trends",
+            "Passwords"
+          ],
+          "answer": 2,
+          "explain": "Change over time."
+        },
+        {
+          "q": "A dashboard alert should go off when…",
+          "options": [
+            "A value crosses a limit",
+            "Every second",
+            "Never",
+            "The screen is dark"
+          ],
+          "answer": 0,
+          "explain": "Thresholds."
+        },
+        {
+          "q": "A gauge is good for showing…",
+          "options": [
+            "A map",
+            "A password",
+            "The current value",
+            "A long essay"
+          ],
+          "answer": 2,
+          "explain": "Now."
+        }
+      ]
+    },
+    {
+      "code": "iot-safety-and-privacy",
+      "title": "IoT safety and privacy",
+      "summary": "Keeping devices and their data safe and private.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Safe and private devices",
+          "body": [
+            "Change default passwords, update firmware, and keep devices on a separate network. Collect only the data you need.",
+            "Electrical safety: use low-voltage batteries or USB, never connect projects to mains electricity, and ask an adult before using tools or soldering."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Safety audit",
+        "steps": [
+          "Check a practice smart device for default passwords and updates.",
+          "List what data it collects and whether it is needed.",
+          "Write three safety rules for your robot club."
+        ],
+        "check": "A completed audit and three clear safety rules."
+      },
+      "quiz": [
+        {
+          "q": "Many IoT attacks use…",
+          "options": [
+            "Updated firmware",
+            "Unplugged devices",
+            "Default passwords",
+            "Long passphrases"
+          ],
+          "answer": 2,
+          "explain": "Change defaults."
+        },
+        {
+          "q": "Projects should be powered by…",
+          "options": [
+            "Low-voltage batteries or USB",
+            "Mains electricity directly",
+            "Car batteries without help",
+            "Wet cells"
+          ],
+          "answer": 0,
+          "explain": "Safety first."
+        },
+        {
+          "q": "Collecting only needed data protects…",
+          "options": [
+            "Wheel speed",
+            "Nothing",
+            "Privacy",
+            "Battery colour"
+          ],
+          "answer": 2,
+          "explain": "Data minimisation."
+        }
+      ]
+    },
+    {
+      "code": "robot-and-iot-challenge",
+      "title": "Robot and IoT challenge",
+      "summary": "A final robot or IoT build that solves a real problem.",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Solve a real problem",
+          "body": [
+            "Teams pick a problem (watering the school garden, a classroom noise meter, a parking-space counter), design a solution, build it in the simulator or with a kit, and present it.",
+            "Judges look for: does it work, is it safe, is the code clear, and is the problem real?"
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Robot and IoT challenge",
+        "steps": [
+          "Write the problem and success measure.",
+          "Build and test your solution.",
+          "Present a two-minute demo with your safety notes."
+        ],
+        "check": "A working prototype, test results and a clear demo with safety notes."
+      },
+      "quiz": [
+        {
+          "q": "A good challenge project solves…",
+          "options": [
+            "Nothing",
+            "Only a pretend problem",
+            "Someone else’s homework",
+            "A real problem"
+          ],
+          "answer": 3,
+          "explain": "Purpose."
+        },
+        {
+          "q": "Judges also check that a project is…",
+          "options": [
+            "Unfinished",
+            "Safe",
+            "Expensive",
+            "Secret"
+          ],
+          "answer": 1,
+          "explain": "Safety matters."
+        },
+        {
+          "q": "Testing against a success measure tells you…",
+          "options": [
+            "The colour",
+            "The price",
+            "Nothing",
+            "Whether it works"
+          ],
+          "answer": 3,
+          "explain": "Evidence."
+        }
+      ]
+    }
+  ]
+}

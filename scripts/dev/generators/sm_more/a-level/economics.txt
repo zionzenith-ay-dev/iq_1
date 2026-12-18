@@ -1,0 +1,456 @@
+# microeconomics
+P The law of demand says that as price rises, quantity demanded… | falls | rises ~ stays the same ~ doubles | Demand. | Inverse relationship.
+P A movement along the demand curve is caused by a change in… | the good's own price | income ~ tastes ~ prices of substitutes | Demand. | Price only.
+P Equilibrium price is where… | quantity demanded equals quantity supplied | demand exceeds supply ~ supply is zero ~ price is highest | Markets. | Market clears.
+P PED is calculated as… | % change in Qd ÷ % change in price | % change in price ÷ % change in Qd ~ change in income ÷ Qd ~ Qd × price | Elasticity. | Formula.
+P Average cost = | total cost ÷ output | total cost × output ~ total revenue ÷ output ~ fixed cost − variable cost | Costs. | Per unit.
+P Fixed costs… | do not change with output | rise with output ~ fall to zero ~ equal revenue | Costs. | e.g. rent.
+P A monopoly is a market with… | a single seller | many sellers ~ two buyers ~ no barriers | Structures. | One firm.
+P Allocative efficiency occurs where… | P = MC | P = AC ~ MR = AR ~ MC = 0 | Efficiency. | Resources match preferences.
+P Productive efficiency occurs where… | output is at the lowest point of AC | P = MC ~ revenue is highest ~ MC = MR | Efficiency. | Minimum AC.
+P Barriers to entry include… | high start-up costs and patents | low costs ~ free information ~ many firms | Structures. | Keep rivals out.
+Q Total revenue = | price × quantity | price ÷ quantity ~ cost × quantity ~ profit − cost | Revenue.
+Q Variable costs… | change with output | stay constant ~ are always zero ~ only include rent | e.g. raw materials.
+Q Monopolistic competition has… | many firms selling differentiated products | one firm ~ identical products only ~ two firms | Brands.
+Q Normal goods have YED that is… | positive | negative ~ zero always ~ undefined | Demand rises with income.
+Q A shortage occurs when price is… | below equilibrium | above equilibrium ~ at equilibrium ~ zero | Excess demand.
+Q Marginal cost is the… | cost of producing one extra unit | average cost ~ total fixed cost ~ revenue per unit | Extra unit.
+Q A contestable market has… | low barriers to entry and exit | one dominant firm only ~ no buyers ~ high sunk costs | Threat of entry.
+Q The law of diminishing returns applies in the… | short run | long run only ~ very long run only ~ never | Fixed factor.
+# market-failure
+P Market failure occurs when… | the free market allocates resources inefficiently | prices are high ~ firms make profits ~ goods are scarce | Definition. | Inefficiency.
+P A negative externality is… | a cost to third parties | a benefit to third parties ~ a cost to the producer only ~ a tax | Externalities. | External cost.
+P A positive externality is… | a benefit to third parties | a cost to third parties ~ a private benefit only ~ a subsidy | Externalities. | External benefit.
+P Public goods are… | non-rival and non-excludable | rival and excludable ~ always private ~ sold for profit | Public goods. | Characteristics.
+P Merit goods are… | under-consumed in a free market | over-consumed ~ public goods ~ always harmful | Merit goods. | e.g. healthcare.
+P Demerit goods are… | over-consumed in a free market | under-consumed ~ public goods ~ always beneficial | Demerit goods. | e.g. tobacco.
+P Asymmetric information means… | one party knows more than the other | both know everything ~ no one knows prices ~ prices are fixed | Information. | Imbalance.
+P A subsidy is used to encourage consumption of… | merit goods | demerit goods ~ public bads ~ imports | Intervention. | Lower price.
+P Tradable pollution permits… | cap total emissions and allow trading | ban all pollution ~ subsidise polluters ~ remove limits | Intervention. | Cap and trade.
+P Monopoly power can cause market failure because it… | restricts output and raises price | increases output ~ lowers prices always ~ improves efficiency | Failure. | Underproduction.
+Q Social cost = | private cost + external cost | private cost − external cost ~ external cost only ~ revenue | Total cost.
+Q Social benefit = | private benefit + external benefit | private benefit only ~ external cost ~ tax revenue | Total benefit.
+Q Moral hazard is when… | insured people take more risks | prices fall ~ firms merge ~ governments tax | Behaviour change.
+Q Adverse selection is common in… | insurance markets | perfectly competitive markets ~ public goods ~ labour unions | Hidden information.
+Q Street lighting is a… | public good | private good ~ demerit good ~ luxury good | Non-excludable.
+Q A minimum price above equilibrium creates… | excess supply | excess demand ~ equilibrium ~ no effect | Surplus.
+Q Indirect taxes on demerit goods aim to… | reduce consumption | increase consumption ~ subsidise producers ~ lower prices | Internalise costs.
+Q Information campaigns are used to correct… | information failure | public goods ~ monopoly ~ inflation | Better decisions.
+# macroeconomics
+P Aggregate demand = | C + I + G + (X − M) | C + I + G ~ C × I × G ~ X − M only | AD. | Components.
+P Expansionary fiscal policy involves… | higher government spending or lower taxes | higher taxes ~ higher interest rates ~ less spending | Fiscal policy. | Boost AD.
+P Lowering interest rates is… | expansionary monetary policy | contractionary fiscal policy ~ supply-side policy ~ protectionism | Monetary policy. | Boost AD.
+P Cost-push inflation is caused by… | rising production costs | excess demand ~ falling costs ~ lower wages | Inflation. | Costs.
+P Unemployment due to a recession is… | cyclical | frictional ~ structural ~ seasonal | Unemployment. | Demand-deficient.
+P Economic growth is measured by… | change in real GDP | change in nominal GDP only ~ population growth ~ inflation | Growth. | Real GDP.
+P The multiplier = | 1 ÷ (1 − MPC) | 1 ÷ MPC ~ MPC × 2 ~ 1 − MPC | Multiplier. | Formula.
+P Macroeconomic objectives include… | growth, low inflation, low unemployment and balanced trade | only high profits ~ only high taxes ~ only exports | Objectives. | Key aims.
+P The LRAS curve is shifted by… | changes in productive capacity | changes in AD ~ interest rates only ~ consumer confidence | Supply. | Capacity.
+P Deflation is… | a sustained fall in the general price level | a slowing inflation rate ~ rising prices ~ a fall in GDP only | Prices. | Negative inflation.
+Q If MPC = 0.5, the multiplier is… | 2 | 0.5 ~ 1.5 ~ 5 | 1 ÷ 0.5.
+Q Contractionary fiscal policy is used to reduce… | inflation | unemployment ~ exports ~ growth deliberately for no reason | Cool the economy.
+Q Disinflation means… | inflation is falling but still positive | prices are falling ~ inflation is rising ~ no change | Slower price rises.
+Q Stagflation is… | high inflation with high unemployment | low inflation with growth ~ deflation with growth ~ full employment | Stagnation plus inflation.
+Q Investment is spending on… | capital goods | consumer goods ~ imports ~ welfare | Machinery and buildings.
+Q Nominal GDP is measured at… | current prices | constant prices ~ base-year prices ~ zero prices | Not adjusted.
+Q A budget deficit occurs when… | government spending exceeds revenue | revenue exceeds spending ~ exports exceed imports ~ savings exceed investment | Spending > revenue.
+Q The MPC is… | the proportion of extra income spent | income saved ~ total income ~ tax rate | Marginal propensity to consume.
+# international-economics
+P Absolute advantage means a country can produce… | more of a good with the same resources | at lower opportunity cost ~ only one good ~ nothing | Trade. | More output.
+P Free trade means… | no barriers to trade | high tariffs ~ quotas everywhere ~ no imports | Trade. | Open markets.
+P An appreciation of the naira makes imports… | cheaper | more expensive ~ unchanged ~ banned | Exchange rates. | Stronger currency.
+P A current account deficit means… | more is spent on imports than earned from exports | exports exceed imports ~ the budget is balanced ~ no trade | BoP. | Imports > exports.
+P The terms of trade = | (export price index ÷ import price index) × 100 | import ÷ export ~ exports − imports ~ GDP ÷ exports | Terms of trade. | Index.
+P A customs union has… | free trade plus a common external tariff | no trade ~ separate tariffs ~ a single currency | Trading blocs. | CET.
+P A fixed exchange rate is… | set by the government or central bank | set by market forces only ~ always rising ~ random | Exchange rates. | Pegged.
+P Globalisation is… | increasing integration of world economies | reduced trade ~ isolation of countries ~ higher tariffs | Globalisation. | Integration.
+P ECOWAS is a… | West African regional economic community | global bank ~ oil cartel ~ currency | Blocs. | Regional.
+P Infant industry protection aims to… | help new industries grow | close old firms ~ raise imports ~ cut exports | Protectionism. | Young firms.
+Q The financial account records… | investment flows | trade in goods ~ remittances ~ tourism | Capital flows.
+Q A subsidy to domestic producers is a form of… | protectionism | free trade ~ quota ~ embargo | Gives an advantage.
+Q An embargo is… | a ban on trade with a country | a tax ~ a quota ~ a subsidy | Total ban.
+Q Depreciation makes exports… | cheaper abroad | more expensive abroad ~ illegal ~ unchanged | Weaker currency.
+Q The World Bank mainly provides… | development loans and grants | short-term currency loans only ~ trade rules ~ military aid | Development finance.
+Q The IMF mainly provides… | balance of payments support | development loans only ~ trade rules ~ insurance | Stability lending.
+Q OPEC is an example of a… | cartel of oil-exporting countries | free trade area ~ central bank ~ customs union | Oil producers.
+Q A monetary union shares a… | common currency | common language ~ common army ~ common tax only | e.g. eurozone.
+# development-economics
+P Economic development is broader than growth because it includes… | improvements in living standards | only GDP ~ only population ~ only exports | Development. | Welfare.
+P GNI per capita measures… | average income per person | total wealth ~ inequality ~ life expectancy | Indicators. | Income.
+P A Gini coefficient of 1 means… | perfect inequality | perfect equality ~ average inequality ~ no income | Inequality. | One person has all.
+P The poverty trap is when… | low income leads to low savings and low investment | rich get richer only ~ high taxes reduce income ~ inflation rises | Barriers. | Vicious cycle.
+P Primary product dependency causes… | volatile export earnings | stable incomes ~ high diversification ~ low risk | Barriers. | Price swings.
+P Foreign aid can be… | bilateral or multilateral | only private ~ only military ~ only loans | Aid. | Types.
+P Tied aid requires the recipient to… | spend it on goods from the donor | repay with interest only ~ spend it anywhere ~ refuse it | Aid. | Conditions.
+P Import substitution aims to… | replace imports with domestic production | increase imports ~ ban exports ~ remove tariffs | Strategies. | Home production.
+P Export-led growth aims to… | expand exports to drive growth | cut exports ~ raise imports ~ close borders | Strategies. | Exports.
+P Infrastructure development helps by… | lowering business costs | raising transport costs ~ reducing trade ~ cutting education | Strategies. | Roads and power.
+Q The Lewis model involves moving labour from… | agriculture to industry | industry to agriculture ~ services to farming ~ cities to villages | Dual-sector model.
+Q Debt relief can free funds for… | health and education | arms ~ luxury imports ~ more debt | Spending priorities.
+Q Corruption hinders development by… | diverting resources | increasing efficiency ~ lowering costs ~ raising trust | Misallocation.
+Q The Harrod–Domar model links growth to… | savings and capital productivity | population only ~ tariffs ~ inflation | Investment.
+Q Fair trade schemes aim to… | give producers a fair price | raise tariffs ~ lower wages ~ ban trade | Producer welfare.
+Q Human capital is improved through… | education and health | tariffs ~ quotas ~ devaluation | Skills.
+Q The Sustainable Development Goals were set by the… | United Nations | IMF ~ WTO ~ OPEC | 2015–2030.
+Q Low-income countries often have… | large informal sectors | no agriculture ~ high savings rates ~ high capital stocks | Unregistered work.
+# the-economic-problem-and-methodology
+P The basic economic problem is… | scarcity | inflation ~ unemployment ~ taxation | Fundamentals. | Unlimited wants.
+P Opportunity cost is… | the next best alternative forgone | the money price ~ total cost ~ the cheapest option | Fundamentals. | Forgone.
+P A point on the PPF shows… | efficient use of resources | unemployment ~ an unattainable point ~ inflation | PPF. | Efficient.
+P A point outside the PPF is… | currently unattainable | inefficient ~ efficient ~ impossible forever | PPF. | Beyond capacity.
+P A positive statement is… | testable against evidence | a value judgement ~ always true ~ an opinion | Methodology. | Facts.
+P A normative statement… | contains a value judgement | can be tested ~ is a fact ~ uses data only | Methodology. | Opinion.
+P The factors of production are… | land, labour, capital and enterprise | money, banks, shares and bonds ~ goods and services ~ wages and rent | Factors. | Four.
+P The reward for labour is… | wages | rent ~ interest ~ profit | Factor rewards. | Wages.
+P A free market economy allocates resources through… | the price mechanism | government planning ~ tradition ~ lottery | Systems. | Prices.
+P Ceteris paribus means… | all other things being equal | everything changes ~ prices are fixed ~ markets fail | Methodology. | Assumption.
+Q The reward for capital is… | interest | wages ~ rent ~ profit | Factor rewards.
+Q The reward for land is… | rent | interest ~ wages ~ profit | Factor rewards.
+Q A command economy allocates resources by… | government decisions | prices ~ tradition ~ markets only | Planning.
+Q A PPF curve bowed outward shows… | increasing opportunity cost | constant opportunity cost ~ zero cost ~ falling cost | Specialised resources.
+Q Specialisation increases… | productivity | costs always ~ scarcity ~ unemployment | Division of labour.
+Q "Unemployment in Nigeria rose in 2023" is… | a positive statement | a normative statement ~ a value judgement ~ a forecast only | Testable.
+Q A straight-line PPF shows… | constant opportunity cost | increasing opportunity cost ~ zero output ~ falling cost | Perfect substitutes.
+Q Economic goods are… | scarce and have an opportunity cost | free and unlimited ~ always public ~ never traded | Scarce.
+# demand-supply-and-price-determination
+P A rise in price of a substitute shifts demand… | right | left ~ not at all ~ downward along the curve | Demand. | Switch to this good.
+P A rise in price of a complement shifts demand… | left | right ~ not at all ~ upward along the curve | Demand. | Joint demand.
+P An indirect tax shifts supply… | left | right ~ not at all ~ downward | Supply. | Higher costs.
+P Improved technology shifts supply… | right | left ~ not at all ~ upward | Supply. | Lower costs.
+P Excess demand causes price to… | rise | fall ~ stay the same ~ become zero | Price mechanism. | Shortage.
+P Consumer surplus is the… | difference between willingness to pay and price paid | producer's profit ~ tax revenue ~ total cost | Surplus. | Area under demand.
+P Producer surplus is the area… | above supply and below price | below supply ~ above demand ~ under MC only | Surplus. | Gain to sellers.
+P The price mechanism has functions of… | signalling, incentivising and rationing | taxing and spending ~ planning ~ borrowing | Prices. | Three functions.
+P Joint supply means… | producing one good also produces another | goods are complements in demand ~ supply is fixed ~ firms merge | Supply. | e.g. beef and leather.
+P A fall in income for an inferior good shifts demand… | right | left ~ not at all ~ along the curve | Demand. | Inferior.
+Q A rise in population shifts demand… | right | left ~ not at all ~ down | More buyers.
+Q Bad weather for crops shifts supply… | left | right ~ not at all ~ along the curve | Lower output.
+Q An increase in both demand and supply always raises… | quantity traded | price ~ costs ~ taxes | Price uncertain.
+Q Advertising that succeeds shifts demand… | right | left ~ not at all ~ along the curve | Tastes.
+Q Derived demand means demand comes from… | demand for another product | government only ~ exports ~ savings | e.g. labour.
+Q Composite demand means a good has… | several different uses | one use ~ no demand ~ only export demand | e.g. oil.
+Q A price rise caused by increased demand leads to… | an extension of supply | a contraction of supply ~ a shift of supply left ~ no change | Movement along supply.
+Q Removing a producer subsidy shifts supply… | left | right ~ not at all ~ along the curve | Higher costs.
+# elasticities
+P PED of −2 means demand is… | price elastic | price inelastic ~ unit elastic ~ perfectly inelastic | PED. | Greater than 1.
+P If demand is elastic, cutting price… | increases total revenue | decreases total revenue ~ leaves revenue unchanged ~ stops sales | Revenue. | Elastic.
+P YED = | % change in Qd ÷ % change in income | % change in income ÷ % change in Qd ~ % change in price ÷ Qd ~ income × Qd | YED. | Formula.
+P A luxury good has YED… | greater than 1 | between 0 and 1 ~ negative ~ zero | YED. | Income elastic.
+P XED for complements is… | negative | positive ~ zero ~ always 1 | XED. | Joint demand.
+P XED for substitutes is… | positive | negative ~ zero ~ always −1 | XED. | Competitive demand.
+P PES = | % change in Qs ÷ % change in price | % change in price ÷ % change in Qs ~ Qs × price ~ income ÷ Qs | PES. | Formula.
+P Supply is more elastic in the… | long run | short run ~ momentary period always ~ never | PES. | Time to adjust.
+P Unit elastic demand has PED of… | −1 | 0 ~ −2 ~ infinity | PED. | Proportional.
+P Perfectly inelastic demand has PED of… | 0 | 1 ~ infinity ~ −1 | PED. | Vertical curve.
+Q Price rises 10% and Qd falls 20%. PED is… | −2 | −0.5 ~ 2 ~ −20 | −20 ÷ 10.
+Q Income rises 5% and Qd rises 10%. YED is… | 2 | 0.5 ~ −2 ~ 5 | 10 ÷ 5.
+Q Demand for addictive goods is usually… | price inelastic | price elastic ~ perfectly elastic ~ unit elastic | Habit.
+Q Producers with spare capacity have supply that is… | elastic | inelastic ~ fixed ~ zero | Can expand quickly.
+Q Governments tax goods with inelastic demand because… | revenue stays high | demand disappears ~ prices fall ~ costs fall | Revenue raising.
+Q Price rises 4% and Qs rises 2%. PES is… | 0.5 | 2 ~ −0.5 ~ 8 | 2 ÷ 4.
+Q Perfectly elastic demand appears as a… | horizontal line | vertical line ~ curve ~ diagonal | Infinite PED.
+Q Necessities usually have YED… | between 0 and 1 | greater than 1 ~ negative ~ undefined | Income inelastic.
+# costs-revenue-and-profit
+P Economies of scale cause long-run average cost to… | fall as output rises | rise as output rises ~ stay constant always ~ become zero | Scale. | LRAC falls.
+P Diseconomies of scale cause LRAC to… | rise | fall ~ stay at zero ~ disappear | Scale. | Inefficiency.
+P Marginal revenue is… | revenue from selling one more unit | total revenue ~ average revenue only ~ profit | Revenue. | Extra unit.
+P Supernormal profit occurs when… | TR > TC including normal profit | TR = TC ~ TR < TC ~ costs are zero | Profit. | Abnormal.
+P In the long run, all factors are… | variable | fixed ~ unavailable ~ free | Time. | Long run.
+P Total cost = | fixed cost + variable cost | fixed − variable ~ revenue − profit ~ AC ÷ output | Costs. | Formula.
+P Technical economies of scale come from… | using larger, more efficient machinery | bulk buying ~ cheaper loans ~ advertising | Scale. | Technology.
+P Financial economies of scale mean large firms… | borrow at lower interest rates | pay more for loans ~ cannot borrow ~ avoid banks | Scale. | Cheaper finance.
+P External economies of scale arise from… | growth of the whole industry | one firm's growth only ~ government taxes ~ inflation | Scale. | Industry-wide.
+P Minimum efficient scale is the… | lowest output at which LRAC is minimised | highest output ~ zero output ~ break-even point | Scale. | MES.
+Q A firm should shut down in the long run if price is below… | average total cost | average variable cost only ~ marginal revenue ~ zero | Long-run exit.
+Q Average revenue equals… | price | profit ~ marginal cost ~ total cost | AR = TR ÷ Q.
+Q Revenue maximisation occurs where… | MR = 0 | MC = MR ~ AC = AR ~ MC = 0 | Highest TR.
+Q Sales maximisation occurs where… | AC = AR | MR = 0 ~ MC = MR ~ MC = AC | Most output without loss.
+Q Managerial diseconomies arise from… | communication and coordination problems | bulk buying ~ cheaper loans ~ specialisation | Large firms.
+Q Sunk costs are… | costs that cannot be recovered | variable costs ~ future costs ~ profits | Irrecoverable.
+Q Profit = | total revenue − total cost | total cost − total revenue ~ price × cost ~ revenue + cost | Basic formula.
+Q Satisficing means… | making enough profit to satisfy stakeholders | maximising profit ~ making a loss ~ ignoring shareholders | Divorce of ownership and control.
+# market-structures
+P Perfect competition assumes… | many firms, identical products and perfect information | one firm ~ differentiated products ~ high barriers | Assumptions. | Many firms.
+P In perfect competition, long-run profit is… | normal | supernormal ~ negative ~ infinite | Long run. | Entry erodes profit.
+P A monopolist maximises profit where… | MC = MR | P = MC ~ AC = AR ~ MR = 0 | Monopoly. | Profit max.
+P Oligopolists may collude to… | raise prices and profits | lower prices ~ increase competition ~ end production | Oligopoly. | Cartel.
+P A kinked demand curve explains… | price rigidity in oligopoly | monopoly pricing ~ perfect competition ~ deflation | Oligopoly. | Sticky prices.
+P Third-degree price discrimination needs… | separable markets with different PEDs | one market ~ identical buyers ~ resale allowed | Discrimination. | Conditions.
+P Non-price competition includes… | advertising and branding | cutting prices only ~ price wars ~ dumping | Competition. | Marketing.
+P A natural monopoly exists when… | one firm can supply the market at lowest cost | many firms compete ~ products are differentiated ~ there are no fixed costs | Monopoly. | High fixed costs.
+P Monopolies may benefit consumers through… | economies of scale and research | higher prices always ~ lower quality ~ less choice | Monopoly. | Dynamic efficiency.
+P In monopolistic competition, firms in the long run earn… | normal profit | supernormal profit ~ losses ~ infinite profit | Long run. | Free entry.
+Q The prisoner's dilemma shows… | why firms may not cooperate | perfect competition ~ how monopolies form ~ how taxes work | Game theory.
+Q Tacit collusion is… | cooperation without a formal agreement | an illegal written contract ~ a merger ~ a price war | Informal.
+Q Firms in perfect competition face a… | horizontal demand curve | downward-sloping demand curve ~ vertical demand curve ~ kinked curve | Perfectly elastic.
+Q A merger of firms at the same stage of production is… | horizontal integration | vertical integration ~ conglomerate ~ diversification | Same stage.
+Q A merger of a firm with its supplier is… | backward vertical integration | horizontal integration ~ conglomerate ~ forward integration | Supplier.
+Q Limit pricing involves… | setting price low to deter entry | raising prices ~ copying rivals ~ dumping abroad | Entry deterrence.
+Q Predatory pricing aims to… | drive rivals out of the market | help rivals ~ raise prices immediately ~ increase costs | Below cost.
+Q Nigeria's competition regulator is the… | FCCPC | CBN ~ NBS ~ SEC | Federal Competition and Consumer Protection Commission.
+# labour-markets
+P The demand for labour slopes downward because of… | diminishing marginal returns | rising prices ~ minimum wages ~ unions | Demand. | MRP falls.
+P The supply of labour to an industry rises with… | higher wages | lower wages ~ more taxes ~ fewer jobs | Supply. | Incentive.
+P A national minimum wage set above equilibrium may cause… | unemployment | labour shortages ~ falling wages ~ no effect always | Minimum wage. | Excess supply.
+P Trade unions aim to… | raise wages and improve conditions | lower wages ~ cut jobs ~ reduce safety | Unions. | Collective bargaining.
+P Wage differentials can result from… | differences in skills and training | identical jobs ~ equal productivity ~ the same demand | Wages. | Differences.
+P Geographical immobility means workers… | cannot easily move location for jobs | lack skills ~ refuse to work ~ are all employed | Mobility. | Location.
+P Occupational immobility means workers… | lack skills to change job | cannot move house ~ have no transport ~ are retired | Mobility. | Skills.
+P A monopsony employer can pay… | lower wages than in a competitive market | higher wages always ~ no wages ~ equal wages | Monopsony. | Wage-setter.
+P Elasticity of labour demand is higher when… | labour is easily replaced by machines | labour costs are tiny ~ demand for the product is inelastic ~ there are no substitutes | Elasticity. | Substitutes.
+P Discrimination in labour markets causes… | lower pay for some groups doing equal work | higher productivity ~ equal pay ~ full employment | Failure. | Unequal pay.
+Q Transfer earnings are… | the minimum needed to keep a worker in a job | the wage above that ~ taxes ~ pensions | Opportunity cost of labour.
+Q Economic rent in labour is… | earnings above transfer earnings | minimum wage ~ tax paid ~ pension income | Surplus.
+Q The informal sector includes… | unregistered businesses and workers | government jobs ~ listed companies ~ banks | Off the books.
+Q A union may raise wages without job losses if… | the employer is a monopsony | demand is elastic ~ firms are tiny ~ wages are flexible | Countervailing power.
+Q Gig economy work is often… | flexible but insecure | permanent and secure ~ unionised always ~ unpaid | Short-term tasks.
+Q Training subsidies aim to reduce… | occupational immobility | inflation ~ trade deficits ~ geographical immobility only | Skills.
+Q Labour productivity = | output ÷ number of workers | workers ÷ output ~ wages ÷ output ~ hours × output | Output per worker.
+Q MRP stands for… | marginal revenue product | maximum retail price ~ market rate pay ~ minimum real pay | Value of extra worker.
+# externalities-and-public-goods
+P Overconsumption of demerit goods occurs because consumers… | underestimate private costs | have perfect information ~ value them correctly ~ never buy them | Demerit. | Information failure.
+P A positive consumption externality means the free market… | under-consumes the good | over-consumes ~ consumes efficiently ~ bans the good | Positive. | MSB > MPB.
+P Vaccination is an example of a… | positive consumption externality | negative production externality ~ public bad ~ demerit good | Positive. | Herd immunity.
+P Non-rival means… | one person's use does not reduce availability to others | only one can use it ~ it is excludable ~ it is scarce | Public goods. | Shared.
+P Non-excludable means… | people cannot be prevented from using it | only payers can use it ~ it is rival ~ it is private | Public goods. | Free access.
+P The socially optimal output is where… | MSC = MSB | MPC = MPB ~ MC = 0 ~ AC = AR | Optimum. | Social efficiency.
+P Noise pollution from a factory is a… | negative production externality | positive consumption externality ~ public good ~ merit good | Negative. | Third-party cost.
+P Quasi-public goods… | have some public good characteristics | are fully private ~ are always free ~ are demerit goods | Public goods. | e.g. roads.
+P Property rights can reduce externalities by… | allowing parties to negotiate | banning trade ~ raising prices ~ removing laws | Solutions. | Coase.
+P Merit goods are under-consumed partly due to… | information failure | perfect information ~ high externalities only ~ low prices | Merit. | Underestimated benefits.
+Q National defence is a… | pure public good | private good ~ merit good ~ demerit good | Non-rival, non-excludable.
+Q A positive production externality means the free market… | under-produces | over-produces ~ produces efficiently ~ stops producing | MSC < MPC.
+Q A congested road is… | rival | non-rival ~ a pure public good ~ a merit good | Becomes rival.
+Q Toll roads make roads… | excludable | non-excludable ~ public goods ~ free | Charges.
+Q Smoking in public places creates a… | negative consumption externality | positive externality ~ public good ~ merit good | Passive smoking.
+Q The external cost is the vertical gap between… | MSC and MPC | MSB and MPB ~ AR and AC ~ MR and MC | Cost gap.
+Q Planting trees creates… | positive externalities | negative externalities ~ public bads ~ no externalities | Cleaner air.
+Q Governments often provide public goods because… | markets fail to provide them | they are profitable ~ firms demand it ~ they are rival | Missing market.
+# government-intervention-and-failure
+P A specific tax is… | a fixed amount per unit | a percentage of price ~ a tax on income ~ a subsidy | Taxes. | Per unit.
+P An ad valorem tax is… | a percentage of price | a fixed amount per unit ~ a tax on profits ~ a quota | Taxes. | Percentage.
+P The incidence of tax falls mainly on consumers when demand is… | inelastic | elastic ~ perfectly elastic ~ unit elastic | Incidence. | Can't avoid.
+P Government failure occurs when intervention… | makes resource allocation worse | improves efficiency ~ has no cost ~ corrects all failures | Failure. | Worse outcome.
+P Unintended consequences include… | black markets from price controls | lower prices always ~ higher efficiency ~ perfect information | Failure. | Side effects.
+P Maximum prices are used to… | make essentials affordable | raise farmers' incomes ~ reduce demand ~ increase taxes | Price controls. | Ceiling.
+P Minimum prices are used to… | support producers' incomes | make goods cheaper ~ increase demand ~ cut supply | Price controls. | Floor.
+P Buffer stock schemes… | stabilise commodity prices by buying and selling stocks | ban imports ~ tax exports ~ fix wages | Intervention. | Stabilise.
+P Regulation includes… | laws setting standards or limits | subsidies only ~ market prices ~ advertising | Intervention. | Rules.
+P Information gaps can cause government failure because… | policymakers lack full information | governments know everything ~ markets work perfectly ~ taxes are low | Failure. | Imperfect knowledge.
+Q A subsidy causes the supply curve to shift… | right | left ~ not at all ~ upward | Lower costs.
+Q The cost of a subsidy to government is… | subsidy per unit × quantity | price × quantity ~ tax × price ~ zero | Total spending.
+Q Tax revenue from a specific tax = | tax per unit × quantity sold | price × quantity ~ tax ÷ quantity ~ zero | Area on diagram.
+Q Black markets develop when… | maximum prices create shortages | minimum prices create surpluses only ~ there is no regulation ~ prices are at equilibrium | Illegal trading.
+Q Nationalisation means… | taking firms into state ownership | selling state firms ~ deregulating ~ cutting taxes | State control.
+Q Deregulation means… | removing rules to increase competition | adding rules ~ nationalising ~ banning firms | Fewer barriers.
+Q The incidence of tax falls mainly on producers when demand is… | elastic | inelastic ~ perfectly inelastic ~ zero | Consumers switch.
+Q Excess burden of tax is shown by… | deadweight loss | consumer surplus ~ producer surplus ~ revenue | Welfare loss.
+# national-income-and-economic-growth
+P GDP measures… | the value of goods and services produced in a country | the value of exports only ~ population ~ total savings | Measurement. | Output.
+P GDP can be measured by output, income and… | expenditure | taxes ~ savings ~ imports only | Measurement. | Three methods.
+P GNI = | GDP + net income from abroad | GDP − exports ~ GDP × population ~ GDP + imports | Measurement. | Nationals' income.
+P Real GDP per capita = | real GDP ÷ population | GDP × population ~ nominal GDP ÷ inflation ~ GNI − GDP | Measurement. | Per person.
+P A positive output gap means actual output is… | above potential output | below potential ~ equal to potential ~ zero | Output gaps. | Overheating.
+P Short-run growth is shown by… | movement from inside the PPF towards it | outward shift of the PPF ~ inward shift ~ movement along PPF | Growth. | Using spare capacity.
+P Causes of long-run growth include… | investment, technology and education | higher interest rates ~ lower exports ~ falling population always | Growth. | Capacity.
+P The economic cycle has phases of boom, downturn, recession and… | recovery | stagnation only ~ inflation ~ deflation | Cycle. | Phases.
+P Purchasing power parity adjusts GDP for… | differences in cost of living | exchange rate changes only ~ inflation over time ~ population | Comparison. | PPP.
+P Limitations of GDP include ignoring… | the informal economy and inequality | exports ~ government spending ~ investment | Limitations. | Hidden activity.
+Q The GDP deflator is used to convert… | nominal GDP to real GDP | real GDP to nominal ~ GDP to GNI ~ imports to exports | Price index.
+Q Nominal GDP rises 8% and inflation is 5%. Real GDP growth is about… | 3% | 13% ~ 8% ~ 5% | 8 − 5.
+Q A boom often features… | rising inflation | falling employment ~ falling output ~ deflation | Overheating.
+Q Costs of economic growth include… | environmental damage | higher living standards ~ lower unemployment ~ more tax revenue | Trade-offs.
+Q Sustainable growth means growth that… | does not harm future generations | is very fast ~ uses up resources ~ is temporary | Long-term.
+Q Nigeria's GDP data are published by the… | National Bureau of Statistics | CBN only ~ IMF only ~ NNPC | NBS.
+Q Economic welfare is broader than GDP because it includes… | quality of life factors | only output ~ only exports ~ only money supply | Wellbeing.
+Q A trend growth rate is the… | long-run average growth rate | growth in one quarter ~ highest growth rate ~ inflation rate | Average over time.
+# aggregate-demand-and-aggregate-supply
+P The AD curve slopes downward because of… | wealth, interest rate and trade effects | rising costs ~ population growth ~ government spending | AD. | Price level effects.
+P Higher consumer confidence shifts AD… | right | left ~ not at all ~ along the curve | AD. | Spending rises.
+P SRAS is affected by… | costs of production | consumer confidence ~ interest rates only ~ exports only | SRAS. | Costs.
+P The Keynesian AS curve is… | horizontal at low output then vertical at full capacity | always vertical ~ always horizontal ~ downward-sloping | AS. | Spare capacity.
+P The classical LRAS curve is… | vertical | horizontal ~ downward-sloping ~ upward-sloping | AS. | Fixed capacity.
+P An increase in AD with spare capacity mainly raises… | real output | prices only ~ unemployment ~ imports only | AD/AS. | Spare capacity.
+P An increase in AD near full capacity mainly raises… | the price level | real output ~ unemployment ~ productivity | AD/AS. | Inflation.
+P Higher interest rates shift AD… | left | right ~ not at all ~ along the curve | AD. | Less borrowing.
+P The accelerator links investment to… | changes in output | interest rates only ~ taxes only ~ exports | Investment. | Growth in demand.
+P The marginal propensity to withdraw includes savings, taxes and… | imports | exports ~ investment ~ government spending | Multiplier. | Leakages.
+Q Multiplier = 1 ÷ MPW. If MPW = 0.25, the multiplier is… | 4 | 0.25 ~ 2.5 ~ 1.25 | 1 ÷ 0.25.
+Q A fall in the exchange rate shifts AD… | right | left ~ not at all ~ along the curve | Cheaper exports.
+Q The aggregate supply curve in the short run slopes… | upward | downward ~ vertically always ~ horizontally always | Higher prices encourage more output.
+Q Injections into the circular flow include… | investment, government spending and exports | savings, taxes and imports ~ wages only ~ consumption only | Additions.
+Q Withdrawals from the circular flow include… | savings, taxes and imports | investment ~ exports ~ government spending | Leakages.
+Q Demand-side shocks include… | sudden falls in consumer confidence | oil price rises ~ natural disasters ~ technology breakthroughs | AD shock.
+Q Supply-side shocks include… | sharp rises in oil prices | interest rate cuts ~ tax cuts on income ~ higher confidence | SRAS shock.
+Q Investment by firms is more likely when… | business confidence is high | interest rates are rising ~ demand is falling ~ costs are rising | Expectations.
+# inflation-and-unemployment
+P Inflation is… | a sustained rise in the general price level | a one-off price rise ~ a fall in prices ~ rising wages only | Definition. | Sustained.
+P The CPI measures… | changes in prices of a basket of goods | GDP ~ unemployment ~ exports | Measurement. | Price index.
+P The labour force survey measures… | unemployment | inflation ~ GDP ~ trade | Unemployment. | ILO measure.
+P Seasonal unemployment is caused by… | changes in demand at times of year | technology ~ recession ~ minimum wages | Types. | Seasons.
+P Structural unemployment is caused by… | changes in the structure of the economy | short job searches ~ seasons ~ recessions only | Types. | Decline of industries.
+P Costs of high inflation include… | menu and shoe-leather costs | lower prices ~ more saving ~ higher competitiveness | Costs. | Uncertainty.
+P Costs of unemployment include… | lost output and lower tax revenue | higher GDP ~ more spending ~ lower welfare costs | Costs. | Waste.
+P The long-run Phillips curve is… | vertical at the natural rate of unemployment | downward-sloping ~ horizontal ~ upward-sloping | Phillips. | No trade-off.
+P Expectations of inflation can cause… | wage-price spirals | deflation always ~ unemployment to fall ~ lower costs | Inflation. | Self-fulfilling.
+P The unemployment rate = | (unemployed ÷ labour force) × 100 | unemployed ÷ population ~ employed ÷ unemployed ~ labour force ÷ population | Measurement. | Formula.
+Q Hyperinflation is… | extremely rapid inflation | mild inflation ~ falling prices ~ stable prices | Very high.
+Q Inflation erodes the real value of… | savings | debts' burden increases ~ wages rise in real terms ~ imports | Purchasing power.
+Q The natural rate of unemployment includes… | frictional and structural unemployment | cyclical only ~ seasonal only ~ zero unemployment | No cyclical.
+Q Imported inflation can be caused by… | a depreciating currency | an appreciating currency ~ lower oil prices ~ falling demand | Dearer imports.
+Q Underemployment means… | people work fewer hours or below their skills than they want | full employment ~ no jobs exist ~ overtime | Hidden slack.
+Q The quantity theory of money is… | MV = PT | PV = MT ~ M = PT ~ V = MP | Monetarism.
+Q Inflation targeting in Nigeria is the responsibility of the… | Central Bank of Nigeria | NBS ~ FIRS ~ Ministry of Trade | Monetary authority.
+Q Price rises from 100 to 112 in a year. The inflation rate is… | 12% | 112% ~ 1.2% ~ 10% | (112 − 100) ÷ 100.
+# monetary-policy-and-the-financial-sector
+P The Monetary Policy Rate is set by the… | CBN's Monetary Policy Committee | National Assembly ~ NBS ~ Ministry of Finance | Monetary policy. | MPC.
+P Lowering interest rates tends to… | increase borrowing and spending | reduce borrowing ~ strengthen the currency ~ increase saving | Monetary policy. | Expansionary.
+P Commercial banks create money through… | lending | printing notes ~ taxation ~ exporting | Banks. | Credit creation.
+P Open market operations involve… | buying and selling government securities | changing tax rates ~ setting tariffs ~ printing coins | Tools. | OMO.
+P Raising the cash reserve ratio… | reduces banks' ability to lend | increases lending ~ cuts interest rates ~ raises exports | Tools. | Tighter.
+P The lender of last resort is the… | central bank | commercial bank ~ IMF only ~ stock exchange | Central bank. | Emergency loans.
+P The functions of money include… | medium of exchange and store of value | only a store of value ~ only barter ~ only a tax | Money. | Functions.
+P A rise in interest rates usually makes the currency… | appreciate | depreciate ~ unchanged ~ worthless | Exchange rates. | Hot money.
+P Systemic risk is the risk that… | one bank failing harms the whole system | a single customer defaults ~ prices rise ~ taxes fall | Finance. | Contagion.
+P Capital markets deal in… | long-term finance such as shares and bonds | short-term loans only ~ foreign currency only ~ goods | Markets. | Long term.
+Q Money markets deal in… | short-term borrowing and lending | long-term shares ~ property ~ commodities only | Short term.
+Q The Nigerian Exchange (NGX) is a… | stock exchange | central bank ~ commercial bank ~ insurance firm | Capital market.
+Q Contractionary monetary policy is used to… | reduce inflation | increase unemployment deliberately ~ raise imports ~ boost borrowing | Tighten.
+Q Interest rate changes affect the economy… | with a time lag | instantly ~ never ~ only in exports | Transmission lags.
+Q Liquidity of an asset is… | how easily it can be turned into cash | its profitability ~ its size ~ its risk | Ease of conversion.
+Q Banks face a trade-off between… | liquidity and profitability | inflation and growth only ~ taxes and spending ~ imports and exports | Balance sheet.
+Q Forward guidance means the central bank… | communicates likely future policy | prints money secretly ~ fixes the exchange rate ~ cuts taxes | Expectations.
+Q Microfinance banks mainly serve… | small businesses and low-income people | large corporations only ~ governments ~ foreign banks | Financial inclusion.
+# fiscal-policy-and-supply-side-policies
+P Fiscal policy uses… | government spending and taxation | interest rates ~ exchange rates ~ money supply | Fiscal. | Budget.
+P A progressive tax takes… | a higher percentage from higher incomes | the same percentage from all ~ a lower percentage from the rich ~ a fixed amount | Taxes. | Rising rate.
+P A regressive tax takes… | a higher percentage from lower incomes | a higher percentage from the rich ~ the same amount ~ nothing | Taxes. | Burden on poor.
+P Direct taxes are levied on… | income and wealth | spending ~ imports only ~ goods only | Taxes. | e.g. PIT.
+P Indirect taxes are levied on… | spending | income ~ wealth ~ profits only | Taxes. | e.g. VAT.
+P Automatic stabilisers… | change without new government decisions | need new laws ~ never change ~ increase inflation always | Fiscal. | Built-in.
+P Supply-side policies aim to… | increase productive capacity | raise AD only ~ increase inflation ~ reduce exports | Supply side. | LRAS right.
+P Crowding out means government borrowing… | reduces private investment | increases private investment ~ lowers interest rates ~ raises exports | Fiscal. | Competing for funds.
+P Discretionary fiscal policy involves… | deliberate changes in spending or tax | automatic changes ~ monetary tools ~ exchange rates | Fiscal. | Active.
+P Market-based supply-side policies include… | tax cuts and deregulation | more state ownership ~ higher tariffs ~ more red tape | Supply side. | Incentives.
+Q Interventionist supply-side policies include… | spending on education and infrastructure | tax cuts only ~ deregulation only ~ privatisation | Government-led.
+Q A budget surplus occurs when… | revenue exceeds spending | spending exceeds revenue ~ imports exceed exports ~ savings fall | Revenue > spending.
+Q The national debt is… | the total amount owed by the government | one year's deficit ~ private debt ~ foreign reserves | Stock of debt.
+Q Nigeria's main federal tax collector is the… | FIRS | CBN ~ NBS ~ SEC | Federal Inland Revenue Service.
+Q The Laffer curve suggests that very high tax rates can… | reduce tax revenue | always raise revenue ~ have no effect ~ end inflation | Disincentives.
+Q A structural deficit… | remains even when the economy is at full capacity | disappears in a boom ~ is cyclical ~ is a surplus | Underlying.
+Q Infrastructure spending affects… | both AD and LRAS | only AD ~ only exports ~ nothing | Dual effect.
+Q Supply-side policies usually work… | in the long run | instantly ~ only in recessions ~ never | Time lags.
+# international-trade-and-protectionism
+P Comparative advantage means producing at… | lower opportunity cost | higher opportunity cost ~ zero cost ~ the highest output | Trade theory. | Ricardo.
+P Gains from trade include… | lower prices and more choice | higher prices ~ less choice ~ fewer exports | Benefits. | Consumers gain.
+P A tariff raises… | the price of imports | the price of exports ~ quotas ~ exchange rates | Protection. | Import tax.
+P A tariff reduces… | consumer surplus | producer surplus at home ~ government revenue ~ domestic output | Welfare. | Consumers lose.
+P Arguments for protection include… | protecting infant industries and jobs | lowering prices for all ~ increasing efficiency always ~ reducing jobs | Protection. | Reasons.
+P Arguments against protection include… | retaliation and inefficiency | more choice ~ lower prices ~ greater competition | Protection. | Costs.
+P The WTO aims to… | reduce trade barriers | increase tariffs ~ fix exchange rates ~ lend money | Institutions. | Free trade.
+P A free trade area removes… | barriers between members only | all barriers worldwide ~ common currency issues ~ labour movement | Blocs. | Internal free trade.
+P Trade creation occurs when… | lower-cost imports from members replace domestic production | higher-cost imports replace cheaper ones ~ trade stops ~ tariffs rise | Blocs. | Efficiency gain.
+P Trade diversion occurs when… | imports shift from a cheaper non-member to a dearer member | trade increases efficiently ~ tariffs fall globally ~ exports rise | Blocs. | Efficiency loss.
+Q Non-tariff barriers include… | regulations and quality standards | tariffs ~ subsidies only ~ exchange rates | Hidden barriers.
+Q Terms of trade index rises from 100 to 110. This means… | export prices rose relative to import prices | imports became cheaper only ~ exports fell ~ nothing changed | Improvement.
+Q Nigeria's land border closure in 2019 aimed to… | reduce smuggling and protect local rice farmers | increase imports ~ lower food prices ~ join a monetary union | Protection.
+Q Specialisation based on comparative advantage increases… | world output | world prices ~ trade barriers ~ unemployment | Efficiency.
+Q AfCFTA aims to create… | a single African market for goods and services | an African single currency now ~ a military alliance ~ a central bank | Free trade.
+Q Retaliation means… | other countries imposing their own barriers | removing tariffs ~ lowering prices ~ joining the WTO | Trade war.
+Q Import quotas give revenue to… | import licence holders | government always ~ consumers ~ exporters abroad only | Quota rent.
+Q Protection can lead to inefficiency because domestic firms… | face less competition | face more competition ~ lose customers ~ export more | Complacency.
+# balance-of-payments-and-exchange-rates
+P The current account includes trade in goods, services, primary and… | secondary income | capital investment ~ reserves ~ loans only | BoP. | Transfers.
+P Primary income includes… | investment income and wages from abroad | remittances ~ aid ~ tourism | BoP. | Factor income.
+P A floating exchange rate is determined by… | supply and demand for the currency | the government ~ the IMF ~ OPEC | Exchange rates. | Market.
+P A managed float involves… | central bank intervention in a floating system | a fixed peg ~ no intervention ~ barter | Exchange rates. | Dirty float.
+P Devaluation is… | a deliberate reduction in a fixed exchange rate | a market-driven fall ~ a rise in value ~ a tax | Exchange rates. | Fixed system.
+P The Marshall–Lerner condition says depreciation improves the current account if… | PEDx + PEDm > 1 | PEDx + PEDm < 1 ~ exports are inelastic ~ imports are zero | Conditions. | Elastic trade.
+P Demand for naira rises when… | foreigners buy more Nigerian exports | Nigerians buy more imports ~ interest rates fall ~ inflation rises | Exchange rates. | Exports.
+P Supply of naira rises when… | Nigerians buy more imports | foreigners invest in Nigeria ~ exports rise ~ interest rates rise | Exchange rates. | Imports.
+P Foreign exchange reserves are used to… | support the currency | pay salaries ~ build roads ~ fund elections | Reserves. | Intervention.
+P A persistent current account deficit may be financed by… | financial account inflows | printing more exports ~ raising imports ~ cutting reserves to zero | BoP. | Capital inflows.
+Q The balance of payments always… | balances overall | shows a deficit ~ shows a surplus ~ excludes trade | Accounting identity.
+Q An appreciation makes exports… | more expensive abroad | cheaper abroad ~ illegal ~ tax-free | Stronger currency.
+Q Hot money is… | short-term capital seeking high interest | aid ~ remittances ~ long-term FDI | Speculative flows.
+Q Expenditure-switching policies include… | devaluation and tariffs | income tax rises ~ cutting government spending ~ deflation | Switch spending.
+Q Expenditure-reducing policies include… | higher taxes to cut demand | devaluation ~ tariffs ~ quotas | Lower spending.
+Q Falling oil prices tend to weaken the naira because… | export earnings fall | imports fall ~ inflation falls ~ reserves rise | Oil dependency.
+Q Purchasing power parity theory says exchange rates adjust to… | equalise price levels | equalise interest rates ~ fix trade ~ remove imports | Law of one price.
+Q A trade surplus means… | exports exceed imports | imports exceed exports ~ the budget balances ~ there is no trade | Goods balance.
+# development-economics-in-nigeria-and-africa
+P Nigeria's economy is heavily dependent on… | crude oil exports | car manufacturing ~ tourism ~ tech hardware exports | Structure. | Oil.
+P Diversification reduces dependence on… | a single export | all trade ~ foreign aid only ~ education | Strategies. | Spread risk.
+P Remittances to Nigeria are… | money sent home by Nigerians abroad | foreign aid ~ oil revenue ~ loans | Income. | Diaspora.
+P Infrastructure deficits in Nigeria include… | unreliable power supply | too many roads ~ surplus electricity ~ excess rail capacity | Barriers. | Power.
+P The informal sector in Nigeria… | employs a large share of workers | is very small ~ is illegal entirely ~ pays high taxes | Structure. | Large.
+P Human Development Index includes life expectancy, education and… | income per capita | military spending ~ exports ~ inflation | HDI. | Three dimensions.
+P Agricultural productivity can be raised by… | better seeds, irrigation and credit | removing farmers ~ banning fertiliser ~ cutting roads | Strategies. | Inputs.
+P Capital flight harms development by… | reducing funds for investment | raising investment ~ increasing reserves ~ lowering debt | Barriers. | Lost capital.
+P Population growth can… | strain public services | always increase GDP per head ~ reduce demand ~ lower unemployment | Demography. | Pressure.
+P Financial inclusion means… | people have access to financial services | only banks exist ~ cash is banned ~ loans are free | Finance. | Access.
+Q The Dutch disease is associated with… | a resource boom harming other sectors | a flower market ~ inflation in Europe only ~ farming growth | Resource curse.
+Q Nigeria's fintech growth has improved… | access to digital payments | oil output ~ rainfall ~ tariffs | Digital finance.
+Q Brain drain is… | the emigration of skilled workers | the inflow of experts ~ a type of tax ~ falling literacy | Skilled emigration.
+Q Conflict and insecurity harm development by… | disrupting production and investment | increasing tourism ~ raising savings ~ improving trade | Instability.
+Q A Lorenz curve on the diagonal means… | perfect equality | perfect inequality ~ high poverty ~ no income | Line of equality.
+Q The demographic dividend can arise when… | the working-age share of the population grows | the population ages rapidly ~ birth rates rise ~ education falls | Labour force.
+Q Gas flaring wastes… | a potential energy resource | water ~ farmland only ~ nothing | Lost gas.
+Q The Nigerian Sovereign Investment Authority manages… | savings from oil revenue | the stock exchange ~ tax collection ~ the naira | Sovereign wealth fund.
+# poverty-and-inequality
+P Relative poverty is measured… | against average incomes in a society | against a fixed standard ~ by GDP only ~ by inflation | Poverty. | Relative.
+P The World Bank's international poverty line is about… | $2.15 a day | $20 a day ~ $100 a month ~ $0.10 a day | Poverty. | Absolute measure.
+P The Lorenz curve shows… | the distribution of income | inflation over time ~ trade balance ~ unemployment | Inequality. | Cumulative share.
+P The Gini coefficient is calculated from… | the Lorenz curve | the Phillips curve ~ the PPF ~ the AD curve | Inequality. | Area ratio.
+P Causes of inequality include… | differences in education and wealth | equal opportunities ~ identical skills ~ equal wages | Causes. | Differences.
+P A progressive income tax can reduce… | income inequality | economic growth always ~ poverty to zero ~ tax revenue | Redistribution. | Narrows gaps.
+P Transfer payments include… | pensions and welfare benefits | wages ~ profits ~ rent | Redistribution. | No output.
+P Universal basic income gives… | a regular payment to everyone | payments only to the rich ~ loans ~ tax rises | Policies. | Unconditional.
+P Wealth inequality is often greater than income inequality because… | wealth accumulates over generations | wealth is taxed heavily ~ income is fixed ~ wealth is spent quickly | Wealth. | Inheritance.
+P Equity in economics means… | fairness | equality of outcomes always ~ efficiency ~ profits | Concepts. | Fairness.
+Q A Gini coefficient of 0.45 suggests… | considerable inequality | perfect equality ~ no income ~ perfect inequality | Moderate to high.
+Q Absolute poverty means… | lacking basic necessities | earning below average ~ being unemployed only ~ having no savings | Basic needs.
+Q The Kuznets curve suggests inequality first… | rises then falls as an economy develops | always falls ~ always rises ~ stays constant | Inverted U.
+Q National Social Investment Programmes in Nigeria include… | conditional cash transfers and school feeding | tariffs ~ oil subsidies only ~ interest rate cuts | Social protection.
+Q Means-tested benefits are given… | based on income or wealth | to everyone ~ only to the rich ~ randomly | Targeted.
+Q Inequality can harm growth by… | limiting education and opportunity for the poor | raising productivity ~ increasing demand ~ lowering crime | Wasted talent.
+Q A disincentive effect of high benefits may… | reduce the incentive to work | increase labour supply ~ raise wages ~ cut taxes | Poverty trap.
+Q Equality of opportunity means… | everyone has the same chances | everyone earns the same ~ no taxes ~ no competition | Fair start.
+# behavioural-economics
+P Bounded rationality means… | people make decisions with limited information and time | people are perfectly rational ~ markets always clear ~ prices are fixed | Concepts. | Limits.
+P Bounded self-control means… | people struggle to act in their own long-term interest | perfect willpower ~ firms control consumers ~ governments control prices | Concepts. | Willpower.
+P Loss aversion means… | losses are felt more strongly than equal gains | gains matter more ~ people ignore losses ~ people love risk | Biases. | Losses hurt.
+P Anchoring means… | relying heavily on the first piece of information | following the crowd ~ avoiding losses ~ planning ahead | Biases. | First number.
+P Herd behaviour means… | copying what others do | acting independently ~ avoiding risk ~ saving more | Biases. | Following.
+P A nudge… | changes choices without restricting options | bans products ~ taxes heavily ~ forces decisions | Policy. | Gentle push.
+P Choice architecture is… | how choices are presented | the number of shops ~ store design only ~ market structure | Policy. | Framing options.
+P Default options are powerful because… | people tend to stick with them | people always change them ~ they are illegal ~ they are expensive | Policy. | Inertia.
+P Framing effects mean… | the way information is presented affects choices | prices determine everything ~ choices are random ~ only income matters | Biases. | Presentation.
+P Present bias means people… | overvalue immediate rewards | prefer future rewards ~ ignore the present ~ save too much | Biases. | Now over later.
+Q Heuristics are… | mental shortcuts | detailed calculations ~ government laws ~ prices | Rules of thumb.
+Q Availability bias means judging likelihood by… | how easily examples come to mind | statistics only ~ prices ~ expert advice only | Recent events.
+Q Altruism means… | caring about others' welfare | maximising own profit only ~ avoiding taxes ~ loss aversion | Selflessness.
+Q Social norms influence behaviour by… | showing what others typically do | setting prices ~ fixing wages ~ banning goods | Peer influence.
+Q Mandated choice requires people to… | make an active decision | accept the default ~ pay a tax ~ avoid choosing | Forced choice.
+Q Placing healthy food at eye level is an example of a… | nudge | tax ~ subsidy ~ ban | Choice architecture.
+Q Restricted choice limits… | the number of options | prices ~ income ~ information only | Fewer options.
+Q Behavioural economics challenges the assumption that people are… | perfectly rational | social ~ emotional ~ limited | Homo economicus.
+# globalisation-and-multinational-corporations
+P Benefits of MNCs to host countries include… | jobs, investment and technology transfer | lower tax revenue always ~ fewer jobs ~ less trade | MNCs. | Gains.
+P Costs of MNCs to host countries include… | profit repatriation and environmental damage | higher local wages always ~ more competition locally ~ more tax revenue | MNCs. | Drawbacks.
+P Improvements in transport and communication have… | driven globalisation | slowed globalisation ~ ended trade ~ raised tariffs | Causes. | Lower costs.
+P Containerisation reduced… | shipping costs | world trade ~ internet use ~ tariffs | Causes. | Cheaper transport.
+P Outsourcing means… | contracting work to other firms, often abroad | hiring more locally ~ closing a firm ~ raising tariffs | MNCs. | External supply.
+P Global supply chains mean products are… | made in stages across several countries | made in one factory ~ never exported ~ only services | Globalisation. | Fragmentation.
+P Globalisation may increase… | income inequality within countries | isolation ~ trade barriers ~ self-sufficiency | Effects. | Winners and losers.
+P Anti-globalisation concerns include… | loss of local culture and jobs | more choice ~ lower prices ~ more trade | Criticism. | Concerns.
+P MNCs may locate in Nigeria to… | access a large market and resources | avoid all customers ~ pay higher costs ~ reduce sales | MNCs. | Market access.
+P Deglobalisation refers to… | reduced integration of world economies | more trade ~ more migration ~ lower tariffs | Trends. | Reversal.
+Q Profit repatriation means… | sending profits back to the home country | reinvesting locally ~ paying more tax ~ hiring locals | Outflow.
+Q A race to the bottom refers to countries… | cutting standards to attract investment | raising standards ~ banning MNCs ~ raising taxes | Competition for FDI.
+Q Financial globalisation increases… | capital mobility | trade barriers ~ exchange controls ~ isolation | Capital flows.
+Q The internet has helped globalisation by… | reducing communication costs | raising tariffs ~ limiting trade ~ closing borders | Connectivity.
+Q Reshoring means… | bringing production back to the home country | moving production abroad ~ closing a business ~ merging firms | Return home.
+Q Multinationals can transfer technology through… | training local workers | ignoring local staff ~ closing plants ~ avoiding investment | Spillovers.
+Q Global brands operating in Nigeria include… | Coca-Cola and MTN | NNPC only ~ local markets only ~ the CBN | Examples.
+Q Globalisation has helped lift many people out of poverty in… | East Asia | nowhere ~ only Europe ~ only North America | Export-led growth.

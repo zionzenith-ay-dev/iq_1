@@ -1,0 +1,549 @@
+{
+  "slug": "python",
+  "title": "Python Programming",
+  "status": "full",
+  "coming_later": [
+    "Interactive labs in the browser with automatic checks",
+    "Projects with rubric review and portfolio",
+    "Verifiable course certificate"
+  ],
+  "modules": [
+    {
+      "code": "hello-python-print-input-variables",
+      "title": "Hello Python: print, input, variables",
+      "minutes": 35,
+      "lessons": [
+        {
+          "heading": "Your first program",
+          "body": [
+            "Python is a programming language used for websites, data, AI and games. Instructions run one line at a time, from top to bottom.",
+            "“print()” shows text on the screen. Text goes in quotes and is called a string."
+          ],
+          "code": "print(\"Hello, IQSkool!\")\nprint(\"I am learning Python.\")"
+        },
+        {
+          "heading": "Variables and input",
+          "body": [
+            "A variable stores a value: name = \"Tolu\". Numbers need no quotes: age = 14.",
+            "“input()” asks the user for text. Use int() to turn text into a whole number before doing maths."
+          ],
+          "code": "name = input(\"What is your name? \")\nyear = int(input(\"What year were you born? \"))\nprint(\"Hi\", name, \"- you will be\", 2027 - year, \"next year.\")"
+        }
+      ],
+      "challenge": {
+        "title": "Naira converter",
+        "steps": [
+          "Ask the user for an amount in US dollars with input().",
+          "Store a rate, e.g. rate = 1500.",
+          "Print the amount in naira: dollars × rate.",
+          "Try it with 10 and 2.5 (use float() for decimals)."
+        ],
+        "check": "Entering 10 prints 15000 naira (or 15000.0); entering 2.5 prints 3750.0."
+      },
+      "quiz": [
+        {
+          "q": "What does print(\"5\" + \"5\") show?",
+          "options": [
+            "10",
+            "55",
+            "5 + 5",
+            "An error"
+          ],
+          "answer": 1,
+          "explain": "Adding two strings joins them: \"55\"."
+        },
+        {
+          "q": "Which line stores 14 in a variable called age?",
+          "options": [
+            "14 = age",
+            "age = 14",
+            "print(age 14)",
+            "age == 14"
+          ],
+          "answer": 1,
+          "explain": "The variable goes on the left of a single =."
+        },
+        {
+          "q": "Why use int(input(...))?",
+          "options": [
+            "To print text",
+            "To turn typed text into a whole number",
+            "To make a loop",
+            "To delete input"
+          ],
+          "answer": 1,
+          "explain": "input() always gives text; int() converts it."
+        }
+      ],
+      "summary": "Write your first programs with print(), store values in variables and read input()."
+    },
+    {
+      "code": "decisions-if-elif-else",
+      "title": "Decisions: if, elif, else",
+      "minutes": 35,
+      "lessons": [
+        {
+          "heading": "Comparisons",
+          "body": [
+            "Comparisons give True or False: == (equal), != (not equal), <, >, <=, >=.",
+            "Combine them with and, or, not: age >= 13 and age <= 19."
+          ]
+        },
+        {
+          "heading": "if / elif / else",
+          "body": [
+            "Python runs the first branch whose condition is True. Indent the code inside each branch with 4 spaces."
+          ],
+          "code": "score = int(input(\"Score: \"))\nif score >= 70:\n    print(\"A\")\nelif score >= 60:\n    print(\"B\")\nelif score >= 50:\n    print(\"C\")\nelse:\n    print(\"Keep practising\")"
+        }
+      ],
+      "challenge": {
+        "title": "Ticket price checker",
+        "steps": [
+          "Ask for the visitor’s age.",
+          "Under 5: free. 5 to 17: ₦1,000. 18 and over: ₦2,500.",
+          "Print the price with a friendly message."
+        ],
+        "check": "Ages 3, 12 and 30 print free, ₦1,000 and ₦2,500."
+      },
+      "quiz": [
+        {
+          "q": "What does 7 > 3 and 2 > 5 give?",
+          "options": [
+            "True",
+            "False",
+            "7",
+            "Error"
+          ],
+          "answer": 1,
+          "explain": "Both must be True for “and”; 2 > 5 is False."
+        },
+        {
+          "q": "Which operator checks equality?",
+          "options": [
+            "=",
+            "==",
+            "!=",
+            "=>"
+          ],
+          "answer": 1,
+          "explain": "= assigns; == compares."
+        },
+        {
+          "q": "With score = 65, what prints in the example?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "Keep practising"
+          ],
+          "answer": 1,
+          "explain": "65 is not ≥ 70 but is ≥ 60, so “B”."
+        }
+      ],
+      "summary": "Compare values and make decisions with if, elif and else."
+    },
+    {
+      "code": "loops-for-and-while",
+      "title": "Loops: for and while",
+      "minutes": 35,
+      "lessons": [
+        {
+          "heading": "for loops",
+          "body": [
+            "A for loop repeats for each item in a sequence. range(1, 6) gives 1, 2, 3, 4, 5 (it stops before 6)."
+          ],
+          "code": "for n in range(1, 13):\n    print(\"7 x\", n, \"=\", 7 * n)"
+        },
+        {
+          "heading": "while loops",
+          "body": [
+            "A while loop repeats while a condition is True. Make sure something changes, or it loops forever."
+          ],
+          "code": "savings = 0\nweeks = 0\nwhile savings < 10000:\n    savings += 1500\n    weeks += 1\nprint(\"Weeks needed:\", weeks)"
+        }
+      ],
+      "challenge": {
+        "title": "Times-table printer",
+        "steps": [
+          "Ask for a number.",
+          "Use a for loop to print its table from 1 to 12.",
+          "Then use a while loop to count how many multiples are under 100."
+        ],
+        "check": "For 7 it prints 7 x 1 = 7 … 7 x 12 = 84 and reports 14 multiples under 100."
+      },
+      "quiz": [
+        {
+          "q": "What numbers does range(3) give?",
+          "options": [
+            "1, 2, 3",
+            "0, 1, 2",
+            "0, 1, 2, 3",
+            "3"
+          ],
+          "answer": 1,
+          "explain": "range starts at 0 and stops before 3."
+        },
+        {
+          "q": "In the savings example, how many weeks are needed?",
+          "options": [
+            "6",
+            "7",
+            "10",
+            "1500"
+          ],
+          "answer": 1,
+          "explain": "6 × 1500 = 9,000 (< 10,000); 7 × 1500 = 10,500."
+        },
+        {
+          "q": "What causes an infinite while loop?",
+          "options": [
+            "Using print",
+            "The condition never becomes False",
+            "Using range",
+            "Indenting"
+          ],
+          "answer": 1,
+          "explain": "If nothing changes the condition, it never stops."
+        }
+      ],
+      "summary": "Repeat work with for and while loops, from times tables to savings goals."
+    },
+    {
+      "code": "functions-and-modules",
+      "title": "Functions and modules",
+      "minutes": 35,
+      "lessons": [
+        {
+          "heading": "Defining functions",
+          "body": [
+            "A function is a named block of code you can reuse. Define it with def, give it parameters, and use return to send back a result."
+          ],
+          "code": "def area_of_rectangle(length, width):\n    return length * width\n\nprint(area_of_rectangle(8, 5))  # 40"
+        },
+        {
+          "heading": "Using modules",
+          "body": [
+            "Modules are libraries of ready-made functions. import random gives random.randint(1, 6); import math gives math.sqrt(16)."
+          ],
+          "code": "import random\nroll = random.randint(1, 6)\nprint(\"You rolled\", roll)"
+        }
+      ],
+      "challenge": {
+        "title": "Dice game",
+        "steps": [
+          "Write a function roll_two() that returns the total of two dice using random.randint.",
+          "Roll 5 times in a loop and print each total.",
+          "Print “Double!” when both dice match (return both values to check)."
+        ],
+        "check": "Five rolls are printed with totals between 2 and 12; matching dice show “Double!”."
+      },
+      "quiz": [
+        {
+          "q": "Which keyword defines a function?",
+          "options": [
+            "func",
+            "def",
+            "function",
+            "define"
+          ],
+          "answer": 1,
+          "explain": "Python uses def."
+        },
+        {
+          "q": "What does return do?",
+          "options": [
+            "Prints a value",
+            "Sends a value back to where the function was called",
+            "Stops Python",
+            "Imports a module"
+          ],
+          "answer": 1,
+          "explain": "return gives the result back to the caller."
+        },
+        {
+          "q": "What does math.sqrt(49) give?",
+          "options": [
+            "7.0",
+            "49",
+            "24.5",
+            "2401"
+          ],
+          "answer": 0,
+          "explain": "The square root of 49 is 7."
+        }
+      ],
+      "summary": "Package code into reusable functions and use modules such as random and math."
+    },
+    {
+      "code": "lists-and-dictionaries",
+      "title": "Lists and dictionaries",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Lists",
+          "body": [
+            "A list holds many values in order: scores = [72, 85, 64]. Index from 0: scores[0] is 72.",
+            "Useful tools: scores.append(90), len(scores), sum(scores), max(scores), sorted(scores)."
+          ],
+          "code": "scores = [72, 85, 64]\nscores.append(90)\nprint(\"Average:\", sum(scores) / len(scores))"
+        },
+        {
+          "heading": "Dictionaries",
+          "body": [
+            "A dictionary stores key → value pairs, like a contact list: prices = {\"rice\": 1200, \"beans\": 900}.",
+            "Look up with prices[\"rice\"], add with prices[\"yam\"] = 1500, and loop with for item, price in prices.items()."
+          ],
+          "code": "prices = {\"rice\": 1200, \"beans\": 900, \"yam\": 1500}\nfor item, price in prices.items():\n    print(item, \"costs ₦\", price)"
+        }
+      ],
+      "challenge": {
+        "title": "Class results",
+        "steps": [
+          "Make a dictionary of 5 students and their scores.",
+          "Print each name with their score.",
+          "Print the top scorer and the class average."
+        ],
+        "check": "All five lines print, followed by the correct top scorer and average."
+      },
+      "quiz": [
+        {
+          "q": "What is scores[1] if scores = [72, 85, 64]?",
+          "options": [
+            "72",
+            "85",
+            "64",
+            "Error"
+          ],
+          "answer": 1,
+          "explain": "Indexes start at 0, so [1] is the second item."
+        },
+        {
+          "q": "How do you add 90 to the end of a list?",
+          "options": [
+            "scores.add(90)",
+            "scores.append(90)",
+            "scores + 90",
+            "append(scores, 90)"
+          ],
+          "answer": 1,
+          "explain": "append adds to the end."
+        },
+        {
+          "q": "What does prices[\"beans\"] return in the example?",
+          "options": [
+            "1200",
+            "900",
+            "1500",
+            "\"beans\""
+          ],
+          "answer": 1,
+          "explain": "The key \"beans\" maps to 900."
+        }
+      ],
+      "summary": "Store many values in lists and look things up with dictionaries."
+    },
+    {
+      "code": "strings-and-files",
+      "title": "Strings and files",
+      "minutes": 35,
+      "lessons": [
+        {
+          "heading": "Working with strings",
+          "body": [
+            "Strings have methods: .upper(), .lower(), .strip(), .replace(\"a\", \"b\"), .split(\",\").",
+            "f-strings mix text and values neatly: f\"{name} scored {score}%\"."
+          ],
+          "code": "name = \"  ada lovelace \"\nclean = name.strip().title()\nprint(f\"Hello, {clean}!\")"
+        },
+        {
+          "heading": "Reading and writing files",
+          "body": [
+            "open(\"notes.txt\", \"w\") writes (replacing the file); \"a\" appends; \"r\" reads.",
+            "Use “with” so the file closes automatically."
+          ],
+          "code": "with open(\"diary.txt\", \"a\") as f:\n    f.write(\"Learned file handling today\\n\")\n\nwith open(\"diary.txt\") as f:\n    print(f.read())"
+        }
+      ],
+      "challenge": {
+        "title": "Word counter",
+        "steps": [
+          "Write three sentences into a file story.txt.",
+          "Read it back, split it into words and count them.",
+          "Print the longest word."
+        ],
+        "check": "The program prints the correct word count and the longest word from the file."
+      },
+      "quiz": [
+        {
+          "q": "What does \"lagos\".upper() give?",
+          "options": [
+            "Lagos",
+            "LAGOS",
+            "lagos",
+            "L"
+          ],
+          "answer": 1,
+          "explain": "upper() makes every letter capital."
+        },
+        {
+          "q": "Which mode adds to a file without deleting it?",
+          "options": [
+            "\"w\"",
+            "\"r\"",
+            "\"a\"",
+            "\"x\""
+          ],
+          "answer": 2,
+          "explain": "\"a\" means append."
+        },
+        {
+          "q": "What does \"a,b,c\".split(\",\") return?",
+          "options": [
+            "\"abc\"",
+            "[\"a\", \"b\", \"c\"]",
+            "3",
+            "(\"a,b,c\")"
+          ],
+          "answer": 1,
+          "explain": "split breaks a string into a list."
+        }
+      ],
+      "summary": "Clean and format text and read and write files."
+    },
+    {
+      "code": "mini-data-analysis",
+      "title": "Mini data analysis",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Data in CSV files",
+          "body": [
+            "CSV files store tables as text, one row per line, values separated by commas. Python’s csv module reads them row by row."
+          ],
+          "code": "import csv\nwith open(\"rainfall.csv\") as f:\n    rows = list(csv.DictReader(f))\nprint(rows[0])  # {\"month\": \"Jan\", \"mm\": \"12\"}"
+        },
+        {
+          "heading": "Summaries",
+          "body": [
+            "Convert text to numbers, then use sum, max, min and sorting to answer questions such as “Which month was wettest?”."
+          ],
+          "code": "totals = [int(r[\"mm\"]) for r in rows]\nwettest = max(rows, key=lambda r: int(r[\"mm\"]))\nprint(\"Wettest month:\", wettest[\"month\"], \"-\", wettest[\"mm\"], \"mm\")"
+        }
+      ],
+      "challenge": {
+        "title": "Rainfall report",
+        "steps": [
+          "Create rainfall.csv with 12 months of rainfall for your town (make up realistic numbers: dry in Dec–Feb, wet in Jun–Sep).",
+          "Load it with csv.DictReader.",
+          "Print the total, the average, the wettest and the driest month.",
+          "Print a simple text bar chart using \"#\" * (mm // 10)."
+        ],
+        "check": "The report shows four correct summary lines and a 12-row bar chart."
+      },
+      "quiz": [
+        {
+          "q": "What does CSV stand for?",
+          "options": [
+            "Computer Saved Values",
+            "Comma-Separated Values",
+            "Coded String Variables",
+            "Central Sheet View"
+          ],
+          "answer": 1,
+          "explain": "Values are separated by commas."
+        },
+        {
+          "q": "Why convert r[\"mm\"] with int()?",
+          "options": [
+            "CSV values are read as text",
+            "To delete it",
+            "To print it",
+            "It is required by print"
+          ],
+          "answer": 0,
+          "explain": "csv gives strings; maths needs numbers."
+        },
+        {
+          "q": "What does \"#\" * 3 give?",
+          "options": [
+            "\"#3\"",
+            "\"###\"",
+            "3",
+            "Error"
+          ],
+          "answer": 1,
+          "explain": "Multiplying a string repeats it."
+        }
+      ],
+      "summary": "Load a CSV file and summarise real data such as monthly rainfall."
+    },
+    {
+      "code": "problem-solving-and-debugging",
+      "title": "Problem-solving and debugging",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Thinking like a programmer",
+          "body": [
+            "Break a big problem into small steps (decomposition), look for patterns, and write the steps in plain words first (pseudocode)."
+          ]
+        },
+        {
+          "heading": "Reading errors and debugging",
+          "body": [
+            "SyntaxError: the code is written wrongly (missing colon or bracket). NameError: a variable is misspelt or not defined. TypeError: mixing types, like \"5\" + 5.",
+            "Debug by reading the error’s line number, printing values to check them, and testing small pieces at a time."
+          ],
+          "code": "# Bug: TypeError\nage = input(\"Age: \")\nprint(age + 1)\n\n# Fix\nage = int(input(\"Age: \"))\nprint(age + 1)"
+        }
+      ],
+      "challenge": {
+        "title": "Fix the quiz program",
+        "steps": [
+          "Write a 3-question quiz that keeps score.",
+          "Deliberately add three bugs (a missing colon, a misspelt variable, a string + number).",
+          "Run it, read each error and fix them one by one.",
+          "Write down what each error message meant."
+        ],
+        "check": "The final quiz runs without errors, scores correctly and you can explain each of the three errors you fixed."
+      },
+      "quiz": [
+        {
+          "q": "Which error do you get from print(\"Score: \" + 5)?",
+          "options": [
+            "SyntaxError",
+            "NameError",
+            "TypeError",
+            "No error"
+          ],
+          "answer": 2,
+          "explain": "You cannot add a string and a number."
+        },
+        {
+          "q": "if x > 5 print(x) — what is missing?",
+          "options": [
+            "A bracket",
+            "A colon after the condition",
+            "A quote",
+            "Nothing"
+          ],
+          "answer": 1,
+          "explain": "if lines end with a colon."
+        },
+        {
+          "q": "What is pseudocode?",
+          "options": [
+            "A broken program",
+            "Steps written in plain words before coding",
+            "A Python module",
+            "An error type"
+          ],
+          "answer": 1,
+          "explain": "Pseudocode plans the logic in everyday language."
+        }
+      ],
+      "summary": "Plan with pseudocode, read error messages and debug a quiz program."
+    }
+  ]
+}

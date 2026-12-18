@@ -1,0 +1,196 @@
+{
+ "slug": "ai-in-the-classroom",
+ "title": "AI in the Classroom, Safely",
+ "audience": "educators",
+ "category": "ed-productivity",
+ "hours": 3,
+ "summary": "Use AI tools to save time while protecting learners and academic honesty.",
+ "status": "published",
+ "outcomes": [
+  "Explain what AI tools can and cannot do",
+  "Use approved AI tools to save planning time without sharing learner data",
+  "Protect academic honesty and teach learners to use AI responsibly"
+ ],
+ "modules": [
+  {
+   "title": "What AI is and is not",
+   "minutes": 15,
+   "summary": "AI tools generate text and images by predicting likely patterns. They can be fast and useful, but they make mistakes and do not understand your learners.",
+   "key_points": [
+    "AI can draft, summarise, translate and generate practice questions in seconds.",
+    "AI can be confidently wrong (\"hallucinate\"), biased, or out of date.",
+    "AI does not replace the teacher's judgement, relationships or knowledge of the class.",
+    "Treat every AI output as a draft to check, never as a final answer."
+   ],
+   "activity": "Ask an approved AI tool for five facts about a topic you know well. Check each one and note any errors.",
+   "reflection": "Where would a confident but wrong AI answer cause the most harm in your subject?",
+   "quiz": [
+    {
+     "q": "When AI gives a confident answer, you should…",
+     "options": [
+      "Check it before using it",
+      "Trust it fully",
+      "Share it with learners at once"
+     ],
+     "answer": 0,
+     "why": "AI can be wrong."
+    },
+    {
+     "q": "An AI \"hallucination\" is…",
+     "options": [
+      "A made-up but convincing answer",
+      "A screen fault",
+      "A virus"
+     ],
+     "answer": 0,
+     "why": "Always verify."
+    },
+    {
+     "q": "AI should be used as…",
+     "options": [
+      "A draft helper checked by the teacher",
+      "A replacement for the teacher",
+      "A source of marks without review"
+     ],
+     "answer": 0,
+     "why": "Teacher judgement stays central."
+    }
+   ]
+  },
+  {
+   "title": "Saving time safely: planning and resources",
+   "minutes": 15,
+   "summary": "AI can speed up planning, question writing and differentiation, if you use approved tools and never share personal data.",
+   "key_points": [
+    "Use your school's approved tools. IQSkool's assistant runs on IQSkool's own servers, so drafts are not sent to outside AI companies.",
+    "Never enter learners' names, photos, grades or health information into public AI tools.",
+    "Good prompts state the age, topic, curriculum, length and format you want.",
+    "Edit the draft: check facts, local context (naira, Nigerian names and places) and reading level."
+   ],
+   "activity": "Use an approved tool to draft a 10-question quiz for your next topic; correct and localise it before use.",
+   "reflection": "Which repetitive planning task could AI help you with each week?",
+   "quiz": [
+    {
+     "q": "Learner names and grades should…",
+     "options": [
+      "Never be entered into public AI tools",
+      "Be pasted in for better results",
+      "Be shared if the tool is free"
+     ],
+     "answer": 0,
+     "why": "Protect personal data."
+    },
+    {
+     "q": "A good prompt includes…",
+     "options": [
+      "Age, topic, length and format",
+      "Only one word",
+      "The learners' addresses"
+     ],
+     "answer": 0,
+     "why": "Specific prompts give better drafts."
+    },
+    {
+     "q": "After AI drafts a quiz, the teacher should…",
+     "options": [
+      "Check facts and adapt it to the class",
+      "Print it unchanged",
+      "Delete the answers"
+     ],
+     "answer": 0,
+     "why": "Review is essential."
+    }
+   ]
+  },
+  {
+   "title": "Academic honesty in the age of AI",
+   "minutes": 15,
+   "summary": "Learners can use AI to do their work for them. Clear rules and good task design protect honest learning.",
+   "key_points": [
+    "Agree a class policy: when AI is allowed, when it is not, and how to say you used it.",
+    "Design tasks AI cannot easily complete: personal reflection, local data, drafts done in class, oral explanations.",
+    "Ask learners to explain their work; understanding is the best check.",
+    "AI detection tools are unreliable; never punish a learner on a detector score alone."
+   ],
+   "activity": "Write a three-level AI policy for your class (not allowed / allowed with credit / encouraged) with an example task for each.",
+   "reflection": "How will you redesign one homework task so that it shows each learner's own thinking?",
+   "quiz": [
+    {
+     "q": "AI detection tools are…",
+     "options": [
+      "Unreliable, so never the only evidence",
+      "Always correct",
+      "Required for every essay"
+     ],
+     "answer": 0,
+     "why": "False positives happen."
+    },
+    {
+     "q": "A task that is hard for AI to complete is…",
+     "options": [
+      "A reflection on a local visit with class drafts",
+      "A generic essay on a famous topic",
+      "A list of definitions"
+     ],
+     "answer": 0,
+     "why": "Personal and local tasks show real learning."
+    },
+    {
+     "q": "If learners use AI where it is allowed, they should…",
+     "options": [
+      "Say how they used it",
+      "Hide it",
+      "Submit the AI's text as their own"
+     ],
+     "answer": 0,
+     "why": "Transparency is honest."
+    }
+   ]
+  },
+  {
+   "title": "Teaching learners about AI",
+   "minutes": 15,
+   "summary": "Learners need to understand AI to use it wisely: how it works, its limits, bias, and their privacy.",
+   "key_points": [
+    "Explain simply: AI learns patterns from lots of examples and predicts what comes next.",
+    "Show bias with examples, and discuss why fairness matters.",
+    "Teach privacy: do not share personal details or photos with AI apps.",
+    "Under-13s should use AI only through tools their school or parents have approved, with an adult present."
+   ],
+   "activity": "Plan a 20-minute lesson where learners test an approved AI tool, find one mistake, and discuss why it happened.",
+   "reflection": "What is the one message about AI you want every learner to remember?",
+   "quiz": [
+    {
+     "q": "AI learns by…",
+     "options": [
+      "Finding patterns in many examples",
+      "Thinking like a human",
+      "Reading minds"
+     ],
+     "answer": 0,
+     "why": "Pattern prediction, not understanding."
+    },
+    {
+     "q": "Learners should not give AI apps…",
+     "options": [
+      "Personal details or photos",
+      "A question about maths",
+      "A request to explain a word"
+     ],
+     "answer": 0,
+     "why": "Privacy first."
+    },
+    {
+     "q": "Young children should use AI…",
+     "options": [
+      "Only through approved tools with adult supervision",
+      "Freely on any app",
+      "Never at all in any way"
+     ],
+     "answer": 0,
+     "why": "Supervision keeps them safe."
+    }
+   ]
+  }
+ ]
+}

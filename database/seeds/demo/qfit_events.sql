@@ -1,0 +1,18 @@
+-- IQSkool — DEMO Q-fit Academy events for the Event Hub (local and staging only; never production)
+--
+-- File:    database/seeds/demo/qfit_events.sql
+-- Step:    0.6 (docs/a0_dev.md) · Pages: /q-fit-academy (Event Hub), /q-fit-academy/events
+--
+-- Three upcoming events and two past ones (dates relative to the seed run), each titled "(demo)" so nobody mistakes
+-- them for real club dates. Locations are the two club sites (config/qfit.php). No Facebook or YouTube links.
+
+INSERT INTO qf_events (id, title, summary, programme, location, starts_at, ends_at, photo_url, status) VALUES ('6dee0e3d-2f88-599e-a887-94098dd14375', 'Saturday chess club day (demo)', 'Open practice games, a short lesson on forks and pins, and puzzle races for every level.', 'chess', 'ui', DATE_ADD(DATE(UTC_TIMESTAMP()), INTERVAL 130 HOUR), DATE_ADD(DATE(UTC_TIMESTAMP()), INTERVAL 133 HOUR), '/assets/img/qfit/media-01.jpg', 'published')
+  ON DUPLICATE KEY UPDATE title = VALUES(title), summary = VALUES(summary), starts_at = VALUES(starts_at), ends_at = VALUES(ends_at), photo_url = VALUES(photo_url), status = 'published';
+INSERT INTO qf_events (id, title, summary, programme, location, starts_at, ends_at, photo_url, status) VALUES ('8727cb6f-d5bc-5b38-84f9-46da043625ca', 'Taekwondo beginners’ open session (demo)', 'A friendly first session for White belts: stances, blocks and the front kick, with parents welcome to watch.', 'taekwondo', 'akobo', DATE_ADD(DATE(UTC_TIMESTAMP()), INTERVAL 298 HOUR), DATE_ADD(DATE(UTC_TIMESTAMP()), INTERVAL 300 HOUR), '/assets/img/qfit/media-02.jpg', 'published')
+  ON DUPLICATE KEY UPDATE title = VALUES(title), summary = VALUES(summary), starts_at = VALUES(starts_at), ends_at = VALUES(ends_at), photo_url = VALUES(photo_url), status = 'published';
+INSERT INTO qf_events (id, title, summary, programme, location, starts_at, ends_at, photo_url, status) VALUES ('4cb3e54e-1a53-558a-b18a-629d72df452c', 'Q-fit junior chess tournament (demo)', 'Five rounds, 15-minute games, grouped by age. Certificates for every player.', 'chess', 'akobo', DATE_ADD(DATE(UTC_TIMESTAMP()), INTERVAL 634 HOUR), DATE_ADD(DATE(UTC_TIMESTAMP()), INTERVAL 641 HOUR), '/assets/img/qfit/media-05.jpg', 'published')
+  ON DUPLICATE KEY UPDATE title = VALUES(title), summary = VALUES(summary), starts_at = VALUES(starts_at), ends_at = VALUES(ends_at), photo_url = VALUES(photo_url), status = 'published';
+INSERT INTO qf_events (id, title, summary, programme, location, starts_at, ends_at, photo_url, status) VALUES ('29b82c8d-4c2f-51f2-9919-116acc9f41f7', 'Belt grading day (demo)', 'Yellow and Blue belt gradings run by qualified instructors.', 'taekwondo', 'ui', DATE_ADD(DATE(UTC_TIMESTAMP()), INTERVAL -500 HOUR), DATE_ADD(DATE(UTC_TIMESTAMP()), INTERVAL -496 HOUR), '/assets/img/qfit/media-04.jpg', 'published')
+  ON DUPLICATE KEY UPDATE title = VALUES(title), summary = VALUES(summary), starts_at = VALUES(starts_at), ends_at = VALUES(ends_at), photo_url = VALUES(photo_url), status = 'published';
+INSERT INTO qf_events (id, title, summary, programme, location, starts_at, ends_at, photo_url, status) VALUES ('ab6e14c0-fc12-5b19-b891-3ae86f31382f', 'Holiday chess and fitness camp (demo)', 'Three mornings of chess lessons, team games and fitness drills.', 'both', 'ui', DATE_ADD(DATE(UTC_TIMESTAMP()), INTERVAL -1200 HOUR), DATE_ADD(DATE(UTC_TIMESTAMP()), INTERVAL -1150 HOUR), '/assets/img/qfit/media-09.jpg', 'published')
+  ON DUPLICATE KEY UPDATE title = VALUES(title), summary = VALUES(summary), starts_at = VALUES(starts_at), ends_at = VALUES(ends_at), photo_url = VALUES(photo_url), status = 'published';

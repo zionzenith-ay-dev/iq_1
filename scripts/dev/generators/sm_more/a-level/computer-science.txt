@@ -1,0 +1,456 @@
+# programming
+P A FOR loop is an example of… | definite iteration | indefinite iteration ~ selection ~ recursion | Constructs. | Known number of repeats.
+P An IF statement is an example of… | selection | iteration ~ sequence only ~ recursion | Constructs. | Branching.
+P A global variable can be accessed… | anywhere in the program | only in one subroutine ~ only in loops ~ never | Scope. | Whole program.
+P A parameter passed by reference… | allows the subroutine to change the original | copies the value only ~ cannot be changed ~ deletes the variable | Parameters. | Address passed.
+P A parameter passed by value… | gives the subroutine a copy | changes the original ~ passes a pointer ~ is global | Parameters. | Copy.
+P Polymorphism allows… | methods to behave differently for different classes | only one class ~ no methods ~ variables to be global | OOP. | Many forms.
+P An object is an… | instance of a class | algorithm ~ data type only ~ loop | OOP. | Instance.
+P A constructor is… | a method that initialises a new object | a loop ~ a variable type ~ an error | OOP. | Initialises.
+P Exception handling is used to… | deal with run-time errors gracefully | speed up code ~ remove variables ~ compile code | Robustness. | Try/catch.
+P A function differs from a procedure because it… | returns a value | never takes parameters ~ cannot be called ~ always loops | Subroutines. | Return value.
+Q MOD gives the… | remainder of a division | quotient ~ product ~ square | 17 MOD 5 = 2.
+Q DIV gives the… | integer quotient | remainder ~ decimal result ~ power | 17 DIV 5 = 3.
+Q Overriding a method means… | redefining an inherited method in a subclass | deleting it ~ calling it twice ~ making it private | Polymorphism.
+Q A private attribute can be accessed… | only within its own class | anywhere ~ by any subclass directly ~ by the user | Access modifiers.
+Q Casting a string "42" to an integer gives… | 42 | "42" ~ 4.2 ~ an error always | Type conversion.
+Q Aggregation means… | an object contains others that can exist independently | objects are destroyed together ~ no relationship ~ inheritance only | Has-a, weak.
+Q A Boolean data type stores… | TRUE or FALSE | whole numbers ~ text ~ decimals | Two values.
+Q Composition means contained objects… | are destroyed with their container | exist independently ~ are global ~ are inherited | Has-a, strong.
+# data-structures-and-algorithms
+P A queue works on… | first in, first out | last in, first out ~ random access ~ priority only | Structures. | FIFO.
+P Depth-first traversal uses a… | stack | queue ~ hash table ~ array only | Graphs. | LIFO.
+P Linear search worst case is… | O(n) | O(log n) ~ O(1) ~ O(n²) | Searching. | Check every item.
+P Merge sort time complexity is… | O(n log n) | O(n²) ~ O(n) ~ O(1) | Sorting. | Divide and conquer.
+P A binary tree node has at most… | two children | one child ~ three children ~ no children | Trees. | Binary.
+P An array is a… | static structure of elements of the same type | dynamic list of mixed types always ~ linked structure ~ tree | Structures. | Indexed.
+P Pushing onto a full stack causes… | stack overflow | underflow ~ a queue ~ sorting | Stacks. | Overflow.
+P Insertion sort works by… | inserting each item into its correct place in a sorted part | swapping adjacent pairs repeatedly ~ splitting lists ~ hashing | Sorting. | Builds sorted list.
+P A graph consists of… | vertices and edges | rows and columns ~ keys and values only ~ stacks | Graphs. | Nodes and arcs.
+P Binary search halves… | the search space each step | the data size permanently ~ the number of keys ~ memory | Searching. | Divide.
+Q Popping from an empty stack causes… | stack underflow | overflow ~ a crash always ~ sorting | Underflow.
+Q Quick sort average complexity is… | O(n log n) | O(n²) ~ O(n) ~ O(log n) | Pivot-based.
+Q A record groups… | related fields of different types | only integers ~ only one value ~ functions | Structured data.
+Q A dynamic data structure can… | change size at run time | never change size ~ store one item ~ only hold integers | Flexible.
+Q A weighted graph has… | values on its edges | no edges ~ only one vertex ~ arrows only | Costs.
+Q A 2D array is accessed with… | two indices | one index ~ a key ~ a pointer only | Rows and columns.
+Q Binary search on 1,024 items needs at most about… | 10 comparisons | 1,024 comparisons ~ 512 comparisons ~ 100 comparisons | log₂ 1,024.
+Q Peek returns… | the top item without removing it | and removes the top ~ the bottom item ~ the size | Stacks and queues.
+# computer-systems
+P Binary 1010 in denary is… | 10 | 12 ~ 8 ~ 5 | Number bases. | 8 + 2.
+P Denary 255 in hexadecimal is… | FF | EE ~ F0 ~ 1F | Number bases. | 15 × 16 + 15.
+P A sound file's size depends on sample rate, duration and… | bit depth | screen resolution ~ colour depth ~ CPU speed | Representation. | Sample resolution.
+P The ALU performs… | arithmetic and logic operations | memory storage ~ input only ~ fetching | Processor. | Calculations.
+P The MAR holds… | the address of memory to read or write | the data being transferred ~ the next instruction's result ~ the ALU result | Registers. | Address.
+P The MDR holds… | data read from or written to memory | an address ~ the program counter ~ an interrupt | Registers. | Data.
+P RAM is… | volatile | non-volatile ~ read-only ~ permanent | Memory. | Lost without power.
+P ROM is… | non-volatile | volatile ~ cache ~ virtual | Memory. | Keeps data.
+P Cache memory is… | fast memory close to the CPU | slow secondary storage ~ a hard disk ~ virtual memory | Memory. | Speed.
+P An XOR gate outputs 1 when… | inputs differ | both inputs are 1 ~ both inputs are 0 ~ always | Logic gates. | Exclusive OR.
+Q A compiler translates… | the whole program before running | line by line while running ~ assembly to binary only ~ binary to source | Whole program.
+Q An assembler translates… | assembly language into machine code | high-level into assembly ~ binary into text ~ images into code | One-to-one.
+Q Binary 1111 in denary is… | 15 | 16 ~ 14 ~ 8 | 8 + 4 + 2 + 1.
+Q ASCII uses how many bits per character in its standard form? | 7 | 16 ~ 32 ~ 4 | 128 characters.
+Q Unicode allows… | characters from many languages | only English letters ~ only numbers ~ only images | Larger set.
+Q The CIR holds… | the current instruction being decoded | the next address ~ the ALU result ~ the stack | Current instruction register.
+Q An AND gate outputs 1 when… | both inputs are 1 | either input is 1 ~ inputs differ ~ both are 0 | Logic gates.
+Q Increasing clock speed allows… | more fetch–execute cycles per second | more RAM ~ larger files ~ fewer cores | Hz.
+# networks
+P A router… | forwards packets between networks | stores web pages ~ encrypts files ~ prints documents | Hardware. | Routing.
+P TCP/IP has how many layers? | 4 | 7 ~ 2 ~ 5 | Models. | Application, transport, internet, link.
+P IP addresses identify… | devices on a network | web page content ~ files on disk ~ users' names | Addressing. | Logical address.
+P A MAC address is… | a unique hardware address | a temporary IP ~ a website name ~ a port number | Addressing. | Physical.
+P Packet switching sends data… | in packets that may take different routes | as one continuous stream ~ only by cable ~ without addressing | Transmission. | Packets.
+P HTTP normally uses port… | 80 | 443 ~ 21 ~ 25 | Ports. | Web.
+P Symmetric encryption uses… | the same key to encrypt and decrypt | two different keys ~ no key ~ a hash only | Security. | Shared key.
+P A LAN covers… | a small geographical area | the whole world ~ several countries ~ satellites only | Network types. | Local.
+P A WAN covers… | a large geographical area | one building ~ one room ~ one device | Network types. | Wide.
+P UDP is used when… | speed matters more than reliability | ordered delivery is essential ~ emails are sent ~ files must be complete | Protocols. | Streaming.
+Q SMTP is used to… | send email | browse the web ~ transfer files securely ~ resolve names | Mail protocol.
+Q FTP is used to… | transfer files | send email ~ assign IPs ~ encrypt data | File transfer.
+Q DHCP… | assigns IP addresses automatically | resolves domain names ~ sends email ~ encrypts traffic | Dynamic addressing.
+Q A star topology connects devices to… | a central switch | each other in a ring ~ one backbone cable ~ nothing | Central node.
+Q A DDoS attack… | floods a server with traffic | steals passwords only ~ encrypts files ~ guesses keys | Denial of service.
+Q Malware includes… | viruses, worms and trojans | firewalls ~ routers ~ compilers | Malicious software.
+Q IPv6 addresses are… | 128 bits long | 32 bits long ~ 64 bits long ~ 16 bits long | Larger address space.
+Q Phishing is… | tricking users into revealing information | a hardware fault ~ a backup method ~ compression | Social engineering.
+# databases
+P A primary key… | uniquely identifies each record | links to another table always ~ can repeat ~ stores images | Keys. | Unique.
+P First normal form requires… | atomic values and no repeating groups | no keys ~ transitive dependencies ~ duplicated data | Normalisation. | 1NF.
+P Second normal form removes… | partial dependencies | atomic values ~ primary keys ~ all relationships | Normalisation. | 2NF.
+P The SQL command to add a record is… | INSERT INTO | ADD RECORD ~ UPDATE ~ CREATE | SQL. | INSERT.
+P The SQL command to change existing data is… | UPDATE | INSERT ~ ALTER ROW ~ MODIFY | SQL. | UPDATE.
+P A composite key is… | made of two or more fields | a single field ~ a foreign key only ~ a table name | Keys. | Combined.
+P Referential integrity ensures… | foreign keys match existing primary keys | all fields are text ~ no tables are linked ~ data is encrypted | Integrity. | Valid links.
+P ORDER BY is used to… | sort results | filter rows ~ join tables ~ delete rows | SQL. | Sorting.
+P An entity is… | a thing about which data is stored | a type of SQL query ~ a key ~ a program | Modelling. | Table.
+P An inner JOIN returns… | rows with matching values in both tables | all rows from both tables ~ no rows ~ only the first table | SQL. | Matching.
+Q The SQL command to remove records is… | DELETE FROM | REMOVE ~ DROP ROW ~ ERASE | SQL.
+Q Data redundancy means… | unnecessary duplicated data | encrypted data ~ missing data ~ backed-up data | Duplication.
+Q Record locking prevents… | simultaneous updates corrupting data | backups ~ reading data ~ creating tables | Concurrency.
+Q COUNT(*) returns… | the number of rows | the sum of values ~ the average ~ the largest value | Aggregate.
+Q The I in ACID stands for… | isolation | integrity ~ index ~ input | Transactions don't interfere.
+Q A one-to-many relationship means one record… | relates to many in another table | relates to one only ~ relates to none ~ is duplicated | Cardinality.
+Q DROP TABLE… | deletes a whole table | deletes one row ~ renames a table ~ sorts a table | DDL.
+Q The D in ACID stands for… | durability | data ~ deletion ~ dependency | Changes persist.
+# theory-of-computation
+P A finite state machine has… | states and transitions | only one state ~ infinite memory ~ no inputs | FSM. | States.
+P Decomposition means… | breaking a problem into smaller parts | removing detail ~ combining programs ~ testing code | Thinking. | Break down.
+P Infix 3 + 4 in RPN is… | 3 4 + | + 3 4 ~ 3 + 4 ~ 4 3 − | RPN. | Postfix.
+P A Turing machine has… | an infinite tape, a head and a state table | finite tape only ~ no states ~ only a stack | Turing. | Tape.
+P Tractable problems… | have polynomial-time solutions | cannot be solved ~ need exponential time ~ are undecidable | Complexity. | Practical.
+P The regular expression a|b matches… | a or b | ab only ~ neither ~ aa | Regex. | Alternation.
+P Pattern recognition means… | spotting similarities between problems | writing code ~ removing detail ~ testing | Thinking. | Patterns.
+P Evaluate RPN 6 2 ÷ 1 +. | 4 | 3 ~ 2 ~ 7 | RPN. | 6 ÷ 2 = 3, then + 1.
+P An algorithm must be… | a finite sequence of steps | infinite ~ random ~ unsolvable | Definition. | Finite.
+P A non-computable problem… | cannot be solved by any algorithm | is slow ~ needs a faster CPU ~ is tractable | Limits. | Undecidable.
+Q Evaluate RPN 4 5 × 2 −. | 18 | 22 ~ 10 ~ 2 | 4 × 5 = 20, then − 2.
+Q A finite state machine with output on states is a… | Moore machine | Mealy machine ~ Turing machine ~ stack | Output per state.
+Q Infix (2 + 3) × 4 in RPN is… | 2 3 + 4 × | 2 3 4 + × ~ + 2 3 × 4 ~ 2 + 3 4 × | Postfix order.
+Q Thinking ahead means… | identifying inputs and outputs in advance | writing code first ~ ignoring requirements ~ testing at the end only | Planning.
+Q The travelling salesman problem is… | intractable for large inputs | always fast ~ undecidable ~ trivial | Exponential growth.
+Q A regular expression [0-9] matches… | one digit | any letter ~ zero only ~ nine only | Character class.
+Q Thinking procedurally means… | identifying steps and their order | removing detail ~ avoiding subroutines ~ guessing | Sequence.
+Q Big O describes… | how time or space grows with input size | exact running time ~ memory price ~ code length | Growth rate.
+# project
+P A project analysis should identify… | the stakeholders and their requirements | the final code only ~ the font choice ~ marks expected | Analysis. | Requirements.
+P Erroneous test data is… | data that should be rejected | data inside the range ~ boundary data ~ normal data | Testing. | Invalid.
+P Normal test data is… | typical valid input | invalid input ~ boundary input ~ random noise | Testing. | Typical.
+P Iterative development involves… | building, testing and refining repeatedly | writing all code at once ~ no testing ~ no feedback | Methods. | Cycles.
+P A Gantt chart is used for… | planning tasks over time | testing code ~ drawing flowcharts ~ normalising data | Planning. | Timeline.
+P Prototyping helps to… | get early user feedback | avoid testing ~ finish faster without design ~ remove requirements | Methods. | Feedback.
+P Success criteria should be… | measurable | vague ~ unrelated ~ optional | Analysis. | Testable.
+P Annotated code helps… | others understand how it works | it run faster ~ hide errors ~ reduce marks | Development. | Comments.
+P Post-development testing checks… | the system against success criteria | only syntax ~ only spelling ~ nothing | Testing. | Evaluation.
+P Black-box testing checks… | outputs for given inputs without seeing the code | the code line by line ~ only comments ~ memory | Testing. | Functional.
+Q White-box testing examines… | the internal code paths | only the interface ~ only the user manual ~ only hardware | Structural.
+Q A stakeholder is… | someone with an interest in the system | only the programmer ~ the computer ~ a database | Users and clients.
+Q Usability features include… | clear navigation and accessibility options | hidden menus ~ tiny fonts ~ no feedback | User-friendly.
+Q Maintenance of a system includes… | fixing bugs and adding features after release | only writing documentation ~ deleting code ~ ignoring users | After release.
+Q Alpha testing is done… | in-house by developers | by the public ~ after release only ~ never | Early testing.
+Q Beta testing is done… | by real users before full release | only by developers ~ after the project ends ~ by compilers | User testing.
+Q Validation checks that data is… | sensible and reasonable | correct always ~ encrypted ~ backed up | Range, type, presence.
+Q Version control helps to… | track and restore changes | speed up the CPU ~ compress images ~ write tests automatically | Git.
+# processor-architecture-and-assembly-language
+P CISC processors use… | many complex instructions | few simple instructions ~ no instructions ~ only one register | Architectures. | Complex.
+P Von Neumann architecture stores… | data and instructions in the same memory | data and instructions separately ~ no data ~ only instructions | Architectures. | Shared memory.
+P Direct addressing means the operand is… | a memory address | the actual value ~ a register name only ~ an offset | Addressing. | Address.
+P Indirect addressing means the operand… | holds the address of the address | is the value ~ is a register ~ is ignored | Addressing. | Pointer.
+P Indexed addressing adds the operand to the… | index register | accumulator only ~ program counter ~ stack | Addressing. | Arrays.
+P The accumulator stores… | intermediate results of calculations | the next instruction address ~ the current instruction ~ cache data | Registers. | ALU results.
+P LDA in assembly means… | load a value into the accumulator | logical delete ~ loop ~ link data | Assembly. | Load.
+P STA in assembly means… | store the accumulator value in memory | start ~ stop ~ subtract | Assembly. | Store.
+P A multi-core processor can… | run multiple instructions simultaneously | only run one process ~ store more data ~ replace RAM | Performance. | Parallel.
+P A GPU is designed for… | parallel processing of many simple tasks | single complex tasks ~ storing files ~ networking only | Processors. | Graphics.
+Q BRZ branches when… | the accumulator is zero | always ~ the value is positive ~ the value is negative | Conditional branch.
+Q Pipelining can be disrupted by… | branch instructions | more RAM ~ larger caches ~ faster clocks | Pipeline flush.
+Q The fetch stage copies the PC value to the… | MAR | MDR ~ CIR ~ ALU | Address first.
+Q Logical shift left by 1 is equivalent to… | multiplying by 2 | dividing by 2 ~ adding 1 ~ negating | Binary shift.
+Q Logical shift right by 1 is equivalent to… | integer division by 2 | multiplying by 2 ~ adding 2 ~ squaring | Binary shift.
+Q AND with 00001111 is used to… | mask the upper four bits | set all bits ~ invert bits ~ shift bits | Bit masking.
+Q The control unit… | coordinates the fetch–decode–execute cycle | performs arithmetic ~ stores files ~ displays images | Directs operations.
+Q The address bus is… | unidirectional | bidirectional ~ unused ~ wireless | CPU to memory.
+# floating-point-and-binary-arithmetic
+P A normalised negative mantissa begins… | 1.0 | 0.1 ~ 0.0 ~ 1.1 | Normalisation. | Two's complement.
+P More mantissa bits increases… | precision | range ~ speed ~ file size only | Floating point. | Accuracy.
+P Two's complement of 00000101 (−5) is… | 11111011 | 10000101 ~ 11111010 ~ 00000101 | Negatives. | Invert and add 1.
+P 0110 + 0011 in binary is… | 1001 | 1000 ~ 0111 ~ 1010 | Addition. | 6 + 3.
+P Overflow occurs when… | a result is too large for the available bits | a number is negative ~ the result is zero ~ bits are unused | Errors. | Too big.
+P The range of 8-bit two's complement is… | −128 to 127 | 0 to 255 ~ −127 to 128 ~ −255 to 255 | Two's complement. | Range.
+P Absolute error = | |actual − stored value| | actual ÷ stored ~ stored × actual ~ actual + stored | Errors. | Difference.
+P Relative error = | absolute error ÷ actual value | actual ÷ absolute ~ absolute × actual ~ absolute + actual | Errors. | Proportion.
+P Fixed point binary has… | a binary point in a fixed position | a moving point ~ no fractional part ever ~ an exponent | Representation. | Fixed.
+P Binary 0.11 equals… | 0.75 | 0.11 ~ 0.5 ~ 0.25 | Fractions. | ½ + ¼.
+Q Floating point separates a number into… | mantissa and exponent | sign and colour ~ key and value ~ pixels | Scientific notation.
+Q Binary 0.01 equals… | 0.25 | 0.5 ~ 0.01 ~ 0.125 | ¼.
+Q Two's complement 11111111 is… | −1 | 255 ~ −127 ~ 0 | All ones.
+Q Normalisation maximises… | precision | range ~ speed ~ storage used | Uses all mantissa bits.
+Q 1101 − 0110 in binary is… | 0111 | 0101 ~ 1011 ~ 0011 | 13 − 6 = 7.
+Q Binary 0111 × 10 (shift left once) gives… | 1110 | 0011 ~ 1111 ~ 0111 | 7 × 2.
+Q The sign bit in two's complement… | has a negative place value | is always 0 ~ is ignored ~ holds the exponent | MSB negative.
+Q Underflow in floating point means… | the number is too close to zero to represent | too big to store ~ negative ~ exact | Too small.
+# boolean-algebra-and-karnaugh-maps
+P A · 1 = | A | 1 ~ 0 ~ ¬A | Identity law. | AND with 1.
+P A + 0 = | A | 0 ~ 1 ~ ¬A | Identity law. | OR with 0.
+P A · ¬A = | 0 | 1 ~ A ~ ¬A | Complement law. | Never both.
+P A + ¬A = | 1 | 0 ~ A ~ ¬A | Complement law. | Always one.
+P ¬(A · B) = | ¬A + ¬B | ¬A · ¬B ~ A + B ~ A · B | De Morgan. | NAND.
+P ¬¬A = | A | ¬A ~ 0 ~ 1 | Double negation. | Cancels.
+P A half adder has outputs… | sum and carry | sum only ~ carry only ~ three bits | Adders. | Two outputs.
+P In a half adder, the carry is… | A AND B | A OR B ~ A XOR B ~ NOT A | Adders. | Both 1.
+P In a half adder, the sum is… | A XOR B | A AND B ~ A OR B ~ NOT B | Adders. | Differ.
+P K-map groups should be… | as large as possible | as small as possible ~ diagonal ~ odd-sized | K-maps. | Simplify most.
+Q A · A = | A | 1 ~ 0 ~ ¬A | Idempotent law.
+Q A + 1 = | 1 | A ~ 0 ~ ¬A | Annulment law.
+Q A · (B + C) expands to… | A · B + A · C | A + B · C ~ A · B · C ~ (A + B) · C | Distributive law.
+Q K-maps use Gray code so that… | adjacent cells differ by one bit | all cells are equal ~ cells are random ~ no grouping works | Adjacency.
+Q K-map groups can wrap around… | the edges | only the centre ~ never ~ diagonally only | Toroidal.
+Q Flip-flops are used to… | store one bit | add numbers ~ invert signals only ~ display text | Memory element.
+Q A full adder has inputs A, B and… | carry in | sum ~ clock ~ reset | Three inputs.
+Q NAND gates are called universal because they… | can build any other gate | are fastest ~ are cheapest only ~ never fail | Universal.
+# operating-systems-and-memory-management
+P Paging splits memory into… | fixed-size pages | variable-size segments ~ files ~ caches | Memory. | Equal blocks.
+P Segmentation splits memory into… | variable-size logical blocks | fixed pages ~ registers ~ clusters | Memory. | Logical.
+P Disk thrashing occurs when… | too much time is spent swapping pages | the CPU overheats ~ a file is deleted ~ RAM is empty | Virtual memory. | Swapping.
+P First come first served scheduling… | runs processes in arrival order | prioritises short jobs ~ uses time slices ~ is random | Scheduling. | FCFS.
+P Multi-level feedback queues… | move processes between priority queues | use one queue ~ ignore priorities ~ stop all processes | Scheduling. | Adaptive.
+P An interrupt service routine… | handles an interrupt | starts the computer ~ compiles code ~ deletes files | Interrupts. | ISR.
+P The OS provides… | memory, process and file management | only games ~ only word processing ~ only internet | OS roles. | Management.
+P A device driver… | lets the OS communicate with hardware | compiles programs ~ stores passwords ~ prints only | Drivers. | Translation.
+P The BIOS… | starts the computer and loads the OS | edits documents ~ manages networks only ~ runs apps | Boot. | Firmware.
+P A real-time OS… | responds within guaranteed times | is always slow ~ runs only games ~ has no scheduler | OS types. | Deadlines.
+Q Shortest remaining time scheduling picks… | the process closest to finishing | the oldest process ~ a random process ~ the largest process | Pre-emptive SJF.
+Q Interrupts are checked… | at the end of each fetch–execute cycle | only at start-up ~ never ~ once per day | Cycle check.
+Q A distributed OS… | runs across several computers as one system | runs on one chip only ~ has no networking ~ is single-user | OS types.
+Q An embedded OS is used in… | dedicated devices like washing machines | supercomputers only ~ web servers only ~ none | Specialised.
+Q Virtual memory is slower than RAM because… | disk access is slower | disks are smaller ~ RAM is volatile ~ caches are full | Storage speed.
+Q A multi-user OS… | allows several users to share resources | allows only one user ~ has no security ~ cannot multitask | OS types.
+Q Higher-priority interrupts can… | interrupt lower-priority ISRs | never be handled ~ be ignored always ~ delete processes | Priority.
+Q The stack stores register contents when… | an interrupt occurs | the program ends ~ files open ~ RAM is full | Saving state.
+# compilers-interpreters-and-the-stages-of-compilation
+P Lexical analysis removes… | whitespace and comments | variables ~ functions ~ all code | Stages. | Tokens.
+P The symbol table stores… | identifiers and their details | images ~ compiled code only ~ user passwords | Stages. | Identifiers.
+P Syntax analysis builds… | an abstract syntax tree | machine code directly ~ a hash table ~ a GUI | Stages. | Parse tree.
+P Code generation produces… | object code | source code ~ comments ~ tokens | Stages. | Machine code.
+P Static linking copies libraries… | into the executable | at run time ~ never ~ to the cloud | Linking. | Larger file.
+P A linker… | combines object files and libraries | translates source code ~ removes comments ~ runs code | Tools. | Combines.
+P A loader… | places the program in memory | translates code ~ edits code ~ tests code | Tools. | Memory.
+P An interpreter is useful for… | debugging during development | distributing secret code ~ fastest execution ~ creating executables | Translators. | Line by line.
+P Compiled code runs… | faster than interpreted code | slower than interpreted code ~ only once ~ without hardware | Translators. | Native.
+P Intermediate code can be… | run on different platforms by a virtual machine | read by humans only ~ run only on one CPU ~ ignored | Portability. | Bytecode.
+Q Semantic analysis checks… | meaning, such as type compatibility | spelling of comments ~ formatting ~ file size | Meaning.
+Q A library is… | pre-written, reusable code | a type of error ~ a compiler stage ~ a hardware device | Reuse.
+Q A syntax error is detected during… | compilation | execution only ~ testing only ~ linking only | Grammar check.
+Q A logic error causes… | incorrect output without crashing | a compile failure ~ a syntax message ~ no output always | Wrong result.
+Q A run-time error occurs… | while the program is running | during lexical analysis ~ while typing ~ when compiling | E.g. divide by zero.
+Q Compiled executables hide… | the source code | the output ~ the user ~ the hardware | Protects code.
+Q Optimisation aims to make code… | faster or smaller | longer ~ more readable only ~ slower | Efficiency.
+Q An IDE provides… | an editor, debugger and translator tools | only a compiler ~ only a database ~ hardware | Development environment.
+# programming-paradigms
+P Procedural programming uses… | a sequence of instructions and subroutines | only objects ~ only rules ~ only functions without state | Paradigms. | Steps.
+P Prolog is an example of… | logic (declarative) programming | procedural programming ~ OOP ~ assembly | Paradigms. | Facts and rules.
+P Functional programming treats functions as… | first-class objects | errors ~ variables only ~ hardware | Functional. | First-class.
+P map(lambda x: x * 2, [1, 2, 3]) gives… | [2, 4, 6] | [1, 2, 3] ~ [3, 4, 5] ~ 6 | Functional. | Apply to each.
+P reduce(lambda a, b: a + b, [1, 2, 3, 4]) gives… | 10 | [1, 2, 3, 4] ~ 24 ~ 4 | Functional. | Fold.
+P Immutability means data… | cannot be changed after creation | can always be changed ~ is deleted ~ is global | Functional. | Fixed.
+P Encapsulation in OOP means… | bundling data with methods that act on it | copying classes ~ removing data ~ using loops | OOP. | Bundle.
+P Inheritance lets a subclass… | reuse attributes and methods of a superclass | delete its parent ~ have no methods ~ be global | OOP. | Is-a.
+P Declarative programming says… | what result is wanted, not how | exactly how to compute ~ only loops ~ only assembly | Paradigms. | What not how.
+P Function composition combines… | functions so output of one feeds another | two classes ~ two variables ~ two loops | Functional. | f ∘ g.
+Q The head of [4, 5, 6] is… | 4 | [5, 6] ~ 6 ~ 3 | First element.
+Q The tail of [4, 5, 6] is… | [5, 6] | 4 ~ 6 ~ [4, 5] | Rest of list.
+Q Partial function application means… | fixing some arguments to make a new function | calling with no arguments ~ deleting arguments ~ using global variables | Fewer arguments.
+Q Object-oriented programming models a system as… | interacting objects | a single list ~ a set of rules only ~ machine code | Objects.
+Q A class diagram shows… | classes, attributes, methods and relationships | only data flow ~ only network links ~ hardware | UML.
+Q An abstract class… | cannot be instantiated directly | must be instantiated ~ has no methods ~ is a variable | Template.
+Q An interface defines… | methods a class must implement | an object's data values ~ a database ~ a loop | Contract.
+Q Side effects in functions include… | changing global variables | returning a value ~ taking parameters ~ being called | State changes.
+# recursion
+P A recursive subroutine… | calls itself | never ends ~ cannot have parameters ~ is a loop | Definition. | Self-call.
+P The base case… | stops the recursion | starts the recursion ~ repeats forever ~ is optional always | Base case. | Termination.
+P factorial(4) = | 24 | 16 ~ 10 ~ 12 | Factorial. | 4 × 3 × 2 × 1.
+P Recursion uses more memory than iteration because of… | stack frames for each call | fewer variables ~ the heap only ~ no memory | Comparison. | Call stack.
+P Memoisation stores… | results of previous calls | the source code ~ only the base case ~ nothing | Optimisation. | Cache.
+P Tail recursion is when… | the recursive call is the last action | the call is first ~ there is no base case ~ two calls are made | Types. | Last step.
+P Binary search can be written… | recursively or iteratively | only iteratively ~ only recursively ~ never | Algorithms. | Both.
+P Each recursive call should… | move closer to the base case | move further away ~ stay the same ~ restart | Design. | Progress.
+P The Towers of Hanoi with n discs needs… | 2ⁿ − 1 moves | n moves ~ n² moves ~ 2n moves | Classic. | Exponential.
+P A recursive function returns values… | as the call stack unwinds | before any calls ~ only at the start ~ never | Tracing. | Unwinding.
+Q factorial(5) = | 120 | 25 ~ 60 ~ 15 | 5 × 4 × 3 × 2 × 1.
+Q fib(6) with fib(1) = fib(2) = 1 is… | 8 | 6 ~ 13 ~ 5 | 1, 1, 2, 3, 5, 8.
+Q power(2, 3) where power(b, e) = b × power(b, e − 1), power(b, 0) = 1, is… | 8 | 6 ~ 9 ~ 5 | 2 × 2 × 2.
+Q Iteration is often preferred when… | memory is limited | code must be elegant ~ the problem is a tree ~ there is no loop | Less stack use.
+Q Recursion is natural for… | traversing trees | adding two numbers ~ printing one line ~ reading one key | Self-similar structures.
+Q Towers of Hanoi with 3 discs needs… | 7 moves | 3 moves ~ 9 moves ~ 8 moves | 2³ − 1.
+Q countdown(n) prints n then calls countdown(n − 1) until 0. countdown(3) prints… | 3, 2, 1 | 1, 2, 3 ~ 3 only ~ 0, 1, 2, 3 | Order of calls.
+Q Each call's local variables are stored in… | its own stack frame | one shared global ~ the heap only ~ the disk | Separate frames.
+# abstract-data-types-linked-lists-stacks-and-queues
+P Adding an item to a stack is… | push | pop ~ enqueue ~ dequeue | Stacks. | Push.
+P Adding an item to a queue is… | enqueue | push ~ pop ~ peek | Queues. | Enqueue.
+P Removing an item from a queue is… | dequeue | enqueue ~ push ~ insert | Queues. | Dequeue.
+P A linked list node stores data and… | a pointer to the next node | an index ~ a hash ~ a key only | Linked lists. | Pointer.
+P The end of a linked list is marked by… | a null pointer | a zero value ~ the first node ~ a loop | Linked lists. | Null.
+P A circular queue reuses… | empty spaces at the front | the stack ~ only the rear ~ no spaces | Circular queues. | Wrap around.
+P A linear queue can waste space because… | freed front positions are not reused | it is too fast ~ pointers are null ~ it has no rear | Queues. | Unused.
+P Stacks are used for… | undo operations and function calls | print queues ~ CPU scheduling only ~ hashing | Uses. | LIFO.
+P Queues are used for… | print jobs and keyboard buffers | undo ~ recursion ~ expression reversal | Uses. | FIFO.
+P A stack pointer indicates… | the top of the stack | the bottom always ~ the queue rear ~ the heap | Stacks. | Top.
+Q A linked list's start is held by a… | head pointer | tail value ~ null ~ index | Start pointer.
+Q Deleting a node from a linked list means… | changing the previous node's pointer | moving all elements ~ resizing an array ~ sorting | Bypass node.
+Q A doubly linked list has pointers to… | the next and previous nodes | only the next node ~ only the head ~ no nodes | Two-way.
+Q In a circular queue, full occurs when… | the count equals the maximum size | the front is 0 ~ rear is 0 ~ there are no items | Size check.
+Q An ADT is defined by… | its operations, not its implementation | its memory location ~ its language ~ its compiler | Abstraction.
+Q A priority queue with equal priorities serves items… | in arrival order | randomly ~ in reverse ~ alphabetically | FIFO tiebreak.
+Q Reversing a string is easily done with a… | stack | queue ~ hash table ~ tree | Push then pop.
+Q Evaluating RPN uses a… | stack | queue ~ linked list only ~ graph | Operands pushed.
+# trees-and-graphs
+P Pre-order traversal visits… | root, left, right | left, root, right ~ left, right, root ~ right, root, left | Traversals. | Root first.
+P Post-order traversal visits… | left, right, root | root, left, right ~ left, root, right ~ root, right, left | Traversals. | Root last.
+P The root of a tree is… | the top node with no parent | a node with no children ~ any node ~ the last node | Trees. | Top.
+P A binary search tree stores smaller values… | to the left | to the right ~ at the root only ~ randomly | BST. | Left smaller.
+P An adjacency matrix suits… | dense graphs | sparse graphs ~ no graphs ~ trees only | Representation. | Many edges.
+P An undirected graph has… | edges without direction | arrows on edges ~ no edges ~ one vertex | Graphs. | Two-way.
+P A tree is a graph that is… | connected with no cycles | disconnected ~ full of cycles ~ always weighted | Trees. | Acyclic.
+P Depth-first search explores… | as far as possible along each branch first | neighbours level by level ~ randomly ~ only the root | Searching. | Deep.
+P Post-order traversal can be used to… | delete a tree | sort numbers only ~ search a hash ~ add edges | Uses. | Children first.
+P An adjacency list stores… | each vertex's neighbours | a full matrix ~ only weights ~ a stack | Representation. | Lists.
+Q Inserting 5, 3, 8 into an empty BST makes the root… | 5 | 3 ~ 8 ~ none | First inserted.
+Q In a BST with root 5, the value 8 goes… | to the right | to the left ~ at the root ~ nowhere | Larger values right.
+Q Pre-order traversal can be used to… | copy a tree | sort data ~ delete nodes last ~ count edges only | Root first.
+Q A cycle in a graph is… | a path that returns to its start | an edge to nowhere ~ a leaf ~ a weight | Loop path.
+Q Graphs can model… | social and road networks | only lists ~ only stacks ~ single values | Relationships.
+Q The height of a balanced BST with n nodes is about… | log₂ n | n ~ n² ~ 1 | Balanced.
+Q A connected graph means… | every vertex can be reached from every other | there are no edges ~ edges are directed ~ there is one vertex | Reachability.
+Q A degree of a vertex is… | the number of edges connected to it | its weight ~ its depth ~ its value | Edges per vertex.
+# hash-tables-and-dictionaries
+P A hash function maps a key to… | an index | a sorted list ~ a password ~ a tree | Hashing. | Index.
+P A good hash function… | spreads keys evenly | puts all keys in one place ~ is slow ~ always collides | Hashing. | Uniform.
+P Rehashing is… | creating a larger table and reinserting keys | deleting the table ~ sorting keys ~ encrypting keys | Hashing. | Resize.
+P The load factor is… | items stored ÷ table size | table size ÷ items ~ number of collisions ~ key length | Hashing. | Fullness.
+P A dictionary stores… | key–value pairs | only values ~ only keys ~ sorted arrays | Dictionaries. | Pairs.
+P key MOD 10 for key 47 gives index… | 7 | 4 ~ 47 ~ 0 | Hashing. | Remainder.
+P Looking up a missing key in a dictionary may… | raise an error or return a default | always return 0 ~ delete the table ~ sort keys | Dictionaries. | Missing.
+P Hash tables are useful because they give… | fast lookup | sorted output ~ guaranteed no collisions ~ low memory always | Uses. | Speed.
+P Quadratic probing checks… | positions at increasing square distances | the next slot only ~ random slots ~ no slots | Collisions. | 1, 4, 9.
+P Clustering is a problem in… | linear probing | chaining ~ dictionaries ~ trees | Collisions. | Groups.
+Q Worst-case lookup in a hash table is… | O(n) | O(1) ~ O(log n) ~ O(n²) | All collide.
+Q Dictionaries are also called… | associative arrays | linked lists ~ queues ~ stacks | Key-based.
+Q A hashed password cannot easily be… | reversed | stored ~ compared ~ salted | One-way.
+Q A salt is added to passwords to… | make identical passwords hash differently | speed up hashing ~ compress them ~ remove them | Defends rainbow tables.
+Q key MOD 7 for key 30 gives index… | 2 | 4 ~ 3 ~ 30 | 30 = 4 × 7 + 2.
+Q Removing an item in open addressing may need… | a tombstone marker | a stack ~ a new table always ~ nothing | Avoid breaking probes.
+Q Keys in a dictionary must be… | unique | sorted ~ numbers only ~ duplicated | One value per key.
+Q A high load factor increases… | collisions | speed ~ free space ~ security | Fuller table.
+# algorithm-complexity-and-big-o
+P Linear search complexity is… | O(n) | O(1) ~ O(log n) ~ O(n²) | Complexity. | Each item.
+P Merge sort complexity is… | O(n log n) | O(n²) ~ O(n) ~ O(log n) | Complexity. | Divide and merge.
+P Nested loops over n items usually give… | O(n²) | O(n) ~ O(log n) ~ O(1) | Complexity. | Quadratic.
+P Exponential complexity is… | O(2ⁿ) | O(n²) ~ O(n) ~ O(log n) | Complexity. | Doubling.
+P Space complexity measures… | memory used | time taken ~ lines of code ~ CPU temperature | Complexity. | Memory.
+P Logarithmic time grows… | very slowly as n increases | faster than linear ~ exponentially ~ not at all | Complexity. | log n.
+P O(1) means… | constant time | linear time ~ quadratic time ~ exponential time | Complexity. | Fixed.
+P Big O shows the… | worst-case growth | exact time ~ best case only ~ number of lines | Notation. | Upper bound.
+P Doubling n for an O(n²) algorithm makes time about… | 4 times longer | 2 times longer ~ the same ~ 8 times longer | Scaling. | 2² = 4.
+P Constants are dropped in Big O because… | they matter little for large n | they are always zero ~ they are negative ~ they are unknown | Notation. | Dominant term.
+Q Factorial complexity is… | O(n!) | O(n²) ~ O(2ⁿ) ~ O(n) | Permutations.
+Q O(n log n + n) simplifies to… | O(n log n) | O(n) ~ O(log n) ~ O(n²) | Dominant term.
+Q Bubble sort best case with an early-exit flag is… | O(n) | O(n²) ~ O(log n) ~ O(1) | Already sorted.
+Q Insertion sort worst case is… | O(n²) | O(n) ~ O(n log n) ~ O(log n) | Reverse order.
+Q Doubling n for an O(n) algorithm makes time about… | 2 times longer | 4 times longer ~ the same ~ 8 times longer | Linear.
+Q Which grows fastest? | O(2ⁿ) | O(n²) ~ O(n log n) ~ O(n) | Exponential.
+Q Polynomial time includes… | O(n³) | O(2ⁿ) ~ O(n!) ~ O(nⁿ) | n to a constant power.
+Q A heuristic gives… | a good enough solution quickly | the perfect solution always ~ no solution ~ a slower result | Approximation.
+# graph-algorithms-shortest-paths
+P Dijkstra's algorithm finds… | the shortest path from a source to all nodes | the longest path ~ a minimum spanning tree ~ cycles | Dijkstra. | Shortest paths.
+P Dijkstra's algorithm visits next the node with… | the smallest tentative distance | the largest distance ~ the most edges ~ random choice | Dijkstra. | Greedy.
+P The source node starts with distance… | 0 | infinity ~ 1 ~ −1 | Initialisation. | Zero.
+P In A*, g(n) is… | the cost from the start to n | the estimated cost to goal ~ total cost ~ number of nodes | A*. | Actual.
+P In A*, h(n) is… | the estimated cost from n to the goal | cost from start ~ node degree ~ the weight | A*. | Heuristic.
+P A* is often faster than Dijkstra because it… | uses a heuristic to guide the search | ignores weights ~ checks every node ~ uses no queue | A*. | Directed.
+P Dijkstra's uses a… | priority queue | stack ~ hash table only ~ circular queue | Data structures. | Min-priority.
+P Straight-line distance is a common heuristic for… | map routing | sorting ~ hashing ~ compression | Heuristics. | Euclidean.
+P Relaxing an edge means… | updating a node's distance if a shorter path is found | deleting it ~ doubling its weight ~ ignoring it | Dijkstra. | Update.
+P Once Dijkstra marks a node as visited, its distance is… | final | temporary ~ infinite ~ reset later | Dijkstra. | Settled.
+Q A→B = 4, A→C = 1, C→B = 2. The shortest distance from A to B is… | 3 | 4 ~ 6 ~ 1 | Via C: 1 + 2.
+Q Dijkstra's algorithm can fail with… | negative edge weights | positive weights ~ undirected graphs ~ small graphs | Wrong results.
+Q A* with h(n) = 0 behaves like… | Dijkstra's algorithm | depth-first search ~ bubble sort ~ binary search | No guidance.
+Q An inadmissible heuristic may… | give a non-optimal path | always find the best path ~ stop working completely ~ ignore the goal | Overestimates.
+Q Satnavs typically use… | A* or variants of Dijkstra | bubble sort ~ binary search ~ hashing only | Routing.
+Q The output of Dijkstra's algorithm can include… | the previous node for each vertex to rebuild paths | sorted names ~ a hash table ~ compiled code | Path tracking.
+Q A→B = 2, B→D = 5, A→D = 9. The shortest distance from A to D is… | 7 | 9 ~ 2 ~ 5 | Via B.
+Q Dijkstra's time with a simple array is… | O(V²) | O(1) ~ O(log V) ~ O(2ⱽ) | Scan for min each time.
+# finite-state-machines-and-regular-expressions
+P The regex x|y|z matches… | x, y or z | xyz only ~ none of them ~ x only | Regex. | Alternation.
+P The regex (ab)+ matches… | ab, abab, ababab… | the empty string ~ a only ~ ba | Regex. | One or more groups.
+P A Moore machine produces output on… | states | transitions ~ inputs only ~ nothing | Machines. | State-based.
+P An FSM accepting state is shown by… | a double circle | a single circle ~ a square ~ an arrow | Diagrams. | Accepting.
+P A state transition table lists… | current state, input and next state | only outputs ~ variables ~ compiled code | FSM. | Table.
+P In BNF, the vertical bar symbol means… | or | and ~ not ~ equals | BNF. | Alternatives.
+P Syntax diagrams represent… | grammar rules visually | network topologies ~ memory ~ hardware | Grammar. | Railroad diagrams.
+P BNF can define… | recursive rules | only finite lists ~ images ~ hardware | BNF. | Recursion.
+P The regex [a-z] matches… | one lowercase letter | any digit ~ uppercase only ~ a word | Regex. | Range.
+P An FSM has no… | memory beyond its current state | states ~ transitions ~ inputs | Limitations. | Finite.
+Q The regex b? matches… | zero or one b | one or more b ~ only bb ~ none | Optional.
+Q The regex a(b|c) matches… | ab or ac | abc only ~ a only ~ bc | Grouped alternation.
+Q A language like aⁿbⁿ cannot be recognised by an FSM because it needs… | unbounded memory | more states than one ~ inputs ~ outputs | Counting.
+Q The regex ^cat matches "cat"… | at the start of a string | at the end only ~ anywhere reversed ~ nowhere | Anchor.
+Q An FSM that ends in a non-accepting state… | rejects the input | accepts the input ~ crashes ~ loops forever | Rejection.
+Q <digit> ::= 0|1|2|3|4|5|6|7|8|9 defines… | a single digit | any integer ~ a letter ~ an empty string | Terminal choices.
+Q Defining <integer> as a <digit> or a <digit> followed by an <integer> shows… | recursion in BNF | a loop in assembly ~ a regex ~ an FSM error | Self-reference.
+Q Regular expressions are used in… | validating input like email formats | CPU scheduling ~ storing files ~ hardware design only | Pattern matching.
+# turing-machines-and-computability
+P A Turing machine's head can… | read, write and move one cell left or right | only read ~ jump anywhere ~ only write | Turing. | Head.
+P A transition function defines… | what to write, where to move and the next state | the tape length ~ the input only ~ the halting time | Turing. | Rules.
+P A Turing machine halts when… | it reaches a halting state | the tape ends ~ it reads a 1 ~ it moves left | Turing. | Halt state.
+P The Church–Turing thesis says… | anything computable can be computed by a Turing machine | all problems are solvable ~ computers are infinite ~ TMs are slow | Theory. | Computability.
+P Turing machines model… | the limits of what can be computed | computer graphics ~ network speed ~ memory prices | Theory. | Abstract.
+P A blank symbol on the tape represents… | an empty cell | the end of computation ~ an error ~ a 1 | Tape. | Blank.
+P Some problems are undecidable because… | no algorithm can solve all instances | computers are too slow ~ memory is small ~ code has bugs | Limits. | Impossible.
+P A state transition diagram for a TM shows… | states and labelled transitions | network nodes ~ memory blocks ~ database tables | Diagrams. | Labels.
+P Turing machines are more powerful than FSMs because they have… | unlimited memory on the tape | more inputs ~ faster processors ~ fewer states | Comparison. | Tape.
+P Abstraction in a Turing machine means it… | ignores physical details of real computers | is a real device ~ has a GPU ~ uses Wi-Fi | Thinking. | Model.
+Q A UTM reads… | a description of another machine and its input | only binary images ~ nothing ~ only the halting state | Stored-program idea.
+Q The halting problem asks whether… | a program will finish for a given input | a program is fast ~ a computer is on ~ code compiles | Halts or not.
+Q A problem that is decidable… | has an algorithm that always gives a yes or no | can never be answered ~ needs infinite time ~ is intractable | Decision procedure.
+Q Turing introduced his machine in… | 1936 | 1950 ~ 1912 ~ 1984 | "On Computable Numbers".
+Q A Turing machine's state register stores… | the current state | the whole tape ~ the input size ~ the output | One state.
+Q Proving the halting problem undecidable uses… | proof by contradiction | trial and error ~ simulation ~ hashing | Self-reference.
+Q The stored-program concept was inspired by… | the universal Turing machine | the abacus ~ the telegraph ~ the printing press | UTM.
+Q A Turing machine that adds 1 to a binary number moves to the… | rightmost digit first | leftmost digit only ~ middle ~ blank cell left of the number | Carry from the right.
+# encryption-and-network-security
+P The Caesar cipher… | shifts each letter by a fixed amount | uses two keys ~ is unbreakable ~ hashes text | Ciphers. | Substitution.
+P The Caesar cipher is easily broken by… | frequency analysis or trying all 25 shifts | quantum computers only ~ nothing ~ firewalls | Ciphers. | Weak.
+P RSA is… | an asymmetric encryption algorithm | a symmetric cipher ~ a hash function ~ a compression method | Algorithms. | Public key.
+P In asymmetric encryption, data encrypted with the public key is decrypted with the… | private key | public key ~ any key ~ no key | Keys. | Private.
+P A digital signature is verified with the sender's… | public key | private key ~ password ~ hash table | Signatures. | Public.
+P A digital certificate links… | a public key to an identity | two passwords ~ a hash to a file ~ an IP to a MAC | Certificates. | Identity.
+P SQL injection is prevented by… | parameterised queries and input validation | bigger servers ~ faster CPUs ~ more RAM | Threats. | Sanitise input.
+P A brute-force attack… | tries all possible keys or passwords | floods a network ~ tricks users ~ deletes files | Threats. | Exhaustive.
+P Hashing differs from encryption because it is… | one-way | reversible ~ symmetric ~ slow always | Hashing. | Not decryptable.
+P A proxy server can… | hide internal IP addresses and filter requests | store passwords ~ compile code ~ power devices | Security. | Intermediary.
+Q The Vernam cipher key must be… | random, as long as the message, and used once | short and reusable ~ public ~ predictable | One-time pad.
+Q Symmetric encryption's main problem is… | securely sharing the key | being too slow always ~ needing two keys ~ being irreversible | Key distribution.
+Q A man-in-the-middle attack… | intercepts communication between two parties | floods servers ~ guesses passwords ~ installs drivers | Interception.
+Q Two-factor authentication uses… | two different types of evidence | two passwords ~ one PIN twice ~ two usernames | Something you know and have.
+Q Penetration testing… | simulates attacks to find weaknesses | encrypts data ~ backs up files ~ installs software | Ethical hacking.
+Q SSL/TLS secures… | data in transit between browser and server | data on paper ~ hard drive hardware ~ RAM speed | HTTPS.
+Q A worm differs from a virus because it… | spreads without a host file | needs a host file ~ is harmless ~ only deletes files | Self-replicating.
+Q Encrypting a hash with a private key creates a… | digital signature | certificate authority ~ firewall rule ~ public key | Signing.
+# web-technologies-and-search-engines
+P HTML is used to… | structure web page content | style pages ~ run server code ~ store data | Web. | Structure.
+P CSS is used to… | style web pages | structure content ~ query databases ~ send email | Web. | Presentation.
+P JavaScript in the browser runs… | client-side | only on the server ~ in the database ~ in the router | Web. | Interactivity.
+P The HTTP method to send form data that creates a resource is… | POST | GET ~ DELETE ~ HEAD | HTTP. | Submit.
+P A REST API uses… | HTTP methods on resources | only email ~ FTP only ~ no URLs | APIs. | Stateless.
+P Server-side processing is used for… | database access and security checks | animations only ~ styling ~ font loading | Client–server. | Server.
+P Client-side validation… | gives fast feedback but is not secure alone | replaces server checks ~ is impossible ~ stores passwords | Validation. | Both needed.
+P PageRank ranks pages by… | the number and quality of incoming links | page length ~ font size ~ server speed | Search. | Links.
+P An index in a search engine stores… | words and the pages they appear on | only images ~ passwords ~ IP addresses only | Search. | Inverted index.
+P Lossy compression… | permanently removes some data | keeps all data ~ encrypts data ~ adds data | Compression. | e.g. JPEG.
+Q Lossless compression… | allows the original to be fully restored | removes data permanently ~ only works on audio ~ makes files larger | e.g. PNG, ZIP.
+Q Dictionary coding replaces repeated patterns with… | references to a dictionary | random bits ~ encrypted text ~ blanks | Compression.
+Q Run-length encoding of AAAABB is… | 4A2B | A4B2B ~ AB42 ~ 6AB | Count then character.
+Q A web server… | responds to HTTP requests | edits images ~ prints pages ~ assigns IPs | Serves pages.
+Q Cookies are used to… | store small amounts of data in the browser | speed up the CPU ~ encrypt disks ~ compile JavaScript | State on client.
+Q XML and JSON are both used for… | exchanging structured data | styling pages ~ compressing audio ~ routing packets | Data formats.
+Q The DOM represents a web page as… | a tree of objects | a flat list ~ a table only ~ a binary file | Document Object Model.
+Q A thin client relies on… | the server for most processing | local processing ~ no network ~ GPU only | Server-heavy.
+# legal-moral-and-ethical-issues-in-computing
+P The Nigeria Data Protection Act 2023 governs… | the processing of personal data | copyright only ~ hacking only ~ taxes | Law. | NDPA.
+P Unauthorised access to computer systems is covered by the… | Cybercrimes (Prohibition, Prevention, etc.) Act 2015 | Companies Act ~ Copyright Act only ~ Electoral Act | Law. | Cybercrime.
+P Copyright protects… | original creative and software works | ideas only ~ public data ~ hardware prices | Law. | Creators.
+P Open-source software… | allows users to view and modify the code | is always paid ~ hides source code ~ cannot be shared | Licensing. | Source available.
+P Proprietary software… | restricts access to source code | is always free ~ allows modification ~ has no licence | Licensing. | Closed.
+P Automation can lead to… | job losses in some roles and new jobs in others | no change at all ~ only more jobs ~ only fewer jobs | Social impact. | Mixed.
+P Surveillance raises concerns about… | privacy | speed ~ colour ~ battery life | Ethics. | Privacy.
+P E-waste should be… | recycled responsibly | burned openly ~ buried in rivers ~ exported illegally | Environment. | Safe disposal.
+P Data centres impact the environment through… | high energy use | low power use ~ no impact ~ planting trees | Environment. | Energy.
+P Informed consent means users… | understand and agree to how their data is used | have no choice ~ never see policies ~ pay a fee | Ethics. | Agreement.
+Q Algorithmic bias often comes from… | biased training data | fast processors ~ large screens ~ good design | Data reflects bias.
+Q Censorship of the internet can… | restrict access to information | increase free speech ~ speed up networks ~ improve batteries | Control.
+Q Software piracy is… | illegal copying or distribution of software | writing open-source code ~ buying licences ~ updating apps | Infringement.
+Q Explainable AI aims to… | make AI decisions understandable | hide how AI works ~ remove humans ~ speed up GPUs | Transparency.
+Q Facial recognition raises concerns about… | privacy and misidentification | battery life ~ screen size ~ typing speed | Surveillance ethics.
+Q A data controller must… | protect personal data and use it lawfully | sell data freely ~ ignore breaches ~ keep data forever | Responsibility.
+Q The right to be forgotten lets people… | request deletion of their personal data | delete other people's data ~ hide crimes ~ avoid all laws | Erasure.
+Q Green computing aims to… | reduce the environmental impact of technology | increase e-waste ~ use more energy ~ shorten device life | Sustainability.
