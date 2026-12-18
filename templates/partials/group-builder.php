@@ -4,7 +4,8 @@
  * category + Pro/Elite/Genius) with an optional TechKids course and Resource Hub item each; the group discount
  * (bil_group_discounts) is on the plans. Posts to /handlers/group-plan (op=build), which saves the group and opens
  * /group-plan?t=… to review and pay. A <details>, so it opens and closes without JavaScript; it starts closed (PL-082) until the
- * visitor opens it. group-plan.js adds rows.
+ * visitor opens it. PL-084: on tablets and up it is a tab fixed to the right edge of the screen (the social bar is on the
+ * left) and opens as a drawer from the right. group-plan.js adds rows.
  */
 declare(strict_types=1);
 

@@ -342,3 +342,65 @@ function cart_quote_lines(array $cart, string $courseLearner, int $months, array
     }
     return $lines === [] ? ['error' => t('billing.cart_empty')] : ['lines' => $lines];
 }
+
+// --- PL-084: the add-ons checklist on /pricing-v2 ---------------------------------------------------------------
+
+/**
+ * Everything that can go straight into the cart from the add-ons modal, grouped: TechKids courses (one-off fee),
+ * EdNet courses (3-month access) and Resource Hub items (one-off). Each row: key ("course:<slug>", "ednet:<slug>" or
+ * "resource:<slug>"), title, amount (minor units), note and whether it is already in the cart.
+ * @return array<string, list<array{key:string, title:string, amount:int, note:string, in:bool}>>
+ */
+function cart_addon_lists(): array
+{
+    $c = cart();
+    $inItems = array_map(fn ($x) => $x['kind'] . ':' . $x['ref'], $c['items']);
+    $out = ['techkids' => [], 'ednet' => [], 'resource' => []];
+    foreach (cart_course_catalogue() as $slug => $course) {
+        $out['techkids'][] = ['key' => "course:$slug", 'title' => (string) $course['title'], 'amount' => (int) $course['fee_minor'],
+            'note' => t('marketing.cart.one_off'), 'in' => in_array($slug, $c['courses'], true)];
+    }
+    foreach (cpd_price_list() as $slug => $course) {
+        $out['ednet'][] = ['key' => "ednet:$slug", 'title' => $course['title'], 'amount' => (int) $course['prices'][3],
+            'note' => t('marketing.cart.term', ['months' => 3]), 'in' => in_array("ednet:$slug", $inItems, true)];
+    }
+    foreach (rh_paid_items() as $slug => $r) {
+        $out['resource'][] = ['key' => "resource:$slug", 'title' => (string) $r['title'], 'amount' => (int) $r['price'],
+            'note' => t('marketing.cart.one_off'), 'in' => in_array("resource:$slug", $inItems, true)];
+    }
+    return $out;
+}
+
+/**
+ * Bring the cart in line with the add-ons checklist: each key in $shown is added when it is in $picked and removed
+ * when it is not. Keys are "course:<slug>", "ednet:<slug>" (3 months) or "resource:<slug>"; anything else is ignored.
+ * @param list<string> $shown
+ * @param list<string> $picked
+ * @return array{added:int, removed:int, failed:int}
+ */
+function cart_sync_addons(array $shown, array $picked): array
+{
+    $r = ['added' => 0, 'removed' => 0, 'failed' => 0];
+    $picked = array_flip(array_filter($picked, 'is_string'));
+    foreach (array_unique(array_filter($shown, 'is_string')) as $key) {
+        if (!preg_match('/^(course|ednet|resource):([a-z0-9-]{1,80})$/', $key, $m)) {
+            continue;
+        }
+        [, $kind, $ref] = $m;
+        $want = isset($picked[$key]);
+        $c = cart();
+        $has = $kind === 'course' ? in_array($ref, $c['courses'], true)
+            : array_filter($c['items'], fn ($x) => $x['kind'] === $kind && $x['ref'] === $ref) !== [];
+        if ($want === (bool) $has) {
+            continue;
+        }
+        if (!$want) {
+            $kind === 'course' ? cart_remove_course($ref) : cart_remove_item($kind, $ref);
+            $r['removed']++;
+            continue;
+        }
+        $ok = $kind === 'course' ? isset(cart_course_catalogue()[$ref]) && cart_add_course($ref) : cart_add_item($kind, $ref, $kind === 'ednet' ? 3 : 0);
+        $r[$ok ? 'added' : 'failed']++;
+    }
+    return $r;
+}

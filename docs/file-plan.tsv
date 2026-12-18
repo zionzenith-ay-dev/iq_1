@@ -1275,6 +1275,7 @@ public/learn/olympiad/contest.php	page	3	3.1	Live contest in secure mode
 public/learn/olympiad/index.php	page	3	3.1	The IQSkool Olympiad in MindGames: contests for my age division, results and certificates
 public/learn/reports.php	page	1	1.5	My study, MindGames and Olympiad reports
 public/learn/rewards.php	page	1	1.4	XP, coins, badges and leagues
+public/learn/progress.php	page	1	1.4	My progress hub: assignments, rewards, growth plan and reports
 public/learn/studymate/diagnostic.php	page	1	1.2	Adaptive placement test
 public/learn/studymate/helper.php	page	2	2.3	Self-hosted Socratic AI tutor (13+, guardian-enabled)
 public/learn/studymate/index.php	page	1	1.2	My subjects by level and progress
@@ -1942,6 +1943,7 @@ lang/en/studybox.php	lang	1	1.2	Copy for My Studybox
 public/admin/layout.php	page	0	0.5	Layout manager: switch the dashboard right sidebar per dashboard
 public/handlers/admin-layout.php	handler	0	0.5	Save the Layout manager
 public/assets/js/group-plan.js	js	0	0.6	Family & school builder: add rows, school name, sidebar on small screens
+public/assets/js/addons.js	js	0	0.6	Pricing add-ons checklist: each tick adds to or removes from the cart
 public/finance/transfer-accounts.php	page	0	0.9	USD transfer accounts (Grey, Cleva, bank) for group-plan invoices
 public/handlers/finance-transfer-account.php	handler	0	0.9	Save or switch a USD transfer account
 public/group-plan.php	page	0	0.9	Review a family or school group plan, link children, and pay or request a quote

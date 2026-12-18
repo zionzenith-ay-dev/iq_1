@@ -36,8 +36,8 @@ $tel = str_starts_with($digits, '0') ? '+234' . substr($digits, 1) : $digits;   
     <nav aria-label="<?= e(t('common.footer.services')) ?>">
       <h2 class="site-footer__heading"><?= e(t('common.footer.services')) ?></h2>
       <ul>
-        <li><a href="/get-a-tutor"><?= e(t('common.footer.etutor')) ?></a></li><li><a href="/ednet"><?= e(t('common.footer.ednet')) ?></a></li>
-        <li><a href="/olympiad"><?= e(t('common.modules.olympiad.name')) ?></a></li><li><a href="/ednet?tab=schools"><?= e(t('common.footer.schools')) ?></a></li>
+        <li><a href="/get-a-tutor"><?= e(t('common.footer.etutor')) ?></a></li>
+        <li><a href="/olympiad"><?= e(t('common.modules.olympiad.name')) ?></a></li>
         <li><a href="/ednet?tab=parents"><?= e(t('common.footer.parents')) ?></a></li><li><a href="/developers"><?= e(t('common.footer.developers')) ?></a></li>
         <li><a href="/ednet#specialists"><?= e(t('common.footer.specialists')) ?></a></li>
       </ul>
@@ -46,7 +46,7 @@ $tel = str_starts_with($digits, '0') ? '+234' . substr($digits, 1) : $digits;   
       <h2 class="site-footer__heading"><?= e(t('common.footer.company')) ?></h2>
       <ul>
         <li><a href="/about"><?= e(t('common.footer.about')) ?></a></li><li><a href="/how-it-works"><?= e(t('common.footer.how')) ?></a></li>
-        <li><a href="/pricing-v2"><?= e(t('common.nav.pricing')) ?></a></li><li><a href="/faq"><?= e(t('common.footer.faq')) ?></a></li>
+        <li><a href="/faq"><?= e(t('common.footer.faq')) ?></a></li>
         <li><a href="/careers"><?= e(t('common.footer.careers')) ?></a></li><li><a href="/learn/studybox?tab=forum"><?= e(t('common.footer.study_forum')) ?></a></li>
         <li><a href="/contact"><?= e(t('common.footer.contact')) ?></a></li>
       </ul>

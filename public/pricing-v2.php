@@ -10,6 +10,8 @@
  * PL-082: Elite is Recommended and Genius Special; the builder starts closed; a Super plan footnote (reserved, $250 a
  * year, every class category) under the plans; the add-ons are also in one modal with an accordion list.
  * PL-083: "Choose Super" adds plan.super to the cart (annual only: checkout offers 12 months alone).
+ * PL-084: Super is a column in the compare table; the add-ons modal is a checklist (each tick goes straight into the
+ * cart, addons.js → /handlers/cart action=addons); the Family & school builder is a tab fixed to the right edge.
  * Roles: public · Step 0.6 · Spec: docs/billing.md §1
  */
 declare(strict_types=1);
@@ -36,7 +38,7 @@ function pv2_prices(): array
     return $out;
 }
 
-public_page(['key' => 'pricing', 'title' => t('pricingv2.meta.title'), 'description' => t('pricingv2.meta.description'), 'js' => ['group-plan']],
+public_page(['key' => 'pricing', 'title' => t('pricingv2.meta.title'), 'description' => t('pricingv2.meta.description'), 'js' => ['group-plan', 'addons']],
     function (): void { $p = 'pricingv2'; $prices = pv2_prices(); $shop = cart_can_shop(); ?>
 <section class="section pv2"><div class="container container--wide">
   <div class="pv2-layout">
@@ -129,14 +131,15 @@ public_page(['key' => 'pricing', 'title' => t('pricingv2.meta.title'), 'descript
 
 <section class="section pv2-compare" aria-labelledby="pv2-compare"><div class="container">
   <div class="section-head section-head--center"><h2 id="pv2-compare"><?= e(t("$p.compare_title")) ?></h2><p><?= e(t("$p.compare_lead")) ?></p></div>
-  <div class="table-wrap pv2-table-wrap">
+  <div class="table-wrap pv2-table-wrap" tabindex="0" role="region" aria-label="<?= e(t('pricingv2.compare_title')) ?>">
     <table class="pv2-table">
       <thead><tr><th scope="col"><?= e(t("$p.feature")) ?></th>
-        <?php foreach (['free', 'pro', 'elite', 'genius'] as $code): ?><th scope="col"<?= $code === 'elite' ? ' class="is-rec"' : '' ?>><?= e(t("$p.plans.$code.name")) ?></th><?php endforeach; ?></tr></thead>
+        <?php foreach (['free', 'pro', 'elite', 'genius'] as $code): ?><th scope="col"<?= $code === 'elite' ? ' class="is-rec"' : '' ?>><?= e(t("$p.plans.$code.name")) ?></th><?php endforeach; ?>
+        <th scope="col" class="is-super"><?= e(t("$p.super.name")) ?> <small><?= e(t("$p.super.compare_note")) ?></small></th></tr></thead>
       <tbody>
       <?php foreach (t_list("$p.rows") as $row): ?>
         <tr><th scope="row"><?= e($row['label']) ?></th>
-          <?php foreach ($row['cells'] as $i => $c): ?><td<?= $i === 2 ? ' class="is-rec"' : '' ?>><?php if ($c === 'yes'): ?><span class="pv2-yes"><?= icon('check') ?><span class="visually-hidden"><?= e(t("$p.yes")) ?></span></span><?php elseif ($c === 'no'): ?><span class="pv2-no" aria-hidden="true">—</span><span class="visually-hidden"><?= e(t("$p.no")) ?></span><?php else: ?><?= e($c) ?><?php endif; ?></td><?php endforeach; ?></tr>
+          <?php foreach ($row['cells'] as $i => $c): ?><td<?= $i === 2 ? ' class="is-rec"' : ($i === 4 ? ' class="is-super"' : '') ?>><?php if ($c === 'yes'): ?><span class="pv2-yes"><?= icon('check') ?><span class="visually-hidden"><?= e(t("$p.yes")) ?></span></span><?php elseif ($c === 'no'): ?><span class="pv2-no" aria-hidden="true">—</span><span class="visually-hidden"><?= e(t("$p.no")) ?></span><?php else: ?><?= e($c) ?><?php endif; ?></td><?php endforeach; ?></tr>
       <?php endforeach; ?>
       </tbody>
     </table>
@@ -153,16 +156,40 @@ public_page(['key' => 'pricing', 'title' => t('pricingv2.meta.title'), 'descript
   </ul>
   <div class="pv2-addons__more">
     <?php view('partials/modal', ['id' => 'pv2-addons-modal', 'trigger' => t("$p.addons_open"), 'title' => t("$p.addons_modal_title"), 'variant' => 'primary',
-        'body' => function () use ($p): void { ?>
-      <div class="pv2-acc">
-        <p class="pv2-acc__lead"><?= e(t("$p.addons_lead")) ?></p>
-        <?php foreach (t_list("$p.addons") as $i => $a): ?>
-        <details class="pv2-acc__item" name="pv2-addon"<?= $i === 0 ? ' open' : '' ?>>
-          <summary><span class="pv2-addon__icon" aria-hidden="true"><?= icon($a['icon']) ?></span><span class="pv2-acc__name"><strong><?= e($a['name']) ?></strong><small><?= e(t("$p.from")) ?> <?= money_html((int) $a['from']) ?> <?= e($a['unit']) ?></small></span><?= icon('chevron', 'pv2-acc__chev') ?></summary>
-          <div class="pv2-acc__body"><p><?= e($a['text']) ?></p><a class="btn btn--secondary btn--sm" href="<?= e($a['url']) ?>"><?= e(t("$p.addons_details")) ?></a></div>
+        'body' => function () use ($p, $shop): void { ?>
+      <?php if ($shop): $lists = site_safe(fn () => cart_addon_lists(), ['techkids' => [], 'ednet' => [], 'resource' => []]); ?>
+      <form class="pv2-acc pv2-picks" method="post" action="/handlers/cart" data-addons data-adding="<?= e(t("$p.addons_adding")) ?>" data-error="<?= e(t("$p.addons_error")) ?>">
+        <?= csrf_field() ?><input type="hidden" name="action" value="addons"><input type="hidden" name="return" value="/pricing-v2#pv2-addons">
+        <p class="pv2-acc__lead"><?= e(t("$p.addons_pick_lead")) ?></p>
+        <?php $first = true; foreach ($lists as $group => $rows): if ($rows === []) { continue; } ?>
+        <details class="pv2-acc__item" name="pv2-addon"<?= $first ? ' open' : '' ?>>
+          <summary><span class="pv2-addon__icon" aria-hidden="true"><?= icon(['techkids' => 'code', 'ednet' => 'briefcase', 'resource' => 'folder'][$group]) ?></span><span class="pv2-acc__name"><strong><?= e(t("$p.addons_groups.$group")) ?></strong><small><?= e(t("$p.addons_count", ['n' => count($rows)])) ?></small></span><?= icon('chevron', 'pv2-acc__chev') ?></summary>
+          <fieldset class="pv2-picks__list"><legend class="visually-hidden"><?= e(t("$p.addons_groups.$group")) ?></legend>
+            <?php foreach ($rows as $r): ?>
+            <input type="hidden" name="shown[]" value="<?= e($r['key']) ?>">
+            <label class="pv2-pick"><input type="checkbox" name="pick[]" value="<?= e($r['key']) ?>"<?= $r['in'] ? ' checked' : '' ?>><span class="pv2-pick__name"><?= e($r['title']) ?><small><?= e($r['note']) ?></small></span><span class="pv2-pick__price"><?= money_html($r['amount']) ?></span></label>
+            <?php endforeach; ?>
+          </fieldset>
         </details>
-        <?php endforeach; ?>
+        <?php $first = false; endforeach; ?>
+        <details class="pv2-acc__item" name="pv2-addon">
+          <summary><span class="pv2-addon__icon" aria-hidden="true"><?= icon('users') ?></span><span class="pv2-acc__name"><strong><?= e(t("$p.addons_groups.more")) ?></strong><small><?= e(t("$p.addons_more_note")) ?></small></span><?= icon('chevron', 'pv2-acc__chev') ?></summary>
+          <ul class="pv2-picks__more">
+            <?php foreach (array_slice(t_list("$p.addons"), 3) as $a): ?><li><a href="<?= e($a['url']) ?>"><?= icon($a['icon']) ?><span><strong><?= e($a['name']) ?></strong><small><?= e(t("$p.from")) ?> <?= money_html((int) $a['from']) ?> <?= e($a['unit']) ?></small></span></a></li><?php endforeach; ?>
+          </ul>
+        </details>
+        <div class="pv2-picks__foot">
+          <p class="pv2-picks__status" role="status" data-addons-status></p>
+          <button class="btn btn--secondary btn--sm" type="submit" data-addons-submit><?= e(t("$p.addons_update")) ?></button>
+          <a class="btn btn--primary btn--sm" href="/cart"><?= icon('cart') ?> <?= e(t("$p.addons_view_cart")) ?></a>
+        </div>
+      </form>
+      <?php else: ?>
+      <div class="pv2-acc">
+        <p class="pv2-acc__lead"><?= e(t('billing.ask_parent')) ?></p>
+        <?php foreach (t_list("$p.addons") as $a): ?><p><strong><?= e($a['name']) ?></strong> — <?= e($a['text']) ?></p><?php endforeach; ?>
       </div>
+      <?php endif; ?>
     <?php }]); ?>
   </div>
   <p class="pv2-groups"><?= icon('list') ?> <?= e(t("$p.full_list")) ?> <a href="/pricing"><?= e(t("$p.full_list_link")) ?></a>.</p>

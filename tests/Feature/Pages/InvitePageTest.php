@@ -32,7 +32,7 @@ final class InvitePageTest extends PageTestCase
         $this->assertStringContainsString('<details class="share">', $html);
         $this->assertStringContainsString('https://wa.me/?text=', $html);
         $this->assertStringContainsString('curriculum%3Fclass%3Dmiddle-school%26subject%3Dmathematics', $html, 'shares this exact view');
-        $this->assertStringContainsString('cur-bar cur-bar--class', $html);
-        $this->assertStringContainsString('cur-bar cur-bar--subject', $html);
+        $this->assertStringContainsString('class="cur-bar cur-bar--class"', $html);
+        $this->assertStringContainsString('class="cur-bar cur-bar--subject"', $html);
     }
 }

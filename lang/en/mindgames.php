@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 return [
-    'hub_title' => 'MindGames', 'hub_lead' => 'Chess, IQ-Word, the IQ Ninja games, the League and the IQSkool Olympiad: brain games that build real skills — no chat, no strangers.',
+    'hub_title' => 'MindGames', 'hub_lead' => 'Chess, Qcrabble, the IQ Ninja games, the League and the IQSkool Olympiad: brain games that build real skills — no chat, no strangers.',
     'sections' => 'MindGames sections', 'ninja' => 'IQ Ninja', 'ninja_open' => 'Open IQ Ninja', 'ninja_needs' => '{plan} plan', 'ninja_page_lead' => 'Pick a game. Each one takes a few minutes and trains one school skill.', 'ninja_lead' => 'Quick skill games for maths, coding, spelling and words.',
     'league' => 'League', 'league_lead' => 'Compete every week with learners your age: the Weekly Challenge tournament and weekly XP leagues.', 'leagues_open' => 'Go to the leagues',
     'wordduel_lead' => 'Our word board game for building English vocabulary: take turns with the computer to build words, using bonus squares to score big. More languages are coming.',
@@ -43,10 +43,10 @@ return [
     'round_expired' => 'That round has ended. Start a new one.', 'right_answer' => 'Answer: {a}',
     // PL-079: free onboarding plan allowance
     'free_title' => 'Free plan: {left} of {max} games left this week',
-    'free_lead' => 'Play 5 games a week in any 2 of Chess, IQ-Word, IQ Ninja and IQ League. The week starts on Monday.',
+    'free_lead' => 'Play 5 games a week in any 2 of Chess, Qcrabble, IQ Ninja and IQ League. The week starts on Monday.',
     'free_games_used' => 'Your games this week: {list}.',
     'free_out' => 'You have played your 5 free games this week. Your allowance starts again on Monday, or choose Pro for unlimited games.',
     'free_two_games' => 'On the Free plan you can play 2 different games a week, and you have used both. Play one of them, or choose Pro for every game.',
     'free_upgrade' => 'Unlimited games with Pro',
-    'free_game_chess' => 'Chess', 'free_game_iqword' => 'IQ-Word', 'free_game_ninja' => 'IQ Ninja', 'free_game_league' => 'IQ League',
+    'free_game_chess' => 'Chess', 'free_game_iqword' => 'Qcrabble', 'free_game_ninja' => 'IQ Ninja', 'free_game_league' => 'IQ League',
 ];

@@ -316,6 +316,54 @@
 
 ---
 
+#### PL-084 — Super in the compare table, learner My progress dropdown, Qcrabble, Q-fit media, curriculum sidebar, add-ons checklist, footer
+
+**Prompt (verbatim):**
+
+> Add Super to the pricing compare table
+>
+> in learner dashboard, put Assignment, rewards, my growth plan, my report on a dropdown. Then ensure each parent dropdown can toggle open/close when clicked
+>
+> Change the IQ-Word in learner sidebar to Qcrabble (a new unique board game just like the scrabble Go - but with upgrades and multi language support )
+>
+> Ensure that Q-fit Page media "marketing.qfit.features_title" section is very classic and interactive for  	- - top 6 pictures gallery  & the faceboon akd youtube media center 
+>
+> remove this from the curriculum page 
+> 	( What your child learns, term by term
+> 	Pick a class and a subject to see every topic in the order it is taught. MindGames have their own levels.)
+>
+> ensure the Price Add-on modal can list the courses or resources or other add-on in the simplest format with checkbox to add them to cart immidiately
+>
+> Ensure the "Family & school plan" button is on the extreme right just as the social media sidebar is on the extreme left 
+>
+> Ensure the curriculum has CLass and Subject and game types in the side bar to enable easier navigation across the curriculum - then number the topics not just bullet
+>
+> remove from footer 
+> 	- EdNet for educators
+> 	- IQSkool for schools
+> 	- Pricing
+
+**Interpretation:** nine changes. "marketing.qfit.features_title" no longer exists as a key; it was read as the Q-fit media card (top photos, Facebook, YouTube) on /q-fit-academy. "My growth plan" and "My report" are the learner's growth and reports pages. Qcrabble is a rename of IQ-Word (our own word board game); its multi-language word packs are not built yet, so the copy says more language packs are coming.
+
+**What was built:**
+- /pricing-v2: a Super column (gold) in the compare table and a new first row "StudyMate class categories" (Your class for Free to Genius; All, Elementary 1 to A-Level for Super). The table scrolls by keyboard on phones.
+- /pricing-v2 add-ons modal: a plain checklist in groups (TechKids courses, EdNet courses for 3 months, Resource Hub items, and a "More add-ons" group linking Get a Tutor, eTutor and Special-learner support). Each tick goes straight into the cart (addons.js → /handlers/cart action=addons, JSON) and an untick takes it out; the cart badge and a status line update. Without JavaScript, "Update cart" posts the same form. Children see "ask a parent". New `cart_addon_lists()` and `cart_sync_addons()`.
+- The Family & school plan button is a tab fixed to the extreme right edge (≥768px), opening as a drawer; Escape closes it.
+- Learner sidebar: a new "My progress" parent (/learn/progress, a hub of 4 tiles with open assignments and level/XP) holding Assignments, Rewards, My growth plan and My reports. Every parent item in every dashboard sidebar now has a chevron button that opens and closes its sub-list (aria-expanded); it starts open on the current section.
+- IQ-Word is renamed Qcrabble everywhere (sidebar, play pages, pricing, curriculum, MindGames copy, tests).
+- Q-fit media card: a gallery with a large stage, the 6 top photos as numbered thumbnails (a click swaps the stage with a fade, the stage opens the lightbox, "3 / 6" counter); Facebook and YouTube are media centres with a banner, topic chips, albums or videos, and a follow button.
+- /curriculum: the title and lead ("What your child learns, term by term…") are gone; a sticky left sidebar has Class, Subject and Game types groups (collapsible); topics are numbered through the year (ol with a start number and a number badge), and MindGames level topics are numbered too.
+- Footer: removed EdNet for educators, IQSkool for schools and Pricing.
+
+**Verification:**
+- PHPUnit 1063 tests OK (new CartFunctionsTest add-ons test; OrgFunctionsTest now picks a household with an active member, since smoke runs leave ones without; PricingV2PageTest, CurriculumPageTest, QFitAcademyPageTest, InvitePageTest and DashboardFunctionsTest updated).
+- Browser: ticking an add-on gives "Cart updated: 1 in your cart." and badge 1; unticking gives 0. Sidebar toggle opens and closes on /learn and on /learn/rewards. Q-fit thumbnail and lightbox flow at 1280 and 390.
+- composer lint, php-cs-fixer, phpstan, architecture check, smoke test (89 URLs), link check (263 URLs), Playwright (17), auth-smoke (all pass); scripts/a11y-check.js (now also covers /pricing-v2, /curriculum by class and by game, and /learn/progress) found two dark-mode contrast problems (topic numbers, the Q-fit stage tag), both fixed and rechecked with axe in light and dark at desktop and phone.
+
+**Outputs:** see the commit messages after the PL-084 reply
+
+---
+
 #### PL-083 — Super plan checkout (annual only, every StudyMate class category)
 
 **Prompt (verbatim):**

@@ -23,6 +23,19 @@
        ]
       },
       {
+       "path": "/learn/progress",
+       "label": "My progress",
+       "icon": "chart",
+       "step": "1.4",
+       "summary": "Assignments, rewards, growth plan and reports in one place (PL-084)",
+       "features": [
+        "Open assignments",
+        "Level and XP",
+        "Growth plan",
+        "Reports"
+       ]
+      },
+      {
        "path": "/learn/assignments",
        "label": "Assignments",
        "icon": "clipboard",
@@ -32,7 +45,8 @@
         "Due soon and overdue",
         "Open, submit and see feedback",
         "Filter by subject or class"
-       ]
+       ],
+       "parent": "/learn/progress"
       },
       {
        "path": "/learn/rewards",
@@ -44,7 +58,8 @@
         "Badge cabinet",
         "Coin wallet (no real money)",
         "League position"
-       ]
+       ],
+       "parent": "/learn/progress"
       },
       {
        "path": "/learn/growth",
@@ -56,7 +71,8 @@
         "My strengths",
         "My goals",
         "Next steps"
-       ]
+       ],
+       "parent": "/learn/progress"
       },
       {
        "path": "/learn/reports",
@@ -68,7 +84,8 @@
         "Study report",
         "MindGames report",
         "Olympiad report"
-       ]
+       ],
+       "parent": "/learn/progress"
       }
      ]
     },
@@ -382,7 +399,7 @@
        "step": "2.2",
        "summary": "MindGames hub",
        "features": [
-        "Chess, IQ-Word and the IQ Ninja games",
+        "Chess, Qcrabble and the IQ Ninja games",
         "Daily puzzle"
        ]
       },
@@ -436,10 +453,10 @@
       },
       {
        "path": "/play/wordduel",
-       "label": "IQ-Word",
+       "label": "Qcrabble",
        "icon": "grid",
        "step": "2.2",
-       "summary": "IQ-Word: IQSkool's own two-player word board game against the computer — take turns building words, bonus squares, three levels",
+       "summary": "Qcrabble: IQSkool's own two-player word board game against the computer — take turns building words, bonus squares, three levels",
        "features": [
         "11 × 11 board with bonus squares",
         "Computer opponent at three levels",

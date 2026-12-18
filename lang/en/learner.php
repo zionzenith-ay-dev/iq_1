@@ -104,6 +104,12 @@ return [
     'review_submit' => 'Check my answers', 'review_result' => 'You got {correct} of {total} right.', 'review_more' => 'Review more',
     'review_box' => 'Level {box} of 5', 'review_card_count' => 'Review ({n} due)',
     // Assignments and rewards (steps 1.4, 1.7)
+    // PL-084: My progress (/learn/progress), the parent of the four progress pages in the sidebar
+    'progress_title' => 'My progress', 'progress_lead' => 'Your work, rewards, growth plan and reports in one place.',
+    'progress_assignments' => 'Assignments', 'progress_assignments_n' => '{n} still to do',
+    'progress_rewards' => 'Rewards', 'progress_rewards_level' => 'Level {level} · {xp} XP', 'progress_rewards_text' => 'XP, badges and levels',
+    'progress_growth' => 'My growth plan', 'progress_growth_text' => 'What you are good at and your next steps',
+    'progress_reports' => 'My reports', 'progress_reports_text' => 'Study, MindGames and Olympiad reports',
     'assignments_title' => 'Assignments', 'assignments_lead' => 'Work your teacher has set. Pass it to complete it — your best score is saved.',
     'assignments_none' => 'No assignments right now. When your teacher sets work for your class, it shows here.',
     'assignment_open' => 'Start', 'assignment_again' => 'Practise again', 'assignment_done' => 'Done', 'assignment_overdue' => 'Overdue',

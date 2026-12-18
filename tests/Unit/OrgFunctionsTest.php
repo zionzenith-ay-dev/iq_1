@@ -36,7 +36,8 @@ final class OrgFunctionsTest extends TestCase
         }
         $this->assertSame([], org_list(['q' => 'no-such-org-' . bin2hex(random_bytes(4))]));
         $this->assertSame([], org_list(['q' => '%']), 'wildcards in the search are literal');
-        $household = db_one("SELECT id FROM org_organizations WHERE type = 'household' LIMIT 1");
+        $household = db_one("SELECT o.id FROM org_organizations o WHERE o.type = 'household'
+                             AND EXISTS (SELECT 1 FROM org_memberships m WHERE m.org_id = o.id AND m.status <> 'removed') LIMIT 1");   // smoke runs leave households whose member was removed
         if ($household !== null) {
             $this->assertFalse(org_set_verified(['id' => '00000000-0000-7000-8000-00000000abcd'], $household['id'], true));
             $this->assertNotEmpty(org_members($household['id']));

@@ -175,7 +175,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/account/security` | learner, parent, teacher, tutor, specialist, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | Account security: linked Google / Facebook / LinkedIn sign-in (link and unlink), password reset link, two-step verification status |
 | ✅ | `/notifications` | learner, parent, teacher, tutor, specialist, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | Notification centre: in-app messages for adults and children, mark as read |
 
-### Learner (34)
+### Learner (35)
 
 | | URL | Who | What it is for |
 |---|---|---|---|
@@ -189,6 +189,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/learn/growth` | learner | My growth plan: the learner's own read-only view of the plan their mentor keeps (PL-071): what they are good at, what they hope for, and the next steps |
 | ✅ | `/learn/olympiad` | learner | Olympiad: daily challenge with streak; contests for the learner's age group grouped as the annual Olympiad (qualifiers and final), special competitions and practice rounds; results and certificates |
 | ✅ | `/learn/olympiad/contest` | learner | Contest: secure mode — one attempt, server timer, answers saved and marked on the server; result with answers after finishing |
+| ✅ | `/learn/progress` | learner | My progress: the learner's progress pages in one place — Assignments (how many are still open), Rewards (level and XP), My growth plan and My reports |
 | ✅ | `/learn/reports` | learner | Learner: my reports |
 | ✅ | `/learn/rewards` | learner | My rewards: level and XP from learning activity, XP this week, badges earned and in progress, and how XP is earned |
 | ✅ | `/learn/studybox` | learner | My Studybox |
@@ -218,7 +219,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 
 | | URL | Who | What it is for |
 |---|---|---|---|
-| ✅ | `/play` | learner | MindGames hub, in five sections: Chess (games and puzzles), IQ-Word (IQSkool's own word board game against the computer), IQ Ninja, League (the Weekly Cup tournament and weekly XP leagues) and the Olympiad (the annual Olympiad and special competitions, plus the daily challenge and practice rounds) |
+| ✅ | `/play` | learner | MindGames hub, in five sections: Chess (games and puzzles), Qcrabble (IQSkool's own word board game against the computer), IQ Ninja, League (the Weekly Cup tournament and weekly XP leagues) and the Olympiad (the annual Olympiad and special competitions, plus the daily challenge and practice rounds) |
 | ✅ | `/play/chess` | learner | Chess: start a game against the computer (three levels, either colour), continue or review games, rating against the computer |
 | ✅ | `/play/chess/game` | learner | Chess game against the computer: the board from the learner's side, legal moves only (checked on the server), the move list and resign |
 | ✅ | `/play/chess/puzzles` | learner | Chess puzzles: checkmate in one; any mating move solves it |
@@ -229,7 +230,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/play/qlang` | learner | Q-Lang: language decks for the learner's band, eight-question rounds checked on the server |
 | ✅ | `/play/qmaths` | learner | Q-Maths Quest: five worlds × five levels of mental maths sized to the learner's age band; ten typed answers a round, stars open the next level |
 | ✅ | `/play/tournaments` | learner | The Weekly Cup: MindGames' weekly tournament for the learner's age group |
-| ✅ | `/play/wordduel` | learner | IQ-Word: IQSkool's own word board game against the computer (easy, medium or hard) |
+| ✅ | `/play/wordduel` | learner | Qcrabble: IQSkool's own word board game against the computer (easy, medium or hard) |
 | ✅ | `/play/wordgrid` | learner | Word Grid: IQSkool's own word board game |
 | ✅ | `/play/words` | learner | Word tiles: today's seven tiles, make words, server-checked against the reviewed word list |
 

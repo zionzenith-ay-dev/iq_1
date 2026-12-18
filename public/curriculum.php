@@ -4,6 +4,8 @@
  * topic (the subject diary, sm_diary(), with the admin Curriculum manager's settings applied), and the MindGames level
  * paths: Chess (7 professional + 5 extreme levels), Scrabble® (licensed) and IQ Ninja. The Olympiad is a competition
  * under its own rules, not a curriculum. Plain links (?tab, class, subject, game), so it works without JavaScript.
+ * PL-084: a sidebar (Class, Subject, Game types; collapsible groups) replaces the tabs and filter bars, and topics are
+ * numbered through the year (MindGames level topics too).
  * Roles: public · Step 1.1 · Data: cur_subjects, cur_topic_settings, content/studymate, content/mindgames/curriculum
  */
 declare(strict_types=1);
@@ -25,37 +27,38 @@ $url = fn (array $q): string => '/curriculum?' . http_build_query($q);
 public_page(['key' => 'curriculum', 'title' => t('curriculum.meta.title'), 'description' => t('curriculum.meta.description')],
     function () use ($tab, $classes, $classKey, $class, $subjects, $subjectCode, $view, $game, $mg, $url): void { $c = 'curriculum'; ?>
 <section class="section cur"><div class="container container--wide">
-  <header class="pv2-head">
-    <p class="pv2-eyebrow"><?= e(t("$c.eyebrow")) ?></p>
-    <h1><?= e(t("$c.title")) ?></h1>
-    <p class="pv2-lead"><?= e(t("$c.lead")) ?></p>
+  <header class="cur-head">
+    <h1><?= e(t("$c.eyebrow")) ?></h1>
     <?php $q = $tab === 'mindgames' ? ['tab' => 'mindgames', 'game' => $game] : array_filter(['class' => $classKey, 'subject' => $subjectCode]); ?>
     <div class="cur-share"><?php view('partials/share', ['url' => url($url($q)), 'title' => t("$c.share_title")]); ?></div>
   </header>
 
-  <nav class="cur-tabs" aria-label="<?= e(t("$c.tabs")) ?>">
-    <a href="<?= e($url(['class' => $classKey])) ?>"<?= $tab === 'studymate' ? ' aria-current="page"' : '' ?>><?= icon('book') ?> <?= e(t("$c.tab_studymate")) ?></a>
-    <a href="<?= e($url(['tab' => 'mindgames'])) ?>"<?= $tab === 'mindgames' ? ' aria-current="page"' : '' ?>><?= icon('puzzle') ?> <?= e(t("$c.tab_mindgames")) ?></a>
-  </nav>
-
-  <?php if ($tab === 'studymate'): ?>
-  <div class="cur-pick">
-    <div class="cur-bar cur-bar--class">
-      <p class="cur-pick__label" id="cur-class"><?= icon('users') ?> <?= e(t("$c.class")) ?></p>
-      <ul class="cur-pills" aria-labelledby="cur-class">
-        <?php foreach ($classes as $k => $cl): ?><li><a class="cur-pill" href="<?= e($url(['class' => $k])) ?>"<?= $k === $classKey ? ' aria-current="true"' : '' ?>><?= e($cl['label']) ?></a></li><?php endforeach; ?>
+  <div class="cur-layout">
+  <aside class="cur-side" aria-label="<?= e(t("$c.side_label")) ?>">
+    <details class="cur-bar cur-bar--class"<?= $tab === 'studymate' ? ' open' : '' ?>>
+      <summary class="cur-pick__label"><?= icon('users') ?> <?= e(t("$c.class")) ?></summary>
+      <ul class="cur-side__list">
+        <?php foreach ($classes as $k => $cl): ?><li><a class="cur-pill" href="<?= e($url(['class' => $k])) ?>"<?= $tab === 'studymate' && $k === $classKey ? ' aria-current="true"' : '' ?>><?= e($cl['label']) ?></a></li><?php endforeach; ?>
       </ul>
-    </div>
+    </details>
     <?php if ($subjects !== []): ?>
-    <div class="cur-bar cur-bar--subject">
-      <p class="cur-pick__label" id="cur-subject"><?= icon('book') ?> <?= e(t("$c.subject")) ?></p>
-      <ul class="cur-pills" aria-labelledby="cur-subject">
+    <details class="cur-bar cur-bar--subject" open>
+      <summary class="cur-pick__label"><?= icon('book') ?> <?= e(t("$c.subject")) ?> <small><?= e($class['label']) ?></small></summary>
+      <ul class="cur-side__list">
         <?php foreach ($subjects as $s): ?><li><a class="cur-pill cur-pill--subject" href="<?= e($url(['class' => $classKey, 'subject' => $s['code']])) ?>"<?= $s['code'] === $subjectCode ? ' aria-current="true"' : '' ?>><?= e($s['name']) ?></a></li><?php endforeach; ?>
       </ul>
-    </div>
+    </details>
     <?php endif; ?>
-  </div>
+    <details class="cur-bar cur-bar--game"<?= $tab === 'mindgames' ? ' open' : '' ?>>
+      <summary class="cur-pick__label"><?= icon('puzzle') ?> <?= e(t("$c.game_types")) ?></summary>
+      <ul class="cur-side__list">
+        <?php foreach (CUR_MG_GAMES as $g): ?><li><a class="cur-pill" href="<?= e($url(['tab' => 'mindgames', 'game' => $g])) ?>"<?= $tab === 'mindgames' && $g === $game ? ' aria-current="true"' : '' ?>><?= e(t("$c.game_" . str_replace('-', '_', $g))) ?></a></li><?php endforeach; ?>
+      </ul>
+    </details>
+  </aside>
 
+  <div class="cur-main">
+  <?php if ($tab === 'studymate'): ?>
   <?php if ($view === null): view('partials/empty-state', ['text' => t($subjects === [] && !db_available() ? 'common.db_down' : "$c.no_subjects")]); else: $s = $view['subject']; ?>
   <article class="cur-subject">
     <header class="cur-subject__head">
@@ -71,12 +74,13 @@ public_page(['key' => 'curriculum', 'title' => t('curriculum.meta.title'), 'desc
       </ul>
     </header>
     <div class="cur-terms">
+      <?php $num = 0;   // PL-084: topics are numbered through the year ?>
       <?php foreach ($view['terms'] as $term => $topics): ?>
       <section class="cur-term cur-term--<?= (int) $term ?>" aria-labelledby="cur-t<?= (int) $term ?>">
         <h3 id="cur-t<?= (int) $term ?>"><?= e(t("$c.term", ['n' => $term])) ?> <small><?= e(t("$c.topics_n", ['n' => count($topics)])) ?></small></h3>
         <?php if ($topics === []): ?><p class="muted"><?= e(t("$c.no_topics")) ?></p><?php else: ?>
-        <ol class="cur-topics">
-          <?php foreach ($topics as $tp): ?><li><span class="cur-week"><?= e(t("$c.week", ['n' => $tp['week']])) ?></span><span><strong><?= e($tp['title']) ?></strong><?php if (!empty($tp['summary'])): ?><small><?= e($tp['summary']) ?></small><?php endif; ?></span></li><?php endforeach; ?>
+        <ol class="cur-topics" start="<?= $num + 1 ?>">
+          <?php foreach ($topics as $tp): $num++; ?><li><span class="cur-num" aria-hidden="true"><?= $num ?></span><span class="cur-week"><?= e(t("$c.week", ['n' => $tp['week']])) ?></span><span><strong><?= e($tp['title']) ?></strong><?php if (!empty($tp['summary'])): ?><small><?= e($tp['summary']) ?></small><?php endif; ?></span></li><?php endforeach; ?>
         </ol>
         <p class="cur-term__end"><?= icon('check') ?> <?= e(t("$c.revision")) ?></p>
         <?php endif; ?>
@@ -89,9 +93,6 @@ public_page(['key' => 'curriculum', 'title' => t('curriculum.meta.title'), 'desc
 
   <?php else: ?>
   <p class="cur-mg-lead"><?= e(t("$c.mg_lead")) ?></p>
-  <ul class="cur-pills cur-pills--class" aria-label="<?= e(t("$c.tab_mindgames")) ?>">
-    <?php foreach (CUR_MG_GAMES as $g): ?><li><a class="cur-pill" href="<?= e($url(['tab' => 'mindgames', 'game' => $g])) ?>"<?= $g === $game ? ' aria-current="true"' : '' ?>><?= e(t("$c.game_" . str_replace('-', '_', $g))) ?></a></li><?php endforeach; ?>
-  </ul>
   <?php if ($mg === null): view('partials/empty-state', ['text' => t('common.db_down')]); else: ?>
   <article class="cur-subject cur-mg cur-mg--<?= e($game) ?>">
     <header class="cur-subject__head">
@@ -109,7 +110,7 @@ public_page(['key' => 'curriculum', 'title' => t('curriculum.meta.title'), 'desc
         <?php foreach ($tr['levels'] as $lv): ?>
         <li class="cur-level">
           <p class="cur-level__head"><span class="cur-level__code"><?= e($lv['code']) ?></span><span><strong><?= e($lv['title']) ?></strong><small><?= e($lv['band']) ?> · <?= e(t("$c.weeks", ['n' => $lv['weeks']])) ?></small></span></p>
-          <ul class="cur-level__topics"><?php foreach ($lv['topics'] as $tp): ?><li><?= e($tp) ?></li><?php endforeach; ?></ul>
+          <ol class="cur-level__topics"><?php foreach ($lv['topics'] as $tp): ?><li><?= e($tp) ?></li><?php endforeach; ?></ol>
           <p class="cur-level__out"><strong><?= e(t("$c.outcome")) ?>:</strong> <?= e($lv['outcome']) ?></p>
         </li>
         <?php endforeach; ?>
@@ -122,6 +123,8 @@ public_page(['key' => 'curriculum', 'title' => t('curriculum.meta.title'), 'desc
   <?php endif; ?>
   <p class="cur-olympiad"><?= icon('medal') ?> <span><?= e(t("$c.olympiad_note")) ?> <a href="/olympiad"><?= e(t("$c.olympiad_link")) ?></a></span></p>
   <?php endif; ?>
+  </div>
+  </div>
 
   <p class="cur-cta"><a class="btn btn--primary" href="/start"><?= e(t("$c.start")) ?></a> <a class="btn btn--secondary" href="/pricing-v2"><?= e(t("$c.see_prices")) ?></a></p>
 </div></section>

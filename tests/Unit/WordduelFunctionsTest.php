@@ -1,5 +1,5 @@
 <?php
-/** IQSkool — Unit tests for includes/games/wordduel_functions.php: IQ-Word bonus squares, scoring, computer moves and results. No database needed. */
+/** IQSkool — Unit tests for includes/games/wordduel_functions.php: Qcrabble bonus squares, scoring, computer moves and results. No database needed. */
 declare(strict_types=1);
 
 namespace IQSkool\Tests\Unit;

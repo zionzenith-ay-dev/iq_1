@@ -54,6 +54,14 @@ body.dash { background: var(--c-surface); min-height: 100vh; }
 .sidebar__nav > .sidebar__section:first-child { margin-top: 0; }
 .sidebar__chevron { width: 14px; height: 14px; margin-left: auto; opacity: .6; transform: rotate(-90deg); transition: transform .2s var(--ease); }
 .sidebar li.is-open .sidebar__chevron { transform: none; }
+/* PL-084: an area with sub-pages — the link, then a chevron button that toggles the list */
+.sidebar__row { display: flex; align-items: center; gap: 2px; }
+.sidebar__row .sidebar__link { flex: 1; min-width: 0; }
+.sidebar__toggle { flex: none; display: grid; place-items: center; width: 36px; height: 36px; padding: 0; border: 0; border-radius: 8px; background: transparent; color: inherit; cursor: pointer; }
+.sidebar__toggle:hover { background: var(--sidebar-hover); }
+.sidebar__toggle:focus-visible { outline: 3px solid #93c5fd; outline-offset: 1px; }
+.sidebar__toggle .sidebar__chevron { margin: 0; opacity: .8; }
+.sidebar__sub[hidden] { display: none !important; }
 .sidebar ul { list-style: none; margin: 0; padding: 0; }
 .sidebar__link { position: relative; display: flex; align-items: center; gap: var(--sp-3); width: 100%; min-height: 42px; padding: var(--sp-2) var(--sp-3);
   border-radius: 10px; text-decoration: none; font-weight: 600; font-size: .94rem; background: none; border: 0; cursor: pointer; text-align: left; font-family: inherit; }

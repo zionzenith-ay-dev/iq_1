@@ -1,5 +1,5 @@
 <?php
-/** IQSkool — POST /handlers/wordduel-play: start a IQ-Word (action=new with a level), play a word, swap tiles or resign. Roles: learner · Step 2.2 */
+/** IQSkool — POST /handlers/wordduel-play: start a Qcrabble game (action=new with a level), play a word, swap tiles or resign. Roles: learner · Step 2.2 */
 declare(strict_types=1);
 
 require __DIR__ . '/../../includes/bootstrap.php';

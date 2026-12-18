@@ -25,12 +25,20 @@ final class PricingV2PageTest extends PageTestCase
         $this->assertStringContainsString('pv2-card--genius pv2-card--special', $html, 'Genius is Special');
         $this->assertStringContainsString('id="pv2-super"', $html, 'the Super plan footnote');
         $this->assertStringContainsString('id="pv2-addons-modal"', $html, 'one add-ons modal');
-        $this->assertSame(count(t_list('pricingv2.addons')), substr_count($html, 'class="pv2-acc__item"'), 'every add-on in the accordion');
+        $this->assertStringContainsString('<th scope="col" class="is-super">', $html, 'PL-084: Super in the compare table');
+        $this->assertSame(count(t_list('pricingv2.rows')) + 1, substr_count($html, 'class="is-super"'), 'a Super cell on every row');
+        $this->assertStringContainsString('class="table-wrap pv2-table-wrap" tabindex="0" role="region"', $html, 'the table scrolls by keyboard on phones');
+        $this->assertStringContainsString('src="/assets/js/addons.js', $html);
         if (!db_available()) {
             return;   // prices come from the price book
         }
         $this->assertStringContainsString('name="plan" value="plan.super"', $html, 'PL-083: Super goes in the cart');
         $this->assertStringContainsString('data-money="34925000"', $html, 'Super at its annual price');
+        $this->assertStringContainsString('data-addons', $html, 'PL-084: the add-ons modal is a checklist');
+        $this->assertStringContainsString('name="action" value="addons"', $html);
+        $lists = cart_addon_lists();
+        $this->assertSame(count($lists['techkids']) + count($lists['ednet']) + count($lists['resource']), substr_count($html, 'name="pick[]"'), 'a checkbox for every course and resource');
+        $this->assertStringContainsString('value="course:python"', $html);
         if (!db_available()) {
             return;
         }

@@ -107,3 +107,19 @@ window.IQS = window.IQS || {};
     });
   });
 })();
+
+/* PL-084: sidebar dropdowns — the chevron beside an area opens or closes its pages, on any page. */
+(function () {
+  'use strict';
+  document.querySelectorAll('[data-sub-toggle]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var list = document.getElementById(btn.getAttribute('aria-controls'));
+      if (!list) { return; }
+      var open = btn.getAttribute('aria-expanded') !== 'true';
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      list.hidden = !open;
+      var li = btn.closest('li');
+      if (li) { li.classList.toggle('is-open', open); }
+    });
+  });
+})();

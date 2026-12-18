@@ -5,6 +5,20 @@
 
 ## Unreleased
 
+### Added (PL-084)
+- /pricing-v2: Super in the compare table, with a "StudyMate class categories" row.
+- The add-ons modal is a checklist: tick a TechKids course, an EdNet course (3 months) or a Resource Hub item and it goes straight into the cart; untick to take it out.
+- Learner sidebar: "My progress" (/learn/progress) groups Assignments, Rewards, My growth plan and My reports.
+- /curriculum: a sidebar with Class, Subject and Game types; topics are numbered.
+- Q-fit media card: a photo stage with 6 numbered thumbnails, and Facebook and YouTube media centres.
+
+### Changed (PL-084)
+- IQ-Word is now called Qcrabble.
+- Every parent item in a dashboard sidebar opens and closes when its chevron is clicked.
+- The Family & school plan button sits on the right edge of /pricing-v2 and opens as a drawer.
+- /curriculum no longer shows its title and lead or the StudyMate/MindGames tabs.
+- Footer: EdNet for educators, IQSkool for schools and Pricing removed.
+
 ### Added (PL-083)
 - The Super plan can be bought: "Choose Super" on /pricing-v2 puts it in the cart; checkout offers 12 months only (₦349,250, $250). One student, everything in Genius, and every StudyMate class category from Elementary 1 to A-Level.
 

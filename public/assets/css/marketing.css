@@ -612,7 +612,36 @@
 .qfit-gallery { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
 .qfit-gallery--page { grid-template-columns: repeat(2, 1fr); gap: var(--sp-3); }
 @media (min-width: 720px) { .qfit-gallery--page { grid-template-columns: repeat(3, 1fr); } }
-.qfit-gallery--card .qfit-photo:first-child { grid-column: span 2; grid-row: span 2; }
+/* PL-084: the card's classic gallery — a large stage and a strip of the top 6 photos (numbered thumbnails) */
+.qfit-show { display: grid; gap: 10px; padding: 10px; border-radius: 18px; background: linear-gradient(160deg, #1f1630, #2e1f4a); box-shadow: inset 0 0 0 1px rgb(255 255 255 / .06), var(--shadow); }
+.qfit-show__stage { position: relative; margin: 0; overflow: hidden; border-radius: 12px; aspect-ratio: 4 / 3; background: #000; }
+.qfit-show__link { display: block; height: 100%; cursor: zoom-in; }
+.qfit-show__img { width: 100%; height: 100%; object-fit: cover; }
+.qfit-show__stage.is-swapping .qfit-show__img { animation: qfit-fade .35s var(--ease); }
+@keyframes qfit-fade { from { opacity: .2; transform: scale(1.02); } to { opacity: 1; transform: none; } }
+.qfit-show__cap { position: absolute; inset: auto 0 0 0; display: flex; align-items: center; gap: 10px; padding: 28px 14px 12px; background: linear-gradient(transparent, rgb(0 0 0 / .78)); color: #fff; font-size: .88rem; pointer-events: none; }
+.qfit-show__cap .qfit-photo__tag { position: static; flex: none; background: var(--c-primary-strong); }
+:root[data-theme="dark"] .qfit-show__cap .qfit-photo__tag { color: #111827; }
+.qfit-show__text { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.qfit-show__count { flex: none; font-weight: 800; letter-spacing: .04em; }
+.qfit-gallery--card { grid-template-columns: repeat(6, 1fr); gap: 6px; }
+.qfit-gallery--card .qfit-photo__link { border-radius: 8px; outline: 2px solid transparent; outline-offset: -2px; opacity: .72; transition: opacity .2s var(--ease), outline-color .2s var(--ease); }
+.qfit-gallery--card .qfit-photo__link:hover, .qfit-gallery--card .qfit-photo__link:focus-visible { opacity: 1; }
+.qfit-gallery--card .qfit-photo__link[aria-current="true"] { opacity: 1; outline-color: #fbbf24; }
+.qfit-photo__num { position: absolute; top: 3px; left: 3px; display: grid; place-items: center; width: 18px; height: 18px; border-radius: 50%; background: rgb(0 0 0 / .7); color: #fff; font-size: .66rem; font-weight: 800; }
+@media (max-width: 480px) { .qfit-gallery--card { grid-template-columns: repeat(3, 1fr); } .qfit-show__text { display: none; } }
+/* PL-084: media centre — Facebook and YouTube panels with a branded banner */
+.qfit-centre { display: grid; gap: var(--sp-3); padding: var(--sp-4); border-radius: 18px; background: var(--c-surface-2); justify-items: start; }
+.qfit-centre__banner { display: flex; gap: var(--sp-3); align-items: center; width: 100%; padding: var(--sp-4); border-radius: 14px; color: #fff; background: linear-gradient(135deg, #1259c3, #0b3d91); }
+.qfit-centre--youtube .qfit-centre__banner { background: linear-gradient(135deg, #c4302b, #7f1d1d); }
+.qfit-centre__banner .qfit-social__icon { background: rgb(255 255 255 / .18); flex: none; }
+.qfit-centre__banner h3 { margin: 0 0 2px; font-size: 1.15rem; color: #fff; }
+.qfit-centre__banner p { margin: 0; font-size: .9rem; color: rgb(255 255 255 / .9); }
+.qfit-centre__chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.qfit-centre__chips li { padding: 4px 12px; border-radius: var(--radius-pill); background: var(--c-bg); border: 1px solid var(--c-border); font-size: .82rem; font-weight: 700; }
+.qfit-centre__empty { display: flex; gap: 8px; align-items: center; width: 100%; margin: 0; padding: var(--sp-4); border-radius: 12px; border: 1px dashed var(--c-border); background: var(--c-bg); color: var(--c-muted); font-size: .9rem; }
+.qfit-centre__empty .icon { width: 18px; height: 18px; flex: none; }
+.qfit-centre .qfit-videos { width: 100%; margin: 0; }
 .qfit-photo__link { position: relative; display: block; overflow: hidden; border-radius: 12px; aspect-ratio: 4 / 3; height: 100%; background: var(--c-surface-2); }
 .qfit-photo__link img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s var(--ease); }
 .qfit-photo__link:hover img, .qfit-photo__link:focus-visible img { transform: scale(1.06); }
@@ -1297,6 +1326,11 @@
 .pv2-table thead th { font-size: .85rem; }
 .pv2-table tbody tr:last-child > * { border-bottom: 0; }
 .pv2-table .is-rec { background: rgb(37 99 235 / .06); }
+/* PL-084: Super, the reserved plan, as a gold-edged last column */
+.pv2-table .is-super { background: rgb(234 179 8 / .09); border-left: 2px solid rgb(202 138 4 / .55); }
+.pv2-table th.is-super { color: #854d0e; }
+.pv2-table th.is-super small { display: block; font-size: .75rem; font-weight: 600; color: var(--c-muted); }
+:root[data-theme="dark"] .pv2-table th.is-super { color: #fcd34d; }
 .pv2-yes .icon { width: 18px; height: 18px; color: #15803d; }
 .pv2-no { color: var(--c-muted); }
 .pv2-addon-grid { display: grid; gap: var(--sp-3); grid-template-columns: minmax(0, 1fr); margin: 0; padding: 0; list-style: none; }
@@ -1313,12 +1347,18 @@
 /* PL-080: live pricing — per-level Choose buttons, the Family & school builder in a collapsible right sidebar, /group-plan */
 .container--wide { width: min(100% - 2 * var(--gutter), 1440px); }
 .pv2-layout { display: grid; gap: var(--sp-5); grid-template-columns: minmax(0, 1fr); align-items: start; }
-@media (min-width: 1100px) {
-  .pv2-layout { grid-template-columns: minmax(0, 1fr) 21rem; }
-  .pv2-layout:has(.gp:not([open])) { grid-template-columns: minmax(0, 1fr) auto; }
-  .pv2-side { position: sticky; top: 5.5rem; max-height: calc(100vh - 6.5rem); overflow-y: auto; border-radius: 18px; }
+/* PL-084: on tablets and up the Family & school builder is a tab fixed to the right edge (as the social bar is on the
+   left) that opens as a drawer from the right; on phones it stays in the page under the plans. */
+@media (min-width: 768px) {
+  .pv2-side { position: fixed; right: 0; top: 50%; transform: translateY(-50%); z-index: 41; }
+  .pv2-side:has(.gp[open]) { top: 5.5rem; bottom: 1rem; transform: none; width: min(24rem, calc(100vw - 4rem)); }
+  .pv2-side .gp[open] { height: 100%; overflow-y: auto; border-radius: 18px 0 0 18px; border-right: 0; box-shadow: -12px 0 40px rgb(15 23 42 / .22); }
+  .pv2-side .gp:not([open]) { border: 0; border-radius: var(--radius) 0 0 var(--radius); background: linear-gradient(180deg, #7c3aed, #c2187f); box-shadow: var(--shadow-lg); }
+  .pv2-side .gp:not([open]) .gp__toggle { color: #fff; }
+  .pv2-side .gp:not([open]) .gp__toggle .icon, .pv2-side .gp:not([open]) .gp__chev { color: #fff; }
+  .pv2-side .gp:not([open]) .gp__toggle:hover { transform: translateX(-3px); }
+  .pv2-side .gp__toggle { transition: transform .2s var(--ease); }
 }
-@media (min-width: 1100px) and (max-width: 1379px) { .pv2-layout:has(.gp[open]) .pv2-plans { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .pv2-cta { display: none; margin: 0; }
 #pv2-lv-el:checked ~ .pv2-plans .pv2-cta--el,
 #pv2-lv-jr:checked ~ .pv2-plans .pv2-cta--jr,
@@ -1332,7 +1372,7 @@
 .gp__toggle .icon { width: 20px; height: 20px; color: #7c3aed; }
 .gp__toggle .gp__chev { margin-left: auto; transition: transform .2s; color: var(--c-muted); }
 .gp[open] .gp__chev { transform: rotate(180deg); }
-@media (min-width: 1100px) {
+@media (min-width: 768px) {
   .gp:not([open]) .gp__toggle { flex-direction: column; padding: 1rem .6rem; }
   .gp:not([open]) .gp__toggle span { writing-mode: vertical-rl; transform: rotate(180deg); }
   .gp:not([open]) .gp__chev { margin: 0; transform: rotate(90deg); }
@@ -1410,11 +1450,6 @@
 .gpr-empty { margin: var(--sp-6) 0 var(--sp-3); font-size: 1.1rem; }
 
 /* Curriculum (/curriculum, PL-081) */
-.cur-tabs { display: flex; justify-content: center; gap: .25rem; width: fit-content; max-width: 100%; margin: 0 auto var(--sp-5); padding: .3rem; border: 1px solid var(--c-border); border-radius: 18px; background: var(--c-surface); }
-.cur-tabs a { display: inline-flex; align-items: center; gap: .45rem; padding: .55rem 1.1rem; border-radius: 14px; color: var(--c-text); font-weight: 600; text-decoration: none; }
-.cur-tabs a:hover { background: var(--c-surface-2); }
-.cur-tabs a[aria-current="page"] { background: var(--c-bg); color: var(--c-primary-strong); box-shadow: 0 1px 4px rgb(15 23 42 / .14); }
-.cur-tabs .icon { width: 18px; height: 18px; }
 .cur-pick { display: grid; gap: var(--sp-3); margin: 0 0 var(--sp-5); }
 /* PL-082: each filter bar has its own colour — class in StudyMate blue, subject in TechKids green */
 .cur-bar { padding: var(--sp-3) var(--sp-4) var(--sp-2); border-radius: var(--radius); border: 1px solid var(--cur-bar-edge); background: var(--cur-bar-bg); }
@@ -1423,6 +1458,31 @@
 .cur-bar .cur-pick__label { display: flex; align-items: center; gap: .35rem; margin: 0 0 var(--sp-2); color: var(--c-text); }
 .cur-bar .cur-pick__label .icon { width: 1rem; height: 1rem; }
 .cur-bar .cur-pills { margin-bottom: var(--sp-2); }
+/* PL-084: the curriculum sidebar — Class, Subject and Game types as collapsible groups; numbered topics */
+.cur-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--sp-3); margin: 0 0 var(--sp-5); }
+.cur-head h1 { margin: 0; font-size: clamp(1.6rem, 3vw, 2.2rem); }
+.cur-head .cur-share { margin: 0; }
+.cur-head .cur-share .share__menu { left: auto; right: 0; transform: none; }
+.cur-layout { display: grid; grid-template-columns: minmax(13rem, 16rem) minmax(0, 1fr); gap: var(--sp-5); align-items: start; }
+.cur-side { position: sticky; top: calc(var(--header-h, 72px) + var(--sp-3)); display: grid; gap: var(--sp-3); max-height: calc(100vh - var(--header-h, 72px) - var(--sp-5)); overflow-y: auto; }
+.cur-side .cur-bar { padding: var(--sp-2) var(--sp-3); }
+.cur-side summary { display: flex; align-items: center; gap: .4rem; margin: 0; padding: .35rem 0; cursor: pointer; list-style: none; }
+.cur-side summary::-webkit-details-marker { display: none; }
+.cur-side summary::after { content: ""; width: .55rem; height: .55rem; margin-left: auto; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(-45deg); transition: transform .15s var(--ease); }
+.cur-side details[open] > summary::after { transform: rotate(45deg); }
+.cur-side summary small { margin-left: .25rem; font-size: .7rem; font-weight: 600; letter-spacing: 0; text-transform: none; color: var(--c-muted); }
+.cur-side__list { display: grid; gap: .3rem; margin: var(--sp-2) 0 var(--sp-2); padding: 0; list-style: none; }
+.cur-side .cur-pill { display: block; border-radius: 10px; }
+.cur-bar--game { --cur-bar-bg: linear-gradient(120deg, color-mix(in srgb, var(--c-mindgames) 16%, var(--c-surface)), color-mix(in srgb, var(--c-mindgames) 6%, var(--c-surface))); --cur-bar-edge: color-mix(in srgb, var(--c-mindgames) 35%, transparent); }
+.cur-num { flex: none; display: inline-grid; place-items: center; min-width: 1.7rem; height: 1.7rem; border-radius: 50%; background: var(--term, var(--c-primary-strong)); color: #fff; font-size: .78rem; font-weight: 800; }
+:root[data-theme="dark"] .cur-num { color: #111827; }
+.cur-level__topics { list-style: decimal; }
+.cur-level__topics li::marker { font-weight: 700; color: var(--c-primary-strong); }
+@media (max-width: 900px) {
+  .cur-layout { grid-template-columns: 1fr; }
+  .cur-side { position: static; max-height: none; overflow: visible; }
+  .cur-side__list { grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr)); }
+}
 .cur-pick__label { margin: var(--sp-2) 0 0; font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--c-muted); }
 .cur-pills { display: flex; flex-wrap: wrap; gap: .45rem; margin: 0 0 var(--sp-3); padding: 0; list-style: none; }
 .cur-pill { display: inline-block; padding: .45rem .95rem; border: 1px solid var(--c-border); border-radius: var(--radius-pill); background: var(--c-bg); color: var(--c-text); font-size: .92rem; font-weight: 600; text-decoration: none; transition: border-color .15s var(--ease), background .15s var(--ease); }
@@ -1525,6 +1585,22 @@
 .pv2-acc__name small { color: var(--c-muted); }
 .pv2-acc__chev { width: 18px; height: 18px; color: var(--c-muted); transition: transform .2s; }
 .pv2-acc__item[open] .pv2-acc__chev { transform: rotate(180deg); }
+/* PL-084: the add-ons checklist — a tick puts the item straight into the cart */
+.pv2-picks__list { display: grid; gap: 4px; margin: 0; padding: 0 .7rem .7rem; border: 0; max-height: 18rem; overflow-y: auto; }
+.pv2-pick { display: flex; align-items: center; gap: .65rem; padding: .5rem .6rem; border-radius: 10px; background: var(--c-bg); border: 1px solid transparent; cursor: pointer; }
+.pv2-pick:hover { border-color: var(--c-border); }
+.pv2-pick:has(input:checked) { border-color: var(--c-primary-strong); background: color-mix(in srgb, var(--c-primary) 7%, var(--c-bg)); }
+.pv2-pick input { flex: none; width: 1.1rem; height: 1.1rem; accent-color: var(--c-primary-strong); }
+.pv2-pick__name { display: grid; flex: 1; min-width: 0; font-size: .92rem; font-weight: 600; }
+.pv2-pick__name small { font-size: .76rem; font-weight: 500; color: var(--c-muted); }
+.pv2-pick__price { flex: none; font-weight: 700; font-size: .9rem; }
+.pv2-picks__more { display: grid; gap: 4px; margin: 0; padding: 0 .7rem .7rem; list-style: none; }
+.pv2-picks__more a { display: flex; align-items: center; gap: .6rem; padding: .5rem .6rem; border-radius: 10px; background: var(--c-bg); text-decoration: none; color: var(--c-text); }
+.pv2-picks__more a span { display: grid; }
+.pv2-picks__more small { color: var(--c-muted); }
+.pv2-picks__more .icon { width: 18px; height: 18px; color: var(--c-primary-strong); }
+.pv2-picks__foot { position: sticky; bottom: 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: .5rem; padding: .6rem 0 0; background: var(--c-bg); }
+.pv2-picks__status { flex: 1 1 12rem; margin: 0; font-size: .85rem; color: var(--c-muted); }
 .pv2-acc__body { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .6rem; padding: 0 .9rem .8rem 3.6rem; }
 .pv2-acc__body p { margin: 0; flex: 1 1 260px; }
 @media (max-width: 560px) { .pv2-acc__body { padding-left: .9rem; } }

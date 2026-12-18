@@ -2,7 +2,8 @@
 /**
  * IQSkool — POST /handlers/cart: change the cart (includes/cart_functions.php).
  * action=add|remove (course=<slug>), plan (plan=plan.pro|plan.elite|plan.genius, or empty to remove), clear,
- * add_item|remove_item (kind=ednet|resource|specialist, ref=<slug or offer id>, months=…, hours=… for specialist; PL-070).
+ * add_item|remove_item (kind=ednet|resource|specialist, ref=<slug or offer id>, months=…, hours=… for specialist; PL-070),
+ * addons (PL-084: shown[] and pick[] keys from the /pricing-v2 add-ons checklist; ajax=1 answers in JSON).
  * Goes back to /pricing, /cart or the page the item was added from (return=…), with a short message.
  * Roles: anyone except a child's session (the cart is in the session) · Step 1.3
  */
@@ -12,7 +13,7 @@ require __DIR__ . '/../../includes/bootstrap.php';
 
 require_post();
 $return = (string) ($_POST['return'] ?? '/cart');
-if (!preg_match('#^/(cart|pricing|techkids(/courses)?|resource-hub|ednet(\?tab=[a-z]+)?|(learn/techkids|techkids|courses)/course\?slug=[a-z0-9-]+|resource-hub/item\?slug=[a-z0-9-]+)(\#[a-z0-9-]+)?$#', $return)) {
+if (!preg_match('#^/(cart|pricing(-v2)?|techkids(/courses)?|resource-hub|ednet(\?tab=[a-z]+)?|(learn/techkids|techkids|courses)/course\?slug=[a-z0-9-]+|resource-hub/item\?slug=[a-z0-9-]+)(\#[a-z0-9-]+)?$#', $return)) {
     $return = '/cart';
 }
 if (!cart_can_shop()) {   // children never shop: a child's session cannot change a cart
@@ -59,6 +60,17 @@ switch ((string) ($_POST['action'] ?? '')) {
         } else {
             flash('error', t(count(cart()['items']) >= CART_MAX_ITEMS ? 'marketing.cart.full' : 'marketing.cart.not_for_sale', ['n' => CART_MAX_ITEMS]));
         }
+        break;
+    case 'addons':   // PL-084: the add-ons checklist — ticked keys are added, unticked ones removed
+        $r = cart_sync_addons(array_values((array) ($_POST['shown'] ?? [])), array_values((array) ($_POST['pick'] ?? [])));
+        $msg = $r['failed'] > 0 ? t('marketing.cart.full', ['n' => CART_MAX_ITEMS]) : t('pricingv2.addons_saved', ['n' => cart_count()]);
+        if (($_POST['ajax'] ?? '') === '1') {   // addons.js: answer in JSON and stay on the page
+            header('Content-Type: application/json; charset=utf-8');
+            header('Cache-Control: no-store');
+            echo json_encode(['ok' => $r['failed'] === 0, 'count' => cart_count(), 'message' => $msg] + $r, JSON_UNESCAPED_UNICODE);
+            exit;
+        }
+        flash($r['failed'] > 0 ? 'error' : 'success', $msg);
         break;
     case 'remove_item':
         $kind = (string) ($_POST['kind'] ?? '');

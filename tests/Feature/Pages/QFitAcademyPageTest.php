@@ -61,6 +61,10 @@ final class QFitAcademyPageTest extends PageTestCase
             $this->assertStringContainsString('id="qfit-media-' . $tab . '"', $hub, "$tab tab");
         }
         $this->assertSame(6, substr_count(substr($hub, 0, (int) strpos($hub, 'qfit-panel--events')), 'class="qfit-photo"'), 'six local photos on the card');
+        $this->assertStringContainsString('data-qfit-show', $hub, 'PL-084: a large stage above the strip');
+        $this->assertStringContainsString('1 / 6', $hub, 'photo counter');
+        $this->assertStringContainsString('class="qfit-centre qfit-centre--facebook"', $hub, 'media centre: Facebook');
+        $this->assertStringContainsString('class="qfit-centre qfit-centre--youtube"', $hub, 'media centre: YouTube');
         $this->assertStringContainsString('src="/assets/img/qfit/media-01.jpg"', $hub, 'photos are self-hosted');
         $this->assertStringContainsString(self::copy('marketing.qfit.media.sample'), $hub, 'labelled as samples');
         $this->assertStringContainsString('href="' . e((string) config('qfit.facebook_url')) . '"', $hub);

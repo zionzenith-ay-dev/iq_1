@@ -3,6 +3,7 @@
  * a <details> that opens and closes); this adds:
  *  - "Add a student" (up to the family or school maximum, from the form's data-max-* attributes)
  *  - the school name field only for schools
+ *  - Escape closes the drawer (PL-084: a tab fixed to the right edge on tablets and up)
  * Loaded with defer on /pricing-v2 only.
  */
 (function () {
@@ -10,6 +11,11 @@
   var box = document.querySelector('[data-gp]');
   var form = document.querySelector('[data-gp-form]');
   if (!box || !form) { return; }
+
+  // PL-084: the builder is a drawer on the right edge — Escape closes it and puts focus back on its tab
+  document.addEventListener('keydown', function (ev) {
+    if (ev.key === 'Escape' && box.open) { box.open = false; box.querySelector('summary').focus(); }
+  });
 
   var rows = form.querySelector('[data-gp-rows]');
   var tpl = form.querySelector('[data-gp-template]');

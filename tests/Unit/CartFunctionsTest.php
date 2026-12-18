@@ -158,6 +158,30 @@ final class CartFunctionsTest extends TestCase
         $this->assertSame(['resource'], array_column(cart()['items'], 'kind'));
     }
 
+    public function test_addons_checklist_lists_and_syncs_the_cart(): void
+    {
+        $lists = cart_addon_lists();
+        $this->assertSame(['techkids', 'ednet', 'resource'], array_keys($lists));
+        $this->assertNotEmpty($lists['techkids']);
+        $this->assertNotEmpty($lists['ednet']);
+        $this->assertNotEmpty($lists['resource']);
+        $ednet = 'ednet:' . array_key_first(cpd_price_list());
+        $shown = ['course:python', $ednet, 'resource:sample-jss1-maths-workbook', 'course:not-a-course', 'toy:x'];
+        $r = cart_sync_addons($shown, ['course:python', $ednet, 'resource:sample-jss1-maths-workbook', 'course:not-a-course']);
+        $this->assertSame(['added' => 3, 'removed' => 0, 'failed' => 1], $r, 'unknown courses fail; bad keys are ignored');
+        $this->assertSame(3, cart_count());
+        $this->assertSame(3, array_column(cart()['items'], 'months', 'kind')['ednet'], 'EdNet add-ons are 3 months');
+        $in = array_column(array_merge(...array_values(cart_addon_lists())), 'in', 'key');
+        $this->assertTrue($in['course:python'] && $in[$ednet] && $in['resource:sample-jss1-maths-workbook'], 'ticked rows show as in the cart');
+        $this->assertSame(['added' => 0, 'removed' => 0, 'failed' => 0], cart_sync_addons($shown, ['course:python', $ednet, 'resource:sample-jss1-maths-workbook']), 'no change, no work');
+        $this->assertSame(['added' => 0, 'removed' => 2, 'failed' => 0], cart_sync_addons($shown, ['course:python']), 'unticked rows come out');
+        $this->assertSame(['python'], cart()['courses']);
+        $this->assertSame([], cart()['items']);
+        cart_add_course('java');
+        cart_sync_addons(['course:python'], []);
+        $this->assertSame(['java'], cart()['courses'], 'rows that were not shown are left alone');
+    }
+
     public function test_specialist_items_need_valid_hours_and_a_learner(): void
     {
         $offers = array_values(array_filter(mentoring_browse(), fn ($o) => $o['status'] === 'open'));

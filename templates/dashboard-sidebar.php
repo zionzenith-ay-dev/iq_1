@@ -2,7 +2,8 @@
 /**
  * IQSkool — dashboard sidebar: a classic SaaS menu. Brand and role at the top, a role switcher for people with more
  * than one role, then short labelled sections with one link per area (Home, StudyMate, TechKids, ExamPrep, …). The
- * pages inside an area open underneath it while you are there. Settings, Help, the public site and Sign out sit at the
+ * pages inside an area open underneath it while you are there; PL-084: every area with sub-pages has a chevron button
+ * that opens or closes its list on click (dashboard.js), whichever page you are on. Settings, Help, the public site and Sign out sit at the
  * bottom, with who is signed in. Vars: $user, $role, $nav (dashboard_nav()), $current, $home
  */
 declare(strict_types=1);
@@ -53,16 +54,19 @@ $inAccount = array_filter($account, fn ($a) => dashboard_is_current($a['path'], 
               $childOn = array_values(array_filter($it['children'], fn ($c) => $c['path'] === $best));
               $exact = $it['path'] === $best;
               $open = $it['children'] !== [] && ($exact || $childOn !== []); ?>
-            <li<?= $open ? ' class="is-open"' : '' ?>>
-              <a class="sidebar__link<?= $exact ? ' is-active' : ($open ? ' is-parent' : '') ?>" href="<?= e($it['path']) ?>"<?= $exact ? ' aria-current="page"' : '' ?>>
-                <?= icon($it['icon']) ?><span><?= e($it['label']) ?></span><?php if ($it['children'] !== []): ?><?= icon('chevron', 'sidebar__chevron') ?><?php endif; ?>
-              </a>
-              <?php if ($open): ?>
-                <ul class="sidebar__sub">
-                  <?php foreach ($it['children'] as $c): $on = $childOn !== [] && $childOn[count($childOn) - 1]['path'] === $c['path']; ?>
-                    <li><a class="sidebar__sublink<?= $on ? ' is-active' : '' ?>" href="<?= e($c['path']) ?>"<?= $on ? ' aria-current="page"' : '' ?>><?= e($c['label']) ?></a></li>
-                  <?php endforeach; ?>
-                </ul>
+            <li class="<?= $it['children'] !== [] ? 'has-sub' : '' ?><?= $open ? ' is-open' : '' ?>">
+              <?php if ($it['children'] === []): ?>
+              <a class="sidebar__link<?= $exact ? ' is-active' : '' ?>" href="<?= e($it['path']) ?>"<?= $exact ? ' aria-current="page"' : '' ?>><?= icon($it['icon']) ?><span><?= e($it['label']) ?></span></a>
+              <?php else: $sid = 'sub-' . trim((string) preg_replace('/[^a-z0-9]+/', '-', strtolower($it['path'])), '-'); ?>
+              <div class="sidebar__row">
+                <a class="sidebar__link<?= $exact ? ' is-active' : ($open ? ' is-parent' : '') ?>" href="<?= e($it['path']) ?>"<?= $exact ? ' aria-current="page"' : '' ?>><?= icon($it['icon']) ?><span><?= e($it['label']) ?></span></a>
+                <button class="sidebar__toggle" type="button" aria-expanded="<?= $open ? 'true' : 'false' ?>" aria-controls="<?= e($sid) ?>" data-sub-toggle><?= icon('chevron', 'sidebar__chevron') ?><span class="visually-hidden"><?= e(t('dashboard.toggle_sub', ['name' => $it['label']])) ?></span></button>
+              </div>
+              <ul class="sidebar__sub" id="<?= e($sid) ?>"<?= $open ? '' : ' hidden' ?>>
+                <?php foreach ($it['children'] as $c): $on = $childOn !== [] && $childOn[count($childOn) - 1]['path'] === $c['path']; ?>
+                  <li><a class="sidebar__sublink<?= $on ? ' is-active' : '' ?>" href="<?= e($c['path']) ?>"<?= $on ? ' aria-current="page"' : '' ?>><?= e($c['label']) ?></a></li>
+                <?php endforeach; ?>
+              </ul>
               <?php endif; ?>
             </li>
           <?php endforeach; ?>
